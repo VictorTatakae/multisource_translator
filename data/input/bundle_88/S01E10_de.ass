@@ -1,0 +1,388 @@
+[Script Info]
+Title: [Erai-raws] Deutsch
+ScaledBorderAndShadow: yes
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: type,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Overlap,Arial,23,&H00F3EDE3,&H000000FF,&H00362B17,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Internal,Arial,23,&H00FFFFFF,&H000000FF,&H001E0200,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Titel,Times New Roman,30,&H00AF6575,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,1,8,0035,0010,0014,1
+Style: Titel2,Arial,19,&H00AF6575,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,3,0,3,0035,0049,0061,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:08.68,0:00:09.98,Default,,0000,0000,0000,,Sie will zur Residenz?
+Dialogue: 0,0:00:10.48,0:00:13.98,Default,,0000,0000,0000,,Das weiß ich! Ich muss sie aufhalten!
+Dialogue: 0,0:00:13.98,0:00:16.54,Default,,0000,0000,0000,,Sie wird von mir angezogen! Darum …
+Dialogue: 0,0:00:15.78,0:00:17.92,Overlap,,0000,0000,0000,,Wenn du sagst, dich kann man als Köder verwenden,
+Dialogue: 0,0:00:17.92,0:00:20.42,Default,,0000,0000,0000,,dann beiß ich dir einen Finger ab!
+Dialogue: 0,0:00:20.42,0:00:24.90,Default,,0000,0000,0000,,Die Alte, Ram und die anderen sind alle\Nvor meinen Augen gefressen worden!
+Dialogue: 0,0:00:24.90,0:00:28.45,Default,,0000,0000,0000,,Da kann ich sie nicht\Nauch noch dich fressen lassen!
+Dialogue: 0,0:00:29.64,0:00:32.21,Default,,0000,0000,0000,,Alle sind von Schatten\Nverschluckt worden?
+Dialogue: 0,0:00:34.50,0:00:40.04,Default,,0000,0000,0000,,Ja. Auf einmal war der ganze\NBoden in Schatten gehüllt.
+Dialogue: 0,0:00:40.04,0:00:45.14,Default,,0000,0000,0000,,Wenn Ram mich nicht mit Wind weggeblasen hätte,\Nwäre ich wohl auch verschluckt worden.
+Dialogue: 0,0:00:46.14,0:00:49.65,Default,,0000,0000,0000,,Ram und Frau Lewes und sogar Otto …
+Dialogue: 0,0:00:50.86,0:00:52.40,Default,,0000,0000,0000,,Auch Emilia?
+Dialogue: 0,0:00:57.54,0:01:00.49,Default,,0000,0000,0000,,Verdammt! Warum gerade jetzt?!
+Dialogue: 0,0:01:01.72,0:01:02.62,Default,,0000,0000,0000,,Wer ist da?!
+Dialogue: 0,0:01:06.21,0:01:07.92,Default,,0000,0000,0000,,Was für ein Scherz soll das sein …
+Dialogue: 0,0:01:07.92,0:01:10.62,Default,,0000,0000,0000,,Das wollte ich dir eigentlich nicht zeigen.
+Dialogue: 0,0:01:10.62,0:01:12.46,Default,,0000,0000,0000,,Frau Lewes war ein Klon?
+Dialogue: 0,0:01:13.46,0:01:19.01,Default,,0000,0000,0000,,Kümmre dich nicht um die.\NAnders als die Alte sind die leere Hüllen.
+Dialogue: 0,0:01:19.56,0:01:22.01,Default,,0000,0000,0000,,Was hast du vor?!
+Dialogue: 0,0:01:23.40,0:01:25.14,Default,,0000,0000,0000,,Ist doch klar.
+Dialogue: 0,0:01:26.18,0:01:29.98,Default,,0000,0000,0000,,Wir überwältigen sie in der\NÜberzahl und vernichten sie!
+Dialogue: 0,0:01:29.98,0:01:34.99,Titel,,0000,0000,0000,,{\pos(163.058,22.47)\blur2\shad0}Re{\c&H000000&}:{\fnArial}Zero
+Dialogue: 1,0:01:29.98,0:01:34.99,Titel2,,0000,0000,0000,,{\pos(455.941,74.529)\fs18\c&H000000&\bord1}Lebens{\fnArial\fs18\be2}beginn {\fnTimes New Roman\fs20}in {\fnArial\fs18}einer{\fnTimes New Roman\fs20} Parallel{\fnArial\fs18\be1}welt
+Dialogue: 0,0:01:29.98,0:01:34.99,Titel2,,0000,0000,0000,,{\pos(455.941,74.529)\fad(0,0)\fs18\c&H000000&\blur3\3c&HFFFFFF&\3a&H3D&}Lebens{\fnArial\fs18\be2}beginn {\fnTimes New Roman\fs20}in {\fnArial\fs18}einer{\fnTimes New Roman\fs20} Parallel{\fnArial\fs18\be1}welt
+Dialogue: 0,0:01:44.78,0:01:46.08,Default,,0000,0000,0000,,Ich liebe dich.
+Dialogue: 0,0:01:46.08,0:01:48.34,Default,,0000,0000,0000,,Da bist du.
+Dialogue: 0,0:01:53.88,0:01:54.51,Default,,0000,0000,0000,,Warte!
+Dialogue: 0,0:02:00.26,0:02:00.89,Default,,0000,0000,0000,,Los!
+Dialogue: 0,0:02:19.78,0:02:20.99,Default,,0000,0000,0000,,Ich liebe dich.
+Dialogue: 0,0:02:21.74,0:02:22.62,Default,,0000,0000,0000,,Ruhe.
+Dialogue: 0,0:02:22.62,0:02:25.12,Default,,0000,0000,0000,,Liebe dich. Liebe dich. Liebe dich.
+Dialogue: 0,0:02:25.12,0:02:26.12,Default,,0000,0000,0000,,Ruhe!
+Dialogue: 0,0:02:26.12,0:02:29.18,Default,,0000,0000,0000,,Liebe dich. Liebe dich. Liebe dich.
+Dialogue: 0,0:02:29.18,0:02:30.22,Default,,0000,0000,0000,,Subaru-kun.
+Dialogue: 0,0:02:30.22,0:02:33.12,Default,,0000,0000,0000,,Nenn mich so nicht!
+Dialogue: 0,0:02:31.44,0:02:47.78,Overlap,,0000,0000,0000,,{\an8}Liebe dich. Liebe dich …
+Dialogue: 0,0:02:33.12,0:02:38.36,Default,,0000,0000,0000,,Blödsinn! Das wirkliche „Ich liebe dich“,\Ndas mir in dieser Welt gesagt wurde,
+Dialogue: 0,0:02:38.36,0:02:40.24,Default,,0000,0000,0000,,hat einem Stück Dreck wie mir
+Dialogue: 0,0:02:40.24,0:02:43.86,Default,,0000,0000,0000,,die Kraft gegeben,\Nein Held werden zu können!
+Dialogue: 0,0:02:43.86,0:02:46.35,Default,,0000,0000,0000,,In meinem Herzen gibt’s schon\Neine Nummer eins und zwei!
+Dialogue: 0,0:02:46.86,0:02:48.85,Default,,0000,0000,0000,,Für dich ist da kein Platz!
+Dialogue: 0,0:02:49.16,0:02:51.73,Overlap,,0000,0000,0000,,{\an8}Liebe dich. Liebe dich.
+Dialogue: 0,0:02:49.54,0:02:51.73,Default,,0000,0000,0000,,Mit dir verglichen
+Dialogue: 0,0:02:51.73,0:02:54.98,Default,,0000,0000,0000,,kann ich eher noch die\Nandere Hexe Echidna lieben!
+Dialogue: 0,0:03:03.14,0:03:09.06,Overlap,,0000,0000,0000,,{\an8}Liebe dich. Liebe dich. Liebe dich. Liebe dich.
+Dialogue: 0,0:03:09.06,0:04:00.76,Overlap,,0000,0000,0000,,{\an8}Liebe dich. Liebe dich. Liebe dich. Liebe dich …
+Dialogue: 0,0:03:21.12,0:03:23.55,Default,,0000,0000,0000,,Das ist nicht der Tod.
+Dialogue: 0,0:03:24.85,0:03:28.58,Default,,0000,0000,0000,,Werde ich vom Schatten\Nverschluckt, umhüllt
+Dialogue: 0,0:03:28.58,0:03:33.46,Default,,0000,0000,0000,,und für immer geliebt?
+Dialogue: 0,0:03:37.40,0:03:39.42,Default,,0000,0000,0000,,Petras Taschentuch …
+Dialogue: 0,0:03:42.66,0:03:47.30,Default,,0000,0000,0000,,Hat Echidna etwa vorhergesehen,\Ndass das passiert?!
+Dialogue: 0,0:03:54.36,0:03:56.98,Default,,0000,0000,0000,,Diese verdammte Hexe …
+Dialogue: 0,0:04:36.38,0:04:39.80,Default,,0000,0000,0000,,Ich werde dich auf jeden …
+Dialogue: 0,0:04:40.60,0:04:43.80,Default,,0000,0000,0000,,Fall retten.
+Dialogue: 0,0:04:56.18,0:04:58.48,Default,,0000,0000,0000,,Ich bin zurückgekommen.
+Dialogue: 0,0:05:00.24,0:05:01.70,Default,,0000,0000,0000,,Emilia!
+Dialogue: 0,0:05:05.52,0:05:06.74,Default,,0000,0000,0000,,Was?
+Dialogue: 0,0:05:12.54,0:05:14.66,Default,,0000,0000,0000,,Warum zittere ich?
+Dialogue: 0,0:05:15.82,0:05:17.50,Default,,0000,0000,0000,,Bin ich etwa …
+Dialogue: 0,0:05:24.76,0:05:26.44,Default,,0000,0000,0000,,Emilia?
+Dialogue: 0,0:05:29.96,0:05:31.20,Default,,0000,0000,0000,,Subaru?
+Dialogue: 0,0:05:32.54,0:05:33.89,Default,,0000,0000,0000,,Wo sind wir?
+Dialogue: 0,0:05:34.88,0:05:37.04,Default,,0000,0000,0000,,Ich war bis gerade eben …
+Dialogue: 0,0:05:39.10,0:05:40.86,Default,,0000,0000,0000,,Subaru?
+Dialogue: 0,0:05:42.30,0:05:43.54,Default,,0000,0000,0000,,Warum
+Dialogue: 0,0:05:44.82,0:05:47.72,Default,,0000,0000,0000,,machst du so ein\Nleidendes Gesicht?
+Dialogue: 0,0:05:58.20,0:06:01.50,Default,,0000,0000,0000,,Keine Sorge. Keine Sorge, Subaru.
+Dialogue: 0,0:06:01.50,0:06:05.64,Default,,0000,0000,0000,,Ich bin hier. Ich bin hier bei dir.
+Dialogue: 0,0:06:09.82,0:06:13.94,Default,,0000,0000,0000,,Statt Fräulein Emilia zu retten,\Nhast du sie also nur belästigt.
+Dialogue: 0,0:06:13.94,0:06:15.31,Default,,0000,0000,0000,,Warum lebst du noch einmal?
+Dialogue: 0,0:06:15.31,0:06:17.73,Default,,0000,0000,0000,,Das ist sehr schade,\Ndass du vor Angst
+Dialogue: 0,0:06:17.73,0:06:20.60,Default,,0000,0000,0000,,geweint hast,\Nobwohl du mich retten wolltest.
+Dialogue: 0,0:06:20.60,0:06:23.52,Default,,0000,0000,0000,,Emilia-tan, da wein ich\Ngleich noch einmal.
+Dialogue: 0,0:06:23.52,0:06:26.78,Default,,0000,0000,0000,,Aber ich werde jedes\NMal von dir gerettet.
+Dialogue: 0,0:06:27.36,0:06:32.53,Default,,0000,0000,0000,,Da bin ich froh, dass du mir\Nauch einmal deine schwache Seite zeigst.
+Dialogue: 0,0:06:35.04,0:06:39.46,Default,,0000,0000,0000,,Ich will dir aber eigentlich diese\NSeite nicht besonders zeigen.
+Dialogue: 0,0:06:39.46,0:06:41.70,Default,,0000,0000,0000,,Hm? Warum?
+Dialogue: 0,0:06:41.70,0:06:46.02,Default,,0000,0000,0000,,Ich will, dass du mich siehst,\Nwenn ich cool ausschaue.
+Dialogue: 0,0:06:46.02,0:06:51.26,Default,,0000,0000,0000,,Ich will, dass du vergisst, dass ich\Neigentlich erbärmlich und schwach bin.
+Dialogue: 0,0:06:51.26,0:06:54.66,Default,,0000,0000,0000,,Also echt. Nur weil du mir\Neinmal Schwäche zeigst,
+Dialogue: 0,0:06:54.66,0:06:57.06,Default,,0000,0000,0000,,fange ich doch nicht an,\Ndich zu hassen.
+Dialogue: 0,0:06:57.06,0:07:01.06,Default,,0000,0000,0000,,Ha. Das überzeugt gar nicht,\Nnachdem du gerade erst laut geheult hast.
+Dialogue: 0,0:07:01.06,0:07:04.08,Default,,0000,0000,0000,,Du fällst einem echt immer\Ngleich in den Rücken, Schwesterchen.
+Dialogue: 0,0:07:04.08,0:07:07.88,Default,,0000,0000,0000,,Keine Sorge. Das ist Frau Rams\NZeichen, dass sie sich sorgt.
+Dialogue: 0,0:07:15.36,0:07:19.88,Default,,0000,0000,0000,,Ich war zwar kurz besorgt,\Naber zum Glück seid ihr gut zurückgekommen.
+Dialogue: 0,0:07:19.88,0:07:24.08,Default,,0000,0000,0000,,Dass eine Gafron-Frucht nicht wegen Wind\Nvom Baum fällt, kann man nicht verneinen.
+Dialogue: 0,0:07:25.10,0:07:26.18,Default,,0000,0000,0000,,Aua!
+Dialogue: 0,0:07:26.66,0:07:28.55,Default,,0000,0000,0000,,Das ist alles?
+Dialogue: 0,0:07:29.56,0:07:30.76,Default,,0000,0000,0000,,Hä?
+Dialogue: 0,0:07:31.84,0:07:34.97,Default,,0000,0000,0000,,Garfiel ist mir also\Nderzeit nicht feindlich gesinnt.
+Dialogue: 0,0:07:34.97,0:07:39.73,Internal,,0000,0000,0000,,Emilia ist an der Prüfung nicht zerbrochen\Nund Garfiel ist auch neutral.
+Dialogue: 0,0:07:40.30,0:07:43.10,Internal,,0000,0000,0000,,Das ist der beste Start bisher.
+Dialogue: 0,0:07:43.42,0:07:47.64,Internal,,0000,0000,0000,,Da ist die Frage, was ich in dieser\NLage probieren und schaffen kann.
+Dialogue: 0,0:07:47.64,0:07:49.03,Internal,,0000,0000,0000,,Das muss ich mir zunutze machen.
+Dialogue: 0,0:07:52.12,0:07:54.20,Default,,0000,0000,0000,,Ram, ich muss etwas\Nmit dir besprechen.
+Dialogue: 0,0:07:54.20,0:07:55.24,Default,,0000,0000,0000,,Perversling.
+Dialogue: 0,0:07:55.24,0:07:57.82,Default,,0000,0000,0000,,Du denkst immer\Ndas Schlechteste von mir!
+Dialogue: 0,0:07:58.88,0:08:01.84,Default,,0000,0000,0000,,Ich hab dich doch noch\Nnie falsch angeschaut.
+Dialogue: 0,0:08:01.84,0:08:04.21,Default,,0000,0000,0000,,Ja. Man weiß nie,\Nwie du dreinschaust.
+Dialogue: 0,0:08:06.82,0:08:08.96,Default,,0000,0000,0000,,Worum willst du mich bitten?
+Dialogue: 0,0:08:10.10,0:08:12.06,Default,,0000,0000,0000,,Es geht um Garfiel.
+Dialogue: 0,0:08:12.06,0:08:17.14,Default,,0000,0000,0000,,Ich habe nachher etwas Heimliches vor.\NWahrscheinlich wird er mich dabei stören.
+Dialogue: 0,0:08:17.14,0:08:20.06,Default,,0000,0000,0000,,Darum hätte ich gern,\Ndass du ihn aufhältst.
+Dialogue: 0,0:08:21.10,0:08:23.44,Default,,0000,0000,0000,,Dein Blick gefällt mir nicht, Barusu.
+Dialogue: 0,0:08:23.44,0:08:25.02,Default,,0000,0000,0000,,Hör mit den Unterstellungen auf.
+Dialogue: 0,0:08:25.78,0:08:27.56,Default,,0000,0000,0000,,Da hilft wohl nichts.
+Dialogue: 0,0:08:27.56,0:08:29.20,Default,,0000,0000,0000,,Tut mir leid. Danke.
+Dialogue: 0,0:08:29.20,0:08:30.34,Default,,0000,0000,0000,,Du schuldest mir zehn Stück.
+Dialogue: 0,0:08:30.34,0:08:31.61,Default,,0000,0000,0000,,Das sind doch zu viele!
+Dialogue: 0,0:08:36.16,0:08:40.34,Internal,,0000,0000,0000,,In dem Schatten waren\Nviele Bewusstseine vermischt.
+Dialogue: 0,0:08:40.34,0:08:43.18,Internal,,0000,0000,0000,,Das waren wohl die\NErinnerungen ihrer Opfer.
+Dialogue: 0,0:08:43.18,0:08:47.16,Internal,,0000,0000,0000,,Das waren zwar nur Fragmente, aber ich\Nhabe mehr Stücke mitnehmen können,
+Dialogue: 0,0:08:47.16,0:08:49.80,Internal,,0000,0000,0000,,als mein Leben wert war.
+Dialogue: 0,0:08:49.80,0:08:52.21,Internal,,0000,0000,0000,,Jetzt muss ich diese\NErinnerungen überprüfen.
+Dialogue: 0,0:08:54.88,0:08:56.18,Default,,0000,0000,0000,,Da ist es.
+Dialogue: 0,0:09:46.24,0:09:49.86,Default,,0000,0000,0000,,Ist das Frau Lewes?
+Dialogue: 0,0:09:51.88,0:09:56.57,Default,,0000,0000,0000,,Ich hätte nicht gedacht, dass du diesen Ort\Nin nur einem halben Tag findest, Subub.
+Dialogue: 0,0:09:58.48,0:10:02.74,Default,,0000,0000,0000,,Das ist dank der Erinnerungen. Jemand,\Nder von der Neidhexe gefressen wurde,
+Dialogue: 0,0:10:02.74,0:10:05.54,Default,,0000,0000,0000,,kannte diesen Ort.
+Dialogue: 0,0:10:06.82,0:10:11.71,Default,,0000,0000,0000,,Ist das die, die mich bei der\NTeleportation zu Mittag begleitet hat?
+Dialogue: 0,0:10:12.18,0:10:14.36,Default,,0000,0000,0000,,Das ist wohl eine andere.
+Dialogue: 0,0:10:14.36,0:10:18.16,Default,,0000,0000,0000,,Die hier ist nur eine,\Ndie diesen Ort bewacht.
+Dialogue: 0,0:10:18.16,0:10:21.14,Default,,0000,0000,0000,,Die, die du im Wald getroffen hast,\Nist eine andere.
+Dialogue: 0,0:10:21.14,0:10:24.30,Default,,0000,0000,0000,,Sie ist nur eines der Augen im Wald.
+Dialogue: 0,0:10:24.30,0:10:26.31,Default,,0000,0000,0000,,Ich möchte dich etwas fragen.
+Dialogue: 0,0:10:26.31,0:10:30.06,Default,,0000,0000,0000,,Danach würde ich auch gerne\Num deine Hilfe bitten.
+Dialogue: 0,0:10:30.52,0:10:32.86,Default,,0000,0000,0000,,Deinen Worten kann ich\Nmich nicht widersetzen.
+Dialogue: 0,0:10:33.36,0:10:36.32,Default,,0000,0000,0000,,Den Worten eines Boten der Gier.
+Dialogue: 0,0:10:36.32,0:10:43.95,Default,,0000,0000,0000,,Das ist unser Vertrag.\NDer Vertrag des Lewes-Meier-Kollektivs.
+Dialogue: 0,0:10:48.62,0:10:50.75,Default,,0000,0000,0000,,Sie mag mich wohl …
+Dialogue: 0,0:10:52.20,0:10:57.67,Default,,0000,0000,0000,,Subub, du weißt doch,\Nvon wem dieser Ort geschaffen wurde.
+Dialogue: 0,0:10:57.67,0:11:01.92,Default,,0000,0000,0000,,Ja, das war doch\Ndie Gierhexe, Echidna.
+Dialogue: 0,0:11:01.92,0:11:05.43,Default,,0000,0000,0000,,Genau. Die Hexe hat\Ndieses Land geschaffen.
+Dialogue: 0,0:11:05.43,0:11:10.20,Default,,0000,0000,0000,,Das ist ein Labor, das die Hexe geschaffen hat,\Num ihre Träume zu verwirklichen.
+Dialogue: 0,0:11:10.20,0:11:12.44,Default,,0000,0000,0000,,Woran hat sie experimentiert?
+Dialogue: 0,0:11:12.80,0:11:15.44,Default,,0000,0000,0000,,Ich stehe doch hier vor dir.
+Dialogue: 0,0:11:16.64,0:11:21.91,Default,,0000,0000,0000,,Im Kristall war doch eine,\Ndie genau wie ich ausschaut.
+Dialogue: 0,0:11:21.91,0:11:25.78,Default,,0000,0000,0000,,Das war die echte,\Nerste Lewes Meier.
+Dialogue: 0,0:11:26.30,0:11:31.04,Default,,0000,0000,0000,,Die anderen Lewes und auch ich\Nsind Kopien von ihr.
+Dialogue: 0,0:11:31.68,0:11:33.50,Default,,0000,0000,0000,,Imitationen.
+Dialogue: 0,0:11:35.56,0:11:39.21,Default,,0000,0000,0000,,Siehst du mich jetzt mit anderen Augen,\Nda ich eine Imitation bin?
+Dialogue: 0,0:11:41.50,0:11:46.38,Default,,0000,0000,0000,,Das weiß ich nicht. Ich will zwar sagen,\Ndass das nicht so ist, aber …
+Dialogue: 0,0:11:46.38,0:11:47.31,Default,,0000,0000,0000,,So ist das wohl.
+Dialogue: 0,0:11:50.44,0:11:52.60,Default,,0000,0000,0000,,Du bist echt lieb.
+Dialogue: 0,0:11:53.78,0:11:56.11,Default,,0000,0000,0000,,Die Körper von uns Imitationen
+Dialogue: 0,0:11:56.11,0:12:00.20,Default,,0000,0000,0000,,haben im Kern ein künstlich\Ngeschaffenes Odo.
+Dialogue: 0,0:12:00.20,0:12:03.46,Default,,0000,0000,0000,,Dieser Körper wurde erzeugt,
+Dialogue: 0,0:12:03.46,0:12:05.82,Default,,0000,0000,0000,,indem der Kern sich\Nmit Mana umhüllt hat.
+Dialogue: 0,0:12:05.82,0:12:09.72,Default,,0000,0000,0000,,Das bedeutet doch,\Ndass hier Leben erschaffen wurde!
+Dialogue: 0,0:12:10.62,0:12:13.58,Default,,0000,0000,0000,,Warum hat sie solche\NExperimente gemacht?
+Dialogue: 0,0:12:14.14,0:12:17.52,Default,,0000,0000,0000,,Natürlich um die Hülle\Nmit etwas zu füllen.
+Dialogue: 0,0:12:17.52,0:12:21.34,Default,,0000,0000,0000,,Mit Charakter,\NErinnerungen und Wissen.
+Dialogue: 0,0:12:21.34,0:12:23.18,Default,,0000,0000,0000,,Kurz gesagt mit einer Seele.
+Dialogue: 0,0:12:23.74,0:12:28.70,Default,,0000,0000,0000,,Sie hat Lewes Meiers Körper\Nmit sich selbst gefüllt.
+Dialogue: 0,0:12:28.70,0:12:32.94,Default,,0000,0000,0000,,Wenn ihr Körper zerfällt,\Nwird ein neues Gefäß geschaffen
+Dialogue: 0,0:12:32.94,0:12:36.65,Default,,0000,0000,0000,,und ihre Seele überführt. Das heißt …
+Dialogue: 0,0:12:37.40,0:12:39.82,Default,,0000,0000,0000,,Das ist eine Art Unsterblichkeit.
+Dialogue: 0,0:12:41.40,0:12:46.54,Default,,0000,0000,0000,,So war das also. Darum hat sie\Nsich so gut mit mir verstanden …
+Dialogue: 0,0:12:47.76,0:12:51.38,Internal,,0000,0000,0000,,Mein Respawnen ist auch\Neine Art Unsterblichkeit.
+Dialogue: 0,0:12:51.38,0:12:54.34,Internal,,0000,0000,0000,,Hat sie sich gefreut,\Neinen gefunden zu haben, der ihr ähnelt?
+Dialogue: 0,0:12:55.28,0:12:58.17,Default,,0000,0000,0000,,Hat Echidnas Plan funktioniert?
+Dialogue: 0,0:12:58.78,0:13:03.00,Default,,0000,0000,0000,,Nein. Echidna konnte\Nsich nicht überführen.
+Dialogue: 0,0:13:03.00,0:13:07.14,Default,,0000,0000,0000,,Der Plan der Hexe ist nur\Nunvollständig aufgegangen.
+Dialogue: 0,0:13:07.14,0:13:09.32,Default,,0000,0000,0000,,Unvollständig?
+Dialogue: 0,0:13:09.32,0:13:11.92,Default,,0000,0000,0000,,Um die Gierhexe aufzunehmen,
+Dialogue: 0,0:13:11.92,0:13:15.12,Default,,0000,0000,0000,,hat Lewes Meiers Körper\Nnicht gereicht.
+Dialogue: 0,0:13:15.12,0:13:18.74,Default,,0000,0000,0000,,Hat sie das etwa nicht gewusst,\Nbevor sie es versucht hat?
+Dialogue: 0,0:13:20.08,0:13:22.88,Default,,0000,0000,0000,,Nach ihrem Tod blieb nur dieser Ort
+Dialogue: 0,0:13:22.88,0:13:26.44,Default,,0000,0000,0000,,und sogar jetzt entstehen\Nimmer noch mehr Kopien.
+Dialogue: 0,0:13:26.44,0:13:28.32,Default,,0000,0000,0000,,Weil ihre Körper aus Mana sind, …
+Dialogue: 0,0:13:28.82,0:13:33.66,Default,,0000,0000,0000,,brauchen sie zum Glück keine\NRessourcen, um zu leben.
+Dialogue: 0,0:13:34.90,0:13:37.20,Default,,0000,0000,0000,,Sie trinken aber anscheinend Tee.
+Dialogue: 0,0:13:37.20,0:13:39.25,Default,,0000,0000,0000,,Das ist nur mein Hobby.
+Dialogue: 0,0:13:39.98,0:13:44.13,Default,,0000,0000,0000,,Das ist etwas, das ich mir in meinem\Nlangen Leben angeeignet habe.
+Dialogue: 0,0:13:45.82,0:13:49.76,Default,,0000,0000,0000,,Ich bin als Kopie vor 400\NJahren erschaffen worden.
+Dialogue: 0,0:13:49.76,0:13:52.20,Default,,0000,0000,0000,,Ich war eine der ersten vier.
+Dialogue: 0,0:13:52.20,0:13:56.42,Default,,0000,0000,0000,,Um die sich vermehrenden Kopien\Nund den Unterschlupf zu verwalten,
+Dialogue: 0,0:13:56.42,0:13:58.77,Default,,0000,0000,0000,,wurde mir Wissen\Nund Charakter gegeben.
+Dialogue: 0,0:13:59.16,0:14:01.04,Default,,0000,0000,0000,,Als du geboren wurdest?
+Dialogue: 0,0:14:01.04,0:14:03.23,Default,,0000,0000,0000,,Am Anfang war es schwer.
+Dialogue: 0,0:14:03.23,0:14:06.72,Default,,0000,0000,0000,,Ich hatte keine Erinnerungen,\Nnur eine Aufgabe.
+Dialogue: 0,0:14:06.72,0:14:10.12,Default,,0000,0000,0000,,Ein reales Gefühl,\Nam Leben zu sein,
+Dialogue: 0,0:14:10.12,0:14:13.95,Default,,0000,0000,0000,,hatte ich erst viele Jahre\Nnach meiner Geburt.
+Dialogue: 0,0:14:15.78,0:14:18.04,Default,,0000,0000,0000,,Schau nicht so mitleidvoll drein.
+Dialogue: 0,0:14:18.76,0:14:24.00,Default,,0000,0000,0000,,Ich sehe großen Sinn in der Aufgabe,\Ndie ich erfüllen muss.
+Dialogue: 0,0:14:24.50,0:14:28.59,Default,,0000,0000,0000,,Und was war der Bote der Gier,\Nvon dem du geredet hast?
+Dialogue: 0,0:14:28.96,0:14:30.50,Default,,0000,0000,0000,,Einfach gesagt
+Dialogue: 0,0:14:30.50,0:14:35.35,Default,,0000,0000,0000,,ist das jemand, der das Recht hat,\Ndas Lewes Meier-Kollektiv anzuführen.
+Dialogue: 0,0:14:35.92,0:14:37.46,Default,,0000,0000,0000,,Hast du nicht im Grab
+Dialogue: 0,0:14:37.46,0:14:41.40,Default,,0000,0000,0000,,den Beweis, dass du der Bote bist,\Nvon der Hexe erhalten?
+Dialogue: 0,0:14:41.40,0:14:43.40,Default,,0000,0000,0000,,Den Beweis?
+Dialogue: 0,0:14:43.40,0:14:47.94,Default,,0000,0000,0000,,Zum Beispiel ihr Haar oder ihre Fingernägel,\Neinen Teil ihres Körpers.
+Dialogue: 0,0:14:49.32,0:14:50.86,Default,,0000,0000,0000,,War im Hidna-Tee etwa?!
+Dialogue: 0,0:14:51.22,0:14:52.20,Default,,0000,0000,0000,,Hidna-Tee?
+Dialogue: 0,0:14:52.20,0:14:56.48,Default,,0000,0000,0000,,Zweimal wurde mir in ihrem Tee\Nirgendein Körpersaft eingeflößt …
+Dialogue: 0,0:14:56.48,0:14:59.21,Default,,0000,0000,0000,,Du hast also einen Teil\Nder Hexe in dir …
+Dialogue: 0,0:14:59.21,0:15:02.68,Default,,0000,0000,0000,,Ohne Witz, das muss es wohl sein.
+Dialogue: 0,0:15:02.68,0:15:06.96,Default,,0000,0000,0000,,Was zum Teufel flößt sie\Nmir das jedes Mal ein?!
+Dialogue: 0,0:15:09.42,0:15:14.32,Default,,0000,0000,0000,,Warte. Wenn das Anführerrecht\Ndes Kollektivs der Beweis des Boten ist …
+Dialogue: 0,0:15:14.32,0:15:17.47,Default,,0000,0000,0000,,Hat Garfiel dann etwa auch\Nim Grab die Prüfung angetreten?!
+Dialogue: 0,0:15:25.78,0:15:29.96,Default,,0000,0000,0000,,Frau Lewes.\NWenn ich der Bote der Gier bin,
+Dialogue: 0,0:15:29.96,0:15:32.38,Default,,0000,0000,0000,,dann sag Garfiel davon nichts.
+Dialogue: 0,0:15:32.38,0:15:34.53,Default,,0000,0000,0000,,Auch, dass wir miteinander\Ngeredet haben.
+Dialogue: 0,0:15:34.92,0:15:37.94,Default,,0000,0000,0000,,Wenn er herausfindet,\Ndass wir eine Affäre haben,
+Dialogue: 0,0:15:37.94,0:15:40.50,Default,,0000,0000,0000,,wird Garbub wohl\Nnicht ruhig zuschauen.
+Dialogue: 0,0:15:40.50,0:15:44.82,Default,,0000,0000,0000,,Du schreibst mir zu viele\Nschlechte Intentionen zu …
+Dialogue: 0,0:15:44.82,0:15:47.20,Default,,0000,0000,0000,,Aber das heißt wohl,\Ndass das okay ist.
+Dialogue: 0,0:15:47.20,0:15:51.13,Default,,0000,0000,0000,,Ich glaube, dass wir uns wieder helfen werden.\NAuf gute Zusammenarbeit.
+Dialogue: 0,0:15:51.58,0:15:56.97,Default,,0000,0000,0000,,Ich kann nicht Nein sagen. Tu, was du willst.\NEgal ob zur Garbub-Abwehr oder als Kissen.
+Dialogue: 0,0:15:56.97,0:16:01.72,Default,,0000,0000,0000,,Kannst du aufhören,\Nmich wie einen Notgeilen zu behandeln?!
+Dialogue: 0,0:16:01.72,0:16:04.40,Default,,0000,0000,0000,,Wie auch jetzt schon,\Nerfüll deine Aufgabe als Auge.
+Dialogue: 0,0:16:11.78,0:16:13.53,Default,,0000,0000,0000,,Danke, Frau Lewes.
+Dialogue: 0,0:16:14.22,0:16:17.54,Default,,0000,0000,0000,,Sag mal, der originale\NFamilienname war doch Meier,
+Dialogue: 0,0:16:17.54,0:16:20.75,Default,,0000,0000,0000,,aber dein Familienname ist doch\NBirma. Wo ist der her?
+Dialogue: 0,0:16:22.98,0:16:26.50,Default,,0000,0000,0000,,Dass ich Lewes bin, ist eine Aufgabe,\Ndie mir gegeben wurde.
+Dialogue: 0,0:16:26.92,0:16:31.54,Default,,0000,0000,0000,,Darum muss ich meine Individualität\Nwoanders ausdrücken.
+Dialogue: 0,0:16:31.54,0:16:35.28,Default,,0000,0000,0000,,Hobbys, Vorlieben und Namen.
+Dialogue: 0,0:16:36.12,0:16:37.78,Default,,0000,0000,0000,,Hör, Subub.
+Dialogue: 0,0:16:39.48,0:16:44.46,Default,,0000,0000,0000,,Wenn es dir nicht zuwider ist, stell mir\Ndie gleiche Frage ein andermal wieder.
+Dialogue: 0,0:16:44.46,0:16:47.44,Default,,0000,0000,0000,,Morgen oder später wieder.
+Dialogue: 0,0:16:52.94,0:16:56.87,Default,,0000,0000,0000,,Irgendwie muss ich alle sicher\Nins Dorf zurückbringen.
+Dialogue: 0,0:17:00.98,0:17:04.06,Internal,,0000,0000,0000,,Ich will das nie wieder\Nerleben müssen.
+Dialogue: 0,0:17:04.06,0:17:06.94,Default,,0000,0000,0000,,Subaru? Was machst du hier?
+Dialogue: 0,0:17:06.94,0:17:12.06,Default,,0000,0000,0000,,Äh? Wenn du dich so verschreckst,\Nüberrascht mich das auch.
+Dialogue: 0,0:17:12.06,0:17:15.01,Default,,0000,0000,0000,,„Verschrecken“ hab ich schon\Nlange nicht mehr gehört.
+Dialogue: 0,0:17:15.72,0:17:17.62,Default,,0000,0000,0000,,Da hab ich mich wohl umsonst gesorgt.
+Dialogue: 0,0:17:17.62,0:17:22.47,Default,,0000,0000,0000,,Ich hab nichts getan, worüber du dich\Nsorgen müsstest. Mach dir keinen Kopf!
+Dialogue: 0,0:17:31.96,0:17:35.68,Default,,0000,0000,0000,,Du schaust fast wie\Neine Fee aus, Emilia-tan.
+Dialogue: 0,0:17:35.68,0:17:39.62,Default,,0000,0000,0000,,So was Schlechtes darf man\Nüber jemanden nicht sagen.
+Dialogue: 0,0:17:39.62,0:17:41.22,Default,,0000,0000,0000,,Da werd sogar ich böse.
+Dialogue: 0,0:17:41.22,0:17:42.58,Default,,0000,0000,0000,,Das war aber ein Kompliment!
+Dialogue: 0,0:17:42.58,0:17:45.78,Default,,0000,0000,0000,,Feen sind doch eine Sorte böser Geist.
+Dialogue: 0,0:17:45.78,0:17:47.84,Default,,0000,0000,0000,,Du legst mich nicht rein,\Ndas Kompliment zu nennen.
+Dialogue: 0,0:17:47.84,0:17:50.84,Default,,0000,0000,0000,,Kulturelle Unterschiede\Nhaben mein Kompliment zerstört.
+Dialogue: 0,0:17:51.30,0:17:55.86,Default,,0000,0000,0000,,Aber wenn du so spät noch\Ndurch die Nacht wanderst,
+Dialogue: 0,0:17:55.86,0:17:59.38,Default,,0000,0000,0000,,würde Puck dir sagen,\Ndass du Schönheitsschlaf brauchst.
+Dialogue: 0,0:17:59.38,0:18:03.74,Default,,0000,0000,0000,,Dem kann ich nicht widersprechen.
+Dialogue: 0,0:18:03.74,0:18:06.28,Default,,0000,0000,0000,,Ich kann einfach nicht schlafen.
+Dialogue: 0,0:18:06.28,0:18:08.85,Default,,0000,0000,0000,,Darum wollte ich an der\Nfrischen Luft spazieren.
+Dialogue: 0,0:18:09.44,0:18:12.20,Default,,0000,0000,0000,,Wegen der Sorgen um die Prüfung?
+Dialogue: 0,0:18:12.20,0:18:14.20,Default,,0000,0000,0000,,Das ist es nicht.
+Dialogue: 0,0:18:14.20,0:18:17.32,Default,,0000,0000,0000,,Nein, das ist es vielleicht.
+Dialogue: 0,0:18:17.32,0:18:20.98,Default,,0000,0000,0000,,Aber so genau weiß ich das selbst nicht.
+Dialogue: 0,0:18:20.98,0:18:24.50,Default,,0000,0000,0000,,Darum bin ich spaziert,\Num das herauszufinden.
+Dialogue: 0,0:18:26.14,0:18:27.83,Default,,0000,0000,0000,,Eigentlich wünschte ich, …
+Dialogue: 0,0:18:28.56,0:18:30.54,Default,,0000,0000,0000,,Puck wäre hier.
+Dialogue: 0,0:18:34.04,0:18:37.60,Default,,0000,0000,0000,,Ich bin also wohl\Nimmer noch nur ein Ersatz …
+Dialogue: 0,0:18:41.34,0:18:46.28,Default,,0000,0000,0000,,Emilia, du bist wunderbar. Du könntest\Nruhig sagen, dass du weglaufen willst.
+Dialogue: 0,0:18:46.28,0:18:49.73,Default,,0000,0000,0000,,Aber dafür, dass du dich dem stellst,\Nhast du meinen Respekt.
+Dialogue: 0,0:18:49.73,0:18:53.48,Default,,0000,0000,0000,,W-Was ist auf einmal?\NWarum sagst du so was …?
+Dialogue: 0,0:18:53.48,0:18:55.46,Default,,0000,0000,0000,,Das ist nicht auf einmal.
+Dialogue: 0,0:18:55.46,0:19:00.12,Default,,0000,0000,0000,,Das denke ich mir die ganze Zeit.\NIch hab’s nur endlich gesagt.
+Dialogue: 0,0:19:00.12,0:19:01.45,Default,,0000,0000,0000,,Subaru.
+Dialogue: 0,0:19:02.00,0:19:05.54,Default,,0000,0000,0000,,Ich weiß zwar nicht, wie viel dir\Nmeine Worte helfen werden,
+Dialogue: 0,0:19:05.54,0:19:08.10,Default,,0000,0000,0000,,aber ich verleihe meinen\NGefühlen Ausdruck.
+Dialogue: 0,0:19:08.10,0:19:11.46,Default,,0000,0000,0000,,Für dich ist das kein Problem.\NDu schaffst das bestimmt.
+Dialogue: 0,0:19:12.88,0:19:15.17,Default,,0000,0000,0000,,Ich bin dein Verbündeter.
+Dialogue: 0,0:19:17.34,0:19:19.90,Default,,0000,0000,0000,,Ja. Danke.
+Dialogue: 0,0:19:19.90,0:19:23.62,Default,,0000,0000,0000,,Das hat mir wirklich\Nunglaublich viel Mut gemacht.
+Dialogue: 0,0:19:31.14,0:19:33.31,Default,,0000,0000,0000,,Herr Natsuki, sind Sie zurück?
+Dialogue: 0,0:19:33.31,0:19:36.08,Default,,0000,0000,0000,,Ich habe mir schon Sorgen gemacht,\Nweil Sie nicht kommen,
+Dialogue: 0,0:19:36.08,0:19:38.78,Default,,0000,0000,0000,,ob Sie sich nicht im Wald\Nverlaufen haben oder so …
+Dialogue: 0,0:19:39.22,0:19:41.32,Default,,0000,0000,0000,,Du bist ja wie eine\Nüberbesorgte Mutter.
+Dialogue: 0,0:19:41.32,0:19:44.28,Default,,0000,0000,0000,,Nenn mich wenigstens einen Vater.
+Dialogue: 0,0:19:45.20,0:19:48.82,Default,,0000,0000,0000,,Herr Natsuki, ich glaube zwar,\Ndass es schwer ist,
+Dialogue: 0,0:19:48.82,0:19:51.08,Default,,0000,0000,0000,,aber wenn etwas ist, höre ich zu.
+Dialogue: 0,0:19:51.08,0:19:53.17,Default,,0000,0000,0000,,Der redet seltsame Dinge im Schlaf.
+Dialogue: 0,0:19:53.17,0:19:57.13,Default,,0000,0000,0000,,Sagt man so was zu jemandem,\Nder sich um einen Sorgen macht?!
+Dialogue: 0,0:20:00.17,0:20:02.40,Default,,0000,0000,0000,,Schlaf doch in Ruhe.
+Dialogue: 0,0:20:02.40,0:20:06.76,Default,,0000,0000,0000,,Das hilft uns nicht, wenn deinetwegen\Ndie Dorfbewohner noch anfangen zu lachen.
+Dialogue: 0,0:20:06.76,0:20:09.80,Default,,0000,0000,0000,,Das habe ich nicht\Nim Scherz gesagt …
+Dialogue: 0,0:20:09.80,0:20:12.39,Default,,0000,0000,0000,,Weiß ich doch, weiß ich doch.
+Dialogue: 0,0:20:14.32,0:20:16.40,Default,,0000,0000,0000,,Darum kann ich dir das nicht sagen …
+Dialogue: 0,0:20:18.22,0:20:19.72,Default,,0000,0000,0000,,Ich gehe alleine.
+Dialogue: 0,0:20:23.06,0:20:27.80,Internal,,0000,0000,0000,,Emilia, ich gehe wegen einer kleinen\NBesorgung in die Roswaal-Residenz zurück.
+Dialogue: 0,0:20:27.80,0:20:29.51,Internal,,0000,0000,0000,,Einer Besorgung,\Ndie vor Roswaal, Ram
+Dialogue: 0,0:20:29.51,0:20:32.04,Internal,,0000,0000,0000,,und den Dorfbewohnern\Ngeheim bleiben muss.
+Dialogue: 0,0:20:32.78,0:20:37.20,Internal,,0000,0000,0000,,Darum sorg dich nicht. Sobald ich\Nfertig bin, komme ich zurück.
+Dialogue: 0,0:20:38.98,0:20:43.47,Default,,0000,0000,0000,,Das ist nicht sehr logisch, wenn ich doch\Nvorhabe, diese Welt zu wiederholen.
+Dialogue: 0,0:20:45.68,0:20:47.66,Default,,0000,0000,0000,,Gehen wir, Patrasch.
+Dialogue: 0,0:20:52.42,0:20:56.85,Internal,,0000,0000,0000,,Auch wenn das eine verschwindende Welt ist,\Ndie ich zurücklassen werde, …
+Dialogue: 0,0:20:57.28,0:21:00.24,Internal,,0000,0000,0000,,will ich Emilia keinen Kummer bereiten.
+Dialogue: 0,0:21:00.24,0:21:02.57,Internal,,0000,0000,0000,,Das Ziel ist es, eine Strategie\Nfür die Residenz zu finden.
+Dialogue: 0,0:21:03.40,0:21:06.30,Internal,,0000,0000,0000,,Ich schaue mir an, was in\Nder Residenz vor sich geht.
+Dialogue: 0,0:21:06.30,0:21:09.24,Internal,,0000,0000,0000,,Ohne dieses Wissen kann ich mir\Nkeine Lösung ausdenken.
+Dialogue: 0,0:21:09.24,0:21:12.58,Internal,,0000,0000,0000,,Wenn ich die Situation kenne,\Nkann ich auch Echidna um Hilfe bitten.
+Dialogue: 0,0:21:13.52,0:21:18.13,Default,,0000,0000,0000,,Ich probiere alle Möglichkeiten aus.\NDas ist der Wert, den ich allein habe.
+Dialogue: 0,0:21:22.24,0:21:24.30,Default,,0000,0000,0000,,Du bist ja schon früh gut drauf.
+Dialogue: 0,0:21:25.04,0:21:28.72,Default,,0000,0000,0000,,Der Landdrache hat echt Mumm.
+Dialogue: 0,0:21:29.20,0:21:32.02,Default,,0000,0000,0000,,Ich glaube, dass es zwischen\Nuns ein Missverständnis gibt.
+Dialogue: 0,0:21:32.02,0:21:34.73,Default,,0000,0000,0000,,Ein Missverständnis?\NWas soll das sein?
+Dialogue: 0,0:21:35.12,0:21:39.31,Default,,0000,0000,0000,,So, wie du nach Hexe stinkst, bis du doch hier,\Nweil du nichts Gutes vorhast.
+Dialogue: 0,0:21:40.64,0:21:44.82,Default,,0000,0000,0000,,Den Körpergeruch kann ich nicht\Nverneinen. Aber warum jetzt?
+Dialogue: 0,0:21:45.66,0:21:48.00,Default,,0000,0000,0000,,Gestern hast du ja nichts gesagt.
+Dialogue: 0,0:21:49.56,0:21:52.22,Default,,0000,0000,0000,,Du hast etwas Unangenehmes gehört.
+Dialogue: 0,0:21:52.22,0:21:54.72,Default,,0000,0000,0000,,Es steht dir ins Gesicht\Ngeschrieben, Garfiel.
+Dialogue: 0,0:21:56.20,0:22:01.09,Default,,0000,0000,0000,,Hör auf. Du willst mich\Nnicht noch wütender machen.
+Dialogue: 0,0:22:03.66,0:22:05.84,Default,,0000,0000,0000,,Bleib, wo du bist, Drache.
+Dialogue: 0,0:22:05.84,0:22:09.55,Default,,0000,0000,0000,,Sonst zerdrück ich deinen Herrn.
+Dialogue: 0,0:22:13.01,0:22:15.36,Default,,0000,0000,0000,,Was lachst du da?
+Dialogue: 0,0:22:15.36,0:22:18.90,Default,,0000,0000,0000,,Du bist echt leicht zu durchschauen.
+Dialogue: 0,0:22:18.90,0:22:20.04,Default,,0000,0000,0000,,Was?!
+Dialogue: 0,0:22:20.04,0:22:24.86,Default,,0000,0000,0000,,Worauf du reagierst\Nund was dich wütend macht, …
+Dialogue: 0,0:22:25.46,0:22:28.28,Default,,0000,0000,0000,,hab ich gut verstanden.
+Dialogue: 0,0:22:36.72,0:22:39.37,Default,,0000,0000,0000,,Hast du mich etwa getestet,\Ndu Dreckskerl?
+Dialogue: 0,0:22:40.02,0:22:44.38,Default,,0000,0000,0000,,Du bist irre. Wofür setzt\Ndu dein Leben aufs Spiel?!
+Dialogue: 0,0:22:45.02,0:22:50.30,Default,,0000,0000,0000,,Wenn es nur um mein Leben geht,\Ndann ist das Ziel den Preis wert.
+Dialogue: 0,0:22:50.30,0:22:51.72,Default,,0000,0000,0000,,Was?
+Dialogue: 0,0:22:51.72,0:22:54.62,Default,,0000,0000,0000,,Sei großzügig und lass mich gehen.
+Dialogue: 0,0:22:54.62,0:22:59.48,Default,,0000,0000,0000,,Wo ist die Garantie, dass du uns nichts\NSchlechtes tust, wenn ich dich gehen lasse?
+Dialogue: 0,0:22:59.82,0:23:04.46,Default,,0000,0000,0000,,Ich verrate Emilia nicht. Dem Unterschlupf\Nlasse ich auch nichts Schlechtes zukommen.
+Dialogue: 0,0:23:04.46,0:23:05.60,Default,,0000,0000,0000,,Glaub mir.
+Dialogue: 0,0:23:07.40,0:23:11.56,Default,,0000,0000,0000,,Garfiel, ich weiß,\Ndass du etwas verheimlichst.
+Dialogue: 0,0:23:11.56,0:23:13.62,Default,,0000,0000,0000,,Aber ich werde das\Nauf jeden Fall aufdecken.
+Dialogue: 0,0:23:13.92,0:23:14.87,Default,,0000,0000,0000,,Garantiert.
+Dialogue: 0,0:23:14.87,0:23:16.02,Default,,0000,0000,0000,,Ruhe!
+Dialogue: 0,0:23:16.02,0:23:19.56,Default,,0000,0000,0000,,Solange ich nicht aufgebe,\Nist dein Geheimnis kein Geheimnis mehr.
+Dialogue: 0,0:23:19.56,0:23:21.50,Default,,0000,0000,0000,,Mich aufzuhalten\Nist Zeitverschwendung.
+Dialogue: 0,0:23:21.50,0:23:25.00,Default,,0000,0000,0000,,Was hast du hier vor?!\NWas willst du uns tun?!
+Dialogue: 0,0:23:25.00,0:23:28.78,Default,,0000,0000,0000,,Ich hab gesagt, was mein\NZiel ist. Ich rette Emilia.
+Dialogue: 0,0:23:28.78,0:23:31.60,Default,,0000,0000,0000,,Ich hab nicht vor,\Ndem Unterschlupf zu schaden.
+Dialogue: 0,0:23:31.60,0:23:35.04,Default,,0000,0000,0000,,Ich bereite euch vielleicht einige\NUnannehmlichkeiten, aber ich will alle retten.
+Dialogue: 0,0:23:35.04,0:23:37.18,Default,,0000,0000,0000,,Was redest du da so\Nvon oben herab?!
+Dialogue: 0,0:23:37.18,0:23:40.27,Default,,0000,0000,0000,,Du weißt nichts über diesen Ort\Noder über die Alte und die anderen!
+Dialogue: 0,0:23:40.27,0:23:45.15,Default,,0000,0000,0000,,Was ich nicht weiß, werde ich erfahren.\NWas ich gerade tue, dient genau diesem Zweck.
+Dialogue: 0,0:23:45.15,0:23:48.03,Default,,0000,0000,0000,,Was kannst du bitte,\Naußer schöne Worte reden?!
+Dialogue: 0,0:23:48.03,0:23:51.34,Default,,0000,0000,0000,,Jemand wie du, der weder\NSchmerzen noch Leiden kennt,
+Dialogue: 0,0:23:51.34,0:23:53.53,Default,,0000,0000,0000,,soll gefälligst sein Maul halten!
+Dialogue: 0,0:23:53.90,0:23:54.95,Default,,0000,0000,0000,,Kenne ich aber.
+Dialogue: 0,0:23:55.32,0:23:56.03,Default,,0000,0000,0000,,Was?
+Dialogue: 0,0:23:57.44,0:23:59.46,Default,,0000,0000,0000,,Die Hölle kenne ich.
+Dialogue: 0,0:24:02.74,0:24:05.44,Default,,0000,0000,0000,,Ich habe sie unzählige Male gesehen.
+Dialogue: 0,0:24:18.84,0:24:22.06,Default,,0000,0000,0000,,Die Hölle muss außer mir\Nniemand sehen.
+Dialogue: 0,0:24:25.40,0:24:28.27,Default,,0000,0000,0000,,Darum gibt es mich.
+Dialogue: 0,0:24:28.27,0:24:31.28,type,,0000,0000,0000,,{\bord0\shad0\an5\t(0,3100,\fscx114\fscy114)\fnVerdana\c&HA06349&\b1\c&HFFFFFF&}Die {\c&H525252&}Hölle{\c&HFFFFFF&} ken{\c&H5EA5F4&}ne{\c&HFFFFFF&\fnTimes New Roman} ich\N\N\N\N\N\N\N\N\N\N\N\N\N
+Dialogue: 0,0:24:34.22,0:24:37.95,Default,,0000,0000,0000,,Wir verlassen die Residenz und\Nverstecken uns vorübergehend im Dorf.
+Dialogue: 0,0:24:38.64,0:24:40.36,Default,,0000,0000,0000,,Passt das so?
+Dialogue: 0,0:24:40.36,0:24:44.71,Default,,0000,0000,0000,,Ja, bitte. Tut mir leid, aber ich kann mich\Nnur auf dich verlassen.
+Dialogue: 0,0:24:44.71,0:24:47.62,Default,,0000,0000,0000,,Sehr schmeichelnd.
+Dialogue: 0,0:24:47.62,0:24:51.78,Default,,0000,0000,0000,,Herr Subaru, Sie sind sehr gekonnt im Umgang\Nmit den Herzen von Zimmermädchen.
+Dialogue: 0,0:24:51.78,0:24:54.59,Default,,0000,0000,0000,,Ich auch! Ich glaube das auch!
+Dialogue: 0,0:24:54.59,0:24:57.98,Default,,0000,0000,0000,,Danke für den Glücksbringer.\NDer hat mir geholfen.
+Dialogue: 0,0:24:57.98,0:25:00.93,Default,,0000,0000,0000,,Wahrscheinlich aber ein\Nbisschen anders als du wolltest.
+Dialogue: 0,0:25:00.93,0:25:04.30,Default,,0000,0000,0000,,Wirklich? War ich dir nützlich?
+Dialogue: 0,0:25:04.30,0:25:06.64,Default,,0000,0000,0000,,Ja. Du hast mir das Leben …
+Dialogue: 0,0:25:06.64,0:25:09.82,Default,,0000,0000,0000,,Na ja, nicht ganz.\NAber du hast mir geholfen.
+Dialogue: 0,0:25:09.82,0:25:13.99,Default,,0000,0000,0000,,Zum Glück!\NDafür gehst du mit mir auf ein Date!
+Dialogue: 0,0:25:14.38,0:25:19.37,Default,,0000,0000,0000,,Gut. Das ist eine Ehre, dein erstes\NDate zu sein. Ich werd mich anstrengen.
+Dialogue: 0,0:25:19.37,0:25:21.56,Default,,0000,0000,0000,,Versprochen ist versprochen!
+Dialogue: 0,0:25:21.56,0:25:24.28,Default,,0000,0000,0000,,Dann gehe ich und bereite mich vor.
+Dialogue: 0,0:25:26.70,0:25:29.71,Default,,0000,0000,0000,,Lass uns dieses Versprechen\Nnoch einmal geben.
+Dialogue: 0,0:25:30.68,0:25:32.54,Default,,0000,0000,0000,,Sie ist ein gutes Mädchen, nicht?
+Dialogue: 0,0:25:33.74,0:25:35.05,Default,,0000,0000,0000,,Ja.
+Dialogue: 0,0:25:36.20,0:25:41.28,Default,,0000,0000,0000,,Pass gut auf Rem, Petra,\NPatrasch und dich selbst auf.
+Dialogue: 0,0:25:41.28,0:25:44.27,Default,,0000,0000,0000,,Ich komme auch so\Nschnell wie möglich nach.
+Dialogue: 0,0:25:44.64,0:25:46.52,Default,,0000,0000,0000,,Ich freue mich darauf,
+Dialogue: 0,0:25:46.52,0:25:50.04,Default,,0000,0000,0000,,wenn Sie gemeinsam mit Fräulein\NBeatrice nachkommen.
+Dialogue: 0,0:25:56.74,0:25:58.86,Default,,0000,0000,0000,,Endlich bist du gekommen.
+Dialogue: 0,0:25:59.50,0:26:04.10,Default,,0000,0000,0000,,Ich bin diesmal aus einem anderen\NGrund hier als beim letzten Mal.
+Dialogue: 0,0:26:04.10,0:26:09.33,Default,,0000,0000,0000,,Tu, was du willst. Egal, was passiert,\Nes ist eine grausame Sache.
+Dialogue: 0,0:26:10.66,0:26:13.70,Default,,0000,0000,0000,,Am Ende eines langen,\Nlangen Vertrags.
+Dialogue: 0,0:26:13.70,0:26:19.05,Default,,0000,0000,0000,,Das Ende des Endes geht zu Ende.\NEndlich werde ich befreit.
+Dialogue: 0,0:26:19.62,0:26:20.88,Default,,0000,0000,0000,,Aber …
+Dialogue: 0,0:26:22.44,0:26:25.14,Default,,0000,0000,0000,,Dass du es bist,
+Dialogue: 0,0:26:25.14,0:26:28.62,Default,,0000,0000,0000,,ist für mich ein zu grausames Ende.
+

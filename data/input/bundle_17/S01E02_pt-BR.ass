@@ -1,0 +1,428 @@
+[Script Info]
+Title: [Erai-raws] Português (Brasil)
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: main,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0040,0040,0015,1
+Style: italics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: flashback,Trebuchet MS,22,&H00FBFBFE,&H000000FF,&H005C0718,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,0
+Style: flashbackitalics,Trebuchet MS,22,&H00FBFBFE,&H000000FF,&H005C0718,&H00000000,-1,-1,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,0
+Style: sign_81788_789_Walking_Over_Cor,Times New Roman,20,&H00F3F4F2,&H000000FF,&H000A0A09,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0200,1
+Style: sign_12342_95_We_don_t_serve_d,Trebuchet MS,16,&H00C0C8C4,&H000000FF,&H0008100C,&H00000000,-1,-1,0,0,100,100,0,0,1,3,0,2,0030,0030,0055,1
+Style: sign_25674_228_The_Village_of_L,Trebuchet MS,16,&H00E6EEF4,&H000000FF,&H0030343C,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0075,1
+Style: sign_5171_33_A_Garota_Escrava,Times New Roman,22,&H00E3F5F2,&H000000FF,&H0022312F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0070,0378,0057,1
+Style: sign_5955_39_Contrato___Escra,Times New Roman,20,&H00F3F4F2,&H000000FF,&H000A0A09,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0181,0179,0226,1
+Style: sign_13375_129_Escudo_Azul_de_C,Trebuchet MS,16,&H00E6EEF4,&H000000FF,&H0030343C,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0145,0261,0277,1
+Style: sign_23538_243_Escudo_de_Corda,Trebuchet MS,16,&H00E6EEF4,&H000000FF,&H0030343C,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0167,0339,0271,1
+Style: sign_5955_39_Acquired_Slave_A,Trebuchet MS,14,&H00CBD3D9,&H000000FF,&H0008100C,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0030,0030,0170,1
+Style: sign_30364_380_ATT__0_MAG__0_P_,Trebuchet MS,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0143,0432,0125,1
+Style: sign_5996_40_Slave_Crest_____,Trebuchet MS,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0143,0323,0125,1
+Style: sign_5996_40_Slave_Crest,Trebuchet MS,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0244,0364,0045,1
+Style: sign_5996_41_Monster_Crest,Trebuchet MS,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0295,0030,0045,1
+Style: sign_5996_42_Summon,Trebuchet MS,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0215,0375,0235,1
+Style: sign_5996_43_Violation_Condit,Trebuchet MS,12,&H006F7C83,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0268,0200,0120,1
+Style: sign_5996_43_Violation__Condi,Trebuchet MS,12,&H006F7C83,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0265,0205,0110,1
+Style: sign_5996_44_Party_Member__Se,Trebuchet MS,12,&H006F7C83,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0425,0080,0085,1
+Style: sign_13374_134_Skill_Tree,Trebuchet MS,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0089,0523,0037,1
+Style: sign_13374_135_Unlock_Bonus,Trebuchet MS,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0149,0450,0035,1
+Style: sign_34321_382_Chain_Mail,Trebuchet MS,14,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0170,0030,0050,1
+Style: sign_13374_136_Blue_Mush_Shield,Trebuchet MS,14,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0193,0328,0073,1
+Style: sign_13374_137_ATT__0_MAG__0_P_,Trebuchet MS,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0172,0403,0136,1
+Style: sign_30364_383_Fire__0_Water__0,Trebuchet MS,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0250,0318,0123,1
+Style: sign_13374_138_Fire__0_Water__0,Trebuchet MS,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0258,0310,0133,1
+Style: sign_30364_384_Durability__Weig,Trebuchet MS,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0390,0030,0125,1
+Style: sign_13374_139_Proficiency__Unl,Trebuchet MS,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0370,0131,0136,1
+Style: sign_13374_140_Simple_Blending_,Trebuchet MS,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,1,0045,0030,0100,1
+Style: sign_23538_255_Rope_Shield,Trebuchet MS,14,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0193,0364,0074,1
+Style: sign_23538_259_Air_Strike_Shiel,Trebuchet MS,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0159,0330,0273,1
+Style: sign_23815_262_Skill_Can_be_act,Trebuchet MS,26,&H00CBD3D9,&H000000FF,&H0008100C,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0030,0060,0020,1
+Style: sign_13374_137_Escudo_de_Cogume,Trebuchet MS,14,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0193,0267,0073,1
+Style: sign_5955_39_Escravo_A_obtido,Trebuchet MS,14,&H00CBD3D9,&H000000FF,&H0008100C,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0258,0258,0170,1
+Style: sign_5955_40_Contrato,Times New Roman,20,&H00F3F4F2,&H000000FF,&H000A0A09,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0277,0275,0226,1
+Style: sign_5996_41_Marca_de_Escravo,Trebuchet MS,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0244,0341,0045,1
+Style: sign_5996_42_Marca_de_Monstro,Trebuchet MS,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0295,0290,0045,1
+Style: sign_5996_43_Invocar,Trebuchet MS,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0215,0380,0235,1
+Style: sign_5996_44_Condi____es_de__,Trebuchet MS,12,&H006F7C83,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0261,0201,0110,1
+Style: sign_5996_45_Configura____es_,Trebuchet MS,12,&H006F7C83,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0422,0077,0085,1
+Style: sign_10543_102_N__o_permitimos_,Trebuchet MS,16,&H00C0C8C4,&H000000FF,&H0008100C,&H00000000,-1,-1,0,0,100,100,0,0,1,3,0,2,0135,0135,0055,1
+Style: sign_13374_135___rvore_de_Habil,Trebuchet MS,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0089,0481,0037,1
+Style: sign_13374_136_B__nus_de_Maestr,Trebuchet MS,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0149,0381,0035,1
+Style: sign_13374_138_ATA__0_MAG__0_DE,Trebuchet MS,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0172,0402,0136,1
+Style: sign_13374_139_Fogo__0___gua__0,Trebuchet MS,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0258,0293,0133,1
+Style: sign_13374_140_Profici__ncia__C,Trebuchet MS,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0370,0067,0136,1
+Style: sign_13374_141_Simple_Blending_,Trebuchet MS,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,1,0045,0437,0100,1
+Style: sign_22434_243_Vilarejo_de_Lute,Trebuchet MS,16,&H00E6EEF4,&H000000FF,&H0030343C,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0254,0254,0075,1
+Style: sign_23538_255_Skill_Tree,Trebuchet MS,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0089,0522,0037,1
+Style: sign_23538_256_Mastery_Bonus,Trebuchet MS,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0149,0443,0035,1
+Style: sign_23538_257_Rope_Shield,Trebuchet MS,14,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0193,0364,0074,1
+Style: sign_23538_258_ATT__0_MAG__0_P_,Trebuchet MS,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0172,0395,0136,1
+Style: sign_23538_259_Fire__0_Water__0,Trebuchet MS,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0258,0310,0133,1
+Style: sign_23538_260_Proficiency__Unl,Trebuchet MS,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0370,0141,0136,1
+Style: sign_23538_261_Air_Strike_Shiel,Trebuchet MS,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0159,0329,0273,1
+Style: sign_23538_262_Escudo_de_Corda,Trebuchet MS,16,&H00E6EEF4,&H000000FF,&H0030343C,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0167,0339,0271,1
+Style: sign_33955_344_Onda_de_Cat__str,Times New Roman,20,&H00F3F4F2,&H000000FF,&H000A0A09,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0225,0225,0200,1
+Style: sign_13374_141_Receitas_de_Comb,Trebuchet MS,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,1,0045,0381,0100,1
+Style: sign_23538_255___rvore_de_Habil,Trebuchet MS,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0089,0481,0037,1
+Style: sign_23538_256_B__nus_de_Maestr,Trebuchet MS,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0160,0425,0038,1
+Style: sign_23538_257_Escudo_de_Corda,Trebuchet MS,14,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0193,0330,0074,1
+Style: sign_23538_258_ATA__0_MAG__0_DE,Trebuchet MS,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0172,0395,0136,1
+Style: sign_23538_259_Fogo__0___gua__0,Trebuchet MS,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0258,0293,0133,1
+Style: sign_23538_260_Profici__nciaN_C,Trebuchet MS,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0370,0084,0136,1
+Style: sign_23538_261_Escudo_de_Ataque,Trebuchet MS,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0159,0275,0273,1
+Style: sign_23815_262_Habilidade_Pode_,Trebuchet MS,26,&H00CBD3D9,&H000000FF,&H0008100C,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0000,0000,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:15.28,0:00:16.64,main,SlaveT,0000,0000,0000,,Senhor...
+Dialogue: 0,0:00:17.53,0:00:20.75,main,SlaveT,0000,0000,0000,,Esta é minha recomendação.
+Dialogue: 0,0:00:26.62,0:00:28.42,main,SlaveT,0000,0000,0000,,É nível 75.
+Dialogue: 0,0:00:28.93,0:00:31.57,italics,N,0000,0000,0000,,É quase 20 vezes o meu nível.
+Dialogue: 0,0:00:32.31,0:00:33.46,main,N,0000,0000,0000,,Quanto ele custa?
+Dialogue: 0,0:00:33.46,0:00:37.71,main,SlaveT,0000,0000,0000,,Bom, ele é muito útil em batalha.
+Dialogue: 0,0:00:37.71,0:00:40.48,main,SlaveT,0000,0000,0000,,O que acha de 15 moedas de ouro?
+Dialogue: 0,0:00:40.48,0:00:44.18,main,N,0000,0000,0000,,Mostrando seu escravo mais caro\Nsabendo que não posso pagar, é?
+Dialogue: 0,0:00:44.18,0:00:48.58,main,SlaveT,0000,0000,0000,,Você com certeza vai\Nse tornar meu freguês,
+Dialogue: 0,0:00:48.58,0:00:52.36,main,SlaveT,0000,0000,0000,,então preciso que você\Ntenha mais interesse.
+Dialogue: 0,0:00:53.63,0:00:54.70,main,SlaveT,0000,0000,0000,,Bom...
+Dialogue: 0,0:00:54.70,0:00:57.73,main,SlaveT,0000,0000,0000,,Agora que viu o meu melhor,
+Dialogue: 0,0:00:57.73,0:01:01.46,main,SlaveT,0000,0000,0000,,deixe-me perguntar:\Nque tipo de escravo você quer?
+Dialogue: 0,0:01:01.46,0:01:03.57,main,N,0000,0000,0000,,Um que seja barato e obediente.
+Dialogue: 0,0:01:04.54,0:01:05.91,main,SlaveT,0000,0000,0000,,Em outras palavras,
+Dialogue: 0,0:01:05.91,0:01:08.12,main,SlaveT,0000,0000,0000,,um demi-humano?
+Dialogue: 0,0:01:08.90,0:01:12.30,main,SlaveT,0000,0000,0000,,Eles não são tão bons para\Ncombate ou trabalhos manuais.
+Dialogue: 0,0:01:12.30,0:01:14.72,main,N,0000,0000,0000,,Se eu precisar deles em\Ncombate, eu os treinarei.
+Dialogue: 0,0:01:14.72,0:01:16.83,main,SlaveT,0000,0000,0000,,É uma resposta interessante,
+Dialogue: 0,0:01:16.83,0:01:19.26,main,SlaveT,0000,0000,0000,,quando não se acredita nas pessoas.
+Dialogue: 0,0:01:19.26,0:01:21.79,main,N,0000,0000,0000,,Escravos não são pessoas, certo?
+Dialogue: 0,0:01:21.79,0:01:24.34,main,N,0000,0000,0000,,Treinar um não é diferente\Nde upar meu escudo.
+Dialogue: 0,0:01:25.36,0:01:28.20,main,SlaveT,0000,0000,0000,,Nossa, você me pegou.
+Dialogue: 0,0:01:29.17,0:01:33.50,main,SlaveT,0000,0000,0000,,Estes são os escravos mais\Nbaratos que posso lhe oferecer.
+Dialogue: 0,0:01:33.50,0:01:34.65,main,SlaveT,0000,0000,0000,,Da esquerda...
+Dialogue: 0,0:01:34.65,0:01:35.80,main,N,0000,0000,0000,,Levante a cabeça.
+Dialogue: 0,0:01:41.20,0:01:45.98,main,SlaveT,0000,0000,0000,,Este meio guaxinim está doente\Ne tem problemas psicológicos.
+Dialogue: 0,0:01:45.98,0:01:49.02,main,SlaveT,0000,0000,0000,,Eu mesmo tenho muito trabalho.
+Dialogue: 0,0:01:50.83,0:01:54.33,main,SlaveT,0000,0000,0000,,Seu dono anterior amava tortura, sabe.
+Dialogue: 0,0:01:54.71,0:01:57.60,main,SlaveT,0000,0000,0000,,Duvido que ela dure muito tempo.
+Dialogue: 0,0:01:57.60,0:01:58.67,main,N,0000,0000,0000,,Já me decidi.
+Dialogue: 0,0:01:59.92,0:02:01.50,main,N,0000,0000,0000,,Levarei esta.
+Dialogue: 0,0:03:35.65,0:03:40.74,sign_5171_33_A_Garota_Escrava,Title,0000,0000,0000,,{\fad(485,772)}A Garota Escrava
+Dialogue: 0,0:03:38.69,0:03:39.85,main,SlaveT,0000,0000,0000,,Vamos começar.
+Dialogue: 0,0:03:55.77,0:03:56.74,main,N,0000,0000,0000,,Ei...
+Dialogue: 0,0:03:56.74,0:03:58.44,main,SlaveT,0000,0000,0000,,Não se preocupe.
+Dialogue: 0,0:03:58.44,0:04:00.40,main,SlaveT,0000,0000,0000,,A dor logo passará.
+Dialogue: 0,0:04:02.25,0:04:07.77,main,SlaveT,0000,0000,0000,,A marca de escravo em seu peito\Ntorna impossível que ela o desafie.
+Dialogue: 0,0:04:08.35,0:04:09.64,sign_5955_39_Escravo_A_obtido,,0000,0000,0000,,{\fad(398,183)}Escravo A obtido.
+Dialogue: 0,0:04:08.35,0:04:09.64,sign_5955_40_Contrato,,0000,0000,0000,,Contrato
+Dialogue: 0,0:04:10.06,0:04:11.93,sign_5996_41_Marca_de_Escravo,,0000,0000,0000,,{\fad(1000,1)}Marca de\NEscravo
+Dialogue: 0,0:04:10.06,0:04:11.93,sign_5996_42_Marca_de_Monstro,,0000,0000,0000,,{\fad(1000,1)}Marca de\NMonstro
+Dialogue: 0,0:04:10.06,0:04:11.93,sign_5996_43_Invocar,,0000,0000,0000,,{\fad(1000,1)}Invocar
+Dialogue: 0,0:04:10.06,0:04:11.93,sign_5996_44_Condi____es_de__,,0000,0000,0000,,{\fad(1000,1)}Condições de\NViolação\N\N{\c&HFEFCFF&}Recusar Ordens\NAtacar o Mestre\N{\c&H61676F&}Atacar [      ]\NFicar a [   ] metros do Mestre\NMentir pro Mestre\NFugir\NUsar Item
+Dialogue: 0,0:04:10.06,0:04:11.93,sign_5996_45_Configura____es_,,0000,0000,0000,,{\fad(1000,1)}Configurações\Nde Membro\Ndo Grupo\N\N{\c&HFEFCFF&}Dano de Violação Nv.7\NFala Autorizada\NAuto-ataque\N{\c&H61676F&}Suporte Mágico\NPriorizar Sobrevivência\NTank\NRecuperação de Item
+Dialogue: 0,0:04:12.26,0:04:13.83,main,N,0000,0000,0000,,"Configurações de membro do grupo"?
+Dialogue: 0,0:04:13.83,0:04:17.05,main,SlaveT,0000,0000,0000,,Agora ela é toda sua.
+Dialogue: 0,0:04:17.46,0:04:19.70,main,N,0000,0000,0000,,São 30 moedas de prata, certo?
+Dialogue: 0,0:04:24.80,0:04:26.87,main,SlaveT,0000,0000,0000,,Tem uma a mais.
+Dialogue: 0,0:04:26.87,0:04:28.46,main,N,0000,0000,0000,,É sua comissão.
+Dialogue: 0,0:04:28.46,0:04:30.98,main,N,0000,0000,0000,,Você tava pensando em\Narrancar mais mesmo, não tava?
+Dialogue: 0,0:04:30.98,0:04:32.61,main,SlaveT,0000,0000,0000,,Você sabe muito.
+Dialogue: 0,0:04:33.12,0:04:36.13,main,N,0000,0000,0000,,Bom, acho que devo saber seu nome.
+Dialogue: 0,0:04:37.54,0:04:39.34,main,N,0000,0000,0000,,Diga-me seu nome.
+Dialogue: 0,0:04:40.17,0:04:41.42,main,N,0000,0000,0000,,Qual seu nome?
+Dialogue: 0,0:04:41.88,0:04:44.17,main,Raph,0000,0000,0000,,R-Raphtalia...
+Dialogue: 0,0:04:44.63,0:04:46.22,main,N,0000,0000,0000,,Raphtalia, é?
+Dialogue: 0,0:04:48.01,0:04:49.18,main,N,0000,0000,0000,,Vamos.
+Dialogue: 0,0:04:51.31,0:04:54.69,main,SlaveT,0000,0000,0000,,Fico no aguardo de sua próxima visita.
+Dialogue: 0,0:04:58.15,0:05:00.77,main,SlaveT,0000,0000,0000,,Então ele realmente a escolheu.
+Dialogue: 0,0:05:00.77,0:05:03.99,main,SlaveT,0000,0000,0000,,Estou ficando empolgado!
+Dialogue: 0,0:05:05.49,0:05:06.99,main,Erh,0000,0000,0000,,Bem-vindo!
+Dialogue: 0,0:05:08.62,0:05:10.49,main,Erh,0000,0000,0000,,Oh, é você.
+Dialogue: 0,0:05:11.91,0:05:14.37,main,Erh,0000,0000,0000,,Ei, ei... E essa garota?
+Dialogue: 0,0:05:16.75,0:05:18.88,main,N,0000,0000,0000,,Dê-me armas que ela consiga usar.
+Dialogue: 0,0:05:19.34,0:05:21.18,main,N,0000,0000,0000,,Tenho seis moedas de prata de orçamento.
+Dialogue: 0,0:05:23.67,0:05:25.05,main,N,0000,0000,0000,,Você demorou.
+Dialogue: 0,0:05:25.55,0:05:27.34,main,R,0000,0000,0000,,D-Desculpa.
+Dialogue: 0,0:05:27.80,0:05:28.84,main,N,0000,0000,0000,,Tanto faz.
+Dialogue: 0,0:05:29.43,0:05:31.59,main,N,0000,0000,0000,,Raphtalia, saque sua faca.
+Dialogue: 0,0:05:36.24,0:05:38.31,main,N,0000,0000,0000,,Enfie a faca nele e o estoure.
+Dialogue: 0,0:05:38.31,0:05:40.27,main,R,0000,0000,0000,,N-Não...
+Dialogue: 0,0:05:40.27,0:05:41.19,main,N,0000,0000,0000,,É uma ordem!
+Dialogue: 0,0:05:45.94,0:05:48.36,main,N,0000,0000,0000,,Você só vai se machucar ao negar.
+Dialogue: 0,0:05:48.82,0:05:49.69,main,N,0000,0000,0000,,Faça!
+Dialogue: 0,0:05:55.33,0:05:56.41,main,N,0000,0000,0000,,Muito fraco!
+Dialogue: 0,0:05:56.41,0:05:57.71,main,N,0000,0000,0000,,Ponha mais força!
+Dialogue: 0,0:05:58.62,0:05:59.63,main,N,0000,0000,0000,,Faça!
+Dialogue: 0,0:06:07.26,0:06:09.13,main,N,0000,0000,0000,,Hã? Eu ganhei experiência também?
+Dialogue: 0,0:06:09.13,0:06:13.35,main,Erh,0000,0000,0000,,Provavelmente é porque a escolheu\Ncomo acompanhante durante o pacto.
+Dialogue: 0,0:06:13.35,0:06:16.93,main,Erh,0000,0000,0000,,Mas você não tinha feito\Nisso com a outra garota?
+Dialogue: 0,0:06:17.56,0:06:19.02,main,N,0000,0000,0000,,Aquela maldita...
+Dialogue: 0,0:06:19.78,0:06:20.48,main,N,0000,0000,0000,,Ouça.
+Dialogue: 0,0:06:21.56,0:06:25.78,main,N,0000,0000,0000,,De agora em diante, eu preciso\Nque lute contra monstros por mim.
+Dialogue: 0,0:06:27.11,0:06:29.20,main,N,0000,0000,0000,,Eu comprei você com o\Npouco dinheiro que tinha.
+Dialogue: 0,0:06:29.20,0:06:31.74,main,N,0000,0000,0000,,Eu espero que retribua pelo\Nmenos o valor que custou.
+Dialogue: 0,0:06:32.12,0:06:35.12,main,Erh,0000,0000,0000,,Cara, você vai pro inferno.
+Dialogue: 0,0:06:35.66,0:06:37.87,main,N,0000,0000,0000,,Obrigado pelo elogio.
+Dialogue: 0,0:06:39.16,0:06:41.42,main,N,0000,0000,0000,,Tá fazendo o quê? Vem logo.
+Dialogue: 0,0:06:41.42,0:06:42.67,main,R,0000,0000,0000,,S-Sim!
+Dialogue: 0,0:06:45.09,0:06:46.21,main,Erh,0000,0000,0000,,Que coisa...
+Dialogue: 0,0:06:46.21,0:06:50.76,main,Erh,0000,0000,0000,,Não sei se é culpa deste país\Nou ele que se corrompeu.
+Dialogue: 0,0:06:53.01,0:06:55.10,main,N,0000,0000,0000,,Sobraram três moedas de prata...
+Dialogue: 0,0:06:57.31,0:06:59.35,main,Merch,0000,0000,0000,,Carreguem logo!
+Dialogue: 0,0:07:00.39,0:07:02.56,main,Merch,0000,0000,0000,,Não tenho o dia todo, seus merdas!
+Dialogue: 0,0:07:04.86,0:07:07.32,main,Merch,0000,0000,0000,,Qual é o seu problema, idiota?!
+Dialogue: 0,0:07:06.40,0:07:07.74,top,Slave,0000,0000,0000,,Desculpa!
+Dialogue: 0,0:07:08.61,0:07:10.11,main,N,0000,0000,0000,,Tá com fome?
+Dialogue: 0,0:07:10.53,0:07:11.20,main,R,0000,0000,0000,,Não.
+Dialogue: 0,0:07:11.47,0:07:13.28,main,N,0000,0000,0000,,Você não pode lutar de barriga vazia.
+Dialogue: 0,0:07:13.78,0:07:15.20,main,N,0000,0000,0000,,Vamos comer.
+Dialogue: 0,0:07:19.71,0:07:28.76,sign_10543_102_N__o_permitimos_,Sign,0000,0000,0000,,Não permitimos a entrada de demi-humanos.
+Dialogue: 0,0:07:20.91,0:07:22.42,top,R,0000,0000,0000,,A-Ah...
+Dialogue: 0,0:07:22.42,0:07:23.33,top,N,0000,0000,0000,,O que foi?
+Dialogue: 0,0:07:23.33,0:07:24.25,top,R,0000,0000,0000,,Este lugar...
+Dialogue: 0,0:07:24.25,0:07:25.13,top,N,0000,0000,0000,,Vamos logo!
+Dialogue: 0,0:07:28.74,0:07:30.04,main,G,0000,0000,0000,,Bem-vindo!
+Dialogue: 0,0:07:30.47,0:07:32.55,main,G,0000,0000,0000,,Aff, esse escudeiro...
+Dialogue: 0,0:07:32.55,0:07:34.14,main,G,0000,0000,0000,,Ele é o estuprador?
+Dialogue: 0,0:07:34.14,0:07:35.80,top,G,0000,0000,0000,,Fale baixo, ele vai te ouvir!
+Dialogue: 0,0:07:35.35,0:07:36.39,main,N,0000,0000,0000,,Posso fazer o pedido?
+Dialogue: 0,0:07:36.66,0:07:38.85,main,G,0000,0000,0000,,Hã? S-Sim...
+Dialogue: 0,0:07:39.07,0:07:40.75,top,W,0000,0000,0000,,Olhe, é um demi-humano.
+Dialogue: 0,0:07:40.75,0:07:42.44,top,G,0000,0000,0000,,Por que tem um demi aqui?
+Dialogue: 0,0:07:41.02,0:07:43.19,main,N,0000,0000,0000,,O almoço mais barato daqui.
+Dialogue: 0,0:07:42.44,0:07:44.06,top,G,0000,0000,0000,,Mande-a embora!
+Dialogue: 0,0:07:44.06,0:07:47.23,main,N,0000,0000,0000,,Pra ela, dê o mesmo que\Naquelas crianças estão comendo.
+Dialogue: 0,0:07:47.69,0:07:49.74,main,G,0000,0000,0000,,São nove de cobre.
+Dialogue: 0,0:07:49.74,0:07:50.40,main,N,0000,0000,0000,,Certo.
+Dialogue: 0,0:07:54.28,0:07:55.41,main,R,0000,0000,0000,,Por quê?
+Dialogue: 0,0:07:55.91,0:07:57.49,main,N,0000,0000,0000,,Queria outra coisa?
+Dialogue: 0,0:07:58.45,0:08:01.33,main,R,0000,0000,0000,,Por que vai me dar comida?
+Dialogue: 0,0:08:01.96,0:08:04.63,main,N,0000,0000,0000,,Porque você tá com cara\Nde quem quer comer.
+Dialogue: 0,0:08:07.13,0:08:09.00,main,G,0000,0000,0000,,Obrigado por esperar.
+Dialogue: 0,0:08:13.43,0:08:14.59,main,N,0000,0000,0000,,Não vai comer?
+Dialogue: 0,0:08:14.59,0:08:15.55,main,R,0000,0000,0000,,Posso mesmo?
+Dialogue: 0,0:08:18.64,0:08:20.06,main,N,0000,0000,0000,,Sim, come logo.
+Dialogue: 0,0:08:36.28,0:08:37.28,main,N,0000,0000,0000,,Beba.
+Dialogue: 0,0:08:45.92,0:08:46.54,main,N,0000,0000,0000,,Tá gostoso?
+Dialogue: 0,0:08:48.34,0:08:49.25,main,R,0000,0000,0000,,Sim!
+Dialogue: 0,0:08:55.01,0:08:56.89,italics,N,0000,0000,0000,,Ainda não sinto o sabor.
+Dialogue: 0,0:08:59.43,0:09:00.44,main,N,0000,0000,0000,,Raphtalia!
+Dialogue: 0,0:09:00.80,0:09:02.05,main,R,0000,0000,0000,,S-Sim!
+Dialogue: 0,0:09:07.56,0:09:08.56,main,N,0000,0000,0000,,Agora!
+Dialogue: 0,0:09:17.78,0:09:20.74,sign_13374_135___rvore_de_Habil,,0000,0000,0000,,{\fad(500,500)}Árvore de\NHabilidades
+Dialogue: 0,0:09:17.78,0:09:20.74,sign_13374_136_B__nus_de_Maestr,,0000,0000,0000,,{\fad(500,500)}Bônus de Maestria
+Dialogue: 0,0:09:17.78,0:09:20.74,sign_13374_137_Escudo_de_Cogume,,0000,0000,0000,,{\fad(500,500)}Escudo de Cogumelo Azul
+Dialogue: 0,0:09:17.78,0:09:20.74,sign_13374_138_ATA__0_MAG__0_DE,,0000,0000,0000,,{\fad(500,500)}ATA: 0\NMAG: 0\NDEF F.: +4\NDEF M.: +6\NDES: 0
+Dialogue: 0,0:09:17.78,0:09:20.74,sign_13374_139_Fogo__0___gua__0,,0000,0000,0000,,{\fad(500,500)}Fogo: 0\NÁgua: 0\NGelo: 0\NVento: 0\NTerra: 0\NEletricidade: 0\NLuz: 0\NTrevas: 0
+Dialogue: 0,0:09:17.78,0:09:20.74,sign_13374_140_Profici__ncia__C,,0000,0000,0000,,{\fad(500,500)}Proficiência\N\NCondições de Desbloqueio\N\NDesbloquear Escudo de Cogumelo\NEsporos de Cogumelo Azul x3\NEsporos de Cogumelo Azul x2
+Dialogue: 0,0:09:17.78,0:09:20.74,sign_13374_141_Receitas_de_Comb,,0000,0000,0000,,{\fad(500,500)}Receitas de Combinações Simples 1
+Dialogue: 0,0:09:19.07,0:09:20.78,main,N,0000,0000,0000,,Habilidade de combinar?
+Dialogue: 0,0:09:21.66,0:09:23.66,main,N,0000,0000,0000,,Isso pode ser útil.
+Dialogue: 0,0:09:24.20,0:09:25.62,main,R,0000,0000,0000,,Mestre...
+Dialogue: 0,0:09:26.96,0:09:29.71,main,R,0000,0000,0000,,Quem é você?
+Dialogue: 0,0:09:30.46,0:09:32.92,main,N,0000,0000,0000,,Um herói. O do escudo.
+Dialogue: 0,0:09:32.92,0:09:36.13,main,R,0000,0000,0000,,Você diz... Os Quatro Heróis Cardinais?
+Dialogue: 0,0:09:36.13,0:09:36.67,main,N,0000,0000,0000,,Isso.
+Dialogue: 0,0:09:38.89,0:09:40.39,flashbackitalics,RDad,0000,0000,0000,,Raphtalia...
+Dialogue: 0,0:09:41.22,0:09:43.85,flashback,RDad,0000,0000,0000,,Você conhece os heróis lendários?
+Dialogue: 0,0:09:43.85,0:09:47.98,flashback,R,0000,0000,0000,,Sim! O cara da espada,\Ndo arco e da lança...
+Dialogue: 0,0:09:47.98,0:09:49.73,flashback,R,0000,0000,0000,,E também tem o do escudo!
+Dialogue: 0,0:09:50.02,0:09:50.94,flashback,RDad,0000,0000,0000,,Correto.
+Dialogue: 0,0:09:50.94,0:09:56.24,flashback,RDad,0000,0000,0000,,O do escudo, em particular, é o que\Ntratou os demi-humanos muito bem.
+Dialogue: 0,0:09:56.24,0:09:59.20,flashback,R,0000,0000,0000,,Sério? Queria poder encontrá-lo.
+Dialogue: 0,0:09:59.49,0:10:02.83,flashback,RMom,0000,0000,0000,,Se for uma boa garota,\Ncom certeza irá encontrá-lo.
+Dialogue: 0,0:10:09.38,0:10:12.34,main,R,0000,0000,0000,,O herói do escudo...
+Dialogue: 0,0:10:12.34,0:10:14.76,main,R,0000,0000,0000,,A-Ah... Qual seu nome?
+Dialogue: 0,0:10:15.26,0:10:16.84,main,N,0000,0000,0000,,Iwatani Naofumi...
+Dialogue: 0,0:10:17.17,0:10:19.80,main,R,0000,0000,0000,,Iwatani... Naofumi.
+Dialogue: 0,0:10:21.89,0:10:23.30,main,N,0000,0000,0000,,Beba isso.
+Dialogue: 0,0:10:24.85,0:10:26.73,main,N,0000,0000,0000,,É um remédio combinado.
+Dialogue: 0,0:10:26.73,0:10:28.52,main,N,0000,0000,0000,,Aparentemente é bom para gripes leves.
+Dialogue: 0,0:10:29.27,0:10:30.35,main,N,0000,0000,0000,,Beba.
+Dialogue: 0,0:10:35.65,0:10:36.69,main,R,0000,0000,0000,,Que amargo!
+Dialogue: 0,0:10:36.69,0:10:38.95,main,N,0000,0000,0000,,Os remédios bons são amargos.
+Dialogue: 0,0:10:38.95,0:10:39.82,main,N,0000,0000,0000,,Tome tudo.
+Dialogue: 0,0:11:03.64,0:11:05.64,flashback,RDad,0000,0000,0000,,Desculpa, Raphtalia.
+Dialogue: 0,0:11:06.72,0:11:10.23,flashback,RMom,0000,0000,0000,,Queremos que viva, Raphtalia.
+Dialogue: 0,0:11:10.23,0:11:13.15,flashback,RMom,0000,0000,0000,,Por favor, perdoe nosso egoísmo.
+Dialogue: 0,0:11:19.53,0:11:20.77,main,R,0000,0000,0000,,Não!
+Dialogue: 0,0:11:22.32,0:11:24.62,main,R,0000,0000,0000,,Papai! Mamãe!
+Dialogue: 0,0:11:24.62,0:11:25.70,main,N,0000,0000,0000,,O que foi?
+Dialogue: 0,0:11:26.29,0:11:27.41,main,N,0000,0000,0000,,Fique calma!
+Dialogue: 0,0:11:27.83,0:11:29.12,main,N,0000,0000,0000,,Fique calma.
+Dialogue: 0,0:11:28.58,0:11:30.04,top,R,0000,0000,0000,,Não... Socorro...
+Dialogue: 0,0:11:30.50,0:11:35.29,top,R,0000,0000,0000,,Não! papai, mamãe!
+Dialogue: 0,0:11:32.54,0:11:33.58,main,N,0000,0000,0000,,Não chore.
+Dialogue: 0,0:11:35.92,0:11:36.92,main,N,0000,0000,0000,,Tá tudo bem.
+Dialogue: 0,0:11:39.01,0:11:40.88,main,N,0000,0000,0000,,Tá tudo bem.
+Dialogue: 0,0:11:45.35,0:11:47.81,main,Herbist,0000,0000,0000,,A qualidade não é ruim.
+Dialogue: 0,0:11:48.27,0:11:51.10,main,Herbist,0000,0000,0000,,Você é bem versado em\Nmedicina, senhor Herói?
+Dialogue: 0,0:11:51.44,0:11:53.40,main,N,0000,0000,0000,,Ontem foi minha primeira tentativa.
+Dialogue: 0,0:11:53.40,0:11:54.56,main,Herbist,0000,0000,0000,,Oh?
+Dialogue: 0,0:11:54.56,0:11:57.52,main,N,0000,0000,0000,,Isso vale mais do que vender a erva?
+Dialogue: 0,0:11:57.94,0:12:02.28,main,Herbist,0000,0000,0000,,Devido aos impactos das Ondas,\Na venda de remédios tem aumentado,
+Dialogue: 0,0:12:02.28,0:12:05.49,main,Herbist,0000,0000,0000,,então vender o remédio vale mais.
+Dialogue: 0,0:12:05.49,0:12:06.62,main,N,0000,0000,0000,,Entendi.
+Dialogue: 0,0:12:08.29,0:12:11.00,main,Herbist,0000,0000,0000,,No total, são quatro de prata.
+Dialogue: 0,0:12:11.00,0:12:14.25,main,N,0000,0000,0000,,Você tem algum equipamento\Nque não vai mais usar?
+Dialogue: 0,0:12:14.67,0:12:15.75,main,Kid1,0000,0000,0000,,Vamos!
+Dialogue: 0,0:12:15.75,0:12:16.46,main,Kid2,0000,0000,0000,,Certo!
+Dialogue: 0,0:12:16.46,0:12:17.63,top,Kid1,0000,0000,0000,,Um, dois...
+Dialogue: 0,0:12:17.42,0:12:18.67,main,N,0000,0000,0000,,Raphtalia.
+Dialogue: 0,0:12:18.17,0:12:18.67,top,Kid1,0000,0000,0000,,Opa!
+Dialogue: 0,0:12:20.05,0:12:21.88,main,N,0000,0000,0000,,Quer uma bola daquelas?
+Dialogue: 0,0:12:23.18,0:12:24.80,main,R,0000,0000,0000,,N-Nem pensar!
+Dialogue: 0,0:12:24.80,0:12:27.35,main,R,0000,0000,0000,,Eu não quero aquilo!
+Dialogue: 0,0:12:29.10,0:12:30.85,italics,N,0000,0000,0000,,Então ela quer, né?
+Dialogue: 0,0:12:34.44,0:12:36.51,main,N,0000,0000,0000,,Quando terminarmos de\Ntrabalhar, você brinca.
+Dialogue: 0,0:12:37.98,0:12:38.82,main,R,0000,0000,0000,,Obrigada!
+Dialogue: 0,0:12:41.07,0:12:42.24,main,G,0000,0000,0000,,Já vou!
+Dialogue: 0,0:12:42.24,0:12:44.53,main,G,0000,0000,0000,,Ah, o Herói do Escudo...
+Dialogue: 0,0:12:44.53,0:12:46.07,main,N,0000,0000,0000,,Gostaria de alugar um quarto.
+Dialogue: 0,0:12:46.07,0:12:48.45,main,N,0000,0000,0000,,Talvez minha acompanhante grite à noite.
+Dialogue: 0,0:12:50.37,0:12:52.25,main,N,0000,0000,0000,,Vai nos deixar ficar, né?
+Dialogue: 0,0:12:53.12,0:12:55.79,main,G,0000,0000,0000,,C-Claro! Já vou preparar o quarto!
+Dialogue: 0,0:12:59.42,0:13:04.34,italics,N,0000,0000,0000,,Eu preciso achar uma forma de\Nsobreviver até a próxima Onda.
+Dialogue: 0,0:13:37.79,0:13:41.34,main,N,0000,0000,0000,,Certo, assim podemos ir um\Npouco mais adiante na floresta...
+Dialogue: 0,0:13:45.34,0:13:46.88,main,N,0000,0000,0000,,Um coelho?
+Dialogue: 0,0:13:47.47,0:13:48.22,main,N,0000,0000,0000,,Cuidado!
+Dialogue: 0,0:13:49.35,0:13:51.39,main,N,0000,0000,0000,,Agora, Raphtalia! Corte!
+Dialogue: 0,0:13:53.35,0:13:55.43,main,N,0000,0000,0000,,O que foi? Vai logo!
+Dialogue: 0,0:13:55.43,0:13:58.60,main,R,0000,0000,0000,,M-Mas... Vai sangrar...
+Dialogue: 0,0:13:58.60,0:13:59.65,main,N,0000,0000,0000,,Rápido!
+Dialogue: 0,0:13:59.65,0:14:01.39,main,R,0000,0000,0000,,Eu tenho medo de sangue!
+Dialogue: 0,0:14:05.15,0:14:06.99,main,N,0000,0000,0000,,Ouça bem.
+Dialogue: 0,0:14:07.28,0:14:10.70,main,N,0000,0000,0000,,Se não pode batalhar, não\Npoderei mais cuidar de você.
+Dialogue: 0,0:14:12.79,0:14:15.37,main,N,0000,0000,0000,,Uma onda de catástrofe que\Nameaça o mundo está por vir.
+Dialogue: 0,0:14:15.37,0:14:18.54,main,N,0000,0000,0000,,Eu preciso ficar pelo menos\Num pouco mais forte até lá.
+Dialogue: 0,0:14:18.96,0:14:21.88,main,N,0000,0000,0000,,Porém, eu só consigo defender.
+Dialogue: 0,0:14:21.88,0:14:24.34,main,N,0000,0000,0000,,Eu preciso que alguém lute por mim.
+Dialogue: 0,0:14:25.05,0:14:27.68,main,N,0000,0000,0000,,Se você não puder,\Nprecisarei de outra pessoa.
+Dialogue: 0,0:14:29.39,0:14:30.26,main,N,0000,0000,0000,,Então...
+Dialogue: 0,0:14:30.26,0:14:32.89,main,R,0000,0000,0000,,Você vai lutar contra a catástrofe?
+Dialogue: 0,0:14:32.89,0:14:34.64,main,N,0000,0000,0000,,É o meu trabalho.
+Dialogue: 0,0:14:36.14,0:14:37.35,main,R,0000,0000,0000,,Entendi.
+Dialogue: 0,0:14:50.86,0:14:54.83,main,R,0000,0000,0000,,Mestre... Eu vou lutar.
+Dialogue: 0,0:14:55.29,0:14:58.00,main,R,0000,0000,0000,,Por isso, não me descarte.
+Dialogue: 0,0:14:58.66,0:14:59.58,main,N,0000,0000,0000,,Certo.
+Dialogue: 0,0:15:01.08,0:15:02.58,italics,N,0000,0000,0000,,Isso é a realidade.
+Dialogue: 0,0:15:03.21,0:15:04.46,italics,N,0000,0000,0000,,Não um jogo.
+Dialogue: 0,0:15:04.80,0:15:08.01,italics,N,0000,0000,0000,,Se eu quero viver, não\Ntenho opção a não ser lutar!
+Dialogue: 0,0:15:10.59,0:15:12.39,main,N,0000,0000,0000,,Quero armas novas com essas moedas.
+Dialogue: 0,0:15:12.64,0:15:16.60,main,Erh,0000,0000,0000,,Acho que é hora de dar uma\Nespada pra essa garotinha.
+Dialogue: 0,0:15:18.35,0:15:20.94,main,Erh,0000,0000,0000,,Vamos começar com uma espada pequena.
+Dialogue: 0,0:15:21.31,0:15:22.73,main,Erh,0000,0000,0000,,O que acha dessa?
+Dialogue: 0,0:15:22.73,0:15:24.69,main,Erh,0000,0000,0000,,É uma espada curta feita de ferro.
+Dialogue: 0,0:15:25.19,0:15:26.28,main,N,0000,0000,0000,,Chefe...
+Dialogue: 0,0:15:26.82,0:15:30.20,main,N,0000,0000,0000,,Tem alguma cidade ou vilarejo próximo\Nque podemos ir usando nossas armas?
+Dialogue: 0,0:15:30.61,0:15:34.32,top,Erh,0000,0000,0000,,Bom, com o equipamento de vocês...
+Dialogue: 0,0:15:34.90,0:15:36.20,top,Erh,0000,0000,0000,,Seria aqui.
+Dialogue: 0,0:15:35.66,0:15:39.29,sign_22434_243_Vilarejo_de_Lute,Sign,0000,0000,0000,,{\fad(1114,1)}Vilarejo de Lute
+Dialogue: 0,0:15:39.29,0:15:40.54,main,N,0000,0000,0000,,Quanto é?
+Dialogue: 0,0:15:40.91,0:15:45.17,main,Guy,0000,0000,0000,,Diria que por volta de duas de prata.
+Dialogue: 0,0:15:45.17,0:15:46.50,main,N,0000,0000,0000,,É mesmo?
+Dialogue: 0,0:15:46.50,0:15:50.84,main,N,0000,0000,0000,,Ei, tem algum lugar por aqui que\Npoderia me dar lucro rápido?
+Dialogue: 0,0:15:50.84,0:15:52.26,main,Guy,0000,0000,0000,,Ah...
+Dialogue: 0,0:15:52.76,0:15:57.93,main,Guy,0000,0000,0000,,Os minérios daquela mina de\Ncarvão devem render bem, mas...
+Dialogue: 0,0:15:58.60,0:15:59.88,main,N,0000,0000,0000,,Algum problema?
+Dialogue: 0,0:16:00.43,0:16:04.81,main,Guy,0000,0000,0000,,Desde a primeira Onda,\Nsó tem monstro perigoso lá.
+Dialogue: 0,0:16:04.81,0:16:07.40,main,Guy,0000,0000,0000,,Ninguém mais tentou chegar perto.
+Dialogue: 0,0:16:07.40,0:16:08.69,main,N,0000,0000,0000,,Entendi.
+Dialogue: 0,0:16:08.69,0:16:13.20,italics,Guy,0000,0000,0000,,Droga! Queria saber o que os\Nheróis invocados estão fazendo.
+Dialogue: 0,0:16:21.71,0:16:23.21,sign_23538_255___rvore_de_Habil,,0000,0000,0000,,Árvore de\NHabilidades
+Dialogue: 0,0:16:21.71,0:16:23.21,sign_23538_256_B__nus_de_Maestr,,0000,0000,0000,,Bônus de\NMaestria
+Dialogue: 0,0:16:21.71,0:16:23.21,sign_23538_257_Escudo_de_Corda,,0000,0000,0000,,{\fad(500,1)}Escudo de Corda
+Dialogue: 0,0:16:21.71,0:16:23.21,sign_23538_258_ATA__0_MAG__0_DE,,0000,0000,0000,,{\fad(500,1)}ATA: 0\NMAG: 0\NDEF F.: +15\NDEF M.: +20\NDES: 0
+Dialogue: 0,0:16:21.71,0:16:23.21,sign_23538_259_Fogo__0___gua__0,,0000,0000,0000,,{\fad(500,1)}Fogo: 0\NÁgua: 0\NGelo: 0\NVento: 0\NTerra: 0\NEletricidade: 0\NLuz: 0\NTrevas: 0
+Dialogue: 0,0:16:21.71,0:16:23.21,sign_23538_260_Profici__nciaN_C,,0000,0000,0000,,{\fad(500,1)}Proficiência\N\NCondições para Desbloqueio\N\NNv. 5 ou mais\NDesbloquear Escudo Magnético
+Dialogue: 0,0:16:21.71,0:16:23.21,sign_23538_261_Escudo_de_Ataque,,0000,0000,0000,,{\fad(500,1)}Escudo de Ataque Aéreo      Corda
+Dialogue: 0,0:16:23.21,0:16:25.71,main,N,0000,0000,0000,,Efeitos exclusivos e habilidades, é?
+Dialogue: 0,0:16:30.38,0:16:33.63,main,N,0000,0000,0000,,Escudo de corda... Não foi um nome muito criativo.
+Dialogue: 0,0:16:33.26,0:16:34.72,sign_23815_262_Habilidade_Pode_,,0000,0000,0000,,{\fad(524,1)}Habilidade\N{\fs16}Pode ser ativado com o custo de SP.\NPode ser usado rapidamente ao encurtar sua pronúncia ou usando cristais.
+Dialogue: 0,0:16:34.72,0:16:36.05,main,N,0000,0000,0000,,Certo.
+Dialogue: 0,0:16:36.91,0:16:38.45,main,N,0000,0000,0000,,Escudo de Ataque Aéreo!
+Dialogue: 0,0:16:44.84,0:16:46.48,main,R,0000,0000,0000,,Mestre?
+Dialogue: 0,0:16:48.15,0:16:50.40,main,N,0000,0000,0000,,Não é nada. Vamos.
+Dialogue: 0,0:16:56.87,0:16:59.03,main,N,0000,0000,0000,,Parece que existem\Nmonstros perigosos aqui.
+Dialogue: 0,0:16:59.03,0:17:01.04,main,N,0000,0000,0000,,Se der algum problema, vamos fugir.
+Dialogue: 0,0:17:01.04,0:17:02.54,main,N,0000,0000,0000,,Vê se me acompanha.
+Dialogue: 0,0:17:02.54,0:17:03.21,main,R,0000,0000,0000,,Certo!
+Dialogue: 0,0:17:04.83,0:17:06.75,main,R,0000,0000,0000,,A-Ah...
+Dialogue: 0,0:17:06.75,0:17:07.63,main,N,0000,0000,0000,,O que foi?
+Dialogue: 0,0:17:08.13,0:17:12.30,main,R,0000,0000,0000,,Como devo chamá-lo, Mestre?
+Dialogue: 0,0:17:12.30,0:17:13.72,main,N,0000,0000,0000,,Como quiser.
+Dialogue: 0,0:17:13.72,0:17:15.43,main,R,0000,0000,0000,,E-Então...
+Dialogue: 0,0:17:19.72,0:17:21.10,main,N,0000,0000,0000,,É aqui?
+Dialogue: 0,0:17:22.73,0:17:23.98,main,N,0000,0000,0000,,Certo.
+Dialogue: 0,0:17:29.11,0:17:30.35,main,R,0000,0000,0000,,Isso é...
+Dialogue: 0,0:17:31.53,0:17:33.90,main,N,0000,0000,0000,,Isso deve ser caro.
+Dialogue: 0,0:17:33.90,0:17:36.36,main,N,0000,0000,0000,,Raphtalia, vamos tentar ali...
+Dialogue: 0,0:17:45.83,0:17:47.54,main,R,0000,0000,0000,,Não!
+Dialogue: 0,0:18:01.68,0:18:03.14,main,N,0000,0000,0000,,Tá tudo bem?
+Dialogue: 0,0:18:03.14,0:18:05.39,main,R,0000,0000,0000,,Monstro cachorro...
+Dialogue: 0,0:18:05.89,0:18:09.86,main,R,0000,0000,0000,,Ele matou o povo do vilarejo,\Nmeu pai e minha mãe...
+Dialogue: 0,0:18:10.56,0:18:12.65,main,N,0000,0000,0000,,Durante a primeira Onda, né?
+Dialogue: 0,0:18:13.98,0:18:16.15,italics,N,0000,0000,0000,,É por isso que ela chora toda noite.
+Dialogue: 0,0:18:23.04,0:18:25.79,main,N,0000,0000,0000,,É o mesmo que matou seus pais?
+Dialogue: 0,0:18:26.41,0:18:27.50,main,R,0000,0000,0000,,Não...
+Dialogue: 0,0:18:27.50,0:18:28.62,main,N,0000,0000,0000,,Ouça, Raphtalia.
+Dialogue: 0,0:18:29.75,0:18:32.50,main,N,0000,0000,0000,,Você deve acabar com ele, aqui e agora.
+Dialogue: 0,0:18:33.80,0:18:36.22,main,N,0000,0000,0000,,Se você lutar e eu ficar forte,
+Dialogue: 0,0:18:36.22,0:18:39.89,main,N,0000,0000,0000,,poderemos superar a Onda e evitar\Nque a tragédia aconteça de novo.
+Dialogue: 0,0:18:40.97,0:18:43.01,main,N,0000,0000,0000,,Seus pais não voltarão,
+Dialogue: 0,0:18:43.01,0:18:47.85,main,N,0000,0000,0000,,mas podemos prevenir que outras\Ncrianças como você passem por isso.
+Dialogue: 0,0:18:47.85,0:18:53.69,main,N,0000,0000,0000,,E tudo o que posso fazer é garantir\Nque você possa lutar da melhor forma!
+Dialogue: 0,0:18:59.24,0:19:01.87,main,N,0000,0000,0000,,Agora, Raphtalia!
+Dialogue: 0,0:19:02.66,0:19:04.54,main,N,0000,0000,0000,,Corte com sua espada!
+Dialogue: 0,0:19:04.54,0:19:05.45,main,N,0000,0000,0000,,Agora!
+Dialogue: 0,0:19:06.50,0:19:07.45,main,R,0000,0000,0000,,Não...
+Dialogue: 0,0:19:09.29,0:19:12.13,main,N,0000,0000,0000,,Eu vou morrer, e você também!
+Dialogue: 0,0:19:12.13,0:19:12.96,main,R,0000,0000,0000,,Não!
+Dialogue: 0,0:19:12.96,0:19:14.96,main,N,0000,0000,0000,,Então anda logo e mate!
+Dialogue: 0,0:19:15.30,0:19:17.63,main,N,0000,0000,0000,,É uma ordem!
+Dialogue: 0,0:19:32.27,0:19:34.69,main,N,0000,0000,0000,,Raphtalia, esqueça.
+Dialogue: 0,0:19:35.65,0:19:38.32,main,N,0000,0000,0000,,Se não pode lutar, saia daqui.
+Dialogue: 0,0:19:39.24,0:19:40.65,main,R,0000,0000,0000,,Mas e você?
+Dialogue: 0,0:19:40.65,0:19:43.66,main,N,0000,0000,0000,,Eu vou ganhar tempo pra você fugir.
+Dialogue: 0,0:19:43.66,0:19:44.91,main,R,0000,0000,0000,,O quê?
+Dialogue: 0,0:19:46.04,0:19:50.12,main,R,0000,0000,0000,,Vai ser igual aquele dia...
+Dialogue: 0,0:19:51.04,0:19:52.58,main,N,0000,0000,0000,,Vai logo!
+Dialogue: 0,0:19:52.58,0:19:54.00,main,R,0000,0000,0000,,Mestre!
+Dialogue: 0,0:19:55.92,0:19:56.67,main,N,0000,0000,0000,,Não...
+Dialogue: 0,0:19:58.13,0:19:58.76,main,N,0000,0000,0000,,Não!
+Dialogue: 0,0:20:03.47,0:20:04.93,main,N,0000,0000,0000,,Não quero que vá!
+Dialogue: 0,0:20:06.97,0:20:08.77,main,N,0000,0000,0000,,Não me deixe!
+Dialogue: 0,0:20:14.86,0:20:17.32,main,N,0000,0000,0000,,Não pode morrer!
+Dialogue: 0,0:20:25.62,0:20:27.20,main,N,0000,0000,0000,,Escudo de Ataque Aéreo!
+Dialogue: 0,0:20:28.99,0:20:29.95,main,N,0000,0000,0000,,Raphtalia!
+Dialogue: 0,0:20:41.13,0:20:42.68,main,N,0000,0000,0000,,Muito bem.
+Dialogue: 0,0:20:48.38,0:20:50.35,main,R,0000,0000,0000,,Naofumi-sama!
+Dialogue: 0,0:20:51.27,0:20:55.85,main,N,0000,0000,0000,,Ei, mesmo com os poderes\Ndo escudo, feridas doem!
+Dialogue: 0,0:20:55.85,0:20:59.81,main,R,0000,0000,0000,,Nunca morra! Não me deixe sozinha!
+Dialogue: 0,0:20:59.81,0:21:01.69,main,R,0000,0000,0000,,Naofumi-sama!
+Dialogue: 0,0:21:01.69,0:21:03.65,italics,N,0000,0000,0000,,Ela escolheu me chamar pelo nome?
+Dialogue: 0,0:21:04.91,0:21:07.66,main,N,0000,0000,0000,,Você ataca e eu defendo.
+Dialogue: 0,0:21:08.08,0:21:10.45,main,N,0000,0000,0000,,Dessa forma, não vou morrer.
+Dialogue: 0,0:21:10.87,0:21:11.79,main,R,0000,0000,0000,,Certo.
+Dialogue: 0,0:21:12.66,0:21:15.67,main,N,0000,0000,0000,,Assim que dermos este monstro\Nao meu escudo, vamos embora.
+Dialogue: 0,0:21:15.67,0:21:18.09,main,R,0000,0000,0000,,Certo, Naofumi-sama.
+Dialogue: 0,0:21:20.38,0:21:21.55,main,N,0000,0000,0000,,Me solta.
+Dialogue: 0,0:21:22.09,0:21:23.51,main,R,0000,0000,0000,,Só mais um pouco...
+Dialogue: 0,0:23:00.65,0:23:04.27,main,N,0000,0000,0000,,Como vendi o minério por uma boa\Nquantia, pode comer o quanto quiser.
+Dialogue: 0,0:23:04.27,0:23:05.16,main,R,0000,0000,0000,,Obrigada!
+Dialogue: 0,0:23:07.03,0:23:08.15,main,N,0000,0000,0000,,Tá gostoso?
+Dialogue: 0,0:23:08.15,0:23:09.07,main,R,0000,0000,0000,,Sim!
+Dialogue: 0,0:23:09.91,0:23:10.91,main,N,0000,0000,0000,,Entendi.
+Dialogue: 0,0:23:15.15,0:23:16.15,main,R,0000,0000,0000,,Naofumi-sama...
+Dialogue: 0,0:23:18.17,0:23:20.57,main,R,0000,0000,0000,,Vamos sobreviver, a qualquer custo!
+Dialogue: 0,0:23:20.57,0:23:22.21,main,N,0000,0000,0000,,Claro.
+Dialogue: 0,0:23:25.30,0:23:27.55,main,N,0000,0000,0000,,O prato de criança...
+Dialogue: 0,0:23:28.84,0:23:30.34,main,N,0000,0000,0000,,Precisa disso.
+Dialogue: 0,0:23:36.18,0:23:39.93,sign_33955_344_Onda_de_Cat__str,Title,0000,0000,0000,,{\fad(356,1)}Onda de Catástrofe
+

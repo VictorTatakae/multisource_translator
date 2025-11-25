@@ -1,0 +1,276 @@
+[Script Info]
+Title: Español (España)
+Original Script: crunchyroll_es  [http://www.crunchyroll.com/user/crunchyroll_es]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Gen_Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Gen_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Gen_Main_Up,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00090909,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Gen_Italics_top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Cart_A_Tre,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_C_Tre,Trebuchet MS,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_A_Tim,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_C_Tim,Times New Roman,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_A_Verd,Verdana,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,110,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_EpiTitle,Times New Roman,20,&H00FFFFFF,&H000000FF,&H32494949,&H00494949,0,0,0,0,100,100,0,0,1,0,0,6,0020,0020,0020,1
+Style: Cart_Serieslogo,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,10,0,1,0,0,8,0005,0005,0000,1
+Style: Cart_C_Verd,Verdana,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_EndCards,Times New Roman,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,8,0020,0020,0020,1
+Style: Cart_NextTitle,Times New Roman,20,&H00000000,&H000000FF,&H32494949,&H00494949,0,0,0,0,100,100,0,0,1,0,0,5,0020,0020,0020,1
+Style: Cart_Opening,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00494949,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_Ending,Times New Roman,20,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:03.85,Cart_A_Tim,CARTEL,0000,0000,0000,,{\blur.3\an7\bord0\fs17\pos(26,39)}La Tumba del Rey Caído,\Nen las tierras del norte
+Dialogue: 0,0:00:00.00,0:00:03.85,Cart_A_Tim,CARTEL,0000,0000,0000,,{\blur.3\an7\bord0\fs17\pos(26,39)}La Tumba del Rey Caído,\Nen las tierras del norte
+Dialogue: 0,0:00:06.48,0:00:09.35,Gen_Main,SENSE,0000,0000,0000,,Los 18 habéis superado\Nla primera prueba.
+Dialogue: 0,0:00:09.69,0:00:13.20,Cart_A_Tim,CARTEL,0000,0000,0000,,{\blur.3\an5\bord0\fs20\pos(110,320)}Sense\NMaga de primer nivel
+Dialogue: 0,0:00:09.69,0:00:13.20,Cart_A_Tim,CARTEL,0000,0000,0000,,{\blur.3\an5\bord0\fs20\pos(530,320)}Supervisora\Nde la segunda prueba
+Dialogue: 0,0:00:10.36,0:00:13.19,Gen_Main_Up,SENSE,0000,0000,0000,,En primer lugar,\Nos doy la enhorabuena por aprobarla.
+Dialogue: 0,0:00:14.25,0:00:17.07,Gen_Main,SENSE,0000,0000,0000,,Hay gente que especula sobre mis pruebas
+Dialogue: 0,0:00:17.39,0:00:21.97,Gen_Main,SENSE,0000,0000,0000,,basándose en los resultados de otros.
+Dialogue: 0,0:00:23.96,0:00:27.58,Gen_Main,SENSE,0000,0000,0000,,Apuesto a que habréis oído rumores,
+Dialogue: 0,0:00:27.75,0:00:30.08,Gen_Main,SENSE,0000,0000,0000,,pero no os esperéis lo peor.
+Dialogue: 0,0:00:31.13,0:00:33.20,Gen_Main,SENSE,0000,0000,0000,,La prueba es muy sencilla.
+Dialogue: 0,0:00:33.92,0:00:38.29,Gen_Main,SENSE,0000,0000,0000,,Quien aspire a ser mago de primer nivel\Ndebería poder superarla sin problema.
+Dialogue: 0,0:00:40.10,0:00:44.05,Gen_Main,SENSE,0000,0000,0000,,Dicho esto, procedo a contaros\Nlos detalles de la segunda prueba.
+Dialogue: 0,0:01:08.58,0:01:13.63,Cart_Serieslogo,CARTEL,0000,0000,0000,,{\fsp1\fs25\fad(800,0)\fsp4\c&HFFFFFF&\pos(320,273.8)\iclip(523.733,177.6,550.933,345.067)\t(4017,5117,\iclip(123.733,177.6,550.933,345.067))}{\1c&HCEFF61&}T{\1c&HD8FF60&}r{\1c&HDFFF5F&}a{\1c&HE5FF5E&}s {\1c&HECFF5D&}{\1c&HF2FF5D&}f{\1c&HF8FF5C&}i{\1c&HFFFF5B&}n{\1c&HCEFF61&}a{\1c&HD5FF60&}l{\1c&HDBFF5F&}i{\1c&HE1FF5F&}{\1c&HE6FF5E&}z{\1c&HECFF5D&}a{\1c&HF3FF5D&}r {\1c&HFAFF5C&}e{\1c&HFFFF5B&}l {\1c&HCEFF61&}v{\1c&HD5FF60&}i{\1c&HDBFF5F&}a{\1c&HE0FF5F&}je
+Dialogue: 0,0:02:14.98,0:02:17.99,Cart_A_Tim,CARTEL,0000,0000,0000,,{\an3\pos(562,285)\b0\fad(0,0)}Episodio 23\NConquistar una mazmorra
+Dialogue: 0,0:02:19.09,0:02:21.89,Gen_Main,SENSE,0000,0000,0000,,La segunda prueba consiste\Nen conquistar una mazmorra.
+Dialogue: 0,0:02:22.41,0:02:26.11,Gen_Main,SENSE,0000,0000,0000,,Haréis una incursión exhaustiva\Nen la Tumba del Rey Caído.
+Dialogue: 0,0:02:27.90,0:02:33.88,Gen_Main,SENSE,0000,0000,0000,,La condición para aprobar es llegar\Nal fondo del complejo funerario.
+Dialogue: 0,0:02:35.46,0:02:39.62,Gen_Main,SENSE,0000,0000,0000,,No me gustan nada las batallas,\Ncomo buena pacifista que soy.
+Dialogue: 0,0:02:39.80,0:02:43.52,Gen_Main,SENSE,0000,0000,0000,,Por lo tanto, quien cumpla y llegue\Nhasta el fondo aprobará.
+Dialogue: 0,0:02:43.93,0:02:45.01,Gen_Main,BLEI,0000,0000,0000,,Un momento.
+Dialogue: 0,0:02:45.81,0:02:50.26,Gen_Main,BLEI,0000,0000,0000,,Muchos aventureros han sido incapaces\Nde salir de esta mazmorra inexplorada.
+Dialogue: 0,0:02:50.73,0:02:53.14,Gen_Main,BLEI,0000,0000,0000,,¿Pretende que no haya nadie que apruebe?
+Dialogue: 0,0:02:53.32,0:02:54.55,Gen_Main,SENSE,0000,0000,0000,,¿De qué estás hablando?
+Dialogue: 0,0:02:55.86,0:02:59.41,Gen_Main,SENSE,0000,0000,0000,,Vuestro objetivo es formar parte\Nde la élite suprema de magos, ¿no?
+Dialogue: 0,0:03:00.45,0:03:03.63,Gen_Main,SENSE,0000,0000,0000,,Los magos de primer nivel\Nhacen posible lo imposible.
+Dialogue: 0,0:03:04.41,0:03:09.01,Gen_Main,SENSE,0000,0000,0000,,Aunque nadie la haya explorado del todo,\Ndebéis intentar conquistarla.
+Dialogue: 0,0:03:10.58,0:03:15.20,Gen_Main,METHODE,0000,0000,0000,,¿Y cómo demostraremos que hemos llegado\Nal fondo de la mazmorra?
+Dialogue: 0,0:03:15.38,0:03:18.00,Gen_Main,METHODE,0000,0000,0000,,¿Hay que traer de vuelta un tesoro?
+Dialogue: 0,0:03:18.63,0:03:20.48,Gen_Main,SENSE,0000,0000,0000,,No hace falta que lo demostréis.
+Dialogue: 0,0:03:21.09,0:03:23.64,Gen_Main,SENSE,0000,0000,0000,,Os acompañaré yo misma hasta allí.
+Dialogue: 0,0:03:24.26,0:03:27.05,Gen_Main,SENSE,0000,0000,0000,,Aunque, claro,\Nno os voy a ayudar en nada.
+Dialogue: 0,0:03:28.27,0:03:32.23,Gen_Main,SENSE,0000,0000,0000,,Asimismo, cada aspirante\Nllevará uno de estos frascos.
+Dialogue: 0,0:03:34.27,0:03:39.13,Gen_Main,SENSE,0000,0000,0000,,Contiene un gólem de escape creado\Npor Lernen, un mago de primer nivel.
+Dialogue: 0,0:03:40.40,0:03:42.78,Gen_Main,SENSE,0000,0000,0000,,Si rompéis el frasco,
+Dialogue: 0,0:03:42.95,0:03:45.41,Gen_Main,SENSE,0000,0000,0000,,el gólem os llevará\Na la salida de la mazmorra.
+Dialogue: 0,0:03:46.49,0:03:49.23,Gen_Main,SENSE,0000,0000,0000,,Es un prototipo,\Npero son lo bastante fiables.
+Dialogue: 0,0:03:49.95,0:03:52.20,Gen_Main,SENSE,0000,0000,0000,,Su uso implica el suspenso automático,
+Dialogue: 0,0:03:52.37,0:03:56.54,Gen_Main,SENSE,0000,0000,0000,,pero procurad usarlo si resultáis\Nheridos y no os veis capaces de seguir.
+Dialogue: 0,0:03:57.17,0:04:00.65,Gen_Main,SENSE,0000,0000,0000,,No quiero que nadie con un futuro\Ntan prometedor acabe muriendo.
+Dialogue: 0,0:04:02.05,0:04:06.48,Gen_Main,SENSE,0000,0000,0000,,Por cierto, los frascos se romperán\Npor sí solos mañana al amanecer.
+Dialogue: 0,0:04:07.60,0:04:10.11,Gen_Main,SENSE,0000,0000,0000,,Debéis superar la segunda prueba\Nen ese tiempo.
+Dialogue: 0,0:04:12.60,0:04:14.53,Gen_Main,SENSE,0000,0000,0000,,Dicho esto, que comience la prueba.
+Dialogue: 0,0:04:36.13,0:04:38.21,Gen_Main,RICHTER,0000,0000,0000,,Parece que tiene varias entradas.
+Dialogue: 0,0:04:38.38,0:04:41.50,Gen_Main,DENKEN,0000,0000,0000,,Creo que es una mazmorra\Nde la Dinastía Unificada.
+Dialogue: 0,0:04:42.05,0:04:45.67,Gen_Main,DENKEN,0000,0000,0000,,Las mazmorras de esa época\Ntienen distintos accesos,
+Dialogue: 0,0:04:45.84,0:04:48.51,Gen_Main,DENKEN,0000,0000,0000,,pero todos llevan hasta el fondo.
+Dialogue: 0,0:04:48.68,0:04:53.76,Gen_Main,DENKEN,0000,0000,0000,,Con una inspección, podremos hacernos\Nuna idea de la estructura interna.
+Dialogue: 0,0:04:54.56,0:04:56.27,Gen_Main,DENKEN,0000,0000,0000,,Podemos dividirnos el trabajo y…
+Dialogue: 0,0:04:56.44,0:04:59.02,Gen_Main,TON,0000,0000,0000,,¿Por qué das por hecho\Nque es una prueba en grupo?
+Dialogue: 0,0:05:04.74,0:05:08.02,Gen_Main,DENKEN,0000,0000,0000,,Esta prueba no está diseñada\Na modo de competición.
+Dialogue: 0,0:05:08.20,0:05:11.29,Gen_Main,DENKEN,0000,0000,0000,,A todos nos conviene cooperar.
+Dialogue: 0,0:05:11.91,0:05:13.55,Gen_Main,TON,0000,0000,0000,,Lo siento, pero discrepo.
+Dialogue: 0,0:05:15.75,0:05:20.04,Gen_Main,TON,0000,0000,0000,,Esta prueba no requiere\Nque los demás compañeros sobrevivan.
+Dialogue: 0,0:05:20.50,0:05:23.54,Gen_Main,TON,0000,0000,0000,,No tenemos por qué\Nayudarnos los unos a los otros
+Dialogue: 0,0:05:24.26,0:05:27.25,Gen_Main,TON,0000,0000,0000,,y nos arriesgaríamos\Na que otros nos sacrificaran.
+Dialogue: 0,0:05:29.09,0:05:32.04,Gen_Main,TON,0000,0000,0000,,Como tú, que pareces saber\Nmucho sobre mazmorras.
+Dialogue: 0,0:05:33.60,0:05:35.17,Gen_Main,TON,0000,0000,0000,,Prefiero ir solo.
+Dialogue: 0,0:05:48.74,0:05:52.16,Gen_Main,WIRBEL,0000,0000,0000,,También tenemos los vínculos\Nque formamos en la primera prueba.
+Dialogue: 0,0:05:52.33,0:05:55.82,Gen_Main,WIRBEL,0000,0000,0000,,Lo que sé es que no pienso juntarme\Ncon nadie que no conozca bien.
+Dialogue: 0,0:05:59.29,0:06:00.31,Gen_Main,WIRBEL,0000,0000,0000,,Para dentro.
+Dialogue: 0,0:06:02.00,0:06:04.40,Gen_Main,EHRE,0000,0000,0000,,Oye, pero espérame.
+Dialogue: 0,0:06:08.22,0:06:13.67,Gen_Main,DENKEN,0000,0000,0000,,Panda de mastuerzos.\NNo aprecian las ventajas de cooperar.
+Dialogue: 0,0:06:14.56,0:06:15.83,Gen_Main,FRIEREN,0000,0000,0000,,Vamos, Fern.
+Dialogue: 0,0:06:16.68,0:06:18.57,Gen_Main,FERN,0000,0000,0000,,¿Está segura, señorita Frieren?
+Dialogue: 0,0:06:19.19,0:06:22.87,Gen_Main,FRIEREN,0000,0000,0000,,Ya no se puede hacer nada.\NNo vamos a poder colaborar entre todos.
+Dialogue: 0,0:06:28.61,0:06:29.94,Gen_Main,SENSE,0000,0000,0000,,Ya veo.
+Dialogue: 0,0:06:31.28,0:06:33.92,Gen_Main,SENSE,0000,0000,0000,,Creo que voy a acompañaros a vosotras.
+Dialogue: 0,0:06:35.16,0:06:38.95,Gen_Main,SENSE,0000,0000,0000,,Va a ser la opción más segura\Npara llegar hasta el fondo.
+Dialogue: 0,0:06:40.29,0:06:42.00,Gen_Main,FRIEREN,0000,0000,0000,,Mientras no estorbes, adelante.
+Dialogue: 0,0:06:42.92,0:06:45.90,Gen_Main,SENSE,0000,0000,0000,,No pretendo molestaros ni ayudaros.
+Dialogue: 0,0:06:53.68,0:06:56.22,Gen_Main,FRIEREN,0000,0000,0000,,Esta es la ruta más segura.
+Dialogue: 0,0:06:58.64,0:07:01.44,Gen_Main,FRIEREN,0000,0000,0000,,Avanzaremos con cautela\Nmientras mapeamos la mazmorra.
+Dialogue: 0,0:07:14.16,0:07:17.54,Gen_Main,FRIEREN,0000,0000,0000,,Aquí hay una trampa. Id con cuidado.
+Dialogue: 0,0:07:23.96,0:07:26.68,Gen_Main,FERN,0000,0000,0000,,¿Siempre ha estado\Nfamiliarizada con las mazmorras?
+Dialogue: 0,0:07:27.42,0:07:30.14,Gen_Main,FRIEREN,0000,0000,0000,,No te creas, no siempre.
+Dialogue: 0,0:07:31.68,0:07:33.97,Gen_Main,FRIEREN,0000,0000,0000,,Se lo debo a Himmel,\Nque le entusiasmaban.
+Dialogue: 0,0:07:34.80,0:07:38.19,Gen_Main,FRIEREN,0000,0000,0000,,Nos aventuramos en muchas\Npara aniquilar monstruos.
+Dialogue: 0,0:07:39.35,0:07:42.55,Gen_Main,FERN,0000,0000,0000,,¿A qué se refiere\Ncon que le entusiasmaban?
+Dialogue: 0,0:07:43.23,0:07:45.07,Gen_Main,FRIEREN,0000,0000,0000,,Pues justo a lo que he dicho.
+Dialogue: 0,0:07:45.61,0:07:47.34,Gen_Main,FRIEREN,0000,0000,0000,,Le encantaban, le emocionaban.
+Dialogue: 0,0:07:48.32,0:07:50.15,Gen_Main,FRIEREN,0000,0000,0000,,No tiene ningún sentido, ¿verdad?
+Dialogue: 0,0:07:53.78,0:07:56.71,Gen_Main,EISEN,0000,0000,0000,,Estas escaleras\Nllevan al siguiente piso.
+Dialogue: 0,0:07:58.62,0:08:01.60,Gen_Main,HIMMEL,0000,0000,0000,,Lástima. Nos hemos equivocado de camino.
+Dialogue: 0,0:08:02.33,0:08:04.66,Gen_Main,HIMMEL,0000,0000,0000,,Volvamos al último cruce.
+Dialogue: 0,0:08:04.83,0:08:06.06,Gen_Main,HEITER,0000,0000,0000,,Pues sí, será lo mejor.
+Dialogue: 0,0:08:07.46,0:08:11.90,Gen_Main,EISEN,0000,0000,0000,,¿Por qué? Si nuestra misión es cargarnos\Nal monstruo del fondo de la mazmorra.
+Dialogue: 0,0:08:12.76,0:08:15.22,Gen_Main,HIMMEL,0000,0000,0000,,A ver cuándo te entra\Nen la cabeza, Eisen.
+Dialogue: 0,0:08:16.64,0:08:21.64,Gen_Main,HIMMEL,0000,0000,0000,,Hay que explorar un piso al completo\Nantes de avanzar al siguiente.
+Dialogue: 0,0:08:21.81,0:08:23.60,Gen_Main,HIMMEL,0000,0000,0000,,Todos los aventureros lo saben.
+Dialogue: 0,0:08:23.77,0:08:25.30,Gen_Main,EISEN,0000,0000,0000,,Pues yo no lo sabía.
+Dialogue: 0,0:08:27.02,0:08:29.24,Gen_Main,HIMMEL,0000,0000,0000,,Pensaréis que estoy como un cencerro.
+Dialogue: 0,0:08:31.57,0:08:35.39,Gen_Main,HIMMEL,0000,0000,0000,,Pero ¿qué hay mejor que divertirse\Nmientras se ayuda a los demás?
+Dialogue: 0,0:08:35.99,0:08:38.28,Gen_Main,FRIEREN,0000,0000,0000,,La cosa es que no siempre será así.
+Dialogue: 0,0:08:38.45,0:08:41.22,Gen_Main,FRIEREN,0000,0000,0000,,Al avanzar,\Nlas mazmorras serán más peligrosas.
+Dialogue: 0,0:08:41.41,0:08:42.51,Gen_Main,EISEN,0000,0000,0000,,Eso, eso.
+Dialogue: 0,0:08:43.41,0:08:48.75,Gen_Main,HIMMEL,0000,0000,0000,,Quiero divertirme hasta el final.\NViviendo aventuras, superando mazmorras,
+Dialogue: 0,0:08:48.92,0:08:51.74,Gen_Main,HIMMEL,0000,0000,0000,,derrotando monstruos,\Nbuscando tesoros…
+Dialogue: 0,0:08:52.30,0:08:54.75,Gen_Main,HIMMEL,0000,0000,0000,,y, sin darme cuenta,\Nhabré salvado el mundo.
+Dialogue: 0,0:08:56.76,0:08:58.53,Gen_Main,HIMMEL,0000,0000,0000,,Ese es el viaje que quiero hacer.
+Dialogue: 0,0:09:00.35,0:09:06.33,Gen_Main,HIMMEL,0000,0000,0000,,Además, quién sabe\Ndónde puede haber un grimorio especial.
+Dialogue: 0,0:09:07.15,0:09:09.43,Gen_Main,FRIEREN,0000,0000,0000,,¿Qué estás haciendo? Venga, volvamos.
+Dialogue: 0,0:09:11.90,0:09:14.69,Gen_Main,FRIEREN,0000,0000,0000,,Desde luego, no tiene ni pies ni cabeza.
+Dialogue: 0,0:09:28.21,0:09:30.03,Gen_Main,LAWINE,0000,0000,0000,,Kanne, vamos.
+Dialogue: 0,0:09:43.60,0:09:46.20,Gen_Main,RICHTER,0000,0000,0000,,Al final solo hemos quedado cinco.
+Dialogue: 0,0:09:47.10,0:09:50.48,Gen_Main,DENKEN,0000,0000,0000,,Habríamos conquistado la mazmorra\Ncon mucha facilidad
+Dialogue: 0,0:09:50.65,0:09:53.48,Gen_Main,DENKEN,0000,0000,0000,,si hubiésemos colaborado entre todos.
+Dialogue: 0,0:09:54.48,0:09:58.23,Gen_Main,DENKEN,0000,0000,0000,,Contábamos con muchos magos y magas\Nde gran talento.
+Dialogue: 0,0:09:58.95,0:10:02.87,Gen_Main,RICHTER,0000,0000,0000,,Denken, no todos se dejan\Nconvencer a la mínima.
+Dialogue: 0,0:10:03.62,0:10:07.20,Gen_Main,RICHTER,0000,0000,0000,,¿Recuerdas lo que dijiste\Nal final de la primera prueba?
+Dialogue: 0,0:10:10.88,0:10:12.78,Gen_Main,RICHTER,0000,0000,0000,,Les habría dejado mal sabor de boca.
+Dialogue: 0,0:10:13.50,0:10:17.33,Gen_Main,RICHTER,0000,0000,0000,,Piénsalo de esta forma:\Nsolo quedamos los más listos.
+Dialogue: 0,0:10:18.09,0:10:20.09,Gen_Main,RICHTER,0000,0000,0000,,Al menos, lo bueno es
+Dialogue: 0,0:10:20.26,0:10:24.77,Gen_Main,RICHTER,0000,0000,0000,,que no somos tan idiotas\Ncomo para caer en trampas de mimetos.
+Dialogue: 0,0:10:25.52,0:10:27.26,Gen_Main,RICHTER,0000,0000,0000,,Eso que nos llevamos, Denken.
+Dialogue: 0,0:10:28.10,0:10:31.67,Gen_Main,DENKEN,0000,0000,0000,,En este examen no hay nadie tan idiota.
+Dialogue: 0,0:10:32.90,0:10:34.17,Gen_Main,DENKEN,0000,0000,0000,,Vamos.
+Dialogue: 0,0:10:43.91,0:10:45.31,Gen_Main,FRIEREN,0000,0000,0000,,Este poder mágico…
+Dialogue: 0,0:10:46.66,0:10:47.89,Gen_Main,FRIEREN,0000,0000,0000,,parece de un grimorio.
+Dialogue: 0,0:10:48.71,0:10:52.53,Gen_Main,FERN,0000,0000,0000,,Señorita Frieren, ya ha visto\Nel resultado del hechizo Mikheit.
+Dialogue: 0,0:10:54.09,0:10:55.35,Gen_Main,FERN,0000,0000,0000,,Es un mimeto.
+Dialogue: 0,0:10:56.59,0:11:01.30,Gen_Main,FRIEREN,0000,0000,0000,,Fern, ese hechizo\Nsolo es fiable a un 99 %.
+Dialogue: 0,0:11:01.47,0:11:03.43,Gen_Main,FERN,0000,0000,0000,,¿Y qué quiere decir con eso?
+Dialogue: 0,0:11:03.97,0:11:08.69,Gen_Main,FRIEREN,0000,0000,0000,,Se han hecho grandes descubrimientos
+Dialogue: 0,0:11:08.97,0:11:11.29,Gen_Main,FRIEREN,0000,0000,0000,,gracias a magos que rastrearon ese 1 %.
+Dialogue: 0,0:11:16.73,0:11:18.19,Gen_Main,FRIEREN,0000,0000,0000,,Estoy convencida.
+Dialogue: 0,0:11:20.07,0:11:22.67,Gen_Main,FRIEREN,0000,0000,0000,,Aquí dentro hay\Nun grimorio de gran valor.
+Dialogue: 0,0:11:23.99,0:11:27.60,Gen_Main,FRIEREN,0000,0000,0000,,Me lo dice\Nmi amplia experiencia como maga.
+Dialogue: 0,0:11:33.54,0:11:36.96,Gen_Main,FRIEREN,0000,0000,0000,,¡Qué oscuro! ¡Tengo miedo!
+Dialogue: 0,0:11:38.46,0:11:39.84,Gen_Main,FRIEREN,0000,0000,0000,,¡Qué oscuro! ¡Tengo miedo!
+Dialogue: 0,0:11:41.43,0:11:42.85,Gen_Main,FRIEREN,0000,0000,0000,,¡Qué oscuro! ¡Tengo miedo!
+Dialogue: 0,0:11:56.31,0:11:59.48,Gen_Main,SENSE/ID,0000,0000,0000,,A ver si igual me he equivocado\Nsiguiéndolas a ellas…
+Dialogue: 0,0:12:09.24,0:12:11.45,Gen_Main,DENKEN,0000,0000,0000,,No piséis la parte central del suelo
+Dialogue: 0,0:12:11.62,0:12:13.35,Gen_Main,DENKEN,0000,0000,0000,,o el techo nos aplastará.
+Dialogue: 0,0:12:17.17,0:12:19.91,Gen_Main,LAUFEN,0000,0000,0000,,¿Esa mancha con forma humana…?
+Dialogue: 0,0:12:20.76,0:12:23.92,Gen_Main,RICHTER,0000,0000,0000,,Cuánta brutalidad.\NNo quedan ni los huesos.
+Dialogue: 0,0:12:45.24,0:12:46.36,Gen_Main,LAUFEN,0000,0000,0000,,¡Gárgolas!
+Dialogue: 0,0:13:44.84,0:13:47.97,Gen_Main,RICHTER,0000,0000,0000,,-Denken, hay una atrapada.\N-Ya lo sé.
+Dialogue: 0,0:13:48.55,0:13:49.66,Gen_Main,RICHTER,0000,0000,0000,,Está al otro lado.
+Dialogue: 0,0:13:51.89,0:13:53.32,Gen_Main,DENKEN,0000,0000,0000,,Echaos a un lado.
+Dialogue: 0,0:14:00.48,0:14:01.81,Gen_Main,DENKEN,0000,0000,0000,,No ha funcionado.
+Dialogue: 0,0:14:02.52,0:14:03.56,Gen_Main,DENKEN,0000,0000,0000,,No nos queda otra.
+Dialogue: 0,0:14:03.98,0:14:05.31,Gen_Main,DENKEN,0000,0000,0000,,¡Rompe el frasco!
+Dialogue: 0,0:14:22.34,0:14:23.71,Gen_Main,LAUFEN,0000,0000,0000,,Impresionante.
+Dialogue: 0,0:14:23.88,0:14:26.35,Gen_Main,DENKEN,0000,0000,0000,,Pues nada, ya tenemos a una menos.
+Dialogue: 0,0:14:30.09,0:14:32.84,Gen_Main,DENKEN,0000,0000,0000,,Un descuido podría costarnos la vida.
+Dialogue: 0,0:14:34.64,0:14:37.21,Gen_Main,DENKEN,0000,0000,0000,,Cómo se las trae\Nla Tumba del Rey Caído.
+Dialogue: 0,0:14:47.99,0:14:50.74,Gen_Main,FRIEREN,0000,0000,0000,,Oye, Fern, te sugiero una cosita.
+Dialogue: 0,0:14:51.32,0:14:54.25,Gen_Main,FRIEREN,0000,0000,0000,,Porfa, deja de tirar.\NA este paso vas a partirme en dos.
+Dialogue: 0,0:14:55.08,0:14:56.08,Gen_Main,FERN,0000,0000,0000,,Vale.
+Dialogue: 0,0:14:57.54,0:15:01.12,Gen_Main,FRIEREN,0000,0000,0000,,Cuando te muerde un mimeto,\Nlo mejor es empujar en vez de tirar.
+Dialogue: 0,0:15:01.29,0:15:04.04,Gen_Main,FRIEREN,0000,0000,0000,,Así el mimeto se atragantará\Ny dejará de morder.
+Dialogue: 0,0:15:05.92,0:15:07.88,Gen_Main,FERN,0000,0000,0000,,¿Quiere decir que es como un perro?
+Dialogue: 0,0:15:11.09,0:15:13.06,Gen_Main,FRIEREN,0000,0000,0000,,Fiu, ya estoy a salvo.
+Dialogue: 0,0:15:14.26,0:15:15.51,Gen_Main,FERN,0000,0000,0000,,No tiene remedio.
+Dialogue: 0,0:15:16.10,0:15:19.01,Gen_Main,FERN,0000,0000,0000,,¿Cómo sale de un mimeto\Ncuando no va acompañada?
+Dialogue: 0,0:15:19.18,0:15:22.22,Gen_Main,FRIEREN,0000,0000,0000,,Reventándolos desde dentro\Ncon magia ofensiva.
+Dialogue: 0,0:15:23.19,0:15:26.84,Gen_Main,FRIEREN,0000,0000,0000,,Pero prefiero evitarlo\Nporque me deja el pelo encrespado.
+Dialogue: 0,0:15:27.01,0:15:28.05,Gen_Main,FRIEREN,0000,0000,0000,,Ya he vuelto.
+Dialogue: 0,0:15:28.69,0:15:30.75,Gen_Main,FRIEREN,0000,0000,0000,,Sorpresa, me he hecho tirabuzones.
+Dialogue: 0,0:15:31.57,0:15:35.82,Gen_Italics,FERN,0000,0000,0000,,Ahora entiendo que a veces\Ntuviera otro peinado.
+Dialogue: 0,0:15:35.99,0:15:37.04,Gen_Main,FERN,0000,0000,0000,,¿Por qué?
+Dialogue: 0,0:15:37.99,0:15:42.53,Gen_Main,FRIEREN,0000,0000,0000,,Bueno, ahora que está solucionado,\Ntoca volver al lío.
+Dialogue: 0,0:15:50.88,0:15:52.09,Gen_Main,FRIEREN,0000,0000,0000,,Son gárgolas.
+Dialogue: 0,0:15:52.63,0:15:54.58,Gen_Main,FRIEREN,0000,0000,0000,,Derrotémoslas antes de que se muevan.
+Dialogue: 0,0:15:58.60,0:16:01.85,Gen_Main,FERN,0000,0000,0000,,Hay medallas de estas\Npor todas partes, ¿no?
+Dialogue: 0,0:16:02.02,0:16:04.65,Gen_Main,FRIEREN,0000,0000,0000,,Se ve que hay gente que las colecciona.
+Dialogue: 0,0:16:09.69,0:16:12.65,Gen_Main,FRIEREN,0000,0000,0000,,Parece que esta es la ruta buena.\NTiremos para atrás.
+Dialogue: 0,0:16:12.82,0:16:13.85,Gen_Main,FERN,0000,0000,0000,,¿Por qué?
+Dialogue: 0,0:16:18.20,0:16:19.94,Gen_Main,FERN,0000,0000,0000,,Nos va mejor de lo que esperaba.
+Dialogue: 0,0:16:20.87,0:16:24.45,Gen_Main,FRIEREN,0000,0000,0000,,Cosa rara, teniendo en cuenta\Nque está inexplorada.
+Dialogue: 0,0:16:24.62,0:16:27.69,Gen_Main,FRIEREN,0000,0000,0000,,A juzgar por su estructura,\Nel fondo debe de estar cerca.
+Dialogue: 0,0:16:28.63,0:16:30.94,Gen_Main,FRIEREN,0000,0000,0000,,Pero bueno,\Nno podemos bajar la guardia.
+Dialogue: 0,0:16:31.67,0:16:34.95,Gen_Main,FRIEREN,0000,0000,0000,,Descansaremos\Nen la próxima cámara funeraria.
+Dialogue: 0,0:16:38.18,0:16:40.68,Gen_Main,FRIEREN,0000,0000,0000,,Hemos reunido un botín bastante jugoso.
+Dialogue: 0,0:16:40.85,0:16:42.86,Gen_Main,FERN,0000,0000,0000,,A mí me parece simple chatarra.
+Dialogue: 0,0:16:43.56,0:16:44.85,Gen_Main,SENSE,0000,0000,0000,,Curioso.
+Dialogue: 0,0:16:48.61,0:16:50.19,Gen_Main,SENSE,0000,0000,0000,,No entiendo nada.
+Dialogue: 0,0:16:50.36,0:16:51.45,Gen_Main,FERN,0000,0000,0000,,Ya somos dos.
+Dialogue: 0,0:16:52.61,0:16:54.89,Gen_Main,FERN,0000,0000,0000,,¿Por qué le gustan tanto esas cosas?
+Dialogue: 0,0:16:56.70,0:16:58.38,Gen_Main,FERN,0000,0000,0000,,Hasta se las frota por la cara.
+Dialogue: 0,0:17:00.20,0:17:03.04,Gen_Main,SENSE,0000,0000,0000,,En realidad es a ti\Na la que no entiendo, Fern.
+Dialogue: 0,0:17:04.41,0:17:08.58,Gen_Main,SENSE,0000,0000,0000,,Nunca había visto a una maga\Nde tu edad con tanto talento.
+Dialogue: 0,0:17:09.29,0:17:11.54,Gen_Main,SENSE,0000,0000,0000,,Has debido de entrenar muchísimo.
+Dialogue: 0,0:17:12.42,0:17:15.67,Gen_Main,SENSE,0000,0000,0000,,Pero no percibo en ti\Npasión ni determinación alguna.
+Dialogue: 0,0:17:15.84,0:17:17.08,Gen_Main,SENSE,0000,0000,0000,,Eres una chica extraña.
+Dialogue: 0,0:17:21.10,0:17:26.43,Gen_Main,FERN,0000,0000,0000,,Me convertí en maga\Ncomo gratitud hacia cierta persona.
+Dialogue: 0,0:17:29.86,0:17:32.44,Gen_Italics,FERN,0000,0000,0000,,Ese fue mi objetivo en su momento.
+Dialogue: 0,0:17:33.74,0:17:35.18,Gen_Italics,FERN,0000,0000,0000,,Lo di todo para conseguirlo
+Dialogue: 0,0:17:35.36,0:17:38.46,Gen_Italics,FERN,0000,0000,0000,,sin pararme a pensar\Nqué haría en el futuro.
+Dialogue: 0,0:17:41.03,0:17:46.94,Gen_Main,FERN,0000,0000,0000,,Supongo que agoté toda la pasión\Ny determinación que me quedaban.
+Dialogue: 0,0:17:48.63,0:17:52.60,Gen_Main,SENSE,0000,0000,0000,,Entonces, ¿por qué sigues\Nen la senda de la magia?
+Dialogue: 0,0:17:55.97,0:17:58.59,Gen_Main,FERN,0000,0000,0000,,La señorita Frieren\Nparece contenta, ¿verdad?
+Dialogue: 0,0:17:58.76,0:17:59.78,Gen_Main,SENSE,0000,0000,0000,,Pues sí.
+Dialogue: 0,0:18:01.18,0:18:03.84,Gen_Main,FERN,0000,0000,0000,,La primera vez\Nque entré en una mazmorra,
+Dialogue: 0,0:18:04.93,0:18:10.33,Gen_Main,FERN,0000,0000,0000,,la señorita Frieren sonrió\Nmientras recogía cachivaches mágicos.
+Dialogue: 0,0:18:15.82,0:18:17.78,Gen_Main,FERN,0000,0000,0000,,Y me contagió su sonrisa.
+Dialogue: 0,0:18:18.66,0:18:22.94,Gen_Main,FERN,0000,0000,0000,,La acompaño en la senda de la magia
+Dialogue: 0,0:18:23.35,0:18:26.10,Gen_Main,FERN,0000,0000,0000,,porque me gusta verla feliz.
+Dialogue: 0,0:18:30.04,0:18:31.86,Gen_Main,FERN,0000,0000,0000,,Deberíamos ir avanzando.
+Dialogue: 0,0:18:37.09,0:18:40.55,Gen_Main,SENSE,0000,0000,0000,,Al final he hecho bien\Nen seguiros a vosotras.
+Dialogue: 0,0:18:41.26,0:18:46.06,Gen_Main,SENSE,0000,0000,0000,,Explorar esta atroz mazmorra\Npuede resultar divertido y todo.
+Dialogue: 0,0:19:10.46,0:19:12.02,Gen_Main,SCHARF,0000,0000,0000,,El ambiente está distinto.
+Dialogue: 0,0:19:13.08,0:19:15.45,Gen_Main,WIRBEL,0000,0000,0000,,Lo mismo el fondo está cerca.
+Dialogue: 0,0:19:18.38,0:19:19.38,Gen_Main,EHRE,0000,0000,0000,,Wirbel.
+Dialogue: 0,0:19:19.88,0:19:21.80,Gen_Main,WIRBEL,0000,0000,0000,,¿Qué pasa? ¿Ya no puedes ca…?
+Dialogue: 0,0:19:21.97,0:19:23.51,Gen_Main,EHRE,0000,0000,0000,,Me han inmovilizado.
+Dialogue: 0,0:19:23.68,0:19:26.38,Gen_Main,EHRE,0000,0000,0000,,Hay tres magos\Ncon su poder mágico oculto.
+Dialogue: 0,0:19:26.56,0:19:27.89,Gen_Main,EHRE,0000,0000,0000,,Es una emboscada.
+Dialogue: 0,0:19:33.60,0:19:35.34,Gen_Main,WIRBEL,0000,0000,0000,,Scharf, anula su campo de visión.
+Dialogue: 0,0:19:35.56,0:19:37.94,Gen_Main,WIRBEL,0000,0000,0000,,Han usado\Nel hechizo Sorganeil contra Ehre.
+Dialogue: 0,0:19:38.11,0:19:39.14,Gen_Main,SCHARF,0000,0000,0000,,Me pongo a ello.
+Dialogue: 0,0:19:54.67,0:19:58.54,Gen_Main,WIRBEL,0000,0000,0000,,Ya veo que la Tumba del Rey Caído\Nes inexpugnable.
+Dialogue: 0,0:20:00.22,0:20:04.11,Gen_Main,WIRBEL,0000,0000,0000,,No esperaba encontrarme\Nalgo así en este lugar.
+Dialogue: 0,0:20:06.05,0:20:09.56,Gen_Main,WIRBEL,0000,0000,0000,,Scharf, a por el menda.\NEhre, tú a por Scharf.
+Dialogue: 0,0:20:10.02,0:20:11.85,Gen_Main,WIRBEL,0000,0000,0000,,Y yo me encargo de Ehre.
+Dialogue: 0,0:20:13.69,0:20:14.95,Gen_Main,WIRBEL,0000,0000,0000,,A darle caña.
+Dialogue: 0,0:20:55.56,0:20:58.97,Gen_Main,DENKEN,0000,0000,0000,,Es una réplica hecha con magia.
+Dialogue: 0,0:20:59.86,0:21:02.46,Gen_Main,DENKEN,0000,0000,0000,,Será cosa de un demonio\No un monstruo.
+Dialogue: 0,0:21:03.61,0:21:08.74,Gen_Main,DENKEN,0000,0000,0000,,Pero nunca había visto\Nuna copia tan perfecta.
+Dialogue: 0,0:21:08.91,0:21:12.37,Gen_Main,DENKEN,0000,0000,0000,,Su poder mágico y habilidades\Neran idénticos a los tuyos, Laufen.
+Dialogue: 0,0:21:13.33,0:21:14.95,Gen_Main,DENKEN,0000,0000,0000,,Y también su comportamiento.
+Dialogue: 0,0:21:15.12,0:21:18.37,Gen_Main,DENKEN,0000,0000,0000,,Quizá nos hayan copiado\Nhasta los recuerdos.
+Dialogue: 0,0:21:19.63,0:21:21.67,Gen_Main,LAUFEN,0000,0000,0000,,Eso no me hace ninguna gracia.
+Dialogue: 0,0:21:22.55,0:21:27.59,Gen_Main,RICHTER,0000,0000,0000,,Al menos se les puede distinguir\Nde los verdaderos a simple vista.
+Dialogue: 0,0:21:28.55,0:21:31.90,Gen_Main,RICHTER,0000,0000,0000,,Así no hay riesgo\Nde que nos ataquemos entre nosotros.
+Dialogue: 0,0:21:32.52,0:21:38.02,Gen_Main,METHODE,0000,0000,0000,,Si el responsable del hechizo\Npuede manejar varias réplicas a la vez,
+Dialogue: 0,0:21:38.19,0:21:40.55,Gen_Main,METHODE,0000,0000,0000,,la cosa se complica mucho más.
+Dialogue: 0,0:21:43.19,0:21:47.19,Gen_Main,DENKEN,0000,0000,0000,,El caso es que hemos hecho bien\Nen trabajar en equipo.
+Dialogue: 0,0:21:50.91,0:21:53.52,Gen_Main,DENKEN,0000,0000,0000,,Nos ofrece más opciones\Npara plantarles cara.
+Dialogue: 0,0:22:18.81,0:22:22.06,Gen_Main,RICHTER,0000,0000,0000,,Denken, ¿a esta\Ntambién podemos plantarle cara?
+Dialogue: 0,0:22:28.11,0:22:32.77,Gen_Main,DENKEN,0000,0000,0000,,Lo único que puedo decir es que,\Nsi esto no fuera un examen,
+Dialogue: 0,0:22:32.95,0:22:35.80,Gen_Main,DENKEN,0000,0000,0000,,ya habría roto mi frasco\Nhace un buen rato.
+Dialogue: 0,0:24:16.85,0:24:19.98,Cart_C_Tim,CARTEL,0000,0000,0000,,{\b0\fad(800,0)\bord1\blur0.6\fs18\pos(320,251)}Traducción: Iván Fraile Ramos\NEdición: Álvaro Jimeno\NControl de calidad: Nicolás Sepúlveda{\b1}
+Dialogue: 0,0:24:20.48,0:24:23.77,Gen_Main,DENKEN,0000,0000,0000,,-¿Qué hacemos ahora?\N-Huele bien.
+Dialogue: 0,0:24:21.39,0:24:26.40,Gen_Main_Up,ÜBEL/ID,0000,0000,0000,,-Ganará quien tenga más suerte.\N-¿Quieres mirarme a los ojos?
+Dialogue: 0,0:24:25.84,0:24:28.10,Gen_Main,BLEI,0000,0000,0000,,-No es imposible.\N-¿Cuánto tiempo necesitas?
+Dialogue: 0,0:24:27.52,0:24:29.98,Cart_A_Tim,CARTEL,0000,0000,0000,,{\fsp1\b0\fad(500,0)\pos(320,80)\bord0\c&H201B1C&\blur5\t(0,271,\blur0)\t(312,1188,\c&HFFFFFF&)\t(\fsp0)}Episodio 24\N{\fs30}Copias perfectas
+Dialogue: 0,0:24:28.27,0:24:30.03,Gen_Main,GENAU,0000,0000,0000,,Son copias perfectas.

@@ -1,0 +1,44 @@
+[Script Info]
+ScaledBorderAndShadow: yes
+Title: Deutsch
+Original Script: cr_de  [http://www.crunchyroll.com/user/cr_de]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Internal,Arial,23,&H00FFFFFF,&H000000FF,&H001E0200,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Overlap,Arial,23,&H00F3EDE3,&H000000FF,&H00362B17,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Flashback,Arial,23,&H00F7ECEB,&H000000FF,&H004D0701,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: TypePlaceholder,Verdana,19,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,8,0010,0010,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:33.26,0:00:42.32,TypePlaceholder,Type,0000,0000,0000,,{\fnGeorgia\fsp1\fad(0,550)\pos(320,245)\c&HFFFFFF&\t(1000,4450,\c&HEEC36B&)\t(6300,7500,\c&HEAD347&)}Nach dem Ende der Reise
+Dialogue: 0,0:01:42.99,0:01:46.00,TypePlaceholder,Type,0000,0000,0000,,{\fnGeorgia\an3\c&HFFFFFF&\pos(560,280)}Episode 6   Der Held des Dorfes
+Dialogue: 0,0:12:44.49,0:12:49.99,TypePlaceholder,Type,0000,0000,0000,,{\fad(675,0)\fs15\an9\c&HFFFFFF&\pos(480,41)}28 Jahre nach dem Tod\Nvom Helden Himmel.\NDie Festungsstadt Wahl\Nin der Riegel-Schlucht\Nder Zentralen Länder.
+Dialogue: 0,0:22:51.05,0:22:56.60,TypePlaceholder,Type,0000,0000,0000,,{\fad(750,575)\an4\fnGeorgia\fs10\an1\pos(380,180)}Übersetzung:\N{\fs12}Sascha Berkel\N\N{\fs10}Spotting, Revision & Typesetting:\N{\fs12}Jörg Bauer\N\N{\fs10}Qualitätskontrolle:\N{\fs12}Christina Rinnerthaler\N\N{\fs10}Projektleitung:\N{\fs12}Tobias Philippi
+Dialogue: 0,0:24:20.52,0:24:22.73,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs23\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(215.333,74,220.333,94)}Es tut weh.
+Dialogue: 0,0:24:20.77,0:24:23.02,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(415.333,200,410.333,200)}Menschen müssen immer so übertreiben.
+Dialogue: 0,0:24:21.02,0:24:22.94,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1230,0,2,\blur10)\move(337.333,41.333,337.333,56.333)}Vor\Nzehn\NJahren
+Dialogue: 0,0:24:21.93,0:24:24.15,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs25\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(67.333,104.667,87.333,124.667)}Mama\N…
+Dialogue: 0,0:24:21.93,0:24:24.52,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(323.333,112.667,323.333,127.667)}starb er\Nim Kampf\Ngegen\NAura.
+Dialogue: 0,0:24:22.77,0:24:25.48,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(454.667,166,444.667,176)}Heute\NNacht ist\Ndas Fest der\NBefreiung.
+Dialogue: 0,0:24:23.44,0:24:25.73,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(262,89.333,267,99.333)}Dann\Nwären\Nwir
+Dialogue: 0,0:24:24.44,0:24:26.61,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(270,184,270,194)}genau\Nwie die\NDämonen.
+Dialogue: 0,0:24:24.69,0:24:26.61,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs28\t(\fs-2)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1130,0,2,\blur10)\move(426,86.667,412,102.667)}Sie\Nkönnen\Nsprechen.
+Dialogue: 0,0:24:25.81,0:24:27.52,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(830,0,2,\blur10)\move(557.333,138,537.333,148)}Was\Nmich inte-\Nressiert
+Dialogue: 0,0:24:26.27,0:24:27.86,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(850,0,2,\blur10)\move(562,190,542,195)}ist diese\NMagierin.
+Dialogue: 0,0:24:26.56,0:24:27.94,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs14\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(930,0,2,\blur10)\move(98,136,113,141)}Er ist\Nwirklich\Nnervig.
+Dialogue: 0,0:24:27.48,0:24:29.94,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,0)\fnGeorgia\fsp1.5\fsp2\t(0.3,\fsp0)\blur10\t(10,300,\blur0)\pos(320,182)\t(250,750,\c&HE2E2E2&)}Episode 7\N\N\N\N\N\N\N\N\N{\fs+3}Wie aus einem Märchen

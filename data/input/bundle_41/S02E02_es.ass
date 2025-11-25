@@ -1,0 +1,501 @@
+[Script Info]
+Title: [Erai-raws] Español (América Latina)
+ScriptType: v4.00+
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Gen_Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Gen_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Gen_Main_Up,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00090909,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Cart_A_Tre,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_A_Verd,Verdana,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,110,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_C_Verd,Verdana,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_TitleNumber,Verdana,20,&H0006C5F2,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,110,0,0,1,3,0,2,0030,0030,0020,1
+Style: Cart_TitleName,Verdana,26,&H00E4DCD5,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,110,0,0,1,3,0,2,0030,0030,0020,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:02.48,Cart_A_Verd,CARTEL,0000,0000,0000,,{\p1\bord0\an4\fscx230\fscy32\blur1\c&HEEEDF0&\pos(369.85,315.69)}m 0 0 l 100 0 100 100 0 100{\p0}
+Dialogue: 2,0:00:00.00,0:00:02.48,Cart_C_Verd,CARTEL,0000,0000,0000,,{\bord0\an5 \fscx80\fs20\pos(483.69,312.62)\c&H313236&}Ruinas de los Pilares de Alleyne
+Dialogue: 0,0:00:01.48,0:00:04.73,Gen_Main_Up,Tino,0000,0000,0000,,¡Maestro, es por aquí!
+Dialogue: 0,0:00:05.11,0:00:07.74,Gen_Main,Asesinillo/Krai,0000,0000,0000,,-Matar, matar.\N-Vaya, ya veo.
+Dialogue: 0,0:00:08.53,0:00:11.23,Gen_Main,Krai,0000,0000,0000,,Este agujero no estaba antes.
+Dialogue: 0,0:00:11.32,0:00:12.34,Gen_Main,Tino,0000,0000,0000,,Exacto.
+Dialogue: 0,0:00:12.41,0:00:16.61,Gen_Main,Tino,0000,0000,0000,,Lo vi cuando me envió\Na buscar reliquias y me preocupa.
+Dialogue: 0,0:00:16.70,0:00:17.88,Gen_Main,Tino,0000,0000,0000,,¿Qué opina?
+Dialogue: 0,0:00:17.96,0:00:20.49,Gen_Main,Tino,0000,0000,0000,,¿Encontraremos más reliquias ahí?
+Dialogue: 0,0:00:20.58,0:00:25.63,Gen_Main,Krai,0000,0000,0000,,Si es una anomalía de la cámara\Ndel tesoro, podría haber algo…
+Dialogue: 0,0:00:25.96,0:00:28.62,Gen_Main,Krai,0000,0000,0000,,Aunque no tengo muchas esperanzas.
+Dialogue: 0,0:00:28.72,0:00:31.49,Gen_Main,Sitri,0000,0000,0000,,Tampoco siento\Nninguna alteración en el maná.
+Dialogue: 0,0:00:31.59,0:00:33.58,Gen_Main,Krai,0000,0000,0000,,Supongo que vinimos en vano.
+Dialogue: 0,0:00:33.68,0:00:35.60,Gen_Main,Krai,0000,0000,0000,,Siento haberte traído, Sitri.
+Dialogue: 0,0:00:35.73,0:00:36.89,Gen_Main,Sitri,0000,0000,0000,,No te preocupes.
+Dialogue: 0,0:00:36.97,0:00:41.55,Gen_Main,Sitri,0000,0000,0000,,Aquí hay conejos de arena,\Nasí que necesitabas escolta.
+Dialogue: 0,0:00:41.65,0:00:42.65,Gen_Main_Up,Killiam,0000,0000,0000,,¿Matar, matar?
+Dialogue: 0,0:00:43.81,0:00:46.65,Gen_Italics,Krai(M),0000,0000,0000,,Oye, hasta yo puedo\Nderrotarlos de uno en uno.
+Dialogue: 0,0:00:48.24,0:00:49.64,Gen_Main,Tino,0000,0000,0000,,¡Maestro!
+Dialogue: 0,0:00:49.74,0:00:53.85,Gen_Main,Tino,0000,0000,0000,,Creo que si investigamos este agujero,\Npodríamos tener suerte.
+Dialogue: 0,0:00:53.95,0:00:55.40,Gen_Main,Krai,0000,0000,0000,,No hace falta.
+Dialogue: 0,0:00:55.49,0:00:56.80,Gen_Main,Tino,0000,0000,0000,,¡No pasa nada!
+Dialogue: 0,0:00:56.87,0:00:58.11,Gen_Main,Tino,0000,0000,0000,,¡Iré a explorarlo!
+Dialogue: 0,0:01:02.75,0:01:07.27,Gen_Italics,Krai(M),0000,0000,0000,,Es raro encontrar reliquias\Nen zonas subterráneas…
+Dialogue: 0,0:01:07.34,0:01:09.65,Gen_Italics,Krai(M),0000,0000,0000,,En fin, si ella quiere ir, que vaya.
+Dialogue: 0,0:01:09.72,0:01:10.89,Gen_Main,Sitri,0000,0000,0000,,Krai.
+Dialogue: 0,0:01:11.51,0:01:16.11,Gen_Main,Sitri,0000,0000,0000,,Esto lo construyó el gólem que\Ncompraste en la subasta del otro día.
+Dialogue: 0,0:01:17.52,0:01:20.51,Gen_Main,Sitri,0000,0000,0000,,Ahí abajo hay una vieja base\Nde Noctus Cochlear.
+Dialogue: 0,0:01:20.60,0:01:22.69,Gen_Main,Sitri,0000,0000,0000,,Por eso lo construyeron.
+Dialogue: 0,0:01:22.98,0:01:24.94,Gen_Main,Krai,0000,0000,0000,,Vaya, comprendo.
+Dialogue: 0,0:01:25.27,0:01:28.43,Gen_Italics,Krai(M),0000,0000,0000,,Como siempre, Sitri lo sabe todo.
+Dialogue: 0,0:01:28.53,0:01:33.37,Gen_Main,Sitri,0000,0000,0000,,La entrada está oculta como\Nuna madriguera de conejos de arena.
+Dialogue: 0,0:01:33.45,0:01:35.65,Gen_Main,Sitri,0000,0000,0000,,Ya que estamos, ¿le echamos un vistazo?
+Dialogue: 0,0:01:36.36,0:01:37.44,Gen_Main,Krai,0000,0000,0000,,¿Conejos de…?
+Dialogue: 0,0:01:37.54,0:01:39.08,Gen_Italics,Narrator,0000,0000,0000,,No se los debe mencionar.
+Dialogue: 0,0:01:39.16,0:01:42.14,Gen_Italics,Narrator,0000,0000,0000,,Son los nombres de aquellos malditos.
+Dialogue: 0,0:01:42.21,0:01:43.65,Gen_Italics,Narrator,0000,0000,0000,,No se los debe olvidar.
+Dialogue: 0,0:01:43.75,0:01:47.17,Gen_Italics,Narrator,0000,0000,0000,,Con el tiempo se los considerará\Nlos más siniestros.
+Dialogue: 0,0:01:47.25,0:01:48.86,Gen_Italics,Narrator,0000,0000,0000,,"Almas Atormentadas".
+Dialogue: 0,0:01:48.96,0:01:51.24,Gen_Italics,Narrator,0000,0000,0000,,Esta es la heroica leyenda\Nde Krai Andrey,
+Dialogue: 0,0:01:51.34,0:01:56.34,Gen_Italics,Narrator,0000,0000,0000,,líder del grupo invencible\Nque fascinó a dioses y demonios,
+Dialogue: 0,0:01:56.43,0:01:58.96,Gen_Italics,Narrator,0000,0000,0000,,una sencilla historia\Nrepleta de paz y amor.
+Dialogue: 0,0:01:59.06,0:02:00.13,Gen_Main,Conejo/Asesinillo,0000,0000,0000,,-¡Cone!\N-Matar.
+Dialogue: 0,0:02:00.22,0:02:01.68,Gen_Main,Conejo/Asesinillo,0000,0000,0000,,-¡Cone, cone!\N-Matar, matar.
+Dialogue: 0,0:02:01.78,0:02:03.36,Gen_Main,Conejo/Asesinillo,0000,0000,0000,,-¡Cone, cone!\N-Matar, matar.
+Dialogue: 0,0:02:03.44,0:02:06.13,Gen_Main,Sitri/Asesinillo,0000,0000,0000,,-Asesinito, hora de volver.\N-Matar, matar, matar.
+Dialogue: 0,0:02:05.47,0:02:09.48,Cart_TitleNumber,CARTEL,0000,0000,0000,,{\pos(320,100)}Episodio 15
+Dialogue: 0,0:02:05.47,0:02:09.48,Cart_TitleName,CARTEL,0000,0000,0000,,{\pos(320,230)}En tal caso, preferiría estar en otra parte
+Dialogue: 0,0:02:06.23,0:02:07.76,Gen_Main_Up,SandRabbits,0000,0000,0000,,¡Cone, cone!
+Dialogue: 0,0:02:06.23,0:02:08.93,Gen_Main,Krai,0000,0000,0000,,"En tal caso,\Npreferiría estar en otra parte".
+Dialogue: 0,0:02:46.19,0:02:47.42,Gen_Main,Sitri,0000,0000,0000,,Aquí está.
+Dialogue: 0,0:02:47.52,0:02:48.73,Gen_Main,Krai,0000,0000,0000,,¿Aquí?
+Dialogue: 0,0:02:49.06,0:02:51.84,Gen_Main,Krai,0000,0000,0000,,Parece una madriguera normal.
+Dialogue: 0,0:02:51.94,0:02:53.33,Gen_Main,Sitri,0000,0000,0000,,¿Entramos?
+Dialogue: 0,0:02:53.82,0:02:57.32,Gen_Main,Sitri,0000,0000,0000,,Las instalaciones\Nde la Torre Akáshica seguirán ahí.
+Dialogue: 0,0:03:03.33,0:03:05.73,Gen_Main,Alekko,0000,0000,0000,,¡Eureka, eureka!
+Dialogue: 0,0:03:05.83,0:03:10.10,Gen_Main,Alekko,0000,0000,0000,,¡Eureka, eureka, eureka!
+Dialogue: 0,0:03:10.17,0:03:13.26,Gen_Main,Alekko,0000,0000,0000,,¡Este es un descubrimiento histórico!
+Dialogue: 0,0:03:13.34,0:03:18.68,Gen_Main,Alekko,0000,0000,0000,,Un descubrimiento que cambiará todo\Nlo que sabemos de los conejos de arena.
+Dialogue: 0,0:03:18.76,0:03:19.88,Gen_Main,Alekko,0000,0000,0000,,¿Eh?
+Dialogue: 0,0:03:19.97,0:03:22.21,Gen_Main,Alekko,0000,0000,0000,,¿Quiénes son ustedes?
+Dialogue: 0,0:03:22.31,0:03:25.14,Gen_Main,Krai,0000,0000,0000,,Eso íbamos a preguntar nosotros…
+Dialogue: 0,0:03:26.44,0:03:28.34,Gen_Main,Alekko,0000,0000,0000,,Siento no haberme presentado.
+Dialogue: 0,0:03:28.44,0:03:29.89,Gen_Main,Alekko,0000,0000,0000,,Yo soy…
+Dialogue: 0,0:03:29.98,0:03:32.74,Gen_Main,Krai,0000,0000,0000,,¿Laboratorio de Investigación\Nde Conejos de Arena?
+Dialogue: 0,0:03:32.82,0:03:37.14,Gen_Main,Alekko,0000,0000,0000,,Exacto, me llamo Alekko.\NLlámenme "Buscaconejos".
+Dialogue: 0,0:03:37.24,0:03:38.72,Gen_Main,Krai,0000,0000,0000,,¿Buscaconejos?
+Dialogue: 0,0:03:40.99,0:03:43.00,Gen_Main,Alekko,0000,0000,0000,,Es normal que no nos conozcan.
+Dialogue: 0,0:03:43.08,0:03:45.53,Gen_Main,Alekko,0000,0000,0000,,Somos muy reservados.
+Dialogue: 0,0:03:47.00,0:03:48.17,Gen_Main,Alekko,0000,0000,0000,,¡Menos hoy!
+Dialogue: 0,0:03:48.25,0:03:51.49,Gen_Main,Alekko,0000,0000,0000,,¡Vine a hacer\Nuna investigación de campo!
+Dialogue: 0,0:03:51.59,0:03:54.92,Gen_Main,Alekko,0000,0000,0000,,¡Hice un descubrimiento increíble!
+Dialogue: 0,0:03:55.01,0:03:57.76,Gen_Main,Alekko,0000,0000,0000,,¿Quieren saberlo?\NSe mueren por saberlo, ¿eh?
+Dialogue: 0,0:03:57.91,0:03:58.91,Gen_Main,Krai,0000,0000,0000,,Qué cerca.
+Dialogue: 0,0:03:59.01,0:04:00.68,Gen_Main,Alekko,0000,0000,0000,,¿Verdad?
+Dialogue: 0,0:04:00.76,0:04:03.01,Gen_Main,Krai,0000,0000,0000,,Bueno, está bien…
+Dialogue: 0,0:04:03.60,0:04:04.63,Gen_Main,Tino,0000,0000,0000,,¡Bien, bien!
+Dialogue: 0,0:04:04.72,0:04:06.95,Gen_Main,Tino,0000,0000,0000,,¡Descubrir reliquias y ruedas de prensa!
+Dialogue: 0,0:04:07.02,0:04:09.65,Gen_Main,Tino,0000,0000,0000,,¡El maestro estará encantado!
+Dialogue: 0,0:04:09.73,0:04:12.31,Gen_Main,Tino,0000,0000,0000,,¡Yo! ¡El maestro y yo!
+Dialogue: 0,0:04:12.40,0:04:13.60,Gen_Main,Tino,0000,0000,0000,,¡Maestro!
+Dialogue: 0,0:04:14.98,0:04:16.82,Gen_Main,Alekko,0000,0000,0000,,¡Miren esto!
+Dialogue: 0,0:04:16.90,0:04:20.06,Gen_Main,Alekko,0000,0000,0000,,Es una madriguera increíble.
+Dialogue: 0,0:04:20.16,0:04:22.82,Gen_Main,Krai/Alekko,0000,0000,0000,,-¿Madriguera?\N-Sí, es una madriguera.
+Dialogue: 0,0:04:22.91,0:04:26.03,Gen_Main,Alekko,0000,0000,0000,,¡Es un descubrimiento increíble!
+Dialogue: 0,0:04:26.12,0:04:30.21,Gen_Main,Alekko,0000,0000,0000,,Siempre pensamos que los conejos\Nde arena eran muy inteligentes,
+Dialogue: 0,0:04:30.29,0:04:33.53,Gen_Main,Alekko,0000,0000,0000,,¡pero tienen\Nuna civilización subterránea!
+Dialogue: 0,0:04:33.60,0:04:34.70,Gen_Main,Alekko,0000,0000,0000,,Y ahora…
+Dialogue: 0,0:04:34.80,0:04:36.05,Gen_Main,Alekko,0000,0000,0000,,esto…
+Dialogue: 0,0:04:36.13,0:04:38.72,Gen_Main,Alekko,0000,0000,0000,,¡lo demuestra con claridad!
+Dialogue: 0,0:04:39.63,0:04:42.72,Gen_Main,Alekko,0000,0000,0000,,¿Y ese enorme agujero en las ruinas?
+Dialogue: 0,0:04:42.80,0:04:45.16,Gen_Main,Alekko,0000,0000,0000,,¡Es porque apareció Arena Rex,
+Dialogue: 0,0:04:45.31,0:04:48.13,Gen_Main,Alekko,0000,0000,0000,,el rey legendario\Nde los conejos de arena!
+Dialogue: 0,0:04:48.31,0:04:51.18,Gen_Main,Alekko,0000,0000,0000,,¿Saben qué significa eso?
+Dialogue: 0,0:04:51.27,0:04:52.72,Gen_Main,Krai,0000,0000,0000,,Ni idea…
+Dialogue: 0,0:04:52.81,0:04:56.51,Gen_Main,Alekko,0000,0000,0000,,¡Que esta es la capital\Nde los conejos de arena!
+Dialogue: 0,0:04:56.61,0:04:58.35,Gen_Main,Alekko,0000,0000,0000,,¡Es su tierra santa!
+Dialogue: 0,0:04:58.44,0:04:59.97,Gen_Main,Alekko,0000,0000,0000,,¡Eureka!
+Dialogue: 0,0:05:01.74,0:05:03.01,Gen_Main,Alekko,0000,0000,0000,,Ya sé.
+Dialogue: 0,0:05:03.45,0:05:07.23,Gen_Main,Alekko,0000,0000,0000,,Los invitaré a unas brochetas\Nde conejo de arena.
+Dialogue: 0,0:05:07.33,0:05:08.62,Gen_Italics,Krai,0000,0000,0000,,¿Te lo vas a comer?
+Dialogue: 0,0:05:09.71,0:05:11.41,Gen_Main,Sitri,0000,0000,0000,,Es muy gracioso,
+Dialogue: 0,0:05:11.50,0:05:15.20,Gen_Main,Sitri,0000,0000,0000,,pero dudo que los conejos de arena\Ntengan una civilización.
+Dialogue: 0,0:05:15.29,0:05:17.01,Gen_Main,Sitri,0000,0000,0000,,No son seres subterráneos.
+Dialogue: 0,0:05:17.09,0:05:19.01,Gen_Main,Krai,0000,0000,0000,,Sí, es verdad.
+Dialogue: 0,0:05:19.09,0:05:21.76,Gen_Italics,Krai(M),0000,0000,0000,,¿Cómo? ¿De qué habla?
+Dialogue: 0,0:05:25.97,0:05:31.31,Gen_Main,Alekko,0000,0000,0000,,Los conejos de arena están ricos\Nen estofado o asados con hierbas.
+Dialogue: 0,0:05:31.39,0:05:34.27,Gen_Main,Alekko,0000,0000,0000,,Les mostraré los frutos\Nde nuestra investigación.
+Dialogue: 0,0:05:35.06,0:05:38.31,Gen_Main,Krai,0000,0000,0000,,¿Investigación de cómo comerlos?
+Dialogue: 0,0:05:43.49,0:05:45.28,Gen_Main,Tino/Krai,0000,0000,0000,,-¡Maestro!\N-¿Tino?
+Dialogue: 0,0:05:45.37,0:05:50.03,Gen_Main,Tino,0000,0000,0000,,¡Maestro, ayúdame!
+Dialogue: 0,0:05:51.12,0:05:54.72,Gen_Main,Alekko,0000,0000,0000,,¡Vaya, otro eureka!
+Dialogue: 0,0:05:54.79,0:05:56.79,Gen_Main,Alekko,0000,0000,0000,,¡El rey de los conejos de arena,
+Dialogue: 0,0:05:56.88,0:05:58.55,Gen_Main,Alekko,0000,0000,0000,,Arena Rex!
+Dialogue: 0,0:05:58.80,0:06:01.37,Gen_Main,Alekko,0000,0000,0000,,¡Es maravilloso!
+Dialogue: 0,0:06:01.47,0:06:04.05,Gen_Main,Alekko,0000,0000,0000,,¡Me alegro de ser un buscaconejos!
+Dialogue: 0,0:06:04.13,0:06:06.54,Gen_Main,Tino,0000,0000,0000,,¡Maestro, esta prueba es muy cruel!
+Dialogue: 0,0:06:06.64,0:06:10.32,Gen_Main_Up,Tino/Alekko,0000,0000,0000,,-¡Me engañó de nuevo!\N-¡Deja de correr!
+Dialogue: 0,0:06:07.47,0:06:10.74,Gen_Main,Krai,0000,0000,0000,,No sabía que los conejos de arena\Npudieran crecer tanto.
+Dialogue: 0,0:06:10.39,0:06:14.06,Gen_Main_Up,Alekko,0000,0000,0000,,¡Eureka! ¡Eureka!
+Dialogue: 0,0:06:10.81,0:06:12.88,Gen_Main,Sitri,0000,0000,0000,,Bueno, son monstruos.
+Dialogue: 0,0:06:15.31,0:06:17.28,Gen_Main,Tino,0000,0000,0000,,¡Estoy perdida!
+Dialogue: 0,0:06:17.90,0:06:20.82,Gen_Main,Eva,0000,0000,0000,,Krai, una carta de agradecimiento\Nde la casa Gladis.
+Dialogue: 0,0:06:20.90,0:06:24.08,Gen_Main,Eva,0000,0000,0000,,Seguramente por el asunto\Ncon aquella máscara.
+Dialogue: 0,0:06:24.57,0:06:27.31,Gen_Main,Krai,0000,0000,0000,,Bien, ponla por ahí.
+Dialogue: 0,0:06:27.41,0:06:29.72,Gen_Main,Eva,0000,0000,0000,,Por favor, ábrela.
+Dialogue: 0,0:06:29.79,0:06:34.32,Gen_Main,Eva,0000,0000,0000,,Ya tienes una pila enorme\Nde cartas por leer.
+Dialogue: 0,0:06:34.42,0:06:37.84,Gen_Main,Krai,0000,0000,0000,,Ábrelas y envía\Nuna respuesta genérica.
+Dialogue: 0,0:06:37.92,0:06:41.59,Gen_Main,Krai,0000,0000,0000,,Por favor,\Nrechaza cualquier trabajo o invitación.
+Dialogue: 0,0:06:41.67,0:06:43.59,Gen_Main,Krai,0000,0000,0000,,Como ves, estoy ocupado.
+Dialogue: 0,0:06:44.05,0:06:47.09,Gen_Main,Eva,0000,0000,0000,,Pero si tienes la agenda vacía.
+Dialogue: 0,0:06:47.18,0:06:50.10,Gen_Main,Krai,0000,0000,0000,,Tengo que dejar espacio libre\Npor si acaso.
+Dialogue: 0,0:06:50.18,0:06:54.10,Gen_Main,Krai,0000,0000,0000,,Sí, ahora empiezo\Na imaginarlo en detalle.
+Dialogue: 0,0:06:54.18,0:06:56.44,Gen_Main,Eva,0000,0000,0000,,Por cierto, ¿de qué se trata esto?
+Dialogue: 0,0:06:56.52,0:06:58.74,Gen_Main,Eva,0000,0000,0000,,¿Acaso tienes una reliquia nueva?
+Dialogue: 0,0:06:58.81,0:07:03.37,Gen_Main,Krai,0000,0000,0000,,No, no, es una\Nque encontró Tino hace tiempo.
+Dialogue: 0,0:07:03.82,0:07:06.76,Gen_Main,Krai,0000,0000,0000,,Matthis al fin terminó de analizarla.
+Dialogue: 0,0:07:06.86,0:07:09.12,Gen_Main,Krai,0000,0000,0000,,Se llama "Espejismo Bailarín".
+Dialogue: 0,0:07:07.49,0:07:09.12,Cart_A_Verd,CARTEL,0000,0000,0000,,{\fad(400,0)\bord3\pos(320,4)\c&H252726&\3c&HDBDFDE&\fs36}Espejismo Bailarín
+Dialogue: 0,0:07:09.83,0:07:16.55,Gen_Main,Krai,0000,0000,0000,,Permite crear y controlar una ilusión\Nen un radio de 2.4 metros.
+Dialogue: 0,0:07:16.62,0:07:20.63,Gen_Main,Krai,0000,0000,0000,,No hay muchas reliquias\Nque permitan crear ilusiones.
+Dialogue: 0,0:07:20.71,0:07:23.62,Gen_Main,Krai,0000,0000,0000,,Puedes proyectarla donde quieras.
+Dialogue: 0,0:07:23.71,0:07:24.93,Gen_Main,Krai,0000,0000,0000,,¿Lo ves?
+Dialogue: 0,0:07:25.59,0:07:27.63,Gen_Main,Eva,0000,0000,0000,,¡Oye, deja eso!
+Dialogue: 0,0:07:27.72,0:07:29.25,Gen_Main,Krai,0000,0000,0000,,Ah, vaya.
+Dialogue: 0,0:07:31.14,0:07:34.39,Gen_Main,Krai,0000,0000,0000,,Tengo que darle las gracias a Tino.
+Dialogue: 0,0:07:41.73,0:07:43.09,Gen_Main,Sitri,0000,0000,0000,,¿Cuál es la situación?
+Dialogue: 0,0:07:43.19,0:07:44.26,Gen_Main,Liz,0000,0000,0000,,Mala.
+Dialogue: 0,0:07:44.36,0:07:48.74,Gen_Main,Liz,0000,0000,0000,,Utilicé tu agua con colorante,\Npero no dicen quién los contrató.
+Dialogue: 0,0:07:48.82,0:07:50.68,Gen_Main,Liz,0000,0000,0000,,Parece que no saben nada.
+Dialogue: 0,0:07:50.78,0:07:55.03,Gen_Main,Sitri,0000,0000,0000,,Los cazadores rojos solo quieren\Ndinero y trabajan para cualquiera.
+Dialogue: 0,0:07:55.12,0:07:58.28,Gen_Main,Liz,0000,0000,0000,,Son basura por querer\Nhacer dinero rápido.
+Dialogue: 0,0:07:58.37,0:08:02.01,Gen_Main,Sitri,0000,0000,0000,,Será alguien encubierto en el Instituto\Nde Investigación de Reliquias.
+Dialogue: 0,0:08:02.09,0:08:07.17,Gen_Main,Sitri,0000,0000,0000,,Olvidemos esto y sigamos con\Nlos remanentes de la Torre Akáshica.
+Dialogue: 0,0:08:07.26,0:08:12.30,Gen_Main,Liz,0000,0000,0000,,Bueno, con estos tipos atrapados,\NGreg no correrá peligro de momento.
+Dialogue: 0,0:08:12.39,0:08:17.06,Gen_Main,Sitri,0000,0000,0000,,Lo siguen por ahí y hasta ha llamado\Nla atención de algunos nobles.
+Dialogue: 0,0:08:18.73,0:08:21.32,Gen_Main,Sitri,0000,0000,0000,,La ansiedad le puede…
+Dialogue: 0,0:08:21.40,0:08:23.79,Gen_Main,Liz,0000,0000,0000,,¿Y qué hacemos entonces con estos?
+Dialogue: 0,0:08:23.86,0:08:27.08,Gen_Main,Liz,0000,0000,0000,,Necesitabas material\Npara tus investigaciones, ¿no?
+Dialogue: 0,0:08:28.40,0:08:30.80,Gen_Main,Sitri,0000,0000,0000,,Quería unos magos.
+Dialogue: 0,0:08:30.86,0:08:32.39,Gen_Main,Liz,0000,0000,0000,,¿Me deshago de ellos?
+Dialogue: 0,0:08:33.16,0:08:37.89,Gen_Main,Sitri,0000,0000,0000,,Pero si hacen cualquier cosa,\Ntal vez me sean útiles.
+Dialogue: 0,0:08:37.96,0:08:39.57,Gen_Main,Sitri,0000,0000,0000,,Hola, chicos.
+Dialogue: 0,0:08:39.67,0:08:41.98,Gen_Main,Sitri,0000,0000,0000,,¿Qué les parecería trabajar para mí?
+Dialogue: 0,0:08:42.08,0:08:45.09,Gen_Main,Sitri,0000,0000,0000,,Solo si así lo desean.
+Dialogue: 0,0:08:45.17,0:08:48.62,Gen_Main,Liz,0000,0000,0000,,¿Qué? ¿Quién querría trabajar para ti?
+Dialogue: 0,0:08:48.72,0:08:50.70,Gen_Main,Liz,0000,0000,0000,,Eso no tiene futuro.
+Dialogue: 0,0:08:50.80,0:08:52.89,Gen_Main,Liz,0000,0000,0000,,Es mejor morirse.
+Dialogue: 0,0:08:52.97,0:08:54.12,Gen_Main,Liz,0000,0000,0000,,¿Verdad?
+Dialogue: 0,0:08:55.18,0:08:56.97,Gen_Main,Liz,0000,0000,0000,,¡Vamos, responde!
+Dialogue: 0,0:09:01.65,0:09:03.52,Gen_Main,Krai,0000,0000,0000,,Lo siento, Tino.
+Dialogue: 0,0:09:03.61,0:09:07.71,Gen_Main,Krai,0000,0000,0000,,No esperaba que apareciera\Nun conejo de arena tan grande.
+Dialogue: 0,0:09:07.78,0:09:10.12,Gen_Main,Tino,0000,0000,0000,,No se preocupe por mí, maestro.
+Dialogue: 0,0:09:10.20,0:09:13.78,Gen_Main,Tino,0000,0000,0000,,Es mi culpa por no ver\Nque era una de sus pruebas.
+Dialogue: 0,0:09:13.87,0:09:15.99,Gen_Main,Krai,0000,0000,0000,,Bueno, es que no lo era…
+Dialogue: 0,0:09:17.20,0:09:21.75,Gen_Main,Krai,0000,0000,0000,,No es para compensarte,\Npero te voy a dar una reliquia.
+Dialogue: 0,0:09:22.29,0:09:25.09,Gen_Main,Krai,0000,0000,0000,,Quería agradecerte lo del brazalete.
+Dialogue: 0,0:09:25.17,0:09:27.59,Gen_Main,Tino,0000,0000,0000,,No, no es necesario.
+Dialogue: 0,0:09:27.96,0:09:32.25,Gen_Main,Liz,0000,0000,0000,,Krai, que sea algo\Nque la haga muy fuerte.
+Dialogue: 0,0:09:32.34,0:09:33.61,Gen_Main,Tino,0000,0000,0000,,¡Liz!
+Dialogue: 0,0:09:33.68,0:09:38.02,Gen_Main,Liz,0000,0000,0000,,Ti es lo peor en los entrenamientos,\Nasí que necesita algo para compensarlo.
+Dialogue: 0,0:09:38.10,0:09:39.16,Gen_Main,Sitri,0000,0000,0000,,Es una buena idea.
+Dialogue: 0,0:09:39.22,0:09:43.77,Gen_Main,Sitri,0000,0000,0000,,Tal vez algo sencillo potencie\Nsus capacidades físicas.
+Dialogue: 0,0:09:43.85,0:09:46.27,Gen_Main,Tino,0000,0000,0000,,¡Oye, Liz…!
+Dialogue: 0,0:09:46.36,0:09:50.28,Gen_Main,Tino,0000,0000,0000,,A los cazadores que usan reliquias\Nlos repudian por inúti… ¡Ay!
+Dialogue: 0,0:09:50.99,0:09:55.27,Gen_Main,Liz,0000,0000,0000,,¡Tú eres escoria que huye\Nde un conejo de arena!
+Dialogue: 0,0:09:55.37,0:09:58.84,Gen_Main,Liz,0000,0000,0000,,¿Estás diciendo que no eres una inútil?
+Dialogue: 0,0:09:58.91,0:10:00.71,Gen_Main,Tino,0000,0000,0000,,¡¿Sitri?!
+Dialogue: 0,0:10:00.79,0:10:02.79,Gen_Main,Sitri,0000,0000,0000,,Lo siento. Se lo conté.
+Dialogue: 0,0:10:03.12,0:10:06.44,Gen_Main,Tino,0000,0000,0000,,¡Prometiste no hacerlo!
+Dialogue: 0,0:10:06.54,0:10:11.05,Gen_Italics,Krai(M),0000,0000,0000,,Es cierto. Tal vez Tino necesite algo\Nque la haga más fuerte.
+Dialogue: 0,0:10:11.13,0:10:13.34,Gen_Main,Krai,0000,0000,0000,,Probaremos un par de cosas.
+Dialogue: 0,0:10:13.43,0:10:14.55,Gen_Main,Tino,0000,0000,0000,,¿Maestro?
+Dialogue: 0,0:10:14.64,0:10:18.55,Gen_Main,Krai,0000,0000,0000,,Tengo algo que justamente\Npotencia tus habilidades físicas.
+Dialogue: 0,0:10:18.64,0:10:21.31,Gen_Main,Tino,0000,0000,0000,,Oh, genial. Entonces me encantaría…
+Dialogue: 0,0:10:23.14,0:10:24.61,Gen_Main,Sitri,0000,0000,0000,,Ah, eso.
+Dialogue: 0,0:10:24.69,0:10:25.85,Gen_Main,Liz,0000,0000,0000,,¡Genial, Ti!
+Dialogue: 0,0:10:25.94,0:10:29.32,Gen_Main,Tino,0000,0000,0000,,No, eso… Maestro, a ver…
+Dialogue: 0,0:10:29.40,0:10:31.98,Gen_Main,Krai,0000,0000,0000,,Es un poco fea, pero es efectiva.
+Dialogue: 0,0:10:32.07,0:10:36.31,Gen_Main,Krai,0000,0000,0000,,Esa chica noble se volvió tan fuerte\Nque casi vence a Ark y compañía.
+Dialogue: 0,0:10:36.41,0:10:41.42,Gen_Main,Tino,0000,0000,0000,,Maestro, haré lo posible\Npara volverme fuerte por mí misma.
+Dialogue: 0,0:10:41.50,0:10:43.86,Gen_Main,Tino,0000,0000,0000,,Por favor, esa máscara no,\Nme da mucho miedo…
+Dialogue: 0,0:10:43.96,0:10:47.54,Gen_Main,Tino/Máscara,0000,0000,0000,,-¡No, por favor!\N-Vaya, carne fresca.
+Dialogue: 0,0:10:47.63,0:10:50.98,Gen_Main,Mask,0000,0000,0000,,Siento el aroma de un espíritu fuerte.
+Dialogue: 0,0:10:51.05,0:10:55.33,Gen_Main,Máscara/Tino,0000,0000,0000,,-Libera tu furia, tu poder oculto.\N-¡Maestro, está maldita!
+Dialogue: 0,0:10:55.43,0:11:00.98,Gen_Main_Up,Tino/Liz,0000,0000,0000,,-¡Ayuda! ¡Liz, suéltame!\N-Ni hablar.
+Dialogue: 0,0:10:58.68,0:11:00.98,Gen_Main,Krai,0000,0000,0000,,Tranquila, no te va a doler.
+Dialogue: 0,0:11:01.06,0:11:04.34,Gen_Main,Máscara/Tino,0000,0000,0000,,-¡Hago evolucionar a la gente!\N-¡Qué asco!
+Dialogue: 0,0:11:04.43,0:11:05.63,Gen_Main,Sitri/Liz,0000,0000,0000,,-Diviértete.\N-Ve.
+Dialogue: 0,0:11:06.44,0:11:08.38,Gen_Italics,Tino,0000,0000,0000,,¡Qué asco! Qué asco… Qué asco…
+Dialogue: 0,0:11:12.28,0:11:13.36,Gen_Main,Sitri,0000,0000,0000,,Vaya.
+Dialogue: 0,0:11:13.69,0:11:15.67,Gen_Main,Krai,0000,0000,0000,,Tino, ¿cómo te sientes?
+Dialogue: 0,0:11:23.50,0:11:26.12,Gen_Main,Tino,0000,0000,0000,,He estado pensando…
+Dialogue: 0,0:11:26.21,0:11:31.00,Gen_Main,Tino,0000,0000,0000,,¿No se toman muchas confianzas\Ncon mi maestro?
+Dialogue: 0,0:11:31.29,0:11:34.17,Gen_Main,Tino,0000,0000,0000,,Ni tú, flacucha,
+Dialogue: 0,0:11:34.26,0:11:37.74,Gen_Main,Tino,0000,0000,0000,,ni tú, vieja de mierda…
+Dialogue: 0,0:11:37.84,0:11:40.16,Gen_Main,Tino,0000,0000,0000,,¡son dignas de mi maestro!
+Dialogue: 0,0:11:40.38,0:11:41.50,Gen_Main,Tino,0000,0000,0000,,¡Desaparezcan!
+Dialogue: 0,0:11:41.60,0:11:43.87,Gen_Main,Liz,0000,0000,0000,,Oh, vaya.
+Dialogue: 0,0:11:43.97,0:11:45.52,Gen_Main,Sitri,0000,0000,0000,,Vaya, vaya, Ti.
+Dialogue: 0,0:11:48.31,0:11:51.48,Gen_Main,Krai,0000,0000,0000,,Estás loca, Tino. Loca de remate.
+Dialogue: 0,0:11:54.65,0:11:56.65,Gen_Main,Gark,0000,0000,0000,,¡Me tienes harto, Krai!
+Dialogue: 0,0:11:56.74,0:11:59.38,Gen_Main,Gark,0000,0000,0000,,Te dije que era algo muy importante.
+Dialogue: 0,0:11:59.45,0:12:01.71,Gen_Main,Krai,0000,0000,0000,,¿No es lo que me dices siempre?
+Dialogue: 0,0:12:01.78,0:12:03.90,Gen_Main,Krai,0000,0000,0000,,Además, estoy muy ocupado.
+Dialogue: 0,0:12:03.99,0:12:05.92,Gen_Main,Krai,0000,0000,0000,,¿No te lo digo siempre?
+Dialogue: 0,0:12:07.25,0:12:09.92,Gen_Main,Gark,0000,0000,0000,,La casa Gladis te requiere\Npara un trabajo.
+Dialogue: 0,0:12:10.54,0:12:14.49,Gen_Main,Gark,0000,0000,0000,,Y el mismísimo conde Gladis,\Nfamoso por odiar a los cazadores.
+Dialogue: 0,0:12:14.59,0:12:17.88,Gen_Main,Gark,0000,0000,0000,,Quiero que esto salga bien\Npor la Asociación.
+Dialogue: 0,0:12:18.63,0:12:22.07,Gen_Main,Gark,0000,0000,0000,,El trabajo es peligroso,\Npero lo pagan bien.
+Dialogue: 0,0:12:22.51,0:12:23.55,Gen_Main,Gark,0000,0000,0000,,Acéptalo.
+Dialogue: 0,0:12:23.64,0:12:26.06,Gen_Main,Krai,0000,0000,0000,,¿No puede hacerlo otro?
+Dialogue: 0,0:12:26.39,0:12:28.54,Gen_Main,Gark,0000,0000,0000,,¡Ya te dije que te pidieron a ti!
+Dialogue: 0,0:12:28.64,0:12:32.31,Gen_Main,Krai,0000,0000,0000,,Lo sé, pero creo que Ark\Nlo haría mejor.
+Dialogue: 0,0:12:32.77,0:12:35.80,Gen_Main,Gark,0000,0000,0000,,Este último semestre\Nno has aceptado ningún trabajo.
+Dialogue: 0,0:12:35.90,0:12:38.15,Gen_Main,Gark,0000,0000,0000,,Sabes que hay una cuota mínima, ¿no?
+Dialogue: 0,0:12:39.15,0:12:43.87,Gen_Main,Kaina,0000,0000,0000,,Te echan de la Asociación si no aceptas\Ntrabajos tres semestres seguidos.
+Dialogue: 0,0:12:43.95,0:12:46.55,Gen_Main,Krai,0000,0000,0000,,Vaya, a ver…
+Dialogue: 0,0:12:46.62,0:12:48.82,Gen_Main,Gark,0000,0000,0000,,¡Te queda medio semestre!
+Dialogue: 0,0:12:48.91,0:12:51.87,Gen_Main,Gark,0000,0000,0000,,¡Te echarán en tres meses, idiota!
+Dialogue: 0,0:12:51.96,0:12:57.09,Gen_Main,Kaina,0000,0000,0000,,Todos sabemos que no es\Nque no hagas nada.
+Dialogue: 0,0:12:57.17,0:13:02.59,Gen_Main,Gark,0000,0000,0000,,Es como con el Cubil del Lobo Blanco,\Ndejas que otros se lleven el mérito.
+Dialogue: 0,0:13:02.68,0:13:07.41,Gen_Main,Gark,0000,0000,0000,,¡Que echen a un nivel 8\Npor no cumplir la cuota sería inaudito!
+Dialogue: 0,0:13:07.47,0:13:11.85,Gen_Italics,Krai(M),0000,0000,0000,,¿Que otros se lleven el crédito?\NEs que yo no hago absolutamente nada.
+Dialogue: 0,0:13:11.94,0:13:13.18,Gen_Main,Gark,0000,0000,0000,,No tenemos tiempo.
+Dialogue: 0,0:13:13.27,0:13:16.48,Gen_Main,Gark,0000,0000,0000,,Toma la carta y ve al norte,\Na las tierras de los Gladis.
+Dialogue: 0,0:13:16.57,0:13:18.68,Gen_Main,Gark,0000,0000,0000,,Chloe te acompañará.
+Dialogue: 0,0:13:19.19,0:13:21.74,Gen_Main,Krai,0000,0000,0000,,Aún no he decidido aceptarlo.
+Dialogue: 0,0:13:22.20,0:13:24.46,Gen_Main,Krai,0000,0000,0000,,Pero volveré cuando me haya preparado.
+Dialogue: 0,0:13:25.74,0:13:30.28,Gen_Italics,Krai(M),0000,0000,0000,,Si me pidieron a mí,\Nentonces va a ser todo un fastidio.
+Dialogue: 0,0:13:30.37,0:13:32.66,Gen_Italics,Krai(M),0000,0000,0000,,¿No puedo hacer nada\Npara que envíen a Ark?
+Dialogue: 0,0:13:32.75,0:13:34.62,Gen_Main,Artbaran,0000,0000,0000,,Cuánto tiempo, Krai.
+Dialogue: 0,0:13:35.34,0:13:38.26,Gen_Main,Krai,0000,0000,0000,,Sí, cuánto tiempo…
+Dialogue: 0,0:13:39.71,0:13:41.06,Gen_Italics,Krai(M),0000,0000,0000,,¿Quiénes eran estos?
+Dialogue: 0,0:13:41.13,0:13:43.08,Gen_Main,Artbaran,0000,0000,0000,,Queremos hablar contigo.
+Dialogue: 0,0:13:43.18,0:13:45.26,Gen_Main,Mary,0000,0000,0000,,No te entretendremos mucho.
+Dialogue: 0,0:13:45.35,0:13:47.89,Gen_Italics,Krai(M),0000,0000,0000,,A ver…
+Dialogue: 0,0:13:47.97,0:13:49.27,Gen_Italics,Krai(M),0000,0000,0000,,¡¿quiénes son?!
+Dialogue: 0,0:13:50.98,0:13:53.27,Gen_Main,Artbaran,0000,0000,0000,,Iré directo al grano.
+Dialogue: 0,0:13:53.35,0:13:55.89,Gen_Main,Artbaran,0000,0000,0000,,Por favor, retírate del caso.
+Dialogue: 0,0:13:55.98,0:14:00.58,Gen_Main,Artbaran,0000,0000,0000,,Es cierto que al capturar a Noctus\NCochlear te quedaste cerca del nivel 9,
+Dialogue: 0,0:14:00.65,0:14:05.13,Gen_Main,Artbaran,0000,0000,0000,,pero, originalmente,\NAkasha era nuestra presa.
+Dialogue: 0,0:14:05.20,0:14:08.79,Gen_Main,Artbaran,0000,0000,0000,,Que te dediques a eliminar\Na los remanentes sería ilógico.
+Dialogue: 0,0:14:08.87,0:14:10.44,Gen_Main,Artbaran,0000,0000,0000,,¿No lo crees?
+Dialogue: 0,0:14:11.45,0:14:14.29,Gen_Italics,Krai(M),0000,0000,0000,,No tengo idea de qué me hablas.
+Dialogue: 0,0:14:14.79,0:14:20.14,Gen_Italics,Krai(M)/Mary,0000,0000,0000,,-En serio, ¿quiénes eran estos dos?\N-{\i0}Art, no lo digas así.{\i1}
+Dialogue: 0,0:14:20.21,0:14:22.97,Gen_Main,Artbaran,0000,0000,0000,,Mary, dudo que nosotros dos
+Dialogue: 0,0:14:23.05,0:14:26.09,Gen_Main,Artbaran,0000,0000,0000,,podamos negociar\Ncon el ingenioso Mil Trucos.
+Dialogue: 0,0:14:26.18,0:14:28.73,Gen_Main,Mary/Krai,0000,0000,0000,,-Pero…\N-{\i1}Qué rico está el pastel.{\i0}
+Dialogue: 0,0:14:27.80,0:14:28.84,Gen_Main_Up,Artbaran,0000,0000,0000,,Krai.
+Dialogue: 0,0:14:29.26,0:14:33.18,Gen_Main,Artbaran,0000,0000,0000,,Puede que el jefe Gark esté pensando\Nen el cambio generacional.
+Dialogue: 0,0:14:33.27,0:14:36.06,Gen_Main,Artbaran,0000,0000,0000,,Sé que los Atormentados\Nhan avanzado mucho,
+Dialogue: 0,0:14:36.15,0:14:39.76,Gen_Main,Artbaran,0000,0000,0000,,pero, en cuanto a experiencia,\Nestás por detrás de otros de nivel 8.
+Dialogue: 0,0:14:39.86,0:14:41.25,Gen_Italics,Krai(M),0000,0000,0000,,Qué rico está el té.
+Dialogue: 0,0:14:41.32,0:14:43.19,Gen_Main,Artbaran,0000,0000,0000,,Si llegaras a nivel 9 ahora mismo,
+Dialogue: 0,0:14:43.49,0:14:45.41,Gen_Main,Artbaran,0000,0000,0000,,te menospreciarían.
+Dialogue: 0,0:14:45.49,0:14:47.90,Gen_Main,Krai,0000,0000,0000,,Sí, tienes razón, Arty.
+Dialogue: 0,0:14:51.66,0:14:53.67,Gen_Main,Krai,0000,0000,0000,,Muy bien, me retiraré.
+Dialogue: 0,0:14:53.75,0:14:55.71,Gen_Main,Mary/Krai,0000,0000,0000,,-¡¿De verdad?!\N-Claro.
+Dialogue: 0,0:14:55.79,0:15:01.25,Gen_Main,Krai,0000,0000,0000,,Ni me interesan esos tipos\Nque queden por ahí ni llegar a nivel 9.
+Dialogue: 0,0:15:01.34,0:15:03.95,Gen_Main,Krai,0000,0000,0000,,Me interesa más este pastel.
+Dialogue: 0,0:15:04.05,0:15:08.06,Gen_Main,Mary,0000,0000,0000,,Había oído\Nque no te gustaban los dulces.
+Dialogue: 0,0:15:08.14,0:15:10.42,Gen_Main,Krai,0000,0000,0000,,No se puede ser quisquilloso\Ncon la comida.
+Dialogue: 0,0:15:11.06,0:15:14.89,Gen_Italics,Krai(M),0000,0000,0000,,Seguro que Sitri o Liz\Nya están haciendo algo.
+Dialogue: 0,0:15:14.98,0:15:17.22,Gen_Italics,Krai(M),0000,0000,0000,,Ya me disculparé con ellas.
+Dialogue: 0,0:15:17.31,0:15:19.57,Gen_Main,Artbaran,0000,0000,0000,,Muchas gracias, Krai.
+Dialogue: 0,0:15:19.65,0:15:22.04,Gen_Main,Artbaran,0000,0000,0000,,Me alegro de habértelo pedido.
+Dialogue: 0,0:15:22.65,0:15:23.73,Gen_Main,Artbaran,0000,0000,0000,,¿Qué quieres?
+Dialogue: 0,0:15:23.82,0:15:25.58,Gen_Main,Arnold,0000,0000,0000,,No quiero nada de ustedes.
+Dialogue: 0,0:15:25.65,0:15:28.01,Gen_Main,Arnold,0000,0000,0000,,Venimos por este hombre.
+Dialogue: 0,0:15:28.07,0:15:30.11,Gen_Main,Arnold,0000,0000,0000,,Nos vemos de nuevo, Mil Trucos.
+Dialogue: 0,0:15:31.58,0:15:34.12,Gen_Main,Krai,0000,0000,0000,,¿Y quién eras tú?
+Dialogue: 0,0:15:34.20,0:15:35.36,Gen_Main,Arnold,0000,0000,0000,,¡Desgraciado!
+Dialogue: 0,0:15:35.46,0:15:36.86,Gen_Main,Juster,0000,0000,0000,,¡Te burlas de nosotros!
+Dialogue: 0,0:15:36.96,0:15:38.73,Gen_Main,Krai,0000,0000,0000,,Es broma.
+Dialogue: 0,0:15:38.83,0:15:40.50,Gen_Main,Krai,0000,0000,0000,,Accedí a enfrentarme a ustedes
+Dialogue: 0,0:15:40.59,0:15:44.38,Gen_Main,Krai/Juster,0000,0000,0000,,-cuando vencieran al resto de mi clan.\N-¡Eso nos importa un bledo!
+Dialogue: 0,0:15:44.46,0:15:47.31,Gen_Main,Eigh,0000,0000,0000,,Malditos sean tú\Ny esas mujeres de tu grupo.
+Dialogue: 0,0:15:47.38,0:15:48.92,Gen_Main,Eigh,0000,0000,0000,,¡No los perdonaremos!
+Dialogue: 0,0:15:49.47,0:15:51.99,Gen_Main,Arnold,0000,0000,0000,,¡Empezaremos contigo, Mil Trucos!
+Dialogue: 0,0:15:52.89,0:15:54.98,Gen_Main,Artbaran,0000,0000,0000,,Yo no lo haría, pueblerino.
+Dialogue: 0,0:15:55.48,0:15:57.65,Gen_Main,Artbaran,0000,0000,0000,,No molesten a nuestro invitado.
+Dialogue: 0,0:15:58.23,0:16:00.42,Gen_Main,Eigh,0000,0000,0000,,¿Eh? No te metas.
+Dialogue: 0,0:16:00.52,0:16:03.90,Gen_Main,Artbaran,0000,0000,0000,,Krai, con esto compensaré lo de antes.
+Dialogue: 0,0:16:03.98,0:16:05.70,Gen_Main,Artbaran,0000,0000,0000,,Nos encargamos de esto.
+Dialogue: 0,0:16:05.78,0:16:07.52,Gen_Main,Krai,0000,0000,0000,,¿Eh? ¿Qué?
+Dialogue: 0,0:16:07.61,0:16:10.68,Gen_Main,Artbaran,0000,0000,0000,,Métanse esto\Nen sus minúsculos cerebros.
+Dialogue: 0,0:16:11.37,0:16:13.89,Gen_Main,Artbaran,0000,0000,0000,,Me llamo Artbaran Henning.
+Dialogue: 0,0:16:13.99,0:16:16.21,Gen_Main,Artbaran,0000,0000,0000,,Soy miembro de Maldición Oculta.
+Dialogue: 0,0:16:16.29,0:16:18.25,Gen_Main,Mary,0000,0000,0000,,Y yo igual, me llamo Mary Auden.
+Dialogue: 0,0:16:20.38,0:16:21.89,Gen_Main,Arnold,0000,0000,0000,,Maldición Oculta…
+Dialogue: 0,0:16:22.04,0:16:24.33,Gen_Main,Eigh,0000,0000,0000,,¿El grupo de magos\Nmás poderoso de la capital
+Dialogue: 0,0:16:24.47,0:16:26.92,Gen_Main,Eigh,0000,0000,0000,,y liderado por la maga\N"Infierno Abismal"?
+Dialogue: 0,0:16:27.01,0:16:28.11,Gen_Main,Krai,0000,0000,0000,,¡Ah!
+Dialogue: 0,0:16:28.89,0:16:31.43,Gen_Main,Krai/Artbaran,0000,0000,0000,,-Oye, Arty.\N-Dime…
+Dialogue: 0,0:16:32.22,0:16:34.85,Gen_Main,Krai,0000,0000,0000,,¿Te importa si voy al baño?
+Dialogue: 0,0:16:38.52,0:16:40.02,Gen_Italics,Krai(M),0000,0000,0000,,Cierto.
+Dialogue: 0,0:16:40.10,0:16:41.42,Gen_Italics,Krai(M),0000,0000,0000,,Maldición Oculta.
+Dialogue: 0,0:16:41.52,0:16:44.19,Gen_Italics,Krai(M),0000,0000,0000,,Sabía que los conocía de algún lado.
+Dialogue: 0,0:16:44.27,0:16:46.35,Gen_Italics,Krai(M),0000,0000,0000,,Arnold y los suyos son una cosa,
+Dialogue: 0,0:16:46.44,0:16:50.44,Gen_Italics,Krai(M),0000,0000,0000,,pero si molesto a Infierno Abismal,\Nesa vieja nos freirá a todos.
+Dialogue: 0,0:16:50.53,0:16:52.70,Gen_Italics,Krai(M),0000,0000,0000,,En fin, tengo que llegar a casa.
+Dialogue: 0,0:16:53.03,0:16:55.69,Gen_Main,Chica 1/Chica 2,0000,0000,0000,,-¿Ese no es…?\N-No puede ser.
+Dialogue: 0,0:16:53.83,0:16:55.39,Gen_Main_Up,Crowd,0000,0000,0000,,¿Y eso?
+Dialogue: 0,0:16:55.79,0:17:00.90,Gen_Italics,Krai,0000,0000,0000,,La petición, luego la cuota de la\NAsociación, ¡y ahora Maldición Oculta!
+Dialogue: 0,0:16:59.79,0:17:01.71,Gen_Main_Up,Niño/Madre,0000,0000,0000,,-¡Mamá!\N-¡No mires!
+Dialogue: 0,0:17:01.79,0:17:04.71,Gen_Italics,Krai(M),0000,0000,0000,,Déjenme en paz. ¡Estoy ocupado!
+Dialogue: 0,0:17:05.09,0:17:08.86,Gen_Italics,Krai(M),0000,0000,0000,,Quiero aprender\Na dominar Espejismo Bailarín.
+Dialogue: 0,0:17:08.92,0:17:10.36,Gen_Main,Girl1,0000,0000,0000,,¿Ark tiene esa cara?
+Dialogue: 0,0:17:10.43,0:17:11.72,Gen_Main,Girl2,0000,0000,0000,,No sé…
+Dialogue: 0,0:17:11.80,0:17:13.55,Gen_Main,Girl4,0000,0000,0000,,Incluso brillaba.
+Dialogue: 0,0:17:14.05,0:17:15.91,Gen_Main,All,0000,0000,0000,,Entonces sí era Ark.
+Dialogue: 0,0:17:16.01,0:17:17.22,Gen_Main,Krai,0000,0000,0000,,Ya estoy de vuelta.
+Dialogue: 0,0:17:18.10,0:17:20.22,Gen_Main,Eva,0000,0000,0000,,¡Lo lograste!
+Dialogue: 0,0:17:20.31,0:17:21.70,Gen_Main,Krai,0000,0000,0000,,¿Qué? ¿Qué pasa?
+Dialogue: 0,0:17:21.77,0:17:25.24,Gen_Main,Eva,0000,0000,0000,,Por fin te llegó una invitación\Na la Reunión de las Espadas Blancas.
+Dialogue: 0,0:17:25.82,0:17:30.24,Gen_Main,Eva,0000,0000,0000,,La prestigiosa celebración\Ndel Emperador con los cazadores,
+Dialogue: 0,0:17:30.36,0:17:32.24,Gen_Main,Eva,0000,0000,0000,,¡y será en tres semanas!
+Dialogue: 0,0:17:32.74,0:17:34.24,Gen_Italics,Krai(M),0000,0000,0000,,Qué día tan malo.
+Dialogue: 0,0:17:34.32,0:17:39.75,Gen_Main,Eva,0000,0000,0000,,Solo invitan a cazadores\Nde primera y a caballeros de élite.
+Dialogue: 0,0:17:40.25,0:17:43.00,Gen_Italics,Krai(M),0000,0000,0000,,Qué fastidio. Paso de ir.
+Dialogue: 0,0:17:43.08,0:17:48.82,Gen_Main,Eva,0000,0000,0000,,Decían que a los Atormentados\Nno los invitaban por su mala reputación.
+Dialogue: 0,0:17:48.92,0:17:51.50,Gen_Italics,Krai(M),0000,0000,0000,,Voy a huir.\NHuiré a un lugar muy lejano.
+Dialogue: 0,0:17:51.59,0:17:55.29,Gen_Main,Eva,0000,0000,0000,,¡El Emperador por fin reconoce tu valía!
+Dialogue: 0,0:17:56.10,0:17:58.21,Gen_Main,Krai,0000,0000,0000,,Me voy de vacaciones.
+Dialogue: 0,0:17:58.31,0:18:00.77,Gen_Main,Eva/Krai,0000,0000,0000,,-¿Cómo?\N-Y a la Reunión de las Espadas Blancas…
+Dialogue: 0,0:18:01.10,0:18:03.16,Gen_Main,Krai,0000,0000,0000,,iré si vuelvo a tiempo.
+Dialogue: 0,0:18:05.73,0:18:06.89,Gen_Main,Eva,0000,0000,0000,,¿Qué?
+Dialogue: 0,0:18:07.82,0:18:09.25,Gen_Main,Liz,0000,0000,0000,,¿Vacaciones?
+Dialogue: 0,0:18:09.32,0:18:10.78,Gen_Main,Liz,0000,0000,0000,,¡Claro que voy!
+Dialogue: 0,0:18:10.86,0:18:12.14,Gen_Main,Liz,0000,0000,0000,,¿Cuándo nos vamos?
+Dialogue: 0,0:18:12.24,0:18:13.39,Gen_Main,Liz,0000,0000,0000,,¿Mataremos gente?
+Dialogue: 0,0:18:13.49,0:18:14.93,Gen_Main,Krai,0000,0000,0000,,Nos iremos hoy.
+Dialogue: 0,0:18:15.03,0:18:16.97,Gen_Main,Krai,0000,0000,0000,,Solo quienes estén libres.
+Dialogue: 0,0:18:17.03,0:18:19.88,Gen_Main,Krai/Liz,0000,0000,0000,,-Y no vamos a matar a nadie.\N-¿En serio?
+Dialogue: 0,0:18:19.95,0:18:21.77,Gen_Main,Sitri,0000,0000,0000,,¿Y a dónde iremos?
+Dialogue: 0,0:18:21.87,0:18:26.95,Gen_Main,Krai,0000,0000,0000,,A un lugar del que no podamos volver\Nen menos de tres semanas.
+Dialogue: 0,0:18:27.04,0:18:28.04,Gen_Main,Krai,0000,0000,0000,,¡Ah, ya sé!
+Dialogue: 0,0:18:28.13,0:18:30.45,Gen_Main,Krai,0000,0000,0000,,Podríamos ir a ver a Luke.
+Dialogue: 0,0:18:30.55,0:18:33.77,Gen_Main,Krai/Liz,0000,0000,0000,,-Vamos al Palacio Nocturno.\N-¡Buena idea!
+Dialogue: 0,0:18:33.84,0:18:36.80,Gen_Main,Sitri,0000,0000,0000,,Pero la investigación sobre Akasha aún…
+Dialogue: 0,0:18:36.89,0:18:38.79,Gen_Main,Krai,0000,0000,0000,,Aka… ¡Ah!
+Dialogue: 0,0:18:38.89,0:18:43.81,Gen_Main_Up,Artbaran/Mary,0000,0000,0000,,-Originalmente, Akasha era bla, bla.\N-Akasha bla, bla…
+Dialogue: 0,0:18:40.35,0:18:43.39,Gen_Italics,Krai(M),0000,0000,0000,,¡Ah, de eso hablaban Arty y la otra!
+Dialogue: 0,0:18:43.89,0:18:46.64,Gen_Main,Krai,0000,0000,0000,,Pedí a Maldición Oculta\Nque se encargaran.
+Dialogue: 0,0:18:46.73,0:18:49.11,Gen_Main,Sitri/Liz,0000,0000,0000,,-¡¿Qué?!\N-¡Bien hecho, Krai!
+Dialogue: 0,0:18:49.19,0:18:51.32,Gen_Main,Sitri,0000,0000,0000,,Siento los problemas.
+Dialogue: 0,0:18:52.57,0:18:56.09,Gen_Main,Liz,0000,0000,0000,,Hace mucho que no salimos\Nde la capital con Krai.
+Dialogue: 0,0:18:56.16,0:18:57.78,Gen_Main,Liz,0000,0000,0000,,¿Nos podemos llevar a Ti?
+Dialogue: 0,0:18:57.87,0:19:00.06,Gen_Main,Sitri,0000,0000,0000,,¿Y puedo llevar a Asesinito y a Bebida?
+Dialogue: 0,0:19:00.16,0:19:02.58,Gen_Main,Krai,0000,0000,0000,,Sí, como quieran.
+Dialogue: 0,0:19:03.83,0:19:05.80,Gen_Main,Liz,0000,0000,0000,,¡Atentos!
+Dialogue: 0,0:19:05.87,0:19:09.42,Gen_Main,Liz,0000,0000,0000,,¡Krai dice que se va de vacaciones!
+Dialogue: 0,0:19:09.50,0:19:11.62,Gen_Main,Liz,0000,0000,0000,,¡¿Quién se quiere venir?!
+Dialogue: 0,0:19:13.92,0:19:15.84,Gen_Main,Lyle/Leseph,0000,0000,0000,,-¡Ay!\N-¡Lyle!
+Dialogue: 0,0:19:16.18,0:19:19.34,Gen_Main,Lyle,0000,0000,0000,,¡Lo siento, Krai! ¡Me duele el estómago!
+Dialogue: 0,0:19:19.43,0:19:22.34,Gen_Main,Women,0000,0000,0000,,¡Mi hermana se casa mañana!
+Dialogue: 0,0:19:22.43,0:19:24.30,Gen_Main,Guy,0000,0000,0000,,¡Yo tengo el funeral de mi abuela!
+Dialogue: 0,0:19:24.39,0:19:26.51,Gen_Main,Guy2,0000,0000,0000,,¡Tengo que ir al dentista!
+Dialogue: 0,0:19:26.60,0:19:27.70,Gen_Main,Liz,0000,0000,0000,,¿Qué…?
+Dialogue: 0,0:19:27.77,0:19:30.47,Gen_Main,Krai,0000,0000,0000,,Bueno, no podemos obligar a nadie.
+Dialogue: 0,0:19:30.57,0:19:34.30,Gen_Italics,Krai(M),0000,0000,0000,,Sería una mejor excusa\Nque fuera todo el clan,
+Dialogue: 0,0:19:34.40,0:19:37.35,Gen_Italics,Krai(M),0000,0000,0000,,pero que vaya mucha gente también sería…
+Dialogue: 0,0:19:41.58,0:19:43.60,Gen_Main,Liz,0000,0000,0000,,¡Ti, despierta!
+Dialogue: 0,0:19:43.70,0:19:44.70,Gen_Main,Tino,0000,0000,0000,,¡Liz!
+Dialogue: 0,0:19:44.79,0:19:49.11,Gen_Main,Tino,0000,0000,0000,,¡No es lo que crees!\N¡Fue la máscara, no fui yo!
+Dialogue: 0,0:19:49.21,0:19:54.64,Gen_Main_Up,Tino,0000,0000,0000,,¡Por favor, yo no quería!\N¡Perdóname, por favor! ¡Por favor!
+Dialogue: 0,0:19:49.92,0:19:51.00,Gen_Main,Liz,0000,0000,0000,,Esta chica…
+Dialogue: 0,0:19:51.96,0:19:54.67,Gen_Main,Liz,0000,0000,0000,,¡Eso no importa!
+Dialogue: 0,0:19:58.22,0:20:00.13,Gen_Main,Liz,0000,0000,0000,,Vamos, prepárate.
+Dialogue: 0,0:20:00.22,0:20:02.13,Gen_Main,Liz,0000,0000,0000,,Nos vamos de vacaciones con Krai.
+Dialogue: 0,0:20:02.39,0:20:03.65,Gen_Main,Tino,0000,0000,0000,,¿Vacaciones?
+Dialogue: 0,0:20:03.72,0:20:04.88,Gen_Main,Tino,0000,0000,0000,,¿Con el maestro?
+Dialogue: 0,0:20:05.23,0:20:06.57,Gen_Main,Tino,0000,0000,0000,,No puedo.
+Dialogue: 0,0:20:06.64,0:20:08.32,Gen_Main,Tino,0000,0000,0000,,¡Me daría mucha vergüenza!
+Dialogue: 0,0:20:08.39,0:20:11.02,Gen_Main,Tino/Liz,0000,0000,0000,,-Y no serán vacaciones…\N-Tienes cinco minutos.
+Dialogue: 0,0:20:11.23,0:20:16.38,Gen_Main,Liz,0000,0000,0000,,Prepárate o te arrastro\Nasí de despeinada.
+Dialogue: 0,0:20:18.53,0:20:22.27,Gen_Main,Sitri,0000,0000,0000,,Ellos nos ayudarán\Ndurante las vacaciones.
+Dialogue: 0,0:20:22.37,0:20:24.79,Gen_Main,Sitri,0000,0000,0000,,Adelante, saluden a Krai.
+Dialogue: 0,0:20:29.04,0:20:30.04,Gen_Main,Sitri,0000,0000,0000,,Presiono.
+Dialogue: 0,0:20:34.63,0:20:36.03,Gen_Main,Sitri,0000,0000,0000,,Saluden.
+Dialogue: 0,0:20:36.13,0:20:38.84,Gen_Main,Black,0000,0000,0000,,Me llamo Negro. Soy un gran asesino.
+Dialogue: 0,0:20:38.93,0:20:41.18,Gen_Main,White,0000,0000,0000,,Yo soy Blanco. Mato lo que sea.
+Dialogue: 0,0:20:41.26,0:20:43.55,Gen_Main,Gray,0000,0000,0000,,Yo soy Gris. ¡Viva la salud!
+Dialogue: 0,0:20:43.64,0:20:45.90,Gen_Main,All,0000,0000,0000,,¡Es un placer!
+Dialogue: 0,0:20:45.97,0:20:48.06,Gen_Main,Krai/Asesinillo,0000,0000,0000,,-Igualmente…\N-¿Matar?
+Dialogue: 0,0:20:48.39,0:20:49.62,Gen_Main,Krai,0000,0000,0000,,¿Son amigos tuyos?
+Dialogue: 0,0:20:49.69,0:20:53.55,Gen_Main,Sitri/Tino,0000,0000,0000,,-Son mis ayudantes.\N-¡Liz, no puedo hacerlo!
+Dialogue: 0,0:20:53.65,0:20:57.01,Gen_Main,Tino,0000,0000,0000,,¡No serán vacaciones, habrá mil pruebas!
+Dialogue: 0,0:20:57.11,0:20:58.40,Gen_Main,Liz,0000,0000,0000,,Relájate.
+Dialogue: 0,0:20:58.65,0:21:00.65,Gen_Main,Liz,0000,0000,0000,,Hola, Krai.
+Dialogue: 0,0:21:00.74,0:21:02.29,Gen_Main,Liz,0000,0000,0000,,Traje a Ti.
+Dialogue: 0,0:21:02.37,0:21:04.14,Gen_Main,Tino/Asesinillo,0000,0000,0000,,-¡Cielos…!\N-Matar.
+Dialogue: 0,0:21:05.54,0:21:09.21,Gen_Main,Sitri/Ayudantes,0000,0000,0000,,-Caballeros, prepárense para partir.\N-¡Bien!
+Dialogue: 0,0:21:10.00,0:21:13.03,Gen_Main,Tino/Liz,0000,0000,0000,,-¡No, por favor!\N-¡Cierra la maldita boca!
+Dialogue: 0,0:21:12.08,0:21:13.48,Gen_Main_Up,Sitri,0000,0000,0000,,Vamos, deprisa.
+Dialogue: 0,0:21:13.54,0:21:16.34,Gen_Main,Liz/Krai,0000,0000,0000,,-¡Toma!\N-{\i1}Y eso que son vacaciones…{\i0}
+Dialogue: 0,0:21:19.30,0:21:22.09,Gen_Main,Eigh,0000,0000,0000,,¡¿Mil Trucos se fue de la capital?!
+Dialogue: 0,0:21:22.18,0:21:24.68,Gen_Main,Juster,0000,0000,0000,,Sí, se fue de vacaciones.
+Dialogue: 0,0:21:24.76,0:21:27.09,Gen_Main,Juster,0000,0000,0000,,Lo vieron salir por la puerta norte.
+Dialogue: 0,0:21:27.18,0:21:28.59,Gen_Main,Arnold,0000,0000,0000,,Maldito sea.
+Dialogue: 0,0:21:28.68,0:21:31.85,Gen_Main,Arnold,0000,0000,0000,,¿Huyó por el baño\Ny ahora de la ciudad?
+Dialogue: 0,0:21:32.19,0:21:34.86,Gen_Main,Arnold/Juster Eigh,0000,0000,0000,,-¡Traigan un carro, lo seguiremos!\N-¡Hecho!
+Dialogue: 0,0:21:35.57,0:21:37.99,Gen_Main,Gark,0000,0000,0000,,¿Ya se fue de la capital?
+Dialogue: 0,0:21:38.07,0:21:39.34,Gen_Main,Kaina,0000,0000,0000,,Bueno…
+Dialogue: 0,0:21:39.44,0:21:43.62,Gen_Main,Chloe,0000,0000,0000,,Salió por la puerta norte\Nsin decirnos nada.
+Dialogue: 0,0:21:43.70,0:21:45.94,Gen_Main,Chloe,0000,0000,0000,,Decía que se iba de vacaciones…
+Dialogue: 0,0:21:46.03,0:21:50.06,Gen_Main,Gark,0000,0000,0000,,¿Llama vacaciones\Na una petición de un noble?
+Dialogue: 0,0:21:50.16,0:21:52.89,Gen_Main,Gark,0000,0000,0000,,Espera, ¿y la carta del conde Gladis?
+Dialogue: 0,0:21:52.96,0:21:53.97,Gen_Main,Chloe,0000,0000,0000,,Pues…
+Dialogue: 0,0:21:54.04,0:21:55.12,Gen_Main,Kain,0000,0000,0000,,Vaya…
+Dialogue: 0,0:21:55.21,0:21:57.76,Gen_Main,Gark,0000,0000,0000,,¡Chloe, ve a perseguirlo de inmediato!
+Dialogue: 0,0:21:58.09,0:22:00.63,Gen_Main,Gark,0000,0000,0000,,¡Esa carta demuestra su identidad!
+Dialogue: 0,0:22:00.72,0:22:01.95,Gen_Main,Chloe,0000,0000,0000,,¡Entendido!
+Dialogue: 0,0:22:03.55,0:22:07.19,Gen_Main,Gilbert,0000,0000,0000,,Así tan de repente\Nsolo estábamos disponibles nosotros.
+Dialogue: 0,0:22:07.26,0:22:08.50,Gen_Main,Gilbert,0000,0000,0000,,¿Algún problema?
+Dialogue: 0,0:22:08.77,0:22:10.64,Gen_Main,Rhuda,0000,0000,0000,,Y llueve muchísimo.
+Dialogue: 0,0:22:10.73,0:22:11.99,Gen_Main,Chloe,0000,0000,0000,,No importa.
+Dialogue: 0,0:22:12.06,0:22:15.65,Gen_Main,Chloe,0000,0000,0000,,Debemos alcanzar a Krai cuanto antes.
+Dialogue: 0,0:22:16.36,0:22:21.15,Gen_Italics,Chloe(M),0000,0000,0000,,Dicho esto, ir por la carretera\Ncon tan poca gente es peligroso.
+Dialogue: 0,0:22:21.61,0:22:23.83,Gen_Main,Chloe,0000,0000,0000,,Si alguien más fuera hacia allá…
+Dialogue: 0,0:22:23.91,0:22:25.39,Gen_Main,Arnold,0000,0000,0000,,Si supiera a dónde va…
+Dialogue: 0,0:22:25.49,0:22:28.03,Gen_Main,Arnold/Chloe,0000,0000,0000,,-Podría seguir a Mil Trucos.\N-Podría seguir a Krai.
+Dialogue: 0,0:22:32.00,0:22:33.95,Gen_Main,Lyle,0000,0000,0000,,¿Cómo que vacaciones?
+Dialogue: 0,0:22:34.04,0:22:35.96,Gen_Main,Lyle,0000,0000,0000,,No voy a caer en esa trampa.
+Dialogue: 0,0:22:36.04,0:22:38.28,Gen_Main,Lyle,0000,0000,0000,,Serán otras mil pruebas suyas.
+Dialogue: 0,0:22:38.38,0:22:39.57,Gen_Main,Dattara,0000,0000,0000,,Seguro que sí.
+Dialogue: 0,0:22:39.67,0:22:41.99,Gen_Main,Dattara,0000,0000,0000,,No somos como Liz y el resto.
+Dialogue: 0,0:22:42.55,0:22:43.67,Gen_Main,Dinley,0000,0000,0000,,¡Tenemos problemas!
+Dialogue: 0,0:22:43.76,0:22:47.43,Gen_Main,Dinley,0000,0000,0000,,¡Maldición Oculta va a entrar en guerra\Ncon los remanentes de Akasha!
+Dialogue: 0,0:22:47.51,0:22:49.43,Gen_Main,Dinley,0000,0000,0000,,¡Y nos va a afectar!
+Dialogue: 0,0:22:49.51,0:22:52.69,Gen_Main,Dinley/Dattara,0000,0000,0000,,-¡Cuidado!\N-¿Y el maestro de vacaciones?
+Dialogue: 0,0:22:52.77,0:22:54.91,Gen_Main,Lyle,0000,0000,0000,,¡Nos la jugó otra vez!
+Dialogue: 0,0:22:55.02,0:22:57.72,Gen_Italics,Narrator,0000,0000,0000,,Sin saber qué sucedía en la capital,
+Dialogue: 0,0:22:57.81,0:23:01.00,Gen_Italics,Narrator,0000,0000,0000,,nuestro Krai Andrey va al norte.
+Dialogue: 0,0:23:01.40,0:23:04.43,Gen_Italics,Narrator,0000,0000,0000,,Vacaciones, vacaciones,\Ndivertidas vacaciones.
+Dialogue: 0,0:23:04.53,0:23:07.09,Gen_Italics,Narrator,0000,0000,0000,,Vemos cómo acaba todo.\N¡No se lo pierdan!
+Dialogue: 0,0:23:07.32,0:23:10.55,Gen_Italics,Tino(M),0000,0000,0000,,Dice que son vacaciones,\Npero serán pruebas.
+Dialogue: 0,0:23:10.62,0:23:12.45,Gen_Italics,Tino(M),0000,0000,0000,,Voy a morirme.
+Dialogue: 0,0:23:12.54,0:23:17.46,Gen_Italics,Krai(M),0000,0000,0000,,Gark dijo que los dominios\Nde Gladis estaban al norte…
+Dialogue: 0,0:23:17.79,0:23:20.65,Gen_Italics,Krai(M),0000,0000,0000,,Bastará con no acercarme mucho.
+Dialogue: 0,0:23:18.00,0:23:22.05,Cart_A_Tre,CARTEL,0000,0000,0000,,{\an9\fad(500,0)\3c&HE181DE&\fs18\pos(606.29,22.29)}Traducción: M.R.G y Gekokujou
+Dialogue: 0,0:23:20.75,0:23:22.02,Gen_Italics,Krai(M),0000,0000,0000,,Sí, sí.
+Dialogue: 1,0:23:22.96,0:23:42.06,Cart_A_Tre,CARTEL,0000,0000,0000,,{\p1\bord0\an6\fscy30\fscx400\c&H000000&\pos(602.82,331.29)}m 0 0 l 100 0 100 100 0 100{\p0}
+Dialogue: 2,0:23:22.96,0:23:42.06,Cart_A_Verd,CARTEL,0000,0000,0000,,{\fs18\an6\bord0\pos(624.73,335.27)}Por: Mary y Arty
+Dialogue: 2,0:23:23.05,0:23:24.08,Gen_Main,Mary,0000,0000,0000,,¡Arty, escucha!
+Dialogue: 2,0:23:24.17,0:23:27.79,Gen_Main,Mary,0000,0000,0000,,Mil Trucos y compañía\Nsalieron por la puerta norte.
+Dialogue: 2,0:23:27.89,0:23:29.46,Gen_Main,Arty/mary,0000,0000,0000,,-¿Qué?\N-Pero hay más, Arty.
+Dialogue: 2,0:23:29.55,0:23:33.24,Gen_Main,Mary,0000,0000,0000,,Los tipos de hoy\Ny la Asociación los persiguen.
+Dialogue: 2,0:23:33.38,0:23:34.67,Gen_Main,Arty,0000,0000,0000,,-Ya veo.\N-¡Ya comienza!
+Dialogue: 2,0:23:34.77,0:23:36.21,Gen_Main,Marty,0000,0000,0000,,¡Cazadores cazados!
+Dialogue: 2,0:23:36.31,0:23:39.98,Gen_Main,Marty,0000,0000,0000,,¡Va a haber problemas con los espíritus\Ny habrá mil cadáveres!
+Dialogue: 2,0:23:40.06,0:23:42.53,Gen_Main,Arty/Mary,0000,0000,0000,,-En el próximo episodio…\N-¡Retirada!
+Dialogue: 0,0:23:42.06,0:23:50.06,Cart_TitleNumber,CARTEL,0000,0000,0000,,{\pos(320,100)}Episodio 16
+Dialogue: 0,0:23:42.06,0:23:50.06,Cart_TitleName,CARTEL,0000,0000,0000,,{\pos(320,230)}Dejo la ciudad en sus manos
+Dialogue: 0,0:23:42.61,0:23:44.76,Gen_Main,Krai,0000,0000,0000,,"Dejo la ciudad en sus manos".
+Dialogue: 0,0:23:44.86,0:23:48.74,Gen_Main,Mary/Mary,0000,0000,0000,,-¿Arty?\N-Así que este es el plan de Mil Trucos…
+

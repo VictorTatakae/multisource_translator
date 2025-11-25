@@ -1,0 +1,335 @@
+[Script Info]
+Title: [Erai-raws] Español
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Gen_Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Gen_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Gen_Main_Up,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00090909,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Gen_Italics_top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Cart_TitleEp,Trebuchet MS,18,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,1,7,0038,0060,0055,1
+Style: Gen_Avance,Arial,28,&H000D00D3,&H000000FF,&H00060503,&H00000000,-1,0,0,0,100,100,0,0,1,3,2,8,0020,0020,0100,1
+Style: Gen_Next,Times New Roman,22,&H00FFFFFF,&H000000FF,&H00C5E4E5,&H009AD7EC,-1,0,0,0,100,100,0,0,1,0,0,8,0020,0020,0140,1
+Style: Cart_Nota,Trebuchet MS,18,&H00FFFFFF,&H000000FF,&H003D3D3D,&H003D3D3D,-1,0,0,0,100,100,0,0,1,1,1,8,0010,0010,0020,1
+Style: Cart_A_Tre,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00303030,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0020,1
+Style: Cart_B_Tre,Trebuchet MS,24,&H00323232,&H000000FF,&H00D9D9D9,&H00D9D9D9,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0020,1
+Style: Cart_C_Tre,Trebuchet MS,24,&H00323232,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0020,1
+Style: Cart_A_Tim,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0020,1
+Style: Cart_B_Tim,Times New Roman,24,&H00323232,&H000000FF,&H00D9D9D9,&H00D9D9D9,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0020,1
+Style: Cart_C_Tim,Times New Roman,24,&H00323232,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0020,1
+Style: Cart_A_Ari,Arial,24,&H00FFFFFF,&H000000FF,&H00303030,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0020,1
+Style: Cart_B_Ari,Arial,24,&H00323232,&H000000FF,&H00D9D9D9,&H00D9D9D9,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0020,1
+Style: Cart_C_Ari,Arial,24,&H00323232,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0020,1
+Style: Cart_Special,Times New Roman,24,&H00FFFFFF,&H000000FF,&H003D3D3D,&H003D3D3D,-1,0,0,0,100,100,0,0,1,1,1,8,0010,0010,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:01:31.08,0:01:36.15,Cart_TitleEp,,0000,0000,0000,,10  {\fs22}Entre la confusión
+Dialogue: 0,0:01:34.12,0:01:36.65,Gen_Main,,0000,0000,0000,,No puedo confiar en ti.
+Dialogue: 0,0:01:38.96,0:01:40.25,Gen_Main,,0000,0000,0000,,Lárgate.
+Dialogue: 0,0:01:41.12,0:01:43.44,Gen_Main,,0000,0000,0000,,¡Espere! Escúcheme, por favor.
+Dialogue: 0,0:01:43.44,0:01:47.25,Gen_Main,,0000,0000,0000,,No tengo por qué escuchar\Na alguien de la realeza.
+Dialogue: 0,0:01:48.54,0:01:52.00,Gen_Main,,0000,0000,0000,,Señorita Melty, el rey la llama.\NAcompáñeme, por favor.
+Dialogue: 0,0:01:55.67,0:01:57.17,Gen_Main,,0000,0000,0000,,De acuerdo.
+Dialogue: 0,0:01:57.17,0:01:59.10,Gen_Main,,0000,0000,0000,,Adiós, Filo.
+Dialogue: 0,0:02:00.16,0:02:01.17,Gen_Main,,0000,0000,0000,,¡Mel!
+Dialogue: 0,0:02:01.17,0:02:02.36,Gen_Main,,0000,0000,0000,,Filo.
+Dialogue: 0,0:02:17.10,0:02:20.64,Gen_Main,,0000,0000,0000,,Melty, necesito que hagas algo por mí.
+Dialogue: 0,0:02:20.64,0:02:21.73,Gen_Main,,0000,0000,0000,,Claro.
+Dialogue: 0,0:02:21.73,0:02:23.20,Gen_Main,,0000,0000,0000,,Vuelve a la capital
+Dialogue: 0,0:02:23.20,0:02:28.41,Gen_Main,,0000,0000,0000,,y advierte al rey sobre\Nsu discriminación al héroe del escudo.
+Dialogue: 0,0:02:28.81,0:02:32.03,Gen_Main,,0000,0000,0000,,Debería ir yo misma, pero…
+Dialogue: 0,0:02:33.81,0:02:36.07,Gen_Main,,0000,0000,0000,,Cuente conmigo, madre.
+Dialogue: 0,0:02:41.76,0:02:45.42,Gen_Main,,0000,0000,0000,,¿Por qué no la escuchaste?
+Dialogue: 0,0:02:45.42,0:02:47.06,Gen_Main,,0000,0000,0000,,Exacto, chico.
+Dialogue: 0,0:02:47.43,0:02:51.31,Gen_Main,,0000,0000,0000,,Amo, ¿por qué eres tan frío con Mel?
+Dialogue: 0,0:02:51.85,0:02:55.01,Gen_Main,,0000,0000,0000,,¿Por qué? ¿Por qué?
+Dialogue: 0,0:02:55.83,0:03:00.10,Gen_Main,,0000,0000,0000,,Escúchame, Filo.\NNo vuelvas a jugar con ella.
+Dialogue: 0,0:03:01.36,0:03:06.77,Gen_Main,,0000,0000,0000,,Aunque hables como su papá,\NFilo no lo entiende.
+Dialogue: 0,0:03:06.77,0:03:10.51,Gen_Main,,0000,0000,0000,,¿Por qué no? ¡Mel no hizo nada malo!
+Dialogue: 0,0:03:10.51,0:03:12.25,Gen_Main,,0000,0000,0000,,¿Por qué?
+Dialogue: 0,0:03:12.58,0:03:17.38,Gen_Main,,0000,0000,0000,,¿Por qué, amo? ¿Por qué?
+Dialogue: 0,0:03:26.76,0:03:28.03,Gen_Main,,0000,0000,0000,,Amo Naofumi,
+Dialogue: 0,0:03:28.95,0:03:31.48,Gen_Main,,0000,0000,0000,,¿es porque Mel es de la realeza?
+Dialogue: 0,0:03:40.87,0:03:43.41,Gen_Main,,0000,0000,0000,,No podemos confiar en ellos.
+Dialogue: 0,0:03:53.50,0:03:55.12,Gen_Main,,0000,0000,0000,,¿Amo?
+Dialogue: 0,0:03:55.81,0:03:58.38,Gen_Main,,0000,0000,0000,,No te quedes ahí. Ven.
+Dialogue: 0,0:03:59.03,0:04:00.54,Gen_Main,,0000,0000,0000,,Tienes visita.
+Dialogue: 0,0:04:01.58,0:04:03.01,Gen_Main,,0000,0000,0000,,Con permiso.
+Dialogue: 0,0:04:04.05,0:04:07.43,Gen_Main,,0000,0000,0000,,¿Otra vez tú? ¿Qué quieres?
+Dialogue: 0,0:04:09.54,0:04:16.86,Gen_Main,,0000,0000,0000,,Este… Desearíamos que nos deje\Npelear con usted en la próxima ola.
+Dialogue: 0,0:04:17.98,0:04:22.32,Gen_Main,,0000,0000,0000,,Nos sorprendió ver cómo afrontaba\Nla batalla en la última ola.
+Dialogue: 0,0:04:22.70,0:04:26.55,Gen_Main,,0000,0000,0000,,Los que estamos aquí deseamos ayudarle.
+Dialogue: 0,0:04:26.55,0:04:28.88,Gen_Main,,0000,0000,0000,,¿Por eso me buscabas?
+Dialogue: 0,0:04:28.88,0:04:30.00,Gen_Main,,0000,0000,0000,,Sí.
+Dialogue: 0,0:04:30.00,0:04:34.71,Gen_Main,,0000,0000,0000,,Decidimos decírselo\Nen cuanto lo viéramos en la capital.
+Dialogue: 0,0:04:34.71,0:04:39.04,Gen_Main,,0000,0000,0000,,Si quieren pelear en la ola,\Nno necesitan unirse a mí.
+Dialogue: 0,0:04:39.04,0:04:43.46,Gen_Main,,0000,0000,0000,,¡Queremos pelear a su lado,\Nhéroe del escudo!
+Dialogue: 0,0:04:43.46,0:04:44.68,Gen_Main,,0000,0000,0000,,¿Con qué fin?
+Dialogue: 0,0:04:45.34,0:04:48.35,Gen_Main,,0000,0000,0000,,Todos somos de Riyute.
+Dialogue: 0,0:04:48.35,0:04:51.52,Gen_Main,,0000,0000,0000,,Aquel día salvó a nuestras familias.
+Dialogue: 0,0:04:59.21,0:05:02.33,Gen_Main,,0000,0000,0000,,Por eso queremos ayudar\Nen lo que podamos.
+Dialogue: 0,0:05:02.33,0:05:05.78,Gen_Main,,0000,0000,0000,,Queremos agradecerle\Nque salvara a la aldea.
+Dialogue: 0,0:05:10.30,0:05:12.33,Gen_Main,,0000,0000,0000,,Denme 150 monedas de plata.
+Dialogue: 0,0:05:13.27,0:05:15.87,Gen_Main,,0000,0000,0000,,Si me pagan, me lo pensaré.
+Dialogue: 0,0:05:17.05,0:05:21.51,Gen_Main,,0000,0000,0000,,¿Qué ocurre? Compren esto\Ny se ganarán mi confianza.
+Dialogue: 0,0:05:21.51,0:05:23.14,Gen_Main,,0000,0000,0000,,Amo Naofumi…
+Dialogue: 0,0:05:23.81,0:05:26.06,Gen_Main,,0000,0000,0000,,Ciento cincuenta monedas de plata…
+Dialogue: 0,0:05:26.06,0:05:27.20,Gen_Main,,0000,0000,0000,,¿Qué hacemos?
+Dialogue: 0,0:05:27.20,0:05:28.96,Gen_Main,,0000,0000,0000,,Tenemos que conseguirlas.
+Dialogue: 0,0:05:29.50,0:05:33.60,Gen_Main,,0000,0000,0000,,De acuerdo. Iremos a reunir el dinero.
+Dialogue: 0,0:05:34.54,0:05:38.82,Gen_Main,,0000,0000,0000,,¿Cómo puede venderles ese accesorio\Nsobrante por tanto dinero?
+Dialogue: 0,0:05:38.82,0:05:41.68,Gen_Main,,0000,0000,0000,,Veo que no cambiaste nada.
+Dialogue: 0,0:05:41.68,0:05:43.23,Gen_Main,,0000,0000,0000,,Eres malo.
+Dialogue: 0,0:05:52.87,0:05:53.94,Gen_Main,,0000,0000,0000,,Esto también.
+Dialogue: 0,0:05:55.07,0:05:56.75,Gen_Main,,0000,0000,0000,,Hecha a medida, ¿eh?
+Dialogue: 0,0:05:57.12,0:05:59.44,Gen_Main,,0000,0000,0000,,Contando los materiales que faltan,
+Dialogue: 0,0:05:59.44,0:06:01.41,Gen_Main,,0000,0000,0000,,te costará más o menos esto.
+Dialogue: 0,0:06:03.72,0:06:09.34,Gen_Main,,0000,0000,0000,,Me apareció una estrella\Njunto al nivel, ¿sabes qué es?
+Dialogue: 0,0:06:09.78,0:06:13.06,Gen_Main,,0000,0000,0000,,¿Ya puedes hacer una subida de clase?
+Dialogue: 0,0:06:13.06,0:06:14.37,Gen_Main,,0000,0000,0000,,¿Subida de clase?
+Dialogue: 0,0:06:14.37,0:06:16.71,Gen_Main,,0000,0000,0000,,Llegaste al límite de crecimiento.
+Dialogue: 0,0:06:16.71,0:06:19.35,Gen_Main,,0000,0000,0000,,Solo se puede hacer con permiso real,
+Dialogue: 0,0:06:19.35,0:06:21.81,Gen_Main,,0000,0000,0000,,pero quizás es diferente\Npara los héroes.
+Dialogue: 0,0:06:22.45,0:06:25.71,Gen_Main,,0000,0000,0000,,Hay que decidir\Nen qué dirección quieres avanzar.
+Dialogue: 0,0:06:25.71,0:06:28.23,Gen_Main,,0000,0000,0000,,Yo lo pensé durante mucho tiempo.
+Dialogue: 0,0:06:31.40,0:06:34.99,Cart_Nota,,0000,0000,0000,,Ayuda\NSubida de clase
+Dialogue: 0,0:06:32.28,0:06:34.99,Gen_Main,,0000,0000,0000,,¿Se hace en el Reloj de Arena\Nde los Dragones?
+Dialogue: 0,0:06:35.47,0:06:38.20,Gen_Main,,0000,0000,0000,,¿Qué subida de clase\Nquieres tú, Raphtalia?
+Dialogue: 0,0:06:38.20,0:06:41.46,Gen_Main,,0000,0000,0000,,Puedes elegir la que quieras por mí.
+Dialogue: 0,0:06:41.46,0:06:45.43,Gen_Main,,0000,0000,0000,,No. Decide tu potencial tú misma.
+Dialogue: 0,0:06:46.54,0:06:49.67,Gen_Main,,0000,0000,0000,,Cuando terminen las olas\Nyo volveré a mi mundo.
+Dialogue: 0,0:06:50.11,0:06:52.70,Gen_Main,,0000,0000,0000,,Elige algo que te permita vivir sola.
+Dialogue: 0,0:06:55.90,0:06:59.60,Gen_Main,,0000,0000,0000,,¿El amo Naofumi se marchará?
+Dialogue: 0,0:07:00.03,0:07:02.15,Gen_Main,,0000,0000,0000,,Dame un pincho, por favor.
+Dialogue: 0,0:07:02.15,0:07:03.22,Gen_Main,,0000,0000,0000,,Enseguida.
+Dialogue: 0,0:07:03.22,0:07:06.55,Gen_Main,,0000,0000,0000,,¿Me lo compras, amo? ¡Gracias!
+Dialogue: 0,0:07:06.55,0:07:08.15,Gen_Main,,0000,0000,0000,,Aquí tienes.
+Dialogue: 0,0:07:08.15,0:07:09.70,Gen_Main,,0000,0000,0000,,¡Qué rico se ve!
+Dialogue: 0,0:07:10.45,0:07:12.41,Gen_Main,,0000,0000,0000,,¿Quince monedas de oro?
+Dialogue: 0,0:07:12.81,0:07:16.87,Gen_Main,,0000,0000,0000,,Deberán pagar quince monedas de oro\Npor cada subida de clase.
+Dialogue: 0,0:07:17.25,0:07:18.95,Gen_Main,,0000,0000,0000,,Es muchísimo dinero.
+Dialogue: 0,0:07:18.95,0:07:21.79,Gen_Italics,,0000,0000,0000,,Sería más productivo\Nprobar suerte en un gacha.
+Dialogue: 0,0:07:23.72,0:07:25.06,Gen_Main,,0000,0000,0000,,Está bien.
+Dialogue: 0,0:07:25.06,0:07:28.16,Gen_Main,,0000,0000,0000,,Raphtalia, sube de clase tú primero.
+Dialogue: 0,0:07:28.63,0:07:30.40,Gen_Main,,0000,0000,0000,,¡Yo también quiero!
+Dialogue: 0,0:07:30.40,0:07:33.16,Gen_Main,,0000,0000,0000,,Aguántate. Tú serás la siguiente.
+Dialogue: 0,0:07:34.23,0:07:36.22,Gen_Main,,0000,0000,0000,,Quince monedas de oro, ¿no?
+Dialogue: 0,0:07:39.14,0:07:42.07,Gen_Main,,0000,0000,0000,,Disculpen, hubo un error.
+Dialogue: 0,0:07:42.65,0:07:47.04,Gen_Main,,0000,0000,0000,,El grupo del héroe del escudo\Ntiene prohibido subir de clase.
+Dialogue: 0,0:07:47.04,0:07:49.14,Gen_Main,,0000,0000,0000,,¿Qué? Pero antes…
+Dialogue: 0,0:07:50.43,0:07:53.45,Gen_Main,,0000,0000,0000,,Son órdenes directas del rey.
+Dialogue: 0,0:08:05.96,0:08:07.18,Gen_Main,,0000,0000,0000,,Vámonos.
+Dialogue: 0,0:08:11.63,0:08:13.64,Gen_Main,,0000,0000,0000,,¿Vas a venderme?
+Dialogue: 0,0:08:13.64,0:08:15.63,Gen_Main,,0000,0000,0000,,Tranquila, no te venderé.
+Dialogue: 0,0:08:20.10,0:08:24.53,Gen_Main,,0000,0000,0000,,¡Buenos días, héroe! ¿Qué deseas hoy?
+Dialogue: 0,0:08:24.53,0:08:26.51,Gen_Main,,0000,0000,0000,,Parece que ganas bastante.
+Dialogue: 0,0:08:26.51,0:08:29.81,Gen_Main,,0000,0000,0000,,Gracias a usted, ni más ni menos.
+Dialogue: 0,0:08:30.32,0:08:35.66,Gen_Main,,0000,0000,0000,,Su viaje comercial hace\Nque me llueva dinero a mí también.
+Dialogue: 0,0:08:35.66,0:08:36.88,Gen_Main,,0000,0000,0000,,¿Qué quieres decir?
+Dialogue: 0,0:08:36.88,0:08:40.03,Gen_Main,,0000,0000,0000,,La reina filolial\Ntiene muy buena reputación.
+Dialogue: 0,0:08:40.92,0:08:43.26,Gen_Main,,0000,0000,0000,,Nobles de todo Melromarc
+Dialogue: 0,0:08:43.26,0:08:47.79,Gen_Main,,0000,0000,0000,,preguntan cómo pueden conseguir\Nun monstruo como ella.
+Dialogue: 0,0:08:48.23,0:08:49.75,Gen_Main,,0000,0000,0000,,¡Y tú!
+Dialogue: 0,0:08:50.23,0:08:54.66,Gen_Main,,0000,0000,0000,,Das la imagen de que tengo\Nesclavos de buena calidad,
+Dialogue: 0,0:08:54.66,0:08:57.43,Gen_Main,,0000,0000,0000,,lo que hace que yo reciba dinero.
+Dialogue: 0,0:08:58.90,0:09:01.95,Gen_Main,,0000,0000,0000,,¿A qué viniste esta vez, héroe?
+Dialogue: 0,0:09:01.95,0:09:03.28,Gen_Main,,0000,0000,0000,,¿Quieres un esclavo?
+Dialogue: 0,0:09:03.28,0:09:06.77,Gen_Main,,0000,0000,0000,,¿O colaborarás\Nen los experimentos con filolial?
+Dialogue: 0,0:09:06.77,0:09:10.20,Gen_Main,,0000,0000,0000,,¿Tienes alguna forma\Nde hacernos subir de clase?
+Dialogue: 0,0:09:10.20,0:09:12.94,Gen_Main,,0000,0000,0000,,¿Una subida de clase, dice?
+Dialogue: 0,0:09:13.47,0:09:17.62,Gen_Main,,0000,0000,0000,,La realeza no me da permiso\Npara hacerlo.
+Dialogue: 0,0:09:17.62,0:09:21.07,Gen_Main,,0000,0000,0000,,Tenías a un esclavo\Nque superaba el nivel 40, ¿verdad?
+Dialogue: 0,0:09:25.05,0:09:28.51,Gen_Main,,0000,0000,0000,,Lamento decirte\Nque yo no puedo ayudarte.
+Dialogue: 0,0:09:28.51,0:09:29.60,Gen_Main,,0000,0000,0000,,Ya veo.
+Dialogue: 0,0:09:29.60,0:09:32.02,Gen_Main,,0000,0000,0000,,Pero no te preocupes.
+Dialogue: 0,0:09:32.02,0:09:36.83,Gen_Main,,0000,0000,0000,,Basta con que suba de clase\Nen el Reloj de Arena de otro reino.
+Dialogue: 0,0:09:37.65,0:09:38.84,Gen_Main,,0000,0000,0000,,¿Hay más?
+Dialogue: 0,0:09:38.84,0:09:43.33,Gen_Main,,0000,0000,0000,,Sí. Normalmente pediría dinero\Na cambio de la información,
+Dialogue: 0,0:09:43.33,0:09:48.56,Gen_Main,,0000,0000,0000,,pero como se trata de ti,\Nte lo diré gratis.
+Dialogue: 0,0:09:49.32,0:09:53.98,Gen_Main,,0000,0000,0000,,Podrás realizar la subida de clase\Nmás fácilmente en estos reinos.
+Dialogue: 0,0:09:54.61,0:09:56.74,Gen_Main,,0000,0000,0000,,Zeltbull, reino de mercenarios.
+Dialogue: 0,0:09:57.25,0:09:59.74,Gen_Main,,0000,0000,0000,,Siltvelt, reino de semihumanos.
+Dialogue: 0,0:10:00.18,0:10:02.54,Gen_Main,,0000,0000,0000,,Y también en Sildfrieden.
+Dialogue: 0,0:10:03.04,0:10:05.48,Gen_Main,,0000,0000,0000,,Te recomiendo Sildfrieden.
+Dialogue: 0,0:10:05.48,0:10:10.64,Gen_Main,,0000,0000,0000,,Es un reino de semihumanos,\Npero acepta a los humanos.
+Dialogue: 0,0:10:10.64,0:10:13.05,Gen_Main,,0000,0000,0000,,¿Cuánto tardaremos en llegar?
+Dialogue: 0,0:10:13.05,0:10:14.95,Gen_Main,,0000,0000,0000,,En barco unas dos semanas.
+Dialogue: 0,0:10:14.95,0:10:17.86,Gen_Main,,0000,0000,0000,,En carruaje tardarán un mes.
+Dialogue: 0,0:10:17.86,0:10:19.18,Gen_Main,,0000,0000,0000,,Está lejos.
+Dialogue: 0,0:10:19.18,0:10:22.51,Gen_Main,,0000,0000,0000,,Sí. No podremos ir\Nantes de la próxima ola.
+Dialogue: 0,0:10:22.51,0:10:28.65,Gen_Main,,0000,0000,0000,,¿Por qué no equipa a la reina filolial\Ncon un arma mientras tanto?
+Dialogue: 0,0:10:29.74,0:10:31.40,Gen_Main,,0000,0000,0000,,¿Un arma para mí?
+Dialogue: 0,0:10:32.10,0:10:35.37,Gen_Main,,0000,0000,0000,,¿Qué me dice? Son garras\Npara dragones voladores.
+Dialogue: 0,0:10:35.37,0:10:37.51,Gen_Main,,0000,0000,0000,,¿Para dragones?
+Dialogue: 0,0:10:37.51,0:10:38.80,Gen_Main,,0000,0000,0000,,¿Cuánto cuestan?
+Dialogue: 0,0:10:38.80,0:10:42.20,Gen_Main,,0000,0000,0000,,Como eres un cliente habitual,
+Dialogue: 0,0:10:42.20,0:10:44.83,Gen_Main,,0000,0000,0000,,te las dejo por cinco monedas de oro.
+Dialogue: 0,0:10:45.65,0:10:48.71,Gen_Main,,0000,0000,0000,,Cuatro. Y añade unas riendas.
+Dialogue: 0,0:10:49.34,0:10:50.77,Gen_Main,,0000,0000,0000,,¡Vendidas!
+Dialogue: 0,0:10:50.77,0:10:54.54,Gen_Main,,0000,0000,0000,,Te volviste el hombre que yo quería.
+Dialogue: 0,0:10:55.17,0:10:57.26,Gen_Main,,0000,0000,0000,,¡Qué emoción!
+Dialogue: 0,0:10:57.26,0:10:59.20,Gen_Main,,0000,0000,0000,,¿Qué le pasa?
+Dialogue: 0,0:10:59.20,0:11:01.57,Gen_Main,,0000,0000,0000,,Son raras.
+Dialogue: 0,0:11:01.57,0:11:03.92,Gen_Main,,0000,0000,0000,,Necesitarás tiempo para acostumbrarte.
+Dialogue: 0,0:11:04.34,0:11:08.21,Gen_Main,,0000,0000,0000,,Esclavista, ¿podemos probar\Nlas garras en algún lado?
+Dialogue: 0,0:11:08.72,0:11:12.72,Gen_Main,,0000,0000,0000,,Estos monstruos son mis mercancías.
+Dialogue: 0,0:11:14.23,0:11:19.24,Gen_Main,,0000,0000,0000,,Pero ahora que lo pienso,\Nhay un encargo perfecto para eso.
+Dialogue: 0,0:11:27.70,0:11:29.35,Gen_Main,,0000,0000,0000,,Apesta.
+Dialogue: 0,0:11:29.35,0:11:31.68,Gen_Main,,0000,0000,0000,,Este olor es horrible.
+Dialogue: 0,0:11:31.68,0:11:34.17,Gen_Main,,0000,0000,0000,,Maldito esclavista.
+Dialogue: 0,0:11:36.96,0:11:40.26,Gen_Main,,0000,0000,0000,,¿Qué hará un monstruo\Nen las alcantarillas?
+Dialogue: 0,0:11:40.65,0:11:45.34,Gen_Main,,0000,0000,0000,,Probablemente alguien lo abandonó\Nporque se hizo muy grande.
+Dialogue: 0,0:11:49.38,0:11:51.06,Gen_Main,,0000,0000,0000,,¿Pelearemos contra eso?
+Dialogue: 0,0:11:51.06,0:11:53.23,Gen_Main,,0000,0000,0000,,Eso parece.
+Dialogue: 0,0:11:57.85,0:11:58.82,Gen_Main,,0000,0000,0000,,¡Raphtalia!
+Dialogue: 0,0:12:09.52,0:12:10.92,Gen_Main,,0000,0000,0000,,¡El golpe final!
+Dialogue: 0,0:12:16.27,0:12:18.48,Gen_Main,,0000,0000,0000,,¡Esta espada corta de maravilla!
+Dialogue: 0,0:12:18.48,0:12:20.37,Gen_Main,,0000,0000,0000,,¡Las garras son geniales!
+Dialogue: 0,0:12:20.37,0:12:21.56,Gen_Main,,0000,0000,0000,,Oigan…
+Dialogue: 0,0:12:38.92,0:12:40.24,Gen_Main,,0000,0000,0000,,¿Estás bien?
+Dialogue: 0,0:12:40.24,0:12:41.37,Gen_Main,,0000,0000,0000,,Sí.
+Dialogue: 0,0:12:41.37,0:12:44.92,Gen_Main,,0000,0000,0000,,Cuando me pones las vendas tú,\Nse cura más rápido.
+Dialogue: 0,0:12:47.37,0:12:49.80,Gen_Main,,0000,0000,0000,,La próxima ola es en diez días.
+Dialogue: 0,0:12:49.80,0:12:51.71,Gen_Main,,0000,0000,0000,,Espero que sanes antes.
+Dialogue: 0,0:12:51.71,0:12:53.08,Gen_Main,,0000,0000,0000,,Sí.
+Dialogue: 0,0:12:53.50,0:12:56.42,Gen_Main,,0000,0000,0000,,Como no sabemos dónde ocurrirá,
+Dialogue: 0,0:12:56.42,0:12:59.33,Gen_Main,,0000,0000,0000,,tenemos que prepararnos para todo.
+Dialogue: 0,0:12:59.33,0:13:02.30,Gen_Main,,0000,0000,0000,,Teniendo en cuenta\Nque puede afectas a aldeas,
+Dialogue: 0,0:13:02.66,0:13:05.22,Gen_Main,,0000,0000,0000,,será mejor preparar bastantes medicinas.
+Dialogue: 0,0:13:06.01,0:13:10.21,Gen_Main,,0000,0000,0000,,También tendremos que preparar\Nestrategias para diferentes…
+Dialogue: 0,0:13:12.54,0:13:13.90,Gen_Main,,0000,0000,0000,,¿Te dolió?
+Dialogue: 0,0:13:14.61,0:13:17.01,Gen_Main,,0000,0000,0000,,Cuando las olas terminen,
+Dialogue: 0,0:13:17.61,0:13:22.78,Gen_Main,,0000,0000,0000,,te marcharás al otro mundo,\N¿no, amo Naofumi?
+Dialogue: 0,0:13:24.41,0:13:28.56,Gen_Main,,0000,0000,0000,,¿No puedo acompañarte?
+Dialogue: 0,0:13:30.63,0:13:33.70,Gen_Main,,0000,0000,0000,,Amo Naofumi, yo…
+Dialogue: 0,0:13:35.67,0:13:40.07,Gen_Main,,0000,0000,0000,,Ya estás flirteando con el amo.\N¡No es justo, hermanita!
+Dialogue: 0,0:13:40.58,0:13:42.17,Gen_Main,,0000,0000,0000,,¡No flirteaba!
+Dialogue: 0,0:13:42.17,0:13:44.84,Gen_Main,,0000,0000,0000,,¡Sí! ¡Ibas a besarlo!
+Dialogue: 0,0:13:44.84,0:13:45.91,Gen_Main,,0000,0000,0000,,¡No!
+Dialogue: 0,0:13:45.91,0:13:47.80,Gen_Main,,0000,0000,0000,,¡Sí! ¡Los vi!
+Dialogue: 0,0:13:47.80,0:13:51.90,Gen_Main,,0000,0000,0000,,¡Cállense! Mañana madrugaremos,\Nasí que a dormir.
+Dialogue: 0,0:14:34.56,0:14:36.36,Gen_Main,,0000,0000,0000,,Debe ser duro.
+Dialogue: 0,0:14:38.16,0:14:39.39,Gen_Main,,0000,0000,0000,,Lo siento.
+Dialogue: 0,0:14:46.23,0:14:48.33,Gen_Main,,0000,0000,0000,,Es una ciudad apagada.
+Dialogue: 0,0:14:48.33,0:14:50.55,Gen_Main,,0000,0000,0000,,Debe tener un gobernante corrupto.
+Dialogue: 0,0:14:51.01,0:14:53.03,Gen_Main,,0000,0000,0000,,El peaje habla por él.
+Dialogue: 0,0:14:53.94,0:14:57.01,Gen_Main,,0000,0000,0000,,Si la ola azota esta ciudad…
+Dialogue: 0,0:15:09.97,0:15:12.59,Gen_Main,,0000,0000,0000,,¡Por favor, acepta comida como pago!
+Dialogue: 0,0:15:13.03,0:15:14.82,Gen_Main,,0000,0000,0000,,Prefiero dinero.
+Dialogue: 0,0:15:14.82,0:15:18.04,Gen_Main,,0000,0000,0000,,Ya no nos queda nada.
+Dialogue: 0,0:15:18.04,0:15:21.63,Gen_Main,,0000,0000,0000,,¿No son ciudadanos de Melromarc?
+Dialogue: 0,0:15:22.43,0:15:25.24,Gen_Main,,0000,0000,0000,,No. Venimos del norte.
+Dialogue: 0,0:15:25.24,0:15:28.13,Gen_Main,,0000,0000,0000,,Porque un aventurero enviado por el rey
+Dialogue: 0,0:15:28.13,0:15:32.26,Gen_Main,,0000,0000,0000,,causó una revolución\Ncon un grupo de rebeldes.
+Dialogue: 0,0:15:32.26,0:15:35.13,Gen_Main,,0000,0000,0000,,¿Cómo era el aventurero?
+Dialogue: 0,0:15:35.13,0:15:38.88,Gen_Main,,0000,0000,0000,,No lo sé, pero dicen que usaba un arco.
+Dialogue: 0,0:15:38.88,0:15:40.21,Gen_Main,,0000,0000,0000,,¿Un arco?
+Dialogue: 0,0:15:42.17,0:15:43.60,Gen_Main,,0000,0000,0000,,Amo Naofumi.
+Dialogue: 0,0:15:43.60,0:15:45.08,Gen_Main,,0000,0000,0000,,Prepara arroz.
+Dialogue: 0,0:15:45.08,0:15:46.25,Gen_Main,,0000,0000,0000,,Sí.
+Dialogue: 0,0:16:12.12,0:16:14.67,Gen_Main,,0000,0000,0000,,Quedan 27 horas hasta la ola.
+Dialogue: 0,0:16:15.30,0:16:17.33,Gen_Main,,0000,0000,0000,,¡Tengo hambre!
+Dialogue: 0,0:16:17.33,0:16:19.01,Gen_Main,,0000,0000,0000,,Vamos a comer.
+Dialogue: 0,0:16:27.27,0:16:28.80,Gen_Main,,0000,0000,0000,,Esos son…
+Dialogue: 0,0:16:28.80,0:16:30.46,Gen_Main,,0000,0000,0000,,Ren e Itsuki.
+Dialogue: 0,0:16:31.96,0:16:36.15,Gen_Main,,0000,0000,0000,,Yo castigué a un rey perverso del norte.
+Dialogue: 0,0:16:36.15,0:16:40.93,Gen_Main,,0000,0000,0000,,Pero fui al gremio\Ny ya habían reclamado la recompensa.
+Dialogue: 0,0:16:40.93,0:16:44.64,Gen_Main,,0000,0000,0000,,Me pasó lo mismo.\NAlguien me arrebató la recompensa.
+Dialogue: 0,0:16:45.01,0:16:48.00,Gen_Main,,0000,0000,0000,,Parece que alguien\Nse hace pasar por nosotros.
+Dialogue: 0,0:16:48.00,0:16:49.48,Gen_Main_Up,,0000,0000,0000,,Sírvele una buena ración.
+Dialogue: 0,0:16:49.48,0:16:51.15,Gen_Main_Up,,0000,0000,0000,,Bien.
+Dialogue: 0,0:16:49.48,0:16:51.15,Gen_Main,,0000,0000,0000,,Señor Itsuki.
+Dialogue: 0,0:16:51.56,0:16:56.57,Gen_Main,,0000,0000,0000,,El gremio envió un encargo para derrocar\Na un gobernador del norte.
+Dialogue: 0,0:16:56.57,0:16:58.03,Gen_Main,,0000,0000,0000,,¿El gremio?
+Dialogue: 0,0:16:58.03,0:16:59.28,Gen_Main,,0000,0000,0000,,Sí.
+Dialogue: 0,0:16:59.28,0:17:04.51,Gen_Main,,0000,0000,0000,,Por lo que sabemos, impone\Nmás impuestos de los establecidos
+Dialogue: 0,0:17:04.51,0:17:09.67,Gen_Main,,0000,0000,0000,,que usa para reclutar mercenarios\Ny acallar a cualquiera que se le oponga.
+Dialogue: 0,0:17:10.16,0:17:12.51,Gen_Italics,,0000,0000,0000,,¿Impuestos? ¿Es la misma ciudad?
+Dialogue: 0,0:17:12.51,0:17:13.80,Gen_Main,,0000,0000,0000,,Aquí tienen.
+Dialogue: 0,0:17:13.80,0:17:15.94,Gen_Main,,0000,0000,0000,,¡Qué rico!
+Dialogue: 0,0:17:16.55,0:17:18.00,Gen_Main,,0000,0000,0000,,¡Buen provecho!
+Dialogue: 0,0:17:18.00,0:17:19.46,Gen_Main,,0000,0000,0000,,Come despacio.
+Dialogue: 0,0:17:19.46,0:17:20.81,Gen_Main,,0000,0000,0000,,Ya veo.
+Dialogue: 0,0:17:21.36,0:17:24.38,Gen_Main,,0000,0000,0000,,Tendremos que enseñarle una lección.
+Dialogue: 0,0:17:26.64,0:17:29.15,Gen_Main,,0000,0000,0000,,¡Eres un cochino, amo!
+Dialogue: 0,0:17:29.15,0:17:30.43,Gen_Main,,0000,0000,0000,,Perdón.
+Dialogue: 0,0:17:30.92,0:17:32.76,Gen_Main,,0000,0000,0000,,¿De qué te ríes?
+Dialogue: 0,0:17:34.21,0:17:37.62,Gen_Main,,0000,0000,0000,,De nada. Es que hablas\Ncomo un noble anciano.
+Dialogue: 0,0:17:37.62,0:17:38.75,Gen_Main,,0000,0000,0000,,¿Un noble anciano?
+Dialogue: 0,0:17:38.75,0:17:40.83,Gen_Main,,0000,0000,0000,,No es nada. Olvídalo.
+Dialogue: 0,0:17:40.83,0:17:46.46,Gen_Main,,0000,0000,0000,,Eres tú el que nos quita las recompensas\Nhaciéndote pasar por nosotros, ¿no?
+Dialogue: 0,0:17:46.46,0:17:48.15,Gen_Main,,0000,0000,0000,,¿Por qué iba a ser yo?
+Dialogue: 0,0:17:48.15,0:17:50.11,Gen_Main,,0000,0000,0000,,Eres el único capaz de…
+Dialogue: 0,0:17:50.11,0:17:55.98,Gen_Main,,0000,0000,0000,,Quizás te la quitan por hacer de héroe\Nocultando tu identidad.
+Dialogue: 0,0:17:56.45,0:17:58.05,Gen_Main,,0000,0000,0000,,¿Qué significa eso?
+Dialogue: 0,0:18:01.12,0:18:05.93,Gen_Main,,0000,0000,0000,,¿Eres el aventurero que ayudó\Na la resistencia en el reino del norte?
+Dialogue: 0,0:18:05.93,0:18:07.19,Gen_Main,,0000,0000,0000,,Sí.
+Dialogue: 0,0:18:07.19,0:18:11.40,Gen_Main,,0000,0000,0000,,¿Sabes lo que pasó allí\Ndespués de derrocar al rey?
+Dialogue: 0,0:18:17.23,0:18:18.88,Gen_Main,,0000,0000,0000,,¿No hay más gente?
+Dialogue: 0,0:18:18.88,0:18:21.87,Gen_Main,,0000,0000,0000,,No. Todos los demás están…
+Dialogue: 0,0:18:22.85,0:18:27.15,Gen_Main,,0000,0000,0000,,La revolución hizo\Nque mejoraran nuestras vidas.
+Dialogue: 0,0:18:27.15,0:18:29.33,Gen_Main,,0000,0000,0000,,Pero por poco tiempo.
+Dialogue: 0,0:18:29.33,0:18:33.42,Gen_Main,,0000,0000,0000,,Ahora son los de la resistencia\Nlos que piden impuestos excesivos.
+Dialogue: 0,0:18:34.16,0:18:35.48,Gen_Main,,0000,0000,0000,,¿Qué quieres decir?
+Dialogue: 0,0:18:35.48,0:18:40.77,Gen_Main,,0000,0000,0000,,No sé mucho, pero dicen que necesitan\Ndinero para defender el reino.
+Dialogue: 0,0:18:40.77,0:18:45.41,Gen_Main,,0000,0000,0000,,Es posible que el rey anterior\Npensara igual.
+Dialogue: 0,0:18:46.31,0:18:49.93,Gen_Main,,0000,0000,0000,,Solo cambiaste\Nal que gobernaba por otro igual.
+Dialogue: 0,0:18:49.93,0:18:51.91,Gen_Main,,0000,0000,0000,,No solucionaste nada.
+Dialogue: 0,0:18:51.91,0:18:54.28,Gen_Main,,0000,0000,0000,,¡No cambies de tema!
+Dialogue: 0,0:18:54.28,0:18:56.46,Gen_Main,,0000,0000,0000,,Hablábamos de quién nos…
+Dialogue: 0,0:18:56.46,0:18:58.40,Gen_Main,,0000,0000,0000,,¿Y cómo explicas mi caso?
+Dialogue: 0,0:18:58.90,0:19:00.73,Gen_Main,,0000,0000,0000,,¿El de la epidemia?
+Dialogue: 0,0:19:00.73,0:19:04.43,Gen_Main,,0000,0000,0000,,Bien, estás enterado.\N¿Por qué te quedaste mi recompensa?
+Dialogue: 0,0:19:04.96,0:19:09.75,Gen_Main,,0000,0000,0000,,¿Sabías que el cadáver del dragón\Nque derrotaste propagó la epidemia?
+Dialogue: 0,0:19:10.83,0:19:13.18,Gen_Main,,0000,0000,0000,,Yo los libré del cuerpo.
+Dialogue: 0,0:19:13.76,0:19:16.00,Gen_Main,,0000,0000,0000,,Por eso cancelaron tu encargo.
+Dialogue: 0,0:19:16.00,0:19:17.09,Gen_Main,,0000,0000,0000,,No puede ser.
+Dialogue: 0,0:19:17.65,0:19:20.84,Gen_Main,,0000,0000,0000,,Si creen que miento, vayan a las aldeas.
+Dialogue: 0,0:19:20.84,0:19:24.05,Gen_Main,,0000,0000,0000,,¿Saben cuántos murieron por su culpa?
+Dialogue: 0,0:19:25.32,0:19:27.81,Gen_Main,,0000,0000,0000,,¿Por mi culpa?
+Dialogue: 0,0:19:29.10,0:19:30.63,Gen_Main,,0000,0000,0000,,Amo Naofumi.
+Dialogue: 0,0:19:34.14,0:19:37.15,Gen_Main,,0000,0000,0000,,Ya veo. Lo siento.
+Dialogue: 0,0:19:37.15,0:19:38.91,Gen_Main,,0000,0000,0000,,¿Vas a creerle?
+Dialogue: 0,0:19:38.91,0:19:41.01,Gen_Main,,0000,0000,0000,,No tiene motivos para mentir.
+Dialogue: 0,0:19:41.87,0:19:44.12,Gen_Main,,0000,0000,0000,,No causen más problemas.
+Dialogue: 0,0:19:48.34,0:19:50.61,Gen_Main,,0000,0000,0000,,Yo no te creo.
+Dialogue: 0,0:19:57.41,0:20:00.88,Gen_Main,,0000,0000,0000,,Incrusté el núcleo del dragón zombi\Nen la pechera
+Dialogue: 0,0:20:00.88,0:20:03.88,Gen_Main,,0000,0000,0000,,y añadí una función\Npara que se repare sola.
+Dialogue: 0,0:20:03.88,0:20:04.95,Gen_Main,,0000,0000,0000,,¿Qué te parece?
+Dialogue: 0,0:20:04.95,0:20:09.64,Gen_Main,,0000,0000,0000,,Realmente quieres que parezca\Nel líder de unos bandidos, ¿eh?
+Dialogue: 0,0:20:09.64,0:20:11.95,Gen_Main,,0000,0000,0000,,¡Estás genial, amo!
+Dialogue: 0,0:20:11.95,0:20:13.74,Gen_Main,,0000,0000,0000,,Te queda muy bien.
+Dialogue: 0,0:20:14.23,0:20:15.36,Gen_Main,,0000,0000,0000,,Con permiso.
+Dialogue: 0,0:20:15.36,0:20:18.53,Gen_Main,,0000,0000,0000,,¡Qué bueno! Está aquí.
+Dialogue: 0,0:20:18.53,0:20:23.32,Gen_Main,,0000,0000,0000,,Fuimos de lado a lado\Ny conseguimos reunir las 150 monedas.
+Dialogue: 0,0:20:29.47,0:20:32.58,Gen_Main,,0000,0000,0000,,Usen ese dinero\Npara comprarse equipo mejor.
+Dialogue: 0,0:20:33.96,0:20:35.54,Gen_Main,,0000,0000,0000,,¿Entonces nos acepta?
+Dialogue: 0,0:20:36.50,0:20:39.00,Gen_Main,,0000,0000,0000,,No me interesa que mueran.
+Dialogue: 0,0:20:39.00,0:20:40.81,Gen_Main,,0000,0000,0000,,¡Muchas gracias!
+Dialogue: 0,0:20:41.63,0:20:43.10,Gen_Main,,0000,0000,0000,,No se equivoquen.
+Dialogue: 0,0:20:44.12,0:20:49.20,Gen_Main,,0000,0000,0000,,Si me tienden una trampa\No me traicionan, pagarán por ello.
+Dialogue: 0,0:20:49.20,0:20:50.06,Gen_Main,,0000,0000,0000,,¡Sí!
+Dialogue: 0,0:20:50.06,0:20:51.65,Gen_Main,,0000,0000,0000,,¡Es un placer!
+Dialogue: 0,0:20:52.52,0:20:54.97,Gen_Main,,0000,0000,0000,,¡Ahora somos muchos!
+Dialogue: 0,0:20:54.97,0:20:58.86,Gen_Main,,0000,0000,0000,,Quedan 24 horas para la ola.\NPlaneemos una estrategia.
+Dialogue: 0,0:20:58.86,0:20:59.86,Gen_Main,,0000,0000,0000,,¡Sí!
+Dialogue: 0,0:20:59.86,0:21:05.32,Gen_Main,,0000,0000,0000,,¿Otra vez? Mi tienda\Nno es una sala de reuniones.
+Dialogue: 0,0:21:09.07,0:21:13.25,Gen_Main,,0000,0000,0000,,La señorita Melty contactó\Ncon el grupo del héroe del escudo.
+Dialogue: 0,0:21:13.72,0:21:19.21,Gen_Main,,0000,0000,0000,,Si el héroe es como dicen,\Nnecesitarán tiempo para entenderse.
+Dialogue: 0,0:21:19.65,0:21:22.31,Gen_Main,,0000,0000,0000,,Quizás sea duro para Melty,
+Dialogue: 0,0:21:22.31,0:21:25.17,Gen_Main,,0000,0000,0000,,pero es el trabajo de una futura reina.
+Dialogue: 0,0:21:26.01,0:21:27.30,Gen_Main,,0000,0000,0000,,¿Majestad?
+Dialogue: 0,0:21:27.64,0:21:29.95,Gen_Main,,0000,0000,0000,,Continúen vigilándolos.
+Dialogue: 0,0:21:29.95,0:21:31.03,Gen_Main,,0000,0000,0000,,Sí, señora.
+Dialogue: 0,0:21:39.03,0:21:40.62,Gen_Main,,0000,0000,0000,,Se acerca la ola.
+Dialogue: 0,0:21:41.74,0:21:44.50,Gen_Main,,0000,0000,0000,,¿Podrán superarla los héroes?
+Dialogue: 0,0:23:36.04,0:23:41.84,Gen_Next,,0000,0000,0000,,La calamidad regresa
+

@@ -1,0 +1,51 @@
+[Script Info]
+ScaledBorderAndShadow: yes
+Title: Español (España)
+Original Script: crunchyroll_es  [http://www.crunchyroll.com/user/crunchyroll_es]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Gen_Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Gen_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Gen_Main_Up,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00090909,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Gen_Italics_top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Cart_A_Tre,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_C_Tre,Trebuchet MS,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_A_Tim,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_C_Tim,Times New Roman,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_A_Verd,Verdana,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,110,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_EpiTitle,Times New Roman,20,&H00FFFFFF,&H000000FF,&H32494949,&H00494949,0,0,0,0,100,100,0,0,1,0,0,6,0020,0020,0020,1
+Style: Cart_Serieslogo,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,10,0,1,0,0,8,0005,0005,0000,1
+Style: Cart_C_Verd,Verdana,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_EndCards,Times New Roman,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,8,0020,0020,0020,1
+Style: Cart_NextTitle,Times New Roman,20,&H00000000,&H000000FF,&H32494949,&H00494949,0,0,0,0,100,100,0,0,1,0,0,5,0020,0020,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:01:30.00,0:01:39.76,Cart_A_Tre,CARTEL,0000,0000,0000,,{\blur.3\an7\bord0\fs14\b1\c&HFFFFFF&\1a&H2C&\pos(56,45)}Conseguí llegar al extremo más al norte del continente,\Ndonde se halla el sitio al que la gente\Nde este mundo llama "cielo":\NAureole, la tierra donde descansan las almas.{\b0}
+Dialogue: 0,0:01:39.76,0:01:47.98,Cart_A_Tre,CARTEL,0000,0000,0000,,{\blur.3\an7\bord0\fs14\t(7220,8220,\alpha&HFF&)\pos(68,43)}En ese lugar, habitado por incontables almas,\Npude hablar con mis antiguos compañeros de armas.\N—La gran maga Flamme
+Dialogue: 0,0:03:01.99,0:03:07.96,Cart_Serieslogo,CARTEL,0000,0000,0000,,{\fad(946,0)\fsp4\pos(320,235)}Más allá del final del viaje
+Dialogue: 1,0:18:53.42,0:18:56.92,Cart_C_Tre,CARTEL,0000,0000,0000,,{\p1\bord0\shad0}m 0 0 l 640 0 640 480 0 480{\p0}
+Dialogue: 2,0:18:53.42,0:18:56.92,Cart_EpiTitle,CARTEL,0000,0000,0000,,{\blur0.2\fad(482,1)\c&HFAFFF7&\pos(560,299)}Episodio 1: El final de la aventura
+Dialogue: 0,0:19:05.83,0:19:10.30,Cart_A_Tre,CARTEL,0000,0000,0000,,{\blur.3\an7\bord0\fs14\b1\c&HFFFFFF&\1a&H2C&\fad(520,0)\pos(56,45)}20 años después de la muerte\Ndel héroe Himmel,\Nen las afueras de la ciudad santa de Strahl,\Nen las tierras del centro
+Dialogue: 1,0:25:50.31,0:25:52.52,Cart_EndCards,CARTEL,0000,0000,0000,,{\an5\fad(200,200)\fs30\t(\fs-0.8)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1530,0,3,\blur10)\move(312,81,312,86,30,2199)}¿Otra vez haciéndote el valiente?
+Dialogue: 2,0:25:50.73,0:25:52.98,Cart_EndCards,CARTEL,0000,0000,0000,,{\an5\fad(200,200)\fs20\t(\fs-0.8)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1530,0,3,\blur10)\pos(424.533,210.133)}Me entristece\Nque haya acabado así
+Dialogue: 3,0:25:51.89,0:25:54.23,Cart_EndCards,CARTEL,0000,0000,0000,,{\an5\fad(200,200)\fs35\t(\fs-0.8)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1530,0.3,\blur10)\pos(258.133,142.4)}Son hechizos\Nde lo más extraños
+Dialogue: 4,0:25:52.02,0:25:54.23,Cart_EndCards,CARTEL,0000,0000,0000,,{\an5\fad(200,200)\fs30\t(\fs-0.8)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1530,0,3,\blur10)\pos(286.933,222.933)}¿Eres feliz?
+Dialogue: 5,0:25:53.60,0:25:55.81,Cart_EndCards,CARTEL,0000,0000,0000,,{\an5\fad(200,200)\fs20\t(\fs-0.8)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1530,0,3,\blur10)\move(347,248,337,238)}La magia es increíble
+Dialogue: 6,0:25:54.90,0:25:57.15,Cart_EndCards,CARTEL,0000,0000,0000,,{\an5\fad(200,200)\fs40\t(\fs-0.8)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1530,0.3,\blur10)\q2\pos(316.267,155.2)}Merece la pena intentarlo
+Dialogue: 7,0:25:55.56,0:25:57.77,Cart_EndCards,CARTEL,0000,0000,0000,,{\an5\fad(200,200)\fs28\t(\fs-0.8)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1530,0.3,\blur10)\pos(349.867,69.867)}Sería una pena\Nque muriera.
+Dialogue: 8,0:25:56.06,0:25:57.82,Cart_EndCards,CARTEL,0000,0000,0000,,{\an5\fad(200,200)\fs24\t(\fs-0.8)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1530,0.3,\blur10)\move(81,73,100,88)}Algún día me\N gustaría enseñártela
+Dialogue: 0,0:25:57.45,0:25:59.91,Cart_NextTitle,CARTEL,0000,0000,0000,,{\an5\fad(200,0)\blur5\t(0,271,\blur0)\fsp1\t(0.3,\fsp0)\blur10\t(10,300,\blur0)\pos(320,182)\t(397,730,\c&HFFFFFF&)}Episodio 2\N\N\N\N\N\N\N\N\N{\fs26}No hacía falta que fuera magia...

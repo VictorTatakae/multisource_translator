@@ -1,0 +1,354 @@
+[Script Info]
+Title: [Erai-raws] Deutsch
+ScaledBorderAndShadow: yes
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial Bold,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Internal,Arial Bold Italic,23,&H00FFFFFF,&H000000FF,&H001E0200,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: TypePlaceholder,Arial,19,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,8,0010,0010,0020,1
+Style: Top,Arial Bold,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0000,0000,0020,1
+Style: ep_title(fad525;0/blur2),Georgia Bold,23,&H00FFFFFF,&H000000FF,&H00000000,&H00FFFFFF,0,0,0,0,90,100,0,0,1,1,0,9,0000,0040,0020,1
+Style: EpNext(fad375;0),Georgia,20,&H00FFFFFF,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,115,115,1,0,1,0,0,8,0000,0000,0212,1
+Style: sign_11682_95_Verbindung_mit_d(fad150;100),Verdana,16,&H00FFFFFF,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,120,120,0,0,1,0,0,8,0000,0000,0206,1
+Style: Credits,Georgia,16,&H00FFFFFF,&H000000FF,&H00000000,&H00FFFFFF,0,0,0,0,115,115,0,0,1,1,0,9,0040,0040,0020,1
+Style: Internal Top,Arial Bold,23,&H00FFFFFF,&H000000FF,&H001E0200,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,8,0000,0000,0020,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:13.91,0:00:17.62,Default,Kommentator,0000,0000,0000,,Das Team Rockvalley hat gerade erst\Ndie Arena betreten
+Dialogue: 0,0:00:17.62,0:00:20.29,Default,Kommentator,0000,0000,0000,,und schon kämpfen sie gegen\Ndie altgediente Topak-Family!
+Dialogue: 0,0:00:26.88,0:00:29.93,Default,Topak A,0000,0000,0000,,Ich hätte gedacht, dass sie zäh sind,\Naber ich habe mich wohl geirrt!
+Dialogue: 0,0:00:29.93,0:00:32.39,Default,Topak B,0000,0000,0000,,Aus denen machen wir Hackfleisch!
+Dialogue: 0,0:00:32.39,0:00:37.39,Default,Kommentator,0000,0000,0000,,Wird das Team Rockvalley in der Lage sein,\Nsich aus dieser Situation herauszukämpfen?
+Dialogue: 0,0:01:05.54,0:01:14.93,TypePlaceholder,TITEL,0000,0000,0000,,{\fad(125,0)\fnGeorgia Bold\blur5\bord1\shad2\c&HFFFFFF&\t(250,700,\shad1\c&H653DE8&\bord0.5\blur1\3a&HFF&\4c&H000000&)\4a&H50&\fsp2\t(\fscx90\fscy90)\\pos(320,40)}\h    T{\fs16}HE {\fs}R{\fs16}ISING OF THE\N{\fs30}\h                    S{\fs27}HIELD\N\h                        {\fs30}H{\fs27}ERO
+Dialogue: 0,0:02:30.30,0:02:35.89,ep_title(fad525;0/blur2),EP-TITEL,0000,0000,0000,,{\blur2\fad(525,525)}Folge 1: Das dunkle Kolosseum
+Dialogue: 0,0:02:32.38,0:02:34.72,Internal,Naofumi,0000,0000,0000,,Mein Name ist Iwatani Naofumi.
+Dialogue: 0,0:02:34.72,0:02:37.30,Internal,Naofumi,0000,0000,0000,,Ich wurde vom modernen Japan\Nals Held des Schildes
+Dialogue: 0,0:02:37.30,0:02:40.56,Internal,Naofumi,0000,0000,0000,,in eine andere Welt beschworen,\Num die Wellen zu bekämpfen,
+Dialogue: 0,0:02:40.56,0:02:42.93,Internal,Naofumi,0000,0000,0000,,von denen man sagt,\Nsie bringen Unheil über diese Welt.
+Dialogue: 0,0:02:43.43,0:02:47.59,Internal Top,Naofumi,0000,0000,0000,,Aber da die Geisterschildkröte, eine der\Nvier Bestien, die diese Welt beschützen,
+Dialogue: 0,0:02:47.59,0:02:49.27,Internal Top,Naofumi,0000,0000,0000,,wieder auferstanden ist,
+Dialogue: 0,0:02:49.27,0:02:51.69,Internal Top,Naofumi,0000,0000,0000,,wird die nächste Welle\Nvorerst nicht kommen.
+Dialogue: 0,0:02:52.11,0:02:56.11,Internal,Naofumi,0000,0000,0000,,Die Schutzbestien verwenden die Seelen,\Ndie sie durch das Töten von Menschen sammeln,
+Dialogue: 0,0:02:56.11,0:02:58.24,Internal,Naofumi,0000,0000,0000,,um zu verhindern,\Ndass die Wellen entstehen.
+Dialogue: 0,0:03:04.83,0:03:06.58,Internal,Naofumi,0000,0000,0000,,Wir haben die Geisterschildkröte besiegt, …
+Dialogue: 0,0:03:06.96,0:03:11.80,Internal,Naofumi,0000,0000,0000,,also sollte die nächste Schutzbestie,\Nder Phönix, eigentlich sofort auferstehen, …
+Dialogue: 0,0:03:13.59,0:03:17.38,Internal,Naofumi,0000,0000,0000,,aber die Energie, die wir von Kyō zurückerlangt\Nhaben, hat eine Barriere errichtet,
+Dialogue: 0,0:03:17.38,0:03:20.97,Internal,Naofumi,0000,0000,0000,,die uns dreieinhalb Monate Zeit gibt,\Nbevor der Phönix wieder aufersteht.
+Dialogue: 0,0:03:21.35,0:03:25.23,Internal,Naofumi,0000,0000,0000,,In diesen dreieinhalb Monaten muss ich\Ndie Verteidigung in meinem Land stärken
+Dialogue: 0,0:03:25.23,0:03:28.23,Internal,Naofumi,0000,0000,0000,,und mich darauf vorbereiten,\Nden Phönix zu besiegen.
+Dialogue: 0,0:03:28.60,0:03:31.77,Internal,Naofumi,0000,0000,0000,,Aber im Kampf gegen Kyō
+Dialogue: 0,0:03:31.77,0:03:34.15,Internal,Naofumi,0000,0000,0000,,hat die Sacrifice Aura\Neinen Fluch auf uns gelegt.
+Dialogue: 0,0:03:34.15,0:03:38.66,Internal,Naofumi,0000,0000,0000,,Meine, Raphtalias und Filos Statuswerte\Nwaren insgesamt gesunken.
+Dialogue: 0,0:03:40.91,0:03:44.12,Default,Raphtalia,0000,0000,0000,,Lowhirot, Haikazuya, Mideus …
+Dialogue: 0,0:03:44.70,0:03:48.33,Default,Raphtalia,0000,0000,0000,,Warum sind die Truppen, die wegen der\NSchildkröte gekommen sind, immer noch hier?
+Dialogue: 0,0:03:49.71,0:03:52.63,Default,Raphtalia,0000,0000,0000,,Und diese Banner …\NDas ist Faubrey.
+Dialogue: 0,0:03:53.00,0:03:56.88,Default,Rishia,0000,0000,0000,,Warum sind sie hier, wenn nicht\Num die Schildkröte zu bekämpfen?
+Dialogue: 0,0:03:57.22,0:04:00.26,Internal,Naofumi,0000,0000,0000,,Ich konnte die Liberation Aura,\Ndie Ost mir beigebracht hatte,
+Dialogue: 0,0:04:00.26,0:04:02.39,Internal,Naofumi,0000,0000,0000,,seitdem auch nicht mehr nutzen.
+Dialogue: 0,0:04:02.39,0:04:04.64,Internal,Naofumi,0000,0000,0000,,Ich weiß nicht, ob ich sie\Nje wieder einsetzen kann.
+Dialogue: 0,0:04:05.31,0:04:10.94,Internal,Naofumi,0000,0000,0000,,Ich bin der Schild. Motoyasu ist der Speer.\NRen ist das Schwert. Itsuki ist der Bogen.
+Dialogue: 0,0:04:10.94,0:04:16.32,Internal,Naofumi,0000,0000,0000,,Wir müssen den Methoden der anderen\Nvertrauen und stärker werden, aber …
+Dialogue: 0,0:04:18.82,0:04:20.28,Default,Naofumi,0000,0000,0000,,Verschwunden?
+Dialogue: 0,0:04:20.82,0:04:25.24,Default,Mirelia,0000,0000,0000,,Die anderen drei Helden\Nbekämpften eine Welle, die auftrat,
+Dialogue: 0,0:04:25.24,0:04:28.25,Default,Mirelia,0000,0000,0000,,nachdem Ihr in die andere Welt\Nübergetreten wart.
+Dialogue: 0,0:04:28.25,0:04:33.17,Default,Naofumi,0000,0000,0000,,Die Welle, die neben der von Kyō in der anderen\NWelt künstlich hervorgerufenen auftrat?
+Dialogue: 0,0:04:33.17,0:04:35.71,Default,Mirelia,0000,0000,0000,,So weit lief es gut,
+Dialogue: 0,0:04:35.71,0:04:38.72,Default,Mirelia,0000,0000,0000,,aber womöglich fühlen sie\Nsich für den Aufruhr verantwortlich.
+Dialogue: 0,0:04:38.72,0:04:40.84,Default,Mirelia,0000,0000,0000,,Denn jetzt sind sie verschwunden.
+Dialogue: 0,0:04:40.84,0:04:42.97,Default,Naofumi,0000,0000,0000,,Diese Idioten …
+Dialogue: 0,0:04:42.97,0:04:46.31,Default,Mirelia,0000,0000,0000,,Jetzt, da der Phönix kurz vor\Nder Auferstehung steht, …
+Dialogue: 0,0:04:46.85,0:04:51.27,Default,Mirelia,0000,0000,0000,,wäre das Fehlen auch nur eines der Helden\Neine sehr ernste Angelegenheit.
+Dialogue: 0,0:04:52.69,0:04:55.32,Default,Mirelia,0000,0000,0000,,Die katastrophalen Wellen,\Ndie Schutzbestien …
+Dialogue: 0,0:04:55.32,0:05:00.07,Default,Mirelia,0000,0000,0000,,Ich habe nichts als Mitleid mit den Menschen,\Ndie in dieses Unheil verwickelt werden.
+Dialogue: 0,0:05:00.07,0:05:03.24,Default,Mirelia,0000,0000,0000,,Meister Iwatani, ich bitte Euch\Nals Held des Schildes,
+Dialogue: 0,0:05:03.24,0:05:07.24,Default,Mirelia,0000,0000,0000,,uns abermals Eure Kraft zu leihen.
+Dialogue: 0,0:05:08.16,0:05:12.79,Default,Naofumi,0000,0000,0000,,Ihr braucht mich nicht zu bitten.\NIch werde kämpfen, um mein Land zu schützen.
+Dialogue: 0,0:05:12.79,0:05:14.46,Default,Naofumi,0000,0000,0000,,Aber was ist mit Euch?
+Dialogue: 0,0:05:14.46,0:05:17.17,Default,Naofumi,0000,0000,0000,,Die drei Nationen im Osten\Nund Faubrey liegen auf der Lauer.
+Dialogue: 0,0:05:17.50,0:05:21.84,Default,Naofumi,0000,0000,0000,,Als Königin von Melromarc bereitet\NEuch das auch große Sorge, nicht wahr?
+Dialogue: 0,0:05:22.82,0:05:24.63,Default,Mirelia,0000,0000,0000,,Nach der Bezwingung\Nder Geisterschildkröte
+Dialogue: 0,0:05:24.63,0:05:26.99,Default,Mirelia,0000,0000,0000,,hat Faubrey seine Soldaten\Nin einer „Hilfsaktion“,
+Dialogue: 0,0:05:26.97,0:05:29.35,Default,Mirelia,0000,0000,0000,,wie sie es nennen,\Nin der Nähe stationiert,
+Dialogue: 0,0:05:29.35,0:05:32.85,Default,Mirelia,0000,0000,0000,,Die drei Länder, die dadurch alarmiert waren,\Nbrachten ihre Armeen auch in Position.
+Dialogue: 0,0:05:33.19,0:05:37.32,Default,Mirelia,0000,0000,0000,,Melromarc und diese Nation\Nsind Verbündete.
+Dialogue: 0,0:05:37.94,0:05:40.28,Default,Mirelia,0000,0000,0000,,Zumindest im Moment.
+Dialogue: 0,0:05:48.54,0:05:50.87,Default,Filo,0000,0000,0000,,Oh, Mel!
+Dialogue: 0,0:05:52.41,0:05:54.33,Default,Melty,0000,0000,0000,,Also echt …
+Dialogue: 0,0:05:56.13,0:05:57.50,Default,Filo,0000,0000,0000,,Lange nicht gesehen!
+Dialogue: 0,0:05:59.05,0:06:01.63,Default,Melty,0000,0000,0000,,Du siehst munter aus, Filo.
+Dialogue: 0,0:06:01.63,0:06:03.47,Default,Melty,0000,0000,0000,,Es tut mir leid, Raphtalia.
+Dialogue: 0,0:06:03.47,0:06:04.01,Default,Raphtalia,0000,0000,0000,,Hm?
+Dialogue: 0,0:06:04.39,0:06:08.18,Default,Melty,0000,0000,0000,,Auch wenn die Staatsreligion von den Drei\Nzu den Vier Helden gewechselt hat,
+Dialogue: 0,0:06:08.18,0:06:12.23,Default,Melty,0000,0000,0000,,gibt es immer noch eine Menge Menschen,\Ndie Naofumi oder Demis nicht mögen.
+Dialogue: 0,0:06:12.68,0:06:14.81,Default,Raphtalia,0000,0000,0000,,Ach, das ist schon in Ordnung.
+Dialogue: 0,0:06:14.81,0:06:18.44,Default,Melty,0000,0000,0000,,Mutter will, dass sie aus ihren\NÄmtern entlassen werden,
+Dialogue: 0,0:06:18.44,0:06:22.44,Default,Melty,0000,0000,0000,,aber sie waren einige der treuesten Vasallen\Nmeines Vaters, was es schwer macht.
+Dialogue: 0,0:06:22.44,0:06:24.53,Default,Rishia,0000,0000,0000,,Oh, ich verstehe …
+Dialogue: 0,0:06:27.16,0:06:32.00,Default,Naofumi,0000,0000,0000,,In dieser Welt nennt man die Hauswaffen-Helden\Ndie Sieben-Sterne-Helden, nicht wahr?
+Dialogue: 0,0:06:32.00,0:06:33.62,Default,Naofumi,0000,0000,0000,,Was ist mit ihnen?
+Dialogue: 0,0:06:33.62,0:06:36.50,Default,Mirelia,0000,0000,0000,,Sie sollten irgendwo\Nda draußen in der Welt sein …
+Dialogue: 0,0:06:36.50,0:06:40.00,Default,Mirelia,0000,0000,0000,,Aber wir können die meisten\Nvon ihnen nicht erreichen.
+Dialogue: 0,0:06:40.34,0:06:42.21,Default,Naofumi,0000,0000,0000,,Und warum?
+Dialogue: 0,0:06:42.21,0:06:47.26,Default,Mirelia,0000,0000,0000,,Wir stellen Nachforschungen an,\Naber wir haben keine guten Hinweise gefunden.
+Dialogue: 0,0:06:52.43,0:06:57.19,Default,Mirelia,0000,0000,0000,,Der Einzige, von dem wir wissen,\Nwo er sich aufhält, ist der Held des Stabes.
+Dialogue: 0,0:06:57.56,0:07:01.65,Default,Naofumi,0000,0000,0000,,Der Held des Stabes? Wo ist er?
+Dialogue: 0,0:07:09.78,0:07:11.95,Default,Mirelia,0000,0000,0000,,Hier in Melromarc.
+Dialogue: 0,0:07:11.95,0:07:13.58,Default,Naofumi,0000,0000,0000,,Was?
+Dialogue: 0,0:07:13.58,0:07:15.21,Default,Mirelia,0000,0000,0000,,Meister Iwatani, …
+Dialogue: 0,0:07:17.17,0:07:22.92,Default,Mirelia,0000,0000,0000,,werdet Ihr mich begleiten?\NIch will Euch etwas zeigen.
+Dialogue: 0,0:07:23.59,0:07:25.97,Default,Filo,0000,0000,0000,,Gehst du irgendwohin, Mel?
+Dialogue: 0,0:07:25.97,0:07:27.76,Default,Melty,0000,0000,0000,,Ja. Nach Seyaette.
+Dialogue: 0,0:07:27.76,0:07:31.26,Default,Filo,0000,0000,0000,,Das heißt, du bist dann in der Nähe\Ndes Gebiets unseres Meisters?
+Dialogue: 0,0:07:31.26,0:07:32.01,Default,Melty,0000,0000,0000,,Ja!
+Dialogue: 0,0:07:32.01,0:07:35.85,Default,Filo,0000,0000,0000,,Dann können wir wieder spielen! Hurra!
+Dialogue: 0,0:07:37.19,0:07:41.52,Default,Melty,0000,0000,0000,,Eclair hat es schwer, ihr Land zu beherrschen.\NSie braucht meine Hilfe.
+Dialogue: 0,0:07:41.52,0:07:44.15,Default,Raphtalia,0000,0000,0000,,Für eine Prinzessin bist du\Nganz schön beschäftigt.
+Dialogue: 0,0:07:44.15,0:07:46.24,Default,Melty,0000,0000,0000,,Das ist meine Aufgabe!
+Dialogue: 0,0:07:46.24,0:07:50.62,Default,Melty,0000,0000,0000,,So! Wir werden jetzt fertig packen\Nund heute abreisen! Beeilen wir uns!
+Dialogue: 0,0:07:52.28,0:07:54.66,Default,Schatten,0000,0000,0000,,Verstanden, mit Verlaub.
+Dialogue: 0,0:07:55.37,0:07:56.54,Default,Rishia,0000,0000,0000,,Verlaub?
+Dialogue: 0,0:07:58.37,0:07:59.63,Default,Naofumi,0000,0000,0000,,Was ist denn das?
+Dialogue: 0,0:07:59.96,0:08:03.13,Default,Mirelia,0000,0000,0000,,Wir haben die Überreste\Nder Geisterschildkröte bergen lassen.
+Dialogue: 0,0:08:03.50,0:08:06.09,Default,Naofumi,0000,0000,0000,,Ihr seid wie immer umsichtig.
+Dialogue: 0,0:08:07.22,0:08:07.93,sign_11682_95_Verbindung_mit_d(fad150;100),INSERT,0000,0000,0000,,{\fad(150,100)}Verbindung mit dem\NHerzschild der Geisterschildkröte
+Dialogue: 0,0:08:08.26,0:08:08.80,sign_11682_95_Verbindung_mit_d(fad150;100),INSERT,0000,0000,0000,,{\fad(150,100)}Ein neuer Schild wurde freigeschaltet
+Dialogue: 0,0:08:08.93,0:08:09.68,sign_11682_95_Verbindung_mit_d(fad150;100),INSERT,0000,0000,0000,,{\pos(320,224)\fad(150,100)}Wunder-Pharmazie-Rezept\N\NGöttlicher Baum-Schild der Geisterschildkröte
+Dialogue: 0,0:08:09.76,0:08:10.97,sign_11682_95_Verbindung_mit_d(fad150;100),INSERT,0000,0000,0000,,{\pos(320,55.5)\fs8\fad(150,0)}Rezepte <Trankrezepte> <Kochrezepte> <Magische Gegenstandsrezepte>
+Dialogue: 0,0:08:11.68,0:08:13.93,Default,Naofumi,0000,0000,0000,,Ein letztes Geschenk von Ost?
+Dialogue: 0,0:08:21.36,0:08:26.11,Default,Mirelia,0000,0000,0000,,Meister Iwatani, es fällt mir\Nsehr schwer, das zu sagen, …
+Dialogue: 0,0:08:26.44,0:08:27.32,Default,Mirelia,0000,0000,0000,,aber Malty …
+Dialogue: 0,0:08:28.36,0:08:31.70,Default,Mirelia,0000,0000,0000,,die Schlampe ist auch verschwunden.
+Dialogue: 0,0:08:32.87,0:08:36.20,Default,Mirelia,0000,0000,0000,,Sie wurde in der Nähe\Nder Nordgrenze gesichtet.
+Dialogue: 0,0:08:36.54,0:08:37.66,Default,Naofumi,0000,0000,0000,,Im Norden?
+Dialogue: 0,0:08:37.66,0:08:39.71,Default,Mirelia,0000,0000,0000,,Seid bitte vorsichtig.
+Dialogue: 0,0:08:40.17,0:08:43.17,Default,Mirelia,0000,0000,0000,,Sie könnte etwas planen.
+Dialogue: 0,0:08:44.88,0:08:48.59,Default,Abschaum,0000,0000,0000,,Verdammt seist du, Held des Schildes!\NWas machst du hier?!
+Dialogue: 0,0:08:55.64,0:08:58.14,Default,Naofumi,0000,0000,0000,,Ich kann nicht glauben,\Ndass er der Held des Stabes ist.
+Dialogue: 0,0:09:16.70,0:09:17.79,Default,Elhart,0000,0000,0000,,Kleiner!
+Dialogue: 0,0:09:17.79,0:09:20.29,Default,Naofumi,0000,0000,0000,,Fleißig bei der Arbeit?
+Dialogue: 0,0:09:24.71,0:09:28.84,Default,Elhart,0000,0000,0000,,Verstehe … Du hattest mit der Schildkröte\Nund der anderen Welt viel zu tun, was?
+Dialogue: 0,0:09:29.72,0:09:30.80,Default,Naofumi,0000,0000,0000,,Ja …
+Dialogue: 0,0:09:31.55,0:09:33.43,sign_11682_95_Verbindung_mit_d(fad150;100),INSERT,0000,0000,0000,,{\fad(150,0)\pos(320,216.5)}Ein Statuseffekt senkt deine Werte.
+Dialogue: 0,0:09:37.60,0:09:38.64,Default,Elhart,0000,0000,0000,,Kleiner?
+Dialogue: 0,0:09:39.85,0:09:41.94,Default,Elhart,0000,0000,0000,,Was ist los mit dir?\NBist ja so verträumt.
+Dialogue: 0,0:09:41.94,0:09:45.48,Default,Naofumi,0000,0000,0000,,Ach, es ist nichts.\NMach dir keine Gedanken.
+Dialogue: 0,0:09:45.48,0:09:47.77,Default,Naofumi,0000,0000,0000,,Ah ja, ich wollte dich mal was fragen.
+Dialogue: 0,0:09:50.24,0:09:52.15,Default,Naofumi,0000,0000,0000,,Das ist die Ausrüstung\Naus der anderen Welt.
+Dialogue: 0,0:09:52.15,0:09:54.45,Default,Naofumi,0000,0000,0000,,Die können wir hier\Nnicht mehr gebrauchen.
+Dialogue: 0,0:09:54.45,0:09:57.70,Default,Elhart,0000,0000,0000,,Was ist das denn?\NDas sieht ja seltsam aus.
+Dialogue: 0,0:09:57.70,0:10:00.45,Default,Raphtalia,0000,0000,0000,,Stimmt etwas nicht, Meister Naofumi?
+Dialogue: 0,0:10:00.45,0:10:03.17,Default,Naofumi,0000,0000,0000,,Na ja, ich fand,\Ndass das an dir ganz schick aussah.
+Dialogue: 0,0:10:03.96,0:10:06.42,Default,Naofumi,0000,0000,0000,,Und dein Status war höher,\Nals du es getragen hast.
+Dialogue: 0,0:10:07.00,0:10:10.34,Default,Elhart,0000,0000,0000,,Ah, alles klar. Ich soll dafür sorgen,\Ndass sie’s hier auch nutzen kann.
+Dialogue: 0,0:10:10.34,0:10:12.38,Default,Naofumi,0000,0000,0000,,Und zwar für möglichst wenig Geld.
+Dialogue: 0,0:10:12.38,0:10:14.38,Default,Elhart,0000,0000,0000,,Mann, immer dasselbe mit dir.
+Dialogue: 0,0:10:14.38,0:10:17.97,Default,Naofumi,0000,0000,0000,,Tja, könntest doch einfach in mein Land kommen\Nund deine Waffen da verscherbeln.
+Dialogue: 0,0:10:17.97,0:10:20.64,Default,Elhart,0000,0000,0000,,Damit du mich nur noch mehr\Nschinden kannst?
+Dialogue: 0,0:10:20.64,0:10:22.31,Default,Elhart,0000,0000,0000,,Verarschen kann ich mich allein.
+Dialogue: 0,0:10:22.31,0:10:24.31,Default,Naofumi,0000,0000,0000,,Ich zahle dir 30 Silbermünzen im Monat.
+Dialogue: 0,0:10:24.31,0:10:26.52,Default,Elhart,0000,0000,0000,,Ich verdiene jetzt schon mehr als das!
+Dialogue: 0,0:10:26.52,0:10:27.52,Default,Naofumi,0000,0000,0000,,Also 25.
+Dialogue: 0,0:10:27.52,0:10:28.86,Default,Elhart,0000,0000,0000,,Warum noch weniger?!
+Dialogue: 0,0:10:35.86,0:10:39.08,Default,Naofumi,0000,0000,0000,,Offiziell sind sie dazu übergegangen,\Ndie Vier Helden zu verehren,
+Dialogue: 0,0:10:39.08,0:10:41.83,Default,Naofumi,0000,0000,0000,,aber deshalb ändern sich\Ndie Leute noch lange nicht.
+Dialogue: 0,0:10:41.83,0:10:44.16,Default,Rishia,0000,0000,0000,,Das ist wohl alles nicht so einfach.
+Dialogue: 0,0:10:44.16,0:10:47.00,Default,Naofumi,0000,0000,0000,,Meltys ideales Land ist noch weit weg.
+Dialogue: 0,0:10:47.96,0:10:52.55,Default,Sklavenhändler,0000,0000,0000,,Hach, wie schön, dass du mich\Nwieder beehrst, Held des Schildes!
+Dialogue: 0,0:10:52.55,0:10:56.01,Default,Sklavenhändler,0000,0000,0000,,Ich dachte mir schon,\Ndass du bald auftauchen würdest!
+Dialogue: 0,0:10:56.01,0:10:57.01,Default,Naofumi,0000,0000,0000,,Das sind aber wenige …
+Dialogue: 0,0:10:57.01,0:10:58.18,Default,Sklavenhändler,0000,0000,0000,,Hä?
+Dialogue: 0,0:10:58.18,0:11:01.22,Default,Naofumi,0000,0000,0000,,Hier sind kaum Sklaven.\NWas hat das zu bedeuten?
+Dialogue: 0,0:11:01.22,0:11:04.48,Default,Sklavenhändler,0000,0000,0000,,Oh, du weißt es nicht?
+Dialogue: 0,0:11:04.89,0:11:09.73,Default,Sklavenhändler,0000,0000,0000,,Hast du vergessen, dass du versuchst,
+Dialogue: 0,0:11:09.73,0:11:13.49,Default,Sklavenhändler,0000,0000,0000,,die versprengten Bewohner des Dorfes\NLurolona zurückzubringen?
+Dialogue: 0,0:11:13.49,0:11:16.78,Default,Naofumi,0000,0000,0000,,Das muss das Werk\Nder Königin sein …
+Dialogue: 0,0:11:16.78,0:11:18.91,Default,Naofumi,0000,0000,0000,,Ich dachte nur,\Nwenn ich mein Land erweitern will,
+Dialogue: 0,0:11:18.91,0:11:22.12,Default,Naofumi,0000,0000,0000,,wäre es einfacher, es mit denjenigen\Nzu tun, die vorher dort gelebt haben.
+Dialogue: 0,0:11:22.12,0:11:26.08,Default,Sklavenhändler,0000,0000,0000,,Die Adligen und Kaufleute\Nerfuhren davon schon im Voraus
+Dialogue: 0,0:11:26.08,0:11:31.63,Default,Sklavenhändler,0000,0000,0000,,und kauften alle Sklaven aus dem Dorf auf, um sie\Naußerhalb des Landes an den Mann zu bringen.
+Dialogue: 0,0:11:31.63,0:11:33.76,Default,Naofumi,0000,0000,0000,,Wie viel würde es kosten,\Nsie zurückzukaufen?
+Dialogue: 0,0:11:33.76,0:11:36.76,Default,Sklavenhändler,0000,0000,0000,,Im Moment würdest du wahrscheinlich
+Dialogue: 0,0:11:36.76,0:11:39.51,Default,Sklavenhändler,0000,0000,0000,,30 Goldmünzen pro Kopf zahlen.
+Dialogue: 0,0:11:40.39,0:11:43.06,Default,Naofumi,0000,0000,0000,,Raphtalia hat noch\N30 Silbermünzen gekostet!
+Dialogue: 0,0:11:43.06,0:11:45.48,Default,Rishia,0000,0000,0000,,Was?! Also das Hundertfache\Nihres Preises?
+Dialogue: 0,0:11:45.48,0:11:47.52,Default,Raphtalia,0000,0000,0000,,Eigentlich waren es 31 Silbermünzen …
+Dialogue: 0,0:11:47.52,0:11:49.69,Default,Naofumi,0000,0000,0000,,Warum ist der Preis so hoch?
+Dialogue: 0,0:11:49.69,0:11:54.15,Default,Sklavenhändler,0000,0000,0000,,Nun, man weiß einfach nicht,\Nwie die Dinge im Geschäft laufen werden.
+Dialogue: 0,0:11:54.15,0:11:58.11,Default,Naofumi,0000,0000,0000,,Gut. Ich kaufe jeden Sklaven,\Nder noch übrig ist.
+Dialogue: 0,0:11:58.11,0:12:00.03,Default,Naofumi,0000,0000,0000,,Also gib mir alle\NInformationen, die du hast.
+Dialogue: 0,0:12:01.37,0:12:05.79,Default,Sklavenhändler,0000,0000,0000,,Du bist wahrlich der Held des Schildes!\NIch bekomme eine Gänsehaut!
+Dialogue: 0,0:12:06.25,0:12:10.42,Default,Sklavenhändler,0000,0000,0000,,Wenn du immer noch die Demis\Naus dem Dorf Lurolona willst,
+Dialogue: 0,0:12:10.42,0:12:14.25,Default,Sklavenhändler,0000,0000,0000,,warum gehst du dann\Nnicht nach Zeltoble?
+Dialogue: 0,0:12:14.76,0:12:16.13,Default,Naofumi,0000,0000,0000,,Zeltoble?
+Dialogue: 0,0:12:18.84,0:12:22.76,Default,Melty,0000,0000,0000,,Du willst nach Zeltoble, nachdem du\Ngerade erst zurückgekommen bist?
+Dialogue: 0,0:12:22.76,0:12:25.18,Default,Naofumi,0000,0000,0000,,Da die anderen drei Helden fehlen,
+Dialogue: 0,0:12:25.18,0:12:28.23,Default,Naofumi,0000,0000,0000,,brauche ich mehr Leute,\Num mein Land zu verteidigen.
+Dialogue: 0,0:12:28.23,0:12:32.11,Default,Keel,0000,0000,0000,,Du solltest einfach das Portal benutzen,\Nanstatt eine Kutsche zu nehmen!
+Dialogue: 0,0:12:32.11,0:12:35.86,Default,Melty,0000,0000,0000,,Man kann sich nicht hinteleportieren,\Nwo man nie war und sich nicht registriert hat.
+Dialogue: 0,0:12:35.86,0:12:38.24,Default,Keel,0000,0000,0000,,Hm? Das ist ja ätzend.
+Dialogue: 0,0:12:38.24,0:12:41.24,Default,Melty,0000,0000,0000,,Vertrau mir die Demi-Sklaven an,\Ndie du mitgebracht hast.
+Dialogue: 0,0:12:41.24,0:12:45.74,Default,Melty,0000,0000,0000,,Eclair, Elrasla und ich werden ihnen\Nalles beibringen, was sie wissen müssen.
+Dialogue: 0,0:12:45.74,0:12:49.08,Default,Keel,0000,0000,0000,,Und als ihr Vorgesetzter\Nwerde ich sie richtig hart trainieren!
+Dialogue: 0,0:12:49.08,0:12:50.67,Default,Naofumi,0000,0000,0000,,Alles klar. Ihr macht das.
+Dialogue: 0,0:12:50.67,0:12:52.88,Default,Filo,0000,0000,0000,,Tschüssi, Mel!
+Dialogue: 0,0:12:52.88,0:12:54.13,Default,Melty,0000,0000,0000,,Gute Reise.
+Dialogue: 0,0:13:25.78,0:13:27.45,sign_11682_95_Verbindung_mit_d(fad150;100),INSERT,0000,0000,0000,,{\pos(320,237.5)\fad(0,125)}Yggdrasil-Trank
+Dialogue: 0,0:13:27.66,0:13:29.00,sign_11682_95_Verbindung_mit_d(fad150;100),INSERT,0000,0000,0000,,{\pos(320,220.5)\fad(150,0)}Yggdrasil-Trank erzeugt
+Dialogue: 0,0:13:43.22,0:13:45.22,Default,Naofumi,0000,0000,0000,,Da ist sie.
+Dialogue: 0,0:13:45.22,0:13:48.60,Default,Naofumi,0000,0000,0000,,Auf der anderen Seite der Brücke\Nliegt die Hauptstadt von Zeltoble.
+Dialogue: 0,0:13:49.77,0:13:53.31,Default,Naofumi,0000,0000,0000,,Das Land der Kaufleute und Söldner …\NEs fühlt sich so lebendig an.
+Dialogue: 0,0:13:53.31,0:13:54.15,Default,Raph-chan,0000,0000,0000,,Raph …
+Dialogue: 0,0:13:54.56,0:13:56.31,Default,Raphtalia,0000,0000,0000,,Es gibt wohl auch eine Arena.
+Dialogue: 0,0:13:56.31,0:13:58.32,Default,Rishia,0000,0000,0000,,Hier ist wirklich viel los.
+Dialogue: 0,0:13:58.32,0:14:00.11,Default,Raphtalia,0000,0000,0000,,Ihre Begeisterung\Nist einfach großartig.
+Dialogue: 0,0:14:00.11,0:14:02.49,Default,Filo,0000,0000,0000,,Ob es gutes Essen gibt?
+Dialogue: 0,0:14:02.49,0:14:05.99,Default,Naofumi,0000,0000,0000,,Also, wo ist der Laden, von dem\Nder Sklavenhändler gesprochen hat?
+Dialogue: 0,0:14:08.41,0:14:09.74,Default,Naofumi,0000,0000,0000,,Hier?
+Dialogue: 0,0:14:09.74,0:14:11.87,Default,Rishia,0000,0000,0000,,Er ist wirklich klein.
+Dialogue: 0,0:14:11.87,0:14:14.00,Default,Raphtalia,0000,0000,0000,,Und es ist noch dazu eine Taverne?
+Dialogue: 0,0:14:14.00,0:14:16.42,Default,Naofumi,0000,0000,0000,,Er sagte, wir würden es verstehen,\Nwenn wir hier sind.
+Dialogue: 0,0:14:17.21,0:14:20.38,Default,Sklavenhändler,0000,0000,0000,,Schön, dass ihr hier seid.
+Dialogue: 0,0:14:20.38,0:14:23.17,Default,Sklavenhändler,0000,0000,0000,,Ihr seid der Held des Schildes\Nund seine Gruppe, nicht wahr?
+Dialogue: 0,0:14:23.17,0:14:25.51,Default,Filo,0000,0000,0000,,Hä? Warum ist er auch hier?
+Dialogue: 0,0:14:25.51,0:14:29.68,Default,Sklavenhändler,0000,0000,0000,,Oho. Mir gefällt dein Blick!\NEs ist genau so, wie mein Neffe gesagt hat.
+Dialogue: 0,0:14:29.68,0:14:32.39,Default,Sklavenhändler,0000,0000,0000,,Ich könnte mich direkt\Nin dich verlieben.
+Dialogue: 0,0:14:32.39,0:14:37.02,Default,Sklavenhändler,0000,0000,0000,,Oh, ich bin ein Sklavenhändler\Nhier in Zeltoble.
+Dialogue: 0,0:14:37.02,0:14:39.61,Default,Sklavenhändler,0000,0000,0000,,Danke, dass du so ein\Nguter Kunde meines Neffen bist.
+Dialogue: 0,0:14:39.98,0:14:41.99,Default,Sklavenhändler,0000,0000,0000,,Los, kommt rein.
+Dialogue: 0,0:14:45.78,0:14:50.87,Default,Sklavenhändler,0000,0000,0000,,In diesem Land gibt es viele Orte oberhalb der\NOberfläche, an denen man Spaß haben kann, …
+Dialogue: 0,0:14:52.50,0:14:56.42,Default,Sklavenhändler,0000,0000,0000,,aber der wahre Spaß\Nwartet woanders.
+Dialogue: 0,0:15:02.34,0:15:06.97,Default,Sklavenhändler,0000,0000,0000,,In dieser Stadt gibt es Treppen\Nwie diese hier, die unter die Erde führen.
+Dialogue: 0,0:15:06.97,0:15:10.35,Default,Sklavenhändler,0000,0000,0000,,An deren Ende befindet sich\Neine Welt des Nervenkitzels,
+Dialogue: 0,0:15:10.35,0:15:12.56,Default,Sklavenhändler,0000,0000,0000,,bei der man Gänsehaut bekommt, ja!
+Dialogue: 0,0:15:13.31,0:15:15.85,Default,Sklavenhändler,0000,0000,0000,,Du hast Glück,\NHeld des Schildes.
+Dialogue: 0,0:15:15.85,0:15:20.27,Default,Sklavenhändler,0000,0000,0000,,Ich habe gehört, dass das,\Nwonach du suchst, heute eingetroffen ist.
+Dialogue: 0,0:15:20.73,0:15:23.61,Default,Auktionär,0000,0000,0000,,So, nun zum Artikel,\Nauf den alle gewartet haben!
+Dialogue: 0,0:15:23.61,0:15:25.74,Default,Auktionär,0000,0000,0000,,Ein Demi aus dem Dorf Lurolona,
+Dialogue: 0,0:15:25.74,0:15:29.16,Default,Auktionär,0000,0000,0000,,das jetzt im Besitz\Ndes Helden des Schildes ist!
+Dialogue: 0,0:15:29.16,0:15:31.95,Default,Naofumi,0000,0000,0000,,Eine Unterwelt-Auktionshalle also?
+Dialogue: 0,0:15:31.95,0:15:35.62,Default,Sklavenhändler,0000,0000,0000,,Hier kann man Dinge erwerben,\Ndie man an der Oberfläche nicht kaufen kann.
+Dialogue: 0,0:15:35.62,0:15:39.83,Default,Sklavenhändler,0000,0000,0000,,Sklaven, deren Besitz in Melromarc verboten\Nist, werden heute Abend hier verkauft.
+Dialogue: 0,0:15:42.92,0:15:46.80,Default,Demi,0000,0000,0000,,Ich bin ein Demi\Naus dem Dorf Lurolona!
+Dialogue: 0,0:15:46.80,0:15:48.30,Default,Raphtalia,0000,0000,0000,,Sie lügt.
+Dialogue: 0,0:15:48.84,0:15:50.51,Default,Auktionär,0000,0000,0000,,Wir fangen bei 50 an.
+Dialogue: 0,0:15:50.97,0:15:52.72,Default,Auktionär,0000,0000,0000,,Ich sehe 60.
+Dialogue: 0,0:15:53.01,0:15:54.43,Default,Auktionär,0000,0000,0000,,65.
+Dialogue: 0,0:15:54.43,0:15:56.10,Default,Auktionär,0000,0000,0000,,68.
+Dialogue: 0,0:15:56.10,0:15:57.64,Default,Auktionär,0000,0000,0000,,69.
+Dialogue: 0,0:15:57.94,0:15:59.44,Default,Auktionär,0000,0000,0000,,72.
+Dialogue: 0,0:15:59.44,0:16:00.77,Default,Auktionär,0000,0000,0000,,75.
+Dialogue: 0,0:16:01.11,0:16:02.36,Top,Auktionär,0000,0000,0000,,80.
+Dialogue: 0,0:16:01.15,0:16:04.36,Default,Sklavenhändler,0000,0000,0000,,Ich weiß, dass du dachtest,\Ndu würdest das Richtige tun,
+Dialogue: 0,0:16:03.11,0:16:04.69,Top,Auktionär,0000,0000,0000,,81.
+Dialogue: 0,0:16:04.36,0:16:06.74,Default,Sklavenhändler,0000,0000,0000,,aber damit hast du\Ndas hier herbeigeführt.
+Dialogue: 0,0:16:06.74,0:16:11.24,Default,Sklavenhändler,0000,0000,0000,,Du weißt einfach nicht,\Nwie die Dinge im Geschäft laufen werden.
+Dialogue: 0,0:16:08.28,0:16:11.24,Top,Auktionär,0000,0000,0000,,83. 86.
+Dialogue: 0,0:16:11.78,0:16:14.49,Default,Auktionär,0000,0000,0000,,Ich höre 100 … 100!
+Dialogue: 0,0:16:18.08,0:16:22.00,Default,Auktionär,0000,0000,0000,,Verkauft an den Herrn mit der Nummer 14\Nzum Endgebot von 100!
+Dialogue: 0,0:16:22.00,0:16:24.13,Default,Rishia,0000,0000,0000,,H-H-Hundert …
+Dialogue: 0,0:16:24.13,0:16:26.26,Default,Demi,0000,0000,0000,,Vielen Dank!
+Dialogue: 0,0:16:26.88,0:16:29.84,Default,Demi,0000,0000,0000,,Ich werde mein Bestes tun,\Num Euch zu dienen!
+Dialogue: 0,0:16:29.84,0:16:33.43,Default,Raphtalia,0000,0000,0000,,Sie ist nicht aus dem Dorf Lurolona.
+Dialogue: 0,0:16:33.43,0:16:36.06,Default,Sklavenhändler,0000,0000,0000,,Es spielt keine Rolle,\Nwoher sie tatsächlich stammt.
+Dialogue: 0,0:16:36.06,0:16:41.94,Default,Sklavenhändler,0000,0000,0000,,So bedeutend ist das Lurolona-Markenzeichen,\Ndas der Held des Schildes geschaffen hat.
+Dialogue: 0,0:16:41.94,0:16:42.90,Default,Rishia,0000,0000,0000,,Aber …
+Dialogue: 0,0:16:42.90,0:16:47.78,Default,Sklavenhändler,0000,0000,0000,,Du findest das ungerecht?\NUnvernünftig? Aber es ist die Realität!
+Dialogue: 0,0:16:48.15,0:16:52.91,Default,Sklavenhändler,0000,0000,0000,,Geld! Geld löst alle Probleme, ja.
+Dialogue: 0,0:16:52.91,0:16:55.58,Default,Sklavenhändler,0000,0000,0000,,Das eben scheint eine Niete\Ngewesen zu sein,
+Dialogue: 0,0:16:55.58,0:17:01.04,Default,Sklavenhändler,0000,0000,0000,,aber ich habe zuverlässige Informationen,\Ndass ein Demi aus Lurolona hier in der Stadt ist.
+Dialogue: 0,0:17:01.04,0:17:06.09,Default,Sklavenhändler,0000,0000,0000,,Held des Schildes,\Nwie viel Geld hast du dabei?
+Dialogue: 0,0:17:06.09,0:17:09.84,Default,Sklavenhändler,0000,0000,0000,,100 Goldmünzen? Nein, 50, vielleicht?
+Dialogue: 0,0:17:09.84,0:17:11.13,Default,Naofumi,0000,0000,0000,,Komm zur Sache.
+Dialogue: 0,0:17:11.13,0:17:16.01,Default,Sklavenhändler,0000,0000,0000,,Ich habe gehört, dass du alle Sklaven\Nin Melromarc aufgekauft hast.
+Dialogue: 0,0:17:16.89,0:17:22.02,Default,Sklavenhändler,0000,0000,0000,,Hättest du nur dein Geld gespart …\NWas für eine Schande.
+Dialogue: 0,0:17:22.02,0:17:25.36,Top,Auktionär,0000,0000,0000,,Nun zu unserer nächsten Ware!
+Dialogue: 0,0:17:23.06,0:17:26.27,Default,Naofumi,0000,0000,0000,,Du hast mich doch hergebracht,\Nweil du eine Möglichkeit kennst, oder nicht?
+Dialogue: 0,0:17:25.36,0:17:28.94,Top,Auktionär,0000,0000,0000,,Bitte unterhalten Sie sich,\Nbis wir für Sie bereit sind.
+Dialogue: 0,0:17:28.94,0:17:32.16,Default,Sklavenhändler,0000,0000,0000,,Du hast heute Nachmittag\Ndas Kolosseum gesehen, oder?
+Dialogue: 0,0:17:32.16,0:17:36.66,Default,Sklavenhändler,0000,0000,0000,,Die Leute dort kämpfen fair\Nund setzen ihre Ehre aufs Spiel.
+Dialogue: 0,0:17:36.99,0:17:40.54,Default,Sklavenhändler,0000,0000,0000,,Aber die Untergrundarena\Nist etwas ganz anderes.
+Dialogue: 0,0:17:40.54,0:17:43.75,Default,Sklavenhändler,0000,0000,0000,,Da unten gibt es keine Regeln.\NMan tut alles, was nötig ist, um zu gewinnen.
+Dialogue: 0,0:17:43.75,0:17:46.42,Default,Sklavenhändler,0000,0000,0000,,Entsprechend viel Geld\Nist dabei auch im Spiel.
+Dialogue: 0,0:17:46.80,0:17:49.71,Default,Sklavenhändler,0000,0000,0000,,Ob du den großen Wettgewinn machst\Noder selbst antrittst –
+Dialogue: 0,0:17:49.71,0:17:53.22,Default,Sklavenhändler,0000,0000,0000,,das Geld für die Auktionen\Nbekommst du dort sicher zusammen.
+Dialogue: 0,0:17:54.09,0:17:56.81,Default,Sklavenhändler,0000,0000,0000,,Warum gehst du nicht hin\Nund schaust es dir an?
+Dialogue: 0,0:18:01.48,0:18:04.60,Default,Sklavenhändler,0000,0000,0000,,Ich zittere schon bei dem Gedanken,
+Dialogue: 0,0:18:04.60,0:18:08.44,Default,Sklavenhändler,0000,0000,0000,,wie du das Geld verdienen wirst!
+Dialogue: 0,0:18:35.14,0:18:37.55,Default,Naofumi,0000,0000,0000,,Ein Elefant und ein Panda?
+Dialogue: 0,0:18:37.55,0:18:40.06,Default,Nadia,0000,0000,0000,,Darf ich mich neben dich stellen?
+Dialogue: 0,0:18:41.35,0:18:44.64,Default,Nadia,0000,0000,0000,,Ich habe dich hier noch\Nnie gesehen. Das erste Mal?
+Dialogue: 0,0:18:45.31,0:18:47.52,Default,Nadia,0000,0000,0000,,Sasa wird heute gewinnen.
+Dialogue: 0,0:18:49.23,0:18:52.44,Default,Nadia,0000,0000,0000,,Ich meine Larsazusa,\Nden du einen Panda genannt hast.
+Dialogue: 0,0:18:55.36,0:18:59.28,Default,Nadia,0000,0000,0000,,Bist du hier, um zu wetten?\NOder willst du selbst mitmachen?
+Dialogue: 0,0:19:13.46,0:19:16.47,Default,Kommentator,0000,0000,0000,,Der Gewinner ist Larsazusa!
+Dialogue: 0,0:19:16.47,0:19:18.18,Default,Nadia,0000,0000,0000,,Siehst du?
+Dialogue: 0,0:19:18.97,0:19:24.18,Default,Naofumi,0000,0000,0000,,Wie lauten die Regeln hier unten?\NDieser Panda hat eine Art von Magie benutzt.
+Dialogue: 0,0:19:32.28,0:19:36.78,Default,Kommentator,0000,0000,0000,,Als Nächstes ist Fohl dran,\Nder kleine, wilde Hakuko-Demi …
+Dialogue: 0,0:19:36.78,0:19:41.08,Default,Kommentator,0000,0000,0000,,gegen den Edelmann\Nund Meister der Klinge, Yūji!
+Dialogue: 0,0:19:41.08,0:19:45.29,Default,Kommentator,0000,0000,0000,,Glauben die Leute, dass der verarmte Demi\Nden neureichen Spross schlagen kann?
+Dialogue: 0,0:19:45.29,0:19:49.25,Default,Kommentator,0000,0000,0000,,Setzt auf den reichen Schnösel\Nund ihr könntet selbst reich werden!
+Dialogue: 0,0:19:50.50,0:19:55.13,Default,Nadia,0000,0000,0000,,Du kannst also allein oder in einem Team\Nvon bis zu drei Personen teilnehmen,
+Dialogue: 0,0:19:55.13,0:19:59.01,Default,Nadia,0000,0000,0000,,aber am beliebtesten sind wohl\Ndie Drei-gegen-Drei-Teamkämpfe.
+Dialogue: 0,0:19:59.93,0:20:02.26,Default,Nadia,0000,0000,0000,,Du verträgst viel Alkohol, nicht wahr?
+Dialogue: 0,0:20:02.26,0:20:04.27,Default,Naofumi,0000,0000,0000,,Na ja. Und?
+Dialogue: 0,0:20:04.27,0:20:08.73,Default,Nadia,0000,0000,0000,,Alles ist erlaubt! Zum Beispiel das.
+Dialogue: 0,0:20:11.11,0:20:13.65,Default,Menge,0000,0000,0000,,Hakuko, weich nicht immer bloß aus!
+Dialogue: 0,0:20:13.65,0:20:15.19,Default,Menge,0000,0000,0000,,Schnösel, streng dich an!
+Dialogue: 0,0:20:15.19,0:20:19.11,Default,Yūji,0000,0000,0000,,Ich lerne die Schwertkunst\Nund ich bin superstark!
+Dialogue: 0,0:20:20.95,0:20:22.91,Default,Yūji,0000,0000,0000,,Das reicht doch, oder?
+Dialogue: 0,0:20:26.87,0:20:30.12,Default,Yūji,0000,0000,0000,,Nimm das! Fire Sword!
+Dialogue: 0,0:20:34.71,0:20:38.68,Default,Kommentator,0000,0000,0000,,Der Kampf ist entschieden!\NDer Gewinner ist Yūji!
+Dialogue: 0,0:20:39.18,0:20:41.68,Default,Nadia,0000,0000,0000,,Der Junge kann einem leidtun,\Nfindest du nicht?
+Dialogue: 0,0:20:41.68,0:20:45.43,Default,Naofumi,0000,0000,0000,,Er hat sich doch selbst entschieden,\Ndas Spiel zu manipulieren.
+Dialogue: 0,0:20:47.18,0:20:49.89,Default,Nadia,0000,0000,0000,,Nun, ich denke, das war\Ngenug Alkohol für mich.
+Dialogue: 0,0:20:51.56,0:20:54.77,Default,Nadia,0000,0000,0000,,Auf Wiedersehen!\NUnd danke für den Durstlöscher.
+Dialogue: 0,0:21:04.66,0:21:07.75,Default,Naofumi,0000,0000,0000,,Geld bestimmt also über alles …
+Dialogue: 0,0:21:08.96,0:21:11.42,Default,Raphtalia,0000,0000,0000,,Ich habe jemanden\Naus dem Dorf Lurolona gesehen.
+Dialogue: 0,0:21:11.42,0:21:13.13,Default,Naofumi,0000,0000,0000,,Ach ja?
+Dialogue: 0,0:21:13.46,0:21:15.84,Default,Rishia,0000,0000,0000,,Was machst du da, Herr Naofumi?
+Dialogue: 0,0:21:15.84,0:21:17.84,Default,Naofumi,0000,0000,0000,,Ich bereite mich\Nauf die Kämpfe vor.
+Dialogue: 0,0:21:17.84,0:21:18.55,Default,Rishia,0000,0000,0000,,Hm?
+Dialogue: 0,0:21:18.55,0:21:22.72,Default,Naofumi,0000,0000,0000,,Wir verbergen unsere Identität\Nund betreten die unterirdische Arena.
+Dialogue: 0,0:21:22.72,0:21:23.51,Default,Naofumi,0000,0000,0000,,Hä?!
+Dialogue: 0,0:21:23.51,0:21:26.47,Default,Naofumi,0000,0000,0000,,Wir nehmen sowohl das Geld aus den Wetten\Nals auch das Preisgeld mit.
+Dialogue: 0,0:21:26.47,0:21:30.94,Default,Naofumi,0000,0000,0000,,Und wir kaufen alle Demis aus Lurolona zurück,\Ndie zur Versteigerung stehen.
+Dialogue: 0,0:21:30.94,0:21:33.81,Default,Filo,0000,0000,0000,,Ich blick’s noch nicht ganz,\Naber das klingt lustig!
+Dialogue: 0,0:21:33.81,0:21:35.36,Default,Rishia,0000,0000,0000,,Hää?!
+Dialogue: 0,0:21:35.36,0:21:39.03,Default,Raphtalia,0000,0000,0000,,Meister Naofumi, du machst\Nwieder verrückte Dinge …
+Dialogue: 0,0:21:43.53,0:21:45.78,Default,Naofumi,0000,0000,0000,,Mist! Sie sind so stark!
+Dialogue: 0,0:21:47.12,0:21:50.25,Default,Topak A,0000,0000,0000,,Wir werden euch\Ngleich hier umbringen!
+Dialogue: 0,0:21:50.25,0:21:50.91,Default,Menge,0000,0000,0000,,Los!
+Dialogue: 0,0:21:50.91,0:21:52.00,Default,Menge,0000,0000,0000,,Macht sie kalt!
+Dialogue: 0,0:21:52.00,0:21:56.13,Default,Filo,0000,0000,0000,,Meister, warum müssen wir so tun,\Nals wären wir schwach?
+Dialogue: 0,0:21:56.13,0:21:59.96,Default,Naofumi,0000,0000,0000,,Damit die Zuschauer denken,\Ndass wir sie nicht besiegen können.
+Dialogue: 0,0:21:59.96,0:22:03.13,Default,Naofumi,0000,0000,0000,,Je schwächer wir aussehen,\Ndesto mehr Geld können wir abgreifen.
+Dialogue: 0,0:22:03.13,0:22:05.30,Default,Filo,0000,0000,0000,,Gehen wir irgendwo was pflücken?
+Dialogue: 0,0:22:05.30,0:22:08.43,Default,Naofumi,0000,0000,0000,,Okay, das reicht jetzt. Shigaraki!
+Dialogue: 0,0:22:08.43,0:22:10.77,Default,Raphtalia,0000,0000,0000,,Es fühlt sich komisch an,\Nso genannt zu werden…
+Dialogue: 0,0:22:17.65,0:22:19.94,Default,Naofumi,0000,0000,0000,,Los geht’s, Shigaraki! Humming!
+Dialogue: 0,0:22:48.39,0:22:50.89,Default,Kommentator,0000,0000,0000,,Wer hätte das gedacht?
+Dialogue: 0,0:22:50.89,0:22:56.85,Default,Kommentator,0000,0000,0000,,Die Siegesserie von Topak wurde\Nvom neuen Team Rockvalley unterbrochen!
+Dialogue: 0,0:22:59.11,0:23:00.19,Default,Naofumi,0000,0000,0000,,Wir haben gewonnen!
+Dialogue: 0,0:23:00.19,0:23:02.65,Default,Raphtalia,0000,0000,0000,,Ich dachte, wir wären erledigt!
+Dialogue: 0,0:23:04.78,0:23:06.41,Default,Menge,0000,0000,0000,,Verpisst euch!
+Dialogue: 0,0:23:06.41,0:23:08.37,Default,Menge,0000,0000,0000,,Wie konntet ihr gegen\NNeulinge verlieren?
+Dialogue: 0,0:23:08.37,0:23:09.20,Default,Menge,0000,0000,0000,,Verreckt!
+Dialogue: 0,0:23:09.20,0:23:10.95,Default,Menge,0000,0000,0000,,Wie konntet ihr gewinnen?
+Dialogue: 0,0:23:17.96,0:23:21.25,Default,Menge,0000,0000,0000,,Los, Team Rockvalley!
+Dialogue: 0,0:23:23.21,0:23:25.09,Default,Naofumi,0000,0000,0000,,Wir haben sie täuschen können.
+Dialogue: 0,0:23:25.09,0:23:27.05,Default,Raphtalia,0000,0000,0000,,Ich hab ein schlechtes Gewissen.
+Dialogue: 0,0:23:25.09,0:23:28.51,Credits,CREDITS,0000,0000,0000,,{\blur2\fad(375,375)}Übersetzung: Michael Ebersberger\NSpotting: Michael Gohl
+Dialogue: 0,0:23:27.47,0:23:29.01,Default,Filo,0000,0000,0000,,Mir hat’s Spaß gemacht!
+Dialogue: 0,0:23:29.01,0:23:33.02,Credits,CREDITS,0000,0000,0000,,{\blur2\fad(375,375)}Revision & Typeset: Mia Herkt\NQualitätskontrolle: Jacqueline Philippi
+Dialogue: 0,0:23:33.02,0:23:35.02,Credits,CREDITS,0000,0000,0000,,{\blur2\fad(375,0)}Projektleitung: Tobias Philippi
+Dialogue: 0,0:23:36.27,0:23:40.02,EpNext(fad375;0),VORSCHAU,0000,0000,0000,,{\fad(375,0)}Nadia
+

@@ -1,0 +1,387 @@
+[Script Info]
+Title: [Erai-raws] Español (España)
+ScaledBorderAndShadow: yes
+
+ScriptType: v4.00+
+
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Gen_Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Gen_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Gen_Main_Up,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00090909,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Gen_Italics_top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Cart_TitleEp,Trebuchet MS,20,&H00000000,&H000000FF,&H00353535,&H00797979,0,0,0,0,100,110,0,0,1,0,0,1,0020,0040,0020,1
+Style: Cart_A_Tre,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_C_Tre,Trebuchet MS,24,&H00323232,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_A_Tim,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00303030,&H00303030,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0020,1
+Style: Cart_C_Tim,Times New Roman,24,&H00323232,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0020,1
+Style: Cart_A_Ari,Arial,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_C_Ari,Arial,24,&H00323232,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_Tre_NoShad,Trebuchet MS,20,&H00000000,&H000000FF,&H00FFFFFF,&H00D9D9D9,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_SeriesTitle,Courier New,25,&H006C1EDF,&H000000FF,&H00FBFCFA,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0030,0030,0020,1
+Style: Cart_Avance,Trebuchet MS,16,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0018,1
+Style: Cart_Nota,Arial,24,&H001B3140,&H000000FF,&H00F9F9F9,&H008D365A,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_Next,Trebuchet MS,24,&H00F8FFFF,&H000000FF,&H009679C7,&H009679C7,0,0,0,0,100,110,0,0,1,0,0,9,0020,0020,0020,1
+Style: Cart_TitleSeries,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00494949,&H00797979,0,0,0,0,100,110,0,0,1,1,0,5,0020,0040,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:02.35,Cart_C_Tim,CARTEL,0000,0000,0000,,{\pos(243,84)\shad0\3c&HDCD9DA&}Comité disciplinario
+Dialogue: 0,0:00:00.65,0:00:02.35,Gen_Main,Ogasawara,0000,0000,0000,,Por eso te digo
+Dialogue: 0,0:00:02.55,0:00:04.54,Gen_Main,Ogasawara,0000,0000,0000,,que no nos veamos, solo por hoy.
+Dialogue: 0,0:00:04.74,0:00:06.97,Gen_Main,Hirano / Miyano,0000,0000,0000,,-¿Qué pasa?\N-Qué escándalo.
+Dialogue: 0,0:00:08.04,0:00:09.10,Gen_Main,Hirano,0000,0000,0000,,¿Qué pa…?
+Dialogue: 0,0:00:10.89,0:00:12.15,Gen_Main,Ogasawara,0000,0000,0000,,Hirano…
+Dialogue: 0,0:00:12.42,0:00:14.56,Gen_Main,Hirano,0000,0000,0000,,¿Qué estáis haciendo? Marchaos a casa.
+Dialogue: 0,0:00:14.76,0:00:16.72,Gen_Main,Sasaki,0000,0000,0000,,Otra vez se peleó con su novia.
+Dialogue: 0,0:00:16.92,0:00:18.12,Gen_Main,Ogasawara,0000,0000,0000,,¡Oh, el {\i1}fudanshi{\i0}!
+Dialogue: 0,0:00:18.32,0:00:19.99,Gen_Main,Ogasawara,0000,0000,0000,,¡Llegas justo a tiempo!
+Dialogue: 0,0:00:20.38,0:00:22.66,Gen_Main,Ogasawara / Miyano,0000,0000,0000,,-Traduce a esta {\i1}fujoshi{\i0}.\N-¡¿Qué?!
+Dialogue: 0,0:00:26.23,0:00:27.63,Gen_Main,Miyano,0000,0000,0000,,¿Hola?
+Dialogue: 0,0:00:29.15,0:00:31.73,Gen_Italics,Emi,0000,0000,0000,,¿A ti te gustan los {\i0}ukes{\i1} bordes?
+Dialogue: 0,0:00:31.93,0:00:32.92,Gen_Main,Miyano,0000,0000,0000,,¿Qué?
+Dialogue: 0,0:00:33.07,0:00:37.49,Gen_Italics,Emi,0000,0000,0000,,Es un chulo y, cuando hay más gente,\Nes muy antipático con el {\i0}seme{\i1},
+Dialogue: 0,0:00:37.69,0:00:41.13,Gen_Italics,Emi,0000,0000,0000,,pero cuando están solos, el {\i0}seme{\i1}\Nse pone firme, lo tira al suelo
+Dialogue: 0,0:00:41.33,0:00:43.94,Gen_Italics,Emi,0000,0000,0000,,y esa inesperada fuerza\Nlo hace caer en su juego.
+Dialogue: 0,0:00:44.05,0:00:46.54,Gen_Italics,Emi,0000,0000,0000,,Se resiste con palabras,\Npero su cuerpo cede
+Dialogue: 0,0:00:46.66,0:00:49.96,Gen_Italics,Emi,0000,0000,0000,,y desde ese día, cada gesto inocente\Ndel {\i0}seme{\i1} lo sobresalta.
+Dialogue: 0,0:00:50.06,0:00:53.38,Gen_Italics,Emi,0000,0000,0000,,El {\i0}seme{\i1} se da cuenta\Ny se venga por todo,
+Dialogue: 0,0:00:53.58,0:00:57.25,Gen_Italics,Emi,0000,0000,0000,,pero el {\i0}uke{\i1} le va pillando cariño\Ny nace el amor. Ese tipo de {\i0}ukes{\i1}…
+Dialogue: 0,0:00:57.97,0:00:59.16,Gen_Italics,Emi,0000,0000,0000,,¿te gustan?
+Dialogue: 0,0:01:00.68,0:01:02.41,Gen_Main,Miyano / Sasaki,0000,0000,0000,,-Me gustan.\N-Myaa…
+Dialogue: 0,0:01:02.61,0:01:05.20,Gen_Main,Ogasawara,0000,0000,0000,,¡Oye, ¿por qué te declaras\Na mi novia?!
+Dialogue: 0,0:01:05.33,0:01:09.04,Gen_Main,Miyano,0000,0000,0000,,¡No es eso!\NMe estaba hablando de {\i1}ukes{\i0} bordes.
+Dialogue: 0,0:01:09.24,0:01:10.68,Gen_Main,Sasaki,0000,0000,0000,,También quiero oír.
+Dialogue: 0,0:01:13.47,0:01:16.10,Gen_Main,Ogasawara,0000,0000,0000,,Hirano, ¿no se llevan demasiado bien?
+Dialogue: 0,0:01:16.67,0:01:18.92,Gen_Main,Hirano,0000,0000,0000,,Ni idea, a mí no me preguntes.
+Dialogue: 0,0:01:19.39,0:01:21.64,Gen_Main,Ogasawara,0000,0000,0000,,Sasaki lo hace a propósito, ¿no?
+Dialogue: 0,0:01:22.37,0:01:26.76,Gen_Italics,Emi,0000,0000,0000,,Me gustan los {\i0}ukes{\i1} bordes, pero eso fue\Ndespués de empezar a salir con Jirou…
+Dialogue: 0,0:01:26.89,0:01:29.17,Gen_Main,Miyano / Sasaki,0000,0000,0000,,-¿Jirou?\N-Jirou Ogasawara.
+Dialogue: 0,0:01:29.37,0:01:30.65,Gen_Main,Emi,0000,0000,0000,,No lo busqué por eso.
+Dialogue: 0,0:01:31.32,0:01:33.84,Gen_Italics,Emi,0000,0000,0000,,Jirou no me empezó a gustar\Nporque fuera bruto.
+Dialogue: 0,0:01:34.04,0:01:35.65,Gen_Italics,Miyano / Sasaki,0000,0000,0000,,Solo está hablando de su novio.
+Dialogue: 0,0:01:36.13,0:01:39.02,Gen_Main,Ogasawara,0000,0000,0000,,Eh, poned el altavoz.\NQuiero saber qué dice.
+Dialogue: 0,0:01:41.26,0:01:42.70,Gen_Italics,Emi,0000,0000,0000,,¡Jirou es idiota!
+Dialogue: 0,0:01:42.90,0:01:43.91,Gen_Main,Ogasawara,0000,0000,0000,,¡¿Perdona?!
+Dialogue: 0,0:01:44.19,0:01:47.94,Gen_Italics,Emi,0000,0000,0000,,¡¿Y por qué de repente dices\Nque no nos veamos?!
+Dialogue: 0,0:01:48.92,0:01:52.33,Gen_Main,Ogasawara,0000,0000,0000,,Porque escondiste esos cómics\Nentre tus álbumes de fotos.
+Dialogue: 0,0:01:52.53,0:01:54.89,Gen_Italics,Emi,0000,0000,0000,,¡¿Qué?! ¡¿Y quién te dio\Npermiso de verlos?!
+Dialogue: 0,0:01:55.00,0:01:57.49,Gen_Italics,Emi,0000,0000,0000,,¡Los escondí para que no te espantaras!
+Dialogue: 0,0:01:57.60,0:02:01.08,Gen_Main,Ogasawara,0000,0000,0000,,¡Así me intrigan más! ¡¿Y qué era\Nese del lobo y el pandillero?!
+Dialogue: 0,0:02:01.20,0:02:03.30,Gen_Main,Miyano,0000,0000,0000,,¿No debería quitar el altavoz?
+Dialogue: 0,0:02:03.50,0:02:06.16,Gen_Main,Sasaki,0000,0000,0000,,Siempre se pelean así.
+Dialogue: 0,0:02:06.65,0:02:08.17,Gen_Main,Miyano,0000,0000,0000,,Y pelean tanto…
+Dialogue: 0,0:02:08.37,0:02:12.12,Gen_Main,Hirano,0000,0000,0000,,Porque se llevan bien.\NPelean cada dos semanas.
+Dialogue: 0,0:02:12.78,0:02:16.01,Gen_Main,Miyano / Hirano,0000,0000,0000,,-Es como la calma tras la tormen…\N-No, la calma nunca llega.
+Dialogue: 0,0:02:16.89,0:02:21.12,Gen_Italics,Emi,0000,0000,0000,,¡No necesitan palabras! ¡La gracia\Nes que los tentáculos lo desnuden!
+Dialogue: 0,0:02:21.33,0:02:25.68,Gen_Main,Ogasawara,0000,0000,0000,,Cálmate. Oye, ¿segura\Nque deberías decir eso en voz alta?
+Dialogue: 0,0:02:25.88,0:02:27.61,Gen_Main,Ogasawara,0000,0000,0000,,¿Qué opinas tú, {\i1}fudanshi{\i0}?
+Dialogue: 0,0:02:27.81,0:02:29.17,Gen_Main,Miyano,0000,0000,0000,,Creo que no debería.
+Dialogue: 0,0:02:29.37,0:02:32.08,Gen_Main,Ogasawara,0000,0000,0000,,¿Ves? ¡No deberías! ¡Mejor no hables!
+Dialogue: 0,0:02:33.41,0:02:37.02,Gen_Italics,Emi,0000,0000,0000,,Qué rabia me das.\NY siempre en el peor momento.
+Dialogue: 0,0:02:37.22,0:02:39.44,Gen_Main,Emi,0000,0000,0000,,Por teléfono no vamos a aclarar nada.
+Dialogue: 0,0:02:39.64,0:02:42.30,Gen_Main,Emi,0000,0000,0000,,Estoy harta.\NVoy para allá, espérame ahí.
+Dialogue: 0,0:02:42.50,0:02:43.76,Gen_Main,Ogasawara,0000,0000,0000,,¿Ahora?
+Dialogue: 0,0:02:44.74,0:02:47.71,Gen_Main,Ogasawara / Hirano,0000,0000,0000,,-Ha colgado.\N-¿Vendrá al instituto?
+Dialogue: 0,0:02:47.91,0:02:51.10,Gen_Main,Ogasawara,0000,0000,0000,,Sí, va al instituto mixto\Nde aquí cerca.
+Dialogue: 0,0:02:51.49,0:02:53.94,Gen_Main,Miyano,0000,0000,0000,,¿Eh? Entonces, llegará en 10 minutos.
+Dialogue: 0,0:02:54.83,0:02:56.67,Gen_Main,Miyano / Sasaki,0000,0000,0000,,-¿Qué pasa?\N-No es nada.
+Dialogue: 0,0:02:56.87,0:02:59.30,Gen_Main,Ogasawara / Hirano,0000,0000,0000,,-Vaya, mejor me voy.\N-No corras.
+Dialogue: 0,0:02:59.42,0:03:02.21,Gen_Main,Hirano,0000,0000,0000,,Si os casáis,\Nella será la que mande, ¿eh?
+Dialogue: 0,0:03:02.34,0:03:03.93,Gen_Main,Miyano,0000,0000,0000,,¿Qué? ¿Os vais a casar?
+Dialogue: 0,0:03:05.10,0:03:08.41,Gen_Main,Ogasawara,0000,0000,0000,,Yo no me junto con mujeres\Ncon las que no pretendo casarme.
+Dialogue: 0,0:03:10.39,0:03:13.22,Gen_Main,Sasaki,0000,0000,0000,,Creo que eso es lo que le gusta de ti.
+Dialogue: 0,0:03:13.42,0:03:15.17,Gen_Main,Ogasawara,0000,0000,0000,,¡¿Que puede mandarme?!
+Dialogue: 0,0:03:19.06,0:03:20.16,Gen_Main,Ogasawara,0000,0000,0000,,¡Emi!
+Dialogue: 0,0:03:24.96,0:03:26.76,Gen_Main,Ogasawara,0000,0000,0000,,Te dije que lo siento.
+Dialogue: 0,0:03:28.29,0:03:30.02,Gen_Main,Miyano,0000,0000,0000,,Amor 3D.
+Dialogue: 0,0:03:30.21,0:03:32.34,Gen_Main,Hirano,0000,0000,0000,,Yo voy por aquí. Nos vemos.
+Dialogue: 0,0:03:32.54,0:03:33.98,Gen_Main,Miyano,0000,0000,0000,,Buen trabajo hoy.
+Dialogue: 0,0:03:34.18,0:03:35.26,Gen_Main,Sasaki,0000,0000,0000,,¡Hasta luego!
+Dialogue: 0,0:03:36.05,0:03:39.03,Gen_Main,Sasaki / Miyano,0000,0000,0000,,-Myaa, ¿vamos a la librería?\N-Sí.
+Dialogue: 0,0:03:41.67,0:03:46.20,Gen_Main,Sasaki,0000,0000,0000,,A todo esto,\Ncuando nos vamos juntos a casa,
+Dialogue: 0,0:03:46.62,0:03:48.81,Gen_Main,Sasaki,0000,0000,0000,,¿parecemos una pareja?
+Dialogue: 0,0:03:52.33,0:03:56.95,Gen_Main,Miyano,0000,0000,0000,,Solo parecemos dos alumnos\Nde distintos años volviendo juntos, ¿no?
+Dialogue: 0,0:04:07.90,0:04:09.66,Gen_Main,Sasaki,0000,0000,0000,,¿Estás más pendiente de mí?
+Dialogue: 0,0:04:14.57,0:04:16.13,Gen_Main,Miyano,0000,0000,0000,,Claro…
+Dialogue: 0,0:04:16.99,0:04:20.48,Gen_Main,Miyano,0000,0000,0000,,Porque lo estoy pensando.\N¿Cómo no voy a estarlo?
+Dialogue: 0,0:04:25.49,0:04:28.99,Cart_A_Tre,CARTEL,0000,0000,0000,,{\bord0\shad0\blur0.3\pos(320,141)}¿Qué es ser novios?
+Dialogue: 0,0:04:26.92,0:04:27.96,Gen_Main,Sasaki,0000,0000,0000,,Sí.
+Dialogue: 0,0:04:44.01,0:04:49.18,Cart_TitleSeries,CARTEL,0000,0000,0000,,{\alpha&HFF&\bord2\t(0,3500,\alpha&H00&)\blur3\fscy150\b0\fs40\shad0.5\4c&HE0E9AA&\3c&HE0E9AA&\frz25.51\frx16\fry354\fad(0,300)\pos(324,154)\org(353,142)}Sasaki and Miyano
+Dialogue: 0,0:05:59.58,0:06:04.51,Cart_TitleEp,CARTEL,0000,0000,0000,,{\c&HFFFFFF&\fad(400,0)\bord0\blur0.2\2c&H161616&\3c&H9B9190&\an9\b0\pos(601,282)}Episodio 8   Me di cuenta.
+Dialogue: 0,0:06:05.88,0:06:07.21,Gen_Main,Hanzawa,0000,0000,0000,,¡Miyano!
+Dialogue: 0,0:06:08.30,0:06:10.51,Gen_Main,Hanzawa,0000,0000,0000,,Traje la ropa para el concurso.
+Dialogue: 0,0:06:10.68,0:06:13.76,Cart_C_Tre,CARTEL,0000,0000,0000,,{\c&H53EDF7&\bord3\fs48\pos(476,101)\b0}¡Bam!{\b1}
+Dialogue: 0,0:06:11.99,0:06:13.76,Gen_Main,Hanzawa,0000,0000,0000,,Son muchos modelos distintos.
+Dialogue: 0,0:06:14.18,0:06:15.29,Gen_Main,Kuresawa,0000,0000,0000,,Vaya…
+Dialogue: 0,0:06:15.49,0:06:16.77,Gen_Main,Miyano,0000,0000,0000,,Será posible…
+Dialogue: 0,0:06:17.09,0:06:19.34,Gen_Main,Hanzawa,0000,0000,0000,,¿Qué hará vuestra clase?
+Dialogue: 0,0:06:19.54,0:06:22.31,Gen_Main,Miyano,0000,0000,0000,,Una sala de escape.\NCon acertijos y todo.
+Dialogue: 0,0:06:22.51,0:06:26.05,Gen_Main,Hanzawa,0000,0000,0000,,Oh, suena divertido.\NCreo que vendré a verlo.
+Dialogue: 0,0:06:26.25,0:06:28.38,Gen_Main,Miyano / Hanzawa,0000,0000,0000,,-Sí, ven.\N-¡Miyano!
+Dialogue: 0,0:06:28.58,0:06:30.96,Gen_Main,Miyano,0000,0000,0000,,Perdón, delegado, ahora vuelvo.
+Dialogue: 0,0:06:31.16,0:06:32.24,Gen_Main,Hanzawa,0000,0000,0000,,Sí.
+Dialogue: 0,0:06:39.43,0:06:42.43,Gen_Main,Hanzawa,0000,0000,0000,,Te vestirás de mujer\Ncomo suplente, ¿no?
+Dialogue: 0,0:06:42.63,0:06:43.68,Gen_Main,Kuresawa,0000,0000,0000,,Sí.
+Dialogue: 0,0:06:44.42,0:06:45.92,Gen_Main,Tashiro,0000,0000,0000,,¡Eh, chicos!
+Dialogue: 0,0:06:46.28,0:06:50.84,Gen_Main,Tashiro,0000,0000,0000,,Trajimos las cajas extras\Nque nos dio el profe… sor…
+Dialogue: 0,0:06:51.80,0:06:54.05,Gen_Main,Shirahama,0000,0000,0000,,¡Tashiro, no las sueltes!
+Dialogue: 0,0:06:55.65,0:06:57.18,Gen_Main,Tashiro,0000,0000,0000,,Disculpa, ¿cómo te llamas?
+Dialogue: 0,0:07:00.65,0:07:02.82,Gen_Main,Kuresawa,0000,0000,0000,,Me llamo Tasuko Kuresawa.
+Dialogue: 0,0:07:04.61,0:07:06.80,Gen_Main,Tashiro,0000,0000,0000,,¡No! ¡Tonto, pero si eres Kuresawa!
+Dialogue: 0,0:07:06.88,0:07:08.69,Gen_Main,Chico 1,0000,0000,0000,,¿De verdad has caído, Tashiro?
+Dialogue: 0,0:07:09.53,0:07:12.07,Gen_Main,Miyano,0000,0000,0000,,Kuresawa, traje la cortina ne…
+Dialogue: 0,0:07:12.27,0:07:14.21,Gen_Main,Sasaki / Tashiro,0000,0000,0000,,-¿Qué ha pasado?\N-¡No pasa nada!
+Dialogue: 0,0:07:14.41,0:07:17.22,Gen_Main,Kuresawa,0000,0000,0000,,Tashiro me vio vestido\Nde mujer y se confundió.
+Dialogue: 0,0:07:17.42,0:07:21.09,Gen_Main,Kuresawa / Tashiro,0000,0000,0000,,-Se dio cuenta y su historia de amor…\N-¡Cállate! ¡Es mi pasado oscuro!
+Dialogue: 0,0:07:23.73,0:07:27.81,Gen_Main,Miyano,0000,0000,0000,,No quiero pensar en BL con mis amigos.\NPor favor, no me deis material.
+Dialogue: 0,0:07:28.01,0:07:31.09,Gen_Main,Tashiro,0000,0000,0000,,¡No te lo estoy dando!\N¡Kuresawa tuvo la culpa!
+Dialogue: 0,0:07:31.54,0:07:34.97,Gen_Main,Hanzawa,0000,0000,0000,,Disculpa, ¿podemos ver\Nlo de tu traje mañana por la tarde?
+Dialogue: 0,0:07:35.17,0:07:37.55,Gen_Main,Miyano,0000,0000,0000,,Sí, claro. Cuento contigo.
+Dialogue: 0,0:07:37.75,0:07:39.36,Gen_Main,Hanzawa,0000,0000,0000,,Vale, hasta mañana.
+Dialogue: 0,0:07:42.99,0:07:45.73,Gen_Main,Kuresawa,0000,0000,0000,,Tashiro…
+Dialogue: 0,0:07:46.49,0:07:48.17,Gen_Main,Kuresawa,0000,0000,0000,,Ya ha pasado.
+Dialogue: 0,0:07:48.37,0:07:49.75,Gen_Main,Tashiro,0000,0000,0000,,Oye, déjame.
+Dialogue: 0,0:07:49.95,0:07:52.90,Gen_Main,Kuresawa / Tashiro,0000,0000,0000,,-Sal de ahí.\N-¡Qué bruto!
+Dialogue: 0,0:07:53.10,0:07:55.49,Gen_Main,Miyano / Kuresawa,0000,0000,0000,,-¿Te disfrazaste, Kuresawa? \N-Sí.
+Dialogue: 0,0:07:56.44,0:08:00.80,Gen_Main,Kuresawa,0000,0000,0000,,Parece que la hermana de Hanzawa\Nmide lo mismo que él.
+Dialogue: 0,0:08:01.00,0:08:04.00,Gen_Main,Miyano,0000,0000,0000,,¿Eh? O sea, ¿más de un metro setenta?
+Dialogue: 0,0:08:04.84,0:08:09.00,Gen_Italics,Miyano,0000,0000,0000,,Dentro un año, yo también\Nsuperaré el metro setenta.
+Dialogue: 0,0:08:11.82,0:08:13.36,Gen_Main,Shirahama,0000,0000,0000,,¿Por qué te estiras?
+Dialogue: 0,0:08:13.56,0:08:16.24,Gen_Main,Kuresawa,0000,0000,0000,,A mí me gustaría llegar\Nal metro setenta y cinco.
+Dialogue: 0,0:08:16.44,0:08:19.59,Gen_Main,Tashiro,0000,0000,0000,,Podrás hacerlo, ¿no?\NYa mides un metro setenta.
+Dialogue: 0,0:08:19.79,0:08:21.75,Gen_Main,Kuresawa,0000,0000,0000,,No lo sé. ¿Nos medimos?
+Dialogue: 0,0:08:23.60,0:08:25.35,Cart_A_Tre,CARTEL,0000,0000,0000,,{\bord0\shad0\fad(0,800)\blur0.3\pos(320,141)}Una ambición secreta
+Dialogue: 0,0:08:33.16,0:08:36.19,Gen_Italics,Miyano,0000,0000,0000,,Pasé toda la noche leyendo esa novela.
+Dialogue: 0,0:08:36.39,0:08:37.53,Gen_Italics,Miyano,0000,0000,0000,,Pero al final,
+Dialogue: 0,0:08:38.10,0:08:42.04,Gen_Italics,Miyano,0000,0000,0000,,dijo que tenía las yemas de los dedos\Nfrías porque estuvo nervioso.
+Dialogue: 0,0:08:42.24,0:08:43.70,Gen_Italics,Miyano,0000,0000,0000,,Eso fue un golpe bajo.
+Dialogue: 0,0:08:43.90,0:08:46.23,Gen_Italics,Miyano,0000,0000,0000,,La volveré a leer desde el principio.
+Dialogue: 0,0:09:05.11,0:09:08.72,Gen_Italics,Miyano,0000,0000,0000,,¿Por qué acabo de pensar en Sasaki?
+Dialogue: 0,0:09:09.31,0:09:11.15,Gen_Italics,Miyano,0000,0000,0000,,Oh, debo ir a clase.
+Dialogue: 0,0:09:14.23,0:09:17.72,Gen_Main,Sasaki / Miyano,0000,0000,0000,,-Myaa, qué bonito flequillo.\N-¡Por favor, finge que no viste nada!
+Dialogue: 0,0:09:18.03,0:09:18.53,Cart_A_Tre,CARTEL,0000,0000,0000,,{\bord0\shad2\blur0.3\4c&HE3CE5D&\fs36\pos(341,118)}Me vio.
+Dialogue: 0,0:09:18.83,0:09:20.87,Gen_Main,Ogasawara / Sasaki,0000,0000,0000,,-Me adelantaré.\N-De acuerdo.
+Dialogue: 0,0:09:21.07,0:09:24.38,Gen_Main,Sasaki,0000,0000,0000,,Menudas ojeras tienes. ¿Te pasa algo?
+Dialogue: 0,0:09:24.58,0:09:28.65,Gen_Main,Miyano,0000,0000,0000,,Eh… Es que no podía parar.
+Dialogue: 0,0:09:28.85,0:09:30.04,Gen_Main,Sasaki,0000,0000,0000,,¿Parar qué?
+Dialogue: 0,0:09:30.71,0:09:34.55,Gen_Main,Miyano,0000,0000,0000,,Ayer estuve leyendo\Nuna novela en el móvil.
+Dialogue: 0,0:09:35.35,0:09:37.35,Gen_Main,Miyano,0000,0000,0000,,Pensaba leer solo un poco,
+Dialogue: 0,0:09:37.55,0:09:40.55,Gen_Main,Miyano,0000,0000,0000,,pero mientras la releía amaneció.
+Dialogue: 0,0:09:40.75,0:09:43.12,Gen_Main,Sasaki,0000,0000,0000,,Ah, por eso pasaste la noche despierto.
+Dialogue: 0,0:09:43.32,0:09:45.31,Gen_Main,Miyano,0000,0000,0000,,Cuando me di cuenta, era de día.
+Dialogue: 0,0:09:45.69,0:09:48.24,Gen_Main,Sasaki,0000,0000,0000,,¿Te recogiste el flequillo\Nporque no dormiste?
+Dialogue: 0,0:09:48.44,0:09:50.74,Gen_Main,Miyano,0000,0000,0000,,Me molesta que se me meta en los ojos.
+Dialogue: 0,0:09:50.94,0:09:53.76,Gen_Main,Sasaki,0000,0000,0000,,Vaya. Estás mono enseñando la frente.
+Dialogue: 0,0:09:53.96,0:09:57.42,Gen_Main,Miyano,0000,0000,0000,,-Eso no me alegra.\N-¿Puedo besarte la frente?
+Dialogue: 0,0:09:57.62,0:09:58.78,Gen_Main,Miyano,0000,0000,0000,,¿Qué estás…?
+Dialogue: 0,0:09:59.25,0:10:01.12,Gen_Main,Miyano,0000,0000,0000,,¡¿Qué estás diciendo?!
+Dialogue: 0,0:10:01.91,0:10:05.79,Gen_Main,Sasaki,0000,0000,0000,,Es broma. Sé que alguien\Npodría pasar por aquí.
+Dialogue: 0,0:10:05.99,0:10:07.83,Gen_Main,Miyano,0000,0000,0000,,Ya me desperté.
+Dialogue: 0,0:10:09.26,0:10:12.36,Gen_Main,Miyano,0000,0000,0000,,Pero si no pasara nadie…
+Dialogue: 0,0:10:13.26,0:10:17.34,Gen_Main,Sasaki,0000,0000,0000,,Lo de antes era broma,\Npero suéltate el flequillo.
+Dialogue: 0,0:10:18.12,0:10:23.10,Gen_Main,Sasaki,0000,0000,0000,,Es raro que un chico\Nde un curso inferior cambie de peinado.
+Dialogue: 0,0:10:24.26,0:10:27.10,Gen_Main,Miyano,0000,0000,0000,,Bueno… si es por eso.
+Dialogue: 0,0:10:29.08,0:10:31.24,Gen_Italics,Miyano,0000,0000,0000,,¿Se habrá quedado marcado?
+Dialogue: 0,0:10:40.73,0:10:43.60,Gen_Italics,Miyano,0000,0000,0000,,Sus manos… están frías.
+Dialogue: 0,0:10:45.08,0:10:46.96,Gen_Main,Sasaki,0000,0000,0000,,Sí, gracias.
+Dialogue: 0,0:10:48.06,0:10:49.50,Gen_Main,Sasaki,0000,0000,0000,,Es la primera campana.
+Dialogue: 0,0:10:49.80,0:10:52.22,Gen_Main,Sasaki,0000,0000,0000,,Perdón por retrasarte. Hasta luego.
+Dialogue: 0,0:10:52.42,0:10:53.97,Gen_Main,Miyano,0000,0000,0000,,Oh… sí.
+Dialogue: 0,0:11:11.14,0:11:12.44,Gen_Italics,Miyano,0000,0000,0000,,Siento…
+Dialogue: 0,0:11:21.64,0:11:25.03,Gen_Italics,Miyano,0000,0000,0000,,¿Qué es esto?
+Dialogue: 0,0:11:29.34,0:11:30.89,Gen_Italics,Miyano,0000,0000,0000,,Aquella vez también
+Dialogue: 0,0:11:31.73,0:11:33.16,Gen_Italics,Miyano,0000,0000,0000,,y esa otra…
+Dialogue: 0,0:11:34.86,0:11:36.42,Gen_Italics,Miyano,0000,0000,0000,,las yemas de sus dedos
+Dialogue: 0,0:11:42.18,0:11:43.76,Gen_Italics,Miyano,0000,0000,0000,,estaban frías porque…
+Dialogue: 0,0:11:43.99,0:11:45.51,Gen_Main,Miyano,0000,0000,0000,,¡Oh, no, la segunda campana!
+Dialogue: 0,0:11:49.13,0:11:53.20,Gen_Main,Hanzawa,0000,0000,0000,,¡Miyano, ya estoy aquí!
+Dialogue: 0,0:11:53.40,0:11:54.52,Gen_Main,Miyano,0000,0000,0000,,Delegado.
+Dialogue: 0,0:11:55.08,0:11:58.48,Gen_Main,Miyano,0000,0000,0000,,Muchas gracias.\N¿Está bien que salieras de clase?
+Dialogue: 0,0:11:58.68,0:12:01.27,Gen_Main,Hanzawa,0000,0000,0000,,Sí, Hirano me dio permiso.
+Dialogue: 0,0:12:01.47,0:12:05.82,Gen_Main,Hanzawa,0000,0000,0000,,Quedamos en que volveré a ayudar\Ncuando termine lo tuyo.
+Dialogue: 0,0:12:06.13,0:12:08.74,Gen_Main,Hanzawa,0000,0000,0000,,Bien, vamos a cambiarnos. Ven, por aquí.
+Dialogue: 0,0:12:08.94,0:12:10.79,Gen_Main,Miyano,0000,0000,0000,,¡¿Delegado?!
+Dialogue: 0,0:12:13.79,0:12:15.79,Gen_Main,Miyano,0000,0000,0000,,¿Qué tal me queda?
+Dialogue: 0,0:12:17.49,0:12:18.95,Gen_Main,Miyano,0000,0000,0000,,¿Esto es de mujer?
+Dialogue: 0,0:12:19.15,0:12:21.41,Gen_Main,Hanzawa,0000,0000,0000,,La falda es de mujer.
+Dialogue: 0,0:12:21.80,0:12:26.24,Gen_Main,Hanzawa,0000,0000,0000,,Dejemos el maquillaje para la próxima.\NLo sabía, los kimonos te sientan bien.
+Dialogue: 0,0:12:26.38,0:12:29.25,Gen_Main,Hanzawa / Miyano,0000,0000,0000,,-Oh, levanta los brazos.\N-Sí.
+Dialogue: 0,0:12:30.10,0:12:35.01,Gen_Main,Hanzawa,0000,0000,0000,,Lo noté con Kuresawa, pero tú también\Ntienes los hombros anchos.
+Dialogue: 0,0:12:35.21,0:12:37.88,Gen_Main,Hanzawa,0000,0000,0000,,¿Te arreglo el largo\Ny te paso unas botas?
+Dialogue: 0,0:12:38.67,0:12:42.07,Gen_Main,Hanzawa,0000,0000,0000,,En vez del relleno en el pecho,\Nusemos unos volantes.
+Dialogue: 0,0:12:42.36,0:12:44.56,Gen_Main,Miyano,0000,0000,0000,,Piensas en todo, ¿eh?
+Dialogue: 0,0:12:44.76,0:12:47.36,Gen_Main,Hanzawa,0000,0000,0000,,Oh, tengo que enseñárselo a mi hermana.
+Dialogue: 0,0:12:47.74,0:12:49.83,Gen_Main,Hanzawa / Miyano,0000,0000,0000,,-Déjame hacerte una foto.\N-¿Qué?
+Dialogue: 0,0:12:50.41,0:12:53.83,Gen_Main,Hanzawa,0000,0000,0000,,Si no quieres que\Nse te vea la cara, usa esto.
+Dialogue: 0,0:12:55.49,0:12:56.83,Gen_Main,Miyano,0000,0000,0000,,Vale.
+Dialogue: 0,0:12:58.47,0:13:01.51,Gen_Main,Miyano,0000,0000,0000,,Es raro que lo diga\Ncuando me estás ayudando, pero…
+Dialogue: 0,0:13:01.71,0:13:04.35,Gen_Main,Miyano,0000,0000,0000,,te has esforzado mucho con esto, ¿no?
+Dialogue: 0,0:13:04.55,0:13:07.84,Gen_Main,Hanzawa,0000,0000,0000,,Sí, es que es mi último\Nfestival cultural de bachillerato.
+Dialogue: 0,0:13:09.00,0:13:12.13,Gen_Main,Hanzawa,0000,0000,0000,,Decidí disfrutar\Nde estos eventos al máximo.
+Dialogue: 0,0:13:12.65,0:13:15.26,Gen_Main,Hanzawa,0000,0000,0000,,Después de todo,\Nme graduaré en seis meses.
+Dialogue: 0,0:13:18.86,0:13:20.86,Gen_Main,Hanzawa,0000,0000,0000,,Lo sabía, ¿estás enamorado?
+Dialogue: 0,0:13:26.34,0:13:31.84,Gen_Main,Miyano,0000,0000,0000,,Delegado, ¿qué crees\Nque significa que alguien te guste?
+Dialogue: 0,0:13:32.35,0:13:34.30,Gen_Main,Hanzawa,0000,0000,0000,,Veamos…
+Dialogue: 0,0:13:34.50,0:13:37.25,Gen_Main,Hanzawa,0000,0000,0000,,creo que es distinto\Npara cada persona, pero…
+Dialogue: 0,0:13:37.45,0:13:39.38,Gen_Main,Hanzawa,0000,0000,0000,,Ah, date la vuelta.
+Dialogue: 0,0:13:41.00,0:13:44.87,Gen_Main,Hanzawa,0000,0000,0000,,Por ejemplo, querer hacer\Ncosas con esa persona.
+Dialogue: 0,0:13:47.10,0:13:48.89,Gen_Main,Hanzawa,0000,0000,0000,,Quieres estar con ella,
+Dialogue: 0,0:13:52.04,0:13:54.02,Gen_Main,Hanzawa,0000,0000,0000,,agarrarle de la mano,
+Dialogue: 0,0:13:57.40,0:13:59.20,Gen_Main,Hanzawa,0000,0000,0000,,tocarla…
+Dialogue: 0,0:13:59.40,0:14:02.23,Gen_Main,Kagiura / Hanzawa,0000,0000,0000,,-¡Hirano!\N-Besarla, también.
+Dialogue: 0,0:14:03.64,0:14:05.27,Gen_Main,Hanzawa,0000,0000,0000,,Abrazarla,
+Dialogue: 0,0:14:06.79,0:14:08.57,Gen_Main,Hanzawa,0000,0000,0000,,acapararla…
+Dialogue: 0,0:14:09.97,0:14:11.64,Gen_Italics,Miyano,0000,0000,0000,,Acaparar…
+Dialogue: 0,0:14:12.71,0:14:17.06,Gen_Main,Hanzawa / Chico 2,0000,0000,0000,,-Algunos dicen…\N-Oh, ahí está. ¡Hanzawa!
+Dialogue: 0,0:14:15.25,0:14:18.83,Cart_C_Tre,CARTEL,0000,0000,0000,,{\fad(500,500)\an1\fs16\an7\shad0\b0\frz17.99\move(155,103,212,103)}¡Me encantó el manga\Nque me diste el otro día!\N¡Gracias!
+Dialogue: 0,0:14:15.25,0:14:18.83,Cart_C_Tre,CARTEL,0000,0000,0000,,{\fad(500,500)\an1\fs16\an7\shad0\b0\frz17.99\move(146,212,203,212)}Sabía que te gustaría.\NMe alegro{\b1}
+Dialogue: 0,0:14:17.26,0:14:18.39,Gen_Main,Hanzawa,0000,0000,0000,,Ya voy.
+Dialogue: 0,0:14:18.59,0:14:21.34,Gen_Main,Hanzawa,0000,0000,0000,,Lo siento, Miyano, espera un poco, ¿eh?
+Dialogue: 0,0:14:21.54,0:14:22.60,Gen_Main,Miyano,0000,0000,0000,,Claro.
+Dialogue: 0,0:14:31.01,0:14:32.89,Gen_Italics,Miyano,0000,0000,0000,,Querer hacer cosas.
+Dialogue: 0,0:14:34.12,0:14:38.52,Gen_Italics,Miyano,0000,0000,0000,,Cosas que he querido hacer.\N¿Como lo de su cumpleaños?
+Dialogue: 0,0:14:39.02,0:14:43.52,Gen_Italics,Miyano,0000,0000,0000,,Pero eso fue porque soy de un curso\Ninferior y siempre me trata bien.
+Dialogue: 0,0:14:45.17,0:14:47.20,Gen_Italics,Miyano,0000,0000,0000,,Nunca lo había pensado.
+Dialogue: 0,0:14:47.77,0:14:51.17,Gen_Italics,Miyano,0000,0000,0000,,¿Qué cosas quiero hacer con Sasaki?
+Dialogue: 0,0:14:51.81,0:14:55.91,Gen_Italics,Miyano,0000,0000,0000,,No, no, ¿por qué parto de la base\Nde querer hacer cosas con él?
+Dialogue: 0,0:14:56.79,0:15:02.92,Gen_Italics,Miyano,0000,0000,0000,,Yo… ¿quiero pensar en Sasaki\Ncomo una posibilidad amorosa?
+Dialogue: 0,0:15:03.81,0:15:05.92,Gen_Italics,Miyano,0000,0000,0000,,¡¿Qué significa que alguien te guste?!
+Dialogue: 0,0:15:09.98,0:15:13.28,Gen_Main,Hanzawa,0000,0000,0000,,Es que estás muy despeinado.
+Dialogue: 0,0:15:13.48,0:15:16.22,Gen_Main,Miyano,0000,0000,0000,,Me despeino con facilidad.
+Dialogue: 0,0:15:16.60,0:15:20.58,Gen_Main,Hanzawa,0000,0000,0000,,Lo siento. ¿No te lo cortas?\N¿Es porque quieres ocultar la cara?
+Dialogue: 0,0:15:20.78,0:15:24.19,Gen_Main,Miyano,0000,0000,0000,,Eso ya no me molesta tanto.
+Dialogue: 0,0:15:24.70,0:15:26.94,Gen_Main,Miyano,0000,0000,0000,,Ya casi no se burlan de mí.
+Dialogue: 0,0:15:27.65,0:15:29.40,Gen_Main,Miyano,0000,0000,0000,,Además, Sa…
+Dialogue: 0,0:15:34.02,0:15:38.61,Gen_Main,Miyano,0000,0000,0000,,Me di cuenta de que no hace falta\Nobsesionarse tanto con el asunto.
+Dialogue: 0,0:15:42.51,0:15:45.73,Gen_Main,Hanzawa,0000,0000,0000,,Por cierto, volviendo al tema anterior…
+Dialogue: 0,0:15:45.93,0:15:46.93,Gen_Main,Miyano,0000,0000,0000,,¿Sí?
+Dialogue: 0,0:15:47.75,0:15:49.18,Gen_Main,Hanzawa,0000,0000,0000,,Dicen que el amor
+Dialogue: 0,0:15:50.51,0:15:54.28,Gen_Main,Hanzawa,0000,0000,0000,,es cuando no te puedes sacar\Na esa persona de la cabeza.
+Dialogue: 0,0:15:54.94,0:16:00.48,Gen_Italics,Miyano,0000,0000,0000,,Hoy he estado pensando\Nen Sasaki todo el día…
+Dialogue: 0,0:16:02.97,0:16:05.14,Gen_Main,Hanzawa,0000,0000,0000,,Bien, vamos a ver qué dice tu clase.
+Dialogue: 0,0:16:05.28,0:16:09.14,Gen_Main,Miyano,0000,0000,0000,,¿Eh? ¡Espera…! ¡Un momento!\N¡Dame cinco minutos!
+Dialogue: 0,0:16:09.34,0:16:12.36,Gen_Main,Hanzawa,0000,0000,0000,,Si te cortaras el pelo,\Nsería más fácil ponerte peluca.
+Dialogue: 0,0:16:12.56,0:16:14.22,Gen_Main,Miyano,0000,0000,0000,,Sí, tienes razón.
+Dialogue: 0,0:16:15.46,0:16:16.78,Gen_Main,Miyano,0000,0000,0000,,Además…
+Dialogue: 0,0:16:18.04,0:16:19.34,Gen_Italics,Miyano,0000,0000,0000,,"Sa…".
+Dialogue: 0,0:16:20.18,0:16:22.82,Gen_Italics,Hanzawa,0000,0000,0000,,No puede ser… ¿o sí?
+Dialogue: 0,0:16:26.10,0:16:28.65,Gen_Main,Miyano,0000,0000,0000,,Traje las hojas de respuestas impresas.
+Dialogue: 0,0:16:28.81,0:16:30.12,Gen_Main,Kuresawa / Tashiro,0000,0000,0000,,-Bien.\N-Gracias.
+Dialogue: 0,0:16:30.54,0:16:31.63,Gen_Main,Miyano,0000,0000,0000,,También las cortaré.
+Dialogue: 0,0:16:31.80,0:16:35.00,Gen_Main,Kuresawa,0000,0000,0000,,No, debes prepararte para\Nel "Concurso de (tal vez) Misses".
+Dialogue: 0,0:16:35.12,0:16:36.98,Gen_Main,Miyano,0000,0000,0000,,Lo haré hasta que llegue el delegado.
+Dialogue: 0,0:16:37.35,0:16:39.30,Gen_Main,Kuresawa / Tashiro,0000,0000,0000,,-Detrás de ti.\N-Sí, mira.
+Dialogue: 0,0:16:40.33,0:16:41.89,Gen_Main,Hanzawa,0000,0000,0000,,Traje más ropa.
+Dialogue: 0,0:16:42.09,0:16:44.60,Gen_Main,Miyano / Kuresawa,0000,0000,0000,,-¿Eh? Siento un déjà vu.\N-Buenas.
+Dialogue: 0,0:16:44.80,0:16:47.13,Gen_Main,Hanzawa,0000,0000,0000,,¿Sería mejor el pelo largo o corto?
+Dialogue: 0,0:16:47.33,0:16:51.61,Gen_Main,Kuresawa,0000,0000,0000,,Corto sí o sí. Su pelo\Nya es ondulado. Si lo dejamos suelto…
+Dialogue: 0,0:16:51.81,0:16:52.80,Gen_Main,Hanzawa,0000,0000,0000,,Entiendo.
+Dialogue: 0,0:16:53.00,0:16:57.58,Gen_Italics,Miyano,0000,0000,0000,,Siguen decidiendo todo sin preguntar\Nmi opinión. Me da igual, pero…
+Dialogue: 0,0:16:57.78,0:16:59.61,Gen_Main,Tashiro,0000,0000,0000,,Aunque eres más femenino,
+Dialogue: 0,0:16:59.70,0:17:02.81,Gen_Main,Tashiro,0000,0000,0000,,cuando te disfrazaste no cambiaste\Ntanto como Kuresawa.
+Dialogue: 0,0:17:02.90,0:17:04.62,Gen_Main,Miyano,0000,0000,0000,,Gracias… supongo.
+Dialogue: 0,0:17:04.87,0:17:06.63,Gen_Main,Hanzawa,0000,0000,0000,,Hagamos los ajustes finales.
+Dialogue: 0,0:17:06.83,0:17:09.13,Gen_Main,Hanzawa,0000,0000,0000,,Vayamos a la clase vacía de abajo.
+Dialogue: 0,0:17:10.22,0:17:11.30,Gen_Main,Kuresawa,0000,0000,0000,,¿Me queda bien?
+Dialogue: 0,0:17:11.45,0:17:14.80,Gen_Main,Hanzawa,0000,0000,0000,,Sí, estoy muy satisfecho\Ncon el resultado.
+Dialogue: 0,0:17:15.00,0:17:16.38,Gen_Main,Kuresawa,0000,0000,0000,,Se la enviaré a mi novia.
+Dialogue: 0,0:17:16.55,0:17:20.27,Gen_Main,Miyano,0000,0000,0000,,¿Y quieres que tu novia te vea así?
+Dialogue: 0,0:17:20.47,0:17:21.91,Gen_Main,Kuresawa,0000,0000,0000,,Sé que se alegrará.
+Dialogue: 0,0:17:23.45,0:17:24.96,Gen_Main,Kuresawa,0000,0000,0000,,Le pondré unos filtros.
+Dialogue: 0,0:17:26.51,0:17:27.90,Gen_Main,Miyano,0000,0000,0000,,¿Y este quién es?
+Dialogue: 0,0:17:28.87,0:17:31.37,Gen_Main,Miyano,0000,0000,0000,,Dijiste que tu novia se alegraría.
+Dialogue: 0,0:17:31.57,0:17:34.35,Gen_Main,Miyano,0000,0000,0000,,¿Ya has hecho {\i1}cosplay{\i0} antes?
+Dialogue: 0,0:17:34.55,0:17:35.90,Gen_Main,Kuresawa,0000,0000,0000,,No, pero…
+Dialogue: 0,0:17:36.22,0:17:38.81,Gen_Main,Kuresawa,0000,0000,0000,,si ella me lo pidiera, lo pensaría.
+Dialogue: 0,0:17:39.01,0:17:40.91,Gen_Italics,Miyano,0000,0000,0000,,Lo pensarías…
+Dialogue: 0,0:17:41.42,0:17:45.65,Gen_Main,Kuresawa,0000,0000,0000,,Como se aburre mucho\Nmientras está en el hospital,
+Dialogue: 0,0:17:46.55,0:17:48.92,Gen_Main,Kuresawa,0000,0000,0000,,quiero entretenerla todo lo posible.
+Dialogue: 0,0:17:49.96,0:17:51.27,Gen_Main,Miyano,0000,0000,0000,,Entiendo.
+Dialogue: 0,0:17:51.47,0:17:54.42,Gen_Main,Hanzawa,0000,0000,0000,,Quieres mucho a tu novia,\N¿no, Kuresawa?
+Dialogue: 0,0:17:54.60,0:17:55.67,Gen_Main,Kuresawa,0000,0000,0000,,Así es.
+Dialogue: 0,0:17:57.43,0:18:00.80,Cart_C_Tre,CARTEL,0000,0000,0000,,{\fs12\b0\shad0\an1\pos(314,171)\frz10.64\frx16\fry0}¡Adoro ver chicos\Nvestidos de chicas!\N¡Gracias! ¡¡GRACIAS!!
+Dialogue: 0,0:17:59.30,0:18:01.55,Gen_Main,Kuresawa,0000,0000,0000,,Cierto, se alegrará.
+Dialogue: 0,0:18:02.21,0:18:03.06,Gen_Main,Kuresawa,0000,0000,0000,,Miyano…
+Dialogue: 0,0:18:06.36,0:18:10.58,Gen_Italics,Kuresawa,0000,0000,0000,,A mí en su lugar no me gustaría\Nque otro tipo fotografiara a mi novia.
+Dialogue: 0,0:18:10.78,0:18:12.21,Gen_Italics,Kuresawa,0000,0000,0000,,Mejor no lo hago.
+Dialogue: 0,0:18:12.41,0:18:14.57,Gen_Main,Miyano / Kuresawa,0000,0000,0000,,-¿Qué pasa?\N-No, olvídalo.
+Dialogue: 0,0:18:15.67,0:18:18.82,Gen_Main,Kuresawa / Hanzawa,0000,0000,0000,,-Se lo enseñaré al resto de la clase.\N-Que te vaya bien.
+Dialogue: 0,0:18:19.39,0:18:21.11,Gen_Main,Hanzawa / Chico 2,0000,0000,0000,,¿Te cortaste un poco el pelo?
+Dialogue: 0,0:18:21.31,0:18:23.49,Gen_Main,Miyano,0000,0000,0000,,Justo había pensando en cortármelo.
+Dialogue: 0,0:18:23.69,0:18:26.31,Gen_Main,Miyano,0000,0000,0000,,Si es más corto,\Nes más fácil ponerme peluca, ¿no?
+Dialogue: 0,0:18:26.51,0:18:27.56,Gen_Main,Hanzawa / Chico 2,0000,0000,0000,,Sí.
+Dialogue: 0,0:18:27.68,0:18:30.13,Gen_Main,Hanzawa / Chico 2,0000,0000,0000,,Además, tienes una buena mata.
+Dialogue: 0,0:18:30.33,0:18:32.36,Gen_Main,Miyano,0000,0000,0000,,¡Oye!
+Dialogue: 0,0:18:33.39,0:18:35.85,Gen_Main,Miyano,0000,0000,0000,,¿Por qué te pones a jugar con él?
+Dialogue: 0,0:18:37.65,0:18:38.90,Gen_Main,Hanzawa,0000,0000,0000,,¿Hola?
+Dialogue: 0,0:18:39.59,0:18:40.73,Gen_Main,Hanzawa,0000,0000,0000,,Entiendo.
+Dialogue: 0,0:18:41.54,0:18:43.65,Gen_Main,Hanzawa,0000,0000,0000,,Hirano me pidió que fuera un rato.
+Dialogue: 0,0:18:43.85,0:18:45.74,Gen_Main,Hanzawa,0000,0000,0000,,Te maquillo en cuanto vuelva, ¿vale?
+Dialogue: 0,0:18:45.94,0:18:47.36,Gen_Main,Miyano,0000,0000,0000,,De acuerdo.
+Dialogue: 0,0:18:50.05,0:18:52.55,Gen_Italics,Miyano,0000,0000,0000,,Parece estar muy ocupado.
+Dialogue: 0,0:18:52.91,0:18:55.48,Gen_Italics,Miyano,0000,0000,0000,,¿En cuántas actividades está metido?
+Dialogue: 0,0:18:56.34,0:19:00.46,Gen_Italics,Miyano,0000,0000,0000,,Y encima ayuda a un chico\Nmás pequeño con su disfraz.
+Dialogue: 0,0:19:05.21,0:19:06.94,Gen_Italics,Sasaki,0000,0000,0000,,Nos cruzamos.
+Dialogue: 0,0:19:08.52,0:19:11.00,Gen_Italics,Sasaki,0000,0000,0000,,¿Qué habrá estado haciendo?
+Dialogue: 0,0:19:18.86,0:19:20.42,Gen_Main,Sasaki,0000,0000,0000,,¿Myaa?
+Dialogue: 0,0:19:22.22,0:19:23.73,Gen_Main,Miyano,0000,0000,0000,,¡¿Sasaki?!
+Dialogue: 0,0:19:23.93,0:19:26.50,Gen_Main,Sasaki,0000,0000,0000,,¿Hanzawa acaba de salir de aquí?
+Dialogue: 0,0:19:26.70,0:19:29.87,Gen_Main,Miyano,0000,0000,0000,,Ah, Hirano llamó al delegado y…
+Dialogue: 0,0:19:30.07,0:19:31.02,Gen_Main,Miyano,0000,0000,0000,,¿Eh?
+Dialogue: 0,0:19:31.38,0:19:33.77,Gen_Main,Sasaki,0000,0000,0000,,Ah, ya veo.
+Dialogue: 0,0:19:35.61,0:19:40.44,Gen_Main,Sasaki,0000,0000,0000,,Hirano también me pidió\Nque viniera a buscar a Hanzawa.
+Dialogue: 0,0:19:41.00,0:19:44.29,Gen_Main,Sasaki,0000,0000,0000,,Eh, Myaa…
+Dialogue: 0,0:19:45.33,0:19:48.54,Gen_Main,Sasaki,0000,0000,0000,,¿Participarás en el concurso\Nde vestirse de mujer?
+Dialogue: 0,0:19:49.16,0:19:51.36,Gen_Italics,Miyano,0000,0000,0000,,Sabía que se enteraría.
+Dialogue: 0,0:19:52.52,0:19:55.01,Gen_Main,Miyano,0000,0000,0000,,Los de mi clase me lo pidieron.
+Dialogue: 0,0:19:55.21,0:19:58.25,Gen_Main,Miyano,0000,0000,0000,,Dijeron que no me vestirían\Ntan femenino.
+Dialogue: 0,0:20:00.46,0:20:05.57,Gen_Italics,Miyano,0000,0000,0000,,Hasta ahora no me había preocupado\Nque los demás me vieran así.
+Dialogue: 0,0:20:06.36,0:20:09.02,Gen_Italics,Miyano,0000,0000,0000,,¿Por qué me da tanta vergüenza?
+Dialogue: 0,0:20:10.85,0:20:14.77,Gen_Main,Miyano,0000,0000,0000,,Oye, Sasaki,\N¿no deberías volver a tu cla…?
+Dialogue: 0,0:20:14.96,0:20:18.40,Gen_Main,Sasaki,0000,0000,0000,,Si tus compañeros te lo piden,\N¿lo harás aunque no quieras?
+Dialogue: 0,0:20:26.02,0:20:28.28,Gen_Main,Sasaki,0000,0000,0000,,No… Discul…
+Dialogue: 0,0:20:31.07,0:20:35.21,Gen_Main,Sasaki,0000,0000,0000,,Perdona. Eso sonó muy desagradable.
+Dialogue: 0,0:20:35.82,0:20:37.91,Gen_Main,Sasaki,0000,0000,0000,,Lo siento. Olvida lo que dije.
+Dialogue: 0,0:20:39.17,0:20:41.41,Gen_Italics,Miyano,0000,0000,0000,,Aunque me pidas eso…
+Dialogue: 0,0:20:42.07,0:20:43.61,Gen_Italics,Miyano,0000,0000,0000,,Eh…
+Dialogue: 0,0:20:44.57,0:20:46.41,Gen_Italics,Miyano,0000,0000,0000,,Me sorprendió…
+Dialogue: 0,0:20:46.81,0:20:49.53,Gen_Italics,Miyano,0000,0000,0000,,oírlo hablar así.
+Dialogue: 0,0:20:49.73,0:20:52.48,Gen_Italics,Miyano,0000,0000,0000,,No pensé que fuera desagradable,
+Dialogue: 0,0:20:52.99,0:20:54.77,Gen_Italics,Miyano,0000,0000,0000,,solo me sorprendió.
+Dialogue: 0,0:20:56.76,0:21:01.01,Gen_Italics,Miyano,0000,0000,0000,,Fue como cuando habla\Ncon Hirano y Ogasawara.
+Dialogue: 0,0:21:04.22,0:21:08.60,Gen_Italics,Miyano,0000,0000,0000,,¿Eh? Entonces, Sasaki…\Ncuando habla conmigo…
+Dialogue: 0,0:21:08.80,0:21:11.46,Gen_Italics,Miyano,0000,0000,0000,,¿se preocupa de cómo dice las cosas?
+Dialogue: 0,0:21:14.03,0:21:15.22,Gen_Italics,Miyano,0000,0000,0000,,¿Por qué?
+Dialogue: 0,0:21:19.89,0:21:21.13,Gen_Main,Sasaki,0000,0000,0000,,¿Myaa?
+Dialogue: 0,0:21:24.71,0:21:26.37,Gen_Italics,Miyano,0000,0000,0000,,Porque le gusto.
+Dialogue: 0,0:21:32.39,0:21:34.59,Gen_Main,Sasaki / Miyano,0000,0000,0000,,-Miyano.\N-Oh. ¿Sí?
+Dialogue: 0,0:21:34.79,0:21:38.23,Gen_Main,Sasaki,0000,0000,0000,,Ahora te voy a decir algo muy feo.
+Dialogue: 0,0:21:39.70,0:21:43.99,Gen_Main,Sasaki,0000,0000,0000,,Si te pidiera\Nque no participaras, ¿lo harías?
+Dialogue: 0,0:21:51.62,0:21:53.35,Gen_Main,Sasaki / Miyano,0000,0000,0000,,-No, olvídalo.\N-Oye…
+Dialogue: 0,0:21:54.46,0:21:58.80,Gen_Italics,Miyano,0000,0000,0000,,¿Qué hago? El delegado\Ny todos me han ayudado.
+Dialogue: 0,0:21:59.00,0:22:00.84,Gen_Italics,Miyano,0000,0000,0000,,Los preparativos han avanzado.
+Dialogue: 0,0:22:01.51,0:22:04.94,Gen_Main,Miyano,0000,0000,0000,,Lo decidimos en clase y yo acepté,
+Dialogue: 0,0:22:06.26,0:22:09.34,Gen_Main,Miyano,0000,0000,0000,,así que, verás…
+Dialogue: 0,0:22:10.25,0:22:11.35,Gen_Main,Miyano,0000,0000,0000,,-por eso…\N{\i1}-Pero…{\i0}
+Dialogue: 0,0:22:12.13,0:22:16.35,Gen_Main,Miyano,0000,0000,0000,,creo que podría consultarlo con ellos.
+Dialogue: 0,0:22:18.35,0:22:19.85,Gen_Main,Miyano,0000,0000,0000,,Iré a hablar con Kuresa…
+Dialogue: 0,0:22:33.75,0:22:35.66,Gen_Italics,Miyano,0000,0000,0000,,¿Sasaki?
+Dialogue: 0,0:22:38.23,0:22:40.08,Gen_Italics,Sasaki,0000,0000,0000,,Siento que me muero.
+Dialogue: 0,0:22:40.66,0:22:44.17,Gen_Main,Miyano / Sasaki,0000,0000,0000,,-Oye…\N-Deberías priorizar a tu clase,
+Dialogue: 0,0:22:44.37,0:22:46.09,Gen_Main,Sasaki / Sasaki,0000,0000,0000,,-pero dudaste…\N{\i1}-Me gustas{\i0}.
+Dialogue: 0,0:22:46.29,0:22:47.87,Gen_Main,Sasaki / Sasaki,0000,0000,0000,,-Debo aguantarme.\N{\i1}-Me gustas.{\i0}
+Dialogue: 0,0:22:48.07,0:22:51.09,Gen_Main,Miyano / Sasaki,0000,0000,0000,,-Sasaki, ¿estás bien?\N{\i1}-Quiero atesorarte.{\i0}
+Dialogue: 0,0:22:51.29,0:22:53.59,Gen_Main,Miyano / Sasaki,0000,0000,0000,,-¿Te pasa algo?\N{\i1}-¡Me gustas! {\i0}
+Dialogue: 0,0:23:07.20,0:23:08.53,Gen_Main,Sasaki / Miyano,0000,0000,0000,,-¡Me gustas!\N-{\i1}Me gustas. {\i0}
+Dialogue: 0,0:23:25.14,0:23:27.50,Gen_Italics,Miyano,0000,0000,0000,,Acabo de…
+Dialogue: 0,0:23:30.45,0:23:32.56,Gen_Italics,Miyano,0000,0000,0000,,Sasaki me…
+Dialogue: 0,0:23:35.01,0:23:37.72,Cart_A_Tre,CARTEL,0000,0000,0000,,{\blur3\bord1\fad(500,500)\3c&H6F6F6F&\3a&H6F&\fs16\c&HFFFFFF&\b0\pos(418,266)}Episodio 9:  Siento que quiero atesorar a mi compañero.
+

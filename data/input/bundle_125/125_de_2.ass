@@ -1,0 +1,47 @@
+[Script Info]
+ScaledBorderAndShadow: yes
+Title: Deutsch
+Original Script: cr_de  [http://www.crunchyroll.com/user/cr_de]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Internal,Arial,23,&H00FFFFFF,&H000000FF,&H001E0200,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Overlap,Arial,23,&H00F3EDE3,&H000000FF,&H00362B17,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Flashback,Arial,23,&H00F7ECEB,&H000000FF,&H004D0701,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: TypePlaceholder,Verdana,19,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,8,0010,0010,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:20.24,0:00:29.30,TypePlaceholder,SIGN,0000,0000,0000,,{\fnGeorgia\fsp1\fad(0,550)\pos(320,245)\c&HFFFFFF&\t(1000,4450,\c&HEEC36B&)\t(6300,7500,\c&HEAD347&)}Nach dem Ende der Reise
+Dialogue: 0,0:02:01.01,0:02:04.01,TypePlaceholder,Type,0000,0000,0000,,{\fnGeorgia\an3\c&HFFFFFF&\pos(560,280)}Episode 9   Die Henkerin Aura
+Dialogue: 0,0:22:51.14,0:22:56.64,TypePlaceholder,Type,0000,0000,0000,,{\fad(750,575)\an4\fnGeorgia\fs10\an1\pos(380,180)}Übersetzung:\N{\fs12}Sascha Berkel\N\N{\fs10}Spotting, Revision & Typesetting:\N{\fs12}Jörg Bauer\N\N{\fs10}Qualitätskontrolle:\N{\fs12}Christina Rinnerthaler\N\N{\fs10}Projektleitung:\N{\fs12}Tobias Philippi
+Dialogue: 0,0:24:20.27,0:24:22.48,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1380,0,2,\blur10)\move(401.6,80.8,391.6,90.8)}Ihre\Nmagische\NEnergie
+Dialogue: 0,0:24:20.48,0:24:22.77,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs25\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(421.6,0.4,417.6,40.4)}Wenn sie frontal angreift,
+Dialogue: 0,0:24:20.64,0:24:22.77,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(214.4,90.4,224.4,95.4)}In\Ndiesem\NWald
+Dialogue: 0,0:24:20.64,0:24:23.06,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(381.6,150.4,371.6,160.4)}ist\Nungefähr\Nein Fünftel\Nvon meiner.
+Dialogue: 0,0:24:21.60,0:24:23.85,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1400,0,2,\blur10)\move(194.4,148.8,204.4,153.8)}soll ein\NMagier\Nsein,
+Dialogue: 0,0:24:21.85,0:24:23.85,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs22\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(464,69.6,448,89.6)}wird\NFrieren
+Dialogue: 0,0:24:22.23,0:24:23.94,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1030,0,2,\blur10)\move(256.8,262.4,259.8,258.4)}Nicht\Nwahr?
+Dialogue: 0,0:24:22.31,0:24:24.90,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(170.4,220.8,180.4,225.8)}der\Nschon sehr\Nlange am\NLeben\Nist.
+Dialogue: 0,0:24:22.56,0:24:24.52,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs20\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(386.4,129.6,376.4,145.6)}auf\Njeden Fall\Nverlieren.
+Dialogue: 0,0:24:23.73,0:24:25.98,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs23\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(215.2,31.2,225.2,46.2)}Du kommst an mich
+Dialogue: 0,0:24:23.81,0:24:26.02,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs23\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(509.6,152.8,499.6,162.8)}Was\Ndenkst\Ndu,
+Dialogue: 0,0:24:24.40,0:24:26.65,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs23\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(218.4,105.6,226.4,125.6)}bei\NWeitem\Nnicht he-\Nran.
+Dialogue: 0,0:24:24.60,0:24:26.73,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(135.2,216.8,147.2,208.8)}Ein\NElfen-\Ndorf?
+Dialogue: 0,0:24:24.85,0:24:27.06,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs23\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(500.8,215.2,485.8,220.2)}Heiter?
+Dialogue: 0,0:24:25.61,0:24:27.36,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1000,0,2,\blur10)\move(507.2,34.4,487.2,54.4)}Schlachtet
+Dialogue: 0,0:24:26.11,0:24:27.90,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1130,0,2,\blur10)\move(441.6,64,431.6,84)}alle Elfen ab.
+Dialogue: 0,0:24:27.52,0:24:29.98,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,0)\fnGeorgia\fsp1.5\fsp2\t(0.3,\fsp0)\blur10\t(10,300,\blur0)\pos(320,182)\t(250,750,\c&HE2E2E2&)}Episode 10\N\N\N\N\N\N\N\N\N{\fs+3}Mächtige Magierin

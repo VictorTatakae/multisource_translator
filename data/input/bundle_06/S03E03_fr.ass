@@ -1,0 +1,324 @@
+[Script Info]
+Title: [Erai-raws] Français (France)
+ScaledBorderAndShadow: yes
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,1,2,0002,0002,0025,1
+Style: Italique,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1,1,2,0002,0002,0025,1
+Style: TiretsDefault,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,1,1,0020,0002,0025,1
+Style: TiretsItalique,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1,1,1,0020,0002,0025,1
+Style: Sign,Arial,18,&H00FFFFFF,&H000000FF,&H00292929,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,0010,0010,0030,1
+Style: Titre,Times New Roman,15,&H00FFFFFF,&H000000FF,&H00232326,&H00000000,0,0,0,0,100,100,0,0,1,1,0,8,0010,0010,0030,1
+Style: TitreS,Times New Roman,26,&H00712B7A,&H000000FF,&H00CDC7D2,&H00000000,-1,0,0,0,100,100,0,0,1,1,1,8,0090,0090,0060,1
+Style: SignNoteS,Lucida Console,15,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0002,0002,0045,1
+Style: SignNote,Arial,18,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0002,0002,0025,1
+Style: TitreN,Times New Roman,19,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0002,0002,0110,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:08.81,0:00:11.94,Default,Esclave A,0000,0000,0000,,Ton match a encore été truqué ?\NBien joué !
+Dialogue: 0,0:00:35.28,0:00:37.51,Default,Fohl,0000,0000,0000,,Je suis rentré, Atla.
+Dialogue: 0,0:00:40.15,0:00:42.73,Default,Atla,0000,0000,0000,,Coucou, grand frère…
+Dialogue: 0,0:00:54.24,0:00:56.57,Default,Fohl,0000,0000,0000,,Allez, profitons du dîner.
+Dialogue: 0,0:01:22.64,0:01:25.77,Default,Fausse esclave A,0000,0000,0000,,Quoi ?\NJe dois porter ces guenilles ?
+Dialogue: 0,0:01:26.07,0:01:29.45,Default,Fausse esclave B,0000,0000,0000,,Vivement qu’on m’achète\Npour que je parte d’ici.
+Dialogue: 0,0:01:30.06,0:01:32.94,Default,Fausse esclave B,0000,0000,0000,,J’ai hâte\Nde voir le héros au bouclier !
+Dialogue: 0,0:01:34.45,0:01:36.05,Default,Fohl,0000,0000,0000,,Le héros au bouclier ?
+Dialogue: 0,0:01:48.46,0:01:57.26,TitreS,sign,0000,0000,0000,,{\bord0\c&H623CE1&\pos(320,17)}The Rising of the Shield Hero
+Dialogue: 0,0:03:11.96,0:03:17.71,Titre,sign,0000,0000,0000,,{\an4\blur2\fad(530,850)\pos(403.546,299.272)}ÉPISODE 3\NLA FRATRIE DES TIGRES BLANCS
+Dialogue: 0,0:03:11.96,0:03:17.71,Titre,sign,0000,0000,0000,,{\an4\bord0\fad(530,850)\pos(403.546,299.272)}ÉPISODE 3\NLA FRATRIE DES TIGRES BLANCS
+Dialogue: 0,0:03:22.21,0:03:24.09,Default,Fausse esclave A,0000,0000,0000,,Par ici, cher héros au bouclier !
+Dialogue: 0,0:03:24.68,0:03:26.93,Default,Fausse esclave B,0000,0000,0000,,Je vous en prie, grand héros !
+Dialogue: 0,0:03:27.09,0:03:29.44,Default,Fausse esclave A,0000,0000,0000,,Sauvez-moi, pitié !
+Dialogue: 0,0:03:29.58,0:03:32.56,Default,Fausse esclave B,0000,0000,0000,,Ma vie court chaque jour\Nun grand danger !
+Dialogue: 0,0:03:32.80,0:03:34.94,Default,Naofumi,0000,0000,0000,,Tu parles d’un jeu d’acteur.
+Dialogue: 0,0:03:38.80,0:03:40.74,Default,Marchand d'esclaves,0000,0000,0000,,Je vous reconnais bien là !
+Dialogue: 0,0:03:40.94,0:03:43.80,Default,Marchand d'esclaves,0000,0000,0000,,Vous avez compris\Nque ce sont de fausses esclaves.
+Dialogue: 0,0:03:43.92,0:03:45.95,Default,Marchand d'esclaves,0000,0000,0000,,J’en suis tout retourné !
+Dialogue: 0,0:03:46.31,0:03:47.64,Default,Naofumi,0000,0000,0000,,Y a quoi, au fond ?
+Dialogue: 0,0:03:47.78,0:03:51.35,Default,Marchand d'esclaves,0000,0000,0000,,Le héros au bouclier\Nn’est pas qu’un héros, à Silt Welt.
+Dialogue: 0,0:03:51.48,0:03:54.06,Default,Marchand d'esclaves,0000,0000,0000,,Vous êtes loué comme un dieu !
+Dialogue: 0,0:03:54.19,0:03:56.92,Default,Marchand d'esclaves,0000,0000,0000,,Bref, trêve de plaisanteries.
+Dialogue: 0,0:03:57.05,0:03:59.76,Default,Marchand d'esclaves,0000,0000,0000,,Passons au plat principal.
+Dialogue: 0,0:04:02.50,0:04:07.09,Default,Fausse esclave A,0000,0000,0000,,Trop nul ! Mon père m’a fait venir\Ndans cet endroit crasseux pour rien !
+Dialogue: 0,0:04:07.87,0:04:09.18,Default,Fausse esclave B,0000,0000,0000,,C’est un bel homme…
+Dialogue: 0,0:04:10.14,0:04:12.43,Default,Fohl,0000,0000,0000,,Héros au bouclier, je t’en prie !
+Dialogue: 0,0:04:12.77,0:04:15.40,Default,Fohl,0000,0000,0000,,Achète-moi…\NAchète-nous, s’il te plaît !
+Dialogue: 0,0:04:18.40,0:04:19.32,Default,Naofumi,0000,0000,0000,,Je te reconnais…
+Dialogue: 0,0:04:21.40,0:04:23.14,Default,Naofumi,0000,0000,0000,,Comment tu t’appelles ?
+Dialogue: 0,0:04:23.36,0:04:24.46,Default,Fohl,0000,0000,0000,,Fohl.
+Dialogue: 0,0:04:26.44,0:04:30.51,Default,Marchand d'esclaves,0000,0000,0000,,Ils ont une extraordinaire\Ncapacité à combattre.
+Dialogue: 0,0:04:30.64,0:04:33.16,Default,Marchand d'esclaves,0000,0000,0000,,Regardez leurs statistiques.
+Dialogue: 0,0:04:34.92,0:04:37.92,Default,Naofumi,0000,0000,0000,,Il a déjà atteint ce niveau\Nà cet âge-là ?
+Dialogue: 0,0:04:38.36,0:04:40.85,Default,Marchand d'esclaves,0000,0000,0000,,Contrairement aux autres,\Nles tigres blancs
+Dialogue: 0,0:04:40.98,0:04:43.60,Default,Marchand d'esclaves,0000,0000,0000,,peuvent monter en classe\Njusqu’au niveau 60
+Dialogue: 0,0:04:43.72,0:04:46.89,Default,Marchand d'esclaves,0000,0000,0000,,pour aller jusqu’au niveau 120\Naprès coup.
+Dialogue: 0,0:04:47.16,0:04:50.51,Default,Naofumi,0000,0000,0000,,Plus le niveau est haut,\Nplus les stats sont bonnes.
+Dialogue: 0,0:04:50.64,0:04:52.98,Default,Naofumi,0000,0000,0000,,Adulte, il sera encore plus fort.
+Dialogue: 0,0:04:53.11,0:04:53.84,Default,Marchand d'esclaves,0000,0000,0000,,En effet !
+Dialogue: 0,0:04:53.96,0:04:58.06,Default,Marchand d'esclaves,0000,0000,0000,,C’est l’une des cinq meilleures espèces\Naprès les héros.
+Dialogue: 0,0:04:58.36,0:05:01.94,Default,Marchand d'esclaves,0000,0000,0000,,Il est à vous\Ncontre 120 pièces d’or !
+Dialogue: 0,0:05:03.78,0:05:04.94,Default,Raphtalia,0000,0000,0000,,Naofumi…
+Dialogue: 0,0:05:05.67,0:05:07.91,Default,Naofumi,0000,0000,0000,,Je vois qu’il sera utile au combat.
+Dialogue: 0,0:05:08.30,0:05:10.54,Default,Naofumi,0000,0000,0000,,Tu as bien dit « nous », non ?
+Dialogue: 0,0:05:10.72,0:05:12.12,Default,Fohl,0000,0000,0000,,J’ai une petite sœur.
+Dialogue: 0,0:05:12.83,0:05:15.32,Default,Fohl,0000,0000,0000,,Prends-la avec toi aussi,\Ns’il te plaît.
+Dialogue: 0,0:05:15.44,0:05:17.02,Default,Marchand d'esclaves,0000,0000,0000,,Ils sont frère et sœur.
+Dialogue: 0,0:05:17.15,0:05:21.62,Default,Marchand d'esclaves,0000,0000,0000,,Hélas, la petite est malade.\NElle a perdu la vue et dort constamment.
+Dialogue: 0,0:05:21.76,0:05:25.04,Default,Marchand d'esclaves,0000,0000,0000,,Personne n’en veut,\Nmême pour 30 pièces d’or.
+Dialogue: 0,0:05:25.46,0:05:26.51,Default,Raphtalia,0000,0000,0000,,La pauvre…
+Dialogue: 0,0:05:26.76,0:05:31.22,Default,Marchand d'esclaves,0000,0000,0000,,Comme elle n’intéresse personne,\Nle petit participe au Colisée
+Dialogue: 0,0:05:31.38,0:05:34.46,Default,Marchand d'esclaves,0000,0000,0000,,pour acheter de quoi la soigner.
+Dialogue: 0,0:05:34.60,0:05:36.69,Default,Marchand d'esclaves,0000,0000,0000,,C’est à nous tirer la larme à l’œil !
+Dialogue: 0,0:05:36.90,0:05:38.90,Default,Naofumi,0000,0000,0000,,Vous vous fichez de moi ?
+Dialogue: 0,0:05:39.03,0:05:41.68,Default,Naofumi,0000,0000,0000,,Vous prenez une commission\Nsur ses gains, non ?
+Dialogue: 0,0:05:41.81,0:05:45.96,Default,Marchand d'esclaves,0000,0000,0000,,Décidément, on ne peut rien vous cacher,\Nhéros au bouclier !
+Dialogue: 0,0:05:46.10,0:05:46.95,Default,Naofumi,0000,0000,0000,,Profiteur…
+Dialogue: 0,0:05:48.09,0:05:49.64,Default,Naofumi,0000,0000,0000,,Comment s’appelle ta sœur ?
+Dialogue: 0,0:05:50.28,0:05:51.32,Default,Fohl,0000,0000,0000,,Atla.
+Dialogue: 0,0:05:52.39,0:05:53.31,Default,Naofumi,0000,0000,0000,,Ouvre.
+Dialogue: 0,0:06:03.72,0:06:05.11,Default,Atla,0000,0000,0000,,Qui es-tu ?
+Dialogue: 0,0:06:06.16,0:06:09.18,Default,Naofumi,0000,0000,0000,,Naofumi Iwatani.\NJe suis le héros au bouclier.
+Dialogue: 0,0:06:09.68,0:06:11.70,Default,Atla,0000,0000,0000,,Le héros au bouclier…
+Dialogue: 0,0:06:12.04,0:06:13.54,Default,Atla,0000,0000,0000,,Naofumi…
+Dialogue: 0,0:06:13.68,0:06:17.14,Default,Atla,0000,0000,0000,,Prends soin de mon frère.\NMon cas est désespéré.
+Dialogue: 0,0:06:17.36,0:06:20.31,Default,Naofumi,0000,0000,0000,,Navré, tu seras aussi de la partie.
+Dialogue: 0,0:06:20.31,0:06:23.52,SignNoteS,sign,0000,0000,0000,,LE {\c&H2493E8&}REMÈDE D’YGGDRASIL {\c&HFFFFFF&}EST NÉCESSAIRE
+Dialogue: 0,0:06:27.93,0:06:28.86,Default,Fohl,0000,0000,0000,,Mais c’est…
+Dialogue: 0,0:06:29.36,0:06:30.40,Default,Fohl,0000,0000,0000,,Je rêve !
+Dialogue: 0,0:06:30.71,0:06:32.32,Default,Naofumi,0000,0000,0000,,Le remède d’Yggdrasil.
+Dialogue: 0,0:06:32.99,0:06:38.25,Default,Naofumi,0000,0000,0000,,Es-tu prêt à rembourser\Nce remède tout le reste de ta vie ?
+Dialogue: 0,0:06:39.64,0:06:41.41,Default,Fohl,0000,0000,0000,,Je serai aussi utile
+Dialogue: 0,0:06:41.64,0:06:44.46,Default,Fohl,0000,0000,0000,,que trois,\Nvoire quatre personnes !
+Dialogue: 0,0:07:05.63,0:07:07.00,Default,Atla,0000,0000,0000,,Mon corps…
+Dialogue: 0,0:07:07.69,0:07:09.33,Default,Atla,0000,0000,0000,,il est tout chaud.
+Dialogue: 0,0:07:12.43,0:07:13.48,Default,Fohl,0000,0000,0000,,Atla…
+Dialogue: 0,0:07:14.40,0:07:16.74,Default,Fohl,0000,0000,0000,,Atla, je suis si soulagé !
+Dialogue: 0,0:07:17.05,0:07:21.42,Default,Naofumi,0000,0000,0000,,Il faudra du temps et d’autres remèdes\Npour t’en remettre.
+Dialogue: 0,0:07:21.68,0:07:23.21,Default,Naofumi,0000,0000,0000,,Tu dois te reposer.
+Dialogue: 0,0:07:23.73,0:07:26.60,Default,Atla,0000,0000,0000,,D’accord, merci beaucoup.
+Dialogue: 0,0:07:29.99,0:07:32.68,Default,Naofumi,0000,0000,0000,,Raphtalia, on les prend avec nous.
+Dialogue: 0,0:07:34.71,0:07:35.70,Default,Raphtalia,0000,0000,0000,,Parfait !
+Dialogue: 0,0:07:37.95,0:07:40.77,Italique,Naofumi,0000,0000,0000,,Après avoir acheté Fohl et Atla,
+Dialogue: 0,0:07:40.89,0:07:45.94,Italique,Naofumi,0000,0000,0000,,avec Sadina qui a récupéré\Nles esclaves de Lurolona au Colisée,
+Dialogue: 0,0:07:46.09,0:07:48.26,Italique,Naofumi,0000,0000,0000,,nous sommes retournés au village.
+Dialogue: 0,0:08:05.42,0:08:09.20,Default,Esclave Lurolona A,0000,0000,0000,,Dis, Sadina adorée,\Non restera toujours ensemble ?
+Dialogue: 0,0:08:09.33,0:08:12.30,Default,Nadia/Sadina,0000,0000,0000,,Oui, bien sûr ! Parce qu’après tout,
+Dialogue: 0,0:08:12.46,0:08:16.14,Default,Nadia/Sadina,0000,0000,0000,,je suis devenue complètement\Nraide dingue de Naofumi !
+Dialogue: 0,0:08:16.39,0:08:19.26,Default,Raphtalia,0000,0000,0000,,Sadina, qu’est-ce qui te prend ?
+Dialogue: 0,0:08:19.39,0:08:22.14,Default,Raphtalia,0000,0000,0000,,Tu as fait\Nun concours de boisson avec elle ?
+Dialogue: 0,0:08:22.27,0:08:25.34,Default,Naofumi,0000,0000,0000,,Pas du tout !\NJ’ai bu avec elle, c’est différent.
+Dialogue: 0,0:08:26.45,0:08:30.62,Default,Nadia/Sadina,0000,0000,0000,,Tu es devenue si grande, Raphtalia !\NJ’en ai les larmes aux yeux !
+Dialogue: 0,0:08:38.82,0:08:43.46,Italique,Naofumi,0000,0000,0000,,C’est bien d’avoir plus de monde,\Nmais le village est sans défense.
+Dialogue: 0,0:08:44.03,0:08:48.12,Italique,Naofumi,0000,0000,0000,,Il faut renforcer ses fortifications\Nau plus vite.
+Dialogue: 0,0:08:53.44,0:08:54.42,Italique,Naofumi,0000,0000,0000,,Quant à Atla,
+Dialogue: 0,0:08:54.75,0:08:57.84,Italique,Naofumi,0000,0000,0000,,elle va de mieux en mieux\Ngrâce au remède.
+Dialogue: 0,0:09:01.18,0:09:05.75,Default,Melty,0000,0000,0000,,On doit faire plus de ventes\Nd’herbes médicinales et de remèdes.
+Dialogue: 0,0:09:06.25,0:09:09.94,Default,Melty,0000,0000,0000,,On manque d’argent\Npour améliorer nos installations.
+Dialogue: 0,0:09:10.53,0:09:11.84,Default,Melty,0000,0000,0000,,Dis, Naofumi,
+Dialogue: 0,0:09:12.00,0:09:16.21,Default,Melty,0000,0000,0000,,on peut se permettre d’accueillir\Nautant de jeunes esclaves ?
+Dialogue: 0,0:09:16.34,0:09:19.45,Default,Naofumi,0000,0000,0000,,L’avenir nous le dira.\NNotre commerce s’améliore.
+Dialogue: 0,0:09:20.08,0:09:22.11,Default,Melty,0000,0000,0000,,Je ne parle pas que d’argent.
+Dialogue: 0,0:09:22.39,0:09:25.21,Default,Melty,0000,0000,0000,,Nous voilà parents\Nd’une grande famille.
+Dialogue: 0,0:09:25.65,0:09:29.42,Default,Melty,0000,0000,0000,,Tu te lèves tôt chaque matin\Npour leur préparer à manger, non ?
+Dialogue: 0,0:09:30.72,0:09:32.62,Default,Nadia/Sadina,0000,0000,0000,,Tout à fait !
+Dialogue: 0,0:09:33.81,0:09:37.37,Default,Nadia/Sadina,0000,0000,0000,,Et le soir,\Ncette pièce est toujours allumée !
+Dialogue: 0,0:09:37.97,0:09:41.19,Default,Nadia/Sadina,0000,0000,0000,,C’est bien d’avoir\Nde nouveaux camarades,
+Dialogue: 0,0:09:41.32,0:09:43.56,Default,Nadia/Sadina,0000,0000,0000,,mais faut pas s’épuiser non plus !
+Dialogue: 0,0:09:44.61,0:09:45.81,Default,Nadia/Sadina,0000,0000,0000,,Et puis…
+Dialogue: 0,0:09:47.09,0:09:48.27,Default,Naofumi,0000,0000,0000,,Quoi ?
+Dialogue: 0,0:09:53.48,0:09:55.07,Default,Raphtalia,0000,0000,0000,,Sadina !
+Dialogue: 0,0:09:55.51,0:09:58.09,Default,Raphtalia,0000,0000,0000,,Naofumi est en plein travail !
+Dialogue: 0,0:09:58.22,0:10:00.45,Default,Raphtalia,0000,0000,0000,,Ne débarque pas ici\Navec de l’alcool !
+Dialogue: 0,0:10:00.74,0:10:03.33,Default,Nadia/Sadina,0000,0000,0000,,C’est mal me connaître, Raphtalia !
+Dialogue: 0,0:10:03.49,0:10:07.50,Default,Nadia/Sadina,0000,0000,0000,,L’alcool, c’est de l’eau, pour moi !\NDe l’eau !
+Dialogue: 0,0:10:07.64,0:10:08.56,Default,Raphtalia,0000,0000,0000,,Bah voyons !
+Dialogue: 0,0:10:08.68,0:10:10.75,Default,Nadia/Sadina,0000,0000,0000,,Je veux trinquer avec Naofumi !
+Dialogue: 0,0:10:40.84,0:10:43.79,Default,Naofumi,0000,0000,0000,,On n’aura pas tardé\Nà retirer tes bandages.
+Dialogue: 0,0:10:44.25,0:10:45.58,Default,Naofumi,0000,0000,0000,,Ça fait plaisir !
+Dialogue: 0,0:10:45.96,0:10:47.45,Default,Atla,0000,0000,0000,,Naofumi,
+Dialogue: 0,0:10:47.80,0:10:49.55,Default,Atla,0000,0000,0000,,merci beaucoup !
+Dialogue: 0,0:10:50.52,0:10:53.13,Default,Naofumi,0000,0000,0000,,Hé, ça va ? Ne force surtout pas !
+Dialogue: 0,0:10:56.24,0:10:59.25,Default,Naofumi,0000,0000,0000,,Afin de parler colportage\Net commerce,
+Dialogue: 0,0:10:59.38,0:11:00.94,Default,Naofumi,0000,0000,0000,,je me rends à Luth.
+Dialogue: 0,0:11:01.64,0:11:04.62,Default,Naofumi,0000,0000,0000,,Il faut que tu marches,\Nfais des petites balades.
+Dialogue: 0,0:11:04.95,0:11:05.64,Default,Atla,0000,0000,0000,,Entendu.
+Dialogue: 0,0:11:07.84,0:11:09.38,Default,Fohl,0000,0000,0000,,Allons-y, Atla.
+Dialogue: 0,0:11:09.61,0:11:11.60,Default,Atla,0000,0000,0000,,Oui, Fohl.
+Dialogue: 0,0:11:16.62,0:11:18.28,Default,Atla,0000,0000,0000,,Ça sent bon.
+Dialogue: 0,0:11:18.66,0:11:19.61,Default,Fohl,0000,0000,0000,,C’est vrai.
+Dialogue: 0,0:11:21.25,0:11:23.74,Italique,Fohl,0000,0000,0000,,J’ai déjà ressenti ça avant…
+Dialogue: 0,0:11:26.42,0:11:27.24,Default,Atla,0000,0000,0000,,Fohl ?
+Dialogue: 0,0:11:29.92,0:11:31.40,Default,Fohl,0000,0000,0000,,Pardon, tu disais ?
+Dialogue: 0,0:11:31.53,0:11:33.99,Default,Atla,0000,0000,0000,,Je veux m’entraîner à tenir debout.
+Dialogue: 0,0:11:34.20,0:11:34.92,Default,Fohl,0000,0000,0000,,D’accord…
+Dialogue: 0,0:11:39.24,0:11:42.30,Default,Fohl,0000,0000,0000,,Prête ?\NJe vais te lâcher les mains, Atla.
+Dialogue: 0,0:11:42.47,0:11:43.34,Default,Atla,0000,0000,0000,,Vas-y.
+Dialogue: 0,0:11:50.37,0:11:52.13,Default,Fohl,0000,0000,0000,,Arrêtons là pour aujourd’hui.
+Dialogue: 0,0:11:53.36,0:11:54.23,Default,Atla,0000,0000,0000,,Non.
+Dialogue: 0,0:11:55.17,0:11:57.94,Default,Atla,0000,0000,0000,,Laisse-moi recommencer\Nencore une fois.
+Dialogue: 0,0:12:22.51,0:12:23.68,Default,Atla,0000,0000,0000,,Fohl !
+Dialogue: 0,0:12:24.34,0:12:26.30,Default,Fohl,0000,0000,0000,,Oui, j’ai vu !
+Dialogue: 0,0:12:26.86,0:12:29.44,Default,Fohl,0000,0000,0000,,Tu as réussi ! Bravo, Atla !
+Dialogue: 0,0:12:31.68,0:12:35.12,Default,Fohl,0000,0000,0000,,C’est génial, Atla !\NTu y es arrivée !
+Dialogue: 0,0:12:51.94,0:12:55.08,Default,Ake,0000,0000,0000,,Réveille les autres enfants !\NOn nous attaque !
+Dialogue: 0,0:13:02.42,0:13:04.93,Default,Chef bandits,0000,0000,0000,,Ces semi-humains\Nvalent une fortune.
+Dialogue: 0,0:13:05.53,0:13:09.22,Default,Chef bandits,0000,0000,0000,,Les gars, chopez-les tous vivants !
+Dialogue: 0,0:13:13.80,0:13:15.84,Default,Chasseur esclaves B,0000,0000,0000,,On se rend gentiment !
+Dialogue: 0,0:13:15.98,0:13:18.73,Default,Chasseur esclaves B,0000,0000,0000,,Sinon,\Nvous direz adieu à ce mioche !
+Dialogue: 0,0:13:18.88,0:13:20.94,Default,Keel,0000,0000,0000,,Laissez-le, bande de lâches !
+Dialogue: 0,0:13:21.24,0:13:24.15,Default,Chasseur esclaves B,0000,0000,0000,,Prendre un otage\Nest une stratégie louable.
+Dialogue: 0,0:13:24.29,0:13:26.46,Default,Chasseur esclaves B,0000,0000,0000,,Lâchez vos armes et rendez-vous !
+Dialogue: 0,0:13:28.21,0:13:29.53,Default,Keel,0000,0000,0000,,Bon sang !
+Dialogue: 0,0:13:33.72,0:13:35.75,Default,Chasseur esclaves F,0000,0000,0000,,Fouillez chaque maison !
+Dialogue: 0,0:13:35.88,0:13:36.81,Default,Chasseur esclaves C,0000,0000,0000,,Ouais !
+Dialogue: 0,0:13:55.00,0:13:58.90,Default,Chef bandits,0000,0000,0000,,Si on les vend tous,\Nl’argent ne sera plus un souci.
+Dialogue: 0,0:13:59.30,0:14:00.77,Default,Semi-humaine 20,0000,0000,0000,,Les maisons brûlent…
+Dialogue: 0,0:14:00.90,0:14:02.86,Default,Semi-humaine 22,0000,0000,0000,,Papa… maman…
+Dialogue: 0,0:14:03.13,0:14:04.36,Default,Chef bandits,0000,0000,0000,,Vas-y !
+Dialogue: 0,0:14:18.48,0:14:20.26,Default,Keel,0000,0000,0000,,Notre étendard…
+Dialogue: 0,0:14:25.10,0:14:27.39,Italique,Naofumi,0000,0000,0000,,Je laisse ici un signal d’alarme.
+Dialogue: 0,0:14:27.81,0:14:30.83,Italique,Naofumi,0000,0000,0000,,Lancez-le\Ns’il arrive quoi que ce soit.
+Dialogue: 0,0:14:45.29,0:14:46.50,Default,Chasseur esclaves F,0000,0000,0000,,Morveux !
+Dialogue: 0,0:14:46.94,0:14:48.36,Default,Chasseur esclaves F,0000,0000,0000,,T’as fait quoi ?
+Dialogue: 0,0:14:53.50,0:14:54.50,Default,Fohl,0000,0000,0000,,Atla !
+Dialogue: 0,0:14:55.07,0:14:58.27,Default,Chef bandits,0000,0000,0000,,Tu as lancé un feu de détresse,\Nmais hélas pour toi,
+Dialogue: 0,0:14:58.50,0:15:01.37,Default,Chef bandits,0000,0000,0000,,même si les renforts arrivent,\Nce sera trop tard.
+Dialogue: 0,0:15:02.03,0:15:05.05,Default,Chef bandits,0000,0000,0000,,Une tigresse blanche ? C’est rare !
+Dialogue: 0,0:15:06.14,0:15:08.76,Default,Fohl,0000,0000,0000,,Ordure ! Je te laisserai pas\Ntoucher à ma sœur !
+Dialogue: 0,0:15:09.86,0:15:11.84,Default,Chasseur esclaves F,0000,0000,0000,,Arrête de t’exciter, le minou !
+Dialogue: 0,0:15:14.25,0:15:15.49,Default,Chasseur esclaves F,0000,0000,0000,,Tu m’as mordu ?
+Dialogue: 0,0:15:18.58,0:15:20.10,Default,Chef bandits,0000,0000,0000,,Le regard du rebelle.
+Dialogue: 0,0:15:20.62,0:15:22.60,Default,Chef bandits,0000,0000,0000,,On a largement assez d’esclaves.
+Dialogue: 0,0:15:22.72,0:15:25.62,Default,Chef bandits,0000,0000,0000,,On peut très bien\Nfaire de toi un exemple.
+Dialogue: 0,0:15:31.82,0:15:32.99,Default,Atla,0000,0000,0000,,Grand frère !
+Dialogue: 0,0:15:35.18,0:15:36.60,Default,Chef bandits,0000,0000,0000,,Adieu, petit.
+Dialogue: 0,0:15:48.24,0:15:49.63,Default,Chef bandits,0000,0000,0000,,Le héros au bouclier ?
+Dialogue: 0,0:15:51.07,0:15:52.63,Default,Naofumi,0000,0000,0000,,Fohl, beau travail !
+Dialogue: 0,0:15:53.08,0:15:54.56,Default,Naofumi,0000,0000,0000,,Bouclier-prison !
+Dialogue: 0,0:16:01.07,0:16:03.60,Default,Chef bandits,0000,0000,0000,,Bordel ! T’es revenu trop vite !
+Dialogue: 0,0:16:03.74,0:16:06.27,Default,Naofumi,0000,0000,0000,,Tu as sous-estimé notre mobilité.
+Dialogue: 0,0:16:06.44,0:16:09.23,Default,Naofumi,0000,0000,0000,,Tu vas regretter\Nd’avoir attaqué notre village !
+Dialogue: 0,0:16:22.41,0:16:24.44,Default,Naofumi,0000,0000,0000,,Laissez aucun chasseur s’enfuir !
+Dialogue: 0,0:16:24.57,0:16:27.03,Default,Naofumi,0000,0000,0000,,Ils ont brûlé les maisons\Ndurement bâties.
+Dialogue: 0,0:16:27.16,0:16:29.38,Default,Naofumi,0000,0000,0000,,Ça va prendre un temps fou\Nà réparer !
+Dialogue: 0,0:16:29.52,0:16:31.88,Default,Chef bandits,0000,0000,0000,,On s’en moque,\Ndémon au bouclier !
+Dialogue: 0,0:16:32.02,0:16:34.30,Default,Chef bandits,0000,0000,0000,,Ton sang va venir\Nrouiller mon épée !
+Dialogue: 0,0:16:38.60,0:16:39.89,Default,Naofumi,0000,0000,0000,,Bouclier-prison !
+Dialogue: 0,0:16:48.56,0:16:52.28,Default,Chef bandits,0000,0000,0000,,C’est quoi, ça ?\NMerde ! Sors-moi de là !
+Dialogue: 0,0:16:52.48,0:16:54.33,Default,Naofumi,0000,0000,0000,,Je vais exaucer ton vœu.
+Dialogue: 0,0:16:54.46,0:16:55.50,Default,Naofumi,0000,0000,0000,,Raphtalia !
+Dialogue: 0,0:16:59.21,0:17:00.86,Default,Raphtalia,0000,0000,0000,,La croix du brouillard !
+Dialogue: 0,0:17:14.05,0:17:17.21,Default,Chef bandits,0000,0000,0000,,Je me rends !\NJe capitule, c’est bon !
+Dialogue: 0,0:17:18.53,0:17:20.56,Default,Raphtalia,0000,0000,0000,,Je reconnais ce visage.
+Dialogue: 0,0:17:20.79,0:17:23.48,Default,Raphtalia,0000,0000,0000,,C’est toi qui nous as enlevés,\Nà l’époque.
+Dialogue: 0,0:17:23.62,0:17:27.22,Default,Chef bandits,0000,0000,0000,,Si tu me tues,\Nce village sera fichu,
+Dialogue: 0,0:17:27.34,0:17:28.23,Default,Chef bandits,0000,0000,0000,,tu le sais ?
+Dialogue: 0,0:17:28.58,0:17:32.02,Default,Naofumi,0000,0000,0000,,Silence ! Je vais t’exécuter\Nsur-le-champ, alors boucle-la !
+Dialogue: 0,0:17:37.08,0:17:38.50,Default,Éclair,0000,0000,0000,,Pardon pour le retard !
+Dialogue: 0,0:17:38.63,0:17:40.87,Default,Naofumi,0000,0000,0000,,Pas grave. Tu tombes à pic.
+Dialogue: 0,0:17:41.30,0:17:44.04,Default,Naofumi,0000,0000,0000,,J’étais sur le point\Nd’exécuter ce bandit.
+Dialogue: 0,0:17:44.30,0:17:47.08,Default,Éclair,0000,0000,0000,,Je vois.\NMon armée n’était pas nécessaire.
+Dialogue: 0,0:17:50.88,0:17:52.00,Default,Éclair,0000,0000,0000,,Ce symbole…
+Dialogue: 0,0:17:52.58,0:17:53.46,Default,Éclair,0000,0000,0000,,Tu es…
+Dialogue: 0,0:17:55.28,0:17:56.25,Default,Naofumi,0000,0000,0000,,Quoi ?
+Dialogue: 0,0:17:57.32,0:17:58.60,Default,Éclair,0000,0000,0000,,C’est le blason
+Dialogue: 0,0:17:58.73,0:18:02.68,Default,Éclair,0000,0000,0000,,d’une famille noble qui porte\Nune grande foi au culte des trois héros.
+Dialogue: 0,0:18:04.18,0:18:05.22,Default,Naofumi,0000,0000,0000,,Donc, en fait,
+Dialogue: 0,0:18:05.34,0:18:09.18,Default,Naofumi,0000,0000,0000,,on peut pas l’exécuter\Npar crainte de représailles des nobles ?
+Dialogue: 0,0:18:09.44,0:18:10.68,Default,Éclair,0000,0000,0000,,Malheureusement…
+Dialogue: 0,0:18:15.50,0:18:18.26,Default,Naofumi,0000,0000,0000,,Il suffit qu’il reste en vie, alors ?
+Dialogue: 0,0:18:18.40,0:18:20.20,Default,Éclair,0000,0000,0000,,Certes, mais bon…
+Dialogue: 0,0:18:20.32,0:18:22.91,Default,Naofumi,0000,0000,0000,,Vous allez tous devenir esclaves.
+Dialogue: 0,0:18:23.06,0:18:26.49,Default,Chef bandits,0000,0000,0000,,Tu comptes me vendre ?\NC’est impossible, enfin !
+Dialogue: 0,0:18:26.62,0:18:29.62,Default,Naofumi,0000,0000,0000,,N’aie crainte, tu iras à Silt Welt.
+Dialogue: 0,0:18:30.60,0:18:32.05,Default,Chef bandits,0000,0000,0000,,Silt Welt ?
+Dialogue: 0,0:18:32.29,0:18:35.26,Default,Chef bandits,0000,0000,0000,,Le pays qui te vénère,\Ndémon au bouclier ?
+Dialogue: 0,0:18:35.44,0:18:39.87,Default,Naofumi,0000,0000,0000,,Le grand héros au bouclier\Nleur fournira des esclaves.
+Dialogue: 0,0:18:40.12,0:18:42.54,Default,Naofumi,0000,0000,0000,,Ils vous traiteront avec égard.
+Dialogue: 0,0:18:43.05,0:18:46.06,Default,Naofumi,0000,0000,0000,,Même si toi,\Ntu préférerais plutôt mourir.
+Dialogue: 0,0:18:46.20,0:18:48.09,Default,Chef bandits,0000,0000,0000,,Pitié ! Tout sauf ça !
+Dialogue: 0,0:18:48.22,0:18:51.10,Default,Chef bandits,0000,0000,0000,,Tu auras de l’argent !\NJe veux pas être esclave !
+Dialogue: 0,0:18:51.40,0:18:52.68,Default,Naofumi,0000,0000,0000,,Je m’en moque !
+Dialogue: 0,0:18:52.80,0:18:55.82,Default,Naofumi,0000,0000,0000,,Tu regretteras à vie\Nce que tu as fait !
+Dialogue: 0,0:18:58.47,0:19:02.80,Default,Chef bandits,0000,0000,0000,,Sauvez-moi ! Je veux pas\Ndevenir un misérable esclave !
+Dialogue: 0,0:19:02.94,0:19:06.92,Default,Chef bandits,0000,0000,0000,,Je vous en supplie ! Non !
+Dialogue: 0,0:19:07.06,0:19:09.84,Italique,Naofumi,0000,0000,0000,,J’en ai parlé\Nau marchand d’esclaves de Zeltoble,
+Dialogue: 0,0:19:10.06,0:19:12.66,Italique,Naofumi,0000,0000,0000,,qui a mis\Ntous les chasseurs aux enchères.
+Dialogue: 0,0:19:14.06,0:19:15.92,Italique,Naofumi,0000,0000,0000,,J’ai eu droit à quelques ennuis,
+Dialogue: 0,0:19:16.37,0:19:19.88,Italique,Naofumi,0000,0000,0000,,mais finalement,\Ntout ça m’a rapporté un beau pactole.
+Dialogue: 0,0:19:20.16,0:19:22.69,Default,Melty,0000,0000,0000,,Infliger ça à un noble ? Bravo !
+Dialogue: 0,0:19:22.90,0:19:25.64,Default,Melty,0000,0000,0000,,N’attire pas trop l’attention,\Nc’est dangereux.
+Dialogue: 0,0:19:25.92,0:19:28.88,Default,Naofumi,0000,0000,0000,,Mes colporteurs répandent la rumeur,\Nactuellement.
+Dialogue: 0,0:19:29.29,0:19:32.35,Default,Naofumi,0000,0000,0000,,Plus personne\Nosera toucher à ce village.
+Dialogue: 0,0:19:33.16,0:19:37.55,Italique,Naofumi,0000,0000,0000,,« Les idiots d’humains ont attaqué\Nles semi-humains protégés par le héros. »
+Dialogue: 0,0:19:37.69,0:19:39.03,Italique,Naofumi,0000,0000,0000,,Cette simple phrase
+Dialogue: 0,0:19:39.42,0:19:43.48,Italique,Naofumi,0000,0000,0000,,a eu énormément de succès\Nauprès des nobles de Silt Welt.
+Dialogue: 0,0:19:45.71,0:19:47.20,Default,Atla,0000,0000,0000,,Impossible de dormir.
+Dialogue: 0,0:19:47.48,0:19:50.77,Default,Atla,0000,0000,0000,,Naofumi,\Ntu veux bien qu’on discute ?
+Dialogue: 0,0:19:50.99,0:19:52.71,Default,Naofumi,0000,0000,0000,,Pas longtemps, alors.
+Dialogue: 0,0:19:53.19,0:19:54.61,Default,Atla,0000,0000,0000,,Naofumi…
+Dialogue: 0,0:19:54.98,0:19:58.22,Default,Atla,0000,0000,0000,,Je n’ai rien pu faire, ce jour-là.
+Dialogue: 0,0:19:58.72,0:20:02.68,Default,Atla,0000,0000,0000,,J’ai toujours été\Nun fardeau pour mon frère.
+Dialogue: 0,0:20:03.00,0:20:06.00,Default,Atla,0000,0000,0000,,Je ne veux pas\Nqu’il me protège éternellement.
+Dialogue: 0,0:20:06.53,0:20:08.39,Default,Atla,0000,0000,0000,,Je veux devenir plus forte.
+Dialogue: 0,0:20:08.74,0:20:10.37,Default,Naofumi,0000,0000,0000,,Ne t’en fais pas.
+Dialogue: 0,0:20:10.58,0:20:14.60,Default,Naofumi,0000,0000,0000,,Je vais faire en sorte\Nque chacun puisse se protéger lui-même.
+Dialogue: 0,0:20:15.00,0:20:17.21,Default,Atla,0000,0000,0000,,D’accord, Naofumi.
+Dialogue: 0,0:20:17.83,0:20:18.89,Default,Atla,0000,0000,0000,,Quant à moi,
+Dialogue: 0,0:20:19.12,0:20:22.82,Default,Atla,0000,0000,0000,,je veux devenir\Nle bouclier qui te protège.
+Dialogue: 0,0:20:23.38,0:20:24.36,Default,Naofumi,0000,0000,0000,,Si tu le dis.
+Dialogue: 0,0:20:35.44,0:20:39.48,Default,Naofumi,0000,0000,0000,,Surveille-la bien\Npour qu’elle ne file plus en douce.
+Dialogue: 0,0:20:39.68,0:20:40.64,Default,Fohl,0000,0000,0000,,Je…
+Dialogue: 0,0:20:42.06,0:20:45.14,Default,Fohl,0000,0000,0000,,Je dois devenir beaucoup plus fort
+Dialogue: 0,0:20:45.35,0:20:46.80,Default,Fohl,0000,0000,0000,,pour protéger Atla.
+Dialogue: 0,0:20:49.58,0:20:50.97,Default,Naofumi,0000,0000,0000,,Telle sœur, tel frère…
+Dialogue: 0,0:20:51.69,0:20:54.75,Default,Naofumi,0000,0000,0000,,Demain, je vais remettre\Nles niveaux de Sadina à zéro.
+Dialogue: 0,0:20:55.00,0:20:56.15,Default,Naofumi,0000,0000,0000,,Viens avec nous.
+Dialogue: 0,0:20:58.16,0:21:02.20,Italique,Naofumi,0000,0000,0000,,Pour que Sadina et Fohl gagnent\Nen puissance avec mes buffs de héros,
+Dialogue: 0,0:21:02.32,0:21:03.90,Italique,Naofumi,0000,0000,0000,,il faut tout recommencer.
+Dialogue: 0,0:21:04.37,0:21:07.39,Italique,Naofumi,0000,0000,0000,,Je suis sûr\Nqu’ils seront de grands combattants.
+Dialogue: 0,0:21:07.74,0:21:09.16,Italique,Naofumi,0000,0000,0000,,Il faut avancer
+Dialogue: 0,0:21:09.28,0:21:12.42,Italique,Naofumi,0000,0000,0000,,les préparatifs\Npour la lutte contre le Phœnix.
+Dialogue: 0,0:21:22.44,0:21:23.49,Default,Ordure,0000,0000,0000,,Le bouclier…
+Dialogue: 0,0:21:34.46,0:21:35.44,Default,Fohl,0000,0000,0000,,Hé !
+Dialogue: 0,0:21:36.17,0:21:37.65,Default,Atla,0000,0000,0000,,Fohl ?
+Dialogue: 0,0:21:38.46,0:21:39.52,Default,Ordure,0000,0000,0000,,Ses yeux…
+Dialogue: 0,0:21:40.30,0:21:42.39,Default,Fohl,0000,0000,0000,,Tu lui veux quoi, à ma sœur ?
+Dialogue: 0,0:21:43.56,0:21:46.45,Default,Ordure,0000,0000,0000,,Rien…\NComment vous vous appelez ?
+Dialogue: 0,0:21:46.93,0:21:47.92,Default,Fohl,0000,0000,0000,,Fohl.
+Dialogue: 0,0:21:48.28,0:21:49.91,Default,Atla,0000,0000,0000,,Je m’appelle Atla.
+Dialogue: 0,0:21:50.70,0:21:52.12,Default,Ordure,0000,0000,0000,,D’accord…
+Dialogue: 0,0:22:00.79,0:22:04.50,Default,Atla,0000,0000,0000,,Cet homme,\Nil a la même aura que toi.
+Dialogue: 0,0:22:04.63,0:22:06.01,Default,Atla,0000,0000,0000,,On dirait ton double.
+Dialogue: 0,0:22:08.47,0:22:10.93,Default,credits,0000,0000,0000,,{\an8\fad(400,400)}Traduction : Marylou Leclerc\NAdaptation : Kiddo Maxx
+Dialogue: 0,0:22:10.93,0:22:13.39,Default,credits,0000,0000,0000,,{\an8\fad(400,400)}Repérage : Clément Hautavoine\NRelecture : Edmond H.
+Dialogue: 0,0:22:15.11,0:22:16.10,Default,Mirellia,0000,0000,0000,,Je vois.
+Dialogue: 0,0:22:16.72,0:22:17.88,Default,Mirellia,0000,0000,0000,,Alors, il est…
+Dialogue: 0,0:22:19.06,0:22:22.62,Default,Mirellia,0000,0000,0000,,Atla, pourrais-tu\Nme montrer ton beau visage ?
+Dialogue: 0,0:22:31.87,0:22:35.10,Default,Mirellia,0000,0000,0000,,Connaissez-vous l’épopée\Ndu héros au sceptre ?
+Dialogue: 0,0:22:35.63,0:22:37.90,Default,Naofumi,0000,0000,0000,,Il existe un tel héros ?
+Dialogue: 0,0:22:38.52,0:22:42.19,Default,Mirellia,0000,0000,0000,,Il s’appelait Rouge Lansarz Faubrey.
+Dialogue: 0,0:22:42.59,0:22:46.14,Default,Mirellia,0000,0000,0000,,Il a abandonné sa patrie\Net son nom pour sa sœur.
+Dialogue: 0,0:22:46.26,0:22:50.66,Default,Mirellia,0000,0000,0000,,Il a accumulé les faits d’armes\Nen tant que simple soldat de Melromarc.
+Dialogue: 0,0:22:52.20,0:22:54.42,Default,Mirellia,0000,0000,0000,,C’était un génie\Net un grand stratège.
+Dialogue: 0,0:22:54.54,0:22:58.18,Default,Mirellia,0000,0000,0000,,Il était entièrement dévoué\Nà sa petite sœur.
+Dialogue: 0,0:22:58.70,0:23:01.55,Default,Mirellia,0000,0000,0000,,Le monde lui a fait vivre\Nun tas d’épreuves.
+Dialogue: 0,0:23:02.99,0:23:07.36,Default,Mirellia,0000,0000,0000,,Sa petite sœur\Na été enlevée par Silt Welt.
+Dialogue: 0,0:23:07.82,0:23:11.80,Default,Mirellia,0000,0000,0000,,Elle a disparu,\Net lui s’est noyé dans la vengeance.
+Dialogue: 0,0:23:11.92,0:23:16.33,Default,Mirellia,0000,0000,0000,,Il a alors vaincu Tyran Ga Fayon,\Nle roi de ce pays.
+Dialogue: 0,0:23:19.81,0:23:22.00,Default,Mirellia,0000,0000,0000,,Passons au vif du sujet.
+Dialogue: 0,0:23:22.48,0:23:23.43,Default,Naofumi,0000,0000,0000,,Ouais.
+Dialogue: 0,0:23:23.64,0:23:27.46,Default,Naofumi,0000,0000,0000,,Si vous nous avez convoqués,\Nc’est qu’il y a du nouveau, non ?
+Dialogue: 0,0:23:27.98,0:23:28.79,Default,Mirellia,0000,0000,0000,,En effet.
+Dialogue: 0,0:23:29.03,0:23:32.78,Default,Mirellia,0000,0000,0000,,On a retrouvé Motoyasu,\Nle héros à la lance.
+Dialogue: 0,0:23:36.18,0:23:39.93,TitreN,sign,0000,0000,0000,,{\fad(200,0)}PLAN DE CAPTURE DU HÉROS À LA LANCE
+

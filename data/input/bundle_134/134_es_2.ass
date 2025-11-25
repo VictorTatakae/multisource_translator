@@ -1,0 +1,351 @@
+[Script Info]
+Title: Español (España)
+Original Script: crunchyroll_es  [http://www.crunchyroll.com/user/crunchyroll_es]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Gen_Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Gen_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Gen_Main_Up,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00090909,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Gen_Italics_top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Cart_A_Tre,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_C_Tre,Trebuchet MS,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_A_Tim,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_C_Tim,Times New Roman,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_A_Verd,Verdana,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,110,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_EpiTitle,Times New Roman,20,&H00FFFFFF,&H000000FF,&H32494949,&H00494949,0,0,0,0,100,100,0,0,1,0,0,6,0020,0020,0020,1
+Style: Cart_Serieslogo,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,10,0,1,0,0,8,0005,0005,0000,1
+Style: Cart_C_Verd,Verdana,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_EndCards,Times New Roman,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,8,0020,0020,0020,1
+Style: Cart_NextTitle,Times New Roman,20,&H00000000,&H000000FF,&H32494949,&H00494949,0,0,0,0,100,100,0,0,1,0,0,5,0020,0020,0020,1
+Style: Cart_Opening,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00494949,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_Ending,Times New Roman,20,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:23.52,0:00:28.78,Cart_Serieslogo,CARTEL,0000,0000,0000,,{\fsp1\fs25\fad(800,0)\fsp4\c&HFFFFFF&\pos(320,273.8)\iclip(523.733,177.6,550.933,345.067)\t(4017,5117,\iclip(123.733,177.6,550.933,345.067))}{\1c&HCEFF61&}T{\1c&HD8FF60&}r{\1c&HDFFF5F&}a{\1c&HE5FF5E&}s {\1c&HECFF5D&}{\1c&HF2FF5D&}f{\1c&HF8FF5C&}i{\1c&HFFFF5B&}n{\1c&HCEFF61&}a{\1c&HD5FF60&}l{\1c&HDBFF5F&}i{\1c&HE1FF5F&}{\1c&HE6FF5E&}z{\1c&HECFF5D&}a{\1c&HF3FF5D&}r {\1c&HFAFF5C&}e{\1c&HFFFF5B&}l {\1c&HCEFF61&}v{\1c&HD5FF60&}i{\1c&HDBFF5F&}a{\1c&HE0FF5F&}je
+Dialogue: 0,0:01:29.98,0:01:32.98,Cart_A_Tim,CARTEL,0000,0000,0000,,{\an3\pos(562,285)\b0\fad(0,0)}Episodio 18\NEl examen de primer nivel
+Dialogue: 0,0:01:34.28,0:01:39.14,Gen_Main,STARK,0000,0000,0000,,Así que eso es Äusserst,\Nla mayor ciudad mágica del norte.
+Dialogue: 0,0:01:38.11,0:01:45.37,Cart_A_Tim,CARTEL,0000,0000,0000,,{\blur.3\an7\bord0\fs17\pos(26,39)}29 años después\Nde la muerte del héroe Himmel,\Nen la región de Kühl,\Nen las tierras del norte
+Dialogue: 0,0:01:39.78,0:01:41.61,Gen_Main,FRIEREN,0000,0000,0000,,Todavía nos queda un trecho.
+Dialogue: 0,0:01:41.78,0:01:44.00,Gen_Main,FRIEREN,0000,0000,0000,,Espero que veamos\Nun carro por el camino.
+Dialogue: 0,0:01:46.25,0:01:49.87,Gen_Main,FERN,0000,0000,0000,,Cuando consiga usted\Nel certificado de maga de primer nivel,
+Dialogue: 0,0:01:50.04,0:01:51.89,Gen_Main,FERN,0000,0000,0000,,podremos ir a la meseta del norte.
+Dialogue: 0,0:01:52.46,0:01:56.71,Gen_Main,FRIEREN,0000,0000,0000,,Bueno, tampoco tengo que ser yo\Nla que se saque el certificado.
+Dialogue: 0,0:01:56.88,0:01:59.07,Gen_Main,FRIEREN,0000,0000,0000,,Total, se me quedará obsoleto en breve.
+Dialogue: 0,0:01:59.84,0:02:01.84,Gen_Main,FRIEREN,0000,0000,0000,,¿Y si te lo sacas tú, Fern?
+Dialogue: 0,0:02:02.01,0:02:03.92,Gen_Main,FERN,0000,0000,0000,,Señorita Frieren, ¿acaso no lo sabe?
+Dialogue: 0,0:02:04.82,0:02:10.99,Gen_Italics,FERN,0000,0000,0000,,Solo un grupo de magos de élite\Nlograron el certificado de primer nivel.
+Dialogue: 0,0:02:12.31,0:02:14.02,Gen_Main,FERN,0000,0000,0000,,Para mí sería imposible.
+Dialogue: 0,0:02:14.69,0:02:17.44,Gen_Main,FRIEREN,0000,0000,0000,,Ah… ¿Tú crees?
+Dialogue: 0,0:02:17.61,0:02:19.48,Gen_Main,FERN,0000,0000,0000,,No parece que le interese.
+Dialogue: 0,0:02:20.32,0:02:21.95,Gen_Main,STARK,0000,0000,0000,,Igual es tarde para preguntar,
+Dialogue: 0,0:02:22.12,0:02:24.12,Gen_Main,STARK,0000,0000,0000,,pero ¿por qué hay que ir acompañados
+Dialogue: 0,0:02:24.29,0:02:26.62,Gen_Main,STARK,0000,0000,0000,,de un mago tan poderoso\Npara ir a esa meseta?
+Dialogue: 0,0:02:27.12,0:02:30.66,Gen_Main,FRIEREN,0000,0000,0000,,Desde hace mucho tiempo,\Nla meseta del norte ha estado
+Dialogue: 0,0:02:30.83,0:02:33.74,Gen_Main,FRIEREN,0000,0000,0000,,plagada de monstruos\Nque usan magia como la del Einsam.
+Dialogue: 0,0:02:34.17,0:02:39.12,Gen_Main,FRIEREN,0000,0000,0000,,No se podía cruzar\Nsin un clérigo o un mago competentes.
+Dialogue: 0,0:02:39.84,0:02:41.75,Gen_Main,FRIEREN,0000,0000,0000,,Eso sí, si hace falta alguien
+Dialogue: 0,0:02:41.93,0:02:45.39,Gen_Main,FRIEREN,0000,0000,0000,,tan excepcional y habilidoso\Npara atravesar la zona,
+Dialogue: 0,0:02:45.56,0:02:49.14,Gen_Main,FRIEREN,0000,0000,0000,,es que estará pasando\Nalgo muy gordo en la meseta.
+Dialogue: 0,0:02:51.85,0:02:55.14,Gen_Main,FRIEREN,0000,0000,0000,,Veré qué averiguo del examen\Ncuando estemos en Äusserst.
+Dialogue: 0,0:02:55.52,0:02:58.60,Gen_Main,FRIEREN,0000,0000,0000,,Por lo que ha dicho Fern,\Nseguro que hay combates,
+Dialogue: 0,0:02:59.15,0:03:00.96,Gen_Main,FRIEREN,0000,0000,0000,,así que hará falta una estrategia.
+Dialogue: 0,0:03:01.78,0:03:06.41,Gen_Main,FERN,0000,0000,0000,,Con un poder mágico como el suyo,\Nsuperarlo será coser y cantar, ¿no?
+Dialogue: 0,0:03:06.87,0:03:08.78,Gen_Main,FERN,0000,0000,0000,,Porque, aunque suprima su poder,
+Dialogue: 0,0:03:08.95,0:03:11.43,Gen_Main,FERN,0000,0000,0000,,produce una magia\Ndigna de una maga anciana.
+Dialogue: 0,0:03:12.33,0:03:14.53,Gen_Main,FRIEREN,0000,0000,0000,,Ni se te ocurra llamarme anciana.
+Dialogue: 0,0:03:14.86,0:03:17.25,Gen_Main,STARK,0000,0000,0000,,Hala, ya está de morros.
+Dialogue: 0,0:03:17.42,0:03:20.30,Gen_Main,STARK,0000,0000,0000,,Creo que te has pasado un poco\Nllamándola anciana, ¿eh?
+Dialogue: 0,0:03:20.47,0:03:21.89,Gen_Main,FERN,0000,0000,0000,,Lo siento mucho.
+Dialogue: 0,0:03:23.05,0:03:26.68,Gen_Main,FRIEREN,0000,0000,0000,,Tampoco he olvidado\Nque tú me llamaste vejestorio, Stark.
+Dialogue: 0,0:03:26.85,0:03:28.38,Gen_Main,STARK,0000,0000,0000,,¿Cuándo fue eso?
+Dialogue: 0,0:03:29.27,0:03:30.93,Gen_Main,FRIEREN,0000,0000,0000,,Es igual. Voy a dormir.
+Dialogue: 0,0:03:31.10,0:03:33.65,Gen_Main,FRIEREN,0000,0000,0000,,Despertadme cuando lleguemos a Äusserst.
+Dialogue: 0,0:03:34.27,0:03:35.49,Gen_Main,FERN,0000,0000,0000,,Anda que…
+Dialogue: 0,0:03:38.82,0:03:40.25,Gen_Main,FRIEREN,0000,0000,0000,,He cambiado de idea.
+Dialogue: 0,0:03:40.69,0:03:42.15,Gen_Main,STARK,0000,0000,0000,,¿Eh? ¿Qué te pasa?
+Dialogue: 0,0:03:42.53,0:03:45.15,Gen_Main,FRIEREN,0000,0000,0000,,Solo estaba viendo medio cielo.
+Dialogue: 0,0:03:46.99,0:03:47.99,Gen_Main,STARK,0000,0000,0000,,¿Eh?
+Dialogue: 0,0:03:48.33,0:03:49.92,Gen_Main,FRIEREN,0000,0000,0000,,Para que lo sepas, Fern,
+Dialogue: 0,0:03:50.83,0:03:54.17,Gen_Main,FRIEREN,0000,0000,0000,,lo que define la fuerza de un mago\Nno solo es su poder mágico.
+Dialogue: 0,0:03:54.58,0:03:58.57,Gen_Main,FRIEREN,0000,0000,0000,,Influyen la técnica, la experiencia,\Nlos hechizos que sepa, cómo los domine…
+Dialogue: 0,0:03:58.74,0:04:00.59,Gen_Main,FRIEREN,0000,0000,0000,,Además del esfuerzo y la tenacidad.
+Dialogue: 0,0:04:00.76,0:04:02.87,Gen_Main,STARK,0000,0000,0000,,Parece que estés hablando\Nde un guerrero.
+Dialogue: 0,0:04:03.38,0:04:05.01,Gen_Main,FRIEREN,0000,0000,0000,,Y, por supuesto, el talento.
+Dialogue: 0,0:04:06.51,0:04:12.76,Gen_Main,FRIEREN,0000,0000,0000,,En toda mi vida, me han vencido 11 magos\Nque tenían menos poder mágico que yo.
+Dialogue: 0,0:04:13.89,0:04:15.98,Gen_Main,FRIEREN,0000,0000,0000,,Cuatro de ellos eran demonios.
+Dialogue: 0,0:04:16.77,0:04:18.72,Gen_Italics,FERN,0000,0000,0000,,Y uno fue Qual, ¿no?
+Dialogue: 0,0:04:19.53,0:04:21.60,Gen_Main,FRIEREN,0000,0000,0000,,Otro, un elfo como yo.
+Dialogue: 0,0:04:22.40,0:04:25.27,Gen_Main,FRIEREN,0000,0000,0000,,Y los seis restantes fueron humanos.
+Dialogue: 0,0:04:27.45,0:04:31.38,Gen_Main,ÜBEL,0000,0000,0000,,No tardaré mucho\Nen ver la ciudad del conde.
+Dialogue: 0,0:04:31.75,0:04:37.71,Cart_A_Tim,CARTEL,0000,0000,0000,,{\fad(0,700)}{\blur.3\an7\bord0\fs17\pos(26,79)}En la frontera de los dominios\Ndel conde Granat,\Nen las tierras del norte
+Dialogue: 0,0:04:32.04,0:04:35.04,Gen_Main,ÜBEL,0000,0000,0000,,La ruta hasta Äusserst\Nha resultado ser dura.
+Dialogue: 0,0:04:35.58,0:04:38.24,Gen_Main,ÜBEL,0000,0000,0000,,Creo que voy a tomarme un descansito.
+Dialogue: 0,0:04:40.17,0:04:42.98,Gen_Main,BANDIT A,0000,0000,0000,,Jovencita,\Nqué báculo más bonito llevas ahí.
+Dialogue: 0,0:04:45.72,0:04:49.47,Gen_Main,ÜBEL,0000,0000,0000,,Vaya, hombre, ¿más bandidos?
+Dialogue: 0,0:04:49.64,0:04:53.35,Gen_Main,ÜBEL,0000,0000,0000,,Ahora que estamos disfrutando\Nde la paz que dejó la muerte de Aura,
+Dialogue: 0,0:04:53.52,0:04:56.52,Gen_Main,ÜBEL,0000,0000,0000,,resulta que aparece\Nmás gentuza indeseable.
+Dialogue: 0,0:04:56.72,0:04:58.34,Gen_Main,BANDIT A,0000,0000,0000,,¿Quién te ha dicho que hables?
+Dialogue: 0,0:04:58.81,0:05:00.80,Gen_Main,BANDIT A,0000,0000,0000,,Saca todo lo que tengas y…
+Dialogue: 0,0:05:07.07,0:05:08.41,Gen_Main,BANDIT B,0000,0000,0000,,Pero serás…
+Dialogue: 0,0:05:16.42,0:05:19.49,Gen_Main,KRAFT,0000,0000,0000,,Si apreciáis vuestra vida,\Nmarchaos ahora mismo.
+Dialogue: 0,0:05:21.13,0:05:22.43,Gen_Main,BANDIT A,0000,0000,0000,,Nos largamos.
+Dialogue: 0,0:05:24.67,0:05:27.89,Gen_Main,ÜBEL,0000,0000,0000,,Gracias, hombre. Me has salvado.
+Dialogue: 0,0:05:28.34,0:05:30.89,Gen_Main,ÜBEL,0000,0000,0000,,Me llamo Übel y soy maga.
+Dialogue: 0,0:05:31.22,0:05:33.00,Gen_Main,KRAFT,0000,0000,0000,,Yo soy Kraft, monje guerrero.
+Dialogue: 0,0:05:33.60,0:05:35.97,Gen_Main,ÜBEL,0000,0000,0000,,Ahí va, pero si eres un elfo, ¿no?
+Dialogue: 0,0:05:36.14,0:05:38.27,Gen_Main,ÜBEL,0000,0000,0000,,Qué fuerte, nunca había visto uno.
+Dialogue: 0,0:05:39.98,0:05:42.27,Gen_Main,KRAFT,0000,0000,0000,,¿A qué viene esa mirada asesina?
+Dialogue: 0,0:05:45.44,0:05:47.67,Gen_Main,KRAFT,0000,0000,0000,,No he venido a salvarte.
+Dialogue: 0,0:05:48.91,0:05:52.53,Gen_Italics,KRAFT,0000,0000,0000,,He encontrado los cuerpos\Nhechos trizas de unos bandidos.
+Dialogue: 0,0:05:52.99,0:05:55.24,Gen_Main,KRAFT,0000,0000,0000,,Había sido obra de un mago.
+Dialogue: 0,0:05:55.41,0:05:57.79,Gen_Main,KRAFT,0000,0000,0000,,Y de uno con muchísima destreza.
+Dialogue: 0,0:05:58.67,0:05:59.88,Gen_Main,ÜBEL,0000,0000,0000,,Vaya, no me digas.
+Dialogue: 0,0:06:01.71,0:06:04.05,Gen_Main,ÜBEL,0000,0000,0000,,¿Has venido a darme un sermón o qué?
+Dialogue: 0,0:06:05.21,0:06:07.96,Gen_Main,KRAFT,0000,0000,0000,,No, yo también soy un aventurero.
+Dialogue: 0,0:06:08.13,0:06:12.08,Gen_Main,KRAFT,0000,0000,0000,,No soy tan obstinado como para reprochar\Na nadie que mate en defensa propia.
+Dialogue: 0,0:06:12.85,0:06:15.59,Gen_Main,KRAFT,0000,0000,0000,,Solo les he salvado la vida\Na quienes tenía delante.
+Dialogue: 0,0:06:16.14,0:06:19.06,Gen_Main,ÜBEL,0000,0000,0000,,Sí que eres astuto tú. Qué aburrimiento.
+Dialogue: 0,0:06:19.48,0:06:21.82,Gen_Main,KRAFT,0000,0000,0000,,¿Te diriges hacia Äusserst?
+Dialogue: 0,0:06:22.19,0:06:26.32,Gen_Main,ÜBEL,0000,0000,0000,,Sí. Voy a presentarme\Nal examen de mago de primer nivel.
+Dialogue: 0,0:06:27.15,0:06:29.91,Gen_Main,KRAFT,0000,0000,0000,,Frieren también comentó\Nalgo al respecto.
+Dialogue: 0,0:06:32.20,0:06:35.79,Gen_Main,KRAFT,0000,0000,0000,,A ver qué me cuenta\Ncuando vuelva a verla.
+Dialogue: 0,0:06:36.95,0:06:39.96,Cart_A_Tim,CARTEL,0000,0000,0000,,{\blur.3\an7\bord0\fs17\pos(26,39)}Sucursal Norte\Nde la Asociación Continental\Nde la Magia
+Dialogue: 0,0:06:37.87,0:06:39.96,Gen_Main,CLERK,0000,0000,0000,,Los exámenes son dentro de dos meses.
+Dialogue: 0,0:06:40.42,0:06:45.22,Gen_Main,CLERK,0000,0000,0000,,Recuerden: las pruebas de primer nivel\Nse celebran una vez cada tres años.
+Dialogue: 0,0:06:45.71,0:06:51.18,Gen_Main,CLERK,0000,0000,0000,,Y para poder presentarse necesitan\Nal menos un certificado de quinto nivel.
+Dialogue: 0,0:06:53.97,0:06:55.85,Gen_Main,FRIEREN,0000,0000,0000,,Mucha suerte, Fern.
+Dialogue: 0,0:06:57.47,0:07:00.57,Gen_Main,FERN,0000,0000,0000,,Señorita Frieren,\Nyo sola no voy a poder conseguirlo.
+Dialogue: 0,0:07:00.74,0:07:01.76,Gen_Main,FRIEREN,0000,0000,0000,,Claro que sí.
+Dialogue: 0,0:07:02.35,0:07:04.43,Gen_Main,FERN,0000,0000,0000,,¿Qué vamos a hacer si suspendo?
+Dialogue: 0,0:07:04.61,0:07:06.86,Gen_Main,FERN,0000,0000,0000,,Solo lo celebran una vez cada tres años.
+Dialogue: 0,0:07:07.28,0:07:11.24,Gen_Main,FRIEREN,0000,0000,0000,,Pues contrataríamos a un mago\Nde primer nivel o viajaríamos por mar.
+Dialogue: 0,0:07:11.74,0:07:14.53,Gen_Main,FERN,0000,0000,0000,,Pero eso nos costaría mucho dinero.
+Dialogue: 0,0:07:14.70,0:07:17.46,Gen_Main,FERN,0000,0000,0000,,Y tendríamos que renunciar\Notra vez a los caprichos.
+Dialogue: 0,0:07:20.12,0:07:22.87,Gen_Main,FRIEREN,0000,0000,0000,,¿Y qué le hago,\Nsi yo no tengo certificados?
+Dialogue: 0,0:07:26.84,0:07:30.09,Gen_Main,FRIEREN,0000,0000,0000,,Porque mi emblema\Ndel báculo sagrado no servirá, ¿verdad?
+Dialogue: 0,0:07:30.97,0:07:33.79,Gen_Main,FERN,0000,0000,0000,,Pero, en serio, ¿qué es esta reliquia?
+Dialogue: 0,0:07:34.47,0:07:35.64,Gen_Main,LERNEN,0000,0000,0000,,Oye, perdona.
+Dialogue: 0,0:07:37.10,0:07:39.61,Gen_Main,LERNEN,0000,0000,0000,,¿Me dejas echarle un vistazo a eso?
+Dialogue: 0,0:07:45.81,0:07:49.32,Gen_Main,LERNEN,0000,0000,0000,,¿Tienes pensado presentarte\Nal examen de primer nivel?
+Dialogue: 0,0:07:52.53,0:07:54.40,Gen_Main,FRIEREN,0000,0000,0000,,Al final sí que puedo presentarme.
+Dialogue: 0,0:07:55.16,0:07:58.15,Gen_Main,FRIEREN,0000,0000,0000,,Me sorprende que alguien\Nhaya podido reconocer esto.
+Dialogue: 0,0:07:58.87,0:08:01.54,Gen_Main,FERN,0000,0000,0000,,Entonces, ¿es un objeto muy valioso?
+Dialogue: 0,0:08:02.12,0:08:04.12,Gen_Main,FRIEREN,0000,0000,0000,,En teoría, sí.
+Dialogue: 0,0:08:07.00,0:08:10.43,Gen_Main,HIMMEL,0000,0000,0000,,Frieren, no estás inscrita\Nen el gremio de magos, ¿verdad?
+Dialogue: 0,0:08:11.01,0:08:14.55,Gen_Main,FRIEREN,0000,0000,0000,,Es que la gestión de la magia\Nno para de cambiar de manos.
+Dialogue: 0,0:08:15.01,0:08:17.59,Gen_Main,FRIEREN,0000,0000,0000,,Así que paso de inscribirme cada vez.
+Dialogue: 0,0:08:17.76,0:08:19.06,Gen_Main,HIMMEL,0000,0000,0000,,Claro.
+Dialogue: 0,0:08:20.06,0:08:22.30,Gen_Main,FRIEREN,0000,0000,0000,,Además, ya tengo esto.
+Dialogue: 0,0:08:22.89,0:08:25.51,Gen_Main,FRIEREN,0000,0000,0000,,El emblema del báculo sagrado.\NImpresionante, ¿eh?
+Dialogue: 0,0:08:27.19,0:08:30.61,Gen_Main,HIMMEL,0000,0000,0000,,¿Qué es este collar oxidado?\N¿A ti te suena?
+Dialogue: 0,0:08:30.78,0:08:31.80,Gen_Main,HEITER,0000,0000,0000,,Para nada.
+Dialogue: 0,0:08:38.03,0:08:39.05,Gen_Main,FRIEREN,0000,0000,0000,,Vaya.
+Dialogue: 0,0:08:40.16,0:08:44.70,Gen_Main,FRIEREN,0000,0000,0000,,Pues es la única prueba que tengo\Nque demuestra que soy maga.
+Dialogue: 0,0:08:46.33,0:08:50.83,Gen_Main,HIMMEL,0000,0000,0000,,Frieren, es verdad que no sabemos\Nnada de ese collar,
+Dialogue: 0,0:08:51.38,0:08:55.98,Gen_Main,HIMMEL,0000,0000,0000,,pero ya sabemos de sobra\Nque eres una maga excepcional.
+Dialogue: 0,0:08:56.80,0:08:58.20,Gen_Main,HIMMEL,0000,0000,0000,,¿No te vale con eso?
+Dialogue: 0,0:09:00.35,0:09:02.09,Gen_Main,FRIEREN,0000,0000,0000,,Es que vosotros moriréis pronto.
+Dialogue: 0,0:09:09.11,0:09:10.32,Gen_Main,FERN,0000,0000,0000,,Señorita Frieren.
+Dialogue: 0,0:09:11.82,0:09:16.86,Gen_Main,FERN,0000,0000,0000,,Nosotros ya sabemos de sobra\Nque usted es una maga excepcional.
+Dialogue: 0,0:09:22.33,0:09:23.54,Gen_Main,FRIEREN,0000,0000,0000,,Muy cierto.
+Dialogue: 0,0:09:26.79,0:09:29.12,Gen_Main,FRIEREN,0000,0000,0000,,Según los estatutos de la asociación,
+Dialogue: 0,0:09:29.46,0:09:34.76,Gen_Main,FRIEREN,0000,0000,0000,,un mago adquiere su título oficial\Na partir del quinto nivel.
+Dialogue: 0,0:09:35.55,0:09:37.89,Gen_Main,FRIEREN,0000,0000,0000,,Fern, ¿por qué empezaste por el tercero?
+Dialogue: 0,0:09:38.64,0:09:41.60,Gen_Main,FERN,0000,0000,0000,,Porque su examen\Nera antes que el de ningún otro nivel.
+Dialogue: 0,0:09:42.72,0:09:46.72,Gen_Main,FRIEREN,0000,0000,0000,,Hay 600 magos\Nde nivel quinto o superior.
+Dialogue: 0,0:09:46.89,0:09:51.40,Gen_Main,FRIEREN,0000,0000,0000,,Si sumamos los aprendices de nivel sexto\Na noveno, somos 2000 magos.
+Dialogue: 0,0:09:51.94,0:09:54.52,Gen_Main,FRIEREN,0000,0000,0000,,De ellos, 45 son de primer nivel.
+Dialogue: 0,0:09:54.69,0:09:56.65,Gen_Main,FRIEREN,0000,0000,0000,,Su examen se hace cada tres años
+Dialogue: 0,0:09:57.15,0:10:01.90,Gen_Main,FRIEREN,0000,0000,0000,,en la Sucursal Norte de Äusserst\Ny en la sede central de Strahl.
+Dialogue: 0,0:10:03.54,0:10:06.20,Gen_Main,FRIEREN,0000,0000,0000,,Hay muchos años\Nen los que nadie aprueba.
+Dialogue: 0,0:10:06.37,0:10:08.93,Gen_Main,FRIEREN,0000,0000,0000,,Y, claro,\Ntambién ha habido heridos y muertos.
+Dialogue: 0,0:10:10.00,0:10:11.97,Gen_Main,FRIEREN,0000,0000,0000,,Parece bastante complicado.
+Dialogue: 0,0:10:12.71,0:10:16.38,Gen_Main,FRIEREN,0000,0000,0000,,Pero también es verdad\Nque ahora hay muchos menos magos.
+Dialogue: 0,0:10:16.55,0:10:18.41,Gen_Main,FERN,0000,0000,0000,,¿Antes había más que ahora?
+Dialogue: 0,0:10:19.09,0:10:22.55,Gen_Main,FRIEREN,0000,0000,0000,,Hace un siglo, cuando la ofensiva\Ndel Rey Demonio se intensificó,
+Dialogue: 0,0:10:22.72,0:10:26.81,Gen_Main,FRIEREN,0000,0000,0000,,lo normal era cruzarse\Ncon magos en cada rincón.
+Dialogue: 0,0:10:27.18,0:10:30.57,Gen_Main,FRIEREN,0000,0000,0000,,A día de hoy, apenas se ven\Nfuera de ciudades mágicas.
+Dialogue: 0,0:10:32.19,0:10:36.45,Gen_Main,FRIEREN,0000,0000,0000,,En fin, vamos a prepararnos a conciencia\Npara el examen, que quedan dos meses.
+Dialogue: 0,0:11:08.93,0:11:13.37,Gen_Main_Up,GENAU,0000,0000,0000,,Bien, el examen de mago\Nde primer nivel da comienzo.
+Dialogue: 0,0:11:09.98,0:11:13.98,Cart_A_Tim,CARTEL,0000,0000,0000,,{\blur.3\an2\bord0\fs20\pos(124,337)}Geuna,\Nmago de primer nivel
+Dialogue: 0,0:11:09.98,0:11:13.98,Cart_A_Tim,CARTEL,0000,0000,0000,,{\blur.3\an2\bord0\fs20\pos(529,337)}Supervisor\Nde la primera prueba
+Dialogue: 0,0:11:14.44,0:11:16.99,Gen_Main,FALSCH,0000,0000,0000,,Este año hay bastante nivel.
+Dialogue: 0,0:11:17.73,0:11:21.69,Gen_Main,FALSCH,0000,0000,0000,,Está Wirbel, mago de segundo nivel\Ny capitán del escuadrón mágico del norte
+Dialogue: 0,0:11:21.86,0:11:26.00,Gen_Main,FALSCH,0000,0000,0000,,que ha luchado contra supervivientes\Naliados del Rey Demonio durante años.
+Dialogue: 0,0:11:26.62,0:11:31.90,Gen_Main,FALSCH,0000,0000,0000,,Denken, de segundo nivel,\Nque se ganó ser mago de la corte
+Dialogue: 0,0:11:32.08,0:11:36.50,Gen_Main,FALSCH,0000,0000,0000,,tras resultar victorioso\Nen una sangrienta lucha por el poder.
+Dialogue: 0,0:11:37.37,0:11:44.27,Gen_Main,FALSCH,0000,0000,0000,,Fern, la más joven y que sacó las notas\Nmás altas en el examen de tercer nivel.
+Dialogue: 0,0:11:44.76,0:11:47.26,Gen_Main,FALSCH,0000,0000,0000,,Aunque no podían faltar\Nlos problemáticos.
+Dialogue: 0,0:11:47.78,0:11:54.23,Gen_Main,FALSCH,0000,0000,0000,,Hace dos años descalificaron a Übel,\Nde tercer nivel, del examen de 2.º nivel
+Dialogue: 0,0:11:54.60,0:11:56.89,Gen_Main,FALSCH,0000,0000,0000,,por matar a un mago supervisor.
+Dialogue: 0,0:11:58.44,0:12:00.80,Gen_Main,FALSCH,0000,0000,0000,,¿Qué otro candidato parece prometedor?
+Dialogue: 0,0:12:02.65,0:12:07.39,Gen_Main,FALSCH,0000,0000,0000,,Alguien emite un poder mágico\Npropio de un curtido mago anciano.
+Dialogue: 0,0:12:08.24,0:12:09.37,Gen_Main,FALSCH,0000,0000,0000,,¿Quién es esa?
+Dialogue: 0,0:12:09.54,0:12:10.54,Gen_Main,SENSE,0000,0000,0000,,Ni idea.
+Dialogue: 0,0:12:10.91,0:12:15.01,Gen_Main,GENAU,0000,0000,0000,,Procedo a anunciar\Nel contenido de la primera prueba.
+Dialogue: 0,0:12:15.54,0:12:16.92,Gen_Main,GENAU,0000,0000,0000,,Una batalla por equipos.
+Dialogue: 0,0:12:17.09,0:12:22.99,Gen_Main,GENAU,0000,0000,0000,,Los 57 aspirantes se dividirán\Nen grupos de tres para la prueba.
+Dialogue: 0,0:12:24.22,0:12:26.91,Gen_Main,GENAU,0000,0000,0000,,Dicho esto,\Nel reparto queda de la siguiente forma.
+Dialogue: 0,0:12:28.43,0:12:29.76,Gen_Italics,FRIEREN,0000,0000,0000,,¿Un brazalete?
+Dialogue: 0,0:12:31.52,0:12:35.88,Gen_Italics,FRIEREN,0000,0000,0000,,Tiene un número grabado.\NSupongo que estoy en el segundo equipo.
+Dialogue: 0,0:12:36.69,0:12:40.90,Gen_Italics,FRIEREN,0000,0000,0000,,Si le transfiero poder mágico,\Npuedo saber dónde están mis compañeros.
+Dialogue: 0,0:12:41.07,0:12:43.31,Gen_Italics,FRIEREN,0000,0000,0000,,Así es como se les identifica.
+Dialogue: 0,0:12:44.40,0:12:47.06,Gen_Italics,FRIEREN,0000,0000,0000,,Es un método de lo más interesante.
+Dialogue: 0,0:12:47.24,0:12:49.06,Gen_Italics,FRIEREN,0000,0000,0000,,Quitando lo de trabajar en equipo,
+Dialogue: 0,0:12:50.20,0:12:56.17,Gen_Italics,FRIEREN,0000,0000,0000,,la formación de unos grupos tan variados\Ndará problemas de coordinación.
+Dialogue: 0,0:12:57.67,0:13:00.54,Gen_Italics,FRIEREN,0000,0000,0000,,Las primeras impresiones\Nserán importantísimas.
+Dialogue: 0,0:13:00.71,0:13:03.18,Gen_Italics,FRIEREN,0000,0000,0000,,Tendré cuidado\Nde no armar ningún follón.
+Dialogue: 0,0:13:04.01,0:13:06.68,Gen_Italics,FRIEREN,0000,0000,0000,,La reacción del brazalete\Nviene de aquí cerca.
+Dialogue: 0,0:13:07.09,0:13:10.68,Gen_Main,KANNE,0000,0000,0000,,¡Ay, qué daño! ¡Que me las arrancas!
+Dialogue: 0,0:13:10.89,0:13:14.46,Gen_Main,KANNE,0000,0000,0000,,-¿De qué vas? ¡Te voy a matar!\N-Prueba a ver si eres capaz.
+Dialogue: 0,0:13:16.52,0:13:18.45,Gen_Italics,FRIEREN,0000,0000,0000,,Ya se están peleando.
+Dialogue: 0,0:13:23.69,0:13:25.10,Gen_Main,ÜBEL,0000,0000,0000,,Es un placer.
+Dialogue: 0,0:13:26.20,0:13:27.92,Gen_Main,FERN,0000,0000,0000,,Igualmente, encantada.
+Dialogue: 0,0:13:28.99,0:13:31.99,Cart_A_Tim,CARTEL,0000,0000,0000,,{\blur.3\an7\bord0\fs17\pos(26,39)}Cuenca de Grube,\Nen las tierras del norte\NRecinto de la primera prueba del examen
+Dialogue: 0,0:13:31.37,0:13:34.83,Gen_Main,GENAU,0000,0000,0000,,Voy a explicaros\Nlas reglas de la primera prueba.
+Dialogue: 0,0:13:36.08,0:13:40.12,Gen_Main,GENAU,0000,0000,0000,,Dentro del área de la prueba,\Nviven unos pequeños pájaros, los stille.
+Dialogue: 0,0:13:40.96,0:13:44.80,Gen_Main,GENAU,0000,0000,0000,,He repartido una jaula para cada equipo.
+Dialogue: 0,0:13:44.97,0:13:47.62,Gen_Main,GENAU,0000,0000,0000,,Para aprobar,\Nhay que cumplir dos condiciones.
+Dialogue: 0,0:13:48.30,0:13:52.01,Gen_Main,GENAU,0000,0000,0000,,Antes del ocaso de mañana,\Ndebéis tener un stille en la jaula.
+Dialogue: 0,0:13:53.18,0:13:56.42,Gen_Main,GENAU,0000,0000,0000,,-Debe presentarlo todo el equipo junto.\N-¡No te me acerques!
+Dialogue: 0,0:13:57.98,0:14:00.14,Gen_Main,GENAU,0000,0000,0000,,Podéis hacer lo que deseéis,
+Dialogue: 0,0:14:00.81,0:14:04.15,Gen_Main,GENAU,0000,0000,0000,,pero, si alguien abandona\Nel área de la prueba,
+Dialogue: 0,0:14:04.48,0:14:08.16,Gen_Main,GENAU,0000,0000,0000,,dicha persona y todo su grupo\Nquedarán descalificados.
+Dialogue: 0,0:14:08.61,0:14:12.07,Gen_Main,LAWINE,0000,0000,0000,,Y lo dice cuando ya han levantado\Nuna barrera alrededor del área
+Dialogue: 0,0:14:12.24,0:14:14.90,Gen_Main,LAWINE,0000,0000,0000,,que no dejaría pasar\Nni una mota de polvo.
+Dialogue: 0,0:14:15.08,0:14:16.75,Gen_Main,KANNE,0000,0000,0000,,Ni que alguien fuera a salir.
+Dialogue: 0,0:14:17.29,0:14:20.00,Gen_Main,FRIEREN,0000,0000,0000,,Menos mal\Nque están escuchando la explicación.
+Dialogue: 0,0:14:20.17,0:14:23.62,Gen_Main,GENAU,0000,0000,0000,,Dicho esto,\Nque dé comienzo la primera prueba.
+Dialogue: 0,0:14:23.80,0:14:26.38,Gen_Main,KANNE,0000,0000,0000,,Lo primero es idear una estrategia.
+Dialogue: 0,0:14:26.55,0:14:27.62,Gen_Main,LAWINE,0000,0000,0000,,Pero ¿tú eres tonta?
+Dialogue: 0,0:14:27.80,0:14:30.74,Gen_Main,LAWINE,0000,0000,0000,,No hay que idear nada\Ncon algo que no hemos encontrado.
+Dialogue: 0,0:14:31.26,0:14:33.16,Gen_Main,FRIEREN,0000,0000,0000,,Y siguen peleándose, no paran.
+Dialogue: 0,0:14:34.26,0:14:37.69,Gen_Main,FRIEREN,0000,0000,0000,,¿Qué os parece si nos presentamos\Nmientras nos ponemos en marcha?
+Dialogue: 0,0:14:40.81,0:14:44.69,Gen_Main,FRIEREN,0000,0000,0000,,Por cierto, lo de la jaula\Npodéis decidirlo a piedra-papel-tijeras.
+Dialogue: 0,0:14:50.24,0:14:52.86,Gen_Main,FRIEREN,0000,0000,0000,,Yo me llamo Frieren. Encantada.
+Dialogue: 0,0:14:53.33,0:14:55.87,Gen_Main,LAWINE,0000,0000,0000,,Yo soy Lawine, maga de tercer nivel.
+Dialogue: 0,0:14:56.54,0:15:01.41,Gen_Main,KANNE,0000,0000,0000,,Yo, Kanne. También soy de tercer nivel.\NElla y yo nos conocemos desde peques.
+Dialogue: 0,0:15:01.58,0:15:03.87,Gen_Main,KANNE,0000,0000,0000,,Nos graduamos\Nen la misma escuela de magia.
+Dialogue: 0,0:15:04.46,0:15:07.42,Gen_Main,FRIEREN,0000,0000,0000,,¿Vosotras sabéis algo de los stille?
+Dialogue: 0,0:15:07.59,0:15:09.13,Gen_Main,LAWINE,0000,0000,0000,,-No.\N-Ni yo.
+Dialogue: 0,0:15:09.47,0:15:13.93,Gen_Main,FRIEREN,0000,0000,0000,,Yo he oído hablar de ellos,\Npero no he visto ninguno.
+Dialogue: 0,0:15:14.10,0:15:17.27,Gen_Main,FREIREN,0000,0000,0000,,Lo primero será\Nencontrar uno para observarlo.
+Dialogue: 0,0:15:38.33,0:15:39.85,Gen_Main,KANNE,0000,0000,0000,,Qué cansancio.
+Dialogue: 0,0:15:40.46,0:15:42.49,Gen_Main,LAWINE,0000,0000,0000,,Estás hecha una flojucha.
+Dialogue: 0,0:15:42.67,0:15:44.41,Gen_Main,FRIEREN,0000,0000,0000,,¿Queréis descansar?
+Dialogue: 0,0:15:47.59,0:15:50.30,Gen_Main,LAWINE,0000,0000,0000,,Yo aún puedo seguir.\NVoy a ver qué hay más adelante.
+Dialogue: 0,0:15:50.47,0:15:52.92,Gen_Main,KANNE,0000,0000,0000,,Lo más seguro\Nes que estemos todas juntas.
+Dialogue: 0,0:15:53.09,0:15:55.79,Gen_Main,LAWINE,0000,0000,0000,,Que te calles. Así no es nada eficiente.
+Dialogue: 0,0:15:57.43,0:15:58.93,Gen_Main,FRIEREN,0000,0000,0000,,Lawine, ¿tú eres fuerte?
+Dialogue: 0,0:15:59.39,0:16:02.19,Gen_Main,LAWINE,0000,0000,0000,,-Más que ella seguro.\N-¡Al final te la llevas!
+Dialogue: 0,0:16:02.69,0:16:04.07,Gen_Main,FRIEREN,0000,0000,0000,,¿Y comparada conmigo?
+Dialogue: 0,0:16:06.02,0:16:08.14,Gen_Main,LAWINE,0000,0000,0000,,No tengo intención de enfrentarme a ti.
+Dialogue: 0,0:16:08.98,0:16:10.08,Gen_Main,FRIEREN,0000,0000,0000,,Entiendo.
+Dialogue: 0,0:16:10.61,0:16:12.18,Gen_Main,FRIEREN,0000,0000,0000,,Pues adelante, puedes ir.
+Dialogue: 0,0:16:12.61,0:16:16.06,Gen_Main,FRIEREN,0000,0000,0000,,-Pero vuelve si ves algún peligro.\N-Sí.
+Dialogue: 0,0:16:16.78,0:16:19.15,Gen_Main,FRIEREN,0000,0000,0000,,Ah, y oye, vigila bien el cielo.
+Dialogue: 0,0:16:19.33,0:16:20.43,Gen_Main,LAWINE,0000,0000,0000,,Ya lo sé.
+Dialogue: 0,0:16:23.67,0:16:26.03,Gen_Italics,FRIEREN,0000,0000,0000,,No sé yo si con este equipo aprobaré.
+Dialogue: 0,0:16:26.75,0:16:29.58,Gen_Main,KANNE,0000,0000,0000,,Frieren, pareces toda una maestra.
+Dialogue: 0,0:16:29.75,0:16:31.35,Gen_Main,KANNE,0000,0000,0000,,Tienes madera de líder.
+Dialogue: 0,0:16:31.72,0:16:34.42,Gen_Main,FRIEREN,0000,0000,0000,,Eso es porque vosotras dos\Nno dejáis de pelearos.
+Dialogue: 0,0:16:34.59,0:16:40.55,Gen_Main,FRIEREN,0000,0000,0000,,-No es que me guste ser una líder.\N-Perdón. Es que siempre hemos sido así.
+Dialogue: 0,0:16:41.27,0:16:44.93,Gen_Main,KANNE,0000,0000,0000,,Por cierto, ¿qué has querido decir\Ncon que vigilara bien el cielo?
+Dialogue: 0,0:16:45.10,0:16:46.66,Gen_Main,FRIEREN,0000,0000,0000,,Pues exactamente eso.
+Dialogue: 0,0:16:47.65,0:16:49.72,Gen_Main,FRIEREN,0000,0000,0000,,¿Se te da mal detectar el poder mágico?
+Dialogue: 0,0:16:50.48,0:16:51.73,Gen_Main,KANNE,0000,0000,0000,,¿Por qué?
+Dialogue: 0,0:16:51.90,0:16:52.96,Gen_Main,LAWINE,0000,0000,0000,,Eh.
+Dialogue: 0,0:16:53.86,0:16:55.07,Gen_Main,FRIEREN,0000,0000,0000,,Qué rápida.
+Dialogue: 0,0:16:55.24,0:16:56.54,Gen_Main,LAWINE,0000,0000,0000,,He encontrado un stille.
+Dialogue: 0,0:16:59.83,0:17:03.47,Gen_Main,FRIEREN,0000,0000,0000,,Buen trabajo, Lawine.\NLo observaremos con atención.
+Dialogue: 0,0:17:08.96,0:17:11.01,Gen_Main,FRIEREN,0000,0000,0000,,¿No te he dicho que lo observemos?
+Dialogue: 0,0:17:11.34,0:17:12.75,Gen_Main,FRIEREN,0000,0000,0000,,Se va a escapar.
+Dialogue: 0,0:17:12.92,0:17:15.76,Gen_Main,LAWINE,0000,0000,0000,,No. Has hecho bien, Kanne.
+Dialogue: 0,0:17:20.18,0:17:22.00,Gen_Main,FRIEREN,0000,0000,0000,,Vaya, no está mal.
+Dialogue: 0,0:17:24.39,0:17:26.68,Gen_Main,FRIEREN,0000,0000,0000,,Pero será mejor\Nque os pongáis a cubierto.
+Dialogue: 0,0:17:26.85,0:17:28.89,Gen_Main,LAWINE,0000,0000,0000,,¿Eh? ¿Por qué?
+Dialogue: 0,0:17:34.03,0:17:36.19,Gen_Main,FRIEREN,0000,0000,0000,,Los stille son muy robustos.
+Dialogue: 0,0:17:36.36,0:17:38.85,Gen_Main,FRIEREN,0000,0000,0000,,Y pueden superar\Nla velocidad del sonido.
+Dialogue: 0,0:17:39.20,0:17:41.88,Gen_Main,FRIEREN,0000,0000,0000,,Inmovilizarlo así es inútil.
+Dialogue: 0,0:17:42.91,0:17:45.33,Gen_Main,LAWINE,0000,0000,0000,,Vaya tela, ha huido.
+Dialogue: 0,0:17:45.50,0:17:46.65,Gen_Main,KANNE,0000,0000,0000,,Ha faltado poco.
+Dialogue: 0,0:17:46.83,0:17:49.72,Gen_Main,FRIEREN,0000,0000,0000,,Capturarlo requiere\Nde una observación concienzuda.
+Dialogue: 0,0:17:50.21,0:17:53.09,Gen_Main,FRIEREN,0000,0000,0000,,El resto del día\Nnos dedicaremos a observar los stille.
+Dialogue: 0,0:17:54.42,0:17:59.09,Gen_Italics,FRIEREN,0000,0000,0000,,Kanne ha manipulado el agua\Ny Lawine la ha congelado.
+Dialogue: 0,0:17:59.26,0:18:02.18,Gen_Italics,FRIEREN,0000,0000,0000,,Y lo han hecho\Ncon una coordinación perfecta.
+Dialogue: 0,0:18:02.35,0:18:04.13,Gen_Italics,FRIEREN,0000,0000,0000,,Su trabajo en equipo es ejemplar.
+Dialogue: 0,0:18:04.30,0:18:06.89,Gen_Italics,FRIEREN,0000,0000,0000,,No se consigue de la noche a la mañana.
+Dialogue: 0,0:18:07.48,0:18:11.51,Gen_Italics,FRIEREN,0000,0000,0000,,Me veía venir lo peor,\Npero tal vez nos vaya bien.
+Dialogue: 0,0:18:11.69,0:18:12.79,Gen_Main,LAWINE,0000,0000,0000,,Vamos tras él.
+Dialogue: 0,0:18:14.40,0:18:16.78,Gen_Main,KANNE,0000,0000,0000,,No, primero hay que buscar\Nalrededor del lago.
+Dialogue: 0,0:18:16.95,0:18:20.85,Gen_Main,LAWINE,0000,0000,0000,,No. Hay que seguirlo cuanto antes.\N{\i1}-En fin, ya se están peleando otra vez.{\i0}
+Dialogue: 0,0:18:50.56,0:18:53.39,Gen_Main,KANNE,0000,0000,0000,,He oído algo… ¿Eh?
+Dialogue: 0,0:18:55.90,0:18:57.49,Gen_Main,KANNE,0000,0000,0000,,Frieren no está.
+Dialogue: 0,0:19:01.66,0:19:05.13,Gen_Main,KANNE,0000,0000,0000,,Lo sabía, se oye poquito,\Npero suena como a lluvia.
+Dialogue: 0,0:19:11.88,0:19:13.51,Gen_Main,KANNE,0000,0000,0000,,Pero no está lloviendo, ¿qué…?
+Dialogue: 0,0:19:14.67,0:19:17.00,Gen_Main,KANNE,0000,0000,0000,,Vale, ahora lo entiendo.
+Dialogue: 0,0:19:17.17,0:19:18.98,Gen_Main,KANNE,0000,0000,0000,,Entonces, ¿será…?
+Dialogue: 0,0:19:23.09,0:19:24.16,Gen_Main,KANNE,0000,0000,0000,,¡Un monstruo!
+Dialogue: 0,0:19:33.90,0:19:35.23,Gen_Main,KANNE,0000,0000,0000,,Mi bastón…
+Dialogue: 0,0:19:39.19,0:19:40.48,Gen_Main,KANNE,0000,0000,0000,,Lawine…
+Dialogue: 0,0:19:51.62,0:19:54.12,Gen_Main,FRIEREN,0000,0000,0000,,Os tengo dicho que vigiléis el cielo.
+Dialogue: 0,0:20:04.34,0:20:05.68,Gen_Main,FRIEREN,0000,0000,0000,,¿Estás más tranquila?
+Dialogue: 0,0:20:08.31,0:20:10.38,Gen_Main,FRIEREN,0000,0000,0000,,Antes has llamado a Lawine.
+Dialogue: 0,0:20:13.02,0:20:14.99,Gen_Main,FRIEREN,0000,0000,0000,,Creía que no la soportabas.
+Dialogue: 0,0:20:16.23,0:20:17.55,Gen_Main,KANNE,0000,0000,0000,,Y así es.
+Dialogue: 0,0:20:18.36,0:20:22.87,Gen_Main,FRIEREN,0000,0000,0000,,Ya decía yo.\NPero ¿cómo os compenetráis tan bien?
+Dialogue: 0,0:20:23.40,0:20:24.45,Gen_Main,FRIEREN,0000,0000,0000,,Me resulta extraño.
+Dialogue: 0,0:20:26.32,0:20:28.88,Gen_Main,KANNE,0000,0000,0000,,La verdad es que soy bastante cobardica.
+Dialogue: 0,0:20:29.91,0:20:33.88,Gen_Main,KANNE,0000,0000,0000,,Cuando hay que actuar, suelo bloquearme.
+Dialogue: 0,0:20:36.58,0:20:40.29,Gen_Main,KANNE,0000,0000,0000,,Me pasó lo mismo en mi primera\Npráctica de magia de vuelo.
+Dialogue: 0,0:20:43.05,0:20:47.01,Gen_Main,LAWINE,0000,0000,0000,,Mira qué lejos están\Nlos que han salido ya.
+Dialogue: 0,0:20:47.18,0:20:49.84,Gen_Main,LAWINE,0000,0000,0000,,Debajo hay agua. Tampoco te vas a morir.
+Dialogue: 0,0:20:50.56,0:20:53.58,Gen_Main,LAWINE,0000,0000,0000,,Si te falta valor,\Npuedo empujarte de un patadón.
+Dialogue: 0,0:20:54.02,0:20:55.89,Gen_Main,KANNE,0000,0000,0000,,No te trago, Lawine.
+Dialogue: 0,0:20:56.56,0:20:57.77,Gen_Main,LAWINE,0000,0000,0000,,Ya lo sé.
+Dialogue: 0,0:20:58.52,0:21:01.47,Gen_Main,KANNE,0000,0000,0000,,Estás todo el rato\Ndiciéndome cosas feas.
+Dialogue: 0,0:21:01.65,0:21:05.24,Gen_Main,KANNE,0000,0000,0000,,Y yo soy de las que mejoran\Ncuando se las elogia.
+Dialogue: 0,0:21:05.86,0:21:07.57,Gen_Main,LAWINE,0000,0000,0000,,Estarás de coña, ¿no?
+Dialogue: 0,0:21:07.74,0:21:11.90,Gen_Main,LAWINE,0000,0000,0000,,Es lo que pasa\Ncuando tus padres te lo consienten todo.
+Dialogue: 0,0:21:12.50,0:21:15.89,Gen_Main,LAWINE,0000,0000,0000,,Pero, si así puedes volar,\Nseré todo lo amable que quieras.
+Dialogue: 0,0:21:17.08,0:21:19.43,Gen_Main,KANNE,0000,0000,0000,,Pues dime qué virtudes tengo.
+Dialogue: 0,0:21:19.84,0:21:22.29,Gen_Main,LAWINE,0000,0000,0000,,Venga ya, ¿lo dices en serio?
+Dialogue: 0,0:21:27.80,0:21:31.24,Gen_Main,LAWINE,0000,0000,0000,,Aunque seas una gallina,\Nte esmeras mucho en lo que haces.
+Dialogue: 0,0:21:33.77,0:21:35.80,Gen_Main,LAWINE,0000,0000,0000,,Esa es tu virtud.
+Dialogue: 0,0:21:38.23,0:21:39.43,Gen_Main,KANNE,0000,0000,0000,,Vale, sigue.
+Dialogue: 0,0:21:39.61,0:21:41.35,Gen_Main,LAWINE,0000,0000,0000,,¿Qué? ¿Por qué?
+Dialogue: 0,0:21:43.61,0:21:46.69,Gen_Main,LAWINE,0000,0000,0000,,Te esfuerzas mucho sin que se te note.
+Dialogue: 0,0:21:46.86,0:21:50.53,Gen_Main,LAWINE,0000,0000,0000,,Eres considerada con los demás\Ny cautelosa con lo que te rodea.
+Dialogue: 0,0:21:50.99,0:21:52.07,Gen_Main,KANNE,0000,0000,0000,,Sigue.
+Dialogue: 0,0:21:55.46,0:21:58.21,Gen_Main,LAWINE,0000,0000,0000,,Estás muy mona cuando sonríes.
+Dialogue: 0,0:21:58.92,0:22:00.12,Gen_Main,KANNE,0000,0000,0000,,¿Perdón? Qué grima.
+Dialogue: 0,0:22:06.59,0:22:08.39,Gen_Main,KANNE,0000,0000,0000,,Por qué poco.
+Dialogue: 0,0:22:09.59,0:22:11.80,Gen_Main,LAWINE,0000,0000,0000,,Fíjate, si al final puedes volar.
+Dialogue: 0,0:22:11.97,0:22:14.39,Gen_Main,LAWINE,0000,0000,0000,,Se acabó lo de ser amable contigo.
+Dialogue: 0,0:22:15.35,0:22:19.52,Gen_Main,KANNE,0000,0000,0000,,Lawine es una bruta,\Npero sabe cómo guiarme.
+Dialogue: 0,0:22:20.10,0:22:25.52,Gen_Main,KANNE,0000,0000,0000,,Gracias a ella, vi que todo podía\Nsalirme bien aunque algo me aterre.
+Dialogue: 0,0:22:28.91,0:22:30.50,Gen_Main,KANNE,0000,0000,0000,,Y oye, Frieren…
+Dialogue: 0,0:22:32.95,0:22:36.12,Gen_Main,KANNE,0000,0000,0000,,Me he dado cuenta de algo muy curioso.
+Dialogue: 0,0:22:40.75,0:22:43.35,Gen_Main,KANNE,0000,0000,0000,,¿Crees que nos será de utilidad?
+Dialogue: 0,0:22:44.13,0:22:49.13,Gen_Main,FRIEREN,0000,0000,0000,,Ya veo. Quizá nos ayude\Na cazar el stille con más facilidad.
+Dialogue: 0,0:24:16.85,0:24:19.98,Cart_C_Tim,CARTEL,0000,0000,0000,,{\b0\fad(800,0)\bord1\blur0.6\fs18\pos(320,231)}Traducción: Iván Fraile Ramos\NEdición: Álvaro Jimeno\NControl de calidad: Nicolás Sepúlveda{\b1}
+Dialogue: 0,0:24:20.48,0:24:22.61,Gen_Main,LAUFEN,0000,0000,0000,,-Qué extraño.\N-Vamos allá.
+Dialogue: 0,0:24:21.73,0:24:23.88,Gen_Main_Up,LAND,0000,0000,0000,,-Cuánta calma.\N-Les falta experiencia.
+Dialogue: 0,0:24:22.98,0:24:25.71,Gen_Main,FRIEREN,0000,0000,0000,,-Nos han detectado.\N-A luchar contra otros magos.
+Dialogue: 0,0:24:24.60,0:24:27.35,Gen_Main_Up,KANNE,0000,0000,0000,,-Cállate ya.\N-No hay de qué hablar.
+Dialogue: 0,0:24:25.86,0:24:29.84,Gen_Main,DENKEN,0000,0000,0000,,Es el plan de captura\Ndel segundo equipo.
+Dialogue: 0,0:24:27.52,0:24:29.98,Cart_A_Tim,CARTEL,0000,0000,0000,,{\fsp1\b0\fad(500,0)\pos(320,60)\bord0\c&H201B1C&\blur5\t(0,271,\blur0)\t(312,1188,\c&HFFFFFF&)\t(\fsp0)}Episodio 19\N{\fs30}Plan de captura

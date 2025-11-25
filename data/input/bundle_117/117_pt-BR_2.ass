@@ -1,0 +1,41 @@
+[Script Info]
+ScaledBorderAndShadow: yes
+Title: Português (Brasil)
+Original Script: cr_pt  [http://www.crunchyroll.com/user/cr_pt]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,0
+Style: Sign,Tahoma,22,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0040,0040,0015,1
+Style: Italics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,0
+Style: Flashback,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: jikai-signs,Times New Roman,28,&H00000000,&H000000FF,&H00CBCECB,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,0040,0040,0015,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:01:29.99,0:01:39.75,Sign,SIGN,0000,0000,0000,,{\fnTimes New Roman\c&HFFFFFF&\3c&H184252&}Estamos no extremo norte do continente. Enfim chegamos\Nem Aureole, a terra onde descansam as almas, o lugar\Nque as pessoas deste mundo chamam de Céu.
+Dialogue: 0,0:01:39.75,0:01:47.96,Sign,SIGN,0000,0000,0000,,{\fad(1,1000)\fnTimes New Roman\c&HFFFFFF&\3c&H184252&}Um lugar onde inúmeras almas se reúnem, e também\Nonde conversei com meus antigos camaradas.\N- Grande Maga Flamme
+Dialogue: 0,0:03:48.00,0:03:50.45,Sign,SIGN,0000,0000,0000,,{\fad(1,1100)\fscx90\blur2\fs16\pos(351,84)\c&HFAF0DA&\3c&HB73614&}Capítulo 6: A Batalha Final
+Dialogue: 0,0:18:53.41,0:18:56.95,Sign,SIGN,0000,0000,0000,,{\fad(400,1)\fs18\b0\bord0\fnTimes New Roman\c&HFFFFFF&\pos(483,285)}Episódio 1: O fim da aventura
+Dialogue: 0,0:19:05.81,0:19:10.30,Sign,SIGN,0000,0000,0000,,{\pos(40,40)\fad(400,1)\an7\fs17\fnTimes New Roman\c&HFFFFFF&\3c&HE9C873&}Vinte anos se passaram desde a morte do Herói Himmel.\NEstamos na Cidade Sagrada de Strahl, uma das províncias centrais.
+Dialogue: 0,0:25:50.36,0:25:52.57,jikai-signs,,0000,0000,0000,,{\fad(300,650)\pos(300,60)}É angustiante a ver neste estado.
+Dialogue: 0,0:25:50.78,0:25:52.99,jikai-signs,,0000,0000,0000,,{\fad(300,650)\fs22\move(553,11,530,36)}Está tentando ser\Nlegal de novo
+Dialogue: 0,0:25:52.03,0:25:54.24,jikai-signs,,0000,0000,0000,,{\fad(300,650)\move(132,258,146,258)}Só estamos coletando\Nmagias esquisitas.
+Dialogue: 0,0:25:52.07,0:25:54.20,jikai-signs,,0000,0000,0000,,{\fad(300,650)\fs34\pos(409,214)}Heiter
+Dialogue: 0,0:25:53.70,0:25:55.74,jikai-signs,,0000,0000,0000,,{\fad(300,650)\fs20\move(446,36,432,62)}A magia é fantástica, não é mesmo?
+Dialogue: 0,0:25:54.95,0:25:57.16,jikai-signs,,0000,0000,0000,,{\fad(300,650)\fs40\pos(296,117)}Mas vale a pena procurar.
+Dialogue: 0,0:25:55.62,0:25:57.79,jikai-signs,,0000,0000,0000,,{\fad(300,650)\fs22\move(478,26,462,26)}Será um desperdício\Nvocê morrer agora.
+Dialogue: 0,0:25:56.16,0:25:57.87,jikai-signs,,0000,0000,0000,,{\fad(300,650)\fs20\move(180,46,188,70)}Quero mostrá-las a você algum dia.
+Dialogue: 0,0:25:57.45,0:25:59.91,Sign,SIGN,0000,0000,0000,,{\fad(1000,1)\fnTimes New Roman\c&HEAEEF2&\3c&H000000&\2c&H3F2E2B&\pos(320,250)\b0}Episódio 2\N\N\N\N\N\N\N\N{\fs34}Não precisa ser magia...

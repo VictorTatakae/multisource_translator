@@ -1,0 +1,50 @@
+[Script Info]
+ScaledBorderAndShadow: yes
+Title: Deutsch
+Original Script: cr_de  [http://www.crunchyroll.com/user/cr_de]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Internal,Arial,23,&H00FFFFFF,&H000000FF,&H001E0200,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Overlap,Arial,23,&H00F3EDE3,&H000000FF,&H00362B17,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Flashback,Arial,23,&H00F7ECEB,&H000000FF,&H004D0701,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: TypePlaceholder,Verdana,19,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,8,0010,0010,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:01:27.23,0:01:36.29,TypePlaceholder,SIGN,0000,0000,0000,,{\fnGeorgia\fsp1\fad(0,550)\pos(320,245)\c&HFFFFFF&\t(1000,4450,\c&HEEC36B&)\t(6300,7500,\c&HEAD347&)}Nach dem Ende der Reise
+Dialogue: 0,0:02:37.01,0:02:40.01,TypePlaceholder,Type,0000,0000,0000,,{\fnGeorgia\an3\c&HFFFFFF&\pos(560,280)}Episode 10   Mächtige Magierin
+Dialogue: 0,0:22:51.14,0:22:56.64,TypePlaceholder,SIGN,0000,0000,0000,,{\fad(750,575)\an4\fnGeorgia\fs10\an1\pos(380,180)}Übersetzung:\N{\fs12}Sascha Berkel\N\N{\fs10}Spotting, Revision & Typesetting:\N{\fs12}Jörg Bauer\N\N{\fs10}Qualitätskontrolle:\N{\fs12}Christina Rinnerthaler\N\N{\fs10}Projektleitung:\N{\fs12}Tobias Philippi
+Dialogue: 0,0:24:20.48,0:24:22.48,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs18\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1230,0,2,\blur10)\move(138,22.5,151,40.5)}Gibt es
+Dialogue: 0,0:24:20.77,0:24:22.39,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs23\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1130,0,2,\blur10)\move(570,54,545,84)}Ihr seid
+Dialogue: 0,0:24:21.23,0:24:22.73,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs23\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1130,0,2,\blur10)\move(512.5,100,498.5,125)}auf einer Reise
+Dialogue: 0,0:24:21.23,0:24:23.85,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs15\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1830,0,2,\blur10)\move(339,183.5,335,188.5)}Ich ver-\Nstehe gar\Nnichts.
+Dialogue: 0,0:24:21.52,0:24:23.73,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(93,69,113,93)}jemanden,\Nder dich
+Dialogue: 0,0:24:21.64,0:24:23.10,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs23\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1130,0,2,\blur10)\move(461.5,142.5,451.5,152.5)}ins Paradies?
+Dialogue: 0,0:24:22.06,0:24:24.02,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1230,0,2,\blur10)\move(281.5,10,281.5,30)}Das müsste
+Dialogue: 0,0:24:22.56,0:24:24.65,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1330,0,2,\blur10)\move(108.5,130.5,125.5,155.5)}lobt?
+Dialogue: 0,0:24:22.56,0:24:24.81,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs19\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(497,17.5,482,33.5)}Alter,
+Dialogue: 0,0:24:22.94,0:24:24.85,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1130,0,2,\blur10)\move(252.5,33.5,252.5,53.5)}Äußerst sein,
+Dialogue: 0,0:24:23.35,0:24:25.56,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs19\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(460.5,79,445.5,95)}du\Nhast einen\Ndurchtrainierten\NKörper.
+Dialogue: 0,0:24:23.60,0:24:25.56,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1230,0,2,\blur10)\move(226,72.5,233,90.5)}die größte\NMagiestadt
+Dialogue: 0,0:24:23.77,0:24:25.06,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs30\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,250,\blur0)\t(900,0,2,\blur10)\move(91,216.5,101,216.5)}Was ist
+Dialogue: 0,0:24:24.19,0:24:26.86,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs30\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,250,\blur0)\t(1850,0,2,\blur10)\move(330,251.5,328,251.5)}mit „höchster Rang“ gemeint?
+Dialogue: 0,0:24:24.98,0:24:27.23,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1230,0,2,\blur10)\move(287,132,294,150)}in den\NNördlichen\NLändern.
+Dialogue: 0,0:24:25.19,0:24:27.44,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs22\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(209.5,35.5,219.5,57.5)}Was ist das
+Dialogue: 0,0:24:26.06,0:24:28.07,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs20\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(541.5,100.5,518.5,115.5)}Dass wir
+Dialogue: 0,0:24:26.15,0:24:28.11,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs22\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(263.5,72,273.5,90)}für ein Anhänger?
+Dialogue: 0,0:24:26.56,0:24:28.11,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs20\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(538.5,158,522.5,163)}nun\Nmal Elfen\Nsind.
+Dialogue: 0,0:24:27.57,0:24:30.03,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,0)\fnGeorgia\fsp1.5\fsp2\t(0.3,\fsp0)\blur10\t(10,300,\blur0)\pos(320,182)\t(250,750,\c&HE2E2E2&)}Episode 11\N\N\N\N\N\N\N\N\N{\fs+3}Winter in den Nördlichen Ländern

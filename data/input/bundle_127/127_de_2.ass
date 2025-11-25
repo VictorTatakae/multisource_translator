@@ -1,0 +1,45 @@
+[Script Info]
+ScaledBorderAndShadow: yes
+Title: Deutsch
+Original Script: cr_de  [http://www.crunchyroll.com/user/cr_de]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Internal,Arial,23,&H00FFFFFF,&H000000FF,&H001E0200,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Overlap,Arial,23,&H00F3EDE3,&H000000FF,&H00362B17,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Flashback,Arial,23,&H00F7ECEB,&H000000FF,&H004D0701,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: TypePlaceholder,Verdana,19,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,8,0010,0010,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:01:07.29,0:01:16.35,TypePlaceholder,,0000,0000,0000,,{\fnGeorgia\fsp1\fad(0,550)\pos(320,245)\c&HFFFFFF&\t(1000,4450,\c&HEEC36B&)\t(6300,7500,\c&HEAD347&)}Nach dem Ende der Reise
+Dialogue: 0,0:11:39.97,0:11:42.97,TypePlaceholder,,0000,0000,0000,,{\fnGeorgia\an3\c&HFFFFFF&\pos(560,280)}Episode 11   Winter in den Nördlichen Ländern
+Dialogue: 0,0:11:47.47,0:11:52.98,TypePlaceholder,,0000,0000,0000,,{\fad(0,0)\fs15\an9\c&HFFFFFF&\pos(490,41)}28 Jahre nach dem Tod\Nvom Helden Himmel.\NDie Region Decke\Nin den Nördlichen Ländern.
+Dialogue: 0,0:22:51.09,0:22:56.64,TypePlaceholder,,0000,0000,0000,,{\fad(750,575)\an4\fnGeorgia\fs10\an1\pos(380,180)}Übersetzung:\N{\fs12}Alexander Story\N\N{\fs10}Spotting, Revision & Typesetting:\N{\fs12}Jörg Bauer\N\N{\fs10}Qualitätskontrolle:\N{\fs12}Christina Rinnerthaler\N\N{\fs10}Projektleitung:\N{\fs12}Tobias Philippi
+Dialogue: 0,0:24:20.39,0:24:23.23,TypePlaceholder,,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1830,0,2,\blur10)\move(111.385,19.692,131.385,59.692)}Sein\Nunbefleckter,\Nweißer Mantel
+Dialogue: 0,0:24:20.89,0:24:23.19,TypePlaceholder,,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs23\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(506.462,52.308,491.462,78.308)}Obwohl\Nich sonst\Ngutmütig\Nbin,
+Dialogue: 0,0:24:21.27,0:24:24.27,TypePlaceholder,,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs15\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(2000,0,2,\blur10)\move(401.846,174.154,391.846,184.154)}Dieses\NDorf hat\Ndas Schwert\Ndes Helden\Nbeschützt.
+Dialogue: 0,0:24:22.31,0:24:24.60,TypePlaceholder,,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs23\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(580.923,106.462,555.923,121.462)}bin ich\Njetzt
+Dialogue: 0,0:24:22.48,0:24:25.27,TypePlaceholder,,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1930,0,2,\blur10)\move(72.615,105.846,102.615,130.846)}beweist,\Ndass er der\Nstärkste Krieger\Ndes Dorfes ist.
+Dialogue: 0,0:24:22.81,0:24:25.10,TypePlaceholder,,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs23\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(576,174.769,551,189.769)}wirklich\Nwütend.
+Dialogue: 0,0:24:23.73,0:24:26.36,TypePlaceholder,,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs20\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(243.692,60.923,248.692,85.923)}Es ehrt\NKrieger,
+Dialogue: 0,0:24:24.35,0:24:25.98,TypePlaceholder,,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1130,0,2,\blur10)\move(390.154,138.462,385.154,143.462)}Perversling.
+Dialogue: 0,0:24:25.02,0:24:27.19,TypePlaceholder,,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs22\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(137.846,210.462,151.846,207.462)}Das\Nist eine\NFälschung.
+Dialogue: 0,0:24:25.19,0:24:27.44,TypePlaceholder,,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs19\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(501.538,90.462,481.538,105.462)}Wir\Nsind keine\NKrieger.
+Dialogue: 0,0:24:25.65,0:24:28.15,TypePlaceholder,,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs20\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(198.154,137.846,208.154,157.846)}die hart\Ngearbeitet\Nhaben.
+Dialogue: 0,0:24:26.69,0:24:28.02,TypePlaceholder,,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(900,0,2,\blur10)\move(324.308,131.077,320.308,131.077)}Sag\Ndem Rest\Nder Familie
+Dialogue: 0,0:24:27.44,0:24:28.36,TypePlaceholder,,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,100,\blur0)\t(1430,0,2,\blur10)\move(326.154,188.308,326.154,188.308)}nichts\Ndavon.
+Dialogue: 00:24:27.00,00:24:29.97,TypePlaceholder,,0000,0000,0000,,{\an5\fad(200,0)\fnGeorgia\fsp1.5\fsp2\t(0.3,\fsp0)\blur10\t(10,300,\blur0)\pos(320,182)\t(250,750,\c&HE2E2E2&)}Episode 12\N\N\N\N\N\N\N\N\N{\fs+3}Ein echter Held

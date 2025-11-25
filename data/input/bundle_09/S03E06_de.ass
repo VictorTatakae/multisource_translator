@@ -1,0 +1,286 @@
+[Script Info]
+Title: [Erai-raws] Deutsch
+ScaledBorderAndShadow: yes
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial Bold,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Internal,Arial Bold Italic,23,&H00FFFFFF,&H000000FF,&H001E0200,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Overlap,Arial Bold,23,&H00F3EDE3,&H000000FF,&H00362B17,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: TypePlaceholder,Arial,19,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,8,0010,0010,0020,1
+Style: Top,Arial Bold,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0000,0000,0020,1
+Style: ep_title(fad500;700/blur2),Georgia Bold,23,&H00FFFFFF,&H000000FF,&H00000000,&H00FFFFFF,0,0,0,0,90,100,0,0,1,1,0,9,0000,0040,0020,1
+Style: EpNext(fad375;0),Georgia,20,&H00FFFFFF,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,115,115,1,0,1,0,0,8,0000,0000,0212,1
+Style: Credits,Georgia,15,&H00A1C18A,&H000000FF,&H00000000,&H00FFFFFF,0,0,0,0,115,115,0,0,1,1,0,7,0040,0040,0020,1
+Style: Flashback,Arial,23,&H00F7ECEB,&H000000FF,&H004D0701,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Flashback Internal,Arial,23,&H00F7ECEB,&H000000FF,&H004D0701,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Flashback Top,Arial,23,&H00F7ECEB,&H000000FF,&H004D0701,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0000,0000,0020,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:03.44,0:00:04.48,Flashback,Schüler,0000,0000,0000,,Tschüss!
+Dialogue: 0,0:00:07.90,0:00:09.36,Flashback,Freundin,0000,0000,0000,,Ren!
+Dialogue: 0,0:00:09.70,0:00:11.37,Flashback,Freundin,0000,0000,0000,,Wollen wir Brave Star spielen?
+Dialogue: 0,0:00:12.70,0:00:14.29,Flashback,Ren,0000,0000,0000,,Schon wieder?
+Dialogue: 0,0:00:14.95,0:00:16.79,Flashback,Freundin,0000,0000,0000,,Alle kommen mit!
+Dialogue: 0,0:00:16.79,0:00:19.25,Flashback,Ren,0000,0000,0000,,Zeig ihnen, was du kannst, Ren!
+Dialogue: 0,0:00:19.25,0:00:20.83,Flashback,Ren,0000,0000,0000,,Ich bin heute beschäftigt.
+Dialogue: 0,0:00:20.83,0:00:21.96,Flashback,Ren,0000,0000,0000,,Was?
+Dialogue: 0,0:00:21.96,0:00:24.46,Flashback,Ren,0000,0000,0000,,Mit allen zusammen macht\Nes doch viel mehr Spaß!
+Dialogue: 0,0:00:24.46,0:00:25.80,Flashback,Schüler 1,0000,0000,0000,,Stehst du ihm nahe?
+Dialogue: 0,0:00:25.80,0:00:28.47,Flashback,Schüler 2,0000,0000,0000,,Ich habe ihn noch nie reden gehört.
+Dialogue: 0,0:00:47.44,0:00:49.24,Flashback,Ren,0000,0000,0000,,Habt ihr sie auch alle besiegt?
+Dialogue: 0,0:00:50.11,0:00:52.66,Flashback,Kamerad 1,0000,0000,0000,,Ja! Wir haben es zu zweit\Ngerade so geschafft.
+Dialogue: 0,0:00:52.66,0:00:57.12,Flashback,Kamerad 2,0000,0000,0000,,Meister Ren, du bist großartig. Unglaublich,\Ndass du es ganz allein geschafft hast,
+Dialogue: 0,0:00:57.50,0:00:59.46,Flashback,Ren,0000,0000,0000,,Sein Schwachpunkt ist sein Bauch.
+Dialogue: 0,0:00:59.46,0:01:02.21,Flashback,Ren,0000,0000,0000,,Wenn man sich auf ihn\Nkonzentriert, stirbt er.
+Dialogue: 0,0:01:02.21,0:01:04.04,Flashback,Kamerad 1,0000,0000,0000,,Meister Ren, du weißt echt alles.
+Dialogue: 0,0:01:04.04,0:01:05.09,Flashback,Kamerad 2,0000,0000,0000,,Du bist ein wahrer Held!
+Dialogue: 0,0:01:05.09,0:01:07.46,Internal,Ren,0000,0000,0000,,Ich kannte diese Welt sehr gut.
+Dialogue: 0,0:01:08.05,0:01:10.01,Internal,Ren,0000,0000,0000,,Es war fast die gleiche Welt
+Dialogue: 0,0:01:10.01,0:01:13.47,Internal,Ren,0000,0000,0000,,wie im Spiel, das ich spielte,\NBrave Star Online …
+Dialogue: 0,0:01:16.56,0:01:18.18,Flashback,Ren,0000,0000,0000,,Also gut, auf geht’s!
+Dialogue: 0,0:01:18.18,0:01:19.31,Flashback,Kamerad 2,0000,0000,0000,,Die ist riesig!
+Dialogue: 0,0:01:19.31,0:01:21.14,Flashback,Kamerad 1,0000,0000,0000,,Kann man so einen Gegner besiegen?!
+Dialogue: 0,0:01:21.14,0:01:24.36,Flashback,Ren,0000,0000,0000,,Wir können gewinnen!\NWir sind stark genug!
+Dialogue: 0,0:01:26.32,0:01:30.28,Internal,Ren,0000,0000,0000,,Ich dachte, ich könnte diese Welt\Nin der kürzestmöglichen Zeit erobern.
+Dialogue: 0,0:01:30.99,0:01:32.78,Internal,Ren,0000,0000,0000,,Davon war ich überzeugt.
+Dialogue: 0,0:01:34.49,0:01:36.16,Internal,Ren,0000,0000,0000,,Bis zu jenem Moment.
+Dialogue: 0,0:01:43.87,0:01:53.26,TypePlaceholder,TITEL,0000,0000,0000,,{\fad(125,0)\fnGeorgia Bold\blur5\bord1\shad2\c&HFFFFFF&\t(250,700,\shad1\c&H653DE8&\bord0.5\blur1\3a&HFF&\4c&H000000&)\4a&H50&\fsp2\t(\fscx90\fscy90)\pos(320,40)}\h    T{\fs16}HE {\fs}R{\fs16}ISING OF THE\N{\fs30}\h                    S{\fs27}HIELD\N\h                        {\fs30}H{\fs27}ERO
+Dialogue: 0,0:03:08.63,0:03:14.63,ep_title(fad500;700/blur2),,0000,0000,0000,,{\blur2\fad(500,700)}Folge 6: Speerspitze der Stärke
+Dialogue: 0,0:03:18.26,0:03:21.35,Flashback Internal,Ren,0000,0000,0000,,Warum … konnten wir nicht gewinnen?
+Dialogue: 0,0:03:22.14,0:03:24.81,Flashback Internal,Ren,0000,0000,0000,,Wir sind genau nach\NStrategie vorgegangen.
+Dialogue: 0,0:03:25.27,0:03:28.56,Flashback Internal,Ren,0000,0000,0000,,Auf Level 60\Nsollte man sie schlagen können.
+Dialogue: 0,0:03:28.56,0:03:31.02,Flashback Internal,Ren,0000,0000,0000,,Wir waren alle über Level 80.
+Dialogue: 0,0:03:37.24,0:03:38.86,Flashback Internal,Ren,0000,0000,0000,,Das ist unmöglich.
+Dialogue: 0,0:03:40.03,0:03:44.66,Flashback Internal,Ren,0000,0000,0000,,Mit Level 80 sollten wir sie schlagen können,\Naber weil sie schwach waren,
+Dialogue: 0,0:03:44.66,0:03:46.12,Flashback Internal,Ren,0000,0000,0000,,haben wir verloren.
+Dialogue: 0,0:03:46.12,0:03:47.37,Flashback Internal,Ren,0000,0000,0000,,Es ist nicht meine Schuld …
+Dialogue: 0,0:03:47.37,0:03:48.67,Flashback Internal,Ren,0000,0000,0000,,Es ist nicht meine Schuld …
+Dialogue: 0,0:03:48.67,0:03:50.13,Flashback Internal,Ren,0000,0000,0000,,Es ist nicht meine Schuld …
+Dialogue: 0,0:03:51.09,0:03:52.54,Flashback,Ren,0000,0000,0000,,Es ist nicht meine Schuld!
+Dialogue: 0,0:03:54.13,0:03:57.17,Flashback,Naofumi,0000,0000,0000,,Ren, das mit deinen\NKameraden tut mir leid.
+Dialogue: 0,0:03:57.17,0:03:59.59,Flashback,Naofumi,0000,0000,0000,,Aber du kannst immer noch kämpfen.
+Dialogue: 0,0:03:59.59,0:04:02.68,Flashback,Motoyasu,0000,0000,0000,,Wir haben keine Zeit mehr,\Nbis sich das Siegel des Phönix löst.
+Dialogue: 0,0:04:02.68,0:04:06.68,Flashback,Motoyasu,0000,0000,0000,,Diesmal sollten wir Helden\Nuns zusammentun!
+Dialogue: 0,0:04:06.68,0:04:08.89,Flashback,Motoyasu,0000,0000,0000,,Bitte, hilf uns.
+Dialogue: 0,0:04:08.89,0:04:10.06,Flashback,Ren,0000,0000,0000,,Verstanden.
+Dialogue: 0,0:04:10.52,0:04:13.61,Flashback,Myne,0000,0000,0000,,Traue dem Teufel\Ndes Schilds nicht!
+Dialogue: 0,0:04:13.61,0:04:17.24,Internal,Ren,0000,0000,0000,,Zuerst habe ich ihr nicht geglaubt.
+Dialogue: 0,0:04:17.57,0:04:20.45,Internal,Ren,0000,0000,0000,,Aber sie hat geweint.
+Dialogue: 0,0:04:20.45,0:04:21.70,Internal,Ren,0000,0000,0000,,Und …
+Dialogue: 0,0:04:22.70,0:04:24.03,Internal,Ren,0000,0000,0000,,das Sklavensiegel …
+Dialogue: 0,0:04:27.79,0:04:31.08,Flashback,Myne,0000,0000,0000,,Ich sorge mich mehr\Num dich als jeder andere.
+Dialogue: 0,0:04:31.75,0:04:34.92,Flashback,Myne,0000,0000,0000,,Auch wenn der Rest der Welt\Ndich einen Verbrecher schimpft,
+Dialogue: 0,0:04:34.92,0:04:37.09,Flashback,Myne,0000,0000,0000,,werde ich an dich glauben.
+Dialogue: 0,0:04:37.88,0:04:41.34,Flashback,Myne,0000,0000,0000,,Und daran, dass du für\Ndie Welt gekämpft hast.
+Dialogue: 0,0:04:42.59,0:04:46.14,Internal,Ren,0000,0000,0000,,Ja, ich habe nichts falsch gemacht.
+Dialogue: 0,0:04:49.81,0:04:53.27,Flashback,Naofumi,0000,0000,0000,,Wenn du dich so verhältst,\Nwill ich dir was sagen.
+Dialogue: 0,0:04:55.27,0:04:57.15,Flashback,Naofumi,0000,0000,0000,,Diese Welt ist kein Spiel.
+Dialogue: 0,0:04:57.15,0:04:59.61,Flashback,Naofumi,0000,0000,0000,,Du hattest Freunde, die an dich\Ngeglaubt haben und dir gefolgt sind!
+Dialogue: 0,0:04:59.61,0:05:00.86,Flashback,Ren,0000,0000,0000,,Halt die Klappe!
+Dialogue: 0,0:05:01.61,0:05:04.66,Flashback Internal,Ren,0000,0000,0000,,Von jetzt an wird\Nmein Leben gut laufen.
+Dialogue: 0,0:05:04.66,0:05:08.48,Flashback Internal,Ren,0000,0000,0000,,Ich hatte bisher Pech,\Naber das ist nicht meine Schuld.
+Dialogue: 0,0:05:09.66,0:05:13.63,Flashback Internal,Ren,0000,0000,0000,,Sie ist die wahre Gefährtin,\Ndie ich verdiene!
+Dialogue: 0,0:05:30.14,0:05:32.44,Flashback Internal,Ren,0000,0000,0000,,Meine Ausrüstung …
+Dialogue: 0,0:05:40.03,0:05:43.11,Flashback Internal,Myne,0000,0000,0000,,Du bist nicht mehr\Nvon Wert für mich,
+Dialogue: 0,0:05:43.11,0:05:45.91,Flashback Internal,Myne,0000,0000,0000,,also nehme ich einfach,\Nwas ich benutzen kann …
+Dialogue: 0,0:05:47.28,0:05:50.25,Flashback Internal,Ren,0000,0000,0000,,Nicht mehr von Wert …\NNicht mehr von Wert …
+Dialogue: 0,0:05:50.25,0:05:51.58,Flashback Internal,Ren,0000,0000,0000,,Nicht mehr von Wert?
+Dialogue: 0,0:06:20.36,0:06:22.69,Flashback,Mann B,0000,0000,0000,,Haben wir dich,\NHeld des Schwertes.
+Dialogue: 0,0:06:22.69,0:06:24.70,Flashback,Mann A,0000,0000,0000,,Genau wie die Frau gesagt hat.
+Dialogue: 0,0:06:36.13,0:06:37.50,Flashback,Mann B,0000,0000,0000,,Zu langsam!
+Dialogue: 0,0:06:41.05,0:06:43.88,Flashback Internal,Ren,0000,0000,0000,,Was soll das?\NWarum greifen die mich an?
+Dialogue: 0,0:06:52.35,0:06:56.23,Flashback,Kind,0000,0000,0000,,Mami, hier ist ein böser Mann!
+Dialogue: 0,0:06:54.73,0:06:56.94,Overlap,Ren,0000,0000,0000,,N-Nein, ich bin kein böser Mann.
+Dialogue: 0,0:06:59.82,0:07:01.65,Flashback,Mutter,0000,0000,0000,,Der Held des Schwertes?
+Dialogue: 0,0:07:05.24,0:07:08.53,Flashback,Ren,0000,0000,0000,,Ja, es tut mir leid.\NIch habe Verfolger.
+Dialogue: 0,0:07:08.53,0:07:11.74,Flashback,Ren,0000,0000,0000,,Draußen ist es im Moment nicht sicher!\NIhr solltet drinnen …
+Dialogue: 0,0:07:11.74,0:07:13.29,Flashback,Mutter,0000,0000,0000,,Verschwinde.
+Dialogue: 0,0:07:13.91,0:07:14.66,Flashback,Ren,0000,0000,0000,,Was?
+Dialogue: 0,0:07:16.17,0:07:19.29,Flashback,Mutter,0000,0000,0000,,Du hast uns nicht mal\Nvor der Schildkröte beschützt.
+Dialogue: 0,0:07:19.29,0:07:21.21,Flashback,Mutter,0000,0000,0000,,Was hast du noch hier verloren?
+Dialogue: 0,0:07:23.59,0:07:26.80,Flashback,Mutter,0000,0000,0000,,Solange du hier bist,\Nbescherst du unserem Dorf nichts als Unglück!
+Dialogue: 0,0:07:40.31,0:07:41.77,Flashback,Mann B,0000,0000,0000,,Da ist er ja!
+Dialogue: 0,0:08:07.01,0:08:10.64,Flashback Internal,Ren,0000,0000,0000,,Ich … Ich bin ein Held!
+Dialogue: 0,0:08:10.64,0:08:15.47,Flashback,Räuber 1,0000,0000,0000,,Sieh an, sieh an …\NDer auserwählte Held des Schwertes!
+Dialogue: 0,0:08:15.89,0:08:19.81,Flashback,Räuber 2,0000,0000,0000,,Was tust du hier ohne deine Gefährten?
+Dialogue: 0,0:08:19.81,0:08:22.19,Flashback,Räuber 3,0000,0000,0000,,Oh, sind die nicht alle tot?
+Dialogue: 0,0:08:24.48,0:08:27.69,Flashback,Räuber 3,0000,0000,0000,,Was ist eigentlich mit deinen Klamotten?\NDie sind ja total schäbig.
+Dialogue: 0,0:08:27.69,0:08:30.99,Flashback Top,Räuber 2,0000,0000,0000,,Du bist nicht der Held des Schwertes,\Nsondern der Held des Drecks.
+Dialogue: 0,0:08:30.16,0:08:32.32,Flashback Internal,Ren,0000,0000,0000,,Wie konnte das passieren?
+Dialogue: 0,0:08:32.24,0:08:36.62,Flashback Top,Räuber 3,0000,0000,0000,,Los, sag schon was, Held des Drecks!
+Dialogue: 0,0:08:32.32,0:08:34.41,Flashback Internal,Ren,0000,0000,0000,,Sie machen sich über mich lustig.
+Dialogue: 0,0:08:35.04,0:08:38.37,Flashback Internal,Ren,0000,0000,0000,,Ich wurde von einer Frau betrogen\Nund meiner Ausrüstung beraubt …
+Dialogue: 0,0:08:38.87,0:08:42.21,Flashback Internal,Ren,0000,0000,0000,,Ich komme doch allein klar.
+Dialogue: 0,0:08:42.88,0:08:46.00,Flashback Internal,Ren,0000,0000,0000,,Ich weiß doch alles über diese Welt.
+Dialogue: 0,0:08:46.00,0:08:48.38,Flashback Internal,Ren,0000,0000,0000,,Ich bin doch der auserwählte Held …
+Dialogue: 0,0:08:49.68,0:08:52.39,Flashback,Ren,0000,0000,0000,,Das hätte nicht passieren sollen!
+Dialogue: 0,0:09:07.23,0:09:09.07,Flashback,Ren,0000,0000,0000,,Ich werde euch töten.
+Dialogue: 0,0:09:17.04,0:09:19.12,Flashback,Räuber 3,0000,0000,0000,,V-Verschone uns!
+Dialogue: 0,0:09:19.12,0:09:21.29,Flashback,Räuber 4,0000,0000,0000,,B-Boss!
+Dialogue: 0,0:09:21.29,0:09:23.75,Flashback,Räuber 1,0000,0000,0000,,Weicht nicht zurück! Macht ihn alle!
+Dialogue: 0,0:09:44.52,0:09:53.66,TypePlaceholder,TITEL,0000,0000,0000,,{\fad(562,526)\fs-4\fnGeorgia BOld\blur0\bord1\3a&H30&\shad0\c&H210D8E&\3c&HFFFFFF&\pos(563.455,245.818)}T{\fs-3}HE {\fs+4}R{\fs-3}ISING OF THE\N{\fs+10}\hS{\fs-3}HIELD\h{\fs+5}H{\fs-3}ERO
+Dialogue: 0,0:10:09.46,0:10:10.76,Default,Ren,0000,0000,0000,,Du Mistkerl …
+Dialogue: 0,0:10:10.76,0:10:12.13,Default,Motoyasu,0000,0000,0000,,Jetzt komme ich!
+Dialogue: 0,0:10:17.10,0:10:18.01,Default,Naofumi,0000,0000,0000,,Ren?!
+Dialogue: 0,0:10:20.22,0:10:22.18,Default,Motoyasu,0000,0000,0000,,Ah, Schwiegervater.
+Dialogue: 0,0:10:24.06,0:10:26.40,Default,Naofumi,0000,0000,0000,,Motoyasu! Was machst du da?
+Dialogue: 0,0:10:26.40,0:10:31.11,Default,Motoyasu,0000,0000,0000,,Ich bin hier, um alle Banditen zu vernichten,\Ndie dein Dorf angreifen könnten.
+Dialogue: 0,0:10:32.74,0:10:35.32,Default,Motoyasu,0000,0000,0000,,Ich habe gerade den Anführer\Nder Banditen angelockt!
+Dialogue: 0,0:10:35.32,0:10:40.12,Default,Motoyasu,0000,0000,0000,,Und es stellt sich heraus,\Ndass der Anführer Ren ist!
+Dialogue: 0,0:10:42.12,0:10:44.25,Default,Naofumi,0000,0000,0000,,Ren, du …
+Dialogue: 0,0:10:45.58,0:10:47.79,Default,Ren,0000,0000,0000,,Rākshasa: Meteorschwert!
+Dialogue: 0,0:10:53.55,0:10:55.01,Internal,Naofumi,0000,0000,0000,,Dieses Gefühl …
+Dialogue: 0,0:11:02.10,0:11:03.18,Default,Naofumi,0000,0000,0000,,Curse?!
+Dialogue: 0,0:11:07.60,0:11:10.02,Default,Ren,0000,0000,0000,,Du machst dich bestimmt\Nauch über mich lustig.
+Dialogue: 0,0:11:11.11,0:11:13.49,Default,Ren,0000,0000,0000,,Ich bin stärker als alle anderen …
+Dialogue: 0,0:11:14.07,0:11:17.70,Default,Ren,0000,0000,0000,,Ja, meine Begierde ist grenzenlos.
+Dialogue: 0,0:11:17.70,0:11:22.20,Default,Ren,0000,0000,0000,,Ich werde hier zu noch größerer Stärke\Nerwachen und dich besiegen!
+Dialogue: 0,0:11:27.29,0:11:29.42,Default,Ren,0000,0000,0000,,Ich werde alle meine Kräfte erwecken!
+Dialogue: 0,0:11:29.42,0:11:31.38,Default,Ren,0000,0000,0000,,Ich werde alle besiegen!
+Dialogue: 0,0:11:31.38,0:11:33.46,Default,Ren,0000,0000,0000,,Ich werde alle Ausrüstungen sammeln!
+Dialogue: 0,0:11:33.46,0:11:35.30,Default,Ren,0000,0000,0000,,Ich werde alle meine Kräfte steigern!
+Dialogue: 0,0:11:35.30,0:11:38.55,Default,Ren,0000,0000,0000,,Ich werde der Stärkste\Nauf der ganzen Welt!
+Dialogue: 0,0:11:38.55,0:11:43.43,Internal,Naofumi,0000,0000,0000,,Er ist zum niederen Banditen geworden,\Nder nicht nur nach Schätzen giert,
+Dialogue: 0,0:11:43.43,0:11:46.73,Internal,Naofumi,0000,0000,0000,,sondern auch nach Sieg und Macht …
+Dialogue: 0,0:11:46.73,0:11:48.40,Internal,Naofumi,0000,0000,0000,,Dieser Curse ist …
+Dialogue: 0,0:11:48.77,0:11:49.73,Internal,Naofumi,0000,0000,0000,,Habgier!
+Dialogue: 0,0:11:51.19,0:11:55.11,Internal,Ren,0000,0000,0000,,Aber warum wirkt er dabei\Nso erbärmlich und klein?
+Dialogue: 0,0:11:55.11,0:11:56.70,Default,Ren,0000,0000,0000,,Was soll dieser Blick?!
+Dialogue: 0,0:11:57.11,0:12:02.37,Internal,Naofumi,0000,0000,0000,,Auf jeden Fall hat die Curse-Serie einen Skill,\Nfür den man einen Preis bezahlen muss.
+Dialogue: 0,0:12:02.83,0:12:03.99,Internal,Naofumi,0000,0000,0000,,Wir müssen ihn aufhalten!
+Dialogue: 0,0:12:05.50,0:12:07.41,Default,Ren,0000,0000,0000,,Du kannst nicht\Ngegen mich gewinnen!
+Dialogue: 0,0:12:07.41,0:12:11.29,Default,Naofumi,0000,0000,0000,,Markier nicht den Dicken! Wo ist denn\Ndie Schlampe? Wart ihr nicht Kameraden?
+Dialogue: 0,0:12:19.43,0:12:22.51,Default,Motoyasu,0000,0000,0000,,Schwiegervater, das hättest du\Nwohl nicht sagen sollen!
+Dialogue: 0,0:12:23.35,0:12:25.81,Default,Naofumi,0000,0000,0000,,Ren, ich bin nicht dein Feind.
+Dialogue: 0,0:12:25.81,0:12:26.60,Default,Ren,0000,0000,0000,,Halt die Klappe!
+Dialogue: 0,0:12:26.60,0:12:29.27,Default,Motoyasu,0000,0000,0000,,Vergiss mich nicht, Schwiegervater!
+Dialogue: 0,0:12:29.98,0:12:31.23,Default,Motoyasu,0000,0000,0000,,Ich erledige ihn.
+Dialogue: 0,0:12:31.23,0:12:33.19,Default,Naofumi,0000,0000,0000,,Du bleibst zurück!
+Dialogue: 0,0:12:33.19,0:12:34.90,Default,Naofumi,0000,0000,0000,,Ren, beruhige dich!
+Dialogue: 0,0:12:34.90,0:12:37.36,Top,Naofumi,0000,0000,0000,,Selbst als Banditenboss wirst du nichts …
+Dialogue: 0,0:12:36.65,0:12:38.74,Default,Ren,0000,0000,0000,,Der Name der Strafe für\Ndich törichten Verbrecher,
+Dialogue: 0,0:12:38.74,0:12:42.66,Default,Ren,0000,0000,0000,,den ich beschlossen habe,\Nist Hinrichtung durch Enthauptung!
+Dialogue: 0,0:12:44.95,0:12:47.12,Default,Ren,0000,0000,0000,,Du wirst nicht einmal Zeit\Nhaben zu schreien,
+Dialogue: 0,0:12:47.12,0:12:50.00,Default,Ren,0000,0000,0000,,sondern verzweifeln,\Nwährend dein Körper zerteilt wird.
+Dialogue: 0,0:12:50.92,0:12:51.96,Default,Ren,0000,0000,0000,,Guillotine.
+Dialogue: 0,0:13:02.51,0:13:06.10,Default,Naofumi,0000,0000,0000,,Das soll wohl ein Scherz sein!
+Dialogue: 0,0:13:09.14,0:13:09.89,Default,Raphtalia,0000,0000,0000,,Meister Naofumi!
+Dialogue: 0,0:13:12.27,0:13:13.77,Default,Naofumi,0000,0000,0000,,Kommt nicht zu nahe!
+Dialogue: 0,0:13:14.98,0:13:16.82,Default,Naofumi,0000,0000,0000,,Ich komme schon zurecht.
+Dialogue: 0,0:13:18.15,0:13:23.16,Default,Ren,0000,0000,0000,,Das Einzige, was ihr tun könnt, ist,\Neuch in Teams und Gilden zusammenzurotten.
+Dialogue: 0,0:13:24.49,0:13:28.83,Default,Ren,0000,0000,0000,,Der Name der Strafe für euch törichte\NVerbrecher, den ich beschlossen habe,
+Dialogue: 0,0:13:28.83,0:13:31.50,Default,Ren,0000,0000,0000,,wird euch im Namen\NGottes vernichten!
+Dialogue: 0,0:13:31.50,0:13:37.09,Default,Ren,0000,0000,0000,,Nähre dich an meinem Reichtum und\Nzerschlage den Feind mit göttlicher Macht!
+Dialogue: 0,0:13:37.50,0:13:39.17,Default,Ren,0000,0000,0000,,Gold Rebellion!
+Dialogue: 0,0:13:52.81,0:13:54.10,Default,Naofumi,0000,0000,0000,,Raphtalia!
+Dialogue: 0,0:13:54.10,0:13:57.82,Internal,Ren,0000,0000,0000,,Mist! Es reicht noch nicht!\NIch kann noch stärker werden!
+Dialogue: 0,0:13:57.82,0:14:03.03,Internal,Ren,0000,0000,0000,,Ich bin allein stärker als jeder Feigling,\Nder mich zu einem Duell herausfordert!
+Dialogue: 0,0:14:03.03,0:14:05.07,Internal,Ren,0000,0000,0000,,Das ist nicht meine wahre Stärke!
+Dialogue: 0,0:14:10.58,0:14:15.58,Default,Naofumi,0000,0000,0000,,S’yne, wir werden Ren fesseln, damit er\Nnicht noch mehr vom Curse verschlungen wird.
+Dialogue: 0,0:14:15.58,0:14:18.59,Default,Naofumi,0000,0000,0000,,Wir halten ihn alle fest\Nund bringen ihn ins Dorf.
+Dialogue: 0,0:14:18.59,0:14:20.71,Default,Eclair,0000,0000,0000,,Warte, Meister Iwatani.
+Dialogue: 0,0:14:21.30,0:14:25.39,Default,Eclair,0000,0000,0000,,Erlaubst du mir, ein Duell mit dem\NHelden des Schwertes zu bestreiten?
+Dialogue: 0,0:14:25.39,0:14:26.93,Default,Naofumi,0000,0000,0000,,Ist das dein Ernst?
+Dialogue: 0,0:14:26.93,0:14:27.43,Default,Eclair,0000,0000,0000,,Ja.
+Dialogue: 0,0:14:28.60,0:14:31.64,Default,Eclair,0000,0000,0000,,Ich würde ihm gerne\NVernunft einprügeln.
+Dialogue: 0,0:14:33.98,0:14:38.52,Internal,Naofumi,0000,0000,0000,,Eclair ist Ren in Sachen\NSchwertkunst weit überlegen.
+Dialogue: 0,0:14:38.52,0:14:39.90,Internal,Naofumi,0000,0000,0000,,Sie hat eine Chance auf den Sieg.
+Dialogue: 0,0:14:40.82,0:14:44.40,Default,Naofumi,0000,0000,0000,,Ich gleiche den Nachteil gegen seine\NHeldenwaffe mit einem Zauber aus.
+Dialogue: 0,0:14:44.40,0:14:47.82,Default,Naofumi,0000,0000,0000,,Wenn’s für dich gefährlich wird,\Nstelle ich mich dazwischen.
+Dialogue: 0,0:14:47.82,0:14:49.03,Default,Naofumi,0000,0000,0000,,Ist das in Ordnung?
+Dialogue: 0,0:14:49.03,0:14:51.49,Default,Eclair,0000,0000,0000,,Ja, danke.
+Dialogue: 0,0:14:51.49,0:14:52.91,Default,Naofumi,0000,0000,0000,,Zweit Aura!
+Dialogue: 0,0:14:56.96,0:14:59.46,Default,Eclair,0000,0000,0000,,Meister Amaki, Held des Schwertes!
+Dialogue: 0,0:15:00.67,0:15:03.31,Default,Eclair,0000,0000,0000,,Mein Name ist Eclair Seyaette!
+Dialogue: 0,0:15:03.31,0:15:06.05,Default,Eclair,0000,0000,0000,,Wenn du gegen Meister Iwatani und\NMeister Kitamura kämpfen willst,
+Dialogue: 0,0:15:06.38,0:15:07.76,Default,Eclair,0000,0000,0000,,musst du mich besiegen!
+Dialogue: 0,0:15:08.30,0:15:11.87,Default,Ren,0000,0000,0000,,Nichts und niemand\Nist mir gewachsen!
+Dialogue: 0,0:15:19.94,0:15:24.86,Default,Fohl,0000,0000,0000,,Stark ist sie ja, aber ihr Gegner ist ein Held!\NKann sie wirklich gewinnen?
+Dialogue: 0,0:15:24.86,0:15:28.07,Default,Atla,0000,0000,0000,,Keine Sorge. Überlassen wir das Eclair.
+Dialogue: 0,0:15:32.54,0:15:36.37,Default,Raphtalia,0000,0000,0000,,Ein wenig kann ich Eclairs\NGefühle nachvollziehen.
+Dialogue: 0,0:15:37.96,0:15:41.29,Default,Raphtalia,0000,0000,0000,,Ich erkenne das Leid in dem\NSchwert, das er führt.
+Dialogue: 0,0:15:41.84,0:15:45.42,Default,Eclair,0000,0000,0000,,Held des Schwerts,\Nwas ist dein Ziel?
+Dialogue: 0,0:15:45.92,0:15:48.01,Default,Eclair,0000,0000,0000,,Wofür willst du stark sein?
+Dialogue: 0,0:15:48.39,0:15:51.64,Default,Ren,0000,0000,0000,,Ich ertrage es nicht,\Nwenn ich nicht der Stärkste bin.
+Dialogue: 0,0:15:52.39,0:15:57.23,Default,Ren,0000,0000,0000,,Ich muss in allen Welten, allen Zeiten\Nund Räumen der Stärkste werden!
+Dialogue: 0,0:15:57.23,0:15:59.48,Default,Ren,0000,0000,0000,,Das ist …
+Dialogue: 0,0:15:57.89,0:15:59.48,Overlap,Eclair,0000,0000,0000,,Und was dann?
+Dialogue: 0,0:16:03.23,0:16:06.65,Default,Eclair,0000,0000,0000,,Was willst du, wenn du der Stärkste bist?
+Dialogue: 0,0:16:09.66,0:16:15.20,Default,Ren,0000,0000,0000,,Ich will der Stärkste sein …\Nu-und die Welt …
+Dialogue: 0,0:16:17.62,0:16:19.08,Default,Ren,0000,0000,0000,,retten!
+Dialogue: 0,0:16:19.67,0:16:22.59,Default,Ren,0000,0000,0000,,Ja, ich bin der auserwählte Held,
+Dialogue: 0,0:16:22.59,0:16:25.92,Default,Ren,0000,0000,0000,,der Held des Schwertes,\Nder die Welt retten wird!
+Dialogue: 0,0:16:25.92,0:16:28.30,Default,Ren,0000,0000,0000,,Nimm das!
+Dialogue: 0,0:16:29.68,0:16:32.18,Default,Eclair,0000,0000,0000,,Das ist eine Mission,\Ndie dir von anderen gegeben wurde.
+Dialogue: 0,0:16:32.68,0:16:35.10,Default,Eclair,0000,0000,0000,,Ich möchte wissen,\Nwas du selbst willst!
+Dialogue: 0,0:16:40.52,0:16:44.52,Default,Eclair,0000,0000,0000,,Dein Ziel muss feststehen.\NSonst geht jeder Angriff ins Leere.
+Dialogue: 0,0:16:49.74,0:16:53.20,Default,Eclair,0000,0000,0000,,Mir scheint, du hast kein einziges Ziel.
+Dialogue: 0,0:16:53.20,0:16:56.83,Default,Eclair,0000,0000,0000,,Und mit dieser Gesinnung willst du\Nmich besiegen? Lächerlich!
+Dialogue: 0,0:16:58.04,0:16:59.91,Default,Ren,0000,0000,0000,,Sei doch still …
+Dialogue: 0,0:16:59.91,0:17:02.29,Default,Ren,0000,0000,0000,,Halt die Klappe!
+Dialogue: 0,0:17:10.01,0:17:13.18,Default,Ren,0000,0000,0000,,Ich bin der Stärkste …
+Dialogue: 0,0:17:28.28,0:17:30.95,Default,Ren,0000,0000,0000,,Und um diese Stärke zu erlangen, …
+Dialogue: 0,0:17:31.70,0:17:33.57,Default,Ren,0000,0000,0000,,werde ich alles erlangen …
+Dialogue: 0,0:17:42.50,0:17:44.79,Default,Ren,0000,0000,0000,,und verschlingen …
+Dialogue: 0,0:17:45.75,0:17:47.21,Default,Naofumi,0000,0000,0000,,Verschlingen?
+Dialogue: 0,0:17:47.21,0:17:52.55,Internal,Naofumi,0000,0000,0000,,Mein Curse ist Zorn und\NRens ist Habgier … und Völlerei?!
+Dialogue: 0,0:17:52.93,0:17:55.14,Internal,Naofumi,0000,0000,0000,,Es ist wie bei den sieben Todsünden!
+Dialogue: 0,0:17:56.97,0:17:58.43,Default,Eclair,0000,0000,0000,,Du leidest …
+Dialogue: 0,0:18:05.48,0:18:07.52,Default,Eclair,0000,0000,0000,,Lass mich dich davon erlösen!
+Dialogue: 0,0:18:13.91,0:18:17.20,Default,Eclair,0000,0000,0000,,Hengen-Musō-Schwerttechnik!\NMehrschichtiger Vernichtungsschlag!
+Dialogue: 0,0:18:42.35,0:18:44.02,Default,Mann B,0000,0000,0000,,Haben wir euch!
+Dialogue: 0,0:18:44.02,0:18:45.31,Internal,Ren,0000,0000,0000,,Das sind die von neulich!
+Dialogue: 0,0:18:45.31,0:18:47.52,Default,Naofumi,0000,0000,0000,,Warum seid ihr noch am Leben?!
+Dialogue: 0,0:18:47.52,0:18:51.90,Default,Mann A,0000,0000,0000,,Der Held des Schildes ist auch da? Jetzt kommt\Ndie Rache, uns einmal getötet zu haben!
+Dialogue: 0,0:18:52.24,0:18:54.70,Internal,Naofumi,0000,0000,0000,,Mist. Ausgerechnet jetzt?!
+Dialogue: 0,0:18:54.70,0:18:56.74,Internal,Naofumi,0000,0000,0000,,Wir werden noch alle\Nzusammen vernichtet.
+Dialogue: 0,0:18:56.74,0:18:59.33,Default,Mann A,0000,0000,0000,,Sterbt, vier Helden!
+Dialogue: 0,0:19:05.83,0:19:07.21,Default,Motoyasu,0000,0000,0000,,Burst Lance!
+Dialogue: 0,0:19:12.01,0:19:14.01,Default,Mann A,0000,0000,0000,,D-Das glaub ich jetzt nicht!
+Dialogue: 0,0:19:15.13,0:19:16.59,Default,Naofumi,0000,0000,0000,,Motoyasu …
+Dialogue: 0,0:19:17.34,0:19:19.30,Default,Motoyasu,0000,0000,0000,,Du bist der Nächste.
+Dialogue: 0,0:19:20.60,0:19:21.51,Default,Naofumi,0000,0000,0000,,Er ist schnell!
+Dialogue: 0,0:19:37.41,0:19:40.78,Default,Naofumi,0000,0000,0000,,Ich verstehe. Das sind ihre Seelen.
+Dialogue: 0,0:19:41.16,0:19:42.29,Default,Naofumi,0000,0000,0000,,Raphtalia.
+Dialogue: 0,0:19:42.29,0:19:42.74,Default,Raphtalia,0000,0000,0000,,Ja!
+Dialogue: 0,0:19:43.24,0:19:45.20,Default,Raphtalia,0000,0000,0000,,Geisterschwert: Seelenlöschung!
+Dialogue: 0,0:19:46.08,0:19:48.46,Default,S'yne,0000,0000,0000,,Ich hätte nie gedacht,\Ndass sie besiegt werden.
+Dialogue: 0,0:19:50.46,0:19:51.92,Default,Naofumi,0000,0000,0000,,Aber trotzdem …
+Dialogue: 0,0:19:54.17,0:19:57.47,Default,Motoyasu,0000,0000,0000,,Alle Feinde meines Schwiegervaters\Nmüssen sterben!
+Dialogue: 0,0:19:57.84,0:20:00.93,Default,Naofumi,0000,0000,0000,,Motoyasu, was ist das für eine Stärke?
+Dialogue: 0,0:20:00.93,0:20:04.39,Default,Motoyasu,0000,0000,0000,,Schwiegervater, deine Worte\Nwaren absolut richtig!
+Dialogue: 0,0:20:04.77,0:20:09.10,Default,Naofumi,0000,0000,0000,,Du meinst, du hast die Stärkungsmethoden\Nausprobiert, die ich dir beigebracht habe?
+Dialogue: 0,0:20:10.81,0:20:12.32,Default,Ren,0000,0000,0000,,Stark …
+Dialogue: 0,0:20:23.16,0:20:25.04,Default,Eclair,0000,0000,0000,,Willst du mit uns stark werden?
+Dialogue: 0,0:20:28.41,0:20:31.42,Default,Eclair,0000,0000,0000,,Ich verstehe, warum du so sehr leidest.
+Dialogue: 0,0:20:31.42,0:20:35.76,Default,Eclair,0000,0000,0000,,Du willst doch nicht wirklich\Nan einem Ort wie diesem verrotten.
+Dialogue: 0,0:20:35.76,0:20:38.63,Default,Eclair,0000,0000,0000,,Aber du weißt nicht,\Nwas du tun sollst.
+Dialogue: 0,0:20:39.38,0:20:42.93,Default,Eclair,0000,0000,0000,,Wenn du dein verkommenes Selbst\Nhinter dir lässt und stärker wirst,
+Dialogue: 0,0:20:42.93,0:20:45.47,Default,Eclair,0000,0000,0000,,kommt das, was du verloren hast,\Nnicht mehr zurück.
+Dialogue: 0,0:20:46.02,0:20:49.02,Default,Eclair,0000,0000,0000,,Deshalb solltest du für alles,\Nwas du verloren hast,
+Dialogue: 0,0:20:49.02,0:20:51.10,Default,Eclair,0000,0000,0000,,weiterleben und kämpfen.
+Dialogue: 0,0:20:54.44,0:20:56.99,Default,Eclair,0000,0000,0000,,Du bist jetzt schwach, …
+Dialogue: 0,0:20:58.32,0:21:00.11,Default,Eclair,0000,0000,0000,,aber du hast es auch.
+Dialogue: 0,0:21:02.37,0:21:04.33,Default,Eclair,0000,0000,0000,,Ein Stück von Stärke.
+Dialogue: 0,0:21:10.92,0:21:14.42,Default,Eclair,0000,0000,0000,,Lass uns aus diesem Stück\Ngemeinsam mehr machen!
+Dialogue: 0,0:21:15.92,0:21:19.76,Internal,Ren,0000,0000,0000,,Ich dachte immer,\Nich würde es allein schaffen.
+Dialogue: 0,0:21:27.22,0:21:30.23,Default,Eclair,0000,0000,0000,,Du wirst einen Grund finden,\Nstark zu werden.
+Dialogue: 0,0:21:32.81,0:21:35.69,Default,Eclair,0000,0000,0000,,Ich brauchte auch jemanden,\Nmit dem ich trainieren kann.
+Dialogue: 0,0:21:39.40,0:21:41.32,Default,Filo,0000,0000,0000,,Geht es dir gut, Meister?
+Dialogue: 0,0:21:41.32,0:21:43.28,Default,Motoyasu,0000,0000,0000,,Filoooo!
+Dialogue: 0,0:21:47.41,0:21:49.79,Default,Atla,0000,0000,0000,,Das war ein schrecklicher Schrei.
+Dialogue: 0,0:21:49.79,0:21:52.46,Default,Fohl,0000,0000,0000,,Der Held des Speers\Nist wirklich seltsam.
+Dialogue: 0,0:22:05.01,0:22:12.23,Credits,CREDITS,0000,0000,0000,,{\blur2\fad(450,450)}Übersetzung: Michael Ebersberger\NSpotting: Michael Gohl
+Dialogue: 0,0:22:12.52,0:22:19.73,Credits,CREDITS,0000,0000,0000,,{\blur2\fad(450,450)}Revision & Typeset: Mia Herkt\NQualitätskontrolle: Jacqueline Philippi
+Dialogue: 0,0:22:20.03,0:22:23.49,Credits,CREDITS,0000,0000,0000,,{\blur2\fad(450,450)}Projektleitung: Tobias Philippi
+Dialogue: 0,0:23:36.23,0:23:40.27,EpNext(fad375;0),,0000,0000,0000,,{\fad(375,0)}Das Mädchen und der Drache
+

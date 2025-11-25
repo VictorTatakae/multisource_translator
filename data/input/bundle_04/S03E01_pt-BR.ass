@@ -1,0 +1,382 @@
+[Script Info]
+Title: [Erai-raws] Português (Brasil)
+ScaledBorderAndShadow: yes
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Yuusha-Main,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: Yuusha-Main-Top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0040,0040,0015,0
+Style: Yuusha-Italics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,0
+Style: Yuusha-Italics-Top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,1,8,0040,0040,0015,0
+Style: Yuusha-Flashback,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: Yuusha-Flashback-Top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,-1,0,0,0,100,100,0,0,1,2,1,8,0040,0040,0015,1
+Style: Yuusha-Flashback-Italics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,-1,-1,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: Yuusha-Flashback-Italics-Top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,-1,-1,0,0,100,100,0,0,1,2,1,8,0040,0040,0015,1
+Style: Yuusha-Flashback-Inside,Trebuchet MS,22,&H00CCCCCC,&H000000FF,&H00400000,&H00400000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: Yuusha-Flashback-Inside-Italics,Trebuchet MS,22,&H00CCCCCC,&H000000FF,&H00400000,&H00400000,-1,-1,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: Yuusha-EpTitle,Times New Roman,18,&H00F3F4F2,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,0005,0005,0282,1
+Style: Default,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: Italics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,0
+Style: Top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0040,0040,0015,1
+Style: Top Italics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,1,8,0040,0040,0015,1
+Style: Flashback,Trebuchet MS,22,&H00FBFBFE,&H000000FF,&H005C0718,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,0
+Style: Flashback Italics,Trebuchet MS,22,&H00FBFBFE,&H000000FF,&H005C0718,&H00000000,-1,-1,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,0
+Style: Flashback Top,Trebuchet MS,22,&H00FBFBFE,&H000000FF,&H005C0718,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0040,0040,0015,0
+Style: Flashback Top Italics,Trebuchet MS,22,&H00FBFBFE,&H000000FF,&H005C0718,&H00000000,-1,-1,0,0,100,100,0,0,1,2,1,8,0040,0040,0015,0
+Style: sign_81788_789_Walking_Over_Cor,Times New Roman,20,&H00F3F4F2,&H000000FF,&H000A0A09,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0200,1
+Style: sign_3005_15_The_Records_of_t,Times New Roman,16,&H007C87A3,&H000000FF,&H005E5682,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0030,0030,0020,1
+Style: sign_1787_24_Pekkul_Kigurumi,Trebuchet MS,16,&H05FFFFFF,&H000000FF,&H4BA1B8B6,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,1,0030,0030,0020,1
+Style: sign_5878_69_The_Rising_of_th,Times New Roman,30,&H00712B7A,&H000000FF,&H00D49CD8,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0030,0030,0020,1
+Style: sign_6006_70_Episode_1__A_New,Times New Roman,16,&H00F3F4F2,&H000000FF,&H960A0A09,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,1,0030,0030,0020,1
+Style: sign_22640_194_If_a_______summo,Times New Roman,15,&H00000000,&H000000FF,&H00232E31,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0030,0030,0020,1
+Style: sign_904_11_tl_dr___don_t_ca,Arial,15,&H05212918,&H000000FF,&H19A1B8B6,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,1,0030,0030,0020,1
+Style: sign_1870_10_Illustration__Su,Georgia,8,&H05FFFFFF,&H000000FF,&H19000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,1,0030,0030,0020,1
+Style: sign_34289_276_Thank_you__,Arial,25,&H05434643,&H000000FF,&H19A1B8B6,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,9,0030,0030,0020,1
+Style: Sign,Tahoma,22,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0040,0040,0015,1
+Style: Ata,Times New Roman,10,&H00FEFCFF,&H000000FF,&H00928485,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,0005,0005,0015,1
+Style: Ata 2,Times New Roman,10,&H00FEFCFF,&H000000FF,&H00071F35,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,0005,0005,0015,1
+Style: Marca,Times New Roman,12,&H00FEFCFF,&H000000FF,&H00071F35,&H00000000,0,0,0,0,100,100,0,0,1,2,0,7,0244,0341,0045,1
+Style: Condições,Times New Roman,12,&H006F7C83,&H000000FF,&H00071F35,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,0005,0005,0015,1
+Style: Invocar,Times New Roman,12,&H00FEFCFF,&H000000FF,&H00071F35,&H00000000,0,0,0,0,100,100,0,0,1,2,0,7,0215,0380,0235,1
+Style: Escudo,Times New Roman,15,&H00FEFCFF,&H000000FF,&H0088948A,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0005,0005,0015,1
+Style: Ata 3,Times New Roman,12,&H00FEFCFF,&H000000FF,&H0088948A,&H00000000,0,0,0,0,100,100,0,0,1,1,0,8,0005,0005,0015,1
+Style: Desbloqueado,Times New Roman,15,&H00FEFCFF,&H000000FF,&H0088948A,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,1,0005,0005,0015,1
+Style: Árvore,Times New Roman,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,0005,0005,0015,1
+Style: Vender,Times New Roman,16,&H00FFFFFF,&H000000FF,&H00A1B8B6,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,1,0030,0030,0020,1
+Style: sign_5955_39_Escravo_A_obtido 2,Trebuchet MS,12,&H00FFFFFF,&H000000FF,&H0008100C,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0005,0005,0170,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:14.03,0:00:16.07,Yuusha-Main,MC,0000,0000,0000,,O Time Rockvalley acabou\Nde entrar na arena,
+Dialogue: 0,0:00:16.07,0:00:20.29,Yuusha-Main,MC,0000,0000,0000,,e já estão com dificuldades\Ncontra a veterana Família Topak!
+Dialogue: 0,0:00:26.17,0:00:29.88,Yuusha-Main,Topak A,0000,0000,0000,,Tava aqui pensando como\Nseriam e eles não são de nada!
+Dialogue: 0,0:00:29.88,0:00:32.05,Yuusha-Main,Topak B,0000,0000,0000,,Vamos acabar com isso!
+Dialogue: 0,0:00:32.38,0:00:37.39,Yuusha-Main,MC,0000,0000,0000,,O Time Rockvalley vai\Nconseguir sair dessa?!
+Dialogue: 0,0:00:52.32,0:00:58.66,Sign,sign,0000,0000,0000,,{\bord0\fsp2\fnTimes New Roman\pos(320,280)\c&HDED1E8&}Os Heróis ascendem novamente na Temporada 3
+Dialogue: 0,0:01:05.58,0:01:14.92,sign_5878_69_The_Rising_of_th,sign,0000,0000,0000,,{\bord1\3c&HD49CD8&\3a&HC8&\shad1\4c&H000000&\4a&HC8&\c&HC1B0C9&\t(1,110,\c&HF6FFFB&)\t(235,611,\c&H9263F2&)}The Rising of the Shield Hero
+Dialogue: 0,0:02:30.29,0:02:35.84,sign_6006_70_Episode_1__A_New,sign,0000,0000,0000,,{\blur2\fad(550,596)\pos(39,315)\3c&H0A0A09&\3a&H7D&}Episódio 1\h\h\h\hO Coliseu das Trevas
+Dialogue: 0,0:02:32.33,0:02:34.92,Yuusha-Italics-Top,Naofumi,0000,0000,0000,,Meu nome é Iwatani Naofumi.
+Dialogue: 0,0:02:34.92,0:02:37.42,Yuusha-Italics-Top,Naofumi,0000,0000,0000,,Fui enviado do Japão moderno\Npara outro mundo como
+Dialogue: 0,0:02:37.42,0:02:42.93,Yuusha-Italics-Top,Naofumi,0000,0000,0000,,o Herói de Escudo para lutar contra as Ondas\Nque trazem a calamidade para este mundo.
+Dialogue: 0,0:02:43.39,0:02:49.35,Yuusha-Italics-Top,Naofumi,0000,0000,0000,,Mas como o Espírito da Tartaruga, uma das quatro\NFeras Guardiãs que protegem este mundo, reviveu,
+Dialogue: 0,0:02:49.35,0:02:51.69,Yuusha-Italics-Top,Naofumi,0000,0000,0000,,as Ondas não acontecerão por um tempo.
+Dialogue: 0,0:02:52.06,0:02:56.11,Yuusha-Italics,Naofumi,0000,0000,0000,,As Feras Guardiãs usam a energia\Nde almas coletadas ao matar pessoas
+Dialogue: 0,0:02:56.11,0:02:58.24,Yuusha-Italics,Naofumi,0000,0000,0000,,para parar o acontecimento das Ondas.
+Dialogue: 0,0:03:04.83,0:03:08.12,Yuusha-Italics,Naofumi,0000,0000,0000,,Nós derrotamos o Espírito da Tartaruga,\Nentão a Fênix,
+Dialogue: 0,0:03:08.12,0:03:11.54,Yuusha-Italics,Naofumi,0000,0000,0000,,a próxima Fera Guardiã,\Ndeveria reviver imediatamente.
+Dialogue: 0,0:03:13.50,0:03:17.34,Yuusha-Italics,Naofumi,0000,0000,0000,,Contudo, a energia que pegamos\Nde volta do Kyo criou uma barreira
+Dialogue: 0,0:03:17.34,0:03:20.76,Yuusha-Italics,Naofumi,0000,0000,0000,,que nos dá três meses e meio de\Ntempo até o retorno da Fênix.
+Dialogue: 0,0:03:21.43,0:03:25.43,Yuusha-Italics,Naofumi,0000,0000,0000,,Eu vou ter que usar esse tempo para\Naumentar as defesas de minhas terras
+Dialogue: 0,0:03:25.43,0:03:27.93,Yuusha-Italics,Naofumi,0000,0000,0000,,e me preparar para derrotar a Fênix.
+Dialogue: 0,0:03:28.64,0:03:34.06,Yuusha-Italics,Naofumi,0000,0000,0000,,Porém, quando lutei com o Kyo,\Na Aura de Sacrifício nos colocou uma maldição.
+Dialogue: 0,0:03:34.06,0:03:38.65,Yuusha-Italics,Naofumi,0000,0000,0000,,Eu, Raphtalia e Filo tivemos um\Ngrande decréscimo em nossos status.
+Dialogue: 0,0:03:40.99,0:03:44.11,Yuusha-Main,Raphtalia,0000,0000,0000,,Lowhirot, Haikazuya, Mideus...
+Dialogue: 0,0:03:44.53,0:03:48.20,Yuusha-Main,Raphtalia,0000,0000,0000,,Por que os exércitos que se juntaram para\Nderrotar o Espírito da Tartaruga ainda estão lá?
+Dialogue: 0,0:03:49.66,0:03:52.62,Yuusha-Main,Raphtalia,0000,0000,0000,,Aquelas bandeiras... São de Faubrey.
+Dialogue: 0,0:03:52.87,0:03:56.88,Yuusha-Main,Rishia,0000,0000,0000,,Por que o país que não participou\Nda caça à tartaruga está aqui?
+Dialogue: 0,0:03:57.13,0:04:02.47,Yuusha-Italics,Naofumi,0000,0000,0000,,Desde então, eu não pude usar a Aura\Nde Liberação que a Ost me ensinou.
+Dialogue: 0,0:04:02.47,0:04:04.64,Yuusha-Italics,Naofumi,0000,0000,0000,,Não sei nem se conseguirei usar de novo.
+Dialogue: 0,0:04:05.22,0:04:08.14,Yuusha-Italics,Naofumi,0000,0000,0000,,Eu sou o escudo, o Motoyasu é a lança,
+Dialogue: 0,0:04:08.14,0:04:10.52,Yuusha-Italics,Naofumi,0000,0000,0000,,Ren é a espada e o Itsuki, o arco.
+Dialogue: 0,0:04:10.98,0:04:16.31,Yuusha-Italics,Naofumi,0000,0000,0000,,Precisamos confiar na força de cada um\Npara que fiquemos mais fortes.
+Dialogue: 0,0:04:18.73,0:04:20.28,Yuusha-Main,Naofumi,0000,0000,0000,,Desaparecidos?
+Dialogue: 0,0:04:20.69,0:04:24.03,Yuusha-Main,Mirelia,0000,0000,0000,,Os três heróis lidaram com a Onda
+Dialogue: 0,0:04:24.03,0:04:28.24,Yuusha-Main,Mirelia,0000,0000,0000,,que aconteceu depois que você\Nfoi mandado para outro mundo.
+Dialogue: 0,0:04:28.24,0:04:33.12,Yuusha-Main,Naofumi,0000,0000,0000,,É a Onda que aconteceu artificialmente\Npor lá por obra do Kyo, certo?
+Dialogue: 0,0:04:33.12,0:04:35.71,Yuusha-Main,Mirelia,0000,0000,0000,,Até aí ficou tudo bem,
+Dialogue: 0,0:04:35.71,0:04:40.42,Yuusha-Main,Mirelia,0000,0000,0000,,mas é possível que estejam se sentindo responsáveis\Npelo o que houve e não sabemos aonde foram.
+Dialogue: 0,0:04:40.84,0:04:42.84,Yuusha-Main,Naofumi,0000,0000,0000,,Aqueles idiotas...
+Dialogue: 0,0:04:42.84,0:04:46.76,Yuusha-Main,Mirelia,0000,0000,0000,,Agora que a Fênix está para reviver,
+Dialogue: 0,0:04:46.76,0:04:51.27,Yuusha-Main,Mirelia,0000,0000,0000,,ter mesmo um herói desaparecido\Njá seria um grande problema.
+Dialogue: 0,0:04:52.64,0:04:55.35,Yuusha-Main,Mirelia,0000,0000,0000,,As Ondas de Catástrofe,\Nas Feras Guardiãs...
+Dialogue: 0,0:04:55.35,0:04:59.52,Yuusha-Main,Mirelia,0000,0000,0000,,Eu só consigo ficar triste pelo povo\Nque será envolvido em tudo isso.
+Dialogue: 0,0:04:59.98,0:05:07.24,Yuusha-Main,Mirelia,0000,0000,0000,,Iwatani-sama, como Herói de Escudo,\Npor favor, nos ajude.
+Dialogue: 0,0:05:08.12,0:05:12.75,Yuusha-Main,Naofumi,0000,0000,0000,,Não precisa me pedir. Eu vou lutar\Npara proteger meu território.
+Dialogue: 0,0:05:12.75,0:05:14.46,Yuusha-Main,Naofumi,0000,0000,0000,,Mas e você?
+Dialogue: 0,0:05:14.46,0:05:17.17,Yuusha-Main,Naofumi,0000,0000,0000,,As três nações e Faubrey\Nestavam espreitando seu país.
+Dialogue: 0,0:05:17.50,0:05:21.80,Yuusha-Main,Naofumi,0000,0000,0000,,Como rainha de Melromarc, isso também\Né uma grande preocupação, não?
+Dialogue: 0,0:05:22.88,0:05:26.88,Yuusha-Main,Mirelia,0000,0000,0000,,Depois da derrota do Espírito da Tartaruga,\NFaubrey colocou seus soldados a postos por perto
+Dialogue: 0,0:05:26.88,0:05:29.60,Yuusha-Main,Mirelia,0000,0000,0000,,para ser o que chamam\Nde "esforços de socorro".
+Dialogue: 0,0:05:29.60,0:05:32.85,Yuusha-Main,Mirelia,0000,0000,0000,,As três nações estão receosas e mantiveram\Nseus soldados por perto também.
+Dialogue: 0,0:05:33.18,0:05:37.31,Yuusha-Main,Mirelia,0000,0000,0000,,Melromarc e essas nações são aliadas.
+Dialogue: 0,0:05:37.85,0:05:40.27,Yuusha-Main,Mirelia,0000,0000,0000,,Pelo menos por ora.
+Dialogue: 0,0:05:48.49,0:05:50.41,Yuusha-Main,Filo,0000,0000,0000,,Ah, Mel-chan!
+Dialogue: 0,0:05:52.45,0:05:53.95,Yuusha-Main,Melty,0000,0000,0000,,Mas que coisa!
+Dialogue: 0,0:05:56.12,0:05:57.50,Yuusha-Main,Filo,0000,0000,0000,,Há quanto tempo!
+Dialogue: 0,0:05:59.08,0:06:01.50,Yuusha-Main,Melty,0000,0000,0000,,Você parece ótima, Filo-chan.
+Dialogue: 0,0:06:01.50,0:06:03.50,Yuusha-Main,Melty,0000,0000,0000,,Desculpa, Raphtalia-san.
+Dialogue: 0,0:06:04.30,0:06:08.13,Yuusha-Main,Melty,0000,0000,0000,,Nossa religião nacional mudou sua\Nadoração dos três para quatro heróis
+Dialogue: 0,0:06:08.13,0:06:12.22,Yuusha-Main,Melty,0000,0000,0000,,e mesmo assim muita gente ainda não\Ngosta do Naofumi e dos demi-humanos.
+Dialogue: 0,0:06:12.47,0:06:14.81,Yuusha-Main,Raphtalia,0000,0000,0000,,Está tudo bem.
+Dialogue: 0,0:06:15.06,0:06:18.39,Yuusha-Main,Melty,0000,0000,0000,,Minha mãe quer que eles\Nsaiam de suas posições,
+Dialogue: 0,0:06:18.39,0:06:22.36,Yuusha-Main,Melty,0000,0000,0000,,mas como eram os homens mais confiáveis\Ndo meu pai, parece que vai ser complicado.
+Dialogue: 0,0:06:22.36,0:06:24.53,Yuusha-Main,Raphtalia,0000,0000,0000,,Entendi...
+Dialogue: 0,0:06:27.07,0:06:30.03,Yuusha-Main,Naofumi,0000,0000,0000,,O que chamam de Heróis das\NArmas Vassalas deste mundo...
+Dialogue: 0,0:06:30.03,0:06:32.07,Yuusha-Main,Naofumi,0000,0000,0000,,Os Sete Heróis Estelares, não é?
+Dialogue: 0,0:06:32.07,0:06:33.62,Yuusha-Main,Naofumi,0000,0000,0000,,E eles?
+Dialogue: 0,0:06:33.87,0:06:36.45,Yuusha-Main,Mirelia,0000,0000,0000,,Eles devem estar atuando\Npor aí em outras regiões.
+Dialogue: 0,0:06:36.45,0:06:40.00,Yuusha-Main,Mirelia,0000,0000,0000,,Mas não conseguimos\Ncontatar a maioria deles.
+Dialogue: 0,0:06:40.37,0:06:41.83,Yuusha-Main,Naofumi,0000,0000,0000,,Como assim?
+Dialogue: 0,0:06:42.25,0:06:47.09,Yuusha-Main,Mirelia,0000,0000,0000,,Estamos investigando, mas não\Nachamos nenhuma pista boa.
+Dialogue: 0,0:06:52.39,0:06:57.18,Yuusha-Main,Mirelia,0000,0000,0000,,O único que temos a localização\Né o Herói de Cajado.
+Dialogue: 0,0:06:57.52,0:06:59.18,Yuusha-Main,Naofumi,0000,0000,0000,,Herói de Cajado?
+Dialogue: 0,0:06:59.94,0:07:01.65,Yuusha-Main,Naofumi,0000,0000,0000,,Onde ele está?
+Dialogue: 0,0:07:09.70,0:07:11.95,Yuusha-Main,Mirelia,0000,0000,0000,,Aqui em Melromarc.
+Dialogue: 0,0:07:12.20,0:07:13.49,Yuusha-Main,Naofumi,0000,0000,0000,,O quê?
+Dialogue: 0,0:07:13.49,0:07:14.91,Yuusha-Main,Mirelia,0000,0000,0000,,Iwatani-sama,
+Dialogue: 0,0:07:17.16,0:07:19.33,Yuusha-Main,Mirelia,0000,0000,0000,,pode me acompanhar?
+Dialogue: 0,0:07:20.25,0:07:22.37,Yuusha-Main,Mirelia,0000,0000,0000,,Tem algo que quero lhe mostrar.
+Dialogue: 0,0:07:23.58,0:07:25.84,Yuusha-Main,Filo,0000,0000,0000,,Você vai a algum lugar, Mel-chan?
+Dialogue: 0,0:07:25.84,0:07:27.76,Yuusha-Main,Melty,0000,0000,0000,,Sim. Para Seyaette.
+Dialogue: 0,0:07:28.01,0:07:31.26,Yuusha-Main,Filo,0000,0000,0000,,É perto do território do meu mestre?
+Dialogue: 0,0:07:31.26,0:07:31.93,Yuusha-Main,Melty,0000,0000,0000,,Sim!
+Dialogue: 0,0:07:31.93,0:07:35.76,Yuusha-Main,Filo,0000,0000,0000,,Então a gente vai poder\Nbrincar de novo! Eba!
+Dialogue: 0,0:07:37.10,0:07:41.52,Yuusha-Main,Melty,0000,0000,0000,,A Eclair está sofrendo para governar\Nsuas terras. Preciso ajudá-la.
+Dialogue: 0,0:07:41.52,0:07:44.10,Yuusha-Main,Raphtalia,0000,0000,0000,,Você é muito atarefada,\Napesar de ser uma princesa.
+Dialogue: 0,0:07:44.10,0:07:46.23,Yuusha-Main,Melty,0000,0000,0000,,Esse é o meu trabalho!
+Dialogue: 0,0:07:46.44,0:07:49.44,Yuusha-Main,Melty,0000,0000,0000,,Nós vamos terminar as\Nmalas e partir hoje mesmo!
+Dialogue: 0,0:07:49.44,0:07:50.49,Yuusha-Main,Melty,0000,0000,0000,,Vamos nos apressar!
+Dialogue: 0,0:07:52.24,0:07:54.66,Yuusha-Main,Shadow,0000,0000,0000,,Entendido, eu diria.
+Dialogue: 0,0:07:55.24,0:07:56.53,Yuusha-Main,Filo,0000,0000,0000,,Diria?
+Dialogue: 0,0:07:58.29,0:07:59.62,Yuusha-Main,Naofumi,0000,0000,0000,,Que isso?
+Dialogue: 0,0:07:59.95,0:08:03.12,Yuusha-Main,Mirelia,0000,0000,0000,,Recuperamos o corpo do\NEspírito da Tartaruga.
+Dialogue: 0,0:08:03.46,0:08:05.92,Yuusha-Main,Naofumi,0000,0000,0000,,Você não deixa nada passar, não é?
+Dialogue: 0,0:08:07.25,0:08:07.88,sign_1787_24_Pekkul_Kigurumi,sign,0000,0000,0000,,{\fs12\an2\fad(195,1)\3c&H59998C&\bord2\3a&H6A&\pos(304,221)}Juntando com Escudo de Coração do Espírito da Tartaruga
+Dialogue: 0,0:08:08.30,0:08:08.75,sign_1787_24_Pekkul_Kigurumi,sign,0000,0000,0000,,{\fad(188,1)\fs12\an2\3c&H7E95D4&\bord2\3a&H6A&\pos(319.111,213.111)}Um novo escudo foi desbloqueado
+Dialogue: 0,0:08:08.92,0:08:09.67,sign_5955_39_Escravo_A_obtido 2,sign,0000,0000,0000,,{\fad(235,56)\fs12\an2\fad(320,1)\pos(329.778,178.556)\3c&H7E95D4&\bord2\3a&H6A&}Receita Farmacológica Milagrosa
+Dialogue: 0,0:08:09.25,0:08:09.67,sign_1787_24_Pekkul_Kigurumi,sign,0000,0000,0000,,{\fs12\an2\fad(320,1)\3c&H7E95D4&\bord2\3a&H6A&\pos(323.556,232.778)}Escudo da Árvore Sagrada do Espírito da Tartaruga
+Dialogue: 0,0:08:11.63,0:08:13.93,Yuusha-Italics,Naofumi,0000,0000,0000,,Um presente final da Ost?
+Dialogue: 0,0:08:21.35,0:08:27.40,Yuusha-Main,Mirelia,0000,0000,0000,,Iwatani-sama, isso é algo bem\Ndifícil para eu dizer, mas a Malty...
+Dialogue: 0,0:08:27.40,0:08:31.86,Yuusha-Main,Mirelia,0000,0000,0000,,Ahem, a Biscate também sumiu.
+Dialogue: 0,0:08:32.86,0:08:36.20,Yuusha-Main,Mirelia,0000,0000,0000,,Ela foi vista perto da fronteira ao norte.
+Dialogue: 0,0:08:36.45,0:08:37.70,Yuusha-Main,Naofumi,0000,0000,0000,,Ao norte?
+Dialogue: 0,0:08:37.70,0:08:43.16,Yuusha-Main,Mirelia,0000,0000,0000,,Tome cuidado.\NEla pode estar tramando algo ruim.
+Dialogue: 0,0:08:44.92,0:08:48.59,Yuusha-Main,Trash,0000,0000,0000,,Maldito Herói de Escudo!\NO que faz aqui?!
+Dialogue: 0,0:08:55.51,0:08:58.14,Yuusha-Main,Naofumi,0000,0000,0000,,Não acredito que ele é o Herói de Cajado.
+Dialogue: 0,0:09:16.78,0:09:17.78,Yuusha-Main,Elhart,0000,0000,0000,,Moleque!
+Dialogue: 0,0:09:17.78,0:09:20.20,Yuusha-Main,Naofumi,0000,0000,0000,,Chefe, está dando duro?
+Dialogue: 0,0:09:24.62,0:09:29.29,Yuusha-Main,Elhart,0000,0000,0000,,Entendi... Vocês passaram por maus bocados,\Ndesde o Espírito da Tartaruga até ir a outro mundo.
+Dialogue: 0,0:09:29.75,0:09:30.79,Yuusha-Main,Naofumi,0000,0000,0000,,É.
+Dialogue: 0,0:09:31.55,0:09:33.42,sign_5955_39_Escravo_A_obtido 2,sign,0000,0000,0000,,{\fad(312,1)\fs12\an2\pos(320,180)\fad(320,1)}Um efeito de status está diminuindo seu status.
+Dialogue: 0,0:09:37.55,0:09:38.64,Yuusha-Main,Elhart,0000,0000,0000,,Moleque?
+Dialogue: 0,0:09:39.76,0:09:41.93,Yuusha-Main,Elhart,0000,0000,0000,,O que foi?\NVocê está meio perdido.
+Dialogue: 0,0:09:42.14,0:09:44.02,Yuusha-Main,Naofumi,0000,0000,0000,,Não é nada.
+Dialogue: 0,0:09:44.02,0:09:45.52,Yuusha-Main,Naofumi,0000,0000,0000,,Não se preocupe.
+Dialogue: 0,0:09:45.52,0:09:47.77,Yuusha-Main,Naofumi,0000,0000,0000,,Aliás, queria pedir uma ajuda.
+Dialogue: 0,0:09:50.11,0:09:52.36,Yuusha-Main,Naofumi,0000,0000,0000,,Esse é o equipamento que usei lá.
+Dialogue: 0,0:09:52.36,0:09:54.44,Yuusha-Main,Naofumi,0000,0000,0000,,Eu não consigo mais usar\Ndepois que vim para cá.
+Dialogue: 0,0:09:54.44,0:09:57.74,Yuusha-Main,Elhart,0000,0000,0000,,Que raios é isso?\NEstá bizarro mesmo.
+Dialogue: 0,0:09:57.74,0:10:00.49,Yuusha-Main,Raphtalia,0000,0000,0000,,Algo de errado, Naofumi-sama?
+Dialogue: 0,0:10:00.49,0:10:03.16,Yuusha-Main,Naofumi,0000,0000,0000,,Não, só acho que ficou bom em você.
+Dialogue: 0,0:10:03.83,0:10:06.41,Yuusha-Main,Naofumi,0000,0000,0000,,E o status era mais alto também.
+Dialogue: 0,0:10:06.87,0:10:10.33,Yuusha-Main,Elhart,0000,0000,0000,,Então quer que seja usável\Nneste mundo também?
+Dialogue: 0,0:10:10.33,0:10:12.29,Yuusha-Main,Naofumi,0000,0000,0000,,E faça o mais barato possível.
+Dialogue: 0,0:10:12.29,0:10:14.34,Yuusha-Main,Elhart,0000,0000,0000,,Você sempre vem com esse papo.
+Dialogue: 0,0:10:14.34,0:10:17.97,Yuusha-Main,Naofumi,0000,0000,0000,,O que acha de ir ao meu território\Npara abrir sua loja de armas?
+Dialogue: 0,0:10:17.97,0:10:20.64,Yuusha-Main,Elhart,0000,0000,0000,,Está querendo me usar mais ainda?
+Dialogue: 0,0:10:20.64,0:10:22.18,Yuusha-Main,Elhart,0000,0000,0000,,Pega leve.
+Dialogue: 0,0:10:22.18,0:10:24.26,Yuusha-Main,Naofumi,0000,0000,0000,,Eu pago 30 pratas por mês.
+Dialogue: 0,0:10:24.26,0:10:26.43,Yuusha-Main,Elhart,0000,0000,0000,,Eu ganho mais que isso hoje!
+Dialogue: 0,0:10:26.43,0:10:27.48,Yuusha-Main,Naofumi,0000,0000,0000,,25, então.
+Dialogue: 0,0:10:27.48,0:10:28.85,Yuusha-Main,Elhart,0000,0000,0000,,Por que diminuiu?
+Dialogue: 0,0:10:36.03,0:10:39.11,Yuusha-Main,Naofumi,0000,0000,0000,,Oficialmente, a adoração\Nmudou para os quatro heróis...
+Dialogue: 0,0:10:39.11,0:10:41.82,Yuusha-Main,Naofumi,0000,0000,0000,,Mas as pessoas não\Nmudam facilmente, afinal.
+Dialogue: 0,0:10:41.82,0:10:44.03,Yuusha-Main,Rishia,0000,0000,0000,,É complicado...
+Dialogue: 0,0:10:44.03,0:10:46.95,Yuusha-Main,Naofumi,0000,0000,0000,,O país ideal da Melty ainda está longe.
+Dialogue: 0,0:10:47.91,0:10:52.42,Yuusha-Main,Slave Merchant,0000,0000,0000,,Há quanto tempo,\Ngrande Herói de Escudo!
+Dialogue: 0,0:10:52.42,0:10:55.96,Yuusha-Main,Slave Merchant,0000,0000,0000,,Mas eu senti que logo viria!
+Dialogue: 0,0:10:55.96,0:10:57.01,Yuusha-Main,Naofumi,0000,0000,0000,,Tem pouco.
+Dialogue: 0,0:10:58.17,0:11:00.13,Yuusha-Main,Naofumi,0000,0000,0000,,Vejo poucos escravos.
+Dialogue: 0,0:11:00.13,0:11:01.22,Yuusha-Main,Naofumi,0000,0000,0000,,Por quê?
+Dialogue: 0,0:11:01.22,0:11:04.47,Yuusha-Main,Slave Merchant,0000,0000,0000,,Ora, não ficou sabendo?
+Dialogue: 0,0:11:04.81,0:11:09.69,Yuusha-Main,Slave Merchant,0000,0000,0000,,Esqueceu que estava\Ntentando levar de volta
+Dialogue: 0,0:11:09.69,0:11:13.48,Yuusha-Main,Slave Merchant,0000,0000,0000,,os moradores separados\Ndo vilarejo de Lurolona?
+Dialogue: 0,0:11:13.77,0:11:16.78,Yuusha-Main,Naofumi,0000,0000,0000,,Essa rainha... Não precisava disso...
+Dialogue: 0,0:11:16.78,0:11:19.03,Yuusha-Main,Naofumi,0000,0000,0000,,Eu só pensei que se vou\Nmelhorar minhas terras,
+Dialogue: 0,0:11:19.03,0:11:22.11,Yuusha-Main,Naofumi,0000,0000,0000,,seria mais fácil fazer isso\Ncom quem já era de lá.
+Dialogue: 0,0:11:22.36,0:11:26.04,Yuusha-Main,Slave Merchant,0000,0000,0000,,Os nobres e mercadores que\Npreviram que isso aconteceria,
+Dialogue: 0,0:11:26.04,0:11:31.62,Yuusha-Main,Slave Merchant,0000,0000,0000,,compraram todos os escravos da\Nregião para revender fora do país.
+Dialogue: 0,0:11:31.62,0:11:33.75,Yuusha-Main,Naofumi,0000,0000,0000,,Quanto custaria para comprá-los de volta?
+Dialogue: 0,0:11:33.96,0:11:39.51,Yuusha-Main,Slave Merchant,0000,0000,0000,,No momento, seria cerca de 30\Nmoedas de ouro por cabeça.
+Dialogue: 0,0:11:40.38,0:11:43.09,Yuusha-Main,Naofumi,0000,0000,0000,,A Raphtalia foi 30 de prata!
+Dialogue: 0,0:11:43.47,0:11:45.43,Yuusha-Main,Rishia,0000,0000,0000,,Então está dez vezes mais caro?
+Dialogue: 0,0:11:45.43,0:11:47.51,Yuusha-Main,Raphtalia,0000,0000,0000,,Na verdade, foi 31.
+Dialogue: 0,0:11:47.51,0:11:49.68,Yuusha-Main,Naofumi,0000,0000,0000,,Por que o preço está tão alto?
+Dialogue: 0,0:11:49.68,0:11:54.15,Yuusha-Main,Slave Merchant,0000,0000,0000,,Bom, negócios são bem imprevisíveis.
+Dialogue: 0,0:11:54.15,0:11:58.11,Yuusha-Main,Naofumi,0000,0000,0000,,Tá bom. Vou comprar todos\Nos escravos que sobraram.
+Dialogue: 0,0:11:58.11,0:12:00.03,Yuusha-Main,Naofumi,0000,0000,0000,,Então me passe toda\Ninformação que sabe.
+Dialogue: 0,0:12:01.24,0:12:05.78,Yuusha-Main,Slave Merchant,0000,0000,0000,,Esse é Herói de Escudo.\NEstou todo animadinho!
+Dialogue: 0,0:12:06.12,0:12:10.41,Yuusha-Main,Slave Merchant,0000,0000,0000,,Se ainda busca por demi-humanos\Ndo vilarejo de Lurolona,
+Dialogue: 0,0:12:10.41,0:12:13.87,Yuusha-Main,Slave Merchant,0000,0000,0000,,por que não vai para Zeltoble?
+Dialogue: 0,0:12:14.75,0:12:16.00,Yuusha-Main,Naofumi,0000,0000,0000,,Zeltoble?
+Dialogue: 0,0:12:18.75,0:12:22.68,Yuusha-Main,Melty,0000,0000,0000,,Você acabou de voltar e já vai para Zeltoble?\NDeve ser cansativo...
+Dialogue: 0,0:12:22.68,0:12:28.22,Yuusha-Main,Naofumi,0000,0000,0000,,Como não dá para contar com os outros heróis,\Npreciso de mais gente para defender estas terras.
+Dialogue: 0,0:12:28.22,0:12:31.98,Yuusha-Main,Keel,0000,0000,0000,,Você podia ir com o tal\Nportal em vez da carruagem!
+Dialogue: 0,0:12:31.98,0:12:35.65,Yuusha-Main,Melty,0000,0000,0000,,Você não consegue ir a um lugar que\Nnunca foi, precisa se registrar antes.
+Dialogue: 0,0:12:35.65,0:12:38.23,Yuusha-Main,Keel,0000,0000,0000,,Ah, que saco.
+Dialogue: 0,0:12:38.23,0:12:41.24,Yuusha-Main,Melty,0000,0000,0000,,Deixe os demi-humanos\Nque você conseguir comigo.
+Dialogue: 0,0:12:41.44,0:12:45.74,Yuusha-Main,Melty,0000,0000,0000,,Eu, a Eclair e a Elrasla-san vamos\Nensinar as coisas para eles.
+Dialogue: 0,0:12:45.99,0:12:49.08,Yuusha-Main,Keel,0000,0000,0000,,Eu também vou dar um\Ntreinamento duro como senpai!
+Dialogue: 0,0:12:49.08,0:12:50.66,Yuusha-Main,Naofumi,0000,0000,0000,,Ótimo. Obrigado.
+Dialogue: 0,0:12:50.66,0:12:52.75,Yuusha-Main,Filo,0000,0000,0000,,Então já vamos, Mel-chan!
+Dialogue: 0,0:12:52.75,0:12:54.04,Yuusha-Main,Melty,0000,0000,0000,,Vão com cuidado!
+Dialogue: 0,0:13:25.78,0:13:27.45,sign_5955_39_Escravo_A_obtido 2,sign,0000,0000,0000,,{\fad(1,102)\fs11\an2\fad(320,1)\fnTimes New Roman\pos(317,206)}Poção de Yggdrasill
+Dialogue: 0,0:13:25.78,0:13:27.45,sign_5955_39_Escravo_A_obtido 2,sign,0000,0000,0000,,{\an1\fs10\fnTimes New Roman\pos(176,317)\bord2\3c&H132A1B&}Obteve 10 ervas medicinais\NNaofumi aprendeu o Escudo da Árvore Sagrada do Espírito da Tartaruga\NObteve sucesso "sintetizar poção de Yggdrasill"
+Dialogue: 0,0:13:27.66,0:13:28.99,sign_5955_39_Escravo_A_obtido 2,sign,0000,0000,0000,,{\fs15\bord1.5\3c&H1D6620&\3a&H6E&\pos(320.34,175.67)\fnTimes New Roman}Poção de Yggdrasill
+Dialogue: 0,0:13:27.66,0:13:28.99,sign_5955_39_Escravo_A_obtido 2,sign,0000,0000,0000,,{\an1\fs10\fnTimes New Roman\pos(176,319)\bord2\3c&H132A1B&}Naofumi aprendeu o Escudo da Árvore Sagrada do Espírito da Tartaruga\NObteve sucesso "sintetizar poção de Yggdrasill"\NObteve uma Poção de Yggdrasill
+Dialogue: 0,0:13:27.78,0:13:28.99,sign_5955_39_Escravo_A_obtido 2,sign,0000,0000,0000,,{\fs14\bord1.5\3c&H1D6620&\3a&H6E&\pos(315.34,235.67)}Feita com Sucesso
+Dialogue: 0,0:13:43.30,0:13:44.80,Yuusha-Main,Naofumi,0000,0000,0000,,Já dá para ver.
+Dialogue: 0,0:13:45.26,0:13:48.55,Yuusha-Main,Naofumi,0000,0000,0000,,A capital de Zeltoble fica\Nlogo depois daquela ponte.
+Dialogue: 0,0:13:49.72,0:13:53.60,Yuusha-Main,Naofumi,0000,0000,0000,,Esse é o país dos mercadores e mercenários...\NParece tão vivo.
+Dialogue: 0,0:13:54.39,0:13:56.31,Yuusha-Main,Raphtalia,0000,0000,0000,,Tem uma arena.
+Dialogue: 0,0:13:56.31,0:13:58.31,Yuusha-Main,Rishia,0000,0000,0000,,É bem animado, eu diria.
+Dialogue: 0,0:13:58.31,0:14:00.11,Yuusha-Main,Raphtalia,0000,0000,0000,,Dá para sentir o calor do povo.
+Dialogue: 0,0:14:00.11,0:14:02.48,Yuusha-Main,Filo,0000,0000,0000,,Será que tem comida boa?
+Dialogue: 0,0:14:02.78,0:14:05.86,Yuusha-Main,Naofumi,0000,0000,0000,,E onde é a loja que o\Nmercador de escravos falou?
+Dialogue: 0,0:14:08.45,0:14:09.74,Yuusha-Main,Naofumi,0000,0000,0000,,É aqui?
+Dialogue: 0,0:14:09.74,0:14:11.74,Yuusha-Main,Rishia,0000,0000,0000,,É bem pequena.
+Dialogue: 0,0:14:11.74,0:14:13.91,Yuusha-Main,Raphtalia,0000,0000,0000,,E é uma taverna?
+Dialogue: 0,0:14:13.91,0:14:16.37,Yuusha-Main,Naofumi,0000,0000,0000,,Ele disse que eu entenderia\Nquando entrasse.
+Dialogue: 0,0:14:17.21,0:14:20.29,Yuusha-Main,Slave Merchant,0000,0000,0000,,Ora, ora, seja muito bem-vindo!
+Dialogue: 0,0:14:20.29,0:14:23.13,Yuusha-Main,Slave Merchant,0000,0000,0000,,Você é o Herói de Escudo\Ne seu grupo, certo?
+Dialogue: 0,0:14:23.59,0:14:25.42,Yuusha-Main,Filo,0000,0000,0000,,Por que ele está aqui também?
+Dialogue: 0,0:14:25.42,0:14:28.13,Yuusha-Main,Slave Merchant,0000,0000,0000,,Eu gosto do seu olhar.
+Dialogue: 0,0:14:28.13,0:14:29.68,Yuusha-Main,Slave Merchant,0000,0000,0000,,É como o meu sobrinho disse.
+Dialogue: 0,0:14:29.68,0:14:32.39,Yuusha-Main,Slave Merchant,0000,0000,0000,,Eu sinto que poderia me apaixonar!
+Dialogue: 0,0:14:32.39,0:14:36.93,Yuusha-Main,Slave Merchant,0000,0000,0000,,Oh, eu sou o mercador de\Nescravos daqui de Zeltoble.
+Dialogue: 0,0:14:36.93,0:14:39.60,Yuusha-Main,Slave Merchant,0000,0000,0000,,Soube que está sempre\Ncomprando com meu sobrinho.
+Dialogue: 0,0:14:39.94,0:14:41.65,Yuusha-Main,Slave Merchant,0000,0000,0000,,Vamos, entre.
+Dialogue: 0,0:14:45.69,0:14:50.66,Yuusha-Main,Slave Merchant,0000,0000,0000,,Neste país há muitas lojas na\Nsuperfície que são ótimas, mas...
+Dialogue: 0,0:14:52.49,0:14:56.41,Yuusha-Main,Slave Merchant,0000,0000,0000,,As melhores lojas ficam em outro lugar.
+Dialogue: 0,0:15:02.29,0:15:06.96,Yuusha-Main,Slave Merchant,0000,0000,0000,,Nesta cidade há escadas que\Nse conectam ao subsolo.
+Dialogue: 0,0:15:06.96,0:15:12.55,Yuusha-Main,Slave Merchant,0000,0000,0000,,E ligam a lugares divertidos e\Nempolgantes que dão arrepios!
+Dialogue: 0,0:15:13.14,0:15:15.81,Yuusha-Main,Slave Merchant,0000,0000,0000,,Você tem muita sorte, Herói de Escudo.
+Dialogue: 0,0:15:15.81,0:15:20.27,Yuusha-Main,Slave Merchant,0000,0000,0000,,Soube que o que procura\Nacabou de chegar hoje.
+Dialogue: 0,0:15:20.60,0:15:23.40,Yuusha-Main,Auctioneer,0000,0000,0000,,Agora, o item de destaque do dia!
+Dialogue: 0,0:15:23.40,0:15:28.78,Yuusha-Main,Auctioneer,0000,0000,0000,,Um demi-humano do vilarejo de Lurolona,\No qual hoje está sob domínio do Herói de Escudo!
+Dialogue: 0,0:15:29.15,0:15:31.95,Yuusha-Main,Naofumi,0000,0000,0000,,Um leilão do submundo?
+Dialogue: 0,0:15:31.95,0:15:35.62,Yuusha-Main,Slave Merchant,0000,0000,0000,,Aqui você pode comprar coisas\Nque não se obtém na superfície.
+Dialogue: 0,0:15:35.62,0:15:39.83,Yuusha-Main,Slave Merchant,0000,0000,0000,,Hoje teremos escravos que são\Nproibidos de se ter em Melromarc.
+Dialogue: 0,0:15:42.92,0:15:46.80,Yuusha-Main,Demi-human,0000,0000,0000,,Eu sou uma demi-humana\Ndo vilarejo de Lurolona!
+Dialogue: 0,0:15:46.80,0:15:48.05,Yuusha-Main,Raphtalia,0000,0000,0000,,Ela está mentindo.
+Dialogue: 0,0:15:48.76,0:15:50.51,Yuusha-Main,Auctioneer,0000,0000,0000,,Vamos começar com 50.
+Dialogue: 0,0:15:50.80,0:15:52.72,Yuusha-Main,Auctioneer,0000,0000,0000,,O senhor ali, 60.
+Dialogue: 0,0:15:52.97,0:15:54.43,Yuusha-Main,Auctioneer,0000,0000,0000,,65.
+Dialogue: 0,0:15:54.43,0:15:55.72,Yuusha-Main,Auctioneer,0000,0000,0000,,68.
+Dialogue: 0,0:15:56.22,0:15:57.64,Yuusha-Main,Auctioneer,0000,0000,0000,,69!
+Dialogue: 0,0:15:57.97,0:15:59.43,Yuusha-Main,Auctioneer,0000,0000,0000,,72.
+Dialogue: 0,0:15:59.43,0:16:00.77,Yuusha-Main,Auctioneer,0000,0000,0000,,75.
+Dialogue: 0,0:16:00.98,0:16:02.02,Yuusha-Main-Top,Auctioneer,0000,0000,0000,,80.
+Dialogue: 0,0:16:01.23,0:16:06.73,Yuusha-Main,Slave Merchant,0000,0000,0000,,Sei que pensou estar fazendo o certo,\Nmas acabou levando a isto.
+Dialogue: 0,0:16:03.06,0:16:04.48,Yuusha-Main-Top,Auctioneer,0000,0000,0000,,81.
+Dialogue: 0,0:16:06.73,0:16:11.74,Yuusha-Main,Slave Merchant,0000,0000,0000,,Não se sabe o que\Nacontece nos negócios, né?
+Dialogue: 0,0:16:11.74,0:16:14.49,Yuusha-Main,Auctioneer,0000,0000,0000,,Sério? 100? É 100!
+Dialogue: 0,0:16:18.04,0:16:22.00,Yuusha-Main,Auctioneer,0000,0000,0000,,O cavalheiro do número 14 levará por 100!
+Dialogue: 0,0:16:22.79,0:16:24.12,Yuusha-Main,Rishia,0000,0000,0000,,C-Cem—
+Dialogue: 0,0:16:24.12,0:16:26.13,Yuusha-Main,Demi-human,0000,0000,0000,,Obrigada!
+Dialogue: 0,0:16:26.75,0:16:29.84,Yuusha-Main,Demi-human,0000,0000,0000,,Farei o meu melhor para servi-lo!
+Dialogue: 0,0:16:29.84,0:16:33.43,Yuusha-Main,Raphtalia,0000,0000,0000,,Ela não é do vilarejo de Lurolona.
+Dialogue: 0,0:16:33.43,0:16:36.05,Yuusha-Main,Slave Merchant,0000,0000,0000,,Não importa de onde ela realmente vem.
+Dialogue: 0,0:16:36.05,0:16:41.89,Yuusha-Main,Slave Merchant,0000,0000,0000,,A "marca Lurolona" do Herói de\NEscudo ficou poderosa a esse ponto.
+Dialogue: 0,0:16:41.89,0:16:42.89,Yuusha-Main,Rishia,0000,0000,0000,,Não acredito...
+Dialogue: 0,0:16:43.19,0:16:46.15,Yuusha-Main,Slave Merchant,0000,0000,0000,,Acha que é ridículo e impossível?
+Dialogue: 0,0:16:46.15,0:16:47.77,Yuusha-Main,Slave Merchant,0000,0000,0000,,Mas essa é a realidade!
+Dialogue: 0,0:16:48.07,0:16:52.53,Yuusha-Main,Slave Merchant,0000,0000,0000,,Dinheiro! Dinheiro resolve tudo, sim.
+Dialogue: 0,0:16:52.90,0:16:55.57,Yuusha-Main,Slave Merchant,0000,0000,0000,,Parece que o de agora não era real,
+Dialogue: 0,0:16:55.57,0:17:01.00,Yuusha-Main,Slave Merchant,0000,0000,0000,,mas tenho informações sólidas de que temos\Num demi-humano de Lurolona na cidade.
+Dialogue: 0,0:17:01.00,0:17:06.04,Yuusha-Main,Slave Merchant,0000,0000,0000,,Herói de Escudo, quanto\Ndinheiro possui consigo?
+Dialogue: 0,0:17:06.04,0:17:09.84,Yuusha-Main,Slave Merchant,0000,0000,0000,,Cem moedas de ouro?\NTalvez cinquenta?
+Dialogue: 0,0:17:09.84,0:17:11.13,Yuusha-Main,Naofumi,0000,0000,0000,,O que quer dizer?
+Dialogue: 0,0:17:11.34,0:17:13.92,Yuusha-Main,Slave Merchant,0000,0000,0000,,Soube que comprou todos\Nos escravos em Melromarc,
+Dialogue: 0,0:17:13.92,0:17:16.01,Yuusha-Main,Slave Merchant,0000,0000,0000,,mesmo os que não são de seu vilarejo.
+Dialogue: 0,0:17:16.84,0:17:19.76,Yuusha-Main,Slave Merchant,0000,0000,0000,,Se você ao menos tivesse\Nguardado dinheiro...
+Dialogue: 0,0:17:19.76,0:17:22.02,Yuusha-Main,Slave Merchant,0000,0000,0000,,É uma pena.
+Dialogue: 0,0:17:22.02,0:17:24.23,Yuusha-Main-Top,Auctioneer,0000,0000,0000,,Agora, vamos para o próximo item!
+Dialogue: 0,0:17:23.10,0:17:26.06,Yuusha-Main,Naofumi,0000,0000,0000,,Vocês me mandaram aqui porque possuem\Num meio de ganhar dinheiro, não?
+Dialogue: 0,0:17:29.15,0:17:32.11,Yuusha-Main,Slave Merchant,0000,0000,0000,,De tarde você viu o coliseu, certo?
+Dialogue: 0,0:17:32.11,0:17:36.66,Yuusha-Main,Slave Merchant,0000,0000,0000,,Lá as pessoas lutam de forma justa,\Napostando sua honra.
+Dialogue: 0,0:17:36.99,0:17:40.49,Yuusha-Main,Slave Merchant,0000,0000,0000,,Mas a arena do subsolo é o oposto.
+Dialogue: 0,0:17:40.49,0:17:43.66,Yuusha-Main,Slave Merchant,0000,0000,0000,,Não há regras lá.\NPode fazer o que quiser para vencer.
+Dialogue: 0,0:17:43.66,0:17:46.42,Yuusha-Main,Slave Merchant,0000,0000,0000,,Mas o dinheiro ganhado lá é muito maior.
+Dialogue: 0,0:17:46.71,0:17:49.75,Yuusha-Main,Slave Merchant,0000,0000,0000,,Pode apostar na zebra ou\Nvocê mesmo participar.
+Dialogue: 0,0:17:49.75,0:17:53.09,Yuusha-Main,Slave Merchant,0000,0000,0000,,Com isso poderá juntar\Ndinheiro para o leilão.
+Dialogue: 0,0:17:54.01,0:17:56.68,Yuusha-Main,Slave Merchant,0000,0000,0000,,Por que não vai dar uma olhada?
+Dialogue: 0,0:18:01.76,0:18:08.44,Yuusha-Main,Slave Merchant,0000,0000,0000,,Estou empolgado só de pensar em\Ncomo você irá juntar dinheiro!
+Dialogue: 0,0:18:35.05,0:18:37.17,Yuusha-Main,Naofumi,0000,0000,0000,,Um elefante e um panda?
+Dialogue: 0,0:18:37.72,0:18:39.55,Yuusha-Main,Nadia,0000,0000,0000,,Posso ficar ao seu lado?
+Dialogue: 0,0:18:41.30,0:18:44.60,Yuusha-Main,Nadia,0000,0000,0000,,Nunca o vi aqui. É a primeira vez?
+Dialogue: 0,0:18:45.18,0:18:47.52,Yuusha-Main,Nadia,0000,0000,0000,,Hoje a Sasa-chan vai ganhar.
+Dialogue: 0,0:18:49.23,0:18:52.82,Yuusha-Main,Nadia,0000,0000,0000,,Estou falando da Larsazusa-chan\Nque você chamou de panda.
+Dialogue: 0,0:18:55.36,0:18:59.28,Yuusha-Main,Nadia,0000,0000,0000,,Você está apostando ou vai participar?
+Dialogue: 0,0:19:13.46,0:19:16.46,Yuusha-Main,MC,0000,0000,0000,,A vencedora é Larsazusa!
+Dialogue: 0,0:19:16.46,0:19:17.88,Yuusha-Main,Nadia,0000,0000,0000,,Viu só?
+Dialogue: 0,0:19:19.01,0:19:21.22,Yuusha-Main,Naofumi,0000,0000,0000,,Quais são as regras daqui?
+Dialogue: 0,0:19:21.22,0:19:24.18,Yuusha-Main,Naofumi,0000,0000,0000,,Aquela panda estava\Nusando alguma magia.
+Dialogue: 0,0:19:32.23,0:19:36.78,Yuusha-Italics,MC,0000,0000,0000,,O próximo é Fohl, o pequeno cachorro louco,\Num demi-humano tigre!
+Dialogue: 0,0:19:36.78,0:19:41.07,Yuusha-Italics,MC,0000,0000,0000,,Contra o jovem nobre\Nmestre de espada, Yuji!
+Dialogue: 0,0:19:41.28,0:19:42.78,Yuusha-Italics,MC,0000,0000,0000,,As apostas estão a favor de Fohl!
+Dialogue: 0,0:19:42.78,0:19:46.58,Yuusha-Italics,MC,0000,0000,0000,,O povo acha que o pobre demi-humano\Npode ganhar do descendente dos novos ricos?
+Dialogue: 0,0:19:46.58,0:19:49.25,Yuusha-Italics,MC,0000,0000,0000,,Se apostarem no riquinho,\Npodem levar uma boa grana!
+Dialogue: 0,0:19:50.50,0:19:55.09,Yuusha-Main,Nadia,0000,0000,0000,,Então, você pode participar sozinho\Nou em grupos de até três pessoas,
+Dialogue: 0,0:19:55.09,0:19:58.76,Yuusha-Main,Nadia,0000,0000,0000,,mas acho que o mais popular para se\Napostar são as partidas de três contra três.
+Dialogue: 0,0:19:59.97,0:20:02.26,Yuusha-Main,Nadia,0000,0000,0000,,Você é forte com bebidas, hein?
+Dialogue: 0,0:20:02.47,0:20:03.59,Yuusha-Main,Naofumi,0000,0000,0000,,Acho que sim.
+Dialogue: 0,0:20:03.59,0:20:04.30,Yuusha-Main,Naofumi,0000,0000,0000,,E?
+Dialogue: 0,0:20:04.30,0:20:06.10,Yuusha-Main,Nadia,0000,0000,0000,,Tudo é possível!
+Dialogue: 0,0:20:06.10,0:20:08.56,Yuusha-Main,Nadia,0000,0000,0000,,Tipo aquilo.
+Dialogue: 0,0:20:11.10,0:20:13.77,Yuusha-Main,Crowd,0000,0000,0000,,Tigre branco! Pare de desviar e lute!
+Dialogue: 0,0:20:15.11,0:20:19.11,Yuusha-Main,Yuji,0000,0000,0000,,Eu estou aprendendo a arte\Nda espada e sou muito forte!
+Dialogue: 0,0:20:21.45,0:20:22.91,Yuusha-Main,Yuji,0000,0000,0000,,Já chega, né?
+Dialogue: 0,0:20:26.87,0:20:30.00,Yuusha-Main,Yuji,0000,0000,0000,,Toma essa! Espada de Fogo!
+Dialogue: 0,0:20:34.71,0:20:36.00,Yuusha-Italics,MC,0000,0000,0000,,Podem parar!
+Dialogue: 0,0:20:35.38,0:20:36.34,Yuusha-Main-Top,Crowd,0000,0000,0000,,Marmelada!
+Dialogue: 0,0:20:36.00,0:20:38.67,Yuusha-Italics,MC,0000,0000,0000,,O vencedor é Yuji!
+Dialogue: 0,0:20:36.34,0:20:38.00,Yuusha-Main-Top,Crowd,0000,0000,0000,,Sabe o quanto apostei nisso?
+Dialogue: 0,0:20:38.00,0:20:39.30,Yuusha-Main-Top,Crowd,0000,0000,0000,,Que merda!
+Dialogue: 0,0:20:39.30,0:20:41.67,Yuusha-Main,Nadia,0000,0000,0000,,Coitado daquele menino, né?
+Dialogue: 0,0:20:41.97,0:20:45.43,Yuusha-Main,Naofumi,0000,0000,0000,,Ele que aceitou entrar em\Numa partida comprada.
+Dialogue: 0,0:20:47.30,0:20:49.89,Yuusha-Main,Nadia,0000,0000,0000,,Bom, acho que chega de beber por hoje.
+Dialogue: 0,0:20:51.52,0:20:54.77,Yuusha-Main,Nadia,0000,0000,0000,,Até mais. Obrigada pela bebida!
+Dialogue: 0,0:21:04.61,0:21:07.41,Yuusha-Main,Naofumi,0000,0000,0000,,Dinheiro é tudo, então?
+Dialogue: 0,0:21:08.95,0:21:11.41,Yuusha-Main,Raphtalia,0000,0000,0000,,De fato havia um de Lurolona.
+Dialogue: 0,0:21:11.70,0:21:13.12,Yuusha-Main,Naofumi,0000,0000,0000,,É mesmo?
+Dialogue: 0,0:21:13.46,0:21:15.83,Yuusha-Main,Rishia,0000,0000,0000,,O que está fazendo, Naofumi-san?
+Dialogue: 0,0:21:15.83,0:21:17.92,Yuusha-Main,Naofumi,0000,0000,0000,,Estou me preparando para a partida.
+Dialogue: 0,0:21:18.75,0:21:22.67,Yuusha-Main,Naofumi,0000,0000,0000,,Vamos esconder nossas identidades e\Nentrar nas disputas da arena do subsolo.
+Dialogue: 0,0:21:23.72,0:21:26.47,Yuusha-Main,Naofumi,0000,0000,0000,,Vamos usar tanto o dinheiro da\Ndisputa quanto o dinheiro das apostas.
+Dialogue: 0,0:21:26.64,0:21:30.93,Yuusha-Main,Naofumi,0000,0000,0000,,E assim, vamos recomprar os demi-humanos\Ndo vilarejo de Lurolona nos leilões.
+Dialogue: 0,0:21:30.93,0:21:33.81,Yuusha-Main,Filo,0000,0000,0000,,Não entendi direito, mas parece legal!
+Dialogue: 0,0:21:35.35,0:21:39.02,Yuusha-Main,Raphtalia,0000,0000,0000,,Naofumi-sama, está fazendo\Nmaluquices de novo.
+Dialogue: 0,0:21:43.53,0:21:45.78,Yuusha-Main,Naofumi,0000,0000,0000,,Droga! Como são fortes!
+Dialogue: 0,0:21:47.03,0:21:50.16,Yuusha-Main,Topak A,0000,0000,0000,,Vamos matar vocês aqui mesmo!
+Dialogue: 0,0:21:50.16,0:21:50.95,Yuusha-Main,Crowd,0000,0000,0000,,Vamos lá!
+Dialogue: 0,0:21:50.95,0:21:51.99,Yuusha-Main,Crowd,0000,0000,0000,,Matem!
+Dialogue: 0,0:21:52.20,0:21:56.12,Yuusha-Main,Filo,0000,0000,0000,,Mestre, por que precisamos\Nfingir ser fracos?
+Dialogue: 0,0:21:56.12,0:21:59.96,Yuusha-Main,Naofumi,0000,0000,0000,,Para fazer os clientes acharem\Nque não conseguimos ganhar.
+Dialogue: 0,0:21:59.96,0:22:03.13,Yuusha-Main,Naofumi,0000,0000,0000,,Quanto mais parecermos fracos, mas vão\Nachar que não vale apostar e seremos zebras.
+Dialogue: 0,0:22:03.13,0:22:05.30,Yuusha-Main,Filo,0000,0000,0000,,Somos zebras?
+Dialogue: 0,0:22:05.55,0:22:07.51,Yuusha-Main,Naofumi,0000,0000,0000,,Certo, acho que já deu.
+Dialogue: 0,0:22:07.51,0:22:08.55,Yuusha-Main,Naofumi,0000,0000,0000,,Shigaraki!
+Dialogue: 0,0:22:08.55,0:22:10.76,Yuusha-Main,Raphtalia,0000,0000,0000,,Isso é meio esquisito...
+Dialogue: 0,0:22:17.85,0:22:19.98,Yuusha-Main,Naofumi,0000,0000,0000,,Vamos, Shigaraki! Cantarolar!
+Dialogue: 0,0:22:48.43,0:22:50.84,Yuusha-Italics,MC,0000,0000,0000,,Que decepção!
+Dialogue: 0,0:22:50.84,0:22:56.85,Yuusha-Italics,MC,0000,0000,0000,,A contagem de vitória do Topak foi\Nquebrada pelo Rockvalley, um time novato!
+Dialogue: 0,0:22:59.18,0:23:00.18,Yuusha-Main,Naofumi,0000,0000,0000,,Ganhamos!
+Dialogue: 0,0:23:00.18,0:23:02.71,Yuusha-Main,Raphtalia,0000,0000,0000,,Achei que era nosso fim!
+Dialogue: 0,0:23:04.78,0:23:05.82,Yuusha-Main,Crowd,0000,0000,0000,,Malditos!
+Dialogue: 0,0:23:05.82,0:23:08.37,Yuusha-Main,Crowd,0000,0000,0000,,Como puderam perder para novatos?
+Dialogue: 0,0:23:08.37,0:23:10.01,Yuusha-Main-Top,Crowd,0000,0000,0000,,Morram!
+Dialogue: 0,0:23:09.00,0:23:10.94,Yuusha-Main,Crowd,0000,0000,0000,,Não era para ganharem!
+Dialogue: 0,0:23:17.94,0:23:21.16,Yuusha-Main,Crowd,0000,0000,0000,,Vai, Time Rockvalley!
+Dialogue: 0,0:23:23.23,0:23:25.08,Yuusha-Main,Naofumi,0000,0000,0000,,Parece que conseguimos enganá-los.
+Dialogue: 0,0:23:25.08,0:23:27.04,Yuusha-Main,Raphtalia,0000,0000,0000,,Sinto um pouco de culpa.
+Dialogue: 0,0:23:27.33,0:23:29.00,Yuusha-Main,Filo,0000,0000,0000,,Mas foi divertido, né?
+Dialogue: 0,0:23:36.27,0:23:40.01,sign_81788_789_Walking_Over_Cor,,0000,0000,0000,,{\fad(356,1)\bord0\pos(319,169)}Nadia
+

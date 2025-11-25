@@ -1,0 +1,41 @@
+[Script Info]
+ScaledBorderAndShadow: yes
+Title: Português (Brasil)
+Original Script: cr_pt  [http://www.crunchyroll.com/user/cr_pt]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: Italics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,0
+Style: Flashback,Trebuchet MS,22,&H00FBFBFE,&H000000FF,&H005C0718,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,0
+Style: Flashback Italics,Trebuchet MS,22,&H00FBFBFE,&H000000FF,&H005C0718,&H00000000,-1,-1,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,0
+Style: Sign,Tahoma,22,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0040,0040,0015,1
+Style: EpTitle,Times New Roman,25,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,0040,0050,0090,1
+Style: Jikai,Times New Roman,20,&H001F221F,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0000,0000,0080,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:01:30.00,0:01:36.01,Sign,SIGN,0000,0000,0000,,{\fs19\fnTimes New Roman\c&HFFFFFF&\3c&H8B856F&\pos(256,62)}28 anos se passaram desde a morte do Herói Himmel.\NEstamos Estreito de Granz, nas Terras Centrais.
+Dialogue: 0,0:10:20.90,0:10:23.88,Sign,SIGN,0000,0000,0000,,{\fscx80\fad(1,1)\fs16\b0\bord0\fnTimes New Roman\c&HFFFFFF&\pos(490,285)}Episódio 4: A terra onde as almas descansam
+Dialogue: 0,0:11:55.34,0:12:01.43,Sign,SIGN,0000,0000,0000,,{\fad(500,500)\fs19\fnTimes New Roman\c&HFFFFFF&\3c&H5F7561&\pos(256,62)}28 anos se passaram desde a morte do Herói Himmel.\NEstamos na região de Bredt, nas Terras Centrais.
+Dialogue: 0,0:25:50.48,0:25:52.38,Jikai,SIGN,0000,0000,0000,,{\fad(300,300)\pos(205,206)}{\pos(378,232)}Eu posso\Nme tornar\Num\Nguerreiro\Nforte?
+Dialogue: 0,0:25:50.90,0:25:53.16,Jikai,SIGN,0000,0000,0000,,{\fad(300,300)}{\fscx75\pos(53,189)}Desaparecem\Ndepois que\Nmorrem.
+Dialogue: 0,0:25:51.40,0:25:53.00,Jikai,SIGN,0000,0000,0000,,{\fad(300,300)}{\pos(572,141)}A\NSrta.\NFriren...
+Dialogue: 0,0:25:52.02,0:25:54.24,Jikai,SIGN,0000,0000,0000,,{\fs17\fad(300,300)\pos(574,254)}...realmente\Nsó está\Ncoletando\Nmagias\Nestranhas.
+Dialogue: 0,0:25:52.64,0:25:55.86,Jikai,SIGN,0000,0000,0000,,{\fs15\fad(300,300)\pos(288,57)}Gostaria de viajar um pouco?
+Dialogue: 0,0:25:54.02,0:25:56.22,Jikai,SIGN,0000,0000,0000,,{\fscx80\fad(300,300)\pos(131,178)}Por que não exterminou o dragão?
+Dialogue: 0,0:25:55.76,0:25:57.20,Jikai,SIGN,0000,0000,0000,,{\fs17\fad(300,300)\pos(457,266)}Talvez\Nesteja\Nprocurando.
+Dialogue: 0,0:25:56.58,0:25:57.58,Jikai,SIGN,0000,0000,0000,,{\fad(300,300)\pos(165,176)}Que besteira.
+Dialogue: 00:25:57.00,00:25:59.85,EpTitle,SIGN,0000,0000,0000,,{\fad(300,1)\b0\pos(323,240)\c&HDADDDB&\3c&H000000&}Episódio 5\N\N\N\N\N\N\NOs fantasmas dos mortos

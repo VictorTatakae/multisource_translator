@@ -1,0 +1,51 @@
+[Script Info]
+Title: Português (Brasil)
+Original Script: cr_pt  [http://www.crunchyroll.com/user/cr_pt]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: DefaultItalics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+Style: DefaultTop,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,0
+Style: DefaultOverlap,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00666666,&H00666666,-1,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Flashback,Trebuchet MS,22,&H00FBFBFE,&H000000FF,&H005C0718,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,0
+Style: Signs,Arial,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0030,0030,0010,0
+Style: Signs_WText,Times New Roman,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,9,0030,0030,0010,0
+Style: Signs_EpTitle,Times New Roman,16,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0030,0030,0010,0
+Style: Signs_NextEp,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,8,0030,0030,0010,0
+Style: Jikai,Times New Roman,20,&H001F221F,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0000,0000,0080,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:40.57,0:00:45.62,Signs,SIGN,0000,0000,0000,,{\fad(857,1)\blur0.25\fs30\fnGeorgia\fsp3.9\c&HFFFE65&\pos(328,254)\clip(109,253,547,294)\t(3943,4986,\clip(109,253,110,294))}e a Jornada para o Além
+Dialogue: 0,0:01:47.00,0:01:50.00,Signs_EpTitle,EPTITLE,0000,0000,0000,,{\blur0.2\c&HFAFFF7&\pos(402,269.5)}Episódio 19: Plano elaborado
+Dialogue: 0,0:08:04.17,0:08:09.13,Signs_WText,SIGN,0000,0000,0000,,{\an8\fs18\pos(320,245)\bord1\blur2\3a&HAA&}4º Grupo\N{\fs22}Land, Mago de Nível Dois
+Dialogue: 0,0:08:09.13,0:08:14.64,Signs_WText,SIGN,0000,0000,0000,,{\an8\fs18\pos(320,245)\bord1\blur2\3a&HAA&}4º Grupo\N{\fs22}Übel, Maga de Nível Três
+Dialogue: 0,0:08:14.64,0:08:18.01,Signs_WText,SIGN,0000,0000,0000,,{\an8\fs18\pos(320,245)\bord1\blur2\3a&HAA&}4º Grupo\N{\fs22}Fern, Maga de Nível Três
+Dialogue: 0,0:10:30.06,0:10:33.57,Signs_WText,SIGN,0000,0000,0000,,{\an8\fs18\pos(320,245)\bord1\blur2\3a&HAA&}8º Grupo\N{\fs22}Scharf, Mago de Nível Três
+Dialogue: 0,0:10:33.57,0:10:37.07,Signs_WText,SIGN,0000,0000,0000,,{\an8\fs18\pos(320,245)\bord1\blur2\3a&HAA&}8º Grupo\N{\fs22}Ehre, Maga de Nível Dois
+Dialogue: 0,0:10:41.78,0:10:45.33,Signs_WText,SIGN,0000,0000,0000,,{\an8\fs18\pos(320,245)\bord1\blur2\3a&HAA&}8º Grupo\N{\fs22}Wirbel, Mago de Nível Dois
+Dialogue: 0,0:12:05.37,0:12:10.37,Signs_WText,SIGN,0000,0000,0000,,{\an8\fs18\pos(320,245)\bord1\blur2\3a&HAA&}13º Grupo\N{\fs22}Denken, Mago de Nível Dois
+Dialogue: 0,0:12:10.37,0:12:13.87,Signs_WText,SIGN,0000,0000,0000,,{\an8\fs18\pos(320,245)\bord1\blur2\3a&HAA&}13º Grupo\N{\fs22}Richter, Mago de Nível Dois
+Dialogue: 0,0:12:13.87,0:12:17.38,Signs_WText,SIGN,0000,0000,0000,,{\an8\fs18\pos(320,245)\bord1\blur2\3a&HAA&}13º Grupo\N{\fs22}Laufen, Maga de Nível Três
+Dialogue: 0,0:24:20.50,0:24:23.17,Jikai,SIGN,0000,0000,0000,,{\fad(300,300)\pos(429.429,185.571)}Que\Ninferno\Nvocê\Nviu?
+Dialogue: 0,0:24:21.16,0:24:23.75,Jikai,SIGN,0000,0000,0000,,{\fs21\fad(300,300)\pos(71.857,101.857)}Arrancarei\Na sua\Ncabeça.
+Dialogue: 0,0:24:22.06,0:24:24.50,Jikai,SIGN,0000,0000,0000,,{\fs20\fad(300,300)\pos(595,274)}Eu\Nmesmo\Nacabarei\Ncom\Nela
+Dialogue: 0,0:24:23.08,0:24:24.96,Jikai,SIGN,0000,0000,0000,,{\fscvx\fs22\fad(300,300)\pos(208.429,266)}Ele\Né\Nforte.
+Dialogue: 0,0:24:24.00,0:24:26.92,Jikai,SIGN,0000,0000,0000,,{\fscx87\fs25\fad(300,300)\pos(398.286,109.143)}Interessante.\NManda ver.
+Dialogue: 0,0:24:24.58,0:24:26.67,Jikai,SIGN,0000,0000,0000,,{\fscx80\fs20\fad(300,300)\pos(549.429,210)}Impressionante.
+Dialogue: 0,0:24:24.67,0:24:27.59,Jikai,SIGN,0000,0000,0000,,{\fs18\fad(300,300)\pos(108.286,134.143)} Que\Nsom é\Nesse?
+Dialogue: 0,0:24:26.21,0:24:27.85,Jikai,SIGN,0000,0000,0000,,{\fs20\fad(300,300)\pos(372,221)}Seu\Nvelho\Nmaldito.
+Dialogue: 0,0:24:27.57,0:24:30.03,Signs_NextEp,SIGN,0000,0000,0000,,{\fad(229,1)\blur3\t(20,312,\blur0.2)\pos(320,113.5)\c&H000000&\t(312,646,\c&HF6F6F6&)\fsp1.6\t(\fsp1)}Episódio 20\N\N\N\N\N\N\N\NPrecisar matar

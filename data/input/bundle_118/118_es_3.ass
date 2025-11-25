@@ -1,0 +1,299 @@
+[Script Info]
+ScaledBorderAndShadow: yes
+Title: Español (España)
+Original Script: crunchyroll_es  [http://www.crunchyroll.com/user/crunchyroll_es]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Gen_Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Gen_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Gen_Main_Up,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00090909,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Gen_Italics_top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Cart_A_Tre,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_C_Tre,Trebuchet MS,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_A_Tim,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_C_Tim,Times New Roman,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_A_Verd,Verdana,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,110,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_EpiTitle,Times New Roman,20,&H00FFFFFF,&H000000FF,&H32494949,&H00494949,0,0,0,0,100,100,0,0,1,0,0,6,0020,0020,0020,1
+Style: Cart_Serieslogo,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,10,0,1,0,0,8,0005,0005,0000,1
+Style: Cart_C_Verd,Verdana,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_EndCards,Times New Roman,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,8,0020,0020,0020,1
+Style: Cart_NextTitle,Times New Roman,20,&H00000000,&H000000FF,&H32494949,&H00494949,0,0,0,0,100,100,0,0,1,0,0,5,0020,0020,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:20.24,0:00:29.30,Cart_Serieslogo,CARTEL,0000,0000,0000,,{\fsp1\fad(0,550)\fsp4\pos(320,235)\c&HFFFFFF&\t(1000,4450,\c&HEEC36B&)\t(6300,7500,\c&HEAD347&)}Tras finalizar el viaje
+Dialogue: 0,0:01:30.86,0:01:33.52,Gen_Main,FRIEREN,0000,0000,0000,,Veamos, hay tres factores indispensables
+Dialogue: 0,0:01:33.78,0:01:38.74,Gen_Main,FRIEREN,0000,0000,0000,,en los hechizos de larga distancia.
+Dialogue: 0,0:01:39.33,0:01:40.99,Gen_Main,FRIEREN,0000,0000,0000,,La cantidad de poder mágico,
+Dialogue: 0,0:01:41.37,0:01:45.28,Gen_Main,FRIEREN,0000,0000,0000,,la potencia del ataque\Ny el control que ejercemos sobre él.
+Dialogue: 0,0:01:45.46,0:01:48.13,Gen_Main,FRIEREN/FERN,0000,0000,0000,,-Hasta ahí llegas, ¿no?\N-Sí.
+Dialogue: 0,0:01:48.63,0:01:51.87,Gen_Main,FRIEREN,0000,0000,0000,,Antes tu hechizo se ha dispersado\Nsin llegar a su objetivo.
+Dialogue: 0,0:01:52.05,0:01:55.76,Gen_Main,FRIEREN,0000,0000,0000,,Lo que indica que tu poder mágico\Ny la potencia no son suficientes.
+Dialogue: 0,0:01:56.18,0:01:59.34,Gen_Main,FRIEREN,0000,0000,0000,,No es algo que se mejore\Nde la noche a la mañana.
+Dialogue: 0,0:01:59.52,0:02:03.47,Gen_Main,FRIEREN,0000,0000,0000,,Independientemente del talento\Nque tengas, se requieren años.
+Dialogue: 0,0:02:08.15,0:02:13.18,Gen_Main,FRIEREN,0000,0000,0000,,Pero tu control sobre la magia\Nes muy alto.
+Dialogue: 0,0:02:13.36,0:02:15.56,Gen_Main,FRIEREN,0000,0000,0000,,Y ahí es donde suele patinar la mayoría.
+Dialogue: 0,0:02:15.74,0:02:18.12,Gen_Main,FRIEREN,0000,0000,0000,,Si no tienes problemas con ello,
+Dialogue: 0,0:02:18.58,0:02:20.57,Gen_Main,FRIEREN,0000,0000,0000,,solo debes ser paciente contigo misma.
+Dialogue: 0,0:02:22.86,0:02:23.90,Gen_Main,FERN,0000,0000,0000,,De acuerdo.
+Dialogue: 0,0:03:34.07,0:03:36.82,Gen_Main,HEITER,0000,0000,0000,,¿Qué tal va el entrenamiento de Fern?
+Dialogue: 0,0:03:37.36,0:03:41.11,Gen_Main,FRIEREN,0000,0000,0000,,En solo cuatro años ha superado\Nlo que la mayoría lograría en diez.
+Dialogue: 0,0:03:41.28,0:03:44.73,Gen_Main,FRIEREN,0000,0000,0000,,Se emplea muy a fondo,\Ny eso no es necesariamente positivo.
+Dialogue: 0,0:03:44.91,0:03:48.28,Gen_Main,HEITER,0000,0000,0000,,Se pasa muchas horas\Npracticando en el bosque.
+Dialogue: 0,0:03:48.46,0:03:50.99,Gen_Main,HEITER,0000,0000,0000,,Supongo que le encanta la magia.
+Dialogue: 0,0:03:51.63,0:03:54.96,Gen_Main,FRIEREN,0000,0000,0000,,Pero aún le queda un buen trecho\Npor delante para ser una maga.
+Dialogue: 0,0:03:55.13,0:03:58.21,Gen_Main,FRIEREN,0000,0000,0000,,Para entonces\Nya habré descifrado el grimorio.
+Dialogue: 0,0:03:59.18,0:04:00.54,Gen_Main,HEITER,0000,0000,0000,,Ah, vaya.
+Dialogue: 0,0:04:02.72,0:04:03.97,Gen_Main,FRIEREN,0000,0000,0000,,Dime, Heiter,
+Dialogue: 0,0:04:04.60,0:04:06.88,Gen_Main,FRIEREN,0000,0000,0000,,¿es posible que el grimorio…?
+Dialogue: 0,0:04:10.15,0:04:11.18,Gen_Main,FRIEREN,0000,0000,0000,,¿Heiter?
+Dialogue: 0,0:04:18.70,0:04:21.45,Gen_Main,HEITER,0000,0000,0000,,No me pongas esa cara, mujer.
+Dialogue: 0,0:04:21.87,0:04:25.91,Gen_Main,HEITER,0000,0000,0000,,A decir verdad, es un milagro\Nque haya aguantado sano tanto tiempo.
+Dialogue: 0,0:04:30.17,0:04:32.28,Gen_Main,FRIEREN,0000,0000,0000,,Intentaré descifrar pronto el grimorio.
+Dialogue: 0,0:04:32.84,0:04:34.28,Gen_Main,HEITER,0000,0000,0000,,Te lo agradezco.
+Dialogue: 0,0:04:39.59,0:04:42.04,Gen_Main,FRIEREN,0000,0000,0000,,Fern, hoy no habrá entrenamiento.
+Dialogue: 0,0:04:42.22,0:04:45.17,Gen_Main,FRIEREN,0000,0000,0000,,Heiter se ha desmayado.\NNecesito que te quedes a su lado.
+Dialogue: 0,0:04:46.10,0:04:49.06,Gen_Main,FERN,0000,0000,0000,,Es que aún no he podido\Nagujerear la roca.
+Dialogue: 0,0:04:49.60,0:04:52.08,Gen_Main,FRIEREN,0000,0000,0000,,Acabarás lográndolo algún día.
+Dialogue: 0,0:04:52.43,0:04:54.82,Gen_Main,FRIEREN/FERN,0000,0000,0000,,-Ahora mismo…\N-Lo de "algún día" no me vale.
+Dialogue: 0,0:04:57.02,0:04:58.75,Gen_Main,FERN,0000,0000,0000,,A este paso, cuando lo consiga,
+Dialogue: 0,0:04:59.15,0:05:01.57,Gen_Main,FERN,0000,0000,0000,,el señor Heiter ya habrá muerto.
+Dialogue: 0,0:05:04.20,0:05:07.02,Gen_Main,FERN,0000,0000,0000,,Él me salvó la vida.
+Dialogue: 0,0:05:18.17,0:05:21.46,Gen_Main,HEITER,0000,0000,0000,,Sería una pena que murieras ahora.
+Dialogue: 0,0:05:22.47,0:05:24.00,Gen_Main,FERN,0000,0000,0000,,¿Una pena?
+Dialogue: 0,0:05:25.01,0:05:27.47,Gen_Main,HEITER,0000,0000,0000,,Hace ya un tiempo,
+Dialogue: 0,0:05:28.46,0:05:31.48,Gen_Main,HEITER,0000,0000,0000,,perdí a un viejo amigo.
+Dialogue: 0,0:05:31.98,0:05:35.14,Gen_Main,HEITER,0000,0000,0000,,A diferencia de mí,\Nél era un hombre recto
+Dialogue: 0,0:05:35.31,0:05:39.26,Gen_Main,HEITER,0000,0000,0000,,incapaz de abandonar\Na quien estuviera pasándolo mal.
+Dialogue: 0,0:05:40.65,0:05:46.49,Gen_Main,HEITER,0000,0000,0000,,Si él siguiera vivo en vez de yo,\Nhabría salvado a mucha gente.
+Dialogue: 0,0:05:47.16,0:05:49.28,Gen_Main,HEITER,0000,0000,0000,,Pero como no soy como él,
+Dialogue: 0,0:05:49.47,0:05:52.90,Gen_Main,HEITER,0000,0000,0000,,decidí vivir en paz\Nlo que me quedase de vida,
+Dialogue: 0,0:05:53.37,0:05:56.50,Gen_Main,HEITER,0000,0000,0000,,hasta que un día\Nme di cuenta de algo.
+Dialogue: 0,0:05:57.38,0:05:59.47,Gen_Main,HEITER,0000,0000,0000,,Que si moría sin hacer nada,
+Dialogue: 0,0:05:59.70,0:06:03.47,Gen_Main,HEITER,0000,0000,0000,,el coraje, la determinación\Ny el valor de la amistad que me inculcó,
+Dialogue: 0,0:06:03.86,0:06:08.72,Gen_Main,HEITER,0000,0000,0000,,junto a nuestros preciados recuerdos,\Ndesaparecerían para siempre.
+Dialogue: 0,0:06:12.48,0:06:16.98,Gen_Main,HEITER,0000,0000,0000,,Si tú también conservas\Nrecuerdos valiosos en tu interior,
+Dialogue: 0,0:06:17.61,0:06:20.56,Gen_Main,HEITER,0000,0000,0000,,sería una pena que los echaras\Na perder con tu muerte.
+Dialogue: 0,0:06:22.69,0:06:27.03,Gen_Main,FERN,0000,0000,0000,,El señor Heiter siempre ha temido\Nmorir y dejarme sola.
+Dialogue: 0,0:06:28.58,0:06:30.94,Gen_Main,FERN,0000,0000,0000,,Aquella vez hizo lo correcto.
+Dialogue: 0,0:06:31.66,0:06:34.25,Gen_Main,FERN,0000,0000,0000,,No quiero que se arrepienta\Nde haberme salvado.
+Dialogue: 0,0:06:34.92,0:06:37.20,Gen_Main,FERN,0000,0000,0000,,Convertirme o no en una maga\Nes irrelevante.
+Dialogue: 0,0:06:37.38,0:06:42.01,Gen_Main,FERN,0000,0000,0000,,Aprender a vivir por mí misma\Nes mi forma de darle las gracias.
+Dialogue: 0,0:06:42.46,0:06:47.33,Gen_Main,FERN,0000,0000,0000,,Por eso quiero que se alegre\Nde haberme salvado y se quede tranquilo.
+Dialogue: 0,0:06:51.09,0:06:53.97,Gen_Main,FRIEREN,0000,0000,0000,,Recuerdas todo\Nlo que te he enseñado, ¿verdad?
+Dialogue: 0,0:06:54.16,0:06:55.31,Gen_Main,FERN,0000,0000,0000,,Sí.
+Dialogue: 0,0:06:55.64,0:06:57.52,Gen_Main,FRIEREN,0000,0000,0000,,Entonces haz lo que creas mejor.
+Dialogue: 0,0:07:58.42,0:08:02.07,Gen_Main,FRIEREN,0000,0000,0000,,En el grimorio no pone nada\Nde la resurrección ni la inmortalidad.
+Dialogue: 0,0:08:02.54,0:08:03.70,Gen_Main,HEITER,0000,0000,0000,,Ya veo.
+Dialogue: 0,0:08:04.21,0:08:05.26,Gen_Main,FRIEREN,0000,0000,0000,,¿Lo sabías?
+Dialogue: 0,0:08:06.09,0:08:09.33,Gen_Main,HEITER,0000,0000,0000,,El temor a la muerte\Nes inconmensurable.
+Dialogue: 0,0:08:09.51,0:08:14.14,Gen_Main,HEITER,0000,0000,0000,,Si existiera algún hechizo de esa clase,\NEwig lo habría usado consigo mismo, ¿no?
+Dialogue: 0,0:08:14.31,0:08:15.71,Gen_Main,FRIEREN,0000,0000,0000,,Entonces, ¿por qué…?
+Dialogue: 0,0:08:17.02,0:08:19.26,Gen_Main,HEITER,0000,0000,0000,,¿Cómo lo lleva Fern?
+Dialogue: 0,0:08:19.73,0:08:21.86,Gen_Main,FRIEREN,0000,0000,0000,,Aún puede mejorar en ciertos aspectos,
+Dialogue: 0,0:08:22.40,0:08:25.47,Gen_Main,FRIEREN,0000,0000,0000,,pero tiene el nivel adecuado\Npara que se la considere maga.
+Dialogue: 0,0:08:27.15,0:08:30.14,Gen_Main,HEITER,0000,0000,0000,,Estupendo.\NEntonces lo ha logrado a tiempo.
+Dialogue: 0,0:08:31.28,0:08:34.94,Gen_Main,HEITER,0000,0000,0000,,Supongo que ya no será\Nun lastre para ti, Frieren.
+Dialogue: 0,0:08:37.00,0:08:40.15,Gen_Main,HEITER,0000,0000,0000,,¿Podrías llevarla contigo en tus viajes?
+Dialogue: 0,0:08:40.67,0:08:43.50,Gen_Main,FRIEREN,0000,0000,0000,,Lo siento, Heiter,\Npero no va a poder ser.
+Dialogue: 0,0:08:44.50,0:08:46.26,Gen_Main,FRIEREN,0000,0000,0000,,Para mí sería un lastre.
+Dialogue: 0,0:08:46.92,0:08:48.91,Gen_Main,FRIEREN,0000,0000,0000,,Me la has colado, Heiter.
+Dialogue: 0,0:08:52.09,0:08:55.25,Gen_Main,HEITER,0000,0000,0000,,Coge del cajón de la mesita\Ntu pago por descifrar el grimorio.
+Dialogue: 0,0:08:55.93,0:08:58.76,Gen_Main,HEITER,0000,0000,0000,,Podéis partir esta misma noche.
+Dialogue: 0,0:08:59.23,0:09:00.77,Gen_Main,FRIEREN,0000,0000,0000,,¿Y eso por qué?
+Dialogue: 0,0:09:01.65,0:09:05.40,Gen_Main,HEITER,0000,0000,0000,,Como puedes ver,\Nno me queda mucho tiempo.
+Dialogue: 0,0:09:06.56,0:09:12.48,Gen_Main,HEITER,0000,0000,0000,,No quiero que vuelva a sufrir\Nel mal trago de perder a un ser querido.
+Dialogue: 0,0:09:13.87,0:09:17.39,Gen_Main,HEITER,0000,0000,0000,,Frieren, cuida por mí de Fern.
+Dialogue: 0,0:09:19.78,0:09:22.79,Gen_Main,FRIEREN,0000,0000,0000,,¿Estás otra vez\Nhaciéndote el valiente, Heiter?
+Dialogue: 0,0:09:25.46,0:09:28.90,Gen_Main,FRIEREN,0000,0000,0000,,Hace tiempo que Fern\Nestá mentalizada para despedirse de ti.
+Dialogue: 0,0:09:29.46,0:09:32.03,Gen_Main,FRIEREN,0000,0000,0000,,Lo que tienes que hacer tú\Nantes de morir
+Dialogue: 0,0:09:32.29,0:09:35.05,Gen_Main,FRIEREN,0000,0000,0000,,es despedirte de ella como es debido
+Dialogue: 0,0:09:35.55,0:09:38.63,Gen_Main,FRIEREN,0000,0000,0000,,y compartir con ella\Ntodos los recuerdos que puedas.
+Dialogue: 0,0:09:41.85,0:09:43.07,Gen_Main,HEITER,0000,0000,0000,,Frieren,
+Dialogue: 0,0:09:44.13,0:09:47.01,Gen_Main,HEITER,0000,0000,0000,,tienes un corazón\Nque no te cabe en el pecho.
+Dialogue: 0,0:09:56.41,0:09:59.70,Gen_Main,FRIEREN,0000,0000,0000,,Oye, ¿por qué salvaste a Fern?
+Dialogue: 0,0:10:16.76,0:10:19.67,Gen_Main,HEITER,0000,0000,0000,,Porque es lo que habría hecho\Nel héroe Himmel.
+Dialogue: 0,0:10:22.43,0:10:23.55,Gen_Main,FRIEREN,0000,0000,0000,,Es verdad.
+Dialogue: 0,0:10:37.12,0:10:38.35,Gen_Main,FRIEREN,0000,0000,0000,,En ese caso,
+Dialogue: 0,0:10:39.70,0:10:41.40,Gen_Main,FRIEREN,0000,0000,0000,,yo haré lo mismo.
+Dialogue: 0,0:10:51.55,0:10:53.25,Gen_Main,FERN,0000,0000,0000,,Muchas gracias.
+Dialogue: 0,0:10:53.72,0:10:55.33,Gen_Main,FERN,0000,0000,0000,,Gracias a usted,
+Dialogue: 0,0:10:55.58,0:10:58.00,Gen_Main,FERN,0000,0000,0000,,pude devolverle\Nel favor al señor Heiter.
+Dialogue: 0,0:10:59.18,0:11:01.80,Gen_Main,FRIEREN,0000,0000,0000,,Qué va, simplemente me dejé engañar.
+Dialogue: 0,0:11:03.18,0:11:05.23,Gen_Main,FRIEREN,0000,0000,0000,,Dichoso monje degenerado.
+Dialogue: 0,0:11:10.65,0:11:12.18,Gen_Main,FRIEREN,0000,0000,0000,,¿Nos ponemos en marcha?
+Dialogue: 1,0:11:15.01,0:11:18.03,Cart_C_Tre,CARTEL,0000,0000,0000,,{\p1\bord0\shad0}m 0 0 l 640 0 640 480 0 480{\p0}
+Dialogue: 2,0:11:15.01,0:11:18.03,Cart_EpiTitle,CARTEL,0000,0000,0000,,{\blur0.2\c&HFAFFF7&\pos(560,299)}Episodio 2: No hacía falta que fuera magia…
+Dialogue: 0,0:11:26.71,0:11:32.21,Cart_A_Tre,CARTEL,0000,0000,0000,,{\an7\bord0\fs14\shad1\4c&H000000&\4a&HBC&\pos(40,41)}26 años después de la muerte\Ndel héroe Himmel,\Nen la región de Turk,\Nen las tierras del centro
+Dialogue: 0,0:11:34.55,0:11:36.09,Gen_Main,FRIEREN,0000,0000,0000,,Ya es suficiente, Fern.
+Dialogue: 0,0:11:36.32,0:11:37.46,Gen_Main,FRIEREN,0000,0000,0000,,Hemos terminado.
+Dialogue: 0,0:11:41.26,0:11:43.35,Gen_Main,GRANJERO,0000,0000,0000,,Os agradezco vuestra ayuda.
+Dialogue: 0,0:11:43.52,0:11:45.84,Gen_Main,GRANJERO,0000,0000,0000,,Aquí tenéis la recompensa prometida.
+Dialogue: 0,0:11:47.64,0:11:50.22,Gen_Main,FERN,0000,0000,0000,,Siempre nos salen trabajos sencillos.
+Dialogue: 0,0:11:50.44,0:11:52.36,Gen_Main,FRIEREN,0000,0000,0000,,En eso consiste ser aventurera.
+Dialogue: 0,0:11:52.77,0:11:54.81,Gen_Main,FERN,0000,0000,0000,,¿Qué recompensa nos ha dado?
+Dialogue: 0,0:11:55.03,0:11:58.70,Gen_Main,FRIEREN,0000,0000,0000,,Magia popular. Es un hechizo\Npara generar té caliente.
+Dialogue: 0,0:11:58.99,0:12:00.23,Gen_Main,FRIEREN,0000,0000,0000,,Ya lo probaremos luego.
+Dialogue: 0,0:12:02.37,0:12:05.41,Gen_Main,FERN,0000,0000,0000,,El último quitaba el óxido\Nde las estatuas de bronce.
+Dialogue: 0,0:12:06.04,0:12:10.36,Gen_Main,FERN,0000,0000,0000,,Y el anterior convertía en ácidas\Nlas uvas dulces.
+Dialogue: 0,0:12:08.08,0:12:10.24,Gen_Main,FRIEREN/FERN,0000,0000,0000,,{\an8}-¿Cómo están?\N-Muy ácidas.
+Dialogue: 0,0:12:11.17,0:12:13.66,Gen_Main,FERN,0000,0000,0000,,Son hechizos de lo más extraños.
+Dialogue: 0,0:12:13.88,0:12:15.05,Gen_Main,FRIEREN,0000,0000,0000,,Es que los colecciono.
+Dialogue: 0,0:12:15.59,0:12:19.46,Gen_Main,FERN,0000,0000,0000,,Se nota que adora la magia.
+Dialogue: 0,0:12:19.68,0:12:22.30,Gen_Main,FRIEREN,0000,0000,0000,,Bueno, no más que tú.
+Dialogue: 0,0:12:22.89,0:12:25.56,Gen_Main,FERN,0000,0000,0000,,Pues a mí no me da esa impresión.
+Dialogue: 0,0:12:26.85,0:12:28.05,Gen_Main,FRIEREN,0000,0000,0000,,Somos iguales.
+Dialogue: 0,0:12:29.48,0:12:33.09,Gen_Main,HERBOLARIA,0000,0000,0000,,¿No os importa que os pida este favor?
+Dialogue: 0,0:12:33.61,0:12:38.45,Gen_Main,HERBOLARIA,0000,0000,0000,,Soy una simple herborista\Ny dudo que pueda enseñaros magia.
+Dialogue: 0,0:12:38.90,0:12:43.77,Gen_Main,FRIEREN,0000,0000,0000,,No hay problema. Nos basta\Ncon estudiar las plantas de la zona.
+Dialogue: 0,0:12:48.21,0:12:49.46,Gen_Main,HERBOLARIA,0000,0000,0000,,Aquí está.
+Dialogue: 0,0:12:54.88,0:12:57.33,Gen_Main,FERN,0000,0000,0000,,Es una estatua del héroe Himmel.
+Dialogue: 0,0:12:57.71,0:12:59.84,Gen_Main,HERBOLARIA,0000,0000,0000,,Pero tiene un estado lamentable.
+Dialogue: 0,0:13:00.01,0:13:03.60,Gen_Main,HERBOLARIA,0000,0000,0000,,Y a mi edad\Nno hay mucho que pueda hacer.
+Dialogue: 0,0:13:04.30,0:13:07.21,Gen_Main,HERBOLARIA,0000,0000,0000,,A los demás aldeanos\Nles trae sin cuidado cómo esté.
+Dialogue: 0,0:13:09.85,0:13:11.01,Gen_Main,CIUDADANO 2,0000,0000,0000,,¡Corred!
+Dialogue: 0,0:13:30.41,0:13:34.07,Gen_Main,HERBOLARIA,0000,0000,0000,,El héroe Himmel\Nse enfrentó con valor a un monstruo
+Dialogue: 0,0:13:34.25,0:13:36.53,Gen_Main,HERBOLARIA,0000,0000,0000,,para protegernos a nosotros.
+Dialogue: 0,0:13:37.00,0:13:39.92,Gen_Main,HERBOLARIA,0000,0000,0000,,Me entristece que haya acabado así.
+Dialogue: 0,0:13:40.72,0:13:41.95,Gen_Main,FRIEREN,0000,0000,0000,,Qué va.
+Dialogue: 0,0:13:42.51,0:13:44.27,Gen_Main,FRIEREN,0000,0000,0000,,Es lo que se ha buscado.
+Dialogue: 0,0:13:44.54,0:13:46.84,Gen_Main,FRIEREN,0000,0000,0000,,Eso le pasa por lucirse.
+Dialogue: 0,0:13:47.76,0:13:51.76,Gen_Main,FRIEREN,0000,0000,0000,,Cuando le propusieron erigirle\Nuna estatua, debió decir que no.
+Dialogue: 0,0:13:53.62,0:13:56.68,Gen_Main,HIMMEL,0000,0000,0000,,¿Así va bien? ¿O en esta pose\Nquedo demasiado buenorro?
+Dialogue: 0,0:13:56.90,0:13:58.97,Gen_Main_Up,EISEN,0000,0000,0000,,{\an8}Anda, decídete de una vez.
+Dialogue: 0,0:13:57.40,0:14:01.53,Gen_Main,FRIEREN,0000,0000,0000,,Al escultor casi lo vuelve majara\Nporque estuvo 18 horas pensando la pose.
+Dialogue: 0,0:13:59.15,0:14:00.35,Gen_Main_Up,FRIEREN,0000,0000,0000,,{\an8}Qué hambre tengo.
+Dialogue: 0,0:14:02.28,0:14:06.40,Gen_Main,FRIEREN,0000,0000,0000,,Al final el muy bobo se decantó\Npor la pose más tradicional.
+Dialogue: 0,0:14:07.24,0:14:09.41,Gen_Main,HERBOLARIA,0000,0000,0000,,Qué historia tan curiosa.
+Dialogue: 0,0:14:10.04,0:14:14.86,Gen_Main,HERBOLARIA,0000,0000,0000,,Ahora que lo pienso,\Nen su grupo había una maga elfa.
+Dialogue: 0,0:14:16.67,0:14:18.49,Gen_Main,FRIEREN,0000,0000,0000,,Bueno, ¿nos ponemos a limpiar?
+Dialogue: 0,0:14:22.55,0:14:24.30,Gen_Main,HERBOLARIA,0000,0000,0000,,Muchas gracias.
+Dialogue: 0,0:14:24.72,0:14:27.04,Gen_Main,HERBOLARIA,0000,0000,0000,,La magia es increíble.
+Dialogue: 0,0:14:27.22,0:14:29.56,Gen_Main,HERBOLARIA,0000,0000,0000,,No queda ni una mota de óxido.
+Dialogue: 0,0:14:32.06,0:14:34.47,Gen_Main,HERBOLARIA,0000,0000,0000,,Aunque ojalá tuviera algo más de color.
+Dialogue: 0,0:14:34.69,0:14:36.94,Gen_Main,HERBOLARIA,0000,0000,0000,,Ya plantaré luego unas flores.
+Dialogue: 0,0:14:37.44,0:14:41.47,Gen_Main,FERN,0000,0000,0000,,Señorita Frieren, ¿no conoce un hechizo\Nque hace crecer campos de flores?
+Dialogue: 0,0:14:41.65,0:14:44.91,Gen_Main,FRIEREN,0000,0000,0000,,Tienes razón. Puedo hacer\Nque crezca una flor…
+Dialogue: 0,0:14:48.07,0:14:51.32,Gen_Main,FRIEREN,0000,0000,0000,,No, la mejor opción\Nsería hierba de la luna azul.
+Dialogue: 0,0:14:51.49,0:14:53.99,Gen_Main,FERN,0000,0000,0000,,¿Y esa qué flor es?
+Dialogue: 0,0:14:54.16,0:14:56.36,Gen_Main,FRIEREN,0000,0000,0000,,No lo sé. Nunca la he visto.
+Dialogue: 0,0:14:56.54,0:14:57.54,Gen_Main,FERN,0000,0000,0000,,¿Y por qué…?
+Dialogue: 0,0:14:58.17,0:15:00.17,Gen_Main,FREIREN,0000,0000,0000,,Es la flor del hogar de Himmel.
+Dialogue: 0,0:15:00.63,0:15:03.29,Gen_Main,FERN,0000,0000,0000,,Pero no podrá hacerlas crecer\Nsin haberlas visto.
+Dialogue: 0,0:15:10.26,0:15:11.81,Gen_Main,HERBOLARIA,0000,0000,0000,,Hierba de la luna azul.
+Dialogue: 0,0:15:11.97,0:15:14.21,Gen_Main,HERBOLARIA,0000,0000,0000,,Qué recuerdos me trae su nombre.
+Dialogue: 0,0:15:16.56,0:15:21.76,Gen_Main,HERBOLARIA,0000,0000,0000,,Hace mucho tiempo,\Nhabía un campo entero en ese bosque.
+Dialogue: 0,0:15:27.49,0:15:29.70,Gen_Main,FRIEREN,0000,0000,0000,,¿Y ya no quedan por esta zona?
+Dialogue: 0,0:15:30.53,0:15:32.52,Gen_Main,HERBOLARIA,0000,0000,0000,,Se extinguieron todas.
+Dialogue: 0,0:15:33.08,0:15:37.21,Gen_Main,HERBOLARIA,0000,0000,0000,,Hace décadas\Nque no se ve ninguna en estas tierras.
+Dialogue: 0,0:15:38.21,0:15:39.31,Gen_Main,FRIEREN,0000,0000,0000,,Lástima.
+Dialogue: 0,0:15:42.63,0:15:44.61,Gen_Main,FRIEREN,0000,0000,0000,,En marcha, Fern.
+Dialogue: 0,0:15:44.78,0:15:45.84,Gen_Main,FERN,0000,0000,0000,,Sí.
+Dialogue: 0,0:15:50.18,0:15:52.00,Gen_Main,FRIEREN,0000,0000,0000,,Has escondido algo, ¿verdad?
+Dialogue: 0,0:15:52.64,0:15:54.68,Gen_Main,FRIEREN,0000,0000,0000,,No me voy a enfadar, enséñamelo.
+Dialogue: 0,0:15:58.60,0:16:02.55,Gen_Main,FRIEREN,0000,0000,0000,,Son ratas semilleras.\NSon una plaga que se come el grano.
+Dialogue: 0,0:16:02.73,0:16:04.32,Gen_Main,FERN,0000,0000,0000,,Las llevaré al bosque.
+Dialogue: 0,0:16:08.86,0:16:12.08,Gen_Main,FRIEREN,0000,0000,0000,,Fern, ¿buscamos la hierba\Nde la luna azul?
+Dialogue: 0,0:16:12.24,0:16:14.20,Gen_Main,FERN,0000,0000,0000,,¿Lo dice en serio?
+Dialogue: 0,0:16:14.66,0:16:17.69,Gen_Main,FRIEREN,0000,0000,0000,,Hasta hace poco había en este bosque.
+Dialogue: 0,0:16:17.87,0:16:19.04,Gen_Main,FERN,0000,0000,0000,,De eso hace décadas.
+Dialogue: 0,0:16:19.46,0:16:21.29,Gen_Main,FRIEREN,0000,0000,0000,,Pero merece la pena intentarlo.
+Dialogue: 0,0:16:22.54,0:16:24.64,Gen_Main,FRIEREN,0000,0000,0000,,Si encontramos una y la analizamos,
+Dialogue: 0,0:16:25.18,0:16:28.13,Gen_Main,FRIEREN,0000,0000,0000,,podremos hacer que florezcan.
+Dialogue: 0,0:16:28.80,0:16:30.64,Gen_Main,FERN,0000,0000,0000,,¿Por el señor Himmel?
+Dialogue: 0,0:16:31.15,0:16:32.14,Gen_Main,FRIEREN,0000,0000,0000,,No.
+Dialogue: 0,0:16:32.80,0:16:34.75,Gen_Main,FRIEREN,0000,0000,0000,,Creo que solo lo hago por mí.
+Dialogue: 0,0:17:27.76,0:17:29.14,Gen_Main,FERN,0000,0000,0000,,Señorita Frieren,
+Dialogue: 0,0:17:29.30,0:17:33.36,Gen_Main,FERN,0000,0000,0000,,llevamos seis meses\Nbuscando hierbas de la luna azul.
+Dialogue: 0,0:17:33.53,0:17:37.62,Gen_Main,FRIEREN,0000,0000,0000,,Cierto es. Quizá deberíamos\Nampliar la zona de búsqueda.
+Dialogue: 0,0:17:46.67,0:17:50.45,Gen_Main,HERBOLARIA,0000,0000,0000,,Vaya, qué raro verte a ti sola.
+Dialogue: 0,0:17:52.76,0:17:56.63,Gen_Main,HERBOLARIA,0000,0000,0000,,Ya hace tiempo\Nque llegasteis a la aldea.
+Dialogue: 0,0:17:57.98,0:18:00.64,Gen_Main,HERBOLARIA,0000,0000,0000,,¿Habéis encontrado\Nalguna hierba de la luna azul?
+Dialogue: 0,0:18:01.27,0:18:03.17,Gen_Main,FERN,0000,0000,0000,,¿Usted cree que es posible?
+Dialogue: 0,0:18:05.23,0:18:08.78,Gen_Main,FERN,0000,0000,0000,,La señorita Frieren tiene\Nuna tremenda fijación por la magia.
+Dialogue: 0,0:18:09.36,0:18:13.69,Gen_Main,FERN,0000,0000,0000,,A este paso, no parará de buscar\Ndurante años o incluso décadas.
+Dialogue: 0,0:18:14.86,0:18:19.11,Gen_Main,FERN,0000,0000,0000,,Es una maga que tiene\Nla capacidad de salvar a mucha gente.
+Dialogue: 0,0:18:20.33,0:18:25.32,Gen_Main,FERN,0000,0000,0000,,No debería perder el tiempo\Nbuscando algo que no existe.
+Dialogue: 0,0:18:26.92,0:18:28.45,Gen_Main,HERBOLARIA,0000,0000,0000,,Qué jovencita eres.
+Dialogue: 0,0:18:30.09,0:18:33.16,Gen_Main,FERN,0000,0000,0000,,¿Acaso cree que estoy equivocada?
+Dialogue: 0,0:18:33.72,0:18:35.83,Gen_Main,HERBOLARIA,0000,0000,0000,,No, no lo creo,
+Dialogue: 0,0:18:37.18,0:18:41.80,Gen_Main,HERBOLARIA,0000,0000,0000,,pero la señorita Frieren\Nve las cosas de otra forma.
+Dialogue: 0,0:18:44.56,0:18:49.51,Gen_Main,HERBOLARIA,0000,0000,0000,,Como ella es mucho más madura\Nque nosotras dos,
+Dialogue: 0,0:18:49.69,0:18:54.03,Gen_Main,HERBOLARIA,0000,0000,0000,,apuesto a que si le expresas\Nlo que sientes, te comprenderá.
+Dialogue: 0,0:19:12.59,0:19:16.89,Gen_Main,FERN,0000,0000,0000,,Son de una especie parecida, las tenía\Npor sus propiedades medicinales.
+Dialogue: 0,0:19:17.68,0:19:21.38,Gen_Main,FERN,0000,0000,0000,,¿Y si plantamos estas\Nen lugar de las otras?
+Dialogue: 0,0:19:22.10,0:19:23.89,Gen_Main,FRIEREN,0000,0000,0000,,Entiendo cómo te sientes, Fern.
+Dialogue: 0,0:19:24.43,0:19:26.38,Gen_Main,FRIEREN,0000,0000,0000,,Siento haberte preocupado.
+Dialogue: 0,0:19:29.31,0:19:32.14,Gen_Main,FRIEREN,0000,0000,0000,,Sé que este tiempo\Nno me pertenece solo a mí.
+Dialogue: 0,0:19:32.61,0:19:34.03,Gen_Main,FRIEREN,0000,0000,0000,,Hemos de partir.
+Dialogue: 0,0:19:34.69,0:19:37.03,Gen_Main,FRIEREN,0000,0000,0000,,Buscaré solo un poco más.
+Dialogue: 0,0:19:39.45,0:19:42.16,Gen_Main,FERN,0000,0000,0000,,¿Un poco más? ¿Cuántos años es eso?
+Dialogue: 0,0:19:42.58,0:19:43.86,Gen_Main,FRIEREN,0000,0000,0000,,Será poco.
+Dialogue: 0,0:19:44.33,0:19:47.45,Gen_Main,FERN,0000,0000,0000,,No sabe cuándo rendirse…
+Dialogue: 0,0:19:59.09,0:20:00.67,Gen_Main,FRIEREN,0000,0000,0000,,¿La seguimos?
+Dialogue: 0,0:20:30.92,0:20:34.66,Gen_Main,FERN,0000,0000,0000,,Señorita Frieren,\N¿por qué colecciona hechizos?
+Dialogue: 0,0:20:35.13,0:20:36.42,Gen_Main,FRIEREN,0000,0000,0000,,Es un mero pasatiempo.
+Dialogue: 0,0:20:36.59,0:20:38.42,Gen_Main,FERN,0000,0000,0000,,Permítame dudarlo.
+Dialogue: 0,0:20:39.22,0:20:41.43,Gen_Main,FRIEREN,0000,0000,0000,,Es la verdad, es solo una afición.
+Dialogue: 0,0:20:41.93,0:20:45.75,Gen_Main,FRIEREN,0000,0000,0000,,Antes llevaba una vida más apática.
+Dialogue: 0,0:21:11.25,0:21:12.41,Gen_Main,FRIEREN,0000,0000,0000,,Qué grima.
+Dialogue: 0,0:21:21.38,0:21:24.85,Gen_Main,FRIEREN,0000,0000,0000,,Pero entonces conocí a cierto idiota\Nque elogiaba mi magia.
+Dialogue: 0,0:21:25.39,0:21:26.59,Gen_Main,FRIEREN,0000,0000,0000,,No tiene más.
+Dialogue: 0,0:21:28.39,0:21:30.38,Gen_Main,FERN,0000,0000,0000,,Es una razón muy trivial.
+Dialogue: 0,0:21:31.23,0:21:32.26,Gen_Main,FRIEREN,0000,0000,0000,,Razón no te falta.
+Dialogue: 0,0:21:54.46,0:21:55.59,Gen_Main,FERN,0000,0000,0000,,¿Es…?
+Dialogue: 0,0:21:55.75,0:21:57.38,Gen_Main,FRIEREN,0000,0000,0000,,Un pétalo.
+Dialogue: 0,0:21:58.09,0:22:03.25,Gen_Main,FRIEREN,0000,0000,0000,,Las ratas semilleras entierran\Nsu comida lejos de otros animales.
+Dialogue: 0,0:22:03.93,0:22:05.93,Gen_Main,FERN,0000,0000,0000,,Pues sí que son inteligentes.
+Dialogue: 0,0:22:06.39,0:22:07.67,Gen_Main,FRIEREN,0000,0000,0000,,No te creas.
+Dialogue: 0,0:22:08.60,0:22:13.13,Gen_Main,FRIEREN,0000,0000,0000,,Como la entierran en tantos sitios,\Nluego olvidan dónde la tienen escondida.
+Dialogue: 0,0:22:17.62,0:22:18.93,Gen_Main,FRIEREN,0000,0000,0000,,¿Hierba de la luna azul?
+Dialogue: 0,0:22:19.57,0:22:23.39,Gen_Main,HIMMEL,0000,0000,0000,,Crece en mi tierra natal. Es hermosa.
+Dialogue: 0,0:22:24.45,0:22:26.81,Gen_Main,HIMMEL,0000,0000,0000,,Aunque no tanto como yo, claro.
+Dialogue: 0,0:22:26.99,0:22:28.36,Gen_Main,FRIEREN,0000,0000,0000,,¿Nos ponemos en marcha?
+Dialogue: 0,0:22:29.87,0:22:33.57,Gen_Main,HIMMEL,0000,0000,0000,,Frieren.\NAlgún día me gustaría enseñártela.
+Dialogue: 0,0:22:34.96,0:22:37.62,Gen_Main,FRIEREN,0000,0000,0000,,Claro. Si surge la oportunidad.
+Dialogue: 0,0:22:45.93,0:22:49.67,Gen_Main,FRIEREN,0000,0000,0000,,Esperaba ver alguna,\Npero, desde luego, no tantas.
+Dialogue: 0,0:22:54.06,0:22:56.76,Gen_Main,FRIEREN,0000,0000,0000,,Anda que no has tardado\Nen enseñármelas, Himmel.
+Dialogue: 0,0:23:02.28,0:23:04.99,Gen_Main,FERN,0000,0000,0000,,Es increíble que las hayamos encontrado.
+Dialogue: 0,0:23:05.15,0:23:08.15,Gen_Main,FRIEREN,0000,0000,0000,,Ya podemos crear\Nel hechizo de hierba de la luna azul.
+Dialogue: 0,0:23:08.83,0:23:11.57,Gen_Main,FERN,0000,0000,0000,,¿Por qué te apasiona tanto la magia?
+Dialogue: 0,0:23:12.16,0:23:13.75,Gen_Main,FERN,0000,0000,0000,,No logro entenderlo.
+Dialogue: 0,0:23:14.54,0:23:16.00,Gen_Main,FRIEREN,0000,0000,0000,,Sí que lo entiendes.
+Dialogue: 0,0:23:16.71,0:23:20.00,Gen_Main,FRIEREN,0000,0000,0000,,Porque tú nunca has abandonado\Nla idea de ser una maga.
+Dialogue: 0,0:23:21.38,0:23:23.04,Gen_Main,FERN,0000,0000,0000,,Pero eso es distinto.
+Dialogue: 0,0:23:23.55,0:23:28.26,Gen_Main,FERN,0000,0000,0000,,Me bastaría cualquier habilidad\Nque me permitiera valerme por mí misma.
+Dialogue: 0,0:23:29.39,0:23:31.41,Gen_Main,FERN,0000,0000,0000,,No hacía falta que fuera la magia.
+Dialogue: 0,0:23:32.22,0:23:35.27,Gen_Main,FRIEREN,0000,0000,0000,,Pero escogiste la magia.
+Dialogue: 0,0:23:47.61,0:23:48.85,Gen_Main,FERN,0000,0000,0000,,Eso es verdad.
+Dialogue: 0,0:23:50.91,0:23:52.86,Gen_Main,HERBOLARIA,0000,0000,0000,,Quién me iba a decir
+Dialogue: 0,0:23:53.07,0:23:55.69,Gen_Main,HERBOLARIA,0000,0000,0000,,que volvería a ver\Nhierbas de la luna azul.
+Dialogue: 0,0:23:56.29,0:23:57.87,Gen_Main,HERBOLARIA,0000,0000,0000,,Son preciosas.
+Dialogue: 0,0:23:59.00,0:24:01.13,Gen_Main,HERBOLARIA,0000,0000,0000,,Muchas gracias, Frieren.
+Dialogue: 0,0:24:01.63,0:24:05.29,Gen_Main,HERBOLARIA,0000,0000,0000,,Así seguro que esta estatua\Njamás caerá en el olvido.
+Dialogue: 0,0:24:05.80,0:24:08.87,Gen_Main,FRIEREN,0000,0000,0000,,Ah, casi me olvido de un detalle.
+Dialogue: 0,0:24:10.22,0:24:11.25,Gen_Main,FRIEREN,0000,0000,0000,,Listo.
+Dialogue: 0,0:24:12.39,0:24:15.05,Gen_Main,HERBOLARIA,0000,0000,0000,,Vaya, qué adorable le queda.
+Dialogue: 0,0:24:15.81,0:24:17.30,Gen_Main,FRIEREN,0000,0000,0000,,¿Nos vamos ya?
+Dialogue: 0,0:25:45.65,0:25:50.03,Cart_C_Tim,CARTEL,0000,0000,0000,,{\b0\fad(800,0)\bord1\blur0.6\fs14}Traducción: Iván Fraile Ramos\NPautado: Thomas Benaissa\NEdición: Sergio Vaca\NControl de calidad: M.R.G.{\b1}
+Dialogue: 0,0:25:50.19,0:25:53.27,Gen_Main,FERN/HOMBRE,0000,0000,0000,,-Era demasiado poderosa, ¿no?\N-Qual, el Sabio de la Corrupción.
+Dialogue: 0,0:25:52.66,0:25:55.65,Gen_Main_Up,HOMBRE ANCIANO,0000,0000,0000,,La llamó insensible\Npor no dignarse a visitarnos.
+Dialogue: 0,0:25:53.53,0:25:55.65,Gen_Main,FRIEREN,0000,0000,0000,,{\an4}Vamos a ponerla en práctica.
+Dialogue: 0,0:25:53.95,0:25:56.65,Gen_Main,HIMMEL,0000,0000,0000,,Ya llevamos muchos años\Nviajando juntos.
+Dialogue: 0,0:25:55.87,0:25:57.74,Gen_Main_Up,FERN,0000,0000,0000,,¿Qué propósito tiene este viaje?
+Dialogue: 0,0:25:55.87,0:25:57.74,Gen_Main,FRIEREN,0000,0000,0000,,{\an6}La teoría también es importante.
+Dialogue: 0,0:25:57.54,0:26:00.00,Cart_NextTitle,CARTEL,0000,0000,0000,,{\an5\fad(200,0)\blur5\t(0,271,\blur0)\fsp1\t(0.3,\fsp0)\blur10\t(10,300,\blur0)\pos(320,182)\t(397,730,\c&HFFFFFF&)}Episodio 3\N\N\N\N\N\N\N\N\N{\fs26}Magia asesina
+Dialogue: 0,0:25:58.04,0:25:59.95,Gen_Main,FRIEREN,0000,0000,0000,,Magia asesina.

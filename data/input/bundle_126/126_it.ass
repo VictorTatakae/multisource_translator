@@ -1,0 +1,377 @@
+[Script Info]
+ScaledBorderAndShadow: yes
+Title: Italiano
+Original Script: cr_it  [http://www.crunchyroll.com/user/cr_it]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Main_Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,1
+Style: Main_Overlap,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H006C6C6C,&H006C6C6C,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Italics_Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00730200,&H00730200,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Flashback_Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00730200,&H00730200,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,1
+Style: Flashback_Overlap,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00BC8200,&H00BC8200,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00730200,&H00730200,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Narrator,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H001C187B,&H001C187B,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Narrator_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H001C187B,&H001C187B,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Narrator_Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H001C187B,&H001C187B,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,1
+Style: sign,Arial,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,0010,0010,0012,1
+Style: TitoloFrieren,Georgia,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,0010,0010,0015,0
+Style: CartelliFrieren,Times New Roman,15,&H00FFFFFF,&H000000FF,&H00618FB2,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0010,0010,0012,1
+Style: EpisodioFrieren,Times New Roman,18,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,1,0010,0010,0012,1
+Style: ProxEpFrieren,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0010,0010,0012,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:17.62,0:00:18.60,Flashback,Frieren,0000,0000,0000,,Flamme.
+Dialogue: 0,0:00:18.60,0:00:19.91,Flashback,Flamme,0000,0000,0000,,Maestra.
+Dialogue: 0,0:00:22.19,0:00:22.87,Flashback,Flamme,0000,0000,0000,,Cosa c'è?
+Dialogue: 0,0:00:23.66,0:00:26.85,Flashback,Frieren,0000,0000,0000,,Ti consideri davvero una codarda?
+Dialogue: 0,0:00:28.64,0:00:29.88,Flashback,Flamme,0000,0000,0000,,Frieren.
+Dialogue: 0,0:00:29.88,0:00:33.01,Flashback,Flamme,0000,0000,0000,,Ti ricordi le ultime parole di Basalt?
+Dialogue: 0,0:00:34.47,0:00:35.63,Flashback,Frieren,0000,0000,0000,,No.
+Dialogue: 0,0:00:36.33,0:00:39.56,Flashback,Frieren,0000,0000,0000,,Loro usano le parole per ingannare gli umani.
+Dialogue: 0,0:00:40.02,0:00:41.19,Flashback,Flamme,0000,0000,0000,,Esatto.
+Dialogue: 0,0:00:41.19,0:00:44.48,Flashback,Flamme,0000,0000,0000,,Nient'altro che mostri in grado di parlare.
+Dialogue: 0,0:00:44.94,0:00:49.00,Flashback,Flamme,0000,0000,0000,,È questa la vera natura\Ndi coloro che chiamiamo demoni.
+Dialogue: 0,0:00:50.68,0:00:52.50,Flashback,Flamme,0000,0000,0000,,Sono dei codardi,
+Dialogue: 0,0:00:52.50,0:00:55.99,Flashback,Flamme,0000,0000,0000,,quindi noi dobbiamo esserlo più di loro.
+Dialogue: 0,0:00:56.93,0:00:59.74,Flashback,Flamme,0000,0000,0000,,Se così facendo\N riusciremo a eradicare la loro razza,
+Dialogue: 0,0:01:00.13,0:01:03.04,Flashback,Flamme,0000,0000,0000,,porterò volentieri il peso di quest'onta.
+Dialogue: 0,0:01:27.23,0:01:31.20,TitoloFrieren,Cartello,0000,0000,0000,,{\fad(0,2731)\q2\pos(323,267)\fsp5}Oltre la fine del viaggio
+Dialogue: 0,0:01:28.44,0:01:34.16,TitoloFrieren,Cartello,0000,0000,0000,,{\fad(2950,394)\q2\pos(323,267)\fsp5\c&HE2CB80&}Oltre la fine del viaggio
+Dialogue: 0,0:01:33.74,0:01:36.20,TitoloFrieren,Cartello,0000,0000,0000,,{\fad(402,473)\q2\pos(323,267)\fsp5\c&HBF8B39&}O{\c&HC18E3A&}l{\c&HC3913C&}t{\c&HC5943D&}r{\c&HC7973F&}e{\c&HC99A40&} {\c&HCB9D42&}l{\c&HCCA043&}a{\c&HCEA344&} {\c&HD0A646&}f{\c&HD2A947&}i{\c&HD4AC49&}n{\c&HD6AF4A&}e{\c&HD8B14B&} {\c&HDAB44D&}d{\c&HDCB74E&}e{\c&HDEBA50&}l{\c&HE0BD51&} {\c&HE2C053&}v{\c&HE3C354&}i{\c&HE5C655&}a{\c&HE7C957&}g{\c&HE9CC58&}g{\c&HEBCF5A&}i{\c&HEDD25B&}o
+Dialogue: 0,0:02:37.01,0:02:40.01,EpisodioFrieren,Cartello,0000,0000,0000,,{\pos(392.12,288)}Episodio 10\NUna maga molto più forte
+Dialogue: 0,0:02:44.74,0:02:46.77,Italics,Lügner,0000,0000,0000,,Non riesco a fermare l'emorragia.
+Dialogue: 0,0:02:47.53,0:02:48.95,Italics,Lügner,0000,0000,0000,,Per me è la fine.
+Dialogue: 0,0:02:49.45,0:02:52.16,Main,Fern,0000,0000,0000,,Il vostro piano è fallito.
+Dialogue: 0,0:02:53.59,0:02:55.14,Main,Lügner,0000,0000,0000,,Già.
+Dialogue: 0,0:02:55.14,0:02:57.79,Main,Lügner,0000,0000,0000,,Però Frieren non se la caverà.
+Dialogue: 0,0:02:58.28,0:03:02.24,Main,Lügner,0000,0000,0000,,Immagino che stia già combattendo contro Aura.
+Dialogue: 0,0:03:03.03,0:03:07.16,Main,Lügner,0000,0000,0000,,La scorsa volta la compagnia dell'eroe\Nha costretto Aura alla ritirata,
+Dialogue: 0,0:03:07.16,0:03:11.09,Main,Lügner,0000,0000,0000,,ma adesso non c'è più nessuno\Nche possa proteggere Frieren.
+Dialogue: 0,0:03:12.37,0:03:15.31,Main,Lügner,0000,0000,0000,,Non c'è dubbio che per noi sia una minaccia,
+Dialogue: 0,0:03:15.31,0:03:18.88,Main,Lügner,0000,0000,0000,,ma non può competere con Aura\Nin quanto a potere magico.
+Dialogue: 0,0:03:19.50,0:03:23.85,Main,Lügner,0000,0000,0000,,Se la affronterà a viso aperto, Frieren perderà.
+Dialogue: 0,0:03:23.85,0:03:26.81,Main,Fern,0000,0000,0000,,Allora è certo che vincerà.
+Dialogue: 0,0:03:28.03,0:03:32.39,Main,Fern,0000,0000,0000,,La somma Frieren non affronterebbe mai\Nun demone a viso aperto.
+Dialogue: 0,0:03:32.78,0:03:35.11,Main,Fern,0000,0000,0000,,Ingannerà Aura e poi la ucciderà.
+Dialogue: 0,0:03:36.78,0:03:38.13,Italics,Lügner,0000,0000,0000,,Che stupidaggini.
+Dialogue: 0,0:03:38.13,0:03:39.65,Italics,Lügner,0000,0000,0000,,In passato...
+Dialogue: 0,0:03:40.30,0:03:43.91,Italics,Lügner,0000,0000,0000,,Frieren la funesta\Nci ha sempre attaccati direttamente...
+Dialogue: 0,0:03:45.58,0:03:48.29,Italics,Lügner,0000,0000,0000,,Perché provo un senso di inquietudine?
+Dialogue: 0,0:03:49.70,0:03:52.03,Italics,Lügner,0000,0000,0000,,La ragazzina ha un potere magico flebile.
+Dialogue: 0,0:03:52.54,0:03:56.88,Italics,Lügner,0000,0000,0000,,È riuscita a sopraffarmi solo grazie\Nalla velocità delle sue raffiche...
+Dialogue: 0,0:03:58.14,0:04:00.85,Italics,Lügner,0000,0000,0000,,Però com'è riuscita a fare una cosa simile
+Dialogue: 0,0:04:00.85,0:04:02.55,Italics,Lügner,0000,0000,0000,,senza esaurire il suo potere?
+Dialogue: 0,0:04:04.23,0:04:05.48,Main,Lügner,0000,0000,0000,,Ma certo...
+Dialogue: 0,0:04:06.09,0:04:08.20,Main,Lügner,0000,0000,0000,,Non pensavo che potesse essere così...
+Dialogue: 0,0:04:09.44,0:04:11.31,Main,Lügner,0000,0000,0000,,Frieren ricorre allo stesso metodo, vero?
+Dialogue: 0,0:04:12.26,0:04:13.83,Main,Lügner,0000,0000,0000,,Vigliacche!
+Dialogue: 0,0:04:15.12,0:04:18.65,Main,Lügner,0000,0000,0000,,Siete la disgrazia di tutti i maghi!
+Dialogue: 0,0:04:18.65,0:04:22.28,Main,Fern,0000,0000,0000,,La somma Frieren lo sa meglio di chiunque altro.
+Dialogue: 0,0:04:32.04,0:04:34.30,Flashback,Flamme,0000,0000,0000,,Che devastazione.
+Dialogue: 0,0:04:35.90,0:04:37.42,Flashback,Flamme,0000,0000,0000,,Era un villaggio elfico?
+Dialogue: 0,0:04:49.69,0:04:51.57,Flashback,Flamme,0000,0000,0000,,Il monarca Basalt.
+Dialogue: 0,0:04:51.57,0:04:54.18,Flashback,Flamme,0000,0000,0000,,Uno dei generali dell'esercito del Re Demone.
+Dialogue: 0,0:04:54.42,0:04:58.19,Flashback,Flamme,0000,0000,0000,,Ha condotto qui le sue truppe\Nper distruggere il villaggio.
+Dialogue: 0,0:05:00.58,0:05:02.94,Flashback,Flamme,0000,0000,0000,,Sei stata tu a ucciderlo,
+Dialogue: 0,0:05:02.94,0:05:04.32,Flashback,Flamme,0000,0000,0000,,elfa morente?
+Dialogue: 0,0:05:10.92,0:05:13.07,Flashback,Flamme,0000,0000,0000,,Che potere magico straordinario.
+Dialogue: 0,0:05:13.07,0:05:14.46,Flashback,Flamme,0000,0000,0000,,Sei forte, vero?
+Dialogue: 0,0:05:14.84,0:05:17.39,Flashback,Flamme,0000,0000,0000,,Hai combattuto faccia a faccia contro i demoni?
+Dialogue: 0,0:05:20.04,0:05:22.96,Flashback,Flamme,0000,0000,0000,,Che idiozia...\NNon hai un briciolo di sale in zucca.
+Dialogue: 0,0:05:23.63,0:05:26.60,Flashback,Flamme,0000,0000,0000,,Perché hai voluto affrontarli a viso aperto?
+Dialogue: 0,0:05:26.60,0:05:29.16,Flashback,Flamme,0000,0000,0000,,Scappare, nasconderti, attaccarli di sorpresa...
+Dialogue: 0,0:05:29.16,0:05:31.72,Flashback,Flamme,0000,0000,0000,,Le scelte non ti mancavano di certo.
+Dialogue: 0,0:05:32.29,0:05:35.42,Flashback,Flamme,0000,0000,0000,,Non riesco proprio a capire\Ncosa provano i maghi potenti.
+Dialogue: 0,0:05:36.08,0:05:37.50,Flashback,Frieren,0000,0000,0000,,Invece sì.
+Dialogue: 0,0:05:39.88,0:05:42.86,Flashback,Frieren,0000,0000,0000,,Dovresti capire molto bene come mi sento.
+Dialogue: 0,0:05:45.20,0:05:46.74,Flashback,Frieren,0000,0000,0000,,Perché tu...
+Dialogue: 0,0:05:47.22,0:05:49.97,Flashback,Frieren,0000,0000,0000,,sei una maga molto più potente di me.
+Dialogue: 0,0:06:00.46,0:06:02.25,Flashback,Flamme,0000,0000,0000,,Che cosa te lo fa dire?
+Dialogue: 0,0:06:03.82,0:06:05.26,Flashback,Frieren,0000,0000,0000,,Un presentimento.
+Dialogue: 0,0:06:07.19,0:06:09.36,Flashback,Flamme,0000,0000,0000,,Come ti chiami?
+Dialogue: 0,0:06:13.66,0:06:15.83,Flashback,Frieren,0000,0000,0000,,Che ne è stato del villaggio?
+Dialogue: 0,0:06:15.83,0:06:17.38,Flashback,Flamme,0000,0000,0000,,Annientato.
+Dialogue: 0,0:06:17.38,0:06:19.72,Flashback,Flamme,0000,0000,0000,,Hanno trucidato anche donne e bambini.
+Dialogue: 0,0:06:20.99,0:06:22.60,Flashback,Frieren,0000,0000,0000,,Non sono riuscita a proteggerli.
+Dialogue: 0,0:06:22.93,0:06:25.81,Flashback,Frieren,0000,0000,0000,,Anche se ero la più forte di tutti.
+Dialogue: 0,0:06:25.81,0:06:27.89,Flashback,Flamme,0000,0000,0000,,Sei davvero stupida.
+Dialogue: 0,0:06:27.89,0:06:31.28,Flashback,Flamme,0000,0000,0000,,Al tuo posto,\Nnon ci avrei pensato due volte a scappare.
+Dialogue: 0,0:06:32.68,0:06:33.84,Flashback,Frieren,0000,0000,0000,,Mettimi giù.
+Dialogue: 0,0:06:33.84,0:06:35.33,Flashback,Flamme,0000,0000,0000,,No.
+Dialogue: 0,0:06:35.33,0:06:38.93,Flashback,Flamme,0000,0000,0000,,Hai del talento, ti prenderò come apprendista.
+Dialogue: 0,0:06:39.92,0:06:42.26,Flashback,Flamme,0000,0000,0000,,E poi, dovresti saperlo bene.
+Dialogue: 0,0:06:42.26,0:06:45.80,Flashback,Flamme,0000,0000,0000,,Se non fossi passata di lì, saresti morta.
+Dialogue: 0,0:06:45.80,0:06:50.25,Flashback,Flamme,0000,0000,0000,,Non solo hai fallito nel proteggere il villaggio,\Nti sei anche ridotta in fin di vita.
+Dialogue: 0,0:06:50.63,0:06:52.63,Flashback,Flamme,0000,0000,0000,,Saresti davvero morta per nulla.
+Dialogue: 0,0:06:55.44,0:06:56.63,Flashback,Flamme,0000,0000,0000,,Ci hanno seguite.
+Dialogue: 0,0:06:57.90,0:07:00.49,Flashback,Flamme,0000,0000,0000,,Sono più forti del generale che hai ucciso.
+Dialogue: 0,0:07:07.83,0:07:09.95,Flashback,Flamme,0000,0000,0000,,Che tipi bizzarri.
+Dialogue: 0,0:07:10.27,0:07:12.97,Flashback,Flamme,0000,0000,0000,,Hanno celato il proprio potere fino a un attimo fa
+Dialogue: 0,0:07:12.97,0:07:15.45,Flashback,Flamme,0000,0000,0000,,ed erano intenzionati a tenderci un'imboscata,
+Dialogue: 0,0:07:15.81,0:07:18.37,Flashback,Flamme,0000,0000,0000,,ma non appena hanno capito che siamo maghe
+Dialogue: 0,0:07:18.37,0:07:20.92,Flashback,Flamme,0000,0000,0000,,hanno voluto fare \Nuna grandiosa entrata in scena.
+Dialogue: 0,0:07:22.06,0:07:24.54,Flashback,Flamme,0000,0000,0000,,Sono codardi e scaltri,
+Dialogue: 0,0:07:24.54,0:07:29.63,Flashback,Flamme,0000,0000,0000,,ma al contempo stupidamente orgogliosi\Ndei loro trucchetti da baraccone.
+Dialogue: 0,0:07:30.22,0:07:32.13,Flashback,Demone donna,0000,0000,0000,,Maga umana.
+Dialogue: 0,0:07:32.36,0:07:34.89,Flashback,Demone donna,0000,0000,0000,,Consegnaci quell'elfa.
+Dialogue: 0,0:07:35.39,0:07:38.02,Flashback,Flamme,0000,0000,0000,,Se lo farò, mi lascerete andare?
+Dialogue: 0,0:07:38.02,0:07:40.65,Flashback,Demone donna,0000,0000,0000,,Sterminare gli elfi.
+Dialogue: 0,0:07:40.65,0:07:43.02,Flashback,Demone donna,0000,0000,0000,,Questi sono gli ordini del Re Demone.
+Dialogue: 0,0:07:43.23,0:07:46.03,Flashback,Demone donna,0000,0000,0000,,Non ci interessa nulla di te.
+Dialogue: 0,0:07:46.51,0:07:47.84,Flashback,Flamme,0000,0000,0000,,Capisco.
+Dialogue: 0,0:07:51.97,0:07:52.91,Flashback,Flamme,0000,0000,0000,,Frieren.
+Dialogue: 0,0:07:53.63,0:07:58.21,Flashback,Flamme,0000,0000,0000,,Hai ragione, capisco fin troppo bene\Ni sentimenti di una maga potente.
+Dialogue: 0,0:07:58.91,0:08:02.29,Flashback,Flamme,0000,0000,0000,,Il che significa che so anche cosa provano loro.
+Dialogue: 0,0:08:02.88,0:08:08.17,Flashback,Flamme,0000,0000,0000,,Hanno una cieca fiducia\N nella magia a cui hanno dedicato la loro vita.
+Dialogue: 0,0:08:08.97,0:08:09.92,Flashback,Flamme,0000,0000,0000,,In altre parole...
+Dialogue: 0,0:08:10.26,0:08:12.67,Flashback,Flamme,0000,0000,0000,,sono merdosamente arroganti e imprudenti.
+Dialogue: 0,0:08:26.99,0:08:28.02,Flashback,Flamme,0000,0000,0000,,Frieren.
+Dialogue: 0,0:08:28.02,0:08:30.03,Flashback,Flamme,0000,0000,0000,,A differenza tua,
+Dialogue: 0,0:08:30.03,0:08:32.55,Flashback,Flamme,0000,0000,0000,,loro mi hanno considerata una nullità.
+Dialogue: 0,0:08:33.44,0:08:37.24,Flashback,Flamme,0000,0000,0000,,Erano dei maghi davvero eccellenti,
+Dialogue: 0,0:08:37.24,0:08:40.20,Flashback,Flamme,0000,0000,0000,,ma sono morti\Nper uno stupido errore di valutazione.
+Dialogue: 0,0:08:40.20,0:08:43.24,Flashback,Frieren,0000,0000,0000,,Hai limitato il potere magico che emetti
+Dialogue: 0,0:08:43.24,0:08:45.21,Flashback,Frieren,0000,0000,0000,,per nascondere loro la tua forza...
+Dialogue: 0,0:08:46.67,0:08:47.83,Flashback,Flamme,0000,0000,0000,,Esatto.
+Dialogue: 0,0:08:48.17,0:08:52.39,Flashback,Flamme,0000,0000,0000,,Ingannare gli avversari portandoli a credere\Nche si è deboli e poi ucciderli.
+Dialogue: 0,0:08:53.12,0:08:55.71,Flashback,Flamme,0000,0000,0000,,Un modo di combattere vile e spregevole,
+Dialogue: 0,0:08:55.71,0:08:58.47,Flashback,Flamme,0000,0000,0000,,che si fa beffe dell'orgoglio dei maghi.
+Dialogue: 0,0:09:14.39,0:09:16.73,Flashback,Flamme,0000,0000,0000,,Le tue ferite sono quasi guarite del tutto.
+Dialogue: 0,0:09:19.16,0:09:21.74,Flashback,Flamme,0000,0000,0000,,Che ne dici di cominciare l'addestramento?
+Dialogue: 0,0:09:23.40,0:09:24.50,Flashback,Frieren,0000,0000,0000,,Flamme.
+Dialogue: 0,0:09:24.50,0:09:26.00,Flashback,Flamme,0000,0000,0000,,Maestra.
+Dialogue: 0,0:09:30.39,0:09:33.54,Flashback,Frieren,0000,0000,0000,,I demoni mi hanno portato via tutto.
+Dialogue: 0,0:09:33.54,0:09:34.83,Flashback,Flamme,0000,0000,0000,,Anche a me.
+Dialogue: 0,0:09:35.49,0:09:38.35,Flashback,Frieren,0000,0000,0000,,Li odio a tal punto\Nda voler sterminare la loro razza.
+Dialogue: 0,0:09:38.86,0:09:40.20,Flashback,Flamme,0000,0000,0000,,Anche io.
+Dialogue: 0,0:09:41.36,0:09:43.90,Flashback,Frieren,0000,0000,0000,,Però amo la magia.
+Dialogue: 0,0:09:43.90,0:09:45.14,Flashback,Flamme,0000,0000,0000,,Siamo in due.
+Dialogue: 0,0:09:47.75,0:09:51.15,Flashback,Flamme,0000,0000,0000,,Ecco perché solo noi due\Ndobbiamo comportarci da codarde
+Dialogue: 0,0:09:51.15,0:09:52.94,Flashback,Flamme,0000,0000,0000,,e farci beffe della magia.
+Dialogue: 0,0:09:55.20,0:09:58.04,Flashback,Frieren,0000,0000,0000,,In che cosa consisterà il mio addestramento?
+Dialogue: 0,0:09:58.04,0:10:02.53,Flashback,Flamme,0000,0000,0000,,Prova a limitare a un decimo\Nil potere magico che emetti.
+Dialogue: 0,0:10:04.69,0:10:06.09,Flashback,Flamme,0000,0000,0000,,Sei molto abile.
+Dialogue: 0,0:10:06.09,0:10:07.81,Flashback,Flamme,0000,0000,0000,,Il tuo controllo è ottimo.
+Dialogue: 0,0:10:08.90,0:10:12.04,Flashback,Frieren,0000,0000,0000,,Tutti gli elfi ne sono in grado.
+Dialogue: 0,0:10:12.04,0:10:14.86,Flashback,Flamme,0000,0000,0000,,Adesso dovrai esercitarti \Nmentre lo tieni soppresso.
+Dialogue: 0,0:10:14.86,0:10:17.46,Flashback,Flamme,0000,0000,0000,,Devi accrescere il tuo potere magico di base.
+Dialogue: 0,0:10:17.46,0:10:19.15,Flashback,Frieren,0000,0000,0000,,Tutto qui?
+Dialogue: 0,0:10:19.15,0:10:20.47,Flashback,Flamme,0000,0000,0000,,È facile, vero?
+Dialogue: 0,0:10:22.15,0:10:26.55,Flashback,Frieren,0000,0000,0000,,A proposito, \Nper quanto dovrò tenere limitato il mio potere?
+Dialogue: 0,0:10:26.55,0:10:29.25,Flashback,Frieren,0000,0000,0000,,Alla lunga diventa stancante.
+Dialogue: 0,0:10:29.25,0:10:31.05,Flashback,Flamme,0000,0000,0000,,Per quanto lo faccio io.
+Dialogue: 0,0:10:32.05,0:10:33.44,Flashback,Flamme,0000,0000,0000,,Per il resto della vita.
+Dialogue: 0,0:10:33.95,0:10:37.33,Flashback,Flamme,0000,0000,0000,,Dovrai dedicare la tua esistenza\Na ingannare i demoni.
+Dialogue: 0,0:10:42.63,0:10:44.62,Main,Aura,0000,0000,0000,,Lügner è morto.
+Dialogue: 0,0:10:45.32,0:10:48.17,Main,Frieren,0000,0000,0000,,Adesso tutti i tuoi carnefici non ci sono più.
+Dialogue: 0,0:10:48.17,0:10:50.35,Main,Frieren,0000,0000,0000,,Hai fallito, Aura.
+Dialogue: 0,0:10:50.94,0:10:53.33,Main,Aura,0000,0000,0000,,Già, è un vero peccato.
+Dialogue: 0,0:10:53.73,0:10:57.88,Main,Aura,0000,0000,0000,,Però se ti ucciderò qui e ora,\Nper me sarà un risultato soddisfacente.
+Dialogue: 0,0:10:59.62,0:11:01.49,Main,Aura,0000,0000,0000,,Durante la battaglia
+Dialogue: 0,0:11:01.49,0:11:05.97,Main,Aura,0000,0000,0000,,hai liberato dal mio controllo\Nmolti dei miei soldati immortali.
+Dialogue: 0,0:11:06.88,0:11:08.53,Main,Aura,0000,0000,0000,,Sicura di aver fatto bene
+Dialogue: 0,0:11:08.53,0:11:11.98,Main,Aura,0000,0000,0000,,a consumare \Ncosì tanto potere magico davanti a me?
+Dialogue: 0,0:11:14.53,0:11:16.33,Italics,Frieren,0000,0000,0000,,La bilancia dell'obbedienza.
+Dialogue: 0,0:11:16.72,0:11:19.37,Italics,Frieren,0000,0000,0000,,I due contendenti posano le loro anime sui piatti
+Dialogue: 0,0:11:19.37,0:11:22.74,Italics,Frieren,0000,0000,0000,,e chi possiede più potere magico\Npuò sottomettere l'altro.
+Dialogue: 0,0:11:23.75,0:11:29.21,Italics,Frieren,0000,0000,0000,,Aura fa uso di una magia così rischiosa\Nperché il suo potere è immenso.
+Dialogue: 0,0:11:29.77,0:11:34.50,Italics,Frieren,0000,0000,0000,,Di base, il potere magico aumenta in proporzione\Nal tempo che si è dedicato all'addestramento.
+Dialogue: 0,0:11:36.48,0:11:39.48,Italics,Frieren,0000,0000,0000,,Riesco a percepirlo \Nda quello che lascia scaturire.
+Dialogue: 0,0:11:39.92,0:11:43.57,Italics,Frieren,0000,0000,0000,,Aura è un demone maggiore\Nche ha vissuto per più di 500 anni
+Dialogue: 0,0:11:43.57,0:11:47.01,Italics,Frieren,0000,0000,0000,,gran parte dei quali \Nha dedicato ad esercitarsi.
+Dialogue: 0,0:11:48.46,0:11:49.99,Italics,Frieren,0000,0000,0000,,Cinquecento anni...
+Dialogue: 0,0:11:50.42,0:11:53.26,Italics,Frieren,0000,0000,0000,,Una vita lunga anche per un demone.
+Dialogue: 0,0:11:53.26,0:11:55.65,Italics,Frieren,0000,0000,0000,,Finora non deve aver mai avuto rivali.
+Dialogue: 0,0:11:56.51,0:12:00.50,Italics,Frieren,0000,0000,0000,,Dal potere magico che emette\Nsono riuscita a evincere tutto ciò.
+Dialogue: 0,0:12:01.13,0:12:04.30,Italics,Frieren,0000,0000,0000,,Eppure, i demoni non provano a celarlo.
+Dialogue: 0,0:12:04.30,0:12:05.91,Italics,Frieren,0000,0000,0000,,Anzi, non possono farlo.
+Dialogue: 0,0:12:07.11,0:12:08.18,Main,Frieren,0000,0000,0000,,Mi fai pena.
+Dialogue: 0,0:12:12.15,0:12:13.56,Main,Aura,0000,0000,0000,,{\i1}Auserlese{\i0}.
+Dialogue: 0,0:12:17.57,0:12:18.55,Flashback,Frieren,0000,0000,0000,,Maestra.
+Dialogue: 0,0:12:20.12,0:12:22.62,Flashback,Frieren,0000,0000,0000,,I demoni sono scaltri, giusto?
+Dialogue: 0,0:12:22.62,0:12:26.82,Flashback,Frieren,0000,0000,0000,,Perché non limitano sempre\Nil loro potere magico come fai tu?
+Dialogue: 0,0:12:28.17,0:12:29.43,Flashback,Flamme,0000,0000,0000,,Non possono.
+Dialogue: 0,0:12:30.53,0:12:33.43,Flashback,Flamme,0000,0000,0000,,La loro è una società individualista,
+Dialogue: 0,0:12:33.43,0:12:37.94,Flashback,Flamme,0000,0000,0000,,ma per combattere gli umani hanno bisogno\Ndi un minimo di legami per organizzarsi.
+Dialogue: 0,0:12:39.45,0:12:41.82,Flashback,Flamme,0000,0000,0000,,E di che cosa ha bisogno un'organizzazione?
+Dialogue: 0,0:12:43.07,0:12:44.58,Flashback,Frieren,0000,0000,0000,,Di ordine?
+Dialogue: 0,0:12:44.58,0:12:45.45,Flashback,Flamme,0000,0000,0000,,Esatto.
+Dialogue: 0,0:12:45.69,0:12:50.33,Flashback,Flamme,0000,0000,0000,,Dev'esserci un pezzo grosso\Nche tiene le redini.
+Dialogue: 0,0:12:50.63,0:12:52.40,Flashback,Flamme,0000,0000,0000,,Nel caso degli umani...
+Dialogue: 0,0:12:52.40,0:12:54.61,Flashback,Flamme,0000,0000,0000,,Prendendo a esempio questa nazione,
+Dialogue: 0,0:12:54.61,0:12:57.54,Flashback,Flamme,0000,0000,0000,,ceto sociale e ricchezza\Ndeterminano chi può comandare.
+Dialogue: 0,0:12:58.23,0:13:02.25,Flashback,Flamme,0000,0000,0000,,L'uomo ben vestito che è appena uscito\Ndal quel tempio è un pezzo grosso.
+Dialogue: 0,0:13:03.20,0:13:05.34,Flashback,Flamme,0000,0000,0000,,Capire l'importanza di una persona è difficile.
+Dialogue: 0,0:13:05.34,0:13:09.58,Flashback,Flamme,0000,0000,0000,,Ecco perché si agghindano in quel modo,\Nper far sì che sia l'aspetto a parlare.
+Dialogue: 0,0:13:09.96,0:13:11.60,Flashback,Frieren,0000,0000,0000,,Per i demoni è diverso?
+Dialogue: 0,0:13:12.09,0:13:16.56,Flashback,Flamme,0000,0000,0000,,Non sono cambiati\Nrispetto a quando erano semplici mostri.
+Dialogue: 0,0:13:16.56,0:13:18.51,Flashback,Flamme,0000,0000,0000,,A comandare sono i più forti.
+Dialogue: 0,0:13:18.51,0:13:20.73,Flashback,Flamme,0000,0000,0000,,Le cose sono molto più immediate per loro.
+Dialogue: 0,0:13:21.29,0:13:23.24,Flashback,Flamme,0000,0000,0000,,La forza si comprende al primo sguardo.
+Dialogue: 0,0:13:23.74,0:13:24.99,Flashback,Frieren,0000,0000,0000,,Dal potere magico, giusto?
+Dialogue: 0,0:13:25.33,0:13:30.04,Flashback,Flamme,0000,0000,0000,,Per i demoni, il potere magico \Nè ciò che per gli uomini sono ceto sociale e ricchezza.
+Dialogue: 0,0:13:30.04,0:13:32.49,Flashback,Flamme,0000,0000,0000,,È la loro stessa dignità.
+Dialogue: 0,0:13:33.14,0:13:34.97,Flashback,Flamme,0000,0000,0000,,Lo limitano temporaneamente
+Dialogue: 0,0:13:34.97,0:13:38.22,Flashback,Flamme,0000,0000,0000,,se hanno bisogno di agire nell'ombra,
+Dialogue: 0,0:13:38.22,0:13:42.63,Flashback,Flamme,0000,0000,0000,,ma nessuno di loro è così stupido\Nda tenerlo costantemente soppresso.
+Dialogue: 0,0:13:42.63,0:13:44.28,Flashback,Flamme,0000,0000,0000,,Capita spesso che i nobili
+Dialogue: 0,0:13:44.28,0:13:46.76,Flashback,Flamme,0000,0000,0000,,girino per i quartieri popolari in incognito,
+Dialogue: 0,0:13:47.17,0:13:51.39,Flashback,Flamme,0000,0000,0000,,ma è una cosa molto diversa dal degradarsi\Nrigettando ceto sociale e ricchezza.
+Dialogue: 0,0:13:52.57,0:13:57.14,Flashback,Flamme,0000,0000,0000,,Inoltre, la società demoniaca\Nnon è così morbida da concedere dignità
+Dialogue: 0,0:13:57.14,0:13:59.35,Flashback,Flamme,0000,0000,0000,,a chi ha uno scarso potere magico.
+Dialogue: 0,0:13:59.92,0:14:04.67,Flashback,Flamme,0000,0000,0000,,Ecco perché i demoni più potenti\N cercano in tutti i modi di ostentarlo.
+Dialogue: 0,0:14:05.09,0:14:06.68,Flashback,Flamme,0000,0000,0000,,Per loro,
+Dialogue: 0,0:14:06.68,0:14:10.16,Flashback,Flamme,0000,0000,0000,,non c'è alcun vantaggio\Nnel tenerlo costantemente nascosto.
+Dialogue: 0,0:14:10.39,0:14:12.91,Flashback,Flamme,0000,0000,0000,,Anzi, il pensiero non li sfiora nemmeno.
+Dialogue: 0,0:14:13.58,0:14:15.11,Flashback,Flamme,0000,0000,0000,,Che pena mi fanno.
+Dialogue: 0,0:14:15.11,0:14:17.94,Flashback,Flamme,0000,0000,0000,,Come gli umani sono vincolati\Nda ceto sociale e ricchezza,
+Dialogue: 0,0:14:17.94,0:14:20.67,Flashback,Flamme,0000,0000,0000,,i demoni sono vincolati dal potere magico.
+Dialogue: 0,0:14:20.67,0:14:23.29,Flashback,Flamme,0000,0000,0000,,La magia è per loro \Nfonte di profondo orgoglio
+Dialogue: 0,0:14:23.29,0:14:25.51,Flashback,Flamme,0000,0000,0000,,e la amano più di chiunque altro,
+Dialogue: 0,0:14:25.51,0:14:28.34,Flashback,Flamme,0000,0000,0000,,ma sono schiavi del loro stesso potere.
+Dialogue: 0,0:14:29.51,0:14:30.68,Flashback,Flamme,0000,0000,0000,,Frieren.
+Dialogue: 0,0:14:30.68,0:14:32.92,Flashback,Flamme,0000,0000,0000,,Siamo fortunate a non essere demoni, non trovi?
+Dialogue: 0,0:14:32.92,0:14:34.09,Flashback,Frieren,0000,0000,0000,,Sì, è vero.
+Dialogue: 0,0:14:34.09,0:14:36.18,Flashback,Frieren,0000,0000,0000,,Perché così possiamo ingannarli.
+Dialogue: 0,0:14:40.73,0:14:44.07,Flashback,Flamme,0000,0000,0000,,Sono passati tre anni da quando\Nhai cominciato a limitare il tuo potere,
+Dialogue: 0,0:14:44.41,0:14:47.49,Flashback,Flamme,0000,0000,0000,,sembra proprio che ci abbia visto giusto.
+Dialogue: 0,0:14:52.37,0:14:54.69,Flashback,Flamme,0000,0000,0000,,Sei diventata molto brava.
+Dialogue: 0,0:14:57.00,0:14:58.16,Flashback,Flamme,0000,0000,0000,,Frieren.
+Dialogue: 0,0:14:58.16,0:15:00.00,Flashback,Flamme,0000,0000,0000,,Ti piace ancora la magia?
+Dialogue: 0,0:15:01.44,0:15:03.58,Flashback,Frieren,0000,0000,0000,,Perché me lo chiedi così all'improvviso?
+Dialogue: 0,0:15:04.89,0:15:06.25,Flashback,Frieren,0000,0000,0000,,Mah, più o meno.
+Dialogue: 0,0:15:07.16,0:15:11.89,Flashback,Flamme,0000,0000,0000,,Molto tempo fa avevi risposto\Nchiaro e tondo che ti piaceva.
+Dialogue: 0,0:15:12.39,0:15:14.39,Flashback,Frieren,0000,0000,0000,,Sono passati solo 50 anni, no?
+Dialogue: 0,0:15:15.71,0:15:17.14,Flashback,Flamme,0000,0000,0000,,Già.
+Dialogue: 0,0:15:18.89,0:15:20.18,Flashback,Flamme,0000,0000,0000,,Alla fine,
+Dialogue: 0,0:15:20.18,0:15:24.18,Flashback,Flamme,0000,0000,0000,,ti ho insegnato solamente a combattere.
+Dialogue: 0,0:15:24.18,0:15:26.52,Flashback,Flamme,0000,0000,0000,,Magie per la tua vendetta.
+Dialogue: 0,0:15:27.62,0:15:29.40,Flashback,Frieren,0000,0000,0000,,E lo rimpiangi?
+Dialogue: 0,0:15:29.72,0:15:30.86,Flashback,Flamme,0000,0000,0000,,No.
+Dialogue: 0,0:15:31.22,0:15:35.04,Flashback,Flamme,0000,0000,0000,,Sono contenta di aver affidato a te le mie magie.
+Dialogue: 0,0:15:35.85,0:15:37.91,Flashback,Flamme,0000,0000,0000,,Nel corso della tua lunga vita,
+Dialogue: 0,0:15:37.91,0:15:42.04,Flashback,Flamme,0000,0000,0000,,prima o poi diventerai tanto potente\Nda poter sconfiggere il Re Demone.
+Dialogue: 0,0:15:44.70,0:15:47.63,Flashback,Flamme,0000,0000,0000,,Frieren, ho una richiesta da farti.
+Dialogue: 0,0:15:48.07,0:15:48.96,Flashback,Frieren,0000,0000,0000,,Che cosa?
+Dialogue: 0,0:15:49.34,0:15:53.04,Flashback,Flamme,0000,0000,0000,,Circonda la mia tomba con un campo fiorito.
+Dialogue: 0,0:15:53.45,0:15:55.05,Flashback,Frieren,0000,0000,0000,,Non è da te.
+Dialogue: 0,0:15:55.05,0:15:56.51,Flashback,Flamme,0000,0000,0000,,Hai ragione.
+Dialogue: 0,0:15:57.91,0:15:59.04,Flashback,Flamme,0000,0000,0000,,Frieren.
+Dialogue: 0,0:15:59.80,0:16:02.25,Flashback,Flamme,0000,0000,0000,,La mia magia preferita
+Dialogue: 0,0:16:02.25,0:16:05.40,Flashback,Flamme,0000,0000,0000,,è quella per far comparire un bel campo fiorito.
+Dialogue: 0,0:16:06.45,0:16:09.44,Flashback,Flamme,0000,0000,0000,,Me l'hanno insegnata\Ni miei genitori quand'ero piccola.
+Dialogue: 0,0:16:09.44,0:16:12.12,Flashback,Flamme,0000,0000,0000,,È così che mi sono innamorata della magia.
+Dialogue: 0,0:16:16.13,0:16:18.15,Flashback,Frieren,0000,0000,0000,,Insegnamela.
+Dialogue: 0,0:16:26.35,0:16:28.01,Flashback,Flamme,0000,0000,0000,,Ascoltami bene, Frieren.
+Dialogue: 0,0:16:28.44,0:16:31.42,Flashback,Flamme,0000,0000,0000,,Non pensare mai a scolpire\Nil tuo nome nella storia.
+Dialogue: 0,0:16:32.06,0:16:33.82,Flashback,Flamme,0000,0000,0000,,Vivi senza dare nell'occhio.
+Dialogue: 0,0:16:34.88,0:16:37.29,Flashback,Flamme,0000,0000,0000,,Il tuo nome verrà scolpito nella storia
+Dialogue: 0,0:16:37.29,0:16:39.75,Flashback,Flamme,0000,0000,0000,,quando ucciderai il Re Demone.
+Dialogue: 0,0:17:39.58,0:17:40.89,Flashback,Himmel,0000,0000,0000,,Ho saputo
+Dialogue: 0,0:17:40.89,0:17:43.70,Flashback,Himmel,0000,0000,0000,,che in questa foresta\Nc'è una maga che ha vissuto a lungo.
+Dialogue: 0,0:17:44.36,0:17:45.58,Flashback,Himmel,0000,0000,0000,,Sei tu?
+Dialogue: 0,0:17:46.64,0:17:48.59,Flashback,Frieren,0000,0000,0000,,È vero, ho vissuto a lungo,
+Dialogue: 0,0:17:48.59,0:17:50.60,Flashback,Frieren,0000,0000,0000,,ma non ho fatto altro che oziare.
+Dialogue: 0,0:17:51.89,0:17:53.71,Flashback,Frieren,0000,0000,0000,,Non sono niente di che.
+Dialogue: 0,0:17:55.19,0:17:57.22,Flashback,Eisen,0000,0000,0000,,Che ne pensi, Heiter?
+Dialogue: 0,0:17:59.03,0:18:01.85,Flashback,Heiter,0000,0000,0000,,Ha un quinto del mio potere magico.
+Dialogue: 0,0:18:02.19,0:18:04.28,Flashback,Heiter,0000,0000,0000,,Diciamo che è passabile.
+Dialogue: 0,0:18:04.28,0:18:06.10,Flashback,Frieren,0000,0000,0000,,E questo chi è? Mi dà sui nervi.
+Dialogue: 0,0:18:06.88,0:18:07.99,Flashback,Frieren,0000,0000,0000,,Andatevene.
+Dialogue: 0,0:18:07.99,0:18:10.70,Flashback,Frieren,0000,0000,0000,,Una maga passabile non vi serve a nulla, no?
+Dialogue: 0,0:18:11.04,0:18:11.95,Flashback,Himmel,0000,0000,0000,,No.
+Dialogue: 0,0:18:11.95,0:18:15.24,Flashback,Himmel,0000,0000,0000,,Tu sei più forte di qualunque mago\Nabbia mai incontrato.
+Dialogue: 0,0:18:16.63,0:18:18.24,Flashback,Frieren,0000,0000,0000,,Che cosa te lo fa dire?
+Dialogue: 0,0:18:19.80,0:18:21.24,Flashback,Himmel,0000,0000,0000,,Un presentimento.
+Dialogue: 0,0:18:26.45,0:18:27.46,Main,Aura,0000,0000,0000,,{\i1}Auserlese{\i0}.
+Dialogue: 0,0:18:46.95,0:18:48.85,Main,Frieren,0000,0000,0000,,Mi sembri contenta, Aura.
+Dialogue: 0,0:18:48.85,0:18:51.10,Main,Frieren,0000,0000,0000,,Pensi di avere la vittoria in pugno?
+Dialogue: 0,0:18:52.62,0:18:54.11,Main,Aura,0000,0000,0000,,Lo sapremo subito.
+Dialogue: 0,0:18:55.22,0:18:56.86,Italics,Aura,0000,0000,0000,,Frieren la funesta.
+Dialogue: 0,0:18:57.82,0:19:01.82,Italics,Aura,0000,0000,0000,,Ti sei mostrata al mondo\Nper la prima volta 80 anni fa
+Dialogue: 0,0:19:02.43,0:19:05.65,Italics,Aura,0000,0000,0000,,quando, insieme alla compagnia dell'eroe,\Nhai ucciso il Re Demone.
+Dialogue: 0,0:19:05.65,0:19:09.33,Italics,Aura,0000,0000,0000,,Sei una maga elfa avvolta nel mistero\Ne di cui non si conosce l'età.
+Dialogue: 0,0:19:10.07,0:19:11.00,Italics,Aura,0000,0000,0000,,Ad ogni modo,
+Dialogue: 0,0:19:11.00,0:19:15.56,Italics,Aura,0000,0000,0000,,non importa per quanti anni\Ntu abbia praticato la magia.
+Dialogue: 0,0:19:15.56,0:19:18.34,Italics,Aura,0000,0000,0000,,Il tuo potere magico parla per te.
+Dialogue: 0,0:19:19.54,0:19:21.52,Italics,Aura,0000,0000,0000,,Sei un libro aperto.
+Dialogue: 0,0:19:21.87,0:19:24.90,Italics,Aura,0000,0000,0000,,Sarai anche una maga eccellente,
+Dialogue: 0,0:19:24.90,0:19:27.46,Italics,Aura,0000,0000,0000,,ma il tuo potere non è niente di che.
+Dialogue: 0,0:19:27.82,0:19:32.19,Italics,Aura,0000,0000,0000,,Al più, ti sarai esercitata \Nper circa un centinaio di anni.
+Dialogue: 0,0:19:32.19,0:19:35.68,Italics,Aura,0000,0000,0000,,Per giunta, non sei tanto diversa\Nda com'eri 80 anni fa.
+Dialogue: 0,0:19:36.17,0:19:39.26,Italics,Aura,0000,0000,0000,,Forse ti sei dedicata alla tecnica\Ntrascurando il potere magico,
+Dialogue: 0,0:19:39.26,0:19:42.07,Italics,Aura,0000,0000,0000,,oppure hai vissuto nell'ozio.
+Dialogue: 0,0:19:42.83,0:19:44.32,Italics,Aura,0000,0000,0000,,In ogni caso,
+Dialogue: 0,0:19:45.17,0:19:47.58,Italics,Aura,0000,0000,0000,,non sei per niente alla mia altezza.
+Dialogue: 0,0:19:57.25,0:19:58.84,Main,Aura,0000,0000,0000,,Ho vinto io.
+Dialogue: 0,0:20:01.84,0:20:04.27,Main,Aura,0000,0000,0000,,Adesso mi occuperò personalmente
+Dialogue: 0,0:20:04.27,0:20:06.35,Main,Aura,0000,0000,0000,,di far rotolare a terra la tua testa.
+Dialogue: 0,0:20:10.70,0:20:14.77,Italics,Aura,0000,0000,0000,,Non c'era bisogno\Ndi farle consumare così tanto potere magico.
+Dialogue: 0,0:20:15.17,0:20:17.42,Italics,Aura,0000,0000,0000,,Sono stata anche troppo prudente.
+Dialogue: 0,0:20:18.40,0:20:21.01,Italics,Aura,0000,0000,0000,,La mia armata immortale è stata decimata,
+Dialogue: 0,0:20:21.01,0:20:22.88,Italics,Aura,0000,0000,0000,,dovrò trovare dei rimpiazzi.
+Dialogue: 0,0:20:26.37,0:20:27.49,Italics,Aura,0000,0000,0000,,Che cosa?
+Dialogue: 0,0:20:28.50,0:20:31.75,Italics,Aura,0000,0000,0000,,La bilancia comincia a pendere in favore di Frieren.
+Dialogue: 0,0:20:32.09,0:20:35.63,Main,Frieren,0000,0000,0000,,Alla fine hai posato la mia anima \Nsulla tua bilancia.
+Dialogue: 0,0:20:37.02,0:20:41.64,Main,Frieren,0000,0000,0000,,In tutta onestà, la tua grande armata\Nmi avrebbe messo in grave difficoltà.
+Dialogue: 0,0:20:42.01,0:20:45.64,Main,Frieren,0000,0000,0000,,È una fortuna che tu nutra\Ncosì tanta fiducia nel tuo potere.
+Dialogue: 0,0:20:46.15,0:20:48.10,Main,Frieren,0000,0000,0000,,Adesso posso sconfiggerti.
+Dialogue: 0,0:20:49.07,0:20:50.52,Main,Aura,0000,0000,0000,,Cosa vuoi dire?
+Dialogue: 0,0:20:50.95,0:20:53.02,Main,Frieren,0000,0000,0000,,Dovresti già essertene accorta.
+Dialogue: 0,0:20:53.58,0:20:56.02,Main,Frieren,0000,0000,0000,,Io stavo limitando il mio potere magico.
+Dialogue: 0,0:20:56.68,0:20:59.63,Main,Frieren,0000,0000,0000,,Hai commesso un errore di valutazione, Aura.
+Dialogue: 0,0:21:01.31,0:21:03.35,Main,Aura,0000,0000,0000,,Non credo proprio.
+Dialogue: 0,0:21:03.35,0:21:06.16,Main,Aura,0000,0000,0000,,Non mi sarei mai fatta sfuggire una cosa del genere.
+Dialogue: 0,0:21:06.75,0:21:08.39,Main,Aura,0000,0000,0000,,Nel tuo potere magico
+Dialogue: 0,0:21:08.39,0:21:12.29,Main,Aura,0000,0000,0000,,non vedo né l'instabilità tipica \Ndi una limitazione né la minima oscillazione.
+Dialogue: 0,0:21:12.91,0:21:14.25,Main,Frieren,0000,0000,0000,,Sono stupita.
+Dialogue: 0,0:21:14.25,0:21:18.03,Main,Frieren,0000,0000,0000,,I demoni sono davvero in grado \Ndi osservare il potere magico con tale precisione.
+Dialogue: 0,0:21:18.73,0:21:21.57,Main,Frieren,0000,0000,0000,,La maestra ha escogitato il metodo giusto.
+Dialogue: 0,0:21:22.50,0:21:26.96,Main,Frieren,0000,0000,0000,,Io ho trascorso quasi tutta la mia vita\Nsopprimendo il mio potere
+Dialogue: 0,0:21:27.27,0:21:29.60,Main,Frieren,0000,0000,0000,,e adesso mi riesce del tutto naturale.
+Dialogue: 0,0:21:30.92,0:21:32.39,Main,Aura,0000,0000,0000,,Ma che scemenza.
+Dialogue: 0,0:21:32.39,0:21:35.06,Main,Aura,0000,0000,0000,,Perché avresti fatto una cosa tanto assurda?
+Dialogue: 0,0:21:35.29,0:21:36.64,Main,Frieren,0000,0000,0000,,Hai ragione.
+Dialogue: 0,0:21:36.64,0:21:38.08,Main,Frieren,0000,0000,0000,,È una scemenza.
+Dialogue: 0,0:21:38.73,0:21:40.69,Main,Frieren,0000,0000,0000,,Però così posso battervi.
+Dialogue: 0,0:21:44.49,0:21:45.96,Main,Aura,0000,0000,0000,,Non prendermi in giro!
+Dialogue: 0,0:21:46.45,0:21:49.20,Main,Aura,0000,0000,0000,,Io sono un demone maggiore\Nche ha vissuto per più di 500 anni!
+Dialogue: 0,0:21:51.16,0:21:52.51,Main,Frieren,0000,0000,0000,,Aura.
+Dialogue: 0,0:21:52.51,0:21:54.37,Main,Frieren,0000,0000,0000,,Davanti a te...
+Dialogue: 0,0:21:57.57,0:22:00.63,Main,Frieren,0000,0000,0000,,c'è una maga che ha vissuto per più di 1000 anni.
+Dialogue: 0,0:22:14.36,0:22:15.52,Flashback_Italics,Flamme,0000,0000,0000,,Frieren.
+Dialogue: 0,0:22:16.26,0:22:19.27,Flashback_Italics,Flamme,0000,0000,0000,,Proprio come i demoni\Ningannano gli umani con le parole,
+Dialogue: 0,0:22:20.00,0:22:23.02,Flashback_Italics,Flamme,0000,0000,0000,,tu ingannerai i demoni col tuo potere magico.
+Dialogue: 0,0:22:24.54,0:22:25.52,Main,Frieren,0000,0000,0000,,Aura.
+Dialogue: 0,0:22:26.07,0:22:27.53,Main,Frieren,0000,0000,0000,,Tagliati la testa.
+Dialogue: 0,0:22:36.45,0:22:37.85,Main,Aura,0000,0000,0000,,N-Non è possibile...
+Dialogue: 0,0:22:39.68,0:22:41.40,Main,Aura,0000,0000,0000,,Io sono stata...
+Dialogue: 0,0:24:20.30,0:24:22.69,Main,Heiter,0000,0000,0000,,Hai qualcuno che ti faccia i complimenti?
+Dialogue: 0,0:24:20.52,0:24:22.67,Main_Overlap,Kraft,0000,0000,0000,,Quindi siete diretti in Paradiso?
+Dialogue: 0,0:24:21.05,0:24:23.19,Main_Top,Fern,0000,0000,0000,,Io non ci ho capito un granché...
+Dialogue: 0,0:24:22.56,0:24:24.77,Main_Overlap,Stark,0000,0000,0000,,{\an8}Hai davvero un gran fisico.
+Dialogue: 0,0:24:23.19,0:24:26.07,Main_Top,Granat,0000,0000,0000,,La città magica più grande del nord, Äußerst.
+Dialogue: 0,0:24:24.05,0:24:26.07,Main,Frieren,0000,0000,0000,,In che senso mago di prima classe?
+Dialogue: 0,0:24:25.23,0:24:27.94,Main_Overlap,Fern,0000,0000,0000,,Che cos'è quell'anticaglia?
+Dialogue: 0,0:24:26.07,0:24:27.94,Main,Kraft,0000,0000,0000,,Beh, noi siamo elfi.
+Dialogue: 0,0:24:27.57,0:24:30.03,ProxEpFrieren,Cartello,0000,0000,0000,,{\fad(730,0)\move(320,125,320,127)\fs19\t(\fs18)\c&H000000&\t(354,730,\c&HFFFFFF&)}Episodio 11
+Dialogue: 0,0:24:27.57,0:24:30.03,ProxEpFrieren,Cartello,0000,0000,0000,,{\fad(730,0)\move(320,235,320,233)\fs24\t(\fs23)\c&H000000&\t(354,730,\c&HFFFFFF&)}L'inverno delle province settentrionali
+Dialogue: 0,0:24:27.94,0:24:29.98,Main,Frieren,0000,0000,0000,,È l'inverno delle province settentrionali.

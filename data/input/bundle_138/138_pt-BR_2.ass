@@ -1,0 +1,104 @@
+[Script Info]
+Title: Português (Brasil)
+Original Script: cr_pt  [http://www.crunchyroll.com/user/cr_pt]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: DefaultItalics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+Style: DefaultTop,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,0
+Style: DefaultOverlap,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00666666,&H00666666,-1,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Flashback,Trebuchet MS,22,&H00FBFBFE,&H000000FF,&H005C0718,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,0
+Style: Signs,Arial,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0030,0030,0010,0
+Style: Signs_WText,Times New Roman,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,9,0030,0030,0010,0
+Style: Signs_EpTitle,Times New Roman,16,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0030,0030,0010,0
+Style: Signs_NextEp,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,8,0030,0030,0010,0
+Style: Songs_OP2,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00A5B23B,&H00A5B23B,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Songs_ED2,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00291665,&H00291665,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Jikai,Times New Roman,20,&H001F221F,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0000,0000,0080,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:09.36,0:00:11.36,Signs_WText,SIGN,0000,0000,0000,,{\an8\fs20\bord1\blur2\3a&HAA&\pos(330,266)}1º Grupo
+Dialogue: 0,0:00:09.36,0:00:11.36,Signs_WText,SIGN,0000,0000,0000,,{\an8\fs18\bord1\blur2\3a&HAA&\pos(188,325)}Ton
+Dialogue: 0,0:00:09.36,0:00:11.36,Signs_WText,SIGN,0000,0000,0000,,{\an8\fs18\bord1\blur2\3a&HAA&\pos(332,325)}Methode
+Dialogue: 0,0:00:09.36,0:00:11.36,Signs_WText,SIGN,0000,0000,0000,,{\an8\fs18\bord1\blur2\3a&HAA&\pos(462,325)}Länge
+Dialogue: 0,0:00:11.36,0:00:13.36,Signs_WText,SIGN,0000,0000,0000,,{\an8\fs20\bord1\blur2\3a&HAA&\pos(323,266)}2º Grupo
+Dialogue: 0,0:00:11.36,0:00:13.36,Signs_WText,SIGN,0000,0000,0000,,{\an8\fs18\bord1\blur2\3a&HAA&\pos(160,325)}Lawine
+Dialogue: 0,0:00:11.36,0:00:13.36,Signs_WText,SIGN,0000,0000,0000,,{\an8\fs18\bord1\blur2\3a&HAA&\pos(323,325)}Frieren
+Dialogue: 0,0:00:11.36,0:00:13.36,Signs_WText,SIGN,0000,0000,0000,,{\an8\fs18\bord1\blur2\3a&HAA&\pos(476,325)}Kanne
+Dialogue: 0,0:00:13.36,0:00:15.36,Signs_WText,SIGN,0000,0000,0000,,{\an8\fs20\bord1\blur2\3a&HAA&\pos(325,265)}4º Grupo
+Dialogue: 0,0:00:13.36,0:00:15.36,Signs_WText,SIGN,0000,0000,0000,,{\an8\fs18\bord1\blur2\3a&HAA&\pos(178,325)}Land
+Dialogue: 0,0:00:13.36,0:00:15.36,Signs_WText,SIGN,0000,0000,0000,,{\an8\fs18\bord1\blur2\3a&HAA&\pos(324,325)}Fern
+Dialogue: 0,0:00:13.36,0:00:15.36,Signs_WText,SIGN,0000,0000,0000,,{\an8\fs18\bord1\blur2\3a&HAA&\pos(475,325)}Übel
+Dialogue: 0,0:00:15.36,0:00:17.37,Signs_WText,SIGN,0000,0000,0000,,{\an8\fs20\bord1\blur2\3a&HAA&\pos(340,266)}8º Grupo
+Dialogue: 0,0:00:15.36,0:00:17.37,Signs_WText,SIGN,0000,0000,0000,,{\an8\fs18\bord1\blur2\3a&HAA&\pos(157,325)}Scharf
+Dialogue: 0,0:00:15.36,0:00:17.37,Signs_WText,SIGN,0000,0000,0000,,{\an8\fs18\bord1\blur2\3a&HAA&\pos(340,325)}Wirbel
+Dialogue: 0,0:00:15.36,0:00:17.37,Signs_WText,SIGN,0000,0000,0000,,{\an8\fs18\bord1\blur2\3a&HAA&\pos(500,325)}Ehre
+Dialogue: 0,0:00:17.37,0:00:19.37,Signs_WText,SIGN,0000,0000,0000,,{\an8\fs20\bord1\blur2\3a&HAA&\pos(318,266)}13º Grupo
+Dialogue: 0,0:00:17.37,0:00:19.37,Signs_WText,SIGN,0000,0000,0000,,{\an8\fs18\bord1\blur2\3a&HAA&\pos(167,325)}Richter
+Dialogue: 0,0:00:17.37,0:00:19.37,Signs_WText,SIGN,0000,0000,0000,,{\an8\fs18\bord1\blur2\3a&HAA&\pos(317,325)}Denken
+Dialogue: 0,0:00:17.37,0:00:19.37,Signs_WText,SIGN,0000,0000,0000,,{\an8\fs18\bord1\blur2\3a&HAA&\pos(479,325)}Laufen
+Dialogue: 0,0:00:19.37,0:00:21.37,Signs_WText,SIGN,0000,0000,0000,,{\an8\fs18\bord1\blur2\3a&HAA&\pos(305,325)}Edel
+Dialogue: 0,0:00:19.37,0:00:21.37,Signs_WText,SIGN,0000,0000,0000,,{\an8\fs18\bord1\blur2\3a&HAA&\pos(494,325)}Dünste
+Dialogue: 0,0:00:19.37,0:00:21.37,Signs_WText,SIGN,0000,0000,0000,,{\an8\fs20\bord1\blur2\3a&HAA&\pos(309,266)}17º Grupo
+Dialogue: 0,0:00:19.37,0:00:21.37,Signs_WText,SIGN,0000,0000,0000,,{\an8\fs18\bord1\blur2\3a&HAA&\pos(142,325)}Blei
+Dialogue: 0,0:00:34.09,0:00:38.01,Songs_OP2,OP LYRICS,0000,0000,0000,,Você é como o vento
+Dialogue: 0,0:00:38.01,0:00:42.64,Songs_OP2,OP LYRICS,0000,0000,0000,,Fechando seus olhos durante o pôr do sol
+Dialogue: 0,0:00:42.64,0:00:48.27,Songs_OP2,OP LYRICS,0000,0000,0000,,Eu me pergunto no que você estará pensando
+Dialogue: 0,0:00:48.56,0:00:53.61,Signs,SIGN,0000,0000,0000,,{\fad(857,1)\blur0.25\fs30\fnGeorgia\fsp3.9\c&HFFFE65&\pos(328,254)\clip(109,253,547,294)\t(3943,4986,\clip(109,253,110,294))}e a Jornada para o Além
+Dialogue: 0,0:00:52.99,0:00:56.99,Songs_OP2,OP LYRICS,0000,0000,0000,,Com as pálpebras abertas
+Dialogue: 0,0:00:56.99,0:01:01.58,Songs_OP2,OP LYRICS,0000,0000,0000,,Seus olhos brilharam como vidro
+Dialogue: 0,0:01:01.58,0:01:08.33,Songs_OP2,OP LYRICS,0000,0000,0000,,O cheiro lembrava levemente o de um dia ensolarado
+Dialogue: 0,0:01:14.26,0:01:19.47,Songs_OP2,OP LYRICS,0000,0000,0000,,Que faça sol! Que as flores desabrochem!
+Dialogue: 0,0:01:19.47,0:01:23.68,Songs_OP2,OP LYRICS,0000,0000,0000,,Floresça e diga que foi culpa do sol
+Dialogue: 0,0:01:23.68,0:01:28.06,Songs_OP2,OP LYRICS,0000,0000,0000,,Se estiver chovendo, quando ela parar
+Dialogue: 0,0:01:28.06,0:01:33.07,Songs_OP2,OP LYRICS,0000,0000,0000,,Ela te fará brilhar ao sol
+Dialogue: 0,0:01:33.07,0:01:38.45,Songs_OP2,OP LYRICS,0000,0000,0000,,Acalme os sons agitados no meu coração
+Dialogue: 0,0:01:38.45,0:01:42.49,Songs_OP2,OP LYRICS,0000,0000,0000,,Nós somos uma brisa da primavera
+Dialogue: 0,0:01:42.49,0:01:46.91,Songs_OP2,OP LYRICS,0000,0000,0000,,Voaremos até aquela nuvem
+Dialogue: 0,0:01:46.91,0:01:51.75,Songs_OP2,OP LYRICS,0000,0000,0000,,E iremos cada vez mais longe
+Dialogue: 0,0:01:55.01,0:01:58.01,Signs_EpTitle,EPTITLE,0000,0000,0000,,{\blur0.2\c&HFAFFF7&\pos(378,270)}Episódio 22: Futuros adversários
+Dialogue: 0,0:22:50.01,0:22:53.14,Songs_ED2,ED LYRICS,0000,0000,0000,,E eu estou bem (Ficarei bem)
+Dialogue: 0,0:22:53.14,0:22:56.06,Songs_ED2,ED LYRICS,0000,0000,0000,,Sim, consigo te ouvir (Me importo com você)
+Dialogue: 0,0:22:56.06,0:23:01.65,Songs_ED2,ED LYRICS,0000,0000,0000,,O vento brinca com esse cabelo,\Nque está mais longo agora
+Dialogue: 0,0:23:01.65,0:23:04.07,Songs_ED2,ED LYRICS,0000,0000,0000,,Há sentido em tudo
+Dialogue: 0,0:23:04.57,0:23:07.07,Songs_ED2,ED LYRICS,0000,0000,0000,,Mesmo nos dias parados
+Dialogue: 0,0:23:07.65,0:23:13.70,Songs_ED2,ED LYRICS,0000,0000,0000,,Agora que finalmente entendo,\Neu alcancei você
+Dialogue: 0,0:23:13.70,0:23:17.50,Songs_ED2,ED LYRICS,0000,0000,0000,,Sabe, coisas que não poderiam ser vistas
+Dialogue: 0,0:23:17.50,0:23:20.37,Songs_ED2,ED LYRICS,0000,0000,0000,,Se não fossem por estes olhos
+Dialogue: 0,0:23:20.37,0:23:25.05,Songs_ED2,ED LYRICS,0000,0000,0000,,Por quê? E começam a transbordar
+Dialogue: 0,0:23:25.05,0:23:31.30,Songs_ED2,ED LYRICS,0000,0000,0000,,Não vou pedir para te ver,\Nentão, pelo menos
+Dialogue: 0,0:23:31.30,0:23:37.06,Songs_ED2,ED LYRICS,0000,0000,0000,,Deixe-me lembrar do passado, só por hoje
+Dialogue: 0,0:23:37.06,0:23:43.06,Songs_ED2,ED LYRICS,0000,0000,0000,,Então, se nos encontrássemos novamente
+Dialogue: 0,0:23:43.06,0:23:48.94,Songs_ED2,ED LYRICS,0000,0000,0000,,Não irei hesitar, eu escolho o presente
+Dialogue: 0,0:23:50.03,0:23:52.99,Songs_ED2,ED LYRICS,0000,0000,0000,,A qualquer hora, em qualquer lugar...\N(Onde quer que você esteja)
+Dialogue: 0,0:23:52.99,0:23:57.62,Songs_ED2,ED LYRICS,0000,0000,0000,,A qualquer hora, em qualquer lugar...\N(Sorria para mim)
+Dialogue: 0,0:23:57.62,0:24:00.62,Songs_ED2,ED LYRICS,0000,0000,0000,,Eu estarei aqui\N(Feche seus olhos, eu sempre estarei aqui)
+Dialogue: 0,0:24:00.62,0:24:03.38,Songs_ED2,ED LYRICS,0000,0000,0000,,Mesmo que não haja certeza de nada
+Dialogue: 0,0:24:03.38,0:24:06.42,Songs_ED2,ED LYRICS,0000,0000,0000,,Eu sempre estarei ciente\Nde seus sentimentos
+Dialogue: 0,0:24:06.42,0:24:12.47,Songs_ED2,ED LYRICS,0000,0000,0000,,Essas lágrimas ficarão em paz,\No amanhecer certamente virá
+Dialogue: 0,0:24:12.93,0:24:19.39,Songs_ED2,ED LYRICS,0000,0000,0000,,Estou sussurrando nossa canção\Nde ninar para você voltar para casa
+Dialogue: 0,0:24:20.29,0:24:22.33,Jikai,SIGN,0000,0000,0000,,{\fs16\fad(300,300)\pos(306.429,236.571)}{\pos(378,232)}Eu\Nnão\Nesperava\Nencontrar\Nisso\Naqui.
+Dialogue: 0,0:24:21.00,0:24:22.54,Jikai,SIGN,0000,0000,0000,,{\fscx80\fs26\bord2\fad(300,300)\3c&HCECECE&\pos(429,248)}São\Ngárgulas!
+Dialogue: 0,0:24:21.96,0:24:23.50,Jikai,SIGN,0000,0000,0000,,{\fs20\fad(300,300)\pos(57.857,200.857)}{\pos(572,141)}É um\Nmímico.
+Dialogue: 0,0:24:22.16,0:24:24.04,Jikai,SIGN,0000,0000,0000,,{\fad(300,300)\pos(571.429,256)}{\pos(572,141)}É\Nbrutal.
+Dialogue: 0,0:24:22.75,0:24:25.17,Jikai,SIGN,0000,0000,0000,,{\fs15\fad(300,300)\pos(345,253)}Não posso\Nconcordar\Ncom isso.
+Dialogue: 0,0:24:23.50,0:24:26.63,Jikai,SIGN,0000,0000,0000,,{\fs14\fad(300,300)\pos(73.286,267.143)}Deve\Nser\Nobra de\Ndemônios\Nou monstros.
+Dialogue: 0,0:24:23.83,0:24:25.71,Jikai,SIGN,0000,0000,0000,,{\fs17\fad(300,300)\pos(457,248)}Não\Ndeixa\Nnem\Nossos\Npara\Ntrás.
+Dialogue: 0,0:24:24.75,0:24:26.63,Jikai,SIGN,0000,0000,0000,,{\fscx80\fs16\fad(300,300)\pos(98,93)}Procederemos com cautela
+Dialogue: 0,0:24:25.54,0:24:27.46,Jikai,SIGN,0000,0000,0000,,{\fscx80\fs16\fad(300,300)\pos(354,283)}ao mapear a masmorra.
+Dialogue: 0,0:24:25.63,0:24:27.90,Jikai,SIGN,0000,0000,0000,,{\fs15\fad(300,300)\pos(529,190)}Eles\Ndevem\Nser\Nassustadoramente\Npoderosos.
+Dialogue: 0,0:24:27.52,0:24:29.98,Signs_NextEp,SIGN,0000,0000,0000,,{\fad(229,1)\blur3\t(20,312,\blur0.2)\pos(320,113.5)\c&H000000&\t(312,646,\c&HF6F6F6&)\fsp1.6\t(\fsp1)}Episódio 23\N\N\N\N\N\N\N\NConquistando o labirinto

@@ -1,0 +1,41 @@
+[Script Info]
+ScaledBorderAndShadow: yes
+Title: Português (Brasil)
+Original Script: cr_pt  [http://www.crunchyroll.com/user/cr_pt]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: Italics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,0
+Style: Flashback,Trebuchet MS,22,&H00FBFBFE,&H000000FF,&H005C0718,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,0
+Style: Flashback Italics,Trebuchet MS,22,&H00FBFBFE,&H000000FF,&H005C0718,&H00000000,-1,-1,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,0
+Style: Flashback Top,Trebuchet MS,22,&H00FBFBFE,&H000000FF,&H005C0718,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0040,0040,0015,0
+Style: Flashback Top Italics,Trebuchet MS,22,&H00FBFBFE,&H000000FF,&H005C0718,&H00000000,-1,-1,0,0,100,100,0,0,1,2,1,8,0040,0040,0015,0
+Style: Sign,Tahoma,22,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0040,0040,0015,1
+Style: EpTitle,Times New Roman,25,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,0040,0050,0090,1
+Style: Jikai,Times New Roman,20,&H001F221F,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0000,0000,0080,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:11:15.01,0:11:18.02,Sign,SIGN,0000,0000,0000,,{\fad(1,1)\fs18\b0\bord0\fnTimes New Roman\c&HFFFFFF&\pos(436,285)}Episódio 2: Não precisa ser magia...
+Dialogue: 0,0:11:26.69,0:11:32.19,Sign,SIGN,0000,0000,0000,,{\fs19\fnTimes New Roman\c&HFFFFFF&\3c&HD1AF58&\pos(256,62)}26 anos se passaram desde a morte do Herói Himmel.\NEstamos em Turk, nas Terras Centrais.
+Dialogue: 0,0:25:50.36,0:25:53.30,Jikai,SIGN,0000,0000,0000,,{\fad(300,300)}{\an8\pos(586,25)}Ele não\Nseria forte\Ndemais?
+Dialogue: 0,0:25:51.30,0:25:53.46,Jikai,SIGN,0000,0000,0000,,{\fad(300,300)}{\an2\pos(70,102)}Qual, o Sábio\NAncião da\NCorrupção?
+Dialogue: 0,0:25:52.60,0:25:55.30,Jikai,SIGN,0000,0000,0000,,{\fad(300,300)}{\fs15\fscx80\pos(590,259)}Que\Nvocê\Ntinha um\Ncoração\Nde gelo\Npor nunca\Nvisitar.
+Dialogue: 0,0:25:53.64,0:25:56.44,Jikai,SIGN,0000,0000,0000,,{\fad(300,300)}{\pos(346,232)}Bom, vamos colocá-la em prática?
+Dialogue: 0,0:25:54.26,0:25:56.58,Jikai,SIGN,0000,0000,0000,,{\fad(300,300)}{\fs16\pos(452,33)}Estamos viajando juntos há muito tempo.
+Dialogue: 0,0:25:56.10,0:25:57.92,Jikai,SIGN,0000,0000,0000,,{\fad(300,300)}{\pos(498,123)}É importante estudar.
+Dialogue: 0,0:25:56.36,0:25:57.82,Jikai,SIGN,0000,0000,0000,,{\fad(300,300)}{\fs15\pos(286,208)}Existe\Nalgum\Nobjetivo\Nnesta\Njornada?
+Dialogue: 0,0:25:57.86,0:26:00.08,EpTitle,TITLE,0000,0000,0000,,{\fad(300,1)\b0\pos(323,240)}Episódio 3\N\N\N\N\N\N\NA magia para matar pessoas

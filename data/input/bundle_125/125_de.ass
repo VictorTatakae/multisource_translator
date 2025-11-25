@@ -1,0 +1,343 @@
+[Script Info]
+ScaledBorderAndShadow: yes
+Title: Deutsch
+Original Script: cr_de  [http://www.crunchyroll.com/user/cr_de]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Internal,Arial,23,&H00FFFFFF,&H000000FF,&H001E0200,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Overlap,Arial,23,&H00F3EDE3,&H000000FF,&H00362B17,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Flashback,Arial,23,&H00F7ECEB,&H000000FF,&H004D0701,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: TypePlaceholder,Verdana,19,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,8,0010,0010,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:20.24,0:00:29.30,TypePlaceholder,SIGN,0000,0000,0000,,{\fnGeorgia\fsp1\fad(0,550)\pos(320,245)\c&HFFFFFF&\t(1000,4450,\c&HEEC36B&)\t(6300,7500,\c&HEAD347&)}Nach dem Ende der Reise
+Dialogue: 0,0:01:31.96,0:01:33.48,Default,Lügner,0000,0000,0000,,So ist das also.
+Dialogue: 0,0:01:35.21,0:01:36.77,Default,Lügner,0000,0000,0000,,Ich erinnere mich wieder.
+Dialogue: 0,0:01:37.97,0:01:39.49,Default,Lügner,0000,0000,0000,,Das war Frieren.
+Dialogue: 0,0:01:41.19,0:01:46.33,Default,Lügner,0000,0000,0000,,Sie hat der Menschheit im großen Maße geholfen,\NZoltraak zu analysieren und zu erforschen.
+Dialogue: 0,0:01:46.33,0:01:51.34,Default,Lügner,0000,0000,0000,,Sie ist die Magierin, die in der Geschichte\Ndie meisten Dämonen getötet hat.
+Dialogue: 0,0:01:54.01,0:01:56.11,Default,Lügner,0000,0000,0000,,Die Todesbotin Frieren.
+Dialogue: 0,0:01:58.59,0:02:01.01,Default,Lügner,0000,0000,0000,,Sie ist eines der Genies,\Ndie ich so sehr verachte.
+Dialogue: 0,0:02:01.01,0:02:04.01,TypePlaceholder,Type,0000,0000,0000,,{\fnGeorgia\an3\c&HFFFFFF&\pos(560,280)}Episode 9   Die Henkerin Aura
+Dialogue: 0,0:02:12.70,0:02:15.23,Default,Priester,0000,0000,0000,,Sie sollten sich\Nfür eine Weile ausruhen.
+Dialogue: 0,0:02:15.23,0:02:16.60,Default,Graf Granat,0000,0000,0000,,Danke.
+Dialogue: 0,0:02:26.90,0:02:28.04,Default,Stark,0000,0000,0000,,Alles in Ordnung?
+Dialogue: 0,0:02:29.66,0:02:32.17,Default,Graf Granat,0000,0000,0000,,Ihr habt mir das Leben gerettet.
+Dialogue: 0,0:02:32.52,0:02:33.66,Default,Graf Granat,0000,0000,0000,,Ich danke euch.
+Dialogue: 0,0:02:38.91,0:02:41.80,Default,Graf Granat,0000,0000,0000,,Ich werde auch die Magierin\Naus eurer Gruppe freisprechen.
+Dialogue: 0,0:02:42.22,0:02:44.75,Default,Graf Granat,0000,0000,0000,,Ihre Einschätzung war richtig.
+Dialogue: 0,0:02:46.21,0:02:49.25,Default,Stark,0000,0000,0000,,Damit kann Frieren wieder\Nin die Stadt zurückkehren.
+Dialogue: 0,0:02:49.25,0:02:51.27,Default,Stark,0000,0000,0000,,Bitten wir sie,\NLügner für uns zu töten.
+Dialogue: 0,0:02:52.11,0:02:56.09,Default,Fern,0000,0000,0000,,Entschuldigung, aber Frieren\Nhat die Wache nicht getötet.
+Dialogue: 0,0:02:56.69,0:03:00.03,Default,Graf Granat,0000,0000,0000,,Das weiß ich.\NEiner der Dämonen hat das getan.
+Dialogue: 0,0:03:00.59,0:03:04.72,Default,Graf Granat,0000,0000,0000,,Was viel wichtiger ist,\Nheißt diese Magierin wirklich Frieren?
+Dialogue: 0,0:03:04.72,0:03:05.53,Default,Fern,0000,0000,0000,,Ja.
+Dialogue: 0,0:03:06.15,0:03:10.12,Default,Graf Granat,0000,0000,0000,,Ist sie etwa tatsächlich\Ndie Elfenmagierin aus der Heldengruppe?
+Dialogue: 0,0:03:10.62,0:03:13.67,Default,Graf Granat,0000,0000,0000,,In dem Fall habe ich etwas\Näußerst Respektloses getan.
+Dialogue: 0,0:03:14.53,0:03:17.80,Default,Graf Granat,0000,0000,0000,,Die Familie Granat steht in\Nder Schuld der Heldengruppe.
+Dialogue: 0,0:03:17.80,0:03:20.21,Default,Graf Granat,0000,0000,0000,,Zur Zeit meines Großvaters
+Dialogue: 0,0:03:20.21,0:03:23.48,Default,Graf Granat,0000,0000,0000,,wurde diese Stadt von\Neinem Dämonenheer angegriffen,
+Dialogue: 0,0:03:23.48,0:03:25.55,Default,Graf Granat,0000,0000,0000,,aber die Helden\Nhaben es zurückgeschlagen.
+Dialogue: 0,0:03:26.41,0:03:31.27,Default,Graf Granat,0000,0000,0000,,Damals haben wir auch gegen die Henkerin Aura,\Neine der Sieben Weisen der Zerstörung, gekämpft.
+Dialogue: 0,0:03:33.70,0:03:36.19,Default,Frieren,0000,0000,0000,,Lange nicht mehr gesehen, Aura.
+Dialogue: 0,0:03:36.58,0:03:41.20,Default,Aura,0000,0000,0000,,In der Tat.\NIst es schon 80 Jahre her, Frieren?
+Dialogue: 0,0:03:44.66,0:03:47.13,Default,Frieren,0000,0000,0000,,Du willst in diese Stadt\Neinmarschieren, oder?
+Dialogue: 0,0:03:48.25,0:03:50.75,Default,Frieren,0000,0000,0000,,Ich wäre dir dankbar,\Nwenn du dich zurückziehen würdest.
+Dialogue: 0,0:03:51.49,0:03:52.37,Default,Aura,0000,0000,0000,,Ich verzichte.
+Dialogue: 0,0:03:53.37,0:03:54.12,Default,Frieren,0000,0000,0000,,Warum?
+Dialogue: 0,0:04:14.73,0:04:18.15,Default,Aura,0000,0000,0000,,Weil ich dir haushoch überlegen bin.
+Dialogue: 0,0:04:19.16,0:04:20.31,Default,Frieren,0000,0000,0000,,Ach so.
+Dialogue: 0,0:04:23.80,0:04:26.45,Default,Frieren,0000,0000,0000,,Du hast mehr Kämpfer als damals.
+Dialogue: 0,0:04:26.45,0:04:30.66,Default,Frieren,0000,0000,0000,,Die Dämonenmagie ist überaus mächtig,\Nwenn du so viele Diener kontrollieren kannst.
+Dialogue: 0,0:04:32.03,0:04:36.27,Default,Frieren,0000,0000,0000,,Dieses Ausmaß an magischen Künsten\Nist für Menschen unvorstellbar.
+Dialogue: 0,0:04:37.54,0:04:40.76,Default,Frieren,0000,0000,0000,,Aber deine Magie ist\Nzutiefst geschmacklos.
+Dialogue: 0,0:04:40.76,0:04:41.80,Default,Frieren,0000,0000,0000,,Ich könnte kotzen.
+Dialogue: 0,0:04:42.60,0:04:47.26,Default,Aura,0000,0000,0000,,Wie gemein von dir. Dabei habe ich mir\Nso viel Mühe gegeben, die zusammenzusuchen.
+Dialogue: 0,0:04:56.50,0:04:59.04,Default,Frieren,0000,0000,0000,,Ich erkenne einige\Ndieser Rüstungen wieder.
+Dialogue: 0,0:05:00.39,0:05:04.32,Default,Frieren,0000,0000,0000,,Aura, ich werde dich\Nwohl doch töten müssen.
+Dialogue: 0,0:05:08.70,0:05:10.61,Default,Graf Granat,0000,0000,0000,,Die Waage der Unterwerfung …
+Dialogue: 0,0:05:12.06,0:05:16.12,Default,Graf Granat,0000,0000,0000,,Sie ist der Grund, warum wir in all den Jahren\Nnicht gegen Aura gewinnen konnten.
+Dialogue: 0,0:05:16.89,0:05:22.70,Default,Graf Granat,0000,0000,0000,,Mit dem Zauber der Waage kann sie Feinde\Nunterwerfen und nach Belieben kontrollieren.
+Dialogue: 0,0:05:23.38,0:05:28.26,Default,Graf Granat,0000,0000,0000,,Die Magie der Sieben Weisen der Zerstörung\Nübersteigt menschliches Wissen und Logik.
+Dialogue: 0,0:05:29.17,0:05:32.85,Default,Graf Granat,0000,0000,0000,,Aura wirft ihre eigene Seele und\Ndie eines Gegners in die Waagschalen.
+Dialogue: 0,0:05:33.21,0:05:35.64,Default,Graf Granat,0000,0000,0000,,Die Waage misst das Ausmaß\Nder magischen Energie.
+Dialogue: 0,0:05:36.45,0:05:39.15,Default,Graf Granat,0000,0000,0000,,Derjenige mit größerer magischer Energie
+Dialogue: 0,0:05:39.15,0:05:42.92,Default,Graf Granat,0000,0000,0000,,kann den anderen unterwerfen\Nund zu seiner Marionette machen.
+Dialogue: 0,0:05:43.54,0:05:48.16,Default,Graf Granat,0000,0000,0000,,Der Zauber hält so lange an,\Nbis der Körper verrottet und zerfällt.
+Dialogue: 0,0:05:49.66,0:05:53.16,Default,Graf Granat,0000,0000,0000,,Je größer das Risiko eines Zaubers ist,\Numso mächtiger ist er.
+Dialogue: 0,0:05:53.16,0:05:58.17,Default,Graf Granat,0000,0000,0000,,Doch für jemanden mit so gewaltiger magischer\NEnergie wie Aura garantiert der Zauber den Sieg.
+Dialogue: 0,0:05:58.50,0:06:00.92,Default,Fern,0000,0000,0000,,Kann man sich diesem Zauber\Nnicht widersetzen?
+Dialogue: 0,0:06:02.97,0:06:07.02,Default,Graf Granat,0000,0000,0000,,Aufgrund der Stärke ihrer Magie\Nneigt sich die Waage zu ihren Gunsten.
+Dialogue: 0,0:06:07.02,0:06:08.97,Default,Graf Granat,0000,0000,0000,,Doch ursprünglich ist\Ndie Waage ausgeglichen.
+Dialogue: 0,0:06:10.03,0:06:13.89,Default,Graf Granat,0000,0000,0000,,Wird eine Seele, die mehr magische Energie\Nals Aura hat, in die Waagschale geworfen, …
+Dialogue: 0,0:06:14.32,0:06:16.69,Default,Graf Granat,0000,0000,0000,,dann kann man gegen Aura gewinnen.
+Dialogue: 0,0:06:18.30,0:06:24.41,Default,Graf Granat,0000,0000,0000,,Allerdings sei das in den 500 Jahren, in denen\NAura eine der Sieben Weisen der Zerstörung ist,
+Dialogue: 0,0:06:24.41,0:06:27.53,Default,Graf Granat,0000,0000,0000,,noch nie jemandem gelungen.
+Dialogue: 0,0:06:27.53,0:06:31.03,Default,Fern,0000,0000,0000,,Dann gibt es also keine Möglichkeit,\Nsich dagegen zu wehren?
+Dialogue: 0,0:06:35.61,0:06:38.00,Default,Graf Granat,0000,0000,0000,,Tatsächlich ist es\Njemandem mal gelungen.
+Dialogue: 0,0:06:38.70,0:06:40.75,Default,Graf Granat,0000,0000,0000,,Ein Krieger mit starkem Willen
+Dialogue: 0,0:06:40.75,0:06:43.54,Default,Graf Granat,0000,0000,0000,,konnte sich für einen\Nkurzen Moment widersetzen.
+Dialogue: 0,0:06:46.13,0:06:47.55,Default,Graf Granat,0000,0000,0000,,Über so einen stählernen Willen
+Dialogue: 0,0:06:47.55,0:06:50.55,Default,Graf Granat,0000,0000,0000,,verfügen nur kampferprobte\Nund herausragende Persönlichkeiten.
+Dialogue: 0,0:06:51.41,0:06:53.68,Default,Stark,0000,0000,0000,,Selbst damit gelang es\Nnur einen Augenblick?
+Dialogue: 0,0:06:54.17,0:06:56.67,Default,Graf Granat,0000,0000,0000,,Dennoch war das eine fatale Schwäche.
+Dialogue: 0,0:06:56.67,0:07:00.06,Default,Graf Granat,0000,0000,0000,,Ihr war der menschliche Wille\Nwohl ein Hindernis.
+Dialogue: 0,0:07:00.66,0:07:01.61,Default,Graf Granat,0000,0000,0000,,Darum …
+Dialogue: 0,0:07:03.77,0:07:05.90,Default,Graf Granat,0000,0000,0000,,hat die Henkerin Aura
+Dialogue: 0,0:07:05.90,0:07:09.70,Default,Graf Granat,0000,0000,0000,,ihre Marionetten auf die einzig\Nlogische Art und Weise angepasst.
+Dialogue: 0,0:07:10.86,0:07:12.70,Default,Graf Granat,0000,0000,0000,,Was für eine grauenhafte Sache.
+Dialogue: 0,0:07:19.31,0:07:19.91,Default,Aura,0000,0000,0000,,Und?
+Dialogue: 0,0:07:20.58,0:07:23.42,Default,Aura,0000,0000,0000,,Ist meine Untotenarmee nicht stark?
+Dialogue: 0,0:07:38.17,0:07:39.31,Default,Aura,0000,0000,0000,,Ich bin überrascht, …
+Dialogue: 0,0:07:40.23,0:07:43.41,Default,Aura,0000,0000,0000,,dass es dir möglich ist,\Nmeinen gewirkten Zauber aufzulösen.
+Dialogue: 0,0:07:44.20,0:07:46.32,Default,Aura,0000,0000,0000,,Das sehe ich zum ersten Mal.
+Dialogue: 0,0:07:47.13,0:07:50.15,Default,Aura,0000,0000,0000,,Ein derart mächtiger Auflösungszauber
+Dialogue: 0,0:07:50.15,0:07:53.61,Default,Aura,0000,0000,0000,,muss eine große Menge\Nan Magie verbrauchen.
+Dialogue: 0,0:07:53.61,0:07:56.33,Default,Aura,0000,0000,0000,,Warum machst du\Ndir solche Umstände?
+Dialogue: 0,0:07:58.42,0:08:02.38,Default,Aura,0000,0000,0000,,Bei unserem letzten Kampf\Nhast du sie einfach weggeblasen.
+Dialogue: 0,0:08:04.88,0:08:07.71,Default,Frieren,0000,0000,0000,,Himmel hat deswegen\Nhinterher mit mir geschimpft.
+Dialogue: 0,0:08:08.81,0:08:10.21,Default,Aura,0000,0000,0000,,Wenn das so ist,
+Dialogue: 0,0:08:10.21,0:08:12.72,Default,Aura,0000,0000,0000,,dann brauchst du das\Nerst recht nicht zu tun.
+Dialogue: 0,0:08:14.04,0:08:15.09,Default,Frieren,0000,0000,0000,,Warum?
+Dialogue: 0,0:08:15.77,0:08:17.85,Default,Aura,0000,0000,0000,,Himmel ist doch\Nnicht mehr am Leben.
+Dialogue: 0,0:08:20.35,0:08:22.35,Default,Frieren,0000,0000,0000,,So ist das also.\NWas für ein Glück.
+Dialogue: 0,0:08:24.11,0:08:27.35,Default,Frieren,0000,0000,0000,,Ihr Dämonen seid\Ntatsächlich Monster.
+Dialogue: 0,0:08:27.35,0:08:29.32,Default,Frieren,0000,0000,0000,,Dann kann ich euch\Nohne Reue töten.
+Dialogue: 0,0:08:30.07,0:08:30.82,Default,Stark,0000,0000,0000,,Okay.
+Dialogue: 0,0:08:31.93,0:08:34.78,Default,Stark,0000,0000,0000,,Ich kann mich weitestgehend\Nwieder bewegen.
+Dialogue: 0,0:08:35.58,0:08:38.85,Default,Stark,0000,0000,0000,,Wir sind hier doch in Sicherheit, oder?
+Dialogue: 0,0:08:38.85,0:08:42.52,Default,Priester,0000,0000,0000,,Ja. Diese Kirche ist\Ndurch eine Barriere geschützt,
+Dialogue: 0,0:08:42.52,0:08:45.46,Default,Priester,0000,0000,0000,,auch wenn sie nicht so stark\Nwie die der Stadt ist.
+Dialogue: 0,0:08:45.99,0:08:48.23,Default,Stark,0000,0000,0000,,Dann warte hier, Graf.
+Dialogue: 0,0:08:49.25,0:08:50.34,Default,Graf Granat,0000,0000,0000,,Hey, Balg.
+Dialogue: 0,0:08:50.63,0:08:52.71,Default,Graf Granat,0000,0000,0000,,Was hast du vor?
+Dialogue: 0,0:08:52.71,0:08:57.12,Default,Stark,0000,0000,0000,,Die Dämonen werden nicht verschwinden,\Nnur weil wir uns hier verstecken.
+Dialogue: 0,0:08:57.54,0:08:58.85,Default,Fern,0000,0000,0000,,Stark.
+Dialogue: 0,0:08:58.85,0:09:00.47,Default,Fern,0000,0000,0000,,Bist du dir sicher?
+Dialogue: 0,0:09:01.18,0:09:04.59,Default,Fern,0000,0000,0000,,Neulich ist unser Angriff nur durch\Ndas Überraschungsmoment geglückt.
+Dialogue: 0,0:09:04.59,0:09:07.77,Default,Fern,0000,0000,0000,,Wir hätten sie allerdings\Nnicht wirklich erledigen können.
+Dialogue: 0,0:09:09.55,0:09:14.40,Default,Fern,0000,0000,0000,,Hätten wir so gegen sie weitergekämpft,\Nwären wir getötet worden.
+Dialogue: 0,0:09:15.43,0:09:18.13,Default,Stark,0000,0000,0000,,Aber irgendjemand\Nmuss das tun, oder nicht?
+Dialogue: 0,0:09:23.14,0:09:24.79,Default,Fern,0000,0000,0000,,Du hast recht.
+Dialogue: 0,0:09:24.79,0:09:26.58,Default,Fern,0000,0000,0000,,Geben wir gemeinsam unser Bestes.
+Dialogue: 0,0:09:28.70,0:09:32.39,Default,Stark,0000,0000,0000,,Nein. Du gehst los\Nund informierst die Wachen.
+Dialogue: 0,0:09:32.39,0:09:34.97,Default,Stark,0000,0000,0000,,Die sollen die Bewohner\Nder Stadt evakuieren.
+Dialogue: 0,0:09:35.25,0:09:36.84,Default,Fern,0000,0000,0000,,Dann wirst du also …?
+Dialogue: 0,0:09:39.64,0:09:40.35,Default,Stark,0000,0000,0000,,Ja.
+Dialogue: 0,0:09:41.26,0:09:41.85,Default,Stark,0000,0000,0000,,Ich werde …
+Dialogue: 0,0:09:43.02,0:09:45.90,Default,Stark,0000,0000,0000,,Frieren auf Knien anflehen,\Ndass sie zurückkommen soll!
+Dialogue: 0,0:09:47.25,0:09:48.00,Default,Fern,0000,0000,0000,,Hä?
+Dialogue: 0,0:09:50.98,0:09:54.44,Default,Stark,0000,0000,0000,,Wo ist das Problem?!\NNur sie kann die Dämonen besiegen!
+Dialogue: 0,0:09:55.45,0:09:58.86,Default,Fern,0000,0000,0000,,Das wäre tatsächlich realistischer.
+Dialogue: 0,0:10:03.15,0:10:06.87,Default,Stark,0000,0000,0000,,Wenn du das den Wachen zeigst,\Nhören die angeblich auf dich.
+Dialogue: 0,0:10:07.96,0:10:09.25,Default,Fern,0000,0000,0000,,Das werde ich.
+Dialogue: 0,0:10:10.65,0:10:12.32,Default,Stark,0000,0000,0000,,Ich verlasse fix die Stadt.
+Dialogue: 0,0:10:14.33,0:10:15.38,Default,Stark,0000,0000,0000,,Was ist los?
+Dialogue: 0,0:10:15.64,0:10:18.41,Default,Fern,0000,0000,0000,,Dein Arm ist in einem\Nfürchterlichen Zustand.
+Dialogue: 0,0:10:19.10,0:10:21.88,Default,Fern,0000,0000,0000,,Glaubst du, dass du in diesem Zustand\Ndas Tor passieren kannst?
+Dialogue: 0,0:10:22.98,0:10:26.87,Default,Stark,0000,0000,0000,,Das wird schon werden.\NFür einen Krieger ist das ganz normal.
+Dialogue: 0,0:10:26.87,0:10:28.23,Default,Stark,0000,0000,0000,,Ist das etwa seltsam?
+Dialogue: 0,0:10:28.82,0:10:32.07,Default,Fern,0000,0000,0000,,Ich habe noch nie einen Krieger gesehen,\Nder mit blutverschmierten Händen
+Dialogue: 0,0:10:32.07,0:10:33.61,Default,Fern,0000,0000,0000,,durch die Stadt gelaufen ist.
+Dialogue: 0,0:10:33.94,0:10:37.61,Default,Stark,0000,0000,0000,,Überhaupt hast du mir nichts zu sagen.\NSieh dich mal selbst an.
+Dialogue: 0,0:10:38.92,0:10:40.01,Default,Stark,0000,0000,0000,,Hm?
+Dialogue: 0,0:10:40.01,0:10:41.48,Default,Stark,0000,0000,0000,,Wessen Blut ist das?
+Dialogue: 0,0:10:41.48,0:10:43.12,Default,Stark,0000,0000,0000,,Mein Blut ist das aber nicht.
+Dialogue: 0,0:10:46.54,0:10:47.16,Default,Stark,0000,0000,0000,,He!
+Dialogue: 0,0:10:47.79,0:10:49.16,Default,Stark,0000,0000,0000,,Was ist denn los?
+Dialogue: 0,0:10:53.05,0:10:55.50,Default,Fern,0000,0000,0000,,Stark, von diesem Blut\Ngeht magische Energie aus.
+Dialogue: 0,0:10:57.21,0:10:58.34,Default,Stark,0000,0000,0000,,Fern!
+Dialogue: 0,0:11:07.15,0:11:07.81,Default,Stark,0000,0000,0000,,Eine Axt?
+Dialogue: 0,0:11:12.62,0:11:16.82,Default,Stark,0000,0000,0000,,Ich kann das nicht glauben.\NTräume ich, oder was?
+Dialogue: 0,0:11:17.77,0:11:20.32,Default,Stark,0000,0000,0000,,Das ist eine Technik\Nvon meinem Meister.
+Dialogue: 0,0:11:23.43,0:11:27.24,Default,Lügner,0000,0000,0000,,Weil du so töricht warst auszuweichen,\Nwar mein Treffer nicht tödlich.
+Dialogue: 0,0:11:28.03,0:11:31.21,Default,Lügner,0000,0000,0000,,Ich hatte nämlich nicht vor,\Ndich leiden zu lassen.
+Dialogue: 0,0:11:35.63,0:11:38.17,Default,Lügner,0000,0000,0000,,Was bist du so überrascht?
+Dialogue: 0,0:11:38.17,0:11:42.13,Default,Lügner,0000,0000,0000,,Wundert es dich, dass ich trotz einer\Ntödlichen Verletzung hier vor dir stehe?
+Dialogue: 0,0:11:42.47,0:11:46.14,Default,Lügner,0000,0000,0000,,Oder ist es, weil du nicht bemerkt hast,\Nwie wir nähergekommen sind?
+Dialogue: 0,0:11:48.28,0:11:51.81,Default,Lügner,0000,0000,0000,,Nicht nur du hast die Fähigkeit,\Ndurch die Kontrolle magischer Energie
+Dialogue: 0,0:11:51.81,0:11:54.56,Default,Lügner,0000,0000,0000,,deine Präsenz zu verbergen.
+Dialogue: 0,0:11:54.98,0:11:57.72,Default,Lügner,0000,0000,0000,,Unter den Dämonen\Nist jeder dazu in der Lage.
+Dialogue: 0,0:11:58.74,0:11:59.65,Default,Lügner,0000,0000,0000,,Wobei …
+Dialogue: 0,0:12:00.02,0:12:05.66,Default,Lügner,0000,0000,0000,,ich das bei einem Duell unter Magiern\Nfür absolut unangemessen halte.
+Dialogue: 0,0:12:06.65,0:12:08.83,Default,Fern,0000,0000,0000,,Du bist sehr gesprächig.
+Dialogue: 0,0:12:08.83,0:12:10.41,Default,Fern,0000,0000,0000,,Willst du mich nicht erledigen?
+Dialogue: 0,0:12:12.35,0:12:15.96,Default,Lügner,0000,0000,0000,,Weil ich es nicht geschafft habe, dich zu töten,\Nwill ich dir ein paar Fragen stellen.
+Dialogue: 0,0:12:18.61,0:12:20.71,Default,Lügner,0000,0000,0000,,Oder willst du sofort sterben?
+Dialogue: 0,0:12:22.69,0:12:23.72,Default,Fern,0000,0000,0000,,Nur zu.
+Dialogue: 0,0:12:26.58,0:12:28.97,Default,Lügner,0000,0000,0000,,Ist dieser Bengel stark?
+Dialogue: 0,0:12:29.77,0:12:32.87,Default,Fern,0000,0000,0000,,Er ist der beste Lehrling\Nvom Krieger Eisen.
+Dialogue: 0,0:12:32.87,0:12:35.73,Default,Lügner,0000,0000,0000,,Ich verstehe.\NDa hat er aber Pech.
+Dialogue: 0,0:12:36.17,0:12:37.96,Default,Lügner,0000,0000,0000,,Er kann einem leidtun.
+Dialogue: 0,0:12:37.96,0:12:41.23,Default,Lügner,0000,0000,0000,,Linies Gegner erleiden\Neinen schlimmen Tod.
+Dialogue: 0,0:12:43.24,0:12:44.99,Default,Lügner,0000,0000,0000,,Noch etwas.
+Dialogue: 0,0:12:45.55,0:12:47.40,Default,Lügner,0000,0000,0000,,Wo befindet sich Frieren?
+Dialogue: 0,0:12:50.19,0:12:52.00,Default,Fern,0000,0000,0000,,Sie ist aus der Stadt geflohen.
+Dialogue: 0,0:12:53.26,0:12:56.83,Default,Fern,0000,0000,0000,,Weil ihr die Gefängniswache\Ngetötet habt.
+Dialogue: 0,0:12:56.83,0:12:59.67,Default,Lügner,0000,0000,0000,,Graf Granat hat\Ndas ebenfalls gesagt.
+Dialogue: 0,0:12:59.67,0:13:02.26,Default,Lügner,0000,0000,0000,,Es sei ein schweres Verbrechen,\Neine Wache zu töten.
+Dialogue: 0,0:13:02.88,0:13:04.21,Default,Fern,0000,0000,0000,,Dafür gibt es die Höchststrafe.
+Dialogue: 0,0:13:04.21,0:13:05.67,Default,Lügner,0000,0000,0000,,Die Höchststrafe?
+Dialogue: 0,0:13:06.31,0:13:09.64,Default,Lügner,0000,0000,0000,,Würde diese Frau etwa wegen\Nso einer Kleinigkeit fliehen?
+Dialogue: 0,0:13:10.33,0:13:13.52,Default,Lügner,0000,0000,0000,,Sie hegt einen starken Groll\Ngegen uns Dämonen.
+Dialogue: 0,0:13:14.10,0:13:19.02,Default,Lügner,0000,0000,0000,,Sogar so groß, dass sie selbst ihrem Lehrling\Neinen Zauber zum Töten von Dämonen beibringt.
+Dialogue: 0,0:13:20.26,0:13:22.65,Default,Lügner,0000,0000,0000,,So jemand würde\Nniemals einfach fliehen.
+Dialogue: 0,0:13:23.43,0:13:25.60,Default,Lügner,0000,0000,0000,,Worauf hat sie es abgesehen?
+Dialogue: 0,0:13:28.39,0:13:29.57,Default,Lügner,0000,0000,0000,,Etwa auf Aura?
+Dialogue: 0,0:13:33.82,0:13:35.46,Default,Fern,0000,0000,0000,,Keine Bewegung.
+Dialogue: 0,0:13:36.53,0:13:40.45,Default,Fern,0000,0000,0000,,Du hast scheinbar bereits eine Ahnung,\Nwohin Frieren gegangen ist.
+Dialogue: 0,0:13:41.15,0:13:42.96,Default,Lügner,0000,0000,0000,,Lass den Unfug sein.
+Dialogue: 0,0:13:43.87,0:13:47.47,Default,Fern,0000,0000,0000,,Es war gelogen,\Ndass du mich verfehlt hast.
+Dialogue: 0,0:13:47.75,0:13:52.60,Default,Fern,0000,0000,0000,,Du wolltest Rache für meinen\NÜberraschungsangriff nehmen.
+Dialogue: 0,0:13:53.26,0:13:55.94,Default,Fern,0000,0000,0000,,Du bist sehr stolz und hochmütig.
+Dialogue: 0,0:13:55.94,0:13:58.11,Default,Fern,0000,0000,0000,,Selbst jetzt siehst du uns
+Dialogue: 0,0:13:58.11,0:14:01.06,Default,Fern,0000,0000,0000,,bis auf Frieren\Nnicht als eine Bedrohung an.
+Dialogue: 0,0:14:02.19,0:14:05.57,Default,Fern,0000,0000,0000,,Darum hast du dich so verhalten\Nund mir eine Gelegenheit gegeben.
+Dialogue: 0,0:14:07.66,0:14:11.16,Default,Fern,0000,0000,0000,,Auf dieser kurzen Entfernung\Nkann ich dein Herz durchbohren.
+Dialogue: 0,0:14:12.83,0:14:13.91,Default,Lügner,0000,0000,0000,,Versuch es nur.
+Dialogue: 0,0:14:14.43,0:14:16.99,Default,Lügner,0000,0000,0000,,Dein Kopf fällt ab,\Nbevor du das schaffst.
+Dialogue: 0,0:14:25.23,0:14:26.42,Flashback,Fern,0000,0000,0000,,Frieren.
+Dialogue: 0,0:14:27.30,0:14:29.87,Flashback,Fern,0000,0000,0000,,Bin ich dir von Nutzen gewesen?
+Dialogue: 0,0:14:29.87,0:14:32.09,Flashback,Frieren,0000,0000,0000,,Warum fragst du so etwas?
+Dialogue: 0,0:14:33.59,0:14:37.93,Flashback,Fern,0000,0000,0000,,Ich kann Magie nicht\Nso perfekt einsetzen wie du.
+Dialogue: 0,0:14:38.75,0:14:42.16,Flashback,Frieren,0000,0000,0000,,Das liegt daran, weil ich\Nschon so viel länger am Leben bin.
+Dialogue: 0,0:14:42.16,0:14:45.04,Flashback,Frieren,0000,0000,0000,,Du wirst mich nicht einholen.
+Dialogue: 0,0:14:46.98,0:14:48.32,Flashback,Fern,0000,0000,0000,,Ist das so?
+Dialogue: 0,0:14:49.06,0:14:52.97,Flashback,Frieren,0000,0000,0000,,Aber das gilt nur für die Menge an\Nmagischer Energie und die Technik.
+Dialogue: 0,0:14:53.65,0:14:57.55,Flashback,Frieren,0000,0000,0000,,Ich lasse dich doch oft Kämpfe\Ngegen Monster übernehmen.
+Dialogue: 0,0:14:57.55,0:15:00.37,Flashback,Fern,0000,0000,0000,,Ja. Du hast das auch dieses Mal\Nauf mich abgeschoben.
+Dialogue: 0,0:15:00.37,0:15:01.71,Flashback,Frieren,0000,0000,0000,,Tut mir leid.
+Dialogue: 0,0:15:02.65,0:15:06.21,Flashback,Frieren,0000,0000,0000,,Aber wenn du kämpfst,\Ngehen die Kämpfe schneller zu Ende.
+Dialogue: 0,0:15:06.21,0:15:09.31,Flashback,Frieren,0000,0000,0000,,Du kannst Magie nämlich\Nschneller wirken als ich.
+Dialogue: 0,0:15:11.39,0:15:12.72,Default,Lügner,0000,0000,0000,,Mädchen.
+Dialogue: 0,0:15:13.65,0:15:16.97,Default,Lügner,0000,0000,0000,,Ich habe den Großteil\Nmeines Lebens der Magie gewidmet.
+Dialogue: 0,0:15:18.11,0:15:19.44,Default,Fern,0000,0000,0000,,Ich ebenfalls.
+Dialogue: 0,0:15:33.95,0:15:36.45,Internal,Lügner,0000,0000,0000,,Was ist das für eine\NReaktionsgeschwindigkeit?
+Dialogue: 0,0:15:37.28,0:15:39.20,Internal,Lügner,0000,0000,0000,,Hätte ich mich nicht\Nreflexartig verteidigt, …
+Dialogue: 0,0:15:39.60,0:15:42.17,Internal,Lügner,0000,0000,0000,,hätte sie mein Herz durchbohrt.
+Dialogue: 0,0:15:42.17,0:15:43.96,Default,Fern,0000,0000,0000,,Du hast dich verteidigt.
+Dialogue: 0,0:15:43.96,0:15:46.21,Default,Fern,0000,0000,0000,,Dein Herz ist also wirklich\Ndeine Schwachstelle.
+Dialogue: 0,0:15:47.51,0:15:48.71,Internal,Lügner,0000,0000,0000,,Diese Göre …
+Dialogue: 0,0:15:50.04,0:15:51.35,Default,Lügner,0000,0000,0000,,Ich verstehe.
+Dialogue: 0,0:15:51.88,0:15:55.47,Default,Lügner,0000,0000,0000,,Es war nicht gelogen, dass du\Ndein Leben der Magie gewidmet hast.
+Dialogue: 0,0:15:56.51,0:16:00.18,Default,Lügner,0000,0000,0000,,Dann werde ich dich\Nmit all meiner Kraft zerschmettern.
+Dialogue: 0,0:16:00.18,0:16:01.23,Default,Lügner,0000,0000,0000,,Valterie.
+Dialogue: 0,0:16:04.73,0:16:07.10,Default,Linie,0000,0000,0000,,Die da drüben haben\Nauch schon angefangen.
+Dialogue: 0,0:16:08.37,0:16:10.24,Default,Linie,0000,0000,0000,,Aber was für eine Schande.
+Dialogue: 0,0:16:10.81,0:16:12.88,Default,Linie,0000,0000,0000,,Ich bin hier bereits fertig.
+Dialogue: 0,0:16:14.22,0:16:16.21,Default,Linie,0000,0000,0000,,Vielleicht schaue\Nich ihrem Kampf zu.
+Dialogue: 0,0:16:16.73,0:16:20.37,Default,Linie,0000,0000,0000,,Aber Lügner wird mit mir schimpfen,\Nwenn ich ihn störe.
+Dialogue: 0,0:16:25.75,0:16:26.50,Default,Linie,0000,0000,0000,,Huch?
+Dialogue: 0,0:16:26.87,0:16:28.56,Default,Stark,0000,0000,0000,,Es ist …
+Dialogue: 0,0:16:28.56,0:16:30.51,Default,Stark,0000,0000,0000,,noch nicht vorbei.
+Dialogue: 0,0:16:30.88,0:16:34.26,Default,Linie,0000,0000,0000,,Du bist aber zäh. Ich werde wohl\Nein wenig Spaß haben können.
+Dialogue: 0,0:16:37.76,0:16:42.77,Internal,Lügner,0000,0000,0000,,Meine magische Energie, Technik und\NKontrolle sind der ihren weit überlegen.
+Dialogue: 0,0:17:03.80,0:17:08.75,Internal,Lügner,0000,0000,0000,,Zwischen mir und dieser Göre besteht\Nein unvergleichlicher Unterschied.
+Dialogue: 0,0:17:09.25,0:17:10.17,Internal,Lügner,0000,0000,0000,,Aber …
+Dialogue: 0,0:17:10.70,0:17:11.50,Internal,Lügner,0000,0000,0000,,sie ist schnell.
+Dialogue: 0,0:17:12.87,0:17:16.29,Internal,Lügner,0000,0000,0000,,Es ist allein die Anzahl ihrer Angriffe,\Ndie mich zurückdrängt.
+Dialogue: 0,0:17:22.62,0:17:24.22,Internal,Lügner,0000,0000,0000,,Diese verdammte Frieren.
+Dialogue: 0,0:17:24.22,0:17:27.49,Internal,Lügner,0000,0000,0000,,Was für ein Training hat sie\Ndiese Göre durchlaufen lassen?
+Dialogue: 0,0:17:31.40,0:17:35.11,Internal,Lügner,0000,0000,0000,,Soll ich den Kampf hinauszögern,\Nbis ihre magische Kraft versiegt?
+Dialogue: 0,0:17:48.17,0:17:49.46,Internal,Lügner,0000,0000,0000,,Nein, das geht nicht.
+Dialogue: 0,0:17:50.27,0:17:53.09,Internal,Lügner,0000,0000,0000,,Der Kampf wird vorher\Nein Ende nehmen.
+Dialogue: 0,0:17:53.62,0:17:56.25,Internal,Lügner,0000,0000,0000,,Wenn ich doch nur eine günstige\NGelegenheit schaffen könnte.
+Dialogue: 0,0:17:57.27,0:18:00.89,Default,Lügner,0000,0000,0000,,Linie, was treibst du da?\NErledige ihn endlich!
+Dialogue: 0,0:18:08.05,0:18:10.33,Default,Linie,0000,0000,0000,,Was soll das?\NDas ist total egoistisch.
+Dialogue: 0,0:18:10.33,0:18:13.07,Default,Linie,0000,0000,0000,,Er hier geht nur auf Verteidigung\Nund hält sich hartnäckig.
+Dialogue: 0,0:18:31.81,0:18:35.29,Default,Stark,0000,0000,0000,,Wie hast du gelernt,\Nso deine Axt zu handhaben?
+Dialogue: 0,0:18:35.29,0:18:37.63,Default,Stark,0000,0000,0000,,Das ist die Technik meines Meisters.
+Dialogue: 0,0:18:38.10,0:18:40.89,Default,Linie,0000,0000,0000,,Ich bin gut darin,\Nmagische Energie zu erfassen.
+Dialogue: 0,0:18:41.65,0:18:46.34,Default,Linie,0000,0000,0000,,Wenn sich Leute bewegen, merke ich mir den\NFluss der magischen Energie in ihrem Körper
+Dialogue: 0,0:18:46.34,0:18:48.77,Default,Linie,0000,0000,0000,,und kann so ihre\NBewegungen nachahmen.
+Dialogue: 0,0:18:48.77,0:18:50.37,Default,Linie,0000,0000,0000,,So in etwa!
+Dialogue: 0,0:19:14.02,0:19:17.71,Default,Linie,0000,0000,0000,,Als ich deine Bewegungen das erste Mal im\NAnwesen sah, war ich mir einer Sache sicher.
+Dialogue: 0,0:19:18.45,0:19:23.09,Default,Linie,0000,0000,0000,,Du hast dich bewegt wie der stärkste Krieger,\Ndessen Bewegungen ich mir gemerkt habe.
+Dialogue: 0,0:19:27.01,0:19:30.56,Default,Linie,0000,0000,0000,,Solche Zufälle passieren ja wirklich.\NDas Schicksal ist faszinierend.
+Dialogue: 0,0:19:35.13,0:19:36.32,Default,Stark,0000,0000,0000,,Das kann nicht sein.
+Dialogue: 0,0:19:36.95,0:19:40.07,Default,Linie,0000,0000,0000,,Ich ahme die Bewegungen\Ndes Kriegers Eisen nach.
+Dialogue: 0,0:19:41.35,0:19:44.03,Internal,Stark,0000,0000,0000,,Was soll das?\NDas ist doch verrückt.
+Dialogue: 0,0:19:47.16,0:19:49.44,Internal,Stark,0000,0000,0000,,Gegen so eine\Nkann ich nicht gewinnen.
+Dialogue: 0,0:19:58.33,0:20:00.43,Default,Linie,0000,0000,0000,,Ist er endlich gefallen?
+Dialogue: 0,0:20:00.43,0:20:04.55,Default,Linie,0000,0000,0000,,Ich muss mich beeilen oder\NLügner wird wieder sauer auf mich sein.
+Dialogue: 0,0:20:07.58,0:20:09.10,Internal,Stark,0000,0000,0000,,Gefallen?
+Dialogue: 0,0:20:09.85,0:20:12.05,Internal,Stark,0000,0000,0000,,Bin ich gefallen?
+Dialogue: 0,0:20:16.07,0:20:17.67,Flashback,Eisen,0000,0000,0000,,Steh auf, Stark.
+Dialogue: 0,0:20:18.25,0:20:22.68,Flashback,Eisen,0000,0000,0000,,Egal wie übel du zugerichtet wirst,\Ndu darfst nicht zu Boden fallen.
+Dialogue: 0,0:20:23.37,0:20:25.99,Flashback,Stark,0000,0000,0000,,Das ist leichter gesagt als getan.
+Dialogue: 0,0:20:26.84,0:20:30.40,Flashback,Stark,0000,0000,0000,,Gegen dich kann ich nicht gewinnen.
+Dialogue: 0,0:20:30.40,0:20:31.98,Flashback,Eisen,0000,0000,0000,,Das versteht sich von selbst.
+Dialogue: 0,0:20:32.71,0:20:34.72,Flashback,Eisen,0000,0000,0000,,Ich bin stärker als du.
+Dialogue: 0,0:20:35.51,0:20:36.63,Flashback,Stark,0000,0000,0000,,Ja, dann …
+Dialogue: 0,0:20:36.63,0:20:37.84,Flashback,Eisen,0000,0000,0000,,Aber …
+Dialogue: 0,0:20:38.33,0:20:40.26,Flashback,Eisen,0000,0000,0000,,du hast noch nicht verloren.
+Dialogue: 0,0:20:40.98,0:20:42.87,Flashback,Eisen,0000,0000,0000,,Denn du bist wieder aufgestanden.
+Dialogue: 0,0:20:43.23,0:20:45.03,Flashback,Stark,0000,0000,0000,,Was soll das denn heißen?
+Dialogue: 0,0:20:45.89,0:20:47.11,Flashback,Eisen,0000,0000,0000,,Stark.
+Dialogue: 0,0:20:47.71,0:20:50.77,Flashback,Eisen,0000,0000,0000,,Ich verrate dir ein Geheimnis,\Nwie man gegen starke Gegner gewinnt.
+Dialogue: 0,0:20:51.69,0:20:53.20,Flashback,Eisen,0000,0000,0000,,Es ist ganz einfach.
+Dialogue: 0,0:20:53.20,0:20:56.98,Flashback,Eisen,0000,0000,0000,,Steh immer wieder auf\Nund schlag weiter drauf zu.
+Dialogue: 0,0:20:56.98,0:20:58.15,Flashback,Eisen,0000,0000,0000,,Unter Kriegern …
+Dialogue: 0,0:20:58.51,0:21:01.95,Flashback,Eisen,0000,0000,0000,,gewinnt nämlich derjenige,\Nder zum Schluss noch auf den Beinen steht.
+Dialogue: 0,0:21:05.87,0:21:08.71,Default,Stark,0000,0000,0000,,Verdammt, Meister.
+Dialogue: 0,0:21:09.16,0:21:12.07,Default,Stark,0000,0000,0000,,Was hast du mir für eine\Nseltsame Logik aufgedrückt?
+Dialogue: 0,0:21:12.07,0:21:14.66,Default,Stark,0000,0000,0000,,Hat er nichts außer Muckis im Hirn?
+Dialogue: 0,0:21:16.83,0:21:19.78,Default,Linie,0000,0000,0000,,Du hättest brav sein\Nund liegen bleiben sollen.
+Dialogue: 0,0:21:19.78,0:21:21.42,Default,Linie,0000,0000,0000,,Du hast eh schon verloren.
+Dialogue: 0,0:21:22.41,0:21:24.05,Default,Stark,0000,0000,0000,,Ich stehe aber noch.
+Dialogue: 0,0:21:26.39,0:21:28.54,Default,Stark,0000,0000,0000,,Außerdem ist mir wieder eingefallen,
+Dialogue: 0,0:21:28.54,0:21:31.56,Default,Stark,0000,0000,0000,,dass die Techniken\Nmeines Meisters heftiger waren.
+Dialogue: 0,0:21:32.69,0:21:35.43,Default,Stark,0000,0000,0000,,Deine Angriffe sind\Nnichts als eine Kopie.
+Dialogue: 0,0:21:40.44,0:21:42.68,Default,Linie,0000,0000,0000,,Dann werde ich dich\Nmit dieser Kopie
+Dialogue: 0,0:21:42.68,0:21:44.44,Default,Linie,0000,0000,0000,,ins Jenseits schicken.
+Dialogue: 0,0:21:45.45,0:21:46.99,Default,Linie,0000,0000,0000,,Erfassen.
+Dialogue: 0,0:21:46.99,0:21:48.45,Default,Lügner,0000,0000,0000,,Valterie!
+Dialogue: 0,0:22:00.85,0:22:01.75,Internal,Linie,0000,0000,0000,,Er holt weit aus …
+Dialogue: 0,0:22:02.08,0:22:04.76,Internal,Linie,0000,0000,0000,,und verteidigt nicht.\NEr hat wohl den Verstand verloren.
+Dialogue: 0,0:22:12.75,0:22:16.45,Default,Stark,0000,0000,0000,,Ich hatte damit gerechnet, dass wir einander\Numbringen, aber meine Angst war umsonst.
+Dialogue: 0,0:22:16.45,0:22:19.40,Default,Stark,0000,0000,0000,,Hinter deinen Schlägen\Nsteckt tatsächlich keine Wucht.
+Dialogue: 0,0:22:20.90,0:22:22.82,Default,Stark,0000,0000,0000,,Himmelsschlag!
+Dialogue: 0,0:22:35.02,0:22:35.95,Default,Lügner,0000,0000,0000,,Linie!
+Dialogue: 0,0:22:36.59,0:22:37.16,Default,Lügner,0000,0000,0000,,Verda…
+Dialogue: 0,0:22:37.16,0:22:38.66,Default,Fern,0000,0000,0000,,Zoltraak.
+Dialogue: 0,0:22:43.42,0:22:46.51,Internal,Lügner,0000,0000,0000,,Ein Zauber, um Dämonen zu töten.
+Dialogue: 0,0:22:51.14,0:22:56.64,TypePlaceholder,,0000,0000,0000,,{\fad(750,575)\an4\fnGeorgia\fs10\an1\pos(380,180)}Übersetzung:\N{\fs12}Sascha Berkel\N\N{\fs10}Spotting, Revision & Typesetting:\N{\fs12}Jörg Bauer\N\N{\fs10}Qualitätskontrolle:\N{\fs12}Christina Rinnerthaler\N\N{\fs10}Projektleitung:\N{\fs12}Tobias Philippi
+Dialogue: 3,0:24:20.17,0:24:23.55,Overlap,Heiter,0000,0000,0000,,Ihre magische Energie ist\Nungefähr ein Fünftel von meiner.
+Dialogue: 3,0:24:20.17,0:24:23.56,Default,Himmel,0000,0000,0000,,In diesem Wald soll ein Magier sein,\Nder schon sehr lange am Leben ist.
+Dialogue: 0,0:24:20.27,0:24:22.48,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1380,0,2,\blur10)\move(401.6,80.8,391.6,90.8)}Ihre\Nmagische\NEnergie
+Dialogue: 0,0:24:20.48,0:24:22.77,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs25\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(421.6,0.4,417.6,40.4)}Wenn sie frontal angreift,
+Dialogue: 0,0:24:20.64,0:24:22.77,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(214.4,90.4,224.4,95.4)}In\Ndiesem\NWald
+Dialogue: 0,0:24:20.64,0:24:23.06,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(381.6,150.4,371.6,160.4)}ist\Nungefähr\Nein Fünftel\Nvon meiner.
+Dialogue: 0,0:24:21.60,0:24:23.85,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1400,0,2,\blur10)\move(194.4,148.8,204.4,153.8)}soll ein\NMagier\Nsein,
+Dialogue: 0,0:24:21.85,0:24:23.85,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs22\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(464,69.6,448,89.6)}wird\NFrieren
+Dialogue: 0,0:24:22.23,0:24:23.94,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1030,0,2,\blur10)\move(256.8,262.4,259.8,258.4)}Nicht\Nwahr?
+Dialogue: 0,0:24:22.31,0:24:24.90,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(170.4,220.8,180.4,225.8)}der\Nschon sehr\Nlange am\NLeben\Nist.
+Dialogue: 0,0:24:22.56,0:24:24.52,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs20\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(386.4,129.6,376.4,145.6)}auf\Njeden Fall\Nverlieren.
+Dialogue: 3,0:24:23.56,0:24:27.44,Default,Aura,0000,0000,0000,,Du kommst an mich bei Weitem nicht heran.
+Dialogue: 0,0:24:23.73,0:24:25.98,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs23\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(215.2,31.2,225.2,46.2)}Du kommst an mich
+Dialogue: 0,0:24:23.81,0:24:26.02,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs23\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(509.6,152.8,499.6,162.8)}Was\Ndenkst\Ndu,
+Dialogue: 3,0:24:23.94,0:24:25.77,Overlap,??,0000,0000,0000,,Was denkst du, Heiter?
+Dialogue: 0,0:24:24.40,0:24:26.65,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs23\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(218.4,105.6,226.4,125.6)}bei\NWeitem\Nnicht he-\Nran.
+Dialogue: 3,0:24:24.41,0:24:25.78,Default,Flamme,0000,0000,0000,,Ein Elfendorf?
+Dialogue: 0,0:24:24.60,0:24:26.73,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(135.2,216.8,147.2,208.8)}Ein\NElfen-\Ndorf?
+Dialogue: 0,0:24:24.85,0:24:27.06,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs23\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(500.8,215.2,485.8,220.2)}Heiter?
+Dialogue: 0,0:24:25.61,0:24:27.36,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1000,0,2,\blur10)\move(507.2,34.4,487.2,54.4)}Schlachtet
+Dialogue: 3,0:24:25.78,0:24:27.44,Overlap,Dämonin A,0000,0000,0000,,Schlachtet alle Elfen ab.
+Dialogue: 0,0:24:26.11,0:24:27.90,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1130,0,2,\blur10)\move(441.6,64,431.6,84)}alle Elfen ab.
+Dialogue: 3,0:24:27.46,0:24:29.94,Default,Frieren,0000,0000,0000,,Weil du eine viel\Nmächtigere Magierin bist.
+Dialogue: 0,0:24:27.52,0:24:29.98,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,0)\fnGeorgia\fsp1.5\fsp2\t(0.3,\fsp0)\blur10\t(10,300,\blur0)\pos(320,182)\t(250,750,\c&HE2E2E2&)}Episode 10\N\N\N\N\N\N\N\N\N{\fs+3}Mächtige Magierin

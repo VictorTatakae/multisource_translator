@@ -1,0 +1,326 @@
+[Script Info]
+Title: Italiano
+Original Script: cr_it  [http://www.crunchyroll.com/user/cr_it]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Main_Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,1
+Style: Main_Overlap,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H006C6C6C,&H006C6C6C,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Italics_Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00730200,&H00730200,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Flashback_Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00730200,&H00730200,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,1
+Style: Flashback_Overlap,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00BC8200,&H00BC8200,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00730200,&H00730200,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Narrator,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H001C187B,&H001C187B,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Narrator_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H001C187B,&H001C187B,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Narrator_Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H001C187B,&H001C187B,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,1
+Style: sign,Arial,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,0010,0010,0012,1
+Style: TitoloFrieren,Georgia,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,0010,0010,0015,0
+Style: CartelliFrieren,Times New Roman,15,&H00FFFFFF,&H000000FF,&H00618FB2,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0010,0010,0012,1
+Style: EpisodioFrieren,Times New Roman,18,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,1,0010,0010,0012,1
+Style: ProxEpFrieren,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0010,0010,0012,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:04.75,0:00:08.68,Main,Wirbel,0000,0000,0000,,Si dice che le rovine\Ndella tomba reale siano inespugnabili.
+Dialogue: 0,0:00:10.77,0:00:12.15,Main,Wirbel,0000,0000,0000,,Però, beh...
+Dialogue: 0,0:00:12.15,0:00:14.73,Main,Wirbel,0000,0000,0000,,Non mi aspettavo una cosa del genere.
+Dialogue: 0,0:00:23.45,0:00:24.37,Main,Richter,0000,0000,0000,,Denken.
+Dialogue: 0,0:00:25.21,0:00:26.88,Main,Richter,0000,0000,0000,,Possiamo contrastare anche quella?
+Dialogue: 0,0:00:32.72,0:00:34.90,Main,Denken,0000,0000,0000,,Ti dico solo una cosa.
+Dialogue: 0,0:00:35.63,0:00:40.47,Main,Denken,0000,0000,0000,,Se questa non fosse una prova,\Navrei già rotto l'ampolla da un bel pezzo.
+Dialogue: 0,0:01:17.64,0:01:22.60,TitoloFrieren,Cartello,0000,0000,0000,,{\fad(939,0)\blur3\t(0,939,\blur0)\pos(320,288)\fsp6\c&HC3FF5E&\clip(136,266,499,268)}Oltre {\1a&H00&\c&HC3FF5E&\t(4817,4859,\1a&HFF&)}la {\1a&H00&\c&HC3FF5E&\t(4692,4859,\1a&HFF&)}fine {\1a&H00&\c&HC3FF5E&\t(4442,4734,\1a&HFF&)}del {\1a&H00&\c&HC3FF5E&\t(4067,4359,\1a&HFF&)}viaggio
+Dialogue: 0,0:01:17.64,0:01:22.60,TitoloFrieren,Cartello,0000,0000,0000,,{\fad(939,0)\blur3\t(0,939,\blur0)\pos(320,288)\fsp6\c&HC8FF5F&\clip(136,268,499,270)}Oltre {\1a&H00&\c&HC8FF5F&\t(4817,4859,\1a&HFF&)}la {\1a&H00&\c&HC8FF5F&\t(4692,4859,\1a&HFF&)}fine {\1a&H00&\c&HC8FF5F&\t(4442,4734,\1a&HFF&)}del {\1a&H00&\c&HC8FF5F&\t(4067,4359,\1a&HFF&)}viaggio
+Dialogue: 0,0:01:17.64,0:01:22.60,TitoloFrieren,Cartello,0000,0000,0000,,{\fad(939,0)\blur3\t(0,939,\blur0)\pos(320,288)\fsp6\c&HCDFF5F&\clip(136,270,499,272)}Oltre {\1a&H00&\c&HCDFF5F&\t(4817,4859,\1a&HFF&)}la {\1a&H00&\c&HCDFF5F&\t(4692,4859,\1a&HFF&)}fine {\1a&H00&\c&HCDFF5F&\t(4442,4734,\1a&HFF&)}del {\1a&H00&\c&HCDFF5F&\t(4067,4359,\1a&HFF&)}viaggio
+Dialogue: 0,0:01:17.64,0:01:22.60,TitoloFrieren,Cartello,0000,0000,0000,,{\fad(939,0)\blur3\t(0,939,\blur0)\pos(320,288)\fsp6\c&HD2FF60&\clip(136,272,499,274)}Oltre {\1a&H00&\c&HD2FF60&\t(4817,4859,\1a&HFF&)}la {\1a&H00&\c&HD2FF60&\t(4692,4859,\1a&HFF&)}fine {\1a&H00&\c&HD2FF60&\t(4442,4734,\1a&HFF&)}del {\1a&H00&\c&HD2FF60&\t(4067,4359,\1a&HFF&)}viaggio
+Dialogue: 0,0:01:17.64,0:01:22.60,TitoloFrieren,Cartello,0000,0000,0000,,{\fad(939,0)\blur3\t(0,939,\blur0)\pos(320,288)\fsp6\c&HD7FF61&\clip(136,274,499,276)}Oltre {\1a&H00&\c&HD7FF61&\t(4817,4859,\1a&HFF&)}la {\1a&H00&\c&HD7FF61&\t(4692,4859,\1a&HFF&)}fine {\1a&H00&\c&HD7FF61&\t(4442,4734,\1a&HFF&)}del {\1a&H00&\c&HD7FF61&\t(4067,4359,\1a&HFF&)}viaggio
+Dialogue: 0,0:01:17.64,0:01:22.60,TitoloFrieren,Cartello,0000,0000,0000,,{\fad(939,0)\blur3\t(0,939,\blur0)\pos(320,288)\fsp6\c&HDCFF62&\clip(136,276,499,278)}Oltre {\1a&H00&\c&HDCFF62&\t(4817,4859,\1a&HFF&)}la {\1a&H00&\c&HDCFF62&\t(4692,4859,\1a&HFF&)}fine {\1a&H00&\c&HDCFF62&\t(4442,4734,\1a&HFF&)}del {\1a&H00&\c&HDCFF62&\t(4067,4359,\1a&HFF&)}viaggio
+Dialogue: 0,0:01:17.64,0:01:22.60,TitoloFrieren,Cartello,0000,0000,0000,,{\fad(939,0)\blur3\t(0,939,\blur0)\pos(320,288)\fsp6\c&HE0FF62&\clip(136,278,499,280)}Oltre {\1a&H00&\c&HE0FF62&\t(4817,4859,\1a&HFF&)}la {\1a&H00&\c&HE0FF62&\t(4692,4859,\1a&HFF&)}fine {\1a&H00&\c&HE0FF62&\t(4442,4734,\1a&HFF&)}del {\1a&H00&\c&HE0FF62&\t(4067,4359,\1a&HFF&)}viaggio
+Dialogue: 0,0:01:17.64,0:01:22.60,TitoloFrieren,Cartello,0000,0000,0000,,{\fad(939,0)\blur3\t(0,939,\blur0)\pos(320,288)\fsp6\c&HE5FF63&\clip(136,280,499,282)}Oltre {\1a&H00&\c&HE5FF63&\t(4817,4859,\1a&HFF&)}la {\1a&H00&\c&HE5FF63&\t(4692,4859,\1a&HFF&)}fine {\1a&H00&\c&HE5FF63&\t(4442,4734,\1a&HFF&)}del {\1a&H00&\c&HE5FF63&\t(4067,4359,\1a&HFF&)}viaggio
+Dialogue: 0,0:01:17.64,0:01:22.60,TitoloFrieren,Cartello,0000,0000,0000,,{\fad(939,0)\blur3\t(0,939,\blur0)\pos(320,288)\fsp6\c&HEAFF64&\clip(136,282,499,284)}Oltre {\1a&H00&\c&HEAFF64&\t(4817,4859,\1a&HFF&)}la {\1a&H00&\c&HEAFF64&\t(4692,4859,\1a&HFF&)}fine {\1a&H00&\c&HEAFF64&\t(4442,4734,\1a&HFF&)}del {\1a&H00&\c&HEAFF64&\t(4067,4359,\1a&HFF&)}viaggio
+Dialogue: 0,0:01:17.64,0:01:22.60,TitoloFrieren,Cartello,0000,0000,0000,,{\fad(939,0)\blur3\t(0,939,\blur0)\pos(320,288)\fsp6\c&HEFFF65&\clip(136,284,499,286)}Oltre {\1a&H00&\c&HEFFF65&\t(4817,4859,\1a&HFF&)}la {\1a&H00&\c&HEFFF65&\t(4692,4859,\1a&HFF&)}fine {\1a&H00&\c&HEFFF65&\t(4442,4734,\1a&HFF&)}del {\1a&H00&\c&HEFFF65&\t(4067,4359,\1a&HFF&)}viaggio
+Dialogue: 0,0:01:17.64,0:01:22.60,TitoloFrieren,Cartello,0000,0000,0000,,{\fad(939,0)\blur3\t(0,939,\blur0)\pos(320,288)\fsp6\c&HF4FF65&\clip(136,286,499,288)}Oltre {\1a&H00&\c&HF4FF65&\t(4817,4859,\1a&HFF&)}la {\1a&H00&\c&HF4FF65&\t(4692,4859,\1a&HFF&)}fine {\1a&H00&\c&HF4FF65&\t(4442,4734,\1a&HFF&)}del {\1a&H00&\c&HF4FF65&\t(4067,4359,\1a&HFF&)}viaggio
+Dialogue: 0,0:01:17.64,0:01:22.60,TitoloFrieren,Cartello,0000,0000,0000,,{\fad(939,0)\blur3\t(0,939,\blur0)\pos(320,288)\fsp6\c&HF9FF66&\clip(136,288,499,290)}Oltre {\1a&H00&\c&HF9FF66&\t(4817,4859,\1a&HFF&)}la {\1a&H00&\c&HF9FF66&\t(4692,4859,\1a&HFF&)}fine {\1a&H00&\c&HF9FF66&\t(4442,4734,\1a&HFF&)}del {\1a&H00&\c&HF9FF66&\t(4067,4359,\1a&HFF&)}viaggio
+Dialogue: 0,0:02:23.99,0:02:27.00,EpisodioFrieren,Cartello,0000,0000,0000,,{\pos(393.705,288)}Episodio 24\NDelle riproduzioni perfette
+Dialogue: 0,0:02:28.00,0:02:32.42,Main,Genau,0000,0000,0000,,Noi ci riferiamo al custode\Ndi quel dungeon come Spiegel,
+Dialogue: 0,0:02:33.01,0:02:34.76,Main,Genau,0000,0000,0000,,il demone dell'acqua che riflette.
+Dialogue: 0,0:02:36.36,0:02:41.55,Main,Genau,0000,0000,0000,,È un mostro dell'era mitologica,\Ndi cui si parla nell'epopea del saggio Ewig.
+Dialogue: 0,0:02:43.63,0:02:48.53,Main,Genau,0000,0000,0000,,Riteniamo che Spiegel legga i ricordi\Ndi chi entra nel dungeon
+Dialogue: 0,0:02:48.84,0:02:52.89,Main,Genau,0000,0000,0000,,e li usi per creare delle loro riproduzioni.
+Dialogue: 0,0:02:54.83,0:02:57.62,Main,Genau,0000,0000,0000,,Al giorno d'oggi, ci sono mostri come Einsam
+Dialogue: 0,0:02:57.62,0:03:00.32,Main,Genau,0000,0000,0000,,che fanno uso di abilità simili,
+Dialogue: 0,0:03:00.66,0:03:04.29,Main,Genau,0000,0000,0000,,ma le copie che crea Spiegel\Nnon solo hanno un corpo fisico,
+Dialogue: 0,0:03:04.29,0:03:06.26,Main,Genau,0000,0000,0000,,sono delle riproduzioni perfette
+Dialogue: 0,0:03:06.26,0:03:09.68,Main,Genau,0000,0000,0000,,con le abilità, il potere magico\Ne la tecnica degli originali.
+Dialogue: 0,0:03:11.38,0:03:14.64,Main,Genau,0000,0000,0000,,Per questo le rovine della tomba reale\Nsono tuttora inesplorate.
+Dialogue: 0,0:03:15.53,0:03:19.30,Main,Falsch,0000,0000,0000,,Perché Sense le ha scelte\Ncome luogo della prova?
+Dialogue: 0,0:03:19.30,0:03:22.86,Main,Genau,0000,0000,0000,,Le riproduzioni\Nsono degli avversari di pari livello.
+Dialogue: 0,0:03:22.86,0:03:25.56,Main,Genau,0000,0000,0000,,Per sconfiggerle senza che ci siano vittime
+Dialogue: 0,0:03:25.56,0:03:29.31,Main,Genau,0000,0000,0000,,sono necessari un buon livello\Ndi autoanalisi e di collaborazione.
+Dialogue: 0,0:03:33.31,0:03:37.62,Main,Genau,0000,0000,0000,,Una prova degna di una pacifista come lei.
+Dialogue: 0,0:03:46.11,0:03:47.70,Main,Denken,0000,0000,0000,,Si mette male.
+Dialogue: 0,0:03:48.04,0:03:49.41,Main,Denken,0000,0000,0000,,Per ora è meglio ritirarsi!
+Dialogue: 0,0:03:58.34,0:03:59.76,Main,Richter,0000,0000,0000,,Denken!
+Dialogue: 0,0:04:01.05,0:04:02.46,Main,Denken,0000,0000,0000,,Bene...
+Dialogue: 0,0:04:03.05,0:04:05.26,Main,Denken,0000,0000,0000,,Che cosa facciamo?
+Dialogue: 0,0:04:13.19,0:04:15.23,Main,Übel,0000,0000,0000,,Un vicolo cieco...
+Dialogue: 0,0:04:15.54,0:04:17.65,Main,Übel,0000,0000,0000,,Ci ha messi all'angolo.
+Dialogue: 0,0:04:28.48,0:04:29.97,Main,Übel,0000,0000,0000,,Quattrocchi.
+Dialogue: 0,0:04:29.97,0:04:35.16,Main,Übel,0000,0000,0000,,Se sei d'accordo, vorrei sentire la tua opinione\Nin qualità di esperto di cloni magici.
+Dialogue: 0,0:04:35.96,0:04:39.43,Main,Land,0000,0000,0000,,Quante volte devo dirti che mi chiamo Land?
+Dialogue: 0,0:04:39.86,0:04:42.42,Main,Land,0000,0000,0000,,Vabbè, lasciamo perdere... Chiedi pure.
+Dialogue: 0,0:04:46.63,0:04:48.42,Main,Übel,0000,0000,0000,,Fino a che punto
+Dialogue: 0,0:04:48.42,0:04:51.80,Main,Übel,0000,0000,0000,,credi che sia perfetta quella mia copia?
+Dialogue: 0,0:04:52.52,0:04:53.86,Main,Land,0000,0000,0000,,Übel.
+Dialogue: 0,0:04:53.86,0:04:55.42,Main,Land,0000,0000,0000,,Tu...
+Dialogue: 0,0:04:55.42,0:04:58.46,Main,Land,0000,0000,0000,,continui a parlare anche mentre combatti.
+Dialogue: 0,0:04:59.95,0:05:02.44,Main,Land,0000,0000,0000,,Come se stando zitta rischiassi di morire.
+Dialogue: 0,0:05:03.19,0:05:05.66,Main,Übel,0000,0000,0000,,Mi hai osservata bene.
+Dialogue: 0,0:05:06.48,0:05:09.00,Main,Übel,0000,0000,0000,,Hai ragione, forse morirei.
+Dialogue: 0,0:05:12.89,0:05:14.56,Main,Übel,0000,0000,0000,,Non spiccica una parola.
+Dialogue: 0,0:05:16.82,0:05:20.80,Main,Übel,0000,0000,0000,,Significa che non ha copiato\Ni miei ricordi e la mia personalità?
+Dialogue: 0,0:05:21.39,0:05:22.21,Main,Land,0000,0000,0000,,No...
+Dialogue: 0,0:05:22.60,0:05:24.64,Main,Land,0000,0000,0000,,Probabilmente non può parlare.
+Dialogue: 0,0:05:25.58,0:05:27.38,Main,Land,0000,0000,0000,,Durante il primo attacco...
+Dialogue: 0,0:05:28.27,0:05:30.35,Main,Land,0000,0000,0000,,ha puntato alla mia tasca interna
+Dialogue: 0,0:05:30.68,0:05:33.68,Main,Land,0000,0000,0000,,per rubarmi l'ampolla col golem di fuga.
+Dialogue: 0,0:05:38.62,0:05:40.28,Main,Übel,0000,0000,0000,,Capisco.
+Dialogue: 0,0:05:40.28,0:05:42.63,Main,Übel,0000,0000,0000,,In effetti, è quello che farei io.
+Dialogue: 0,0:05:43.02,0:05:45.74,Main,Land,0000,0000,0000,,Sa anche tutto sul nostro conto.
+Dialogue: 0,0:05:46.50,0:05:50.28,Main,Land,0000,0000,0000,,Ci ha messi all'angolo, eppure non ci attacca.
+Dialogue: 0,0:05:50.74,0:05:53.66,Main,Land,0000,0000,0000,,E questo perché teme il tuo {\i1}Sorganeil{\i0}.
+Dialogue: 0,0:05:55.22,0:05:59.25,Main,Übel,0000,0000,0000,,Può essere, oppure\Nè perché le piace tormentarci.
+Dialogue: 0,0:06:01.62,0:06:03.00,Main,Land,0000,0000,0000,,Non è divertente.
+Dialogue: 0,0:06:05.84,0:06:07.59,Main,Übel,0000,0000,0000,,Stai perdendo molto sangue.
+Dialogue: 0,0:06:09.69,0:06:12.97,Main,Übel,0000,0000,0000,,Mi sa che di questo passo\Nnon resisterai ancora molto.
+Dialogue: 0,0:06:14.00,0:06:15.37,Main,Land,0000,0000,0000,,Eh, già...
+Dialogue: 0,0:06:16.42,0:06:18.65,Main,Übel,0000,0000,0000,,Posso chiederti un'ultima cosa?
+Dialogue: 0,0:06:20.44,0:06:23.21,Main,Übel,0000,0000,0000,,Il quattrocchi che ho davanti è quello vero?
+Dialogue: 0,0:06:25.11,0:06:26.20,Main,Land,0000,0000,0000,,Ottima domanda...
+Dialogue: 0,0:06:27.11,0:06:28.20,Main,Land,0000,0000,0000,,E chi lo sa.
+Dialogue: 0,0:06:35.78,0:06:37.70,Main,Übel,0000,0000,0000,,Usa la mia ampolla.
+Dialogue: 0,0:06:40.14,0:06:43.21,Main,Land,0000,0000,0000,,Quella ti serve per sopravvivere.
+Dialogue: 0,0:06:45.73,0:06:46.80,Main,Übel,0000,0000,0000,,Capisco.
+Dialogue: 0,0:06:47.92,0:06:51.09,Main,Übel,0000,0000,0000,,Allora aspettami qui, quattrocchi.
+Dialogue: 0,0:06:52.89,0:06:54.81,Main,Übel,0000,0000,0000,,Vado a recuperare la tua.
+Dialogue: 0,0:06:55.53,0:06:57.14,Main,Land,0000,0000,0000,,Ehi, non farl—
+Dialogue: 0,0:07:02.87,0:07:06.23,Italics,Übel,0000,0000,0000,,Beh, era ovvio che accorciasse le distanze.
+Dialogue: 0,0:07:06.58,0:07:09.05,Italics,Übel,0000,0000,0000,,La condizione per poter usare {\i0}Sorganeil{\i1}
+Dialogue: 0,0:07:09.05,0:07:11.67,Italics,Übel,0000,0000,0000,,è avere l'intera figura\Nnel proprio campo visivo.
+Dialogue: 0,0:07:14.83,0:07:18.45,Italics,Übel,0000,0000,0000,,Questo scontro lo perderà\Nla prima che giudicherà male la distanza.
+Dialogue: 0,0:07:23.63,0:07:27.46,Italics,Übel,0000,0000,0000,,Se le nostre capacità sono identiche,\Nvincere è questione di fortuna.
+Dialogue: 0,0:07:28.11,0:07:30.88,Italics,Übel,0000,0000,0000,,E io sono sempre stata iellata.
+Dialogue: 0,0:07:31.42,0:07:34.43,Italics,Übel,0000,0000,0000,,Detesto le sfide che si basano sulla fortuna.
+Dialogue: 0,0:07:37.39,0:07:41.35,Italics,Übel,0000,0000,0000,,Ecco perché non mi sognerei mai\Ndi combattere contro me stessa.
+Dialogue: 0,0:07:41.82,0:07:45.86,Main,Übel,0000,0000,0000,,Beh, se ci tieni così tanto a morire...
+Dialogue: 0,0:07:55.16,0:07:57.47,Italics,Übel,0000,0000,0000,,Eh, già... Sono proprio iellata.
+Dialogue: 0,0:07:57.47,0:07:59.24,Italics,Übel,0000,0000,0000,,Ecco perché odio queste sfide.
+Dialogue: 0,0:08:01.88,0:08:02.62,Main,Übel,0000,0000,0000,,Però...
+Dialogue: 0,0:08:03.83,0:08:07.38,Main,Übel,0000,0000,0000,,a quanto pare, tu sei più sfortunata di me.
+Dialogue: 0,0:08:08.41,0:08:11.51,Main,Übel,0000,0000,0000,,Hai fatto più in fretta \Ndel previsto, quattrocchi.
+Dialogue: 0,0:08:21.93,0:08:23.39,Main,Übel,0000,0000,0000,,Mmm...
+Dialogue: 0,0:08:23.39,0:08:26.15,Main,Übel,0000,0000,0000,,Lo sapevo, anche l'ampolla era un falso.
+Dialogue: 0,0:08:35.27,0:08:36.07,Main,Land,0000,0000,0000,,Übel.
+Dialogue: 0,0:08:37.11,0:08:40.10,Main,Land,0000,0000,0000,,Avevi capito che quello in fin di vita\Nera un clone, no?
+Dialogue: 0,0:08:40.55,0:08:42.83,Main,Land,0000,0000,0000,,Perché ti sei gettata in braccio alla morte?
+Dialogue: 0,0:08:43.09,0:08:46.58,Main,Übel,0000,0000,0000,,Forse perché ero certa\Nche saresti venuto a salvarmi.
+Dialogue: 0,0:08:47.89,0:08:50.71,Main,Land,0000,0000,0000,,Ti ho dato l'impressione\Ndi essere così caritatevole?
+Dialogue: 0,0:08:51.14,0:08:53.20,Main,Übel,0000,0000,0000,,No, nient'affatto.
+Dialogue: 0,0:08:53.20,0:08:56.13,Main,Übel,0000,0000,0000,,Ma in realtà non mi interessa.
+Dialogue: 0,0:08:57.43,0:08:58.97,Main,Übel,0000,0000,0000,,Il fatto
+Dialogue: 0,0:08:59.22,0:09:02.34,Main,Übel,0000,0000,0000,,è che non hai accettato la mia ampolla.
+Dialogue: 0,0:09:05.92,0:09:09.48,Main,Übel,0000,0000,0000,,Non ti piace l'idea\Nche qualcuno muoia per causa tua, vero?
+Dialogue: 0,0:09:10.00,0:09:15.59,Main,Übel,0000,0000,0000,,Ecco perché ho creato uno scenario\Nin cui mi avresti avuta sulla coscienza.
+Dialogue: 0,0:09:17.94,0:09:20.31,Main,Übel,0000,0000,0000,,Grazie, quattrocchi.
+Dialogue: 0,0:09:20.31,0:09:23.31,Main,Übel,0000,0000,0000,,Credo di aver imparato un'altra cosa di te.
+Dialogue: 0,0:09:24.01,0:09:26.75,Main,Land,0000,0000,0000,,Ah, sì? Buon per te.
+Dialogue: 0,0:09:27.02,0:09:29.37,Main,Land,0000,0000,0000,,Adesso pensi di poter provare empatia per me?
+Dialogue: 0,0:09:29.37,0:09:32.88,Main,Übel,0000,0000,0000,,Mmm... No, mi sa che ci vorrà\Nancora un po' di tempo.
+Dialogue: 0,0:09:38.30,0:09:42.22,Main,Frieren,0000,0000,0000,,Dovremmo essere vicine alla zona più profonda.
+Dialogue: 0,0:09:44.16,0:09:47.14,Main,Fern,0000,0000,0000,,Somma Frieren, laggiù ci sono delle scale.
+Dialogue: 0,0:09:50.43,0:09:51.29,Main,Frieren,0000,0000,0000,,Fern.
+Dialogue: 0,0:09:51.97,0:09:53.51,Main,Frieren,0000,0000,0000,,Mostrami un attimo la mappa.
+Dialogue: 0,0:09:55.57,0:09:58.79,Main,Fern,0000,0000,0000,,Dovremmo aver esplorato tutto quanto il piano.
+Dialogue: 0,0:10:10.53,0:10:13.60,Main,Frieren,0000,0000,0000,,Dietro a questo muro c'è una camera segreta.
+Dialogue: 0,0:10:14.45,0:10:16.30,Main,Frieren,0000,0000,0000,,Sono certa che nasconda un tesoro.
+Dialogue: 0,0:10:17.64,0:10:19.32,Default,Frieren,0000,0000,0000,,Questo luogo ha un'aria solenne,
+Dialogue: 0,0:10:19.32,0:10:23.93,Default,Frieren,0000,0000,0000,,è possibile che qui dentro \Nsia contenuto un grimorio raro.
+Dialogue: 0,0:10:24.43,0:10:25.50,Main,Fern,0000,0000,0000,,Però
+Dialogue: 0,0:10:25.50,0:10:29.03,Main,Fern,0000,0000,0000,,non sembra esserci nulla\Nche somigli a un ingresso...
+Dialogue: 0,0:10:29.83,0:10:31.32,Main,Frieren,0000,0000,0000,,Non hai tutti i torti.
+Dialogue: 0,0:10:34.58,0:10:39.48,Main,Frieren,0000,0000,0000,,Ma stando alla struttura,\Nqui dietro c'è per forza una camera.
+Dialogue: 0,0:11:31.85,0:11:34.88,Main,Fern,0000,0000,0000,,È incredibile, somma Frieren!
+Dialogue: 0,0:11:42.64,0:11:46.29,Main,Sense,0000,0000,0000,,Raffigura le imprese del Re che è tumulato qui.
+Dialogue: 0,0:11:48.00,0:11:51.87,Main,Sense,0000,0000,0000,,È la prima volta che vedo un bassorilievo\Ndell'epoca della dinastia unificata
+Dialogue: 0,0:11:51.87,0:11:53.02,Main,Sense,0000,0000,0000,,conservato così bene.
+Dialogue: 0,0:11:54.34,0:11:55.77,Main,Sense,0000,0000,0000,,Una scoperta di valore.
+Dialogue: 0,0:11:59.42,0:12:01.42,Main,Fern,0000,0000,0000,,Che meraviglia...
+Dialogue: 0,0:12:15.82,0:12:19.57,Main,Fern,0000,0000,0000,,Stiamo proseguendo con una facilità\Na dir poco sconcertante.
+Dialogue: 0,0:12:19.57,0:12:23.34,Main,Fern,0000,0000,0000,,Non è che verremo promosse senza far nulla?
+Dialogue: 0,0:12:23.67,0:12:25.32,Main,Frieren,0000,0000,0000,,Può essere.
+Dialogue: 0,0:12:30.77,0:12:33.59,Main,Frieren,0000,0000,0000,,Come mai vi siete riuniti qui?
+Dialogue: 0,0:12:34.92,0:12:40.07,Main,Denken,0000,0000,0000,,A giudicare dalla struttura,\Nsuperata la prossima sala il labirinto è finito.
+Dialogue: 0,0:12:40.61,0:12:41.74,Main,Frieren,0000,0000,0000,,Ma?
+Dialogue: 0,0:12:43.20,0:12:46.36,Main,Denken,0000,0000,0000,,Quella è accampata lì da mezza giornata.
+Dialogue: 0,0:12:53.50,0:12:54.67,Main,Frieren,0000,0000,0000,,Ah, sì?
+Dialogue: 0,0:12:54.67,0:12:56.50,Main,Frieren,0000,0000,0000,,Le cose si fanno interessanti.
+Dialogue: 0,0:12:57.13,0:12:59.94,Main,Frieren,0000,0000,0000,,È così che dovrebbero essere i dungeon.
+Dialogue: 0,0:13:04.51,0:13:07.21,Main,Frieren,0000,0000,0000,,Una riproduzione perfetta.
+Dialogue: 0,0:13:08.13,0:13:12.52,Main,Frieren,0000,0000,0000,,In effetti, sembra che possieda\Nla mia stessa forza.
+Dialogue: 0,0:13:13.05,0:13:18.14,Main,Denken,0000,0000,0000,,Siamo bloccati qui finché non troviamo\Nun modo per sistemare quella copia.
+Dialogue: 0,0:13:18.73,0:13:20.69,Main,Denken,0000,0000,0000,,Hai qualche suggerimento?
+Dialogue: 0,0:13:21.34,0:13:22.94,Main,Frieren,0000,0000,0000,,Mmm, fammi pensare...
+Dialogue: 0,0:13:22.94,0:13:27.32,Main,Frieren,0000,0000,0000,,Se ha riprodotto tutte le mie caratteristiche...
+Dialogue: 0,0:13:28.25,0:13:31.20,Main,Frieren,0000,0000,0000,,allora avrà anche i miei stessi punti deboli.
+Dialogue: 0,0:13:31.74,0:13:34.54,Main,Richter,0000,0000,0000,,Per sconfiggere un mago potente
+Dialogue: 0,0:13:34.54,0:13:37.96,Main,Richter,0000,0000,0000,,servono o una magia di costrizione\No una di controllo dello spirito.
+Dialogue: 0,0:13:38.56,0:13:41.09,Main,Frieren,0000,0000,0000,,Io ho modo di resistere a entrambe.
+Dialogue: 0,0:13:41.56,0:13:45.22,Main,Denken,0000,0000,0000,,Però potrebbero creare uno spiraglio, \Nper quanto minuscolo.
+Dialogue: 0,0:13:45.45,0:13:49.66,Main,Denken,0000,0000,0000,,Per te dovrebbe essere sufficiente\Nper riuscire a sconfiggerla.
+Dialogue: 0,0:13:50.67,0:13:51.72,Main,Denken,0000,0000,0000,,Methode.
+Dialogue: 0,0:13:52.41,0:13:55.07,Main,Denken,0000,0000,0000,,Tu sei un'esperta di questi trucchetti, no?
+Dialogue: 0,0:13:55.07,0:13:58.35,Main,Methode,0000,0000,0000,,Non mi definirei tale, però posso provarci.
+Dialogue: 0,0:14:00.52,0:14:02.09,Main,Methode,0000,0000,0000,,Allora, con permesso.
+Dialogue: 0,0:14:09.15,0:14:11.49,Main,Methode,0000,0000,0000,,È molto interessante.
+Dialogue: 0,0:14:11.91,0:14:14.34,Main,Methode,0000,0000,0000,,La mia magia di costrizione non ha effetto.
+Dialogue: 0,0:14:14.34,0:14:15.45,Main,Frieren,0000,0000,0000,,Che buon profumo.
+Dialogue: 0,0:14:15.45,0:14:19.50,Main,Methode,0000,0000,0000,,A meno che non ci sia una grande\Ndifferenza di potere, di norma funziona.
+Dialogue: 0,0:14:20.70,0:14:21.93,Main,Methode,0000,0000,0000,,Frieren.
+Dialogue: 0,0:14:22.34,0:14:25.01,Main,Methode,0000,0000,0000,,Adesso guardami negli occhi.
+Dialogue: 0,0:14:29.08,0:14:31.97,Main,Methode,0000,0000,0000,,Anche la magia\Ndi controllo dello spirito è inefficace.
+Dialogue: 0,0:14:33.43,0:14:37.10,Main,Methode,0000,0000,0000,,Non sono in grado\Ndi penetrare le sue difese mentali.
+Dialogue: 0,0:14:37.77,0:14:38.89,Main,Methode,0000,0000,0000,,Ohibò.
+Dialogue: 0,0:14:39.19,0:14:42.68,Main,Denken,0000,0000,0000,,Sei davvero in grado di resistere a entrambe.
+Dialogue: 0,0:14:43.19,0:14:47.74,Main,Methode,0000,0000,0000,,La struttura delle sue difese mentali\Nè complessa e molto solida,
+Dialogue: 0,0:14:47.74,0:14:50.53,Main,Methode,0000,0000,0000,,però si basa su tecniche antiquate.
+Dialogue: 0,0:14:50.88,0:14:55.81,Main,Methode,0000,0000,0000,,Uno specialista di magia spirituale\Npotrebbe scoprire delle vulnerabilità.
+Dialogue: 0,0:14:55.81,0:14:58.68,Main,Denken,0000,0000,0000,,Fra gli esaminandi ce n'è qualcuno?
+Dialogue: 0,0:15:03.05,0:15:06.13,Main,Methode,0000,0000,0000,,Forse la maga di seconda classe Edel\Nci riuscirebbe.
+Dialogue: 0,0:15:06.13,0:15:10.78,Main,Methode,0000,0000,0000,,Però a differenza nostra\Nnon ha alcuna abilità di combattimento.
+Dialogue: 0,0:15:10.78,0:15:13.89,Main,Methode,0000,0000,0000,,A essere onesta, non so se arriverà sin qui.
+Dialogue: 0,0:15:16.20,0:15:17.99,Main,Methode,0000,0000,0000,,E poi, c'è una grossa premessa da fare.
+Dialogue: 0,0:15:17.99,0:15:22.29,Main,Methode,0000,0000,0000,,La magia di controllo dello spirito\Nfunziona solo se il bersaglio ne ha uno.
+Dialogue: 0,0:15:22.64,0:15:27.29,Main,Methode,0000,0000,0000,,Non sappiamo ancora\Nse le riproduzioni siano perfette a tal punto.
+Dialogue: 0,0:15:29.14,0:15:32.13,Main,Denken,0000,0000,0000,,Ci mancano ancora parecchie informazioni.
+Dialogue: 0,0:15:35.30,0:15:36.16,Main,Blei,0000,0000,0000,,Edel.
+Dialogue: 0,0:15:36.16,0:15:38.16,Main,Blei,0000,0000,0000,,Cosa pensi che sia quella?
+Dialogue: 0,0:15:43.64,0:15:45.32,Main,Edel,0000,0000,0000,,Non lo so.
+Dialogue: 0,0:15:45.32,0:15:46.37,Main,Edel,0000,0000,0000,,Però...
+Dialogue: 0,0:15:46.37,0:15:52.18,Main,Edel,0000,0000,0000,,non c'è dubbio che possieda una forza identica\Na quella della maga di prima classe Sense.
+Dialogue: 0,0:15:52.97,0:15:56.23,Main,Blei,0000,0000,0000,,Non possiamo nasconderci\Ncelando il nostro potere per sempre.
+Dialogue: 0,0:15:56.54,0:15:58.06,Main,Blei,0000,0000,0000,,Dobbiamo sconfiggerla.
+Dialogue: 0,0:15:58.68,0:16:01.25,Main,Edel,0000,0000,0000,,E tu pensi di riuscirci, Blei?
+Dialogue: 0,0:16:01.25,0:16:02.73,Main,Edel,0000,0000,0000,,Lasciando perdere me,
+Dialogue: 0,0:16:02.73,0:16:06.95,Main,Edel,0000,0000,0000,,voi due non potete combattere\Ncome si deve in questo dungeon.
+Dialogue: 0,0:16:07.74,0:16:12.15,Main,Dünste,0000,0000,0000,,Dopotutto, la magia moderna\Nnon è adatta per gli scontri nei dungeon.
+Dialogue: 0,0:16:12.83,0:16:18.19,Main,Edel,0000,0000,0000,,Perché sono stati conquistati quasi tutti\Ndurante l'epoca della guerra al Re Demone.
+Dialogue: 0,0:16:20.38,0:16:24.08,Main,Edel,0000,0000,0000,,E poi, le magie di difesa più potenti\Nconsumano molte risorse,
+Dialogue: 0,0:16:24.79,0:16:29.59,Main,Edel,0000,0000,0000,,quindi sono aumentate quelle di attacco\Nche sfruttano materia presente in natura.
+Dialogue: 0,0:16:30.08,0:16:33.22,Main,Edel,0000,0000,0000,,Anche perché il consumo di potere magico
+Dialogue: 0,0:16:33.66,0:16:36.55,Main,Edel,0000,0000,0000,,è minore quando si manipola o trasforma
+Dialogue: 0,0:16:36.55,0:16:41.08,Main,Edel,0000,0000,0000,,la materia che esiste già,\Nanziché crearne dal nulla.
+Dialogue: 0,0:16:41.40,0:16:43.19,Main,Edel,0000,0000,0000,,A questo proposito,
+Dialogue: 0,0:16:43.19,0:16:45.81,Main,Edel,0000,0000,0000,,quella lo fa anche fin troppo bene.
+Dialogue: 0,0:16:46.48,0:16:50.44,Main,Edel,0000,0000,0000,,I suoi capelli sono ricoperti\Nda svariati strati di magia.
+Dialogue: 0,0:16:50.96,0:16:56.24,Main,Edel,0000,0000,0000,,Direi che ha diversi modi per combattere\Nanche all'interno di questo dungeon.
+Dialogue: 0,0:17:00.37,0:17:02.97,Main,Edel,0000,0000,0000,,La mia conclusione è che non possiamo vincere.
+Dialogue: 0,0:17:03.66,0:17:06.05,Main,Edel,0000,0000,0000,,La magia è un mondo d'immaginazione.
+Dialogue: 0,0:17:06.57,0:17:08.63,Main,Edel,0000,0000,0000,,Per manipolare a piacimento
+Dialogue: 0,0:17:08.63,0:17:13.97,Main,Edel,0000,0000,0000,,ogni capello della miriade\Nche compongono la sua chioma
+Dialogue: 0,0:17:13.97,0:17:18.58,Main,Edel,0000,0000,0000,,deve possedere un'immaginazione di gran lunga\Nsuperiore a quella di una persona normale.
+Dialogue: 0,0:17:18.58,0:17:22.43,Main,Edel,0000,0000,0000,,Il che la rende una maga \Nmolto più potente di noi.
+Dialogue: 0,0:17:23.40,0:17:27.33,Main,Edel,0000,0000,0000,,A essere onesta, credo che essere scappati\Nsin qui sia di per sé un miracolo.
+Dialogue: 0,0:17:29.15,0:17:31.02,Main,Edel,0000,0000,0000,,Ce l'abbiamo messa tutta.
+Dialogue: 0,0:17:32.20,0:17:34.95,Main,Edel,0000,0000,0000,,Dopotutto, non siamo dei combattenti.
+Dialogue: 0,0:17:34.95,0:17:36.97,Main,Edel,0000,0000,0000,,Per noi finisce qui.
+Dialogue: 0,0:17:38.70,0:17:42.13,Main,Edel,0000,0000,0000,,Francamente,\Nho paura e voglio andarmene subito.
+Dialogue: 0,0:17:42.83,0:17:44.01,Main,Blei,0000,0000,0000,,Edel.
+Dialogue: 0,0:17:44.51,0:17:46.83,Main,Blei,0000,0000,0000,,La tua voce non può raggiungerla?
+Dialogue: 0,0:17:47.24,0:17:51.57,Main,Edel,0000,0000,0000,,È vero che la mia casata è specializzata\Nnella magia di controllo dello spirito,
+Dialogue: 0,0:17:51.57,0:17:56.84,Main,Edel,0000,0000,0000,,però a lei non potrei mai impartire\Ndegli ordini troppo complessi.
+Dialogue: 0,0:17:57.43,0:18:02.35,Main,Edel,0000,0000,0000,,Ammesso che funzioni, al massimo \Npotrei farla inginocchiare e creare un'apertura.
+Dialogue: 0,0:18:02.82,0:18:06.18,Main,Edel,0000,0000,0000,,Però dovrei parlarle \Nmentre la guardo negli occhi.
+Dialogue: 0,0:18:06.93,0:18:09.10,Main,Blei,0000,0000,0000,,Quindi non è impossibile.
+Dialogue: 0,0:18:09.74,0:18:12.36,Main,Edel,0000,0000,0000,,Ammesso e non concesso che abbia uno spirito.
+Dialogue: 0,0:18:12.73,0:18:14.98,Main,Dünste,0000,0000,0000,,Di quanto tempo hai bisogno?
+Dialogue: 0,0:18:15.32,0:18:16.98,Main,Edel,0000,0000,0000,,Quindici secondi.
+Dialogue: 0,0:18:17.51,0:18:19.86,Main,Edel,0000,0000,0000,,O meglio, direi che quello è il limite.
+Dialogue: 0,0:18:20.90,0:18:22.37,Main,Blei,0000,0000,0000,,Cosa intendi?
+Dialogue: 0,0:18:27.47,0:18:28.85,Main,Edel,0000,0000,0000,,Lo capirai subito.
+Dialogue: 0,0:18:42.51,0:18:44.89,Main,Edel,0000,0000,0000,,Innalzate una magia di difesa integrale.
+Dialogue: 0,0:18:46.87,0:18:48.67,Main,Edel,0000,0000,0000,,Negli scontri magici moderni,
+Dialogue: 0,0:18:48.67,0:18:51.77,Main,Edel,0000,0000,0000,,ci sono due modi\Nper penetrare una magia di difesa.
+Dialogue: 0,0:18:51.77,0:18:54.14,Main,Edel,0000,0000,0000,,Infrangerla con attacchi\N basati sulla materia
+Dialogue: 0,0:18:54.86,0:18:57.28,Main,Edel,0000,0000,0000,,oppure eluderla con la tecnica.
+Dialogue: 0,0:18:58.08,0:19:01.16,Main,Edel,0000,0000,0000,,Chi attacca a raffica\Nin genere sceglie il secondo.
+Dialogue: 0,0:19:03.72,0:19:04.66,Main,Edel,0000,0000,0000,,Sono sorpresa.
+Dialogue: 0,0:19:05.23,0:19:07.39,Main,Edel,0000,0000,0000,,Non avrei mai pensato che li combinasse...
+Dialogue: 0,0:19:07.39,0:19:09.91,Main,Edel,0000,0000,0000,,Sono più pesanti di un masso gigante!
+Dialogue: 0,0:19:12.03,0:19:16.92,Main,Edel,0000,0000,0000,,Pensavo che una magia di difesa integrale\Nsarebbe durata 15 secondi...
+Dialogue: 0,0:19:17.38,0:19:20.18,Main,Edel,0000,0000,0000,,ma lei è riuscita a penetrarla\Nmolto più in fretta.
+Dialogue: 0,0:19:22.61,0:19:24.47,Main,Edel,0000,0000,0000,,Però ha incrociato il mio sguardo.
+Dialogue: 0,0:19:25.22,0:19:28.43,Main,Edel,0000,0000,0000,,Tutti i maghi più abili\Nosservano bene il loro avversario.
+Dialogue: 0,0:19:29.93,0:19:31.23,Main,Edel,0000,0000,0000,,Inginocchiati!
+Dialogue: 0,0:19:38.66,0:19:40.39,Main,Edel,0000,0000,0000,,Capisco...
+Dialogue: 0,0:19:40.39,0:19:42.03,Main,Edel,0000,0000,0000,,Adesso mi è tutto chiaro.
+Dialogue: 0,0:19:42.70,0:19:44.20,Main,Edel,0000,0000,0000,,Non ha uno spirito.
+Dialogue: 0,0:19:45.19,0:19:49.29,Main,Edel,0000,0000,0000,,Ne imita alla perfezione\Nil funzionamento, ma nulla di più.
+Dialogue: 0,0:19:50.22,0:19:53.45,Main,Edel,0000,0000,0000,,Non potremmo mai vincere contro di lei.
+Dialogue: 0,0:19:55.66,0:19:58.32,Main,Edel,0000,0000,0000,,Dovete affidarvi a qualcuno di più forte.
+Dialogue: 0,0:19:58.64,0:20:02.05,Main,Edel,0000,0000,0000,,Correte il più veloce possibile \Ndai combattenti.
+Dialogue: 0,0:20:02.05,0:20:05.05,Main,Edel,0000,0000,0000,,Per me è finita, me ne vado.
+Dialogue: 0,0:20:05.51,0:20:07.76,Main,Edel,0000,0000,0000,,Non voglio più soffrire.
+Dialogue: 0,0:20:12.84,0:20:14.21,Main,Edel,0000,0000,0000,,È davvero comodo.
+Dialogue: 0,0:20:14.21,0:20:16.99,Main,Edel,0000,0000,0000,,Ti tiene anche al sicuro.
+Dialogue: 0,0:20:21.00,0:20:22.78,Main,Blei,0000,0000,0000,,Scappiamo anche noi!
+Dialogue: 0,0:20:24.79,0:20:29.66,Main,Dünste,0000,0000,0000,,Ci sarà qualcuno che è riuscito\Nad arrivare in fondo sano e salvo?
+Dialogue: 0,0:20:29.90,0:20:31.07,Main,Blei,0000,0000,0000,,Io l'avevo detto!
+Dialogue: 0,0:20:31.66,0:20:35.53,Main,Blei,0000,0000,0000,,La sua intenzione\Nè sempre stata quella di bocciare tutti!
+Dialogue: 0,0:20:52.53,0:20:55.39,Main,Frieren,0000,0000,0000,,Al momento, ci mancano delle informazioni.
+Dialogue: 0,0:20:55.83,0:20:58.82,Main,Frieren,0000,0000,0000,,Dobbiamo ragionare\Ncome se non avesse uno spirito.
+Dialogue: 0,0:20:59.14,0:21:02.32,Main,Frieren,0000,0000,0000,,In tal caso, si ridurrebbe tutto\Na una prova di forza.
+Dialogue: 0,0:21:03.52,0:21:04.82,Main,Denken,0000,0000,0000,,Pensi di potercela fare?
+Dialogue: 0,0:21:05.16,0:21:06.95,Main,Frieren,0000,0000,0000,,Boh... Non ne ho idea.
+Dialogue: 0,0:21:23.88,0:21:25.33,Main,Wirbel,0000,0000,0000,,Accidenti...
+Dialogue: 0,0:21:25.33,0:21:28.30,Main,Wirbel,0000,0000,0000,,Non riesco a capire cosa passi loro per la testa.
+Dialogue: 0,0:21:38.04,0:21:41.94,Italics,Wirbel,0000,0000,0000,,Però è proprio come pensavo,\Nce la caviamo bene.
+Dialogue: 0,0:21:48.28,0:21:51.93,Italics,Wirbel,0000,0000,0000,,In un semplice confronto di potere magico,
+Dialogue: 0,0:21:51.93,0:21:54.23,Italics,Wirbel,0000,0000,0000,,Ehre può schiacciare sia me che Scharf.
+Dialogue: 0,0:22:04.88,0:22:05.88,Italics,Wirbel,0000,0000,0000,,Però...
+Dialogue: 0,0:22:07.38,0:22:09.80,Italics,Wirbel,0000,0000,0000,,io conosco i modi per vincere.
+Dialogue: 0,0:22:18.69,0:22:20.15,Main,Wirbel,0000,0000,0000,,Contro ogni avversario...
+Dialogue: 0,0:22:22.07,0:22:24.27,Main,Wirbel,0000,0000,0000,,e in ogni situazione.
+Dialogue: 0,0:22:27.03,0:22:29.70,Main,Denken,0000,0000,0000,,Una prova di forza...
+Dialogue: 0,0:22:32.05,0:22:34.54,Main,Fern,0000,0000,0000,,Scusate... In questo caso,
+Dialogue: 0,0:22:35.32,0:22:37.18,Main,Fern,0000,0000,0000,,forse io potrei riuscire
+Dialogue: 0,0:22:37.18,0:22:39.68,Main,Fern,0000,0000,0000,,a uccidere la somma Frieren.
+Dialogue: 0,0:22:41.94,0:22:42.80,Main,Frieren,0000,0000,0000,,Davvero?
+Dialogue: 0,0:22:43.51,0:22:44.28,Main,Fern,0000,0000,0000,,Sì.
+Dialogue: 0,0:22:45.04,0:22:46.30,Main,Frieren,0000,0000,0000,,Allora...
+Dialogue: 0,0:22:47.02,0:22:48.96,Main,Frieren,0000,0000,0000,,elaboriamo una strategia.
+Dialogue: 0,0:24:20.25,0:24:21.86,Main,Himmel,0000,0000,0000,,Direi che siamo pronti.
+Dialogue: 0,0:24:20.86,0:24:22.77,Main_Overlap,Frieren,0000,0000,0000,,Elaboriamo una strategia.
+Dialogue: 0,0:24:21.86,0:24:24.34,Main,Richter,0000,0000,0000,,Vuol dire che avevate delle informazioni inutili.
+Dialogue: 0,0:24:22.77,0:24:24.34,Main_Overlap,Dünste,0000,0000,0000,,Vorreste collaborare?
+Dialogue: 0,0:24:23.43,0:24:25.78,Main_Top,Kanne,0000,0000,0000,,Non credi di dovergli delle scuse?
+Dialogue: 0,0:24:24.34,0:24:25.99,Main,Lawine,0000,0000,0000,,Non ha punti deboli.
+Dialogue: 0,0:24:24.35,0:24:26.82,Main_Overlap,Serie,0000,0000,0000,,È davvero disgustoso.
+Dialogue: 0,0:24:25.99,0:24:27.73,Main,Fern,0000,0000,0000,,Sembrate divertirvi.
+Dialogue: 0,0:24:27.57,0:24:30.03,ProxEpFrieren,Cartello,0000,0000,0000,,{\fad(730,0)\move(320,125,320,127)\fs19\t(\fs18)\c&H000000&\t(0,396,\c&HFFFFFF&)}Episodio 25
+Dialogue: 0,0:24:27.57,0:24:30.03,ProxEpFrieren,Cartello,0000,0000,0000,,{\fad(730,0)\move(320,235,320,233)\fs24\t(\fs23)\c&H000000&\t(0,396,\c&HFFFFFF&)}Il difetto fatale
+Dialogue: 0,0:24:27.73,0:24:29.94,Main,Denken,0000,0000,0000,,Quello è il difetto fatale di Frieren.

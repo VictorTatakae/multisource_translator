@@ -1,0 +1,348 @@
+[Script Info]
+Title: [Erai-raws] Deutsch
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial Bold,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Internal,Arial Bold Italic,23,&H00FFFFFF,&H000000FF,&H001E0200,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Flashback,Arial Bold,23,&H00F7ECEB,&H000000FF,&H004D0701,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Overlap,Arial Bold,23,&H00F3EDE3,&H000000FF,&H00362B17,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: EpTitle(blur2),Georgia,17,&H00FFFFFF,&H000000FF,&H78000000,&H00000000,0,0,0,0,115,115,0,0,1,1,0,7,0085,0000,0050,1
+Style: Next,Georgia,17,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,115,115,0,0,1,0,0,8,0000,0000,0205,1
+Style: sign_10816_114_Heiltrankverst__(fad250;0),Arial,11,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,115,115,0,0,1,0,0,2,0000,0000,0173,1
+Style: Top,Arial Bold,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0000,0000,0020,1
+Style: type,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: sign_17644_151_Eisenspeer_Selte,Georgia,11,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,115,115,0,0,1,0,0,2,0166,0393,0268,1
+Style: sign_25111_246_Soul_Eater_Shiel(fad250;250),Georgia,11,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,115,115,0,0,1,0,0,2,0278,0277,0293,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:14.91,0:00:16.57,Default,,0000,0000,0000,,Meister Naofumi?
+Dialogue: 0,0:00:16.57,0:00:17.78,Default,,0000,0000,0000,,Meister Naofumi?!
+Dialogue: 0,0:00:21.29,0:00:22.75,Default,,0000,0000,0000,,Wir sind da!
+Dialogue: 0,0:00:26.13,0:00:28.46,Default,,0000,0000,0000,,Meister Naofumi, schau mal.
+Dialogue: 0,0:00:30.05,0:00:32.92,Default,,0000,0000,0000,,Das Siegel wurde schon zu\Ndem der Vier-Helden-Kirche umgebaut.
+Dialogue: 0,0:00:33.63,0:00:36.14,Default,,0000,0000,0000,,Das Königreich versucht\Nauch, sich zu ändern.
+Dialogue: 0,0:00:36.14,0:00:40.97,Default,,0000,0000,0000,,Ja. Nun können wir endlich das Class-Up\Nerhalten, das uns verwehrt wurde.
+Dialogue: 0,0:00:40.97,0:00:43.68,Default,,0000,0000,0000,,Dafür müssen wir uns noch\Nbei der Königin bedanken.
+Dialogue: 0,0:00:47.31,0:00:52.78,Default,,0000,0000,0000,,Ihre Majestät hat uns die Bewachung\Nder Drachensanduhr als neue Aufgabe zugewiesen.
+Dialogue: 0,0:00:53.28,0:00:55.03,Default,,0000,0000,0000,,Hier entlang bitte.
+Dialogue: 0,0:00:57.62,0:01:01.33,Default,,0000,0000,0000,,Wir beginnen nun\Nmit dem Class-Up-Ritual.
+Dialogue: 0,0:01:13.80,0:01:15.05,sign_10816_114_Heiltrankverst__(fad250;0),,0000,0000,0000,,{\fad(250,250)}Class-Up-Prozess eingeleitet
+Dialogue: 0,0:01:18.51,0:01:20.51,sign_10816_114_Heiltrankverst__(fad250;0),,0000,0000,0000,,{\fad(250,0)\pos(320,174.5)}Sollen die Betreffenden frei wählen dürfen?
+Dialogue: 0,0:02:54.65,0:02:59.57,EpTitle(blur2),,0000,0000,0000,,{\blur2\fad(500,750)}Die Vier-Helden-Konferenz
+Dialogue: 0,0:03:00.20,0:03:04.07,Default,,0000,0000,0000,,Gab es irgendwelche Probleme?
+Dialogue: 0,0:03:04.49,0:03:08.29,Default,,0000,0000,0000,,Wir haben dank Ihnen zwar unser\NClass-Up machen können, aber …
+Dialogue: 0,0:03:15.34,0:03:16.59,Flashback,,0000,0000,0000,,Ist es geschafft?
+Dialogue: 0,0:03:21.80,0:03:24.05,Flashback,,0000,0000,0000,,Das ist je echt krass.
+Dialogue: 0,0:03:25.51,0:03:28.39,Flashback,,0000,0000,0000,,Du, Meister, …
+Dialogue: 0,0:03:28.39,0:03:29.89,Flashback,,0000,0000,0000,,Was gibt’s denn?
+Dialogue: 0,0:03:29.89,0:03:32.60,Flashback,,0000,0000,0000,,Ich konnte nicht das wählen,\Ndas ich gerne wollte.
+Dialogue: 0,0:03:32.60,0:03:33.69,Flashback,,0000,0000,0000,,Huch?
+Dialogue: 0,0:03:33.69,0:03:37.82,Flashback,,0000,0000,0000,,Ich konnte auch nicht wählen.
+Dialogue: 0,0:03:37.82,0:03:40.95,Flashback,,0000,0000,0000,,Was soll das bedeuten?
+Dialogue: 0,0:03:40.95,0:03:43.32,Flashback,,0000,0000,0000,,Ähm … Das sollte so nicht passieren …
+Dialogue: 0,0:03:44.24,0:03:46.33,Default,,0000,0000,0000,,Ich habe einmal gehört,
+Dialogue: 0,0:03:46.33,0:03:51.79,Default,,0000,0000,0000,,dass man durch bestimmte Werkzeuge\Nden Ausgang eines Class-Ups beeinflussen kann.
+Dialogue: 0,0:03:52.12,0:03:55.88,Default,,0000,0000,0000,,Wahrscheinlich hat diese Haarlocke,\Ndie sie von Fitoria erhielt, Einfluss gehabt.
+Dialogue: 0,0:03:58.05,0:03:59.46,Default,,0000,0000,0000,,Fitoria?!
+Dialogue: 0,0:04:00.01,0:04:02.34,Default,,0000,0000,0000,,Die Königin der Filorials?
+Dialogue: 0,0:04:02.34,0:04:04.43,Default,,0000,0000,0000,,Ich hätte sie Euch auch gern vorgestellt.
+Dialogue: 0,0:04:04.84,0:04:06.93,Default,,0000,0000,0000,,Sie besitzt eine göttliche Gestalt!
+Dialogue: 0,0:04:06.93,0:04:08.01,Default,,0000,0000,0000,,Melty …
+Dialogue: 0,0:04:08.51,0:04:11.48,Default,,0000,0000,0000,,Könntest du mir\Ndas bitte im Detail erklären?
+Dialogue: 0,0:04:11.48,0:04:16.23,Default,,0000,0000,0000,,Natürlich. In Vogelform ist Fitoria so groß,\Ndass sie es mit einem Tyrant aufnehmen kann,
+Dialogue: 0,0:04:16.23,0:04:18.32,Default,,0000,0000,0000,,und hat regenbogenfarbiges Federkleid.
+Dialogue: 0,0:04:18.32,0:04:19.44,Default,,0000,0000,0000,,Und weiter?
+Dialogue: 0,0:04:19.98,0:04:22.86,Default,,0000,0000,0000,,Oben auf der Stirn hat sie Schmuckfedern,\Ndie wie eine Krone aussehen.
+Dialogue: 0,0:04:22.86,0:04:26.70,Default,,0000,0000,0000,,Als sie mich mitreiten ließ,\Nfühlte es sich an wie in einem Traum!
+Dialogue: 0,0:04:29.62,0:04:31.79,Default,,0000,0000,0000,,N-Nicht zu fassen!
+Dialogue: 0,0:04:31.79,0:04:36.29,Default,,0000,0000,0000,,Ich würd das gerne auch erleben,\Nselbst wenn’s nur einmal wäre!
+Dialogue: 0,0:04:36.29,0:04:38.00,Top,,0000,0000,0000,,Das ist bestimmt unglaublich.
+Dialogue: 0,0:04:37.04,0:04:39.13,Default,,0000,0000,0000,,Das muss in der Familie liegen.
+Dialogue: 0,0:04:41.42,0:04:43.26,Default,,0000,0000,0000,,Entschuldigt bitte.
+Dialogue: 0,0:04:43.26,0:04:46.93,Default,,0000,0000,0000,,Und warum wurden wir heute hergerufen?
+Dialogue: 0,0:04:48.01,0:04:50.93,Default,,0000,0000,0000,,Heute Abend haben wir\Nalle vier Helden eingeladen,
+Dialogue: 0,0:04:50.93,0:04:53.98,Default,,0000,0000,0000,,um eine Feier für sie auszurichten.
+Dialogue: 0,0:04:53.98,0:04:56.35,Default,,0000,0000,0000,,Sagt uns das doch gleich.
+Dialogue: 0,0:04:56.35,0:04:59.52,Default,,0000,0000,0000,,Ich dachte, dass Sie nicht kommen würden,\Nwenn wir das verraten.
+Dialogue: 0,0:05:00.27,0:05:05.11,Default,,0000,0000,0000,,Aber um ehrlich zu sein,\Nist die Feier nur ein Vorwand.
+Dialogue: 0,0:05:05.11,0:05:09.78,Default,,0000,0000,0000,,Ich hätte da eine Frage,\Ndie ich unbedingt allen Helden stellen möchte.
+Dialogue: 0,0:05:10.87,0:05:13.91,Default,,0000,0000,0000,,Es geht um etwas sehr Wichtiges.
+Dialogue: 0,0:05:15.87,0:05:20.13,Default,,0000,0000,0000,,Entschuldigt, dass euer Class-Up\Nnicht so lief wie gedacht.
+Dialogue: 0,0:05:20.63,0:05:22.34,Default,,0000,0000,0000,,Ach, nicht so schlimm.
+Dialogue: 0,0:05:22.34,0:05:25.92,Default,,0000,0000,0000,,Ich hatte mir gewünscht,\Ndass ihr etwas wählen könntet,
+Dialogue: 0,0:05:25.92,0:05:28.76,Default,,0000,0000,0000,,das euch helfen würde,\Nwenn ich mal nicht mehr da bin.
+Dialogue: 0,0:05:30.44,0:05:33.35,Default,,0000,0000,0000,,Ich bitte Sie, mir zu folgen,\Nwerter Held des Schilds.
+Dialogue: 0,0:05:33.35,0:05:34.64,Default,,0000,0000,0000,,Bis später.
+Dialogue: 0,0:05:37.44,0:05:38.85,Default,,0000,0000,0000,,Meister Naofumi …
+Dialogue: 0,0:05:46.65,0:05:50.78,Default,,0000,0000,0000,,Ich hätte nicht gedacht,\Ndass wir uns so schnell wiedersehen, Filo.
+Dialogue: 0,0:05:50.78,0:05:51.91,Default,,0000,0000,0000,,Ich auch nicht.
+Dialogue: 0,0:05:51.91,0:05:55.66,Default,,0000,0000,0000,,Ah, Melly!\NLass uns später das Schloss erkunden!
+Dialogue: 0,0:05:55.66,0:05:56.46,Default,,0000,0000,0000,,Ja!
+Dialogue: 0,0:05:57.75,0:06:01.79,Default,,0000,0000,0000,,Ich habe Hunger … Wo ist der Meister?
+Dialogue: 0,0:06:02.34,0:06:05.36,Default,,0000,0000,0000,,Meister Naofumi scheint etwas\NWichtiges zu tun zu haben.
+Dialogue: 0,0:06:05.36,0:06:07.01,Default,,0000,0000,0000,,Wir sollten schon mal anfangen.
+Dialogue: 0,0:06:07.01,0:06:07.84,Default,,0000,0000,0000,,Gut.
+Dialogue: 0,0:06:21.11,0:06:23.02,Internal,,0000,0000,0000,,Was ist denn mit denen schon wieder?
+Dialogue: 0,0:06:33.49,0:06:36.29,Internal,,0000,0000,0000,,Falls Meister Naofumi irgendwann\Nnicht mehr da wäre …
+Dialogue: 0,0:06:38.87,0:06:43.00,Default,,0000,0000,0000,,Mit einem dreckigen Demi am Tisch\Nschmeckt der Schnaps gleich schlecht!
+Dialogue: 0,0:06:44.00,0:06:48.22,Default,,0000,0000,0000,,Du bist wohl eine Kameradin des Schilds?\NBild dir da bloß nichts drauf ein.
+Dialogue: 0,0:06:48.92,0:06:50.93,Default,,0000,0000,0000,,Hört mal gut zu!
+Dialogue: 0,0:06:51.80,0:06:56.14,Default,,0000,0000,0000,,Solange Herr Itsuki bei uns ist,\Nbrauchen wir die anderen Helden nicht!
+Dialogue: 0,0:06:56.56,0:06:59.85,Default,,0000,0000,0000,,Besonders nicht den\Nschändlichen Helden des Schilds!
+Dialogue: 0,0:07:01.27,0:07:04.06,Default,,0000,0000,0000,,Erzähl das ruhig\Ndeinem Feigling von Meister!
+Dialogue: 0,0:07:04.06,0:07:08.32,Default,,0000,0000,0000,,Er soll sich verpissen,\Nbevor er sich noch wehtut!
+Dialogue: 0,0:07:08.69,0:07:11.78,Default,,0000,0000,0000,,Mal sehen, wem von uns\Nhier gleich etwas wehtut …
+Dialogue: 0,0:07:16.20,0:07:17.49,Default,,0000,0000,0000,,Was ist denn da los?
+Dialogue: 0,0:07:17.49,0:07:19.46,Default,,0000,0000,0000,,Anscheinend gibt’s\Nim Ballsaal eine Schlägerei!
+Dialogue: 0,0:07:27.00,0:07:27.88,Default,,0000,0000,0000,,Diese Kuchen …
+Dialogue: 0,0:07:29.42,0:07:33.39,Default,,0000,0000,0000,,Für wen sollen die bestimmt sein?\NSchwesterherz?
+Dialogue: 0,0:07:36.72,0:07:41.10,Default,,0000,0000,0000,,Ich würde nun gerne zügig\Nmit der Besprechung beginnen …
+Dialogue: 0,0:07:41.10,0:07:44.40,Default,,0000,0000,0000,,Aber anscheinend\Nwird wohl nichts daraus.
+Dialogue: 0,0:07:48.11,0:07:50.57,Flashback,,0000,0000,0000,,Hast du wirklich versucht,\Ndich mit ihnen zu vertragen?
+Dialogue: 0,0:07:50.57,0:07:51.82,Flashback,,0000,0000,0000,,Schon wieder der Kram?
+Dialogue: 0,0:07:51.82,0:07:54.28,Flashback,,0000,0000,0000,,Hast du versucht,\Ndie Vorwürfe zu entkräften?
+Dialogue: 0,0:07:56.33,0:08:00.25,Default,,0000,0000,0000,,Wir sitzen endlich an einem Tisch.\NKönnen wir nicht ohne Vorbehalte reden?
+Dialogue: 0,0:08:03.71,0:08:04.92,Default,,0000,0000,0000,,Fang ruhig an.
+Dialogue: 0,0:08:06.46,0:08:10.71,Default,,0000,0000,0000,,Durch den Vorfall mit\Nder Drei-Helden-Kirche
+Dialogue: 0,0:08:10.71,0:08:13.72,Default,,0000,0000,0000,,haben wir euch\Ngewaltige Probleme bereitet.
+Dialogue: 0,0:08:13.72,0:08:17.55,Default,,0000,0000,0000,,Ich würde dies gerne wiedergutmachen.
+Dialogue: 0,0:08:17.55,0:08:22.02,Default,,0000,0000,0000,,Das Archipel von Cal Mira\Nsoll demnächst wieder aktiv werden.
+Dialogue: 0,0:08:22.35,0:08:23.56,Default,,0000,0000,0000,,Wirklich?
+Dialogue: 0,0:08:23.56,0:08:25.90,Default,,0000,0000,0000,,Das Bonus-Field wird also erscheinen?
+Dialogue: 0,0:08:26.73,0:08:28.32,Default,,0000,0000,0000,,Aktiv werden?
+Dialogue: 0,0:08:28.32,0:08:31.78,Default,,0000,0000,0000,,„Aktiv werden“ bedeutet,\Ndass dort ein Phänomen auftritt,
+Dialogue: 0,0:08:31.78,0:08:36.87,Default,,0000,0000,0000,,bei dem alle 10 Jahre mehr Erfahrung\Nals üblich gesammelt werden kann.
+Dialogue: 0,0:08:38.16,0:08:42.12,Default,,0000,0000,0000,,Wusstest du das etwa nicht, Naofumi?
+Dialogue: 0,0:08:43.41,0:08:44.87,Default,,0000,0000,0000,,Entschuldigt bitte.
+Dialogue: 0,0:08:44.87,0:08:45.92,Default,,0000,0000,0000,,Komm rein.
+Dialogue: 0,0:08:53.84,0:08:57.64,Default,,0000,0000,0000,,Es war wohl eine gute Wahl,\Nnicht an der Feier teilzunehmen.
+Dialogue: 0,0:08:57.64,0:09:03.31,Default,,0000,0000,0000,,Mal… Nein, Schlampe hat wohl versucht,\NHerrn Iwatanis Kameraden zu vergiften.
+Dialogue: 0,0:09:04.52,0:09:09.02,Default,,0000,0000,0000,,Das kann nicht sein!\NMy… Flittchen würde so etwas nie tun!
+Dialogue: 0,0:09:09.40,0:09:14.49,Default,,0000,0000,0000,,Nein, meine Schwe… Schlampe hat es\Nbereits durch das Sklavensiegel gestanden.
+Dialogue: 0,0:09:15.74,0:09:18.03,Default,,0000,0000,0000,,Oh nein …
+Dialogue: 0,0:09:18.41,0:09:22.20,Default,,0000,0000,0000,,Herr Kitamura, Sie besitzen doch\Nauch Zugriff auf ihr Sklavensiegel.
+Dialogue: 0,0:09:22.20,0:09:25.87,Default,,0000,0000,0000,,Sie können sie ja später\Nnoch selbst dazu befragen.
+Dialogue: 0,0:09:26.92,0:09:29.54,Default,,0000,0000,0000,,Kommen wir noch weiter im Programm?
+Dialogue: 0,0:09:30.00,0:09:33.76,Default,,0000,0000,0000,,Auch wenn meine dämliche Tochter\Neuch Steine in den Weg gelegt hat,
+Dialogue: 0,0:09:33.76,0:09:38.80,Default,,0000,0000,0000,,so waren es doch Reibereien zwischen euch\NHelden, die den Levelanstieg verhindert haben.
+Dialogue: 0,0:09:39.60,0:09:44.31,Default,,0000,0000,0000,,Wie wäre es, wenn Sie zur Beschleunigung\Ndes Levelanstiegs im Archipel von Cal Mira
+Dialogue: 0,0:09:44.31,0:09:49.27,Default,,0000,0000,0000,,miteinander reden\Nund Informationen austauschen würden?
+Dialogue: 0,0:09:49.27,0:09:51.27,Default,,0000,0000,0000,,Das ist nicht notwendig.
+Dialogue: 0,0:09:51.27,0:09:55.28,Default,,0000,0000,0000,,Informationen austauschen?\NIch wüsste nicht mal, welche.
+Dialogue: 0,0:09:55.28,0:09:56.78,Default,,0000,0000,0000,,Das wäre Zeitverschwendung.
+Dialogue: 0,0:09:57.45,0:10:00.49,Internal,,0000,0000,0000,,Wie erwartet haben die nichts dazugelernt.
+Dialogue: 0,0:10:01.62,0:10:04.66,Default,,0000,0000,0000,,Anscheinend haben Sie\Nmein Anliegen nicht verstanden,
+Dialogue: 0,0:10:04.66,0:10:07.21,Default,,0000,0000,0000,,also muss ich wohl deutlicher werden.
+Dialogue: 0,0:10:07.54,0:10:10.25,Default,,0000,0000,0000,,Wenn es so weitergeht,\Nwerden sie bis auf Herrn Iwatani
+Dialogue: 0,0:10:10.25,0:10:15.17,Default,,0000,0000,0000,,bei der nächsten Welle Ihr Leben lassen.
+Dialogue: 0,0:10:21.60,0:10:23.06,Default,,0000,0000,0000,,Was wollen Sie damit sagen?
+Dialogue: 0,0:10:23.06,0:10:25.02,Default,,0000,0000,0000,,Genau das, was ich gesagt habe.
+Dialogue: 0,0:10:25.72,0:10:29.06,Default,,0000,0000,0000,,Ich erwarte nicht, dass die Helden,\Ndie während der letzten Welle besiegt wurden,
+Dialogue: 0,0:10:29.06,0:10:31.94,Default,,0000,0000,0000,,die nächste Welle überleben werden.
+Dialogue: 0,0:10:33.32,0:10:35.48,Default,,0000,0000,0000,,Um die Wellen zu überleben,
+Dialogue: 0,0:10:35.48,0:10:39.24,Default,,0000,0000,0000,,ist es unabdingbar,\Ndass die Helden sehr eng zusammenarbeiten.
+Dialogue: 0,0:10:39.24,0:10:43.03,Default,,0000,0000,0000,,Bitte betrachten Sie diese Besprechung\Nals Anreiz zur Zusammenarbeit.
+Dialogue: 0,0:10:43.74,0:10:46.87,Internal,,0000,0000,0000,,Es stimmt alles,\Nwas die Königin sagt,
+Dialogue: 0,0:10:46.87,0:10:49.33,Internal,,0000,0000,0000,,aber kann ich wirklich\Nmit denen zusammenarbeiten?
+Dialogue: 0,0:10:52.88,0:10:55.55,Default,,0000,0000,0000,,Ich hätte zuerst eine\NFrage an Herrn Naofumi.
+Dialogue: 0,0:10:55.55,0:10:59.05,Default,,0000,0000,0000,,Woher hast du diese\NCheatfähigkeiten deines Schilds?
+Dialogue: 0,0:11:00.59,0:11:01.55,Default,,0000,0000,0000,,Hä?!
+Dialogue: 0,0:11:08.93,0:11:10.69,Default,,0000,0000,0000,,Wag dich bloß nicht,\Ndas noch mal zu sagen!
+Dialogue: 0,0:11:11.10,0:11:13.94,Default,,0000,0000,0000,,Ich werd das so oft sagen wie nötig!
+Dialogue: 0,0:11:13.94,0:11:17.69,Default,,0000,0000,0000,,Verdammter Schild! Verlierer!\NSchwächling von Held!
+Dialogue: 0,0:11:18.15,0:11:22.20,Default,,0000,0000,0000,,Wenn du das nicht hören willst,\Nüberzeug mich vom Gegenteil! Was ist los?!
+Dialogue: 0,0:11:22.20,0:11:26.20,Default,,0000,0000,0000,,Ich verstehe Ihre Aufregung.\NAber bleiben Sie bitte ruhig.
+Dialogue: 0,0:11:26.20,0:11:28.83,Default,,0000,0000,0000,,Ich bin vollkommen ruhig.
+Dialogue: 0,0:11:31.33,0:11:34.67,Default,,0000,0000,0000,,Ich werde in aller Ruhe\Ndiesen Abfall entsorgen.
+Dialogue: 0,0:11:38.88,0:11:44.01,Default,,0000,0000,0000,,Jetzt hört mal zu. Es gibt keinen\NCheat-Schild, wie ihr ihn nennt.
+Dialogue: 0,0:11:44.01,0:11:46.22,Default,,0000,0000,0000,,Das musste ich mir mühsam erarbeiten.
+Dialogue: 0,0:11:50.06,0:11:54.31,Default,,0000,0000,0000,,Na gut. Ich werde euch\Nalles erzählen, was ich weiß.
+Dialogue: 0,0:11:55.02,0:11:56.52,Default,,0000,0000,0000,,Im Gegenzug …
+Dialogue: 0,0:11:57.40,0:12:00.28,Default,,0000,0000,0000,,erzählt ihr mir zuerst\Neure Informationen.
+Dialogue: 0,0:12:01.07,0:12:02.49,Default,,0000,0000,0000,,Was sollen wir tun?
+Dialogue: 0,0:12:02.86,0:12:04.70,Default,,0000,0000,0000,,Dann müssen wir wohl\Ndamit rausrücken.
+Dialogue: 0,0:12:04.70,0:12:08.66,Default,,0000,0000,0000,,Da haben wir wohl keine Wahl.\NWir fangen am besten mit den Basics an …
+Dialogue: 0,0:12:09.41,0:12:13.96,Default,,0000,0000,0000,,Indem man eine Waffe derselben Gattung\Neinfach nur in die Hand nimmt,
+Dialogue: 0,0:12:11.62,0:12:13.21,sign_10816_114_Heiltrankverst__(fad250;0),,0000,0000,0000,,{\fad(250,250)\pos(320,175.5)}Eisenspeer wurde kopiert
+Dialogue: 0,0:12:13.96,0:12:16.50,Default,,0000,0000,0000,,kann man mit dem „Weapon Copy System“\Nihre Fähigkeiten übernehmen.
+Dialogue: 0,0:12:15.88,0:12:16.96,sign_17644_151_Eisenspeer_Selte,,0000,0000,0000,,Eisenspeer\N{\fnArial\fs-3}Seltenheitsgrad:
+Dialogue: 0,0:12:16.96,0:12:21.01,Default,,0000,0000,0000,,Es hat am Anfang sehr geholfen,\Nall diese starken Waffen zu erhalten.
+Dialogue: 0,0:12:21.01,0:12:21.76,Default,,0000,0000,0000,,Jo.
+Dialogue: 0,0:12:21.76,0:12:24.84,Default,,0000,0000,0000,,Einen Moment mal.\NMan muss sie nur in die Hand nehmen?!
+Dialogue: 0,0:12:24.84,0:12:25.68,Default,,0000,0000,0000,,Jo.
+Dialogue: 0,0:12:27.10,0:12:30.22,Default,,0000,0000,0000,,Wusstest du das etwa nicht, Naofumi?
+Dialogue: 0,0:12:29.35,0:12:31.18,Overlap,,0000,0000,0000,,Erzählt weiter.
+Dialogue: 0,0:12:31.18,0:12:36.31,Default,,0000,0000,0000,,Wenn man einen ausreichenden Crafting Skill\Nund ein passendes Rezept besitzt,
+Dialogue: 0,0:12:36.31,0:12:39.40,Default,,0000,0000,0000,,kann die Waffe das Produkt\Naus den Materialien herstellen.
+Dialogue: 0,0:12:39.40,0:12:42.28,Default,,0000,0000,0000,,Mal halblang …\NIch hab das alles von Hand …
+Dialogue: 0,0:12:39.82,0:12:41.57,sign_10816_114_Heiltrankverst__(fad250;0),,0000,0000,0000,,{\fad(250,250)\fnGeorgia\pos(313,129.5)}Leeres Fläschchen
+Dialogue: 0,0:12:41.82,0:12:43.70,sign_10816_114_Heiltrankverst__(fad250;0),,0000,0000,0000,,{\fad(250,250)\pos(320,175.5)}„Leeres Fläschchen“ herstellen?
+Dialogue: 0,0:12:42.28,0:12:44.32,Default,,0000,0000,0000,,Was machst du eigentlich die ganze Zeit?
+Dialogue: 0,0:12:44.65,0:12:47.95,Default,,0000,0000,0000,,Und es gibt den Teleportationsskill.
+Dialogue: 0,0:12:47.95,0:12:51.33,Default,,0000,0000,0000,,Damit kann man jederzeit\Nzu einem designierten Ort springen.
+Dialogue: 0,0:12:51.33,0:12:54.79,Default,,0000,0000,0000,,Wusstest du das etwa auch nicht?
+Dialogue: 0,0:12:54.79,0:12:57.79,Internal,,0000,0000,0000,,Warum habe ich mich\Neigentlich bisher so angestrengt?
+Dialogue: 0,0:12:57.79,0:13:00.17,Default,,0000,0000,0000,,Da du es anscheinend nicht weißt,
+Dialogue: 0,0:13:00.17,0:13:03.22,Default,,0000,0000,0000,,werde ich dir ein Geheimnis verraten,\Nwie man schnell stärker wird.
+Dialogue: 0,0:13:04.42,0:13:09.14,Default,,0000,0000,0000,,In dieser Welt wird alles durch den\NSeltenheitsgrad der Waffe entschieden.
+Dialogue: 0,0:13:09.14,0:13:11.68,Default,,0000,0000,0000,,Wenn man also mit\Nsehr seltenen Waffen trainiert …
+Dialogue: 0,0:13:11.68,0:13:15.52,Default,,0000,0000,0000,,Laber keinen Blödsinn. Die Stärke einer Waffe\Nwird durch die Erfahrung damit bestimmt!
+Dialogue: 0,0:13:15.52,0:13:17.35,Default,,0000,0000,0000,,Nein! Das stimmt nicht!
+Dialogue: 0,0:13:17.35,0:13:20.98,Default,,0000,0000,0000,,Die Qualität und die Stats\Nsind entscheidend!
+Dialogue: 0,0:13:20.98,0:13:23.78,Default,,0000,0000,0000,,Was laberst du da?\NJede Waffe hat einen Seltenheitsgrad, der …
+Dialogue: 0,0:13:23.78,0:13:26.07,Default,,0000,0000,0000,,Blödsinn! So was gibt’s nicht!
+Dialogue: 0,0:13:26.07,0:13:28.41,Default,,0000,0000,0000,,Ich hab doch gesagt,\Nes geht um die Qualität der Waffen!
+Dialogue: 0,0:13:28.41,0:13:29.74,Default,,0000,0000,0000,,Das ist doch erst recht gelogen!
+Dialogue: 0,0:13:29.74,0:13:31.41,Default,,0000,0000,0000,,Als ob! Schau doch mal in die Hilfe!
+Dialogue: 0,0:13:31.41,0:13:33.58,Default,,0000,0000,0000,,Davon steht nichts in meiner Hilfe!
+Dialogue: 0,0:13:41.96,0:13:44.09,Default,,0000,0000,0000,,Leute, jetzt hört doch au…
+Dialogue: 0,0:13:49.26,0:13:51.56,Default,,0000,0000,0000,,Ihr verlogenen Heuchler …
+Dialogue: 0,0:13:51.56,0:13:52.47,Default,,0000,0000,0000,,Wie bitte?!
+Dialogue: 0,0:13:52.47,0:13:53.01,Default,,0000,0000,0000,,Was jetzt?
+Dialogue: 0,0:13:53.01,0:13:56.02,Default,,0000,0000,0000,,Sagt der Angeber,\Nder immer auf cool macht!
+Dialogue: 0,0:13:56.02,0:13:57.02,Default,,0000,0000,0000,,Zieh dein Schwert!
+Dialogue: 0,0:13:57.02,0:13:58.48,Default,,0000,0000,0000,,Schwert? Ich bin der Held des Speers!
+Dialogue: 0,0:13:57.02,0:13:58.48,Overlap,,0000,0000,0000,,Das führt zu nichts …
+Dialogue: 0,0:14:02.02,0:14:03.40,Default,,0000,0000,0000,,Ihr seid …
+Dialogue: 0,0:14:03.40,0:14:04.65,Default,,0000,0000,0000,,Und ich der Held des Bo…
+Dialogue: 0,0:14:05.03,0:14:06.15,Default,,0000,0000,0000,,Mit euch …
+Dialogue: 0,0:14:07.07,0:14:08.70,Default,,0000,0000,0000,,echt lästig!
+Dialogue: 0,0:14:09.45,0:14:10.87,Default,,0000,0000,0000,,kann man nicht reden!
+Dialogue: 0,0:14:17.41,0:14:22.59,Default,,0000,0000,0000,,Entschuldige … Sie haben dich\Nbeleidigt und ich habe einfach …
+Dialogue: 0,0:14:22.59,0:14:26.13,Default,,0000,0000,0000,,Verstehe. Bei euch lief’s\Nalso auch nicht besser.
+Dialogue: 0,0:14:28.55,0:14:30.09,Default,,0000,0000,0000,,Ach, wo ist eigentlich Filo?
+Dialogue: 0,0:14:30.55,0:14:34.06,Default,,0000,0000,0000,,Heute Nacht schläft sie wohl bei Melty.
+Dialogue: 0,0:14:35.06,0:14:38.94,Default,,0000,0000,0000,,Die beiden sind wirklich gute Freundinnen.
+Dialogue: 0,0:14:38.94,0:14:40.52,Default,,0000,0000,0000,,Stimmt wohl.
+Dialogue: 0,0:14:41.27,0:14:43.57,Default,,0000,0000,0000,,Gute Freunde …
+Dialogue: 0,0:14:47.74,0:14:50.74,Default,,0000,0000,0000,,Weapon Copy gibt’s bestimmt nicht.
+Dialogue: 0,0:14:51.20,0:14:55.08,Internal,,0000,0000,0000,,Aber es kam mir nicht so vor,\Nals ob sie lügen würden.
+Dialogue: 0,0:14:56.16,0:14:59.79,Internal,,0000,0000,0000,,Wenn die verschiedenen Verstärkungsmethoden,\Nvon denen sie sprachen,
+Dialogue: 0,0:15:00.33,0:15:03.25,Internal,,0000,0000,0000,,jeweils speziell für\Nihre Waffengattung sind?
+Dialogue: 0,0:15:10.63,0:15:12.59,Internal,,0000,0000,0000,,Vielleicht sollte ich\Neinfach mal dran glauben?
+Dialogue: 0,0:15:14.89,0:15:15.89,sign_10816_114_Heiltrankverst__(fad250;0),,0000,0000,0000,,{\fad(250,250)}Weapon Copy freigeschaltet
+Dialogue: 0,0:15:21.06,0:15:22.27,Internal,,0000,0000,0000,,Es gibt es wirklich!
+Dialogue: 0,0:15:26.98,0:15:28.69,Default,,0000,0000,0000,,Wo sind die anderen Helden?
+Dialogue: 0,0:15:28.69,0:15:30.70,Default,,0000,0000,0000,,Sie sind schon früher aufgebrochen.
+Dialogue: 0,0:15:31.24,0:15:35.41,Internal,,0000,0000,0000,,Ich hätte ihnen auch gerne\Nnoch von gestern Abend erzählt.
+Dialogue: 0,0:15:35.41,0:15:36.66,Default,,0000,0000,0000,,Dann muss das wohl warten.
+Dialogue: 0,0:15:36.66,0:15:40.66,Default,,0000,0000,0000,,Das Schiff liegt in einem Hafen,\Nder relativ weit entfernt ist.
+Dialogue: 0,0:15:40.66,0:15:43.58,Default,,0000,0000,0000,,Sie sollten sich auch beeilen,\Nwerter Herr Iwatani.
+Dialogue: 0,0:15:43.96,0:15:46.09,Default,,0000,0000,0000,,Sollen wir dann auch aufbrechen?
+Dialogue: 0,0:15:46.09,0:15:47.05,Default,,0000,0000,0000,,Ja.
+Dialogue: 0,0:15:46.09,0:15:47.05,Overlap,,0000,0000,0000,,Klar.
+Dialogue: 0,0:15:47.05,0:15:48.30,Default,,0000,0000,0000,,Ich wünsche euch Glück.
+Dialogue: 0,0:15:48.30,0:15:49.05,Default,,0000,0000,0000,,Ja.
+Dialogue: 0,0:15:50.55,0:15:51.59,Default,,0000,0000,0000,,Naofumi!
+Dialogue: 0,0:15:55.43,0:15:58.26,Default,,0000,0000,0000,,Streng dich an und steigere dein Level!
+Dialogue: 0,0:16:04.85,0:16:07.61,Default,,0000,0000,0000,,Wolltest du sie nicht\Nvielleicht begleiten?
+Dialogue: 0,0:16:08.40,0:16:13.41,Default,,0000,0000,0000,,Nein. Es gibt andere Dinge,\Ndie ich tun muss.
+Dialogue: 0,0:16:19.29,0:16:24.08,Default,,0000,0000,0000,,Hallöchen, Kleiner! Die Gerichtsverhandlung\Nhat dir sicher gutgetan.
+Dialogue: 0,0:16:27.29,0:16:29.05,Default,,0000,0000,0000,,Was machst du da?
+Dialogue: 0,0:16:29.46,0:16:31.34,sign_10816_114_Heiltrankverst__(fad250;0),,0000,0000,0000,,{\fad(250,250)\pos(320,176.5)}Schattenstahlschild wurde kopiert
+Dialogue: 0,0:16:31.88,0:16:34.34,sign_17644_151_Eisenspeer_Selte,,0000,0000,0000,,Schattenstahlschild\N{\fnArial\fs-3}Seltenheitsgrad:
+Dialogue: 0,0:16:38.93,0:16:40.35,Default,,0000,0000,0000,,Es klappt!
+Dialogue: 0,0:16:40.35,0:16:43.02,Default,,0000,0000,0000,,„Es klappt!“ … Am Arsch!
+Dialogue: 0,0:16:43.02,0:16:46.10,Default,,0000,0000,0000,,Wenn du das machst,\Ngeht mein Geschäft vor die Hunde!
+Dialogue: 0,0:16:46.10,0:16:47.61,Default,,0000,0000,0000,,Wie hast du das gemacht?!
+Dialogue: 0,0:16:47.61,0:16:49.27,Default,,0000,0000,0000,,Meister! Das ist ja voll krass!
+Dialogue: 0,0:16:49.27,0:16:51.57,Default,,0000,0000,0000,,Überhaupt nicht krass!\NDas ist ein lupenreines Verbrechen!
+Dialogue: 0,0:16:51.57,0:16:53.61,Default,,0000,0000,0000,,Tut mir leid, alter Mann.
+Dialogue: 0,0:16:53.61,0:16:56.36,Default,,0000,0000,0000,,Hey! Hör auf! Das ist teuer!
+Dialogue: 0,0:16:57.74,0:16:59.12,Default,,0000,0000,0000,,Das ist extrem wertvoll!
+Dialogue: 0,0:16:59.12,0:17:01.33,Default,,0000,0000,0000,,Hey! Dieser Schild ist …
+Dialogue: 0,0:17:01.33,0:17:02.91,Default,,0000,0000,0000,,Das hier auch!
+Dialogue: 0,0:17:02.91,0:17:04.37,Default,,0000,0000,0000,,Ich hab’s hergebracht.
+Dialogue: 0,0:17:04.37,0:17:07.50,Default,,0000,0000,0000,,Ach, macht doch, was ihr wollt!
+Dialogue: 0,0:17:12.13,0:17:13.59,Default,,0000,0000,0000,,Seid ihr endlich zufrieden?
+Dialogue: 0,0:17:13.59,0:17:16.55,Default,,0000,0000,0000,,Ja. Ich werde mich auf\Njeden Fall erkenntlich zeigen.
+Dialogue: 0,0:17:16.55,0:17:19.40,Default,,0000,0000,0000,,Mensch. Ich pack das auf deinen Deckel.
+Dialogue: 0,0:17:19.40,0:17:21.81,Default,,0000,0000,0000,,Mach auf jeden Fall\Nviel Geld auf Cal Mira.
+Dialogue: 0,0:17:21.81,0:17:22.81,Default,,0000,0000,0000,,Klar.
+Dialogue: 0,0:17:27.31,0:17:36.61,sign_25111_246_Soul_Eater_Shiel(fad250;250),,0000,0000,0000,,{\fad(250,250)}Soul Eater Shield
+Dialogue: 0,0:17:36.03,0:17:39.03,Default,,0000,0000,0000,,Gut. Das sollte reichen.
+Dialogue: 0,0:17:39.03,0:17:40.24,Default,,0000,0000,0000,,Meister Naofumi?
+Dialogue: 0,0:17:40.24,0:17:40.95,Default,,0000,0000,0000,,Hm?
+Dialogue: 0,0:17:40.95,0:17:43.91,Default,,0000,0000,0000,,Könnten wir einen\Nkleinen Umweg machen?
+Dialogue: 0,0:17:58.89,0:18:01.72,Default,,0000,0000,0000,,Ich bin wieder daheim, Rifana.
+Dialogue: 0,0:18:06.18,0:18:09.06,Internal,,0000,0000,0000,,Das ist also Raphtalias Heimat?
+Dialogue: 0,0:18:10.56,0:18:13.02,Default,,0000,0000,0000,,Habt ihr sie beerdigt?
+Dialogue: 0,0:18:13.02,0:18:17.24,Default,,0000,0000,0000,,Ja. Wir haben dafür\Nalle zusammengearbeitet.
+Dialogue: 0,0:18:18.03,0:18:19.28,Default,,0000,0000,0000,,Raphtalia …
+Dialogue: 0,0:18:20.62,0:18:23.66,Default,,0000,0000,0000,,Wir bauen dieses Dorf\Nauf jeden Fall wieder auf!
+Dialogue: 0,0:18:24.54,0:18:25.25,Default,,0000,0000,0000,,Ja.
+Dialogue: 0,0:18:26.87,0:18:30.29,Default,,0000,0000,0000,,Wie diese beiden sollten die anderen\NÜberlebenden Dorfbewohner
+Dialogue: 0,0:18:30.29,0:18:32.21,Default,,0000,0000,0000,,noch irgendwo sein.
+Dialogue: 0,0:18:33.09,0:18:37.22,Default,,0000,0000,0000,,Es wäre schön, wenn wir für diese\NLeute auch etwas tun könnten.
+Dialogue: 0,0:18:43.14,0:18:46.10,Default,,0000,0000,0000,,Für sie etwas tun …
+Dialogue: 0,0:18:47.48,0:18:48.56,Default,,0000,0000,0000,,Hey!
+Dialogue: 0,0:18:51.31,0:18:54.19,Default,,0000,0000,0000,,Seid ihr etwa aus diesem Dorf?
+Dialogue: 0,0:18:54.19,0:18:56.99,Default,,0000,0000,0000,,Nein. Wir sind nur zu Besuch.
+Dialogue: 0,0:18:56.99,0:19:00.53,Default,,0000,0000,0000,,Verstehe. Hier scheint ja\Nwas Schlimmes passiert zu sein.
+Dialogue: 0,0:19:01.11,0:19:03.16,Default,,0000,0000,0000,,Alles liegt in Schutt und Asche.
+Dialogue: 0,0:19:04.16,0:19:06.58,Default,,0000,0000,0000,,Dein Zuhause hat’s\Nsicher auch schwer erwischt.
+Dialogue: 0,0:19:07.66,0:19:10.46,Default,,0000,0000,0000,,Was gibt’s denn, Bürschchen?
+Dialogue: 0,0:19:10.46,0:19:13.04,Default,,0000,0000,0000,,Ich bin übrigens schon 20 Jahre alt.
+Dialogue: 0,0:19:13.04,0:19:15.30,Default,,0000,0000,0000,,Ah, entschuldige.
+Dialogue: 0,0:19:15.30,0:19:18.51,Default,,0000,0000,0000,,Ich nenn aus Reflex immer alle so,\Ndie jünger als ich zu sein scheinen.
+Dialogue: 0,0:19:18.51,0:19:19.88,Default,,0000,0000,0000,,Keine Aufregung.
+Dialogue: 0,0:19:19.88,0:19:22.72,Default,,0000,0000,0000,,L’Arc, wir müssen langsam los.
+Dialogue: 0,0:19:22.72,0:19:24.01,Default,,0000,0000,0000,,Ja, verstanden.
+Dialogue: 0,0:19:24.64,0:19:26.26,Default,,0000,0000,0000,,Wir müssen unbedingt gewinnen.
+Dialogue: 0,0:19:26.26,0:19:27.39,Default,,0000,0000,0000,,Ja.
+Dialogue: 0,0:19:27.39,0:19:28.22,Default,,0000,0000,0000,,Bis dann!
+Dialogue: 0,0:19:40.32,0:19:41.61,Default,,0000,0000,0000,,Können wir aufbrechen?
+Dialogue: 0,0:19:43.91,0:19:44.57,Default,,0000,0000,0000,,Ja.
+Dialogue: 0,0:19:45.91,0:19:47.79,Default,,0000,0000,0000,,Ich musste Papa, Mama
+Dialogue: 0,0:19:47.79,0:19:51.00,Default,,0000,0000,0000,,und Rifana noch sagen,\Ndass ich aufbreche.
+Dialogue: 0,0:19:51.96,0:19:53.12,Default,,0000,0000,0000,,Verstehe.
+Dialogue: 0,0:19:58.09,0:19:59.17,Default,,0000,0000,0000,,Was ist denn?
+Dialogue: 0,0:20:00.47,0:20:05.55,Default,,0000,0000,0000,,Meister Naofumi …\NDu wirst nicht einfach verschwinden, oder?
+Dialogue: 0,0:20:07.31,0:20:11.27,Default,,0000,0000,0000,,Ich kann mir eine Welt ohne\Ndich nicht mehr vorstellen.
+Dialogue: 0,0:20:12.35,0:20:14.90,Default,,0000,0000,0000,,Meister … Gehst du weg?
+Dialogue: 0,0:20:17.48,0:20:20.69,Default,,0000,0000,0000,,Macht euch keine Sorgen.\NIch werde nicht weggehen.
+Dialogue: 0,0:20:20.69,0:20:21.65,Default,,0000,0000,0000,,Wirklich?
+Dialogue: 0,0:20:21.65,0:20:22.32,Default,,0000,0000,0000,,Ja.
+Dialogue: 0,0:20:22.74,0:20:26.82,Default,,0000,0000,0000,,Denkst du, ich könnte den drei Deppen\Nvom Dienst das Schicksal der Welt anvertrauen?
+Dialogue: 0,0:20:27.66,0:20:28.95,Default,,0000,0000,0000,,Stimmt doch, oder?
+Dialogue: 0,0:20:32.33,0:20:33.16,Default,,0000,0000,0000,,Ja.
+Dialogue: 0,0:20:34.67,0:20:37.79,Internal,,0000,0000,0000,,Bis diese beiden hier glücklich sind …
+Dialogue: 0,0:20:37.79,0:20:39.21,Default,,0000,0000,0000,,Meister Naofumi?
+Dialogue: 0,0:20:39.21,0:20:40.34,Default,,0000,0000,0000,,Was ist denn?
+Dialogue: 0,0:20:40.34,0:20:42.42,Default,,0000,0000,0000,,Ach, nichts.
+Dialogue: 0,0:20:42.42,0:20:45.93,Default,,0000,0000,0000,,Du, Meister,\Nworan hast du gerade gedacht?
+Dialogue: 0,0:20:45.93,0:20:48.01,Default,,0000,0000,0000,,Nerv nicht. Wir müssen los.
+Dialogue: 0,0:20:48.01,0:20:50.47,Default,,0000,0000,0000,,Was? Warum denn?
+Dialogue: 0,0:20:50.47,0:20:52.14,Default,,0000,0000,0000,,Filo, du bist zu aufdringlich.
+Dialogue: 0,0:20:52.14,0:20:54.69,Default,,0000,0000,0000,,Püh! Ich bin nicht so aufdringlich wie du!
+Dialogue: 0,0:20:54.69,0:20:56.85,Default,,0000,0000,0000,,Wann war ich bitte aufdringlich?!
+Dialogue: 0,0:20:56.85,0:20:58.98,Default,,0000,0000,0000,,Püh! Sag ich dir nicht!
+Dialogue: 0,0:20:58.98,0:21:02.94,Default,,0000,0000,0000,,Filo, hör auf mit dem Blödsinn!\NDas ist sicher auch Meister Naofumi unangenehm!
+Dialogue: 0,0:21:02.94,0:21:04.61,Default,,0000,0000,0000,,Als ob!
+Dialogue: 0,0:21:04.61,0:21:05.99,Default,,0000,0000,0000,,Und ob!
+Dialogue: 0,0:21:05.99,0:21:08.20,Default,,0000,0000,0000,,Du bist doch auch nicht besser!
+Dialogue: 0,0:21:10.54,0:21:12.41,Default,,0000,0000,0000,,Mit dem Schiff fahren wir, oder?
+Dialogue: 0,0:21:17.46,0:21:22.01,Default,,0000,0000,0000,,Es können nur eine bestimmte Anzahl\NSchiffe am Tag ablegen. Die sind echt blöd.
+Dialogue: 0,0:21:22.01,0:21:23.76,Default,,0000,0000,0000,,Gehen wir an Bord, Meister Naofumi.
+Dialogue: 0,0:21:23.76,0:21:24.59,Default,,0000,0000,0000,,Ja.
+Dialogue: 0,0:23:00.52,0:23:02.40,Default,,0000,0000,0000,,Es tut mir wirklich sehr leid!
+Dialogue: 0,0:23:02.40,0:23:05.98,Default,,0000,0000,0000,,Ich hatte eine eigene\NKabine für Sie reserviert.
+Dialogue: 0,0:23:05.98,0:23:07.36,Default,,0000,0000,0000,,Aber …
+Dialogue: 0,0:23:07.36,0:23:12.24,Default,,0000,0000,0000,,Aber die anderen Helden, die zuvor eintrafen,\Nhaben alle Kabinen in Beschlag genommen.
+Dialogue: 0,0:23:12.24,0:23:14.33,Default,,0000,0000,0000,,Das ist wohl die Strafe dafür,\Ndass sie warten mussten?
+Dialogue: 0,0:23:14.33,0:23:16.54,Default,,0000,0000,0000,,Kein gutes Omen.
+Dialogue: 0,0:23:18.75,0:23:22.71,Default,,0000,0000,0000,,Sie werden sich diese Kabine teilen müssen,\Naber ich denke, das sollte klappen.
+Dialogue: 0,0:23:22.71,0:23:23.46,Default,,0000,0000,0000,,Jo.
+Dialogue: 0,0:23:24.63,0:23:25.67,Default,,0000,0000,0000,,Herein.
+Dialogue: 0,0:23:30.55,0:23:33.34,Default,,0000,0000,0000,,Oh, Bürschchen! So sehen wir uns wieder.
+Dialogue: 0,0:23:36.31,0:23:40.14,Next,,0000,0000,0000,,{\fad(150,0)}Das Archipel von Cal Mira
+

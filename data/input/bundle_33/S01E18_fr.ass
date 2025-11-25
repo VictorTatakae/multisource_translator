@@ -1,0 +1,331 @@
+[Script Info]
+Title: [Erai-raws] Français (France)
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0002,0002,0025,1
+Style: Italique,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0002,0002,0025,1
+Style: TiretsDefault,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,1,0020,0002,0025,1
+Style: Titre,Times New Roman,16,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0065,0002,0060,1
+Style: TitreN,Times New Roman,19,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0002,0002,0110,1
+Style: SignNote,Arial,18,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0002,0002,0025,1
+Style: SignNoteS,Lucida Console,15,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0002,0002,0045,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:03.81,0:00:06.94,Default,Prêtre,0000,0000,0000,,Le moment est enfin venu.
+Dialogue: 0,0:00:08.82,0:00:12.46,Default,Prêtre,0000,0000,0000,,Notre vœu va enfin se réaliser.
+Dialogue: 0,0:00:25.72,0:00:29.25,Default,Raphtalia,0000,0000,0000,,Merci de nous avoir raccompagnés,\NFitoria.
+Dialogue: 0,0:00:30.16,0:00:32.51,Default,Melty,0000,0000,0000,,Tu nous as même donné\Nun nouveau chariot.
+Dialogue: 0,0:00:32.95,0:00:36.22,Default,Raphtalia,0000,0000,0000,,Filo aime vraiment\Ntirer les chariots.
+Dialogue: 0,0:00:45.24,0:00:47.06,Default,Filo,0000,0000,0000,,C’est le mien, maintenant !
+Dialogue: 0,0:00:49.18,0:00:50.92,Default,Naofumi,0000,0000,0000,,Non, pas du tout.
+Dialogue: 0,0:00:53.04,0:00:53.78,Default,Naofumi,0000,0000,0000,,Fitoria,
+Dialogue: 0,0:00:54.62,0:00:56.57,Default,Naofumi,0000,0000,0000,,les autres héros sont proches ?
+Dialogue: 0,0:00:58.53,0:00:59.87,Default,Fitoria,0000,0000,0000,,Je sens leur présence.
+Dialogue: 0,0:01:00.13,0:01:01.22,Default,Naofumi,0000,0000,0000,,Merci.
+Dialogue: 0,0:01:01.66,0:01:02.86,Default,Fitoria,0000,0000,0000,,Héros au bouclier,
+Dialogue: 0,0:01:04.39,0:01:06.09,Default,Fitoria,0000,0000,0000,,prends bien soin d’elle.
+Dialogue: 0,0:01:07.32,0:01:09.98,Default,Fitoria,0000,0000,0000,,Et surtout, tiens ta promesse.
+Dialogue: 0,0:01:12.04,0:01:14.12,Default,Naofumi,0000,0000,0000,,Oui, je ferai tout mon possible.
+Dialogue: 0,0:02:55.40,0:03:01.20,Titre,sign,0000,0000,0000,,{\fad(500,500)}COMPLOTS À LA CHAÎNE
+Dialogue: 0,0:03:21.02,0:03:24.51,Default,Raphtalia,0000,0000,0000,,La frontière est juste\Nderrière ces remparts.
+Dialogue: 0,0:03:25.25,0:03:27.89,Default,Melty,0000,0000,0000,,Raphtalia,\Ny a-t-il un autre chemin ?
+Dialogue: 0,0:03:29.54,0:03:33.48,Default,Raphtalia,0000,0000,0000,,Ça nous prendra quelques jours,\Nsi on fait un détour maintenant.
+Dialogue: 0,0:03:34.24,0:03:38.50,Default,Melty,0000,0000,0000,,Fitoria a bien dit\Nque les autres héros sont dans le coin ?
+Dialogue: 0,0:03:38.93,0:03:41.74,Default,Melty,0000,0000,0000,,Il vaudrait donc mieux\Nfaire un détour, non ?
+Dialogue: 0,0:03:42.56,0:03:44.79,Default,Raphtalia,0000,0000,0000,,Naofumi, que décides-tu ?
+Dialogue: 0,0:03:46.18,0:03:48.70,Italique,Fitoria,0000,0000,0000,,As-tu bien essayé\Nde t’entendre avec eux ?
+Dialogue: 0,0:03:49.12,0:03:53.29,Italique,Fitoria,0000,0000,0000,,Si tu ne t’expliques pas,\Nc’est que tu admets ta culpabilité.
+Dialogue: 0,0:03:53.71,0:03:56.73,Italique,Fitoria,0000,0000,0000,,Héros au bouclier,\Ntiens ta promesse.
+Dialogue: 0,0:03:59.32,0:04:01.09,Default,Naofumi,0000,0000,0000,,Allons au poste de contrôle.
+Dialogue: 0,0:04:01.39,0:04:04.74,Default,Naofumi,0000,0000,0000,,J’expliquerai la situation\Nà Itsuki et Ren, s’ils sont là.
+Dialogue: 0,0:04:05.27,0:04:08.22,Default,Melty,0000,0000,0000,,Et s’ils ne veulent pas\Nnous laisser passer ?
+Dialogue: 0,0:04:08.46,0:04:10.62,Default,Naofumi,0000,0000,0000,,On forcera le passage.
+Dialogue: 0,0:04:11.46,0:04:12.42,Default,Melty,0000,0000,0000,,D’accord.
+Dialogue: 0,0:04:15.22,0:04:15.92,Default,Melty,0000,0000,0000,,Quoi ?
+Dialogue: 0,0:04:16.06,0:04:16.90,Default,Naofumi,0000,0000,0000,,Rien.
+Dialogue: 0,0:04:17.38,0:04:21.19,Default,Naofumi,0000,0000,0000,,Je pensais que tu refuserais\Ncar ça ternirait ma réputation.
+Dialogue: 0,0:04:21.51,0:04:22.55,Default,Melty,0000,0000,0000,,Comme Idle,
+Dialogue: 0,0:04:22.68,0:04:27.04,Default,Melty,0000,0000,0000,,certains sont prêts à invoquer\Ndes monstres pour t’abattre.
+Dialogue: 0,0:04:27.46,0:04:29.70,Default,Melty,0000,0000,0000,,Au diable les qu’en-dira-t-on.
+Dialogue: 0,0:04:30.37,0:04:31.50,Default,Naofumi,0000,0000,0000,,Tu as raison.
+Dialogue: 0,0:04:33.35,0:04:35.24,Default,Naofumi,0000,0000,0000,,Préparez-vous, on y va.
+Dialogue: 0,0:04:35.42,0:04:36.94,Default,Toutes,0000,0000,0000,,D’accord !
+Dialogue: 0,0:04:42.94,0:04:43.67,Default,Soldat,0000,0000,0000,,Mais c’est…
+Dialogue: 0,0:04:55.60,0:04:57.35,Default,Filo,0000,0000,0000,,Mon maître,
+Dialogue: 0,0:04:58.12,0:05:00.14,Default,Filo,0000,0000,0000,,je vois l’homme à la lance.
+Dialogue: 0,0:05:01.60,0:05:05.11,Default,Naofumi,0000,0000,0000,,La pire personne\Navec qui discuter…
+Dialogue: 0,0:05:05.44,0:05:06.67,Default,Raphtalia,0000,0000,0000,,Qu’allons-nous faire ?
+Dialogue: 0,0:05:06.85,0:05:08.49,Default,Naofumi,0000,0000,0000,,On peut plus reculer.
+Dialogue: 0,0:05:09.00,0:05:10.29,Default,Naofumi,0000,0000,0000,,Allons à sa rencontre.
+Dialogue: 0,0:05:15.72,0:05:17.88,Default,Naofumi,0000,0000,0000,,Motoyasu, je dois te parler.
+Dialogue: 0,0:05:18.68,0:05:20.38,Default,Naofumi,0000,0000,0000,,Je veux pas me battre.
+Dialogue: 0,0:05:21.40,0:05:23.60,Default,Naofumi,0000,0000,0000,,Laisse-nous juste passer.
+Dialogue: 0,0:05:24.84,0:05:26.76,Default,Motoyasu,0000,0000,0000,,T’as rien d’autre à dire ?
+Dialogue: 0,0:05:29.10,0:05:30.93,Default,Motoyasu,0000,0000,0000,,T’as rien d’autre à dire ?
+Dialogue: 0,0:05:31.10,0:05:33.28,Default,Motoyasu,0000,0000,0000,,Démon au bouclier !
+Dialogue: 0,0:05:38.10,0:05:39.23,Default,Raphtalia,0000,0000,0000,,Naofumi !
+Dialogue: 0,0:05:39.69,0:05:42.69,Default,Naofumi,0000,0000,0000,,Pourquoi tu m’attaques\Nsans crier gare ?
+Dialogue: 0,0:05:42.97,0:05:44.61,Default,Motoyasu,0000,0000,0000,,Tu as réduit Filo et Raphtalia
+Dialogue: 0,0:05:44.74,0:05:48.02,Default,Motoyasu,0000,0000,0000,,en esclavage\Navec ton bouclier de manipulation.
+Dialogue: 0,0:05:48.66,0:05:50.16,Default,Motoyasu,0000,0000,0000,,C’est vraiment abject !
+Dialogue: 0,0:05:50.31,0:05:51.66,Default,Naofumi,0000,0000,0000,,J’ai pas ce bouclier !
+Dialogue: 0,0:05:51.80,0:05:54.50,Default,Motoyasu,0000,0000,0000,,Te cherche pas d’excuse !
+Dialogue: 0,0:05:56.20,0:05:58.92,Italique,Fitoria,0000,0000,0000,,Les héros doivent s’entraider.
+Dialogue: 0,0:06:00.81,0:06:02.63,Default,Naofumi,0000,0000,0000,,Écoute-moi, Motoyasu !
+Dialogue: 0,0:06:02.90,0:06:04.68,Default,Naofumi,0000,0000,0000,,Je veux pas me battre !
+Dialogue: 0,0:06:04.96,0:06:05.98,Default,Naofumi,0000,0000,0000,,La dernière fois…
+Dialogue: 0,0:06:06.11,0:06:08.63,Default,Motoyasu,0000,0000,0000,,Si on m’a invoqué dans ce monde…
+Dialogue: 0,0:06:09.66,0:06:12.42,Default,Motoyasu,0000,0000,0000,,en y repensant,\Nc’est pour te vaincre !
+Dialogue: 0,0:06:14.56,0:06:16.29,Default,Motoyasu,0000,0000,0000,,Lance-étoile filante !
+Dialogue: 0,0:06:32.83,0:06:36.91,Default,Motoyasu,0000,0000,0000,,Tu es toujours debout ?\NTu es vraiment coriace, sale démon.
+Dialogue: 0,0:06:37.14,0:06:38.66,Default,Filo,0000,0000,0000,,Mon maître !
+Dialogue: 0,0:06:40.54,0:06:43.38,Default,Raphtalia,0000,0000,0000,,Naofumi,\Nil ne t’écoute pas du tout !
+Dialogue: 0,0:06:43.92,0:06:45.06,Italique,Naofumi,0000,0000,0000,,Lui alors…
+Dialogue: 0,0:06:45.70,0:06:47.10,Italique,Naofumi,0000,0000,0000,,Pourquoi tant de haine ?
+Dialogue: 0,0:06:49.34,0:06:50.76,Default,Naofumi,0000,0000,0000,,Hé, Motoyasu,
+Dialogue: 0,0:06:51.49,0:06:53.35,Default,Naofumi,0000,0000,0000,,qu’est-ce qui te met en rogne ?
+Dialogue: 0,0:06:53.80,0:06:56.44,Default,Naofumi,0000,0000,0000,,C’est parce que\Nje t’ai échappé l’autre jour ?
+Dialogue: 0,0:06:57.59,0:06:58.93,Default,Motoyasu,0000,0000,0000,,Pour toi…
+Dialogue: 0,0:07:00.54,0:07:03.31,Default,Motoyasu,0000,0000,0000,,Ren et Itsuki\Nne représentaient rien ?
+Dialogue: 0,0:07:04.11,0:07:08.24,Default,Motoyasu,0000,0000,0000,,J’en ai le cœur net,\Ntu es le diable en personne.
+Dialogue: 0,0:07:08.46,0:07:09.46,Default,Naofumi,0000,0000,0000,,Pardon ?
+Dialogue: 0,0:07:09.83,0:07:12.70,Default,Motoyasu,0000,0000,0000,,Tu répétais\Nqu’on était tous une équipe
+Dialogue: 0,0:07:12.85,0:07:15.44,Default,Motoyasu,0000,0000,0000,,pour qu’on baisse notre garde,\Net puis…
+Dialogue: 0,0:07:16.36,0:07:17.08,Default,Motoyasu,0000,0000,0000,,tu les as…
+Dialogue: 0,0:07:18.60,0:07:20.16,Default,Motoyasu,0000,0000,0000,,Je les vengerai !
+Dialogue: 0,0:07:24.18,0:07:26.48,Default,Motoyasu,0000,0000,0000,,Je jure d’y parvenir !
+Dialogue: 0,0:07:27.58,0:07:29.63,Default,Naofumi,0000,0000,0000,,Hé, mais qu’est-ce que j’ai fait ?
+Dialogue: 0,0:07:29.92,0:07:31.88,Default,Motoyasu,0000,0000,0000,,Interroge ta conscience !
+Dialogue: 0,0:07:32.69,0:07:34.64,Italique,Naofumi,0000,0000,0000,,Il veut vraiment ma peau ?
+Dialogue: 0,0:07:37.25,0:07:38.43,Default,Motoyasu,0000,0000,0000,,Je te pardonnerai pas.
+Dialogue: 0,0:07:39.68,0:07:43.16,Default,Motoyasu,0000,0000,0000,,Au grand jamais !\NTu as tué Itsuki et Ren !
+Dialogue: 0,0:07:48.64,0:07:49.74,Default,Naofumi,0000,0000,0000,,Ils sont morts ?
+Dialogue: 0,0:07:50.16,0:07:51.42,Default,Naofumi,0000,0000,0000,,Comment ça ?
+Dialogue: 0,0:07:51.88,0:07:54.42,Default,Motoyasu,0000,0000,0000,,Tu joues les innocents ?\NSale démon !
+Dialogue: 0,0:07:59.03,0:08:01.78,Default,Motoyasu,0000,0000,0000,,Tu devrais savoir\Npourquoi je suis triste
+Dialogue: 0,0:08:01.98,0:08:04.52,Default,Motoyasu,0000,0000,0000,,et en colère,\Npuisque tu les as tués !
+Dialogue: 0,0:08:05.02,0:08:07.19,Default,Motoyasu,0000,0000,0000,,Et toi, tu nies tout…
+Dialogue: 0,0:08:08.08,0:08:09.87,Default,Melty,0000,0000,0000,,De quoi parles-tu ?
+Dialogue: 0,0:08:10.02,0:08:12.51,Default,Melty,0000,0000,0000,,Les héros à l’épée\Net à l’arc sont morts ?
+Dialogue: 0,0:08:13.52,0:08:16.40,Default,Motoyasu,0000,0000,0000,,Tu as aussi lavé\Nle cerveau de la princesse ?
+Dialogue: 0,0:08:16.96,0:08:18.39,Default,Motoyasu,0000,0000,0000,,T’es pourri jusqu’à l’os !
+Dialogue: 0,0:08:18.60,0:08:20.47,Default,Naofumi,0000,0000,0000,,J’ai pas cette capacité !
+Dialogue: 0,0:08:21.20,0:08:23.50,Italique,Naofumi,0000,0000,0000,,Si ce que dit Motoyasu est vrai…
+Dialogue: 0,0:08:24.63,0:08:27.78,Italique,Fitoria,0000,0000,0000,,Si une vague déferle\Nalors qu’il manque un héros,
+Dialogue: 0,0:08:27.92,0:08:30.42,Italique,Fitoria,0000,0000,0000,,celle-ci gagnera en puissance.
+Dialogue: 0,0:08:31.33,0:08:33.60,Default,Naofumi,0000,0000,0000,,Écoute-moi bien, Motoyasu !
+Dialogue: 0,0:08:34.09,0:08:37.62,Default,Naofumi,0000,0000,0000,,J’aurais aucun intérêt\Nà tuer Itsuki et Ren !
+Dialogue: 0,0:08:37.75,0:08:38.49,Default,Motoyasu,0000,0000,0000,,Menteur !
+Dialogue: 0,0:08:38.63,0:08:41.50,Default,Naofumi,0000,0000,0000,,Tu as vu leurs cadavres\Nde tes propres yeux ?
+Dialogue: 0,0:08:42.65,0:08:45.35,Default,Naofumi,0000,0000,0000,,T’as rien vu, hein ?\NIls sont peut-être en vie…
+Dialogue: 0,0:08:45.49,0:08:48.77,Default,Myne,0000,0000,0000,,L’information est fiable,\Nelle vient des espions de l’Église.
+Dialogue: 0,0:08:49.18,0:08:52.97,Default,Myne,0000,0000,0000,,Le démon au bouclier a libéré\Nun monstre de son sceau
+Dialogue: 0,0:08:53.46,0:08:56.94,Default,Myne,0000,0000,0000,,et en a profité pour assassiner\Nles héros Ren et Itsuki.
+Dialogue: 0,0:08:57.86,0:08:59.02,Default,Raphtalia,0000,0000,0000,,C’est faux !
+Dialogue: 0,0:08:59.42,0:09:02.68,Default,Motoyasu,0000,0000,0000,,Motoyasu, fais attention\Nà son bouclier de manipulation.
+Dialogue: 0,0:09:02.90,0:09:05.62,Default,Myne,0000,0000,0000,,Ne te laisse pas berner\Npar les paroles du démon.
+Dialogue: 0,0:09:05.76,0:09:07.42,Default,Motoyasu,0000,0000,0000,,Ouais, je sais !
+Dialogue: 0,0:09:07.91,0:09:09.39,Default,Motoyasu,0000,0000,0000,,Je me ferai pas avoir !
+Dialogue: 0,0:09:10.06,0:09:12.38,Default,Naofumi,0000,0000,0000,,Elle fait toujours\Ndes coups fourrés…
+Dialogue: 0,0:09:14.55,0:09:15.64,Default,Filo,0000,0000,0000,,Mel ?
+Dialogue: 0,0:09:15.78,0:09:17.86,Default,Melty,0000,0000,0000,,Grande sœur, ne me dis pas que…
+Dialogue: 0,0:09:18.79,0:09:20.66,Default,Naofumi,0000,0000,0000,,C’est toi qui les as tués ?
+Dialogue: 0,0:09:20.82,0:09:23.49,Default,Myne,0000,0000,0000,,Bien, c’est l’heure du duel !
+Dialogue: 0,0:09:32.83,0:09:35.67,TiretsDefault,Raph/Mel,0223,0000,0000,,– Mais c’est…\N– Une cage d’éclairs ?
+Dialogue: 0,0:09:35.88,0:09:36.52,Default,Myne,0000,0000,0000,,Oui,
+Dialogue: 0,0:09:36.66,0:09:39.66,Default,Myne,0000,0000,0000,,c’est un objet magique\Nqui permet d’enfermer
+Dialogue: 0,0:09:39.79,0:09:42.11,Default,Myne,0000,0000,0000,,l’utilisateur et sa cible.
+Dialogue: 0,0:09:42.26,0:09:45.81,Default,Motoyasu,0000,0000,0000,,Tu pourras pas t’échapper !\NJe vais les venger !
+Dialogue: 0,0:09:46.38,0:09:48.66,Default,Naofumi,0000,0000,0000,,Calme-toi et réfléchis, Motoyasu !
+Dialogue: 0,0:09:48.98,0:09:52.07,Default,Naofumi,0000,0000,0000,,Tu gobes son histoire\Nsans aucune preuve ?
+Dialogue: 0,0:09:52.40,0:09:53.30,Default,Motoyasu,0000,0000,0000,,Je…
+Dialogue: 0,0:09:53.88,0:09:56.28,Default,Motoyasu,0000,0000,0000,,Je fais confiance\Nà ceux qui croient en moi.
+Dialogue: 0,0:09:56.64,0:09:58.10,Italique,Naofumi,0000,0000,0000,,Mais quel bouffon.
+Dialogue: 0,0:09:58.32,0:10:00.95,Italique,Naofumi,0000,0000,0000,,Il lui mange dans la main !
+Dialogue: 0,0:10:01.15,0:10:02.16,Default,Motoyasu,0000,0000,0000,,C’est parti !
+Dialogue: 0,0:10:09.80,0:10:10.83,Default,Naofumi,0000,0000,0000,,Bouclier-prison !
+Dialogue: 0,0:10:18.18,0:10:19.80,Italique,Naofumi,0000,0000,0000,,Son niveau est trop élevé !
+Dialogue: 0,0:10:20.28,0:10:21.05,Default,Naofumi,0000,0000,0000,,Filo !
+Dialogue: 0,0:10:21.28,0:10:23.05,Default,Filo,0000,0000,0000,,J’arrive !
+Dialogue: 0,0:10:23.54,0:10:24.80,Default,Myne,0000,0000,0000,,Certainement pas !
+Dialogue: 0,0:10:25.46,0:10:28.77,Default,Myne,0000,0000,0000,,Source du pouvoir, moi,\Nla future reine, je t’ordonne…
+Dialogue: 0,0:10:29.21,0:10:31.44,Default,Naofumi,0000,0000,0000,,Quelle incantation arrogante.
+Dialogue: 0,0:10:31.94,0:10:34.37,Default,Myne,0000,0000,0000,,… de déchiffrer\Nles lois de l’univers
+Dialogue: 0,0:10:34.50,0:10:37.22,Default,Myne,0000,0000,0000,,et de noyer nos ennemis\Nsous une pluie ardente.
+Dialogue: 0,0:10:37.36,0:10:40.09,Default,Myne,0000,0000,0000,,Zweit Fire Squall !
+Dialogue: 0,0:10:44.20,0:10:48.38,Default,Melty,0000,0000,0000,,Protège mes alliés\Nde cette pluie ardente !
+Dialogue: 0,0:10:48.84,0:10:51.90,Default,Melty,0000,0000,0000,,Anti Zweit Fire Squall !
+Dialogue: 0,0:10:53.71,0:10:54.67,Default,Melty,0000,0000,0000,,Naofumi !
+Dialogue: 0,0:10:55.07,0:10:56.42,Default,Naofumi,0000,0000,0000,,Filo, tu peux le faire ?
+Dialogue: 0,0:10:56.66,0:10:57.51,Default,Filo,0000,0000,0000,,Oui !
+Dialogue: 0,0:11:03.54,0:11:04.84,Default,Femme,0000,0000,0000,,Je vais t’en empêcher !
+Dialogue: 0,0:11:05.06,0:11:06.81,Default,Femme,0000,0000,0000,,Zweit Air Shot !
+Dialogue: 0,0:11:24.94,0:11:26.04,Default,Melty,0000,0000,0000,,Impressionnant !
+Dialogue: 0,0:11:26.42,0:11:31.04,Default,Raphtalia,0000,0000,0000,,Elle a fait siennes les techniques\Nutilisées par Fitoria à leur duel !
+Dialogue: 0,0:11:31.84,0:11:33.27,Default,Motoyasu,0000,0000,0000,,Désolé, Filo,
+Dialogue: 0,0:11:33.44,0:11:38.03,Default,Motoyasu,0000,0000,0000,,je me battrai pour Itsuki et Ren,\Nmême si je dois te blesser pour ça.
+Dialogue: 0,0:11:49.58,0:11:51.97,Default,Motoyasu,0000,0000,0000,,Lance-étoile filante !
+Dialogue: 0,0:11:56.66,0:11:57.92,Default,Motoyasu,0000,0000,0000,,C’est pas fini !
+Dialogue: 0,0:11:58.36,0:11:59.52,Default,Motoyasu,0000,0000,0000,,Attaque à l’aveuglette !
+Dialogue: 0,0:12:01.84,0:12:03.24,Default,Motoyasu,0000,0000,0000,,Myne, les filles !
+Dialogue: 0,0:12:03.41,0:12:05.07,Default,Myne,0000,0000,0000,,Zweit Fire !
+Dialogue: 0,0:12:05.21,0:12:07.02,Default,Femme,0000,0000,0000,,Zweit Air Shot !
+Dialogue: 0,0:12:11.32,0:12:15.44,Default,Motoyasu,0000,0000,0000,,Cette attaque combine\Nle feu, l’air et ma lance !
+Dialogue: 0,0:12:17.32,0:12:19.71,Default,Motoyasu,0000,0000,0000,,Air Burst Flare Lance !
+Dialogue: 0,0:12:27.62,0:12:28.80,Default,Raphtalia,0000,0000,0000,,Naofumi !
+Dialogue: 0,0:12:29.34,0:12:31.31,Default,Femme,0000,0000,0000,,Zweit Air Shot !
+Dialogue: 0,0:12:32.20,0:12:34.00,Default,Melty,0000,0000,0000,,Zweit Aqua Shot !
+Dialogue: 0,0:12:37.80,0:12:38.90,Default,Myne,0000,0000,0000,,Melty !
+Dialogue: 0,0:12:39.75,0:12:40.87,Default,Raphtalia,0000,0000,0000,,Naofumi.
+Dialogue: 0,0:12:43.17,0:12:47.24,SignNoteS,sign,0000,0000,0000,,{\fs13}BOUCLIER AÉRIEN + FAST HIDING + BOUCLIER INVISIBLE
+Dialogue: 0,0:12:43.45,0:12:46.00,Default,Naofumi,0000,0000,0000,,C’est une attaque composée ?
+Dialogue: 0,0:12:47.54,0:12:50.41,Default,Naofumi,0000,0000,0000,,Tu as observé leur attaque ?
+Dialogue: 0,0:12:50.66,0:12:51.49,Default,Raphtalia,0000,0000,0000,,Oui.
+Dialogue: 0,0:12:51.63,0:12:52.92,Default,Motoyasu,0000,0000,0000,,Raphtalia !
+Dialogue: 0,0:12:53.92,0:12:57.17,Default,Motoyasu,0000,0000,0000,,Je ne serai pas tendre avec toi\Nsi tu prends son parti !
+Dialogue: 0,0:12:58.01,0:13:00.58,Default,Raphtalia,0000,0000,0000,,Source du pouvoir, je t’ordonne
+Dialogue: 0,0:13:00.74,0:13:04.02,Default,Raphtalia,0000,0000,0000,,de déchiffrer les lois de la nature\Net de me dissimuler.
+Dialogue: 0,0:13:04.72,0:13:06.06,Default,Raphtalia,0000,0000,0000,,Fast Hiding !
+Dialogue: 0,0:13:06.71,0:13:08.21,Default,Naofumi,0000,0000,0000,,Bouclier invisible !
+Dialogue: 0,0:13:14.31,0:13:15.73,Default,Naofumi,0000,0000,0000,,Changement de bouclier !
+Dialogue: 0,0:13:21.12,0:13:22.19,Default,Myne,0000,0000,0000,,Motoyasu !
+Dialogue: 0,0:13:27.94,0:13:30.20,Default,Motoyasu,0000,0000,0000,,Il m’a volé\Ndes points de compétence ?
+Dialogue: 0,0:13:30.46,0:13:32.08,Default,Motoyasu,0000,0000,0000,,Ne me sous-estime pas !
+Dialogue: 0,0:13:33.86,0:13:35.71,Default,Motoyasu,0000,0000,0000,,Je peux quand même t’attaquer !
+Dialogue: 0,0:13:35.89,0:13:36.75,Default,Naofumi,0000,0000,0000,,Filo !
+Dialogue: 0,0:13:37.06,0:13:38.49,Default,Filo,0000,0000,0000,,High Quick !
+Dialogue: 0,0:13:42.42,0:13:43.99,Default,Myne,0000,0000,0000,,Motoyasu !
+Dialogue: 0,0:13:44.13,0:13:45.34,Default,Raphtalia,0000,0000,0000,,Tu as baissé ta garde.
+Dialogue: 0,0:13:48.20,0:13:50.34,Default,Raphtalia,0000,0000,0000,,Je ne te laisserai pas\Ngêner Naofumi !
+Dialogue: 0,0:13:52.32,0:13:55.39,Default,Myne,0000,0000,0000,,Tu t’en prends encore à moi,\Nmaudite semi-humaine ?
+Dialogue: 0,0:13:55.77,0:13:56.85,Default,Myne,0000,0000,0000,,Comment oses-tu ?
+Dialogue: 0,0:13:57.09,0:14:01.12,Default,Motoyasu,0000,0000,0000,,Tu utilises Filo et Raphtalia\Npour nous attaquer…
+Dialogue: 0,0:14:01.26,0:14:02.80,Default,Naofumi,0000,0000,0000,,Tu piges toujours pas ?
+Dialogue: 0,0:14:03.13,0:14:03.94,Default,Motoyasu,0000,0000,0000,,Quoi ?
+Dialogue: 0,0:14:04.26,0:14:05.86,Default,Naofumi,0000,0000,0000,,Filo, Melty !
+Dialogue: 0,0:14:06.40,0:14:09.03,Default,Melty,0000,0000,0000,,Source du pouvoir,\Nnous t’ordonnons…
+Dialogue: 0,0:14:09.24,0:14:13.58,Default,Filo,0000,0000,0000,,… de déchiffrer les lois de la nature\Net de souffler une tempête déchaînée !
+Dialogue: 0,0:14:13.78,0:14:16.74,Default,Myne,0000,0000,0000,,Frappe nos ennemis\Nde violentes trombes d’eau !
+Dialogue: 0,0:14:18.12,0:14:20.20,Default,Filo/Mel,0000,0000,0000,,Que la tempête vous emporte !
+Dialogue: 0,0:14:20.90,0:14:22.59,Default,Filo/Mel,0000,0000,0000,,Typhon !
+Dialogue: 0,0:14:30.01,0:14:32.70,Default,Melty,0000,0000,0000,,Bien joué !\NOn était synchronisées !
+Dialogue: 0,0:14:32.84,0:14:33.76,Default,Filo,0000,0000,0000,,Oui !
+Dialogue: 0,0:14:39.36,0:14:40.50,Default,Motoyasu,0000,0000,0000,,Merde !
+Dialogue: 0,0:14:40.73,0:14:44.48,Default,Motoyasu,0000,0000,0000,,Comment pouvez-vous être si forts\Nsans avoir monté de classe ?
+Dialogue: 0,0:14:44.68,0:14:47.57,Default,Motoyasu,0000,0000,0000,,C’est grâce à ton bouclier\Nde manipulation ?
+Dialogue: 0,0:14:47.72,0:14:50.83,Default,Naofumi,0000,0000,0000,,Pendant que tu t’amusais\Nà jouer les héros,
+Dialogue: 0,0:14:50.97,0:14:54.45,Default,Naofumi,0000,0000,0000,,on a combattu sérieusement\Npour améliorer nos compétences.
+Dialogue: 0,0:14:54.68,0:14:55.64,Default,Motoyasu,0000,0000,0000,,Tu mens !
+Dialogue: 0,0:14:55.78,0:14:58.66,Default,Motoyasu,0000,0000,0000,,Tu ne me rouleras pas\Naussi facilement !
+Dialogue: 0,0:14:59.02,0:15:00.62,Default,Naofumi,0000,0000,0000,,C’est pourtant la vérité.
+Dialogue: 0,0:15:01.81,0:15:05.59,Default,Naofumi,0000,0000,0000,,On a simplement fait\Nce qu’on avait à faire.
+Dialogue: 0,0:15:05.82,0:15:07.28,Default,Naofumi,0000,0000,0000,,Et tu as perdu.
+Dialogue: 0,0:15:09.03,0:15:12.10,Default,Naofumi,0000,0000,0000,,Tu peux te détendre ?\NÉcoute ce que j’ai à dire.
+Dialogue: 0,0:15:13.27,0:15:14.45,Default,Motoyasu,0000,0000,0000,,Malgré tout…
+Dialogue: 0,0:15:15.12,0:15:16.74,Default,Motoyasu,0000,0000,0000,,Malgré tout, je…
+Dialogue: 0,0:15:17.18,0:15:19.42,Default,Motoyasu,0000,0000,0000,,je vais venger la mort\Nd’Itsuki et Ren.
+Dialogue: 0,0:15:19.80,0:15:23.23,Default,Motoyasu,0000,0000,0000,,Si je perds ici,\Nla princesse, Raphtalia et Filo
+Dialogue: 0,0:15:24.71,0:15:27.07,Default,Motoyasu,0000,0000,0000,,seront sous la coupe\Ndu démon au bouclier !
+Dialogue: 0,0:15:27.69,0:15:29.83,Default,Motoyasu,0000,0000,0000,,Je peux pas me le permettre !
+Dialogue: 0,0:15:30.10,0:15:31.55,Default,Motoyasu,0000,0000,0000,,Parce que je suis
+Dialogue: 0,0:15:32.30,0:15:33.91,Default,Motoyasu,0000,0000,0000,,le héros à la lance !
+Dialogue: 0,0:15:34.27,0:15:36.87,Default,Myne,0000,0000,0000,,Je te reconnais bien là, Motoyasu !
+Dialogue: 0,0:15:37.36,0:15:42.40,Default,Myne,0000,0000,0000,,Allez, offre-moi la tête\Ndu démon au bouclier et sauve ma sœur !
+Dialogue: 0,0:15:45.32,0:15:50.17,Italique,Naofumi,0000,0000,0000,,Comment convaincre ce mec borné\Nqui se prend pour le perso principal ?
+Dialogue: 0,0:15:51.03,0:15:52.04,Default,Melty,0000,0000,0000,,Filo ?
+Dialogue: 0,0:15:54.75,0:15:55.76,Default,Raphtalia,0000,0000,0000,,C’est bizarre,
+Dialogue: 0,0:15:56.43,0:15:58.89,Default,Raphtalia,0000,0000,0000,,où sont passés tous les soldats ?
+Dialogue: 0,0:16:12.90,0:16:14.32,Default,Naofumi,0000,0000,0000,,Filo, tu fous quoi ?
+Dialogue: 0,0:16:14.68,0:16:18.36,Default,Filo,0000,0000,0000,,Mon maître ! Ton bouclier !\NSors ton bouclier noir !
+Dialogue: 0,0:16:18.71,0:16:22.37,Default,Filo,0000,0000,0000,,Et plein d’autres en haut,\Nsinon on est fichus !
+Dialogue: 0,0:16:22.51,0:16:23.42,Default,Raphtalia,0000,0000,0000,,Que dis-tu ?
+Dialogue: 0,0:16:23.90,0:16:25.79,Default,Filo,0000,0000,0000,,Vite, dépêche-toi !
+Dialogue: 0,0:16:29.12,0:16:30.73,Default,Naofumi,0000,0000,0000,,Bouclier-prison !
+Dialogue: 0,0:16:34.46,0:16:35.64,Default,Filo,0000,0000,0000,,Il en faut d’autres !
+Dialogue: 0,0:16:36.33,0:16:37.63,Default,Filo,0000,0000,0000,,En l’air aussi !
+Dialogue: 0,0:16:37.94,0:16:39.60,Default,Naofumi,0000,0000,0000,,Bouclier aérien !
+Dialogue: 0,0:16:40.30,0:16:41.91,Default,Naofumi,0000,0000,0000,,Dédoublement !
+Dialogue: 0,0:16:44.48,0:16:46.77,Default,Myne,0000,0000,0000,,Mais qu’est-ce que vous fichez ?
+Dialogue: 0,0:16:47.15,0:16:48.48,Default,Melty,0000,0000,0000,,Tais-toi donc !
+Dialogue: 0,0:16:48.89,0:16:49.88,Default,Filo,0000,0000,0000,,Ça arrive !
+Dialogue: 0,0:17:58.00,0:17:59.16,Default,Raphtalia,0000,0000,0000,,Naofumi.
+Dialogue: 0,0:18:00.38,0:18:01.71,Default,Naofumi,0000,0000,0000,,Filo et Melty ?
+Dialogue: 0,0:18:02.24,0:18:03.31,Default,Melty,0000,0000,0000,,On va bien !
+Dialogue: 0,0:18:03.74,0:18:04.88,Default,Motoyasu,0000,0000,0000,,Mais…
+Dialogue: 0,0:18:06.46,0:18:08.43,Default,Motoyasu,0000,0000,0000,,qu’est-ce qui s’est passé, Myne ?
+Dialogue: 0,0:18:09.65,0:18:11.40,Default,Myne,0000,0000,0000,,Cette puissance…
+Dialogue: 0,0:18:12.40,0:18:13.56,Default,Myne,0000,0000,0000,,Impossible…
+Dialogue: 0,0:18:21.70,0:18:23.77,Default,Pape,0000,0000,0000,,Bravo, c’était époustouflant !
+Dialogue: 0,0:18:25.19,0:18:29.69,Default,Pape,0000,0000,0000,,Tu as subi le Jugement,\Nun sort composé de divers rituels,
+Dialogue: 0,0:18:30.29,0:18:32.63,Default,Pape,0000,0000,0000,,et tu n’as pas\Nune seule égratignure ?
+Dialogue: 0,0:18:34.24,0:18:37.60,Default,Pape,0000,0000,0000,,Je reconnais bien là\Nle démon au bouclier.
+Dialogue: 0,0:18:39.92,0:18:41.43,Default,Melty,0000,0000,0000,,Votre Éminence ?
+Dialogue: 0,0:18:42.71,0:18:45.72,Default,Naofumi,0000,0000,0000,,Vous étiez\Ndans l’église de la capitale !
+Dialogue: 0,0:18:46.00,0:18:48.74,Default,Pape,0000,0000,0000,,Tiens, tu te souviens de moi ?
+Dialogue: 0,0:18:48.96,0:18:52.23,Default,Pape,0000,0000,0000,,Tu sais donc\Nquels sont tes péchés.
+Dialogue: 0,0:18:52.46,0:18:53.44,Default,Naofumi,0000,0000,0000,,Mes péchés ?
+Dialogue: 0,0:18:54.10,0:18:55.33,Default,Pape,0000,0000,0000,,Démon au bouclier,
+Dialogue: 0,0:18:55.46,0:19:00.28,Default,Pape,0000,0000,0000,,tu as été ingrat face à la clémence\Nde Dieu, qui t’a apporté l’eau bénite,
+Dialogue: 0,0:19:00.60,0:19:04.72,Default,Pape,0000,0000,0000,,et tu as semé le trouble parmi\Nles citoyens et leur as lavé le cerveau.
+Dialogue: 0,0:19:05.12,0:19:06.16,Default,Pape,0000,0000,0000,,C’est pourquoi,
+Dialogue: 0,0:19:06.62,0:19:09.02,Default,Pape,0000,0000,0000,,en tant que représentant de Dieu,
+Dialogue: 0,0:19:09.25,0:19:12.60,Default,Pape,0000,0000,0000,,il est de mon devoir\Nde tous vous purifier.
+Dialogue: 0,0:19:13.45,0:19:17.63,Default,Myne,0000,0000,0000,,Pape Barmas, comprenez-vous\Nce que vous avez fait ?
+Dialogue: 0,0:19:17.80,0:19:22.09,Default,Myne,0000,0000,0000,,Le héros à la lance et moi,\Nl’héritière, avons failli y passer !
+Dialogue: 0,0:19:22.37,0:19:25.16,Default,Pape,0000,0000,0000,,Le groupe du héros à la lance\Net la future reine
+Dialogue: 0,0:19:25.30,0:19:30.06,Default,Pape,0000,0000,0000,,ont d’ores et déjà été assassinés\Npar le démon au bouclier.
+Dialogue: 0,0:19:30.52,0:19:34.01,Default,Pape,0000,0000,0000,,Vous êtes donc\Ndes cadavres ambulants.
+Dialogue: 0,0:19:34.26,0:19:35.29,Default,Motoyasu,0000,0000,0000,,Comment ça ?
+Dialogue: 0,0:19:35.44,0:19:38.03,Default,Motoyasu,0000,0000,0000,,Myne, de quoi il parle ?
+Dialogue: 0,0:19:38.42,0:19:42.71,Default,Pape,0000,0000,0000,,Tout rentrera dans l’ordre\Nau moment où vous deviendrez
+Dialogue: 0,0:19:42.90,0:19:45.09,Default,Pape,0000,0000,0000,,de véritables cadavres,
+Dialogue: 0,0:19:45.25,0:19:48.72,Default,Pape,0000,0000,0000,,car telle est la volonté de Dieu.
+Dialogue: 0,0:19:49.30,0:19:50.92,Default,Raphtalia,0000,0000,0000,,C’est totalement arbitraire.
+Dialogue: 0,0:19:51.51,0:19:53.21,Default,Melty,0000,0000,0000,,Quelle théorie farfelue.
+Dialogue: 0,0:19:53.90,0:19:55.50,Default,Melty,0000,0000,0000,,Ça me rappelle quelqu’un…
+Dialogue: 0,0:19:56.09,0:19:58.39,Default,Pape,0000,0000,0000,,N’ayez crainte,
+Dialogue: 0,0:19:58.52,0:20:02.13,Default,Pape,0000,0000,0000,,j’ai déjà prévu une autre façon\Nde régner que la royauté.
+Dialogue: 0,0:20:03.54,0:20:05.31,Default,Myne,0000,0000,0000,,Balivernes !
+Dialogue: 0,0:20:05.47,0:20:08.72,Default,Myne,0000,0000,0000,,Vous pensez pouvoir\Ngouverner sans nous ?
+Dialogue: 0,0:20:08.86,0:20:11.04,Default,Pape,0000,0000,0000,,Le pays et la populace
+Dialogue: 0,0:20:11.18,0:20:15.90,Default,Pape,0000,0000,0000,,n’ont pas besoin de la royauté,\Nqui use de son statut et de son pouvoir
+Dialogue: 0,0:20:16.22,0:20:18.87,Default,Pape,0000,0000,0000,,pour ignorer\Nles représentants de Dieu.
+Dialogue: 0,0:20:20.00,0:20:23.11,Default,Pape,0000,0000,0000,,Vous leur causez bien des torts.
+Dialogue: 0,0:20:23.61,0:20:26.10,Default,Pape,0000,0000,0000,,Il en va de même pour les héros.
+Dialogue: 0,0:20:26.29,0:20:29.74,Default,Pape,0000,0000,0000,,Les héros, en qui nous avons foi,\Ndéfendent le peuple
+Dialogue: 0,0:20:29.88,0:20:32.60,Default,Pape,0000,0000,0000,,et sauvent notre monde\Ndes vagues de calamités.
+Dialogue: 0,0:20:32.76,0:20:33.79,Default,Pape,0000,0000,0000,,Or…
+Dialogue: 0,0:20:34.22,0:20:37.79,Default,Pape,0000,0000,0000,,le héros à la lance a libéré\Nun monstre de son sceau,
+Dialogue: 0,0:20:38.02,0:20:40.76,Default,Pape,0000,0000,0000,,le héros à l’épée\Na provoqué une épidémie,
+Dialogue: 0,0:20:41.26,0:20:44.26,Default,Pape,0000,0000,0000,,et le héros à l’arc\Nne fait montre d’aucun prestige.
+Dialogue: 0,0:20:45.64,0:20:47.66,Default,Pape,0000,0000,0000,,Vous causez\Ndes problèmes partout
+Dialogue: 0,0:20:47.80,0:20:51.98,Default,Pape,0000,0000,0000,,et vous piétinez la foi du peuple.\NVous êtes des imposteurs.
+Dialogue: 0,0:20:53.17,0:20:56.82,Default,Motoyasu,0000,0000,0000,,J’ai toujours œuvré\Ndans l’intérêt de ce monde.
+Dialogue: 0,0:20:57.32,0:20:58.99,Default,Motoyasu,0000,0000,0000,,Tout comme Ren et Itsuki !
+Dialogue: 0,0:20:59.21,0:21:01.28,Default,Motoyasu,0000,0000,0000,,Ne nous traitez pas ainsi !
+Dialogue: 0,0:21:02.22,0:21:05.01,Default,Pape,0000,0000,0000,,Votre bêtise\Nest la meilleure des preuves.
+Dialogue: 0,0:21:05.15,0:21:09.98,Default,Pape,0000,0000,0000,,Tes compères avaient entrepris\Ndes investigations inutiles.
+Dialogue: 0,0:21:10.20,0:21:11.19,Default,Naofumi,0000,0000,0000,,Comment ça ?
+Dialogue: 0,0:21:11.35,0:21:15.64,Default,Pape,0000,0000,0000,,C’est pourquoi le jugement divin\Ns’est abattu sur eux.
+Dialogue: 0,0:21:16.19,0:21:17.84,Default,Motoyasu,0000,0000,0000,,Le jugement divin ?
+Dialogue: 0,0:21:18.10,0:21:20.01,Default,Motoyasu,0000,0000,0000,,Une seconde…
+Dialogue: 0,0:21:20.63,0:21:22.36,Default,Motoyasu,0000,0000,0000,,Naofumi les a pas tués ?
+Dialogue: 0,0:21:27.34,0:21:30.48,Default,Pape,0000,0000,0000,,Cette mascarade\Nétait fort amusante.
+Dialogue: 0,0:21:35.68,0:21:39.22,Default,Pape,0000,0000,0000,,Je vais invoquer le Jugement\Npour punir le faux héros à la lance
+Dialogue: 0,0:21:39.34,0:21:42.87,Default,Pape,0000,0000,0000,,et le démon au bouclier\Nqui s’accroche à la vie
+Dialogue: 0,0:21:43.01,0:21:45.05,Default,Pape,0000,0000,0000,,après avoir été\Nmaintes fois piétiné.
+Dialogue: 0,0:21:47.14,0:21:48.36,Default,Pape,0000,0000,0000,,Et je vais aussi…
+Dialogue: 0,0:21:49.50,0:21:52.36,Default,Pape,0000,0000,0000,,rétablir l’ordre dans le royaume !
+Dialogue: 0,0:21:56.52,0:21:58.00,Default,Melty,0000,0000,0000,,Sois prudent, Naofumi !
+Dialogue: 0,0:21:58.48,0:21:59.72,Default,Melty,0000,0000,0000,,Cette épée est…
+Dialogue: 0,0:23:36.30,0:23:40.10,TitreN,sign,0000,0000,0000,,{\fad(200,0)}LES QUATRE SAINTS ANCESTRAUX
+

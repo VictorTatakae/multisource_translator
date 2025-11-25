@@ -1,0 +1,333 @@
+[Script Info]
+Title: [Erai-raws] Português (Brasil)
+ScaledBorderAndShadow: yes
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Yuusha-Main,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: Yuusha-Main-Top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0040,0040,0015,0
+Style: Yuusha-Italics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,0
+Style: Yuusha-Italics-Top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,1,8,0040,0040,0015,0
+Style: Yuusha-Flashback,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: Yuusha-Flashback-Top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,-1,0,0,0,100,100,0,0,1,2,1,8,0040,0040,0015,1
+Style: Yuusha-Flashback-Italics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,-1,-1,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: Yuusha-Flashback-Italics-Top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,-1,-1,0,0,100,100,0,0,1,2,1,8,0040,0040,0015,1
+Style: Yuusha-Flashback-Inside,Trebuchet MS,22,&H00CCCCCC,&H000000FF,&H00400000,&H00400000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: Yuusha-Flashback-Inside-Italics,Trebuchet MS,22,&H00CCCCCC,&H000000FF,&H00400000,&H00400000,-1,-1,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: Yuusha-EpTitle,Times New Roman,18,&H00F3F4F2,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,0005,0005,0282,1
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: italicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashback italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashbacktop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0018,0
+Style: flashbackitalicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: overlaptop,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap italics,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: doublespeak,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,4,2,0010,0010,0018,0
+Style: sign_81788_789_Walking_Over_Cor,Times New Roman,20,&H00F3F4F2,&H000000FF,&H000A0A09,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0200,1
+Style: sign_3005_15_The_Records_of_t,Times New Roman,16,&H007C87A3,&H000000FF,&H005E5682,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0030,0030,0020,1
+Style: sign_1787_24_Pekkul_Kigurumi,Trebuchet MS,16,&H05FFFFFF,&H000000FF,&H4BA1B8B6,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,1,0030,0030,0020,1
+Style: sign_5878_69_The_Rising_of_th,Times New Roman,30,&H00712B7A,&H000000FF,&H00D49CD8,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0030,0030,0020,1
+Style: sign_6006_70_Episode_1__A_New,Times New Roman,16,&H00F3F4F2,&H000000FF,&H960A0A09,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,1,0030,0030,0020,1
+Style: sign_22640_194_If_a_______summo,Times New Roman,15,&H00000000,&H000000FF,&H00232E31,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0030,0030,0020,1
+Style: sign_904_11_tl_dr___don_t_ca,Arial,15,&H05212918,&H000000FF,&H19A1B8B6,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,1,0030,0030,0020,1
+Style: sign_1870_10_Illustration__Su,Georgia,8,&H05FFFFFF,&H000000FF,&H19000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,1,0030,0030,0020,1
+Style: sign_34289_276_Thank_you__,Arial,25,&H05434643,&H000000FF,&H19A1B8B6,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,9,0030,0030,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:03.96,0:00:08.58,Yuusha-Main,Sadeena,0000,0000,0000,,Há uma grande chance do Imperador Dragão\Nter tomado a mente do Gaelion-chan.
+Dialogue: 0,0:00:08.90,0:00:10.59,Yuusha-Main,Naofumi,0000,0000,0000,,Como assim?
+Dialogue: 0,0:00:10.59,0:00:14.52,Yuusha-Main,Rat,0000,0000,0000,,Dragões possuem um órgão chamado núcleo,\Nque contém sua mente.
+Dialogue: 0,0:00:14.90,0:00:21.05,Yuusha-Main,Rat,0000,0000,0000,,Você pode usar esse núcleo para melhorar\Nsuas habilidades ou herdar suas memórias.
+Dialogue: 0,0:00:22.12,0:00:24.54,Yuusha-Main,Naofumi,0000,0000,0000,,Ou seja, a mente do Dragão Zumbi,
+Dialogue: 0,0:00:24.54,0:00:27.13,Yuusha-Main,Naofumi,0000,0000,0000,,que foi absorvida pelo\NNúcleo de Imperador Dragão,
+Dialogue: 0,0:00:27.13,0:00:29.61,Yuusha-Main,Naofumi,0000,0000,0000,,fez o Gaelion perder o controle?
+Dialogue: 0,0:00:30.03,0:00:30.91,Yuusha-Main,Sadeena,0000,0000,0000,,Sim.
+Dialogue: 0,0:00:30.91,0:00:33.76,Yuusha-Main,Wyndia,0000,0000,0000,,Como eu pensei...
+Dialogue: 0,0:00:34.79,0:00:39.09,Yuusha-Main,Naofumi,0000,0000,0000,,Ake, chame de volta a coroa e\Na Rishia que estão fora, agora!
+Dialogue: 0,0:00:39.09,0:00:39.94,Yuusha-Main,Ake,0000,0000,0000,,Sim!
+Dialogue: 0,0:00:40.42,0:00:44.24,Yuusha-Main,Naofumi,0000,0000,0000,,Rat, eu quero que proteja esse\Nvilarejo em nossa ausência.
+Dialogue: 0,0:00:44.24,0:00:46.69,Yuusha-Main,Naofumi,0000,0000,0000,,Vou mandar a S'yne se precisar.
+Dialogue: 0,0:00:46.69,0:00:48.94,Yuusha-Main,Naofumi,0000,0000,0000,,Fique de olho nos monstros até voltarmos.
+Dialogue: 0,0:00:48.94,0:00:50.43,Yuusha-Main,Rat,0000,0000,0000,,Claro, deixe comigo.
+Dialogue: 0,0:00:50.90,0:00:55.46,Yuusha-Main,Naofumi,0000,0000,0000,,Eu, Raphtalia, Ren e Sadeena\Nvamos atrás do Gaelion.
+Dialogue: 0,0:00:55.46,0:00:57.10,Yuusha-Main,Eclair,0000,0000,0000,,Iwatani-dono!
+Dialogue: 0,0:00:57.79,0:00:59.47,Yuusha-Main,Eclair,0000,0000,0000,,Preciso que venha agora.
+Dialogue: 0,0:00:59.47,0:01:01.61,Yuusha-Main,Eclair,0000,0000,0000,,A Filo-dono começou a\Nsentir muita dor de repente.
+Dialogue: 0,0:01:01.61,0:01:03.01,Yuusha-Main,Naofumi,0000,0000,0000,,A Filo?!
+Dialogue: 0,0:01:03.01,0:01:05.74,Yuusha-Main,Eclair,0000,0000,0000,,Os curandeiros estão fazendo o que podem,\Nmas não estão dando conta.
+Dialogue: 0,0:01:06.22,0:01:07.75,Yuusha-Main,Raphtalia,0000,0000,0000,,Naofumi-sama...
+Dialogue: 0,0:01:07.75,0:01:10.44,Yuusha-Main,Naofumi,0000,0000,0000,,Eu e a Raphtalia vamos ver a Filo.
+Dialogue: 0,0:01:10.83,0:01:13.56,Yuusha-Main,Naofumi,0000,0000,0000,,Enquanto isso, se preparem para sairmos.
+Dialogue: 0,0:01:13.56,0:01:14.54,Yuusha-Main,Ren,0000,0000,0000,,Entendido.
+Dialogue: 0,0:01:14.54,0:01:16.48,Yuusha-Main,Atla,0000,0000,0000,,Eu vou com você.
+Dialogue: 0,0:01:16.48,0:01:19.19,Yuusha-Main,Atla,0000,0000,0000,,Talvez eu possa ajudar de alguma forma.
+Dialogue: 0,0:01:19.19,0:01:20.04,Yuusha-Main,Fohl,0000,0000,0000,,Eu também vou!
+Dialogue: 0,0:01:20.61,0:01:24.21,Yuusha-Main,Wyndia,0000,0000,0000,,Eu também!\NEstou preocupada com a Filo-chan!
+Dialogue: 0,0:01:35.26,0:01:36.33,Yuusha-Main,Naofumi,0000,0000,0000,,Vamos.
+Dialogue: 0,0:01:43.87,0:01:53.25,sign_5878_69_The_Rising_of_th,Sign,0000,0000,0000,,{\bord1\3c&HD49CD8&\3a&HC8&\shad1\4c&H000000&\4a&HC8&\c&HC1B0C9&\t(1,110,\c&HF6FFFB&)\t(235,611,\c&H9263F2&)}The Rising of the Shield Hero
+Dialogue: 0,0:03:07.45,0:03:10.91,Yuusha-EpTitle,{Episode 8,0000,0000,0000,,{\blur2\fad(550,1)\3c&H0A0A09&\3a&H7D&\pos(530,311)}Episódio 8\h\h\hToca do Dragão
+Dialogue: 0,0:03:11.21,0:03:12.13,Yuusha-Main,Melty,0000,0000,0000,,Naofumi!
+Dialogue: 0,0:03:12.58,0:03:13.67,Yuusha-Main,Naofumi,0000,0000,0000,,Cadê a Filo?
+Dialogue: 0,0:03:13.67,0:03:15.20,Yuusha-Main,Melty,0000,0000,0000,,Por aqui! Rápido!
+Dialogue: 0,0:03:17.91,0:03:19.17,Yuusha-Main,Wyndia/Raphtalia,0000,0000,0000,,— Filo-chan!\N— Filo!
+Dialogue: 0,0:03:23.31,0:03:25.56,Yuusha-Main,Filo,0000,0000,0000,,Mestre...
+Dialogue: 0,0:03:26.13,0:03:27.35,Yuusha-Main,Raphtalia,0000,0000,0000,,Está tudo bem.
+Dialogue: 0,0:03:27.35,0:03:28.77,Yuusha-Main,Raphtalia,0000,0000,0000,,Eu vou te curar logo.
+Dialogue: 0,0:03:29.45,0:03:31.50,Yuusha-Main,Raphtalia,0000,0000,0000,,Naofumi-sama, isso seria...
+Dialogue: 0,0:03:32.07,0:03:34.60,Yuusha-Main,Naofumi,0000,0000,0000,,Está pior que a Série de Maldições.
+Dialogue: 0,0:03:40.21,0:03:41.61,Yuusha-Main,Naofumi,0000,0000,0000,,Os níveis estão caindo?
+Dialogue: 0,0:03:41.61,0:03:42.95,Yuusha-Main,Naofumi,0000,0000,0000,,O que isso quer dizer?
+Dialogue: 0,0:03:43.19,0:03:46.76,Yuusha-Main,Raphtalia,0000,0000,0000,,Tem algo a ver com a perda\Nde controle do Gaelion?
+Dialogue: 0,0:03:50.00,0:03:54.09,Yuusha-Main,Atla,0000,0000,0000,,Consigo sentir um poder\Nterrível emanando da Filo-san.
+Dialogue: 0,0:03:54.35,0:03:58.97,Yuusha-Main,Naofumi,0000,0000,0000,,Será que os pontos de experiência\Nda Filo estão indo para o Gaelion?
+Dialogue: 0,0:04:00.25,0:04:01.60,Yuusha-Main,Melty,0000,0000,0000,,Filo-chan!
+Dialogue: 0,0:04:03.11,0:04:05.33,Yuusha-Main,Raphtalia,0000,0000,0000,,Naofumi-sama, o que faremos?
+Dialogue: 0,0:04:09.71,0:04:10.86,Yuusha-Main,Fohl,0000,0000,0000,,Atla?
+Dialogue: 0,0:04:11.43,0:04:13.55,Yuusha-Main,Atla,0000,0000,0000,,Vou tentar segurar o fluxo desse poder.
+Dialogue: 0,0:04:21.16,0:04:22.49,Yuusha-Main,Filo,0000,0000,0000,,Ué?
+Dialogue: 0,0:04:22.49,0:04:25.44,Yuusha-Main,Filo,0000,0000,0000,,Estou me sentindo um pouco melhor.
+Dialogue: 0,0:04:25.44,0:04:26.42,Yuusha-Main,Melty,0000,0000,0000,,Filo-chan!
+Dialogue: 0,0:04:27.15,0:04:28.44,Yuusha-Main,Wyndia,0000,0000,0000,,Que bom.
+Dialogue: 0,0:04:31.04,0:04:34.16,Yuusha-Main,Atla,0000,0000,0000,,Acho que conseguimos um\Npouco de tempo assim.
+Dialogue: 0,0:04:34.16,0:04:35.27,Yuusha-Main,Naofumi,0000,0000,0000,,Obrigado.
+Dialogue: 0,0:04:36.69,0:04:39.74,Yuusha-Italics,Naofumi,0000,0000,0000,,Mesmo com essa diminuição de velocidade,\Nela não deve aguentar dois dias.
+Dialogue: 0,0:04:39.74,0:04:40.88,Yuusha-Italics,Naofumi,0000,0000,0000,,Até chegar no nível 1...
+Dialogue: 0,0:04:40.88,0:04:43.83,Yuusha-Italics,Naofumi,0000,0000,0000,,Não, espero que ao menos pare no 1.
+Dialogue: 0,0:04:44.31,0:04:46.96,Yuusha-Italics,Naofumi,0000,0000,0000,,Ela corre risco de vida.
+Dialogue: 0,0:04:51.59,0:04:54.01,Yuusha-Main,Naofumi,0000,0000,0000,,Quero que fiquem com a Filo.
+Dialogue: 0,0:04:55.22,0:04:58.22,Yuusha-Main,Naofumi,0000,0000,0000,,Eu vou quebrar a maldição\Nque recaiu sobre ela.
+Dialogue: 0,0:04:58.55,0:05:00.08,Yuusha-Main,Naofumi,0000,0000,0000,,Vamos, Raphtalia.
+Dialogue: 0,0:05:00.08,0:05:04.02,Yuusha-Main,Filo,0000,0000,0000,,Não, não me abandone!
+Dialogue: 0,0:05:04.02,0:05:06.31,Yuusha-Main,Naofumi,0000,0000,0000,,Você precisa descansar.
+Dialogue: 0,0:05:06.31,0:05:09.67,Yuusha-Main,Filo,0000,0000,0000,,Eu que puxo a sua carruagem, mestre!
+Dialogue: 0,0:05:09.67,0:05:12.33,Yuusha-Main,Naofumi,0000,0000,0000,,Não. Você não está bem para—
+Dialogue: 0,0:05:11.54,0:05:14.03,Yuusha-Main-Top,Melty,0000,0000,0000,,Se a Filo-chan vai, eu também vou!
+Dialogue: 0,0:05:14.03,0:05:15.55,Yuusha-Main,Naofumi,0000,0000,0000,,Você é uma princesa!
+Dialogue: 0,0:05:15.84,0:05:19.03,Yuusha-Main,Melty,0000,0000,0000,,Antes de ser uma princesa,\Nsou amiga dela!
+Dialogue: 0,0:05:23.91,0:05:27.71,Yuusha-Main,Naofumi,0000,0000,0000,,Eu vou te trazer de volta com o portal\Nno primeiro problema que aparecer.
+Dialogue: 0,0:05:28.80,0:05:30.45,Yuusha-Main,Filo,0000,0000,0000,,Eu estou bem!
+Dialogue: 0,0:05:31.73,0:05:34.53,Yuusha-Main,Naofumi,0000,0000,0000,,Atla, consegue desacelerar a maldição?
+Dialogue: 0,0:05:34.53,0:05:35.34,Yuusha-Main,Atla,0000,0000,0000,,Sim.
+Dialogue: 0,0:05:35.34,0:05:36.22,Yuusha-Main,Atla,0000,0000,0000,,Darei meu melhor.
+Dialogue: 0,0:05:36.49,0:05:38.24,Yuusha-Main,Fohl,0000,0000,0000,,Se a Atla vai, eu também vou.
+Dialogue: 0,0:05:38.24,0:05:40.06,Yuusha-Main,Wyndia,0000,0000,0000,,Eu também vou, a todo custo!
+Dialogue: 0,0:05:40.39,0:05:42.43,Yuusha-Main,Naofumi,0000,0000,0000,,Tá, tá.
+Dialogue: 0,0:05:42.43,0:05:44.32,Yuusha-Main,Naofumi,0000,0000,0000,,Todos, preparem-se para sair.
+Dialogue: 0,0:05:45.74,0:05:50.67,Yuusha-Italics,Naofumi,0000,0000,0000,,Depois disso, a Filo correu o quanto\Npodia até o vilarejo ao leste.
+Dialogue: 0,0:05:59.22,0:06:00.79,Yuusha-Main,Naofumi,0000,0000,0000,,Você deu seu melhor.
+Dialogue: 0,0:06:01.23,0:06:03.07,Yuusha-Main,Filo,0000,0000,0000,,Mestre...
+Dialogue: 0,0:06:03.07,0:06:06.88,Yuusha-Main,Filo,0000,0000,0000,,Eu também, vou lutar...
+Dialogue: 0,0:06:07.31,0:06:08.62,Yuusha-Main,Villagers,0000,0000,0000,,É o Salvador!
+Dialogue: 0,0:06:07.92,0:06:09.39,Yuusha-Main-Top,Villagers,0000,0000,0000,,O Herói de Escudo!
+Dialogue: 0,0:06:09.73,0:06:11.81,Yuusha-Main,Naofumi,0000,0000,0000,,Deixem a Filo descansar.
+Dialogue: 0,0:06:11.81,0:06:12.88,Yuusha-Main,Atla/Melty,0000,0000,0000,,Sim.
+Dialogue: 0,0:06:17.54,0:06:19.76,Yuusha-Main,Atla,0000,0000,0000,,Ela está exausta.
+Dialogue: 0,0:06:19.76,0:06:21.28,Yuusha-Main,Atla,0000,0000,0000,,Melty-san, preciso de sua ajuda também
+Dialogue: 0,0:06:21.62,0:06:23.07,Yuusha-Main,Melty,0000,0000,0000,,Deixe comigo!
+Dialogue: 0,0:06:23.07,0:06:24.91,Yuusha-Main,Melty,0000,0000,0000,,Cura de Água!
+Dialogue: 0,0:06:25.84,0:06:29.21,Yuusha-Main,Fohl,0000,0000,0000,,Eu... Eu vou pegar algo para ela comer!
+Dialogue: 0,0:06:32.49,0:06:35.04,Yuusha-Main,Mayor,0000,0000,0000,,Ó, Herói de Escudo!
+Dialogue: 0,0:06:35.04,0:06:38.22,Yuusha-Main,Mayor,0000,0000,0000,,Outro dragão apareceu em nossa vila.
+Dialogue: 0,0:06:38.22,0:06:39.51,Yuusha-Main,Naofumi,0000,0000,0000,,Aonde ele foi?
+Dialogue: 0,0:06:39.51,0:06:42.42,Yuusha-Main,Villager,0000,0000,0000,,Provavelmente para a Toca do Dragão.
+Dialogue: 0,0:06:42.42,0:06:43.51,Yuusha-Main,Naofumi,0000,0000,0000,,Toca do Dragão?
+Dialogue: 0,0:06:43.82,0:06:49.96,Yuusha-Main,Mayor,0000,0000,0000,,Tem uma caverna enorme além da montanha,\Nonde aquele terrível dragão vivia antes.
+Dialogue: 0,0:06:50.28,0:06:54.10,Yuusha-Main,Mayor,0000,0000,0000,,Não vamos sobreviver se\Npassarmos por outra praga.
+Dialogue: 0,0:06:54.10,0:06:56.75,Yuusha-Main,Mayor,0000,0000,0000,,Por favor, salve nossa vila!
+Dialogue: 0,0:06:58.72,0:07:01.33,Yuusha-Main,Sadeena,0000,0000,0000,,Não temos tempo a perder aqui.
+Dialogue: 0,0:07:01.33,0:07:02.66,Yuusha-Main,Sadeena,0000,0000,0000,,Vamos nos apressar.
+Dialogue: 0,0:07:02.66,0:07:03.44,Yuusha-Main,Naofumi,0000,0000,0000,,Sim.
+Dialogue: 0,0:07:24.19,0:07:26.01,Yuusha-Main,Sadeena,0000,0000,0000,,Se queremos acabar com isso,
+Dialogue: 0,0:07:26.01,0:07:28.50,Yuusha-Main,Sadeena,0000,0000,0000,,precisamos enfraquecer o Gaelion-chan
+Dialogue: 0,0:07:28.50,0:07:31.68,Yuusha-Main,Sadeena,0000,0000,0000,,e fazer ele vomitar o\NNúcleo de Imperador Dragão, né?
+Dialogue: 0,0:07:31.68,0:07:35.60,Yuusha-Main,Naofumi,0000,0000,0000,,E se o núcleo tomou o corpo todo?
+Dialogue: 0,0:07:36.33,0:07:38.80,Yuusha-Main,Sadeena,0000,0000,0000,,Bom, teremos que fazer uma decisão.
+Dialogue: 0,0:07:40.88,0:07:41.98,Yuusha-Main,Naofumi,0000,0000,0000,,Entendo...
+Dialogue: 0,0:07:57.24,0:07:59.05,Yuusha-Main,Wyndia,0000,0000,0000,,Paleta de Fogo das Trevas!
+Dialogue: 0,0:08:09.30,0:08:12.11,Yuusha-Main,Naofumi,0000,0000,0000,,Você usa magia?
+Dialogue: 0,0:08:12.11,0:08:14.79,Yuusha-Main,Wyndia,0000,0000,0000,,Eu consigo fazer as coisas quando precisa.
+Dialogue: 0,0:08:15.06,0:08:17.27,Yuusha-Main,Sadeena,0000,0000,0000,,Ah, você não sabia?
+Dialogue: 0,0:08:17.27,0:08:20.28,Yuusha-Main,Sadeena,0000,0000,0000,,A Wyndia-chan usa o\NCaminho das Veias do Dragão.
+Dialogue: 0,0:08:20.28,0:08:21.76,Yuusha-Main,Naofumi,0000,0000,0000,,Que tipo de magia é essa?
+Dialogue: 0,0:08:22.02,0:08:24.90,Yuusha-Main,Sadeena,0000,0000,0000,,Ela pega o poder das Veias do Dragão\Nque estão sob a terra
+Dialogue: 0,0:08:24.90,0:08:26.36,Yuusha-Main,Sadeena,0000,0000,0000,,para dar poder à sua magia.
+Dialogue: 0,0:08:26.69,0:08:31.56,Yuusha-Main,Sadeena,0000,0000,0000,,Se ela dominar isso, poderá usar\Nmagia de coral e magia obstrutiva.
+Dialogue: 0,0:08:31.82,0:08:33.52,Yuusha-Main,Raphtalia,0000,0000,0000,,Magia de coral também?
+Dialogue: 0,0:08:34.56,0:08:36.54,Yuusha-Main,Raphtalia,0000,0000,0000,,Wyndia-san, que incrível!
+Dialogue: 0,0:08:37.45,0:08:39.49,Yuusha-Main,Wyndia,0000,0000,0000,,O meu pai que ensinou!
+Dialogue: 0,0:08:51.65,0:08:52.96,Yuusha-Main,Melty,0000,0000,0000,,Você está bem?
+Dialogue: 0,0:08:52.96,0:08:54.76,Yuusha-Main,Atla,0000,0000,0000,,Como se sente?
+Dialogue: 0,0:08:54.76,0:08:58.10,Yuusha-Main,Fohl,0000,0000,0000,,Eu trouxe um monte de\Npeixe para você, Filo-chan!
+Dialogue: 0,0:09:00.60,0:09:02.38,Yuusha-Main,Filo,0000,0000,0000,,Obrigada...
+Dialogue: 0,0:09:02.38,0:09:03.60,Yuusha-Main,Filo,0000,0000,0000,,Eu...
+Dialogue: 0,0:09:04.68,0:09:05.73,Yuusha-Main,Melty,0000,0000,0000,,Filo-chan!
+Dialogue: 0,0:09:14.79,0:09:17.28,Yuusha-Main,Atla,0000,0000,0000,,Filo-san, aguente firme!
+Dialogue: 0,0:09:17.83,0:09:19.12,Yuusha-Main,Melty,0000,0000,0000,,Filo-chan!
+Dialogue: 0,0:09:20.01,0:09:21.25,Yuusha-Main,Melty,0000,0000,0000,,Filo-chan!
+Dialogue: 0,0:09:37.65,0:09:40.49,Yuusha-Italics,Ren,0000,0000,0000,,Foi aqui que ele virou um Dragão Zumbi, é?
+Dialogue: 0,0:09:41.51,0:09:46.59,Yuusha-Italics,Ren,0000,0000,0000,,Pensando nas vítimas que fiz,\Nnão poderia me desculpar o suficiente.
+Dialogue: 0,0:09:54.60,0:09:56.64,Yuusha-Main,Naofumi,0000,0000,0000,,Se um herói quer salvar o mundo,
+Dialogue: 0,0:09:56.64,0:10:00.29,Yuusha-Main,Naofumi,0000,0000,0000,,ele precisa ficar mais forte,\Nmesmo que signifique sacrificar algo.
+Dialogue: 0,0:10:01.55,0:10:03.06,Yuusha-Main,Naofumi,0000,0000,0000,,Esteja preparado.
+Dialogue: 0,0:10:15.39,0:10:16.94,Yuusha-Main,Naofumi,0000,0000,0000,,Deve ser por aqui.
+Dialogue: 0,0:10:18.68,0:10:19.89,Yuusha-Main,Naofumi,0000,0000,0000,,Aqui é...
+Dialogue: 0,0:10:22.51,0:10:23.96,Yuusha-Main,Naofumi,0000,0000,0000,,A Toca do Dragão.
+Dialogue: 0,0:10:36.72,0:10:38.84,Yuusha-Main,Naofumi,0000,0000,0000,,Raphtalia, consegue iluminar aqui?
+Dialogue: 0,0:10:38.84,0:10:39.74,Yuusha-Main,Raphtalia,0000,0000,0000,,Ah, sim.
+Dialogue: 0,0:10:40.25,0:10:41.59,Yuusha-Main,Raphtalia,0000,0000,0000,,Drifa Luz!
+Dialogue: 0,0:10:49.03,0:10:51.32,Yuusha-Main,Naofumi,0000,0000,0000,,Até onde vai essa caverna?
+Dialogue: 0,0:10:51.32,0:10:54.05,Yuusha-Main,Raphtalia,0000,0000,0000,,O Gaelion está mesmo por aqui?
+Dialogue: 0,0:11:03.89,0:11:05.71,Yuusha-Main,Raphtalia,0000,0000,0000,,Ren-san e Wyndia!
+Dialogue: 0,0:11:11.23,0:11:12.94,Yuusha-Main,Naofumi,0000,0000,0000,,Ren! Wyndia!
+Dialogue: 0,0:11:17.20,0:11:18.71,Yuusha-Main,Ren,0000,0000,0000,,Estamos bem.
+Dialogue: 0,0:11:21.07,0:11:22.50,Yuusha-Main,Ren,0000,0000,0000,,Você está bem?
+Dialogue: 0,0:11:23.20,0:11:24.69,Yuusha-Main,Wyndia,0000,0000,0000,,S-Sim...
+Dialogue: 0,0:11:25.13,0:11:26.35,Yuusha-Main,Ren,0000,0000,0000,,Que bom.
+Dialogue: 0,0:11:26.99,0:11:28.40,Yuusha-Main,Naofumi,0000,0000,0000,,Escudo de Ataque Aéreo!
+Dialogue: 0,0:11:32.96,0:11:34.37,Yuusha-Main,Eclair,0000,0000,0000,,Quer esperar lá fora?
+Dialogue: 0,0:11:34.86,0:11:37.34,Yuusha-Main,Wyndia,0000,0000,0000,,Não, eu vou com vocês.
+Dialogue: 0,0:11:38.36,0:11:39.58,Yuusha-Main,Naofumi,0000,0000,0000,,Tudo bem.
+Dialogue: 0,0:11:48.72,0:11:50.76,Yuusha-Main,Naofumi,0000,0000,0000,,Que lugar é esse?
+Dialogue: 0,0:11:51.05,0:11:53.30,Yuusha-Main,Raphtalia,0000,0000,0000,,A luz não chega até o fundo.
+Dialogue: 0,0:11:53.30,0:11:54.47,Yuusha-Main,Wyndia,0000,0000,0000,,Espere um pouco.
+Dialogue: 0,0:11:58.77,0:12:00.65,Yuusha-Main,Naofumi,0000,0000,0000,,Wyndia, o que foi?
+Dialogue: 0,0:12:03.58,0:12:06.36,Yuusha-Main,Wyndia,0000,0000,0000,,Veias do Dragão, deem-me luz.
+Dialogue: 0,0:12:18.41,0:12:19.46,Yuusha-Main,Raphtalia,0000,0000,0000,,Que lindo...
+Dialogue: 0,0:12:20.87,0:12:22.91,Yuusha-Main,Naofumi,0000,0000,0000,,Você já veio aqui?
+Dialogue: 0,0:12:23.72,0:12:25.13,Yuusha-Main,Wyndia,0000,0000,0000,,Sim, há muito tempo.
+Dialogue: 0,0:12:29.83,0:12:31.17,Yuusha-Main,Raphtalia,0000,0000,0000,,Naofumi-sama!
+Dialogue: 0,0:12:39.33,0:12:40.44,Yuusha-Main,Naofumi,0000,0000,0000,,Gaelion!
+Dialogue: 0,0:12:40.44,0:12:44.23,Yuusha-Main,Melty,0000,0000,0000,,Pare!
+Dialogue: 0,0:12:52.59,0:12:53.46,Yuusha-Main,Melty,0000,0000,0000,,Filo-chan!
+Dialogue: 0,0:12:54.05,0:12:55.27,Yuusha-Main,Naofumi,0000,0000,0000,,O que houve?
+Dialogue: 0,0:12:55.73,0:12:58.42,Yuusha-Main,Melty,0000,0000,0000,,A Filo-chan ficou esquisita do nada!
+Dialogue: 0,0:12:58.42,0:13:01.64,Yuusha-Main,Melty,0000,0000,0000,,Ela não nos ouve,\Nnão importa o que digamos!
+Dialogue: 0,0:13:01.64,0:13:03.33,Yuusha-Main,Naofumi,0000,0000,0000,,O que deu nela?
+Dialogue: 0,0:13:09.79,0:13:10.42,Yuusha-Main,Sadeena,0000,0000,0000,,Não!
+Dialogue: 0,0:13:13.20,0:13:14.10,Yuusha-Main,Melty,0000,0000,0000,,Não!
+Dialogue: 0,0:13:17.48,0:13:19.02,Yuusha-Main,Melty,0000,0000,0000,,Filo-chan!
+Dialogue: 0,0:13:20.34,0:13:21.86,Yuusha-Main,Naofumi,0000,0000,0000,,Ainda tem sinais!
+Dialogue: 0,0:13:21.86,0:13:23.50,Yuusha-Main,Naofumi,0000,0000,0000,,Ela está viva!
+Dialogue: 0,0:13:23.50,0:13:26.19,Yuusha-Main,Nadeena,0000,0000,0000,,Se conseguirmos pegar o núcleo,\Nela deve voltar!
+Dialogue: 0,0:13:26.19,0:13:27.57,Yuusha-Main,Naofumi,0000,0000,0000,,Não deixe que ela seja absorvida!
+Dialogue: 0,0:13:27.57,0:13:28.41,Yuusha-Main,Raphtalia,0000,0000,0000,,Certo!
+Dialogue: 0,0:13:32.76,0:13:33.98,Yuusha-Main,Ren,0000,0000,0000,,Corte de Meteoro!
+Dialogue: 0,0:13:35.00,0:13:36.57,Yuusha-Main,Sadeena,0000,0000,0000,,Raio Zweit!
+Dialogue: 0,0:14:01.91,0:14:03.19,Yuusha-Main,Fohl,0000,0000,0000,,Que enorme...
+Dialogue: 0,0:14:06.31,0:14:07.49,Yuusha-Main,Raphtalia,0000,0000,0000,,Vamos pará-lo!
+Dialogue: 0,0:14:07.49,0:14:08.63,Yuusha-Main,Raphtalia,0000,0000,0000,,Lâmina de Poeira Estelar!
+Dialogue: 0,0:14:08.92,0:14:10.55,Yuusha-Main,Ren,0000,0000,0000,,Corte de Meteoro!
+Dialogue: 0,0:14:13.00,0:14:13.73,Yuusha-Main,Ren,0000,0000,0000,,Ele é duro!
+Dialogue: 0,0:14:16.21,0:14:17.67,Yuusha-Main,Sadeena,0000,0000,0000,,Arpão de Relâmpago!
+Dialogue: 0,0:14:23.23,0:14:24.38,Yuusha-Main,Sadeena,0000,0000,0000,,Ele é resistente.
+Dialogue: 0,0:14:24.38,0:14:26.13,Yuusha-Main,Sadeena,0000,0000,0000,,Nem meu ataque mais forte o perfura.
+Dialogue: 0,0:14:26.37,0:14:28.53,Yuusha-Main,Naofumi,0000,0000,0000,,Então usarei uma magia de suporte...
+Dialogue: 0,0:14:28.53,0:14:30.41,Yuusha-Main,Naofumi,0000,0000,0000,,Duplicar Aura em Massa!
+Dialogue: 0,0:14:36.28,0:14:38.50,Yuusha-Main,Raphtalia,0000,0000,0000,,Lâmina de Poeira Estelar e Luz!
+Dialogue: 0,0:14:42.39,0:14:43.52,Yuusha-Main,Fohl,0000,0000,0000,,Está funcionando!
+Dialogue: 0,0:14:45.60,0:14:46.86,Yuusha-Main,Eclair,0000,0000,0000,,Aqui!
+Dialogue: 0,0:14:57.67,0:14:59.83,Yuusha-Main,Melty,0000,0000,0000,,Devolva a Filo-chan!
+Dialogue: 0,0:14:59.83,0:15:02.27,Yuusha-Main,Melty,0000,0000,0000,,Drifa Lâmina d'Água!
+Dialogue: 0,0:15:11.53,0:15:12.91,Yuusha-Main,Fohl,0000,0000,0000,,Conseguimos!
+Dialogue: 0,0:15:19.13,0:15:20.03,Yuusha-Main,Sadeena,0000,0000,0000,,Está funcionando!
+Dialogue: 0,0:15:20.03,0:15:21.14,Yuusha-Main,Sadeena,0000,0000,0000,,Vamos acabar com isso!
+Dialogue: 0,0:15:21.14,0:15:21.85,Yuusha-Main,Wyndia,0000,0000,0000,,Esperem!
+Dialogue: 0,0:15:22.99,0:15:24.91,Yuusha-Main,Wyndia,0000,0000,0000,,Esperem, pessoal!
+Dialogue: 0,0:15:24.91,0:15:26.02,Yuusha-Main,Wyndia,0000,0000,0000,,Parem...
+Dialogue: 0,0:15:26.46,0:15:28.62,Yuusha-Main,Wyndia,0000,0000,0000,,Pare com isso, pai!
+Dialogue: 0,0:15:37.26,0:15:38.72,Yuusha-Main,Wyndia,0000,0000,0000,,Pai...
+Dialogue: 0,0:15:38.72,0:15:40.59,Yuusha-Main,Wyndia,0000,0000,0000,,Não lute mais.
+Dialogue: 0,0:15:42.57,0:15:44.53,Yuusha-Main,Raphtalia,0000,0000,0000,,Como assim?
+Dialogue: 0,0:15:45.90,0:15:50.97,Yuusha-Main,Wyndia,0000,0000,0000,,Meu pai era o dragão que vivia nessa área.
+Dialogue: 0,0:16:05.64,0:16:08.11,Yuusha-Flashback,Wyndia,0000,0000,0000,,Não! Me larga!
+Dialogue: 0,0:16:08.11,0:16:10.07,Yuusha-Flashback,Wyndia,0000,0000,0000,,Pai!
+Dialogue: 0,0:16:11.07,0:16:13.66,Yuusha-Flashback,Wyndia,0000,0000,0000,,Pai!
+Dialogue: 0,0:16:17.69,0:16:20.58,Yuusha-Main,Ren,0000,0000,0000,,Não... Então eu que...
+Dialogue: 0,0:16:21.26,0:16:22.75,Yuusha-Main,Naofumi,0000,0000,0000,,Entendi...
+Dialogue: 0,0:16:22.75,0:16:25.90,Yuusha-Main,Naofumi,0000,0000,0000,,Ele queria protegê-la,\Na ponto de virar um zumbi.
+Dialogue: 0,0:16:33.32,0:16:38.14,Yuusha-Main,Wyndia,0000,0000,0000,,Desde que meu pai foi morto,\Neu os odiava.
+Dialogue: 0,0:16:38.14,0:16:41.77,Yuusha-Main,Wyndia,0000,0000,0000,,Eu jamais perdoaria os Heróis Cardinais\Nque destruíram nossa felicidade.
+Dialogue: 0,0:16:43.62,0:16:47.86,Yuusha-Main,Wyndia,0000,0000,0000,,Mas o Herói de Escudo foi gentil comigo!
+Dialogue: 0,0:16:47.86,0:16:50.71,Yuusha-Main,Wyndia,0000,0000,0000,,Ele não é como as pessoas desse país\Nque maltratam os demi-humanos!
+Dialogue: 0,0:16:51.46,0:16:53.53,Yuusha-Main,Wyndia,0000,0000,0000,,Ele não é como os moradores do vilarejo,
+Dialogue: 0,0:16:53.53,0:16:56.60,Yuusha-Main,Wyndia,0000,0000,0000,,que roubaram seu tesouro e\Ntransformaram seu corpo em atração!
+Dialogue: 0,0:16:57.59,0:17:01.26,Yuusha-Main,Wyndia,0000,0000,0000,,Por favor, devolva o corpo dele.
+Dialogue: 0,0:17:01.26,0:17:04.75,Yuusha-Main,Wyndia,0000,0000,0000,,Ele tem o mesmo nome que você.
+Dialogue: 0,0:17:04.75,0:17:06.08,Yuusha-Main,Wyndia,0000,0000,0000,,E ele ainda está vivo.
+Dialogue: 0,0:17:09.05,0:17:12.49,Yuusha-Main,Wyndia,0000,0000,0000,,Você não pode ficar aqui!
+Dialogue: 0,0:17:33.29,0:17:34.19,Yuusha-Main,Naofumi,0000,0000,0000,,Ren!
+Dialogue: 0,0:17:34.89,0:17:36.50,Yuusha-Main,Ren,0000,0000,0000,,Você está bem?
+Dialogue: 0,0:17:36.50,0:17:37.80,Yuusha-Main,Wyndia,0000,0000,0000,,Sim...
+Dialogue: 0,0:17:37.80,0:17:39.05,Yuusha-Main,Eclair,0000,0000,0000,,Você está ferida?
+Dialogue: 0,0:17:39.05,0:17:40.58,Yuusha-Main,Wyndia,0000,0000,0000,,Eu estou bem.
+Dialogue: 0,0:17:40.58,0:17:41.28,Yuusha-Main,Wyndia,0000,0000,0000,,Mas...
+Dialogue: 0,0:17:41.28,0:17:42.67,Yuusha-Main,Naofumi,0000,0000,0000,,Drifa Cura!
+Dialogue: 0,0:17:44.79,0:17:46.13,Yuusha-Main,Naofumi,0000,0000,0000,,Ren, consegue lutar?
+Dialogue: 0,0:17:46.60,0:17:48.52,Yuusha-Main,Ren,0000,0000,0000,,Sim, dou um jeito.
+Dialogue: 0,0:17:53.68,0:17:56.50,Yuusha-Main,Wyndia,0000,0000,0000,,Quem é você? Não é meu pai!
+Dialogue: 0,0:18:01.57,0:18:02.99,Yuusha-Main,Naofumi,0000,0000,0000,,Wyndia, fique para trás!
+Dialogue: 0,0:18:11.95,0:18:19.22,Yuusha-Main,Dragon,0000,0000,0000,,Eu sou o Imperador Dragão,\Naquele que governa os monstros!
+Dialogue: 0,0:18:20.35,0:18:21.44,Yuusha-Main,Naofumi,0000,0000,0000,,Imperador Dragão?
+Dialogue: 0,0:18:22.06,0:18:23.20,Yuusha-Main,Naofumi,0000,0000,0000,,Então é isso...
+Dialogue: 0,0:18:23.55,0:18:27.29,Yuusha-Main,Naofumi,0000,0000,0000,,Combinar os núcleos do\NDragão Zumbi deste mundo
+Dialogue: 0,0:18:27.29,0:18:30.70,Yuusha-Main,Naofumi,0000,0000,0000,,e do Imperador Dragão do mundo da Kizuna\Nfez suas almas se misturarem!
+Dialogue: 0,0:18:31.53,0:18:38.59,Yuusha-Main,Dragon,0000,0000,0000,,Meu desejo é tomar o controle deste\Nmundo das mãos dos fracos humanos!
+Dialogue: 0,0:18:38.59,0:18:47.31,Yuusha-Main,Dragon,0000,0000,0000,,E matar a Heroína de Caça e seus companheiros\Npor ter esmagado minhas ambições!
+Dialogue: 0,0:18:48.38,0:18:50.01,Yuusha-Main,Atla,0000,0000,0000,,Naofumi-sama!
+Dialogue: 0,0:18:50.01,0:18:54.21,Yuusha-Main,Atla,0000,0000,0000,,Uma quantidade enorme de poder está fluindo\Ndo seu escudo para o Imperador Dragão.
+Dialogue: 0,0:18:55.54,0:18:56.84,Yuusha-Main,Naofumi,0000,0000,0000,,Tudo bem.
+Dialogue: 0,0:18:56.84,0:18:58.07,Yuusha-Main,Naofumi,0000,0000,0000,,Vocês precisam recuar.
+Dialogue: 0,0:18:58.07,0:18:58.61,Yuusha-Main,Atla,0000,0000,0000,,Mas...
+Dialogue: 0,0:19:02.16,0:19:03.03,Yuusha-Main,Atla,0000,0000,0000,,Certo.
+Dialogue: 0,0:19:03.29,0:19:05.11,Yuusha-Main,Melty,0000,0000,0000,,O que fez com a Filo-chan?
+Dialogue: 0,0:19:05.11,0:19:06.53,Yuusha-Main,Melty,0000,0000,0000,,Devolva ela logo!
+Dialogue: 0,0:19:07.87,0:19:12.68,Yuusha-Main,Dragon,0000,0000,0000,,Está falando do monstro que\Nchamam de filolial neste mundo?
+Dialogue: 0,0:19:18.15,0:19:19.33,Yuusha-Main,Melty,0000,0000,0000,,Filo-chan!
+Dialogue: 0,0:19:19.60,0:19:20.59,Yuusha-Main,Raphtalia,0000,0000,0000,,Filo!
+Dialogue: 0,0:19:23.93,0:19:27.72,Yuusha-Main,Dragon,0000,0000,0000,,Tenho certeza que ela ficará honrada\Nem fazer parte da minha carne!
+Dialogue: 0,0:19:32.77,0:19:34.42,Yuusha-Main,Naofumi,0000,0000,0000,,Duplicar Aura!
+Dialogue: 0,0:19:34.42,0:19:35.99,Yuusha-Main,Naofumi,0000,0000,0000,,Raphtalia!
+Dialogue: 0,0:19:36.27,0:19:37.10,Yuusha-Main,Raphtalia,0000,0000,0000,,Sim!
+Dialogue: 0,0:19:38.24,0:19:39.77,Yuusha-Main,Naofumi,0000,0000,0000,,Escudo de Ataque Aéreo!
+Dialogue: 0,0:19:40.71,0:19:42.86,Yuusha-Main,Raphtalia,0000,0000,0000,,Lâmina de Poeira Estelar e Luz!
+Dialogue: 0,0:20:00.06,0:20:02.52,Yuusha-Main,Melty,0000,0000,0000,,Drifa Lâmina d'Água!
+Dialogue: 0,0:20:06.26,0:20:07.58,Yuusha-Main,Sadeena,0000,0000,0000,,Não está funcionando.
+Dialogue: 0,0:20:07.58,0:20:09.58,Yuusha-Main,Sadeena,0000,0000,0000,,Parece que os ataques não fazem efeito!
+Dialogue: 0,0:20:09.58,0:20:11.63,Yuusha-Main,Melty,0000,0000,0000,,As magias também foram anuladas!
+Dialogue: 0,0:20:12.80,0:20:14.35,Yuusha-Main,Naofumi,0000,0000,0000,,Só tem um jeito.
+Dialogue: 0,0:20:14.97,0:20:19.30,Yuusha-Main,Naofumi,0000,0000,0000,,Eu acho que ele está pegando\Na defesa do meu escudo.
+Dialogue: 0,0:20:19.87,0:20:26.33,Yuusha-Main,Naofumi,0000,0000,0000,,Então, se eu não usar o Escudo da Fúria,\Neu posso enfraquecê-lo.
+Dialogue: 0,0:20:26.63,0:20:29.92,Yuusha-Main,Sadeena,0000,0000,0000,,Mas isso o enfraqueceria também, Naofumi?
+Dialogue: 0,0:20:30.27,0:20:33.88,Yuusha-Main,Naofumi,0000,0000,0000,,Não temos tempo. A vida da Filo...
+Dialogue: 0,0:20:33.21,0:20:37.48,Yuusha-Main-Top,Dragon,0000,0000,0000,,Acha que eu deixaria isso passar?
+Dialogue: 0,0:20:40.84,0:20:43.51,sign_1787_24_Pekkul_Kigurumi,{Sign & 20,0000,0000,0000,,{\an8\blur2\fs15\fad(400,185)\pos(320,25)}Escudo da Fúria IV [Despertado]\NFortalecer o Escudo da Fúria IV [Despertado] de +7 para +8?
+Dialogue: 0,0:20:43.51,0:20:44.26,sign_1787_24_Pekkul_Kigurumi,{Sign & 20,0000,0000,0000,,{\an8\blur2\fs15\fad(400,1)\pos(320,25)}Escudo da Fúria IV [Despertado] +8 SR \NFortalecimento completo
+Dialogue: 0,0:20:44.59,0:20:46.17,Yuusha-Main,Naofumi,0000,0000,0000,,Ele dominou?
+Dialogue: 0,0:20:46.35,0:20:46.93,sign_1787_24_Pekkul_Kigurumi,{Sign & 20,0000,0000,0000,,{\an8\blur2\fs15\fad(400,185)\pos(320,25)}Escudo da Fúria IV [Despertado]\NFortalecer o Escudo da Fúria IV [Despertado] de +8 para +9?
+Dialogue: 0,0:20:47.01,0:20:47.68,sign_1787_24_Pekkul_Kigurumi,{Sign & 20,0000,0000,0000,,{\an8\blur2\fs15\fad(400,1)\pos(320,25)}Escudo da Fúria IV [Despertado] +9 SR \NFortalecimento completo
+Dialogue: 0,0:20:47.93,0:20:48.56,sign_1787_24_Pekkul_Kigurumi,{Sign & 20,0000,0000,0000,,{\an8\blur2\fs15\fad(400,185)\pos(320,25)}Escudo da Fúria IV [Despertado]\NFortalecer o Escudo da Fúria IV [Despertado] de +9 para +10?
+Dialogue: 0,0:20:48.60,0:20:49.26,sign_1787_24_Pekkul_Kigurumi,{Sign & 20,0000,0000,0000,,{\an8\blur2\fs15\fad(400,1)\pos(320,25)}Escudo da Fúria IV [Despertado] +10 SR \NFortalecimento completo
+Dialogue: 0,0:20:49.60,0:20:50.22,sign_1787_24_Pekkul_Kigurumi,{Sign & 20,0000,0000,0000,,{\an8\blur2\fs15\fad(400,185)\pos(320,25)}Escudo da Fúria IV [Despertado]\NFortalecer o Escudo da Fúria IV [Despertado] de SR para SR+?
+Dialogue: 0,0:20:50.27,0:20:51.18,sign_1787_24_Pekkul_Kigurumi,{Sign & 20,0000,0000,0000,,{\an8\blur2\fs15\fad(400,1)\pos(320,25)}Escudo da Fúria IV [Despertado] +10 SR+ \NFortalecimento completo
+Dialogue: 0,0:20:58.05,0:20:59.01,Yuusha-Main,Naofumi,0000,0000,0000,,Fujam!
+Dialogue: 0,0:21:25.29,0:21:26.49,Yuusha-Main,Naofumi,0000,0000,0000,,Raphtalia!
+Dialogue: 0,0:21:27.30,0:21:28.51,sign_1787_24_Pekkul_Kigurumi,{Sign & 20,0000,0000,0000,,{\an8\blur2\fs15\fad(400,1)\pos(320,25)}Escudo da Fúria IV [Despertado] +10 AF \NFortalecimento completo
+Dialogue: 0,0:21:31.65,0:21:34.28,Yuusha-Main,Wyndia,0000,0000,0000,,Por favor, pai, volte!
+Dialogue: 0,0:21:42.10,0:21:43.34,Yuusha-Main,Naofumi,0000,0000,0000,,Droga!
+Dialogue: 0,0:21:46.17,0:21:49.67,Yuusha-Main,Naofumi,0000,0000,0000,,Escudo de Meteoro! Escudo de Ataque Aéreo!\NSegundo Escudo! Terceiro Escudo!
+Dialogue: 0,0:21:49.67,0:21:51.16,Yuusha-Main,Naofumi,0000,0000,0000,,Escudo Flutuante E!
+Dialogue: 0,0:23:36.22,0:23:39.97,sign_81788_789_Walking_Over_Cor,{Episode 9,0000,0000,0000,,{\fad(356,1)\bord0\pos(321,171)}Imperador Dragão
+

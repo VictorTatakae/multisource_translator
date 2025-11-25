@@ -1,0 +1,556 @@
+[Script Info]
+Title: [Erai-raws] Italiano
+ScriptType: v4.00+
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+Style: Main Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,0
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Flashback Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00560B00,&H00560B00,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,0
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Overlap,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00216DDF,&H00692496,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Sign,Arial,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,0,0,8,0010,0010,0020,1
+Style: Signs,Arial,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0018,1
+Style: EpTitle,Impact,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0015,1
+Style: Show Title,Trebuchet MS,24,&H000ADFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0015,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.48,Sign,sign,0000,0000,0000,,{\an2\bord2\fs18\pos(484,285)}Rovine della Colonna di Alain
+Dialogue: 0,0:00:01.50,0:00:04.74,Main Top,Tino,0000,0000,0000,,Capo, da questa parte! È qui!
+Dialogue: 0,0:00:05.86,0:00:07.73,Main,Krai,0000,0000,0000,,Oh, quindi è questo.
+Dialogue: 0,0:00:08.54,0:00:11.23,Main,Krai,0000,0000,0000,,Non mi risultava ci fosse\Nun'apertura simile.
+Dialogue: 0,0:00:11.23,0:00:12.34,Main,Tino,0000,0000,0000,,Già!
+Dialogue: 0,0:00:12.34,0:00:16.61,Main,Tino,0000,0000,0000,,Ci rimugino da quando mi ha mandato qui\Na cercare reliquie.
+Dialogue: 0,0:00:16.61,0:00:17.88,Main,Tino,0000,0000,0000,,Che ne pensate?
+Dialogue: 0,0:00:17.88,0:00:20.49,Main,Tino,0000,0000,0000,,Troveremo altre reliquie?
+Dialogue: 0,0:00:21.75,0:00:25.63,Main,Krai,0000,0000,0000,,Se fosse stata un'anomalia della\Ncripta avremmo potuto trovare qualcosa...
+Dialogue: 0,0:00:25.98,0:00:28.62,Main,Krai,0000,0000,0000,,ma non credo sia questo il caso.
+Dialogue: 0,0:00:28.62,0:00:31.49,Main,Sitri,0000,0000,0000,,Non c'è neanche alcuna\Nagitazione del mana material.
+Dialogue: 0,0:00:31.49,0:00:33.58,Main,Krai,0000,0000,0000,,Mi sa che siamo venuti a vuoto.
+Dialogue: 0,0:00:33.58,0:00:35.87,Main,Krai,0000,0000,0000,,Scusa per averti portata con noi, Sitri.
+Dialogue: 0,0:00:35.87,0:00:36.89,Main,Sitri,0000,0000,0000,,Non fa niente.
+Dialogue: 0,0:00:36.89,0:00:41.62,Main,Sitri,0000,0000,0000,,Del resto in questa zona ci sono\Ni sand rabbit, ti serviva una scorta.
+Dialogue: 0,0:00:43.86,0:00:46.64,Italics,Krai(M),0000,0000,0000,,Quelli riuscirei a batterli\Npersino io.
+Dialogue: 0,0:00:48.27,0:00:49.64,Main,Tino,0000,0000,0000,,Capo!
+Dialogue: 0,0:00:49.64,0:00:53.85,Main,Tino,0000,0000,0000,,Secondo me potremmo trovare qualcosa\Nse esplorassimo in questo pozzo.
+Dialogue: 0,0:00:53.85,0:00:55.40,Main,Krai,0000,0000,0000,,Non devi strafare.
+Dialogue: 0,0:00:55.40,0:00:56.80,Main,Tino,0000,0000,0000,,Ma no, tranquillo!
+Dialogue: 0,0:00:56.80,0:00:58.07,Main,Tino,0000,0000,0000,,Vado e torno!
+Dialogue: 0,0:01:02.66,0:01:07.27,Italics,Krai(M),0000,0000,0000,,Non si è mai sentito di reliquie\Ntrovate nel sottosuolo...
+Dialogue: 0,0:01:07.27,0:01:09.65,Italics,Krai(M),0000,0000,0000,,Però, se è così motivata\Nimmagino vada bene.
+Dialogue: 0,0:01:09.65,0:01:10.85,Main,Sitri,0000,0000,0000,,Krai.
+Dialogue: 0,0:01:11.70,0:01:16.07,Main,Sitri,0000,0000,0000,,Questo pozzo è stato scavato dal golem\Nche hai vinto all'asta.
+Dialogue: 0,0:01:17.43,0:01:20.51,Main,Sitri,0000,0000,0000,,Lì sotto c'è una vecchia base\Ndi Noctus Cochlear.
+Dialogue: 0,0:01:20.51,0:01:22.67,Main,Sitri,0000,0000,0000,,È lì che è stato creato.
+Dialogue: 0,0:01:23.00,0:01:24.93,Main,Krai,0000,0000,0000,,Eeeh? Dici davvero?
+Dialogue: 0,0:01:25.31,0:01:28.43,Italics,Krai(M),0000,0000,0000,,Sitri sa tutto, come sempre.
+Dialogue: 0,0:01:28.43,0:01:33.37,Main,Sitri,0000,0000,0000,,L'entrata in realtà è camuffata\Nda tana di sand rabbit.
+Dialogue: 0,0:01:33.37,0:01:35.61,Main,Sitri,0000,0000,0000,,Dato che siamo qui,\Nperché non diamo un'occhiata?
+Dialogue: 0,0:01:36.53,0:01:37.44,Main,Krai,0000,0000,0000,,Sand rab—
+Dialogue: 0,0:01:37.44,0:01:39.08,Narration,Narrator,0000,0000,0000,,Non devono essere pronunciati.
+Dialogue: 0,0:01:39.08,0:01:42.14,Narration,Narrator,0000,0000,0000,,Sono i nomi di chi è stato maledetto.
+Dialogue: 0,0:01:42.14,0:01:43.65,Narration,Narrator,0000,0000,0000,,Non devono essere dimenticati.
+Dialogue: 0,0:01:43.65,0:01:47.17,Narration,Narrator,0000,0000,0000,,È il segno che un giorno\Nsaranno considerati i più nefasti.
+Dialogue: 0,0:01:47.17,0:01:48.86,Narration,Narrator,0000,0000,0000,,"Anime Dolenti".
+Dialogue: 0,0:01:48.86,0:01:51.24,Narration,Narrator,0000,0000,0000,,Questa è l'eroica storia di Krai Andrey,
+Dialogue: 0,0:01:51.24,0:01:54.12,Narration,Narrator,0000,0000,0000,,leader di un party invincibile,
+Dialogue: 0,0:01:54.12,0:01:56.34,Narration,Narrator,0000,0000,0000,,che ha stregato sia dèi che demoni.
+Dialogue: 0,0:01:56.34,0:01:58.96,Narration,Narrator,0000,0000,0000,,Un racconto alquanto ordinario\Nche sprizza pace e amore.
+Dialogue: 0,0:01:58.96,0:01:59.80,Main,SandRabbit1,0000,0000,0000,,Coniglio!
+Dialogue: 0,0:01:59.35,0:02:00.30,Overlap,Killiam,0000,0000,0000,,Kill.
+Dialogue: 0,0:01:59.80,0:02:01.23,Main,SandRabbit2,0000,0000,0000,,Coni-Coniglio!
+Dialogue: 0,0:02:00.71,0:02:01.68,Overlap,Killiam,0000,0000,0000,,Kill, kill.
+Dialogue: 0,0:02:01.23,0:02:02.63,Main,SandRabbit3,0000,0000,0000,,Coni-Coni-Coniglio!
+Dialogue: 0,0:02:02.09,0:02:03.36,Overlap,Killiam,0000,0000,0000,,Kill, kill, kill.
+Dialogue: 0,0:02:03.36,0:02:05.48,Main,Sitri,0000,0000,0000,,Killiam, è quasi ora di tornare a casa.
+Dialogue: 0,0:02:04.01,0:02:06.13,Overlap,Killiam,0000,0000,0000,,Kill... Kill, kill!
+Dialogue: 0,0:02:05.47,0:02:09.48,EpTitle,sign,0000,0000,0000,,{\c&H00BAFF&\pos(320.52,100.623)}Episodio 15
+Dialogue: 0,0:02:05.47,0:02:09.48,EpTitle,sign,0000,0000,0000,,{\fs30\bord3\pos(322.143,238.714)\c&HD1D1D1&}Se potessi scegliere, preferirei essere da un'altra parte
+Dialogue: 0,0:02:06.13,0:02:07.72,Main,SandRabbits,0000,0000,0000,,Coni-Coni!
+Dialogue: 0,0:02:06.35,0:02:08.51,Main Top,Krai,0000,0000,0000,,Se potessi scegliere,\Npreferirei essere da un'altra parte.
+Dialogue: 0,0:02:29.13,0:02:35.01,Show Title,sign,0000,0000,0000,,{\an8\fad(606,0)\pos(324,230)\c&H12B7E2&\3c&H000000&\i0\fnVerdana\b1}Let This Grieving Soul Retire
+Dialogue: 0,0:02:46.20,0:02:47.42,Main,Sitri,0000,0000,0000,,Eccola qua.
+Dialogue: 0,0:02:47.42,0:02:48.47,Main,Krai,0000,0000,0000,,È questa?
+Dialogue: 0,0:02:48.97,0:02:51.84,Main,Krai,0000,0000,0000,,Sembra proprio una tana.
+Dialogue: 0,0:02:51.84,0:02:53.29,Main,Sitri,0000,0000,0000,,Entriamo?
+Dialogue: 0,0:02:53.72,0:02:57.32,Main,Sitri,0000,0000,0000,,Il centro di ricerca della Torre di\NAkashic dovrebbe esserci ancora.
+Dialogue: 0,0:02:57.32,0:02:58.60,Main,Krai,0000,0000,0000,,Mmm...
+Dialogue: 0,0:03:03.23,0:03:05.73,Main,Alekko,0000,0000,0000,,Eureka, eureka!
+Dialogue: 0,0:03:05.73,0:03:10.10,Main,Alekko,0000,0000,0000,,Eureka, eureka, eureka!
+Dialogue: 0,0:03:10.10,0:03:13.25,Main,Alekko,0000,0000,0000,,È una scoperta che finirà\Nnei libri di storia!
+Dialogue: 0,0:03:13.53,0:03:18.68,Main,Alekko,0000,0000,0000,,Una scoperta che rivoluzionerà\Ntutto ciò che sappiamo sui sand rabbit!
+Dialogue: 0,0:03:18.68,0:03:19.88,Main,Alekko,0000,0000,0000,,Eh?
+Dialogue: 0,0:03:20.18,0:03:22.21,Main,Alekko,0000,0000,0000,,E voi chi sareste?
+Dialogue: 0,0:03:22.21,0:03:25.14,Main,Krai,0000,0000,0000,,Stavamo per chiederlo noi...
+Dialogue: 0,0:03:26.46,0:03:28.34,Main,Alekko,0000,0000,0000,,Non mi sono presentato, scusate.
+Dialogue: 0,0:03:28.34,0:03:29.89,Main,Alekko,0000,0000,0000,,Io sono...
+Dialogue: 0,0:03:29.89,0:03:32.74,Main,Krai,0000,0000,0000,,"Centro di Ricerca sui Sand Rabbit"?
+Dialogue: 0,0:03:32.74,0:03:33.64,Main,Alekko,0000,0000,0000,,Esatto!
+Dialogue: 0,0:03:33.64,0:03:37.14,Main,Alekko,0000,0000,0000,,Il mio nome è Alekko, ma voi\Npotete chiamarmi "rabbicercatore".
+Dialogue: 0,0:03:37.14,0:03:38.68,Main,Krai,0000,0000,0000,,"Rabbicercatore"?
+Dialogue: 0,0:03:40.90,0:03:43.00,Main,Alekko,0000,0000,0000,,Ha senso che non ci conosciate.
+Dialogue: 0,0:03:43.00,0:03:45.49,Main,Alekko,0000,0000,0000,,La nostra è un'organizzazione\Nmolto riservata!
+Dialogue: 0,0:03:46.90,0:03:48.17,Main,Alekko,0000,0000,0000,,Ma veniamo a oggi!
+Dialogue: 0,0:03:48.17,0:03:51.49,Main,Alekko,0000,0000,0000,,Ero venuto qui per lavorare sul campo,
+Dialogue: 0,0:03:51.49,0:03:54.92,Main,Alekko,0000,0000,0000,,ma poi ho fatto una scoperta incredibile!
+Dialogue: 0,0:03:54.92,0:03:57.97,Main,Alekko,0000,0000,0000,,Volete sapere?\NMorite dalla voglia, vero?
+Dialogue: 0,0:03:57.97,0:03:58.91,Main,Krai,0000,0000,0000,,Troppo vicino!
+Dialogue: 0,0:03:58.91,0:04:00.68,Main,Alekko,0000,0000,0000,,Dico bene?
+Dialogue: 0,0:04:00.68,0:04:02.97,Main,Krai,0000,0000,0000,,Ecco, beh...
+Dialogue: 0,0:04:03.55,0:04:04.63,Main,Tino,0000,0000,0000,,Così, forza!
+Dialogue: 0,0:04:04.63,0:04:06.95,Main,Tino,0000,0000,0000,,Trovare reliquie e fare conferenze stampa!
+Dialogue: 0,0:04:06.95,0:04:09.65,Main,Tino,0000,0000,0000,,Il capo ne sarà fiero!
+Dialogue: 0,0:04:09.65,0:04:12.13,Main,Tino,0000,0000,0000,,Io! Io e il capo!
+Dialogue: 0,0:04:12.13,0:04:13.30,Main,Tino,0000,0000,0000,,Capo!
+Dialogue: 0,0:04:15.00,0:04:16.82,Main,Alekko,0000,0000,0000,,Guardate!
+Dialogue: 0,0:04:16.82,0:04:20.06,Main,Alekko,0000,0000,0000,,Quest'incredibile tana di sand rabbit!
+Dialogue: 0,0:04:20.06,0:04:21.03,Main,Krai,0000,0000,0000,,Tana?
+Dialogue: 0,0:04:21.03,0:04:22.82,Main,Alekko,0000,0000,0000,,Proprio così!
+Dialogue: 0,0:04:22.82,0:04:26.03,Main,Alekko,0000,0000,0000,,È una scoperta rivoluzionaria!
+Dialogue: 0,0:04:26.03,0:04:28.28,Main,Alekko,0000,0000,0000,,Abbiamo sempre condotto\Nle nostre ricerche credendo
+Dialogue: 0,0:04:28.28,0:04:30.21,Main,Alekko,0000,0000,0000,,che sand i rabbit\Nfossero molto intelligenti
+Dialogue: 0,0:04:30.21,0:04:33.68,Main,Alekko,0000,0000,0000,,e che avessero creato\Nuna civiltà sotterranea!
+Dialogue: 0,0:04:33.68,0:04:34.70,Main,Alekko,0000,0000,0000,,E...
+Dialogue: 0,0:04:34.70,0:04:35.96,Main,Alekko,0000,0000,0000,,adesso...
+Dialogue: 0,0:04:35.96,0:04:38.71,Main,Alekko,0000,0000,0000,,è finalmente dimostrato!
+Dialogue: 0,0:04:39.65,0:04:42.71,Main,Alekko,0000,0000,0000,,E quel gigantesco pozzo nelle rovine...
+Dialogue: 0,0:04:42.92,0:04:48.22,Main,Alekko,0000,0000,0000,,è la prova che è apparso il leggendario\NRe dei sand rabbit, Arena Rex!
+Dialogue: 0,0:04:48.22,0:04:51.18,Main,Alekko,0000,0000,0000,,Sapete che significa questo?!
+Dialogue: 0,0:04:51.18,0:04:52.72,Main,Krai,0000,0000,0000,,Per niente...
+Dialogue: 0,0:04:52.72,0:04:56.51,Main,Alekko,0000,0000,0000,,Significa che questa è la capitale\Ndei sand rabbit!
+Dialogue: 0,0:04:56.51,0:04:58.35,Main,Alekko,0000,0000,0000,,Il loro santuario!
+Dialogue: 0,0:04:58.35,0:04:59.93,Main,Alekko,0000,0000,0000,,Eureka!
+Dialogue: 0,0:05:01.77,0:05:02.97,Main,Alekko,0000,0000,0000,,Ho un'idea!
+Dialogue: 0,0:05:03.47,0:05:07.23,Main,Alekko,0000,0000,0000,,Vi offrirò un sand rabbit\Nrosolato nel burro.
+Dialogue: 0,0:05:07.23,0:05:08.62,Main,Krai,0000,0000,0000,,Vuole mangiarlo?
+Dialogue: 0,0:05:09.61,0:05:11.41,Main,Sitri,0000,0000,0000,,È un tipo interessante,
+Dialogue: 0,0:05:11.41,0:05:15.20,Main,Sitri,0000,0000,0000,,ma dubito che i sand rabbit\Nabbiano creato una civiltà.
+Dialogue: 0,0:05:15.20,0:05:17.01,Main,Sitri,0000,0000,0000,,Non sono come le talpe.
+Dialogue: 0,0:05:17.01,0:05:19.01,Main,Krai,0000,0000,0000,,Sì, hai ragione.
+Dialogue: 0,0:05:19.01,0:05:21.75,Italics,Krai(M),0000,0000,0000,,Eh? Come sarebbe a dire?
+Dialogue: 0,0:05:25.99,0:05:31.31,Main,Alekko,0000,0000,0000,,I sand rabbit sono buoni anche stufati\No cotti al vapore con erbe aromatiche.
+Dialogue: 0,0:05:31.31,0:05:34.26,Main,Alekko,0000,0000,0000,,Lasciate che vi mostri\Ni frutti della mia ricerca.
+Dialogue: 0,0:05:35.08,0:05:38.27,Main,Krai,0000,0000,0000,,Quindi intendi che\Nti sei limitato a mangiarli?
+Dialogue: 0,0:05:42.11,0:05:43.42,Main,Krai,0000,0000,0000,,Mmm?
+Dialogue: 0,0:05:43.42,0:05:45.28,Main Top,Tino,0000,0000,0000,,...pooo!
+Dialogue: 0,0:05:44.22,0:05:45.28,Main,Krai,0000,0000,0000,,Tino?
+Dialogue: 0,0:05:45.28,0:05:49.99,Main,Tino,0000,0000,0000,,Capooo! Mi salvi, la prego!
+Dialogue: 0,0:05:51.25,0:05:54.72,Main,Alekko,0000,0000,0000,,Oooh, un altro momento eureka!
+Dialogue: 0,0:05:54.72,0:05:56.79,Main,Alekko,0000,0000,0000,,Appartiene di certo ai sand rabbit!
+Dialogue: 0,0:05:56.79,0:05:58.54,Main,Alekko,0000,0000,0000,,Arena Rex!
+Dialogue: 0,0:05:58.90,0:06:01.37,Main,Alekko,0000,0000,0000,,Oh, è magnifico!
+Dialogue: 0,0:06:01.37,0:06:04.05,Main,Alekko,0000,0000,0000,,Sono così felice di essere\Nun rabbicercatore!
+Dialogue: 0,0:06:04.05,0:06:06.54,Main,Tino,0000,0000,0000,,Capo, questa prova è crudele!
+Dialogue: 0,0:06:06.54,0:06:09.92,Main Top,Tino,0000,0000,0000,,Sono stata ingannata di nuovo!
+Dialogue: 0,0:06:07.48,0:06:10.74,Main,Krai,0000,0000,0000,,Non sapevo che i sand rabbit\Npotessero diventare così grossi.
+Dialogue: 0,0:06:08.41,0:06:10.32,Overlap,Alekko,0000,0000,0000,,{\an8}Smettila di scappare!
+Dialogue: 0,0:06:10.32,0:06:14.06,Main Top,Alekko,0000,0000,0000,,Eureka! Eureka!
+Dialogue: 0,0:06:10.74,0:06:12.84,Main,Sitri,0000,0000,0000,,Sono pur sempre mostri.
+Dialogue: 0,0:06:17.81,0:06:20.80,Main,Eva,0000,0000,0000,,Krai, hai ricevuto una lettera di\Nringraziamento dalla casata Gladis.
+Dialogue: 0,0:06:21.12,0:06:24.04,Main,Eva,0000,0000,0000,,Probabilmente per la vicenda\Ndi quella maschera.
+Dialogue: 0,0:06:24.61,0:06:27.31,Main,Krai,0000,0000,0000,,Mmm, poggiala pure lì da qualche parte.
+Dialogue: 0,0:06:27.31,0:06:29.72,Main,Eva,0000,0000,0000,,Dovresti aprirla.
+Dialogue: 0,0:06:29.72,0:06:34.32,Main,Eva,0000,0000,0000,,Ci sono già fin troppe lettere\Nche non hai neanche toccato.
+Dialogue: 0,0:06:34.32,0:06:37.82,Main,Krai,0000,0000,0000,,Allora aprile tu e manda\Ndelle risposte predefinite.
+Dialogue: 0,0:06:38.10,0:06:41.59,Main,Krai,0000,0000,0000,,E rifiuta qualsiasi incarico o invito.
+Dialogue: 0,0:06:41.59,0:06:43.59,Main,Krai,0000,0000,0000,,Come puoi vedere sono impegnato.
+Dialogue: 0,0:06:44.09,0:06:47.09,Main,Eva,0000,0000,0000,,In realtà non hai nulla in programma.
+Dialogue: 0,0:06:47.09,0:06:50.10,Main,Krai,0000,0000,0000,,Devo tenere libera la mia agenda.
+Dialogue: 0,0:06:50.10,0:06:54.10,Main,Krai,0000,0000,0000,,Mmm, ora inizio a visualizzarlo\Npiuttosto bene.
+Dialogue: 0,0:06:54.10,0:06:56.44,Main,Eva,0000,0000,0000,,Di che si tratta, comunque?
+Dialogue: 0,0:06:56.44,0:06:58.74,Main,Eva,0000,0000,0000,,Non dirmi che è una nuova reliquia.
+Dialogue: 0,0:06:58.74,0:07:03.33,Main,Krai,0000,0000,0000,,No no, è quella che ha trovato\NTino qualche tempo fa.
+Dialogue: 0,0:07:03.73,0:07:06.76,Main,Krai,0000,0000,0000,,Matthis ha terminato la valutazione,\Nfinalmente.
+Dialogue: 0,0:07:06.76,0:07:09.08,Main,Krai,0000,0000,0000,,Si chiama "Miraggio Danzante".
+Dialogue: 0,0:07:07.50,0:07:09.74,Signs,sign,0000,0000,0000,,{\fad(469,0)\bord3\b1\an8\c&H1A1818&\3c&HF9FBFB&}Miraggio Danzante
+Dialogue: 0,0:07:09.99,0:07:14.54,Main,Krai,0000,0000,0000,,Permette di creare\Ne controllare un'illusione
+Dialogue: 0,0:07:14.54,0:07:16.55,Main,Krai,0000,0000,0000,,in un raggio di 250 cm dal bracciale.
+Dialogue: 0,0:07:16.55,0:07:20.63,Main,Krai,0000,0000,0000,,I bracciali che creano\Nillusioni sono rari.
+Dialogue: 0,0:07:20.63,0:07:23.62,Main,Krai,0000,0000,0000,,Puoi proiettarla ovunque tu voglia.
+Dialogue: 0,0:07:23.62,0:07:24.55,Main,Krai,0000,0000,0000,,Vedi?
+Dialogue: 0,0:07:25.62,0:07:27.63,Main,Eva,0000,0000,0000,,Ehi! Smettila!
+Dialogue: 0,0:07:27.63,0:07:29.21,Main,Krai,0000,0000,0000,,Ah, è così?
+Dialogue: 0,0:07:31.18,0:07:34.35,Main,Krai,0000,0000,0000,,Devo ringraziare Tino come si deve.
+Dialogue: 0,0:07:41.64,0:07:43.09,Main,Sitri,0000,0000,0000,,Qual è la situazione?
+Dialogue: 0,0:07:43.09,0:07:44.26,Main,Liz,0000,0000,0000,,Non è buona.
+Dialogue: 0,0:07:44.26,0:07:48.74,Main,Liz,0000,0000,0000,,Ho usato la tua "acqua colorata",\Nma non hanno detto chi li ha ingaggiati.
+Dialogue: 0,0:07:48.74,0:07:50.68,Main,Liz,0000,0000,0000,,Pare non sappiano nulla sul serio.
+Dialogue: 0,0:07:50.68,0:07:55.03,Main,Sitri,0000,0000,0000,,Quindi ai red hunter bastano solo i soldi\Ne un nome per fare il lavoro sporco.
+Dialogue: 0,0:07:55.03,0:07:58.28,Main,Liz,0000,0000,0000,,Cercano di fare soldi facili,\Nsono spazzatura!
+Dialogue: 0,0:07:58.28,0:08:00.82,Main,Sitri,0000,0000,0000,,Voglio dire che si tratta di qualcuno\Nche può influenzare in segreto
+Dialogue: 0,0:08:00.82,0:08:02.11,Main,Sitri,0000,0000,0000,,l'Istituto di Ricerca sulle Reliquie.
+Dialogue: 0,0:08:02.11,0:08:04.42,Main,Sitri,0000,0000,0000,,Lasciamo perdere questa pista\N e concentriamoci
+Dialogue: 0,0:08:04.42,0:08:07.17,Main,Sitri,0000,0000,0000,,su ciò che rimane della Torre di Akashic.
+Dialogue: 0,0:08:07.17,0:08:12.29,Main,Liz,0000,0000,0000,,Beh, se tratteniamo questi qui Greg\Ndovrebbe essere fuori pericolo, per ora.
+Dialogue: 0,0:08:12.58,0:08:17.06,Main,Sitri,0000,0000,0000,,L'hanno pedinato ovunque e ha persino\Nattirato l'attenzione di alcuni nobili.
+Dialogue: 0,0:08:18.59,0:08:21.32,Main,Sitri,0000,0000,0000,,Ho sentito che non sa gestire l'ansia...
+Dialogue: 0,0:08:21.32,0:08:23.79,Main,Liz,0000,0000,0000,,Quindi che dovremmo farne di loro?
+Dialogue: 0,0:08:23.79,0:08:27.08,Main,Liz,0000,0000,0000,,Avevi detto che ti serviva del nuovo\Nmateriale di ricerca, no?
+Dialogue: 0,0:08:27.08,0:08:28.32,Main,Sitri,0000,0000,0000,,Mmm...
+Dialogue: 0,0:08:28.32,0:08:30.80,Main,Sitri,0000,0000,0000,,Io volevo dei maghi.
+Dialogue: 0,0:08:30.80,0:08:32.35,Main,Liz,0000,0000,0000,,Allora li elimino?
+Dialogue: 0,0:08:33.06,0:08:37.89,Main,Sitri,0000,0000,0000,,Però se sono abituati al lavoro sporco\Npotremmo usarli.
+Dialogue: 0,0:08:37.89,0:08:39.57,Main,Sitri,0000,0000,0000,,Voi che ne dite?
+Dialogue: 0,0:08:39.57,0:08:41.98,Main,Sitri,0000,0000,0000,,Vi piace l'idea di lavorare per me?
+Dialogue: 0,0:08:41.98,0:08:45.09,Main,Sitri,0000,0000,0000,,Solo se volete, naturalmente.
+Dialogue: 0,0:08:45.09,0:08:48.62,Main,Liz,0000,0000,0000,,Eeeh? E chi vorrebbe\Nmai lavorare per te?
+Dialogue: 0,0:08:48.62,0:08:50.70,Main,Liz,0000,0000,0000,,Non ci sarebbe alcun futuro.
+Dialogue: 0,0:08:50.70,0:08:52.89,Main,Liz,0000,0000,0000,,Persino la morte sarebbe meglio.
+Dialogue: 0,0:08:52.89,0:08:54.08,Main,Liz,0000,0000,0000,,Non pensate?
+Dialogue: 0,0:08:55.22,0:08:56.96,Main,Liz,0000,0000,0000,,Ehi, dite qualcosa!
+Dialogue: 0,0:09:01.68,0:09:03.52,Main,Krai,0000,0000,0000,,Mi spiace tanto, Tino.
+Dialogue: 0,0:09:03.52,0:09:07.71,Main,Krai,0000,0000,0000,,Non credevo sarebbe apparso\Nun sand rabbit così grosso.
+Dialogue: 0,0:09:07.71,0:09:10.12,Main,Tino,0000,0000,0000,,Non si preoccupi per me, capo.
+Dialogue: 0,0:09:10.12,0:09:13.78,Main,Tino,0000,0000,0000,,È colpa mia, non avevo capito\Nche era un'altra delle sue prove.
+Dialogue: 0,0:09:13.78,0:09:15.95,Main,Krai,0000,0000,0000,,Beh, in realtà non era...
+Dialogue: 0,0:09:17.11,0:09:21.74,Main,Krai,0000,0000,0000,,Oh! Non è per compensare,\Nma voglio darti una reliquia.
+Dialogue: 0,0:09:22.32,0:09:25.09,Main,Krai,0000,0000,0000,,Così ti ringrazio anche per il bracciale.
+Dialogue: 0,0:09:25.09,0:09:27.55,Main,Tino,0000,0000,0000,,Ma no, non potrei mai...
+Dialogue: 0,0:09:27.97,0:09:32.25,Main,Liz,0000,0000,0000,,Krai, allora dalle qualcosa\Nche la renda super forte.
+Dialogue: 0,0:09:32.25,0:09:33.61,Main,Tino,0000,0000,0000,,Maestra!
+Dialogue: 0,0:09:33.61,0:09:38.02,Main,Liz,0000,0000,0000,,Ti, fai schifo in allenamento. Va bene\Nqualsiasi cosa che colmi un po' lo scarto!
+Dialogue: 0,0:09:38.02,0:09:39.12,Main,Sitri,0000,0000,0000,,Non sarebbe male.
+Dialogue: 0,0:09:39.43,0:09:43.76,Main,Sitri,0000,0000,0000,,Magari qualcosa in grado di aumentare\Nle tue capacità fisiche.
+Dialogue: 0,0:09:44.08,0:09:46.27,Main,Tino,0000,0000,0000,,M-Ma maestra!
+Dialogue: 0,0:09:46.27,0:09:49.49,Main,Tino,0000,0000,0000,,Gli hunter che si affidano alle reliquie\Nvengono derisi perché sono inespe—
+Dialogue: 0,0:09:49.49,0:09:50.27,Main,Tino,0000,0000,0000,,Ah!
+Dialogue: 0,0:09:51.02,0:09:55.27,Main,Liz,0000,0000,0000,,Sei un rifiuto che è scappato\Nda un sand rabbit di merda!
+Dialogue: 0,0:09:55.27,0:09:58.84,Main,Liz,0000,0000,0000,,Sul serio vorresti dire\Nche non sei inesperta?!
+Dialogue: 0,0:09:58.84,0:10:00.71,Main,Tino,0000,0000,0000,,Sitri?!
+Dialogue: 0,0:10:00.71,0:10:02.78,Main,Sitri,0000,0000,0000,,Scusa, gliel'ho detto io.
+Dialogue: 0,0:10:03.16,0:10:06.44,Main,Tino,0000,0000,0000,,Avevi promesso che non l'avresti fatto!
+Dialogue: 0,0:10:06.44,0:10:11.03,Italics,Krai(M),0000,0000,0000,,Hanno ragione. Forse Tino ha bisogno\Ndi qualcosa che la renda più forte.
+Dialogue: 0,0:10:11.33,0:10:13.34,Main,Krai,0000,0000,0000,,Allora proviamo qualcosina.
+Dialogue: 0,0:10:13.34,0:10:14.55,Main,Tino,0000,0000,0000,,Capo?
+Dialogue: 0,0:10:14.55,0:10:18.55,Main,Krai,0000,0000,0000,,Ho proprio ciò che serve\Nper aumentare le tue capacità fisiche.
+Dialogue: 0,0:10:18.55,0:10:21.31,Main,Tino,0000,0000,0000,,Oh, m-meno male.\NAllora accetto vole—
+Dialogue: 0,0:10:23.15,0:10:24.61,Main,Sitri,0000,0000,0000,,Ah, quella.
+Dialogue: 0,0:10:24.61,0:10:25.81,Main,Liz,0000,0000,0000,,Dacci dentro, Ti!
+Dialogue: 0,0:10:25.81,0:10:29.31,Main,Tino,0000,0000,0000,,No, ecco... Capo, io...
+Dialogue: 0,0:10:29.60,0:10:31.98,Main,Krai,0000,0000,0000,,Non sarà bellissima, ma è efficace.
+Dialogue: 0,0:10:31.98,0:10:33.82,Main,Krai,0000,0000,0000,,Quella ragazzina nobile\Nera diventata così forte
+Dialogue: 0,0:10:33.82,0:10:36.31,Main,Krai,0000,0000,0000,,che quasi batteva persino Ark e compagnia.
+Dialogue: 0,0:10:36.31,0:10:41.42,Main,Tino,0000,0000,0000,,C-Capo, ce la metterò tutta\Ne diventerò forte senza aiuti.
+Dialogue: 0,0:10:41.42,0:10:43.86,Main,Tino,0000,0000,0000,,Perciò la prego,\Nnon quell'inquietante ma—
+Dialogue: 0,0:10:43.86,0:10:45.86,Main Top,Tino,0000,0000,0000,,Vi prego, no!
+Dialogue: 0,0:10:44.31,0:10:47.54,Main,Mask,0000,0000,0000,,Oh, carne fresca?
+Dialogue: 0,0:10:47.54,0:10:50.98,Main,Mask,0000,0000,0000,,L'aroma di uno spirito\Nincredibilmente forte.
+Dialogue: 0,0:10:50.98,0:10:54.52,Main,Mask,0000,0000,0000,,Scatena la tua furia,\Nil tuo potere nascosto!
+Dialogue: 0,0:10:52.32,0:10:55.33,Main Top,Tino,0000,0000,0000,,Capo, è sicuramente maledetta!
+Dialogue: 0,0:10:55.33,0:11:00.21,Main Top,Tino,0000,0000,0000,,Qualcuno mi aiuti!\NMaestra, lasciami andare!
+Dialogue: 0,0:10:58.70,0:11:00.98,Main,Krai,0000,0000,0000,,Tranquilla, non farà male.
+Dialogue: 0,0:11:00.21,0:11:02.51,Main Top,Liz,0000,0000,0000,,Nooo!
+Dialogue: 0,0:11:00.98,0:11:03.99,Main,Mask,0000,0000,0000,,Io faccio sì che l'essere umano si evolva!
+Dialogue: 0,0:11:02.86,0:11:04.34,Main Top,Tino,0000,0000,0000,,Che schifo!
+Dialogue: 0,0:11:04.35,0:11:05.45,Main,Sitri,0000,0000,0000,,Divertiti.
+Dialogue: 0,0:11:04.86,0:11:05.63,Overlap,Liz,0000,0000,0000,,Vai!
+Dialogue: 0,0:11:05.63,0:11:06.34,Main,Tino,0000,0000,0000,,Eh?
+Dialogue: 0,0:11:06.34,0:11:06.95,Italics,Tino,0000,0000,0000,,Che schifo!
+Dialogue: 0,0:11:06.95,0:11:08.34,Italics,Tino,0000,0000,0000,,Schifo... Schifo...
+Dialogue: 0,0:11:12.31,0:11:13.35,Main,Sitri,0000,0000,0000,,Oh...
+Dialogue: 0,0:11:13.72,0:11:15.63,Main,Krai,0000,0000,0000,,Tino, come ti senti?
+Dialogue: 0,0:11:23.53,0:11:26.12,Main,Tino,0000,0000,0000,,Pensavo...
+Dialogue: 0,0:11:26.12,0:11:30.99,Main,Tino,0000,0000,0000,,Non siete un po' troppo intime\Ncol mio capo?
+Dialogue: 0,0:11:31.32,0:11:34.17,Main,Tino,0000,0000,0000,,Né la nanerottola
+Dialogue: 0,0:11:34.17,0:11:37.74,Main,Tino,0000,0000,0000,,né la megera che complotta...
+Dialogue: 0,0:11:37.74,0:11:40.47,Main,Tino,0000,0000,0000,,sono degne del capo!
+Dialogue: 0,0:11:40.47,0:11:41.50,Main,Tino,0000,0000,0000,,Sparite!
+Dialogue: 0,0:11:41.50,0:11:43.87,Main,Liz,0000,0000,0000,,Oh, quindi è così.
+Dialogue: 0,0:11:43.87,0:11:45.50,Main,Sitri,0000,0000,0000,,Ah, piccola Ti...
+Dialogue: 0,0:11:48.33,0:11:51.44,Main,Krai,0000,0000,0000,,Sei impazzita... {\i1}Crazy{\i0} Tino!
+Dialogue: 0,0:11:54.68,0:11:56.65,Main,Gark,0000,0000,0000,,Adesso basta, Krai!
+Dialogue: 0,0:11:56.94,0:11:59.38,Main,Gark,0000,0000,0000,,Ti ho detto che è\Npiù importante del solito!
+Dialogue: 0,0:11:59.38,0:12:01.71,Main,Krai,0000,0000,0000,,Ma non è quello che dici sempre?
+Dialogue: 0,0:12:01.71,0:12:03.90,Main,Krai,0000,0000,0000,,E poi sono molto impegnato.
+Dialogue: 0,0:12:03.90,0:12:05.88,Main,Krai,0000,0000,0000,,Non te lo dico sempre?
+Dialogue: 0,0:12:07.27,0:12:09.92,Main,Gark,0000,0000,0000,,La casata Gladis vuole te\Nper un incarico.
+Dialogue: 0,0:12:10.56,0:12:14.49,Main,Gark,0000,0000,0000,,È per il conte Gladis in persona,\Ne tutti sanno che odia gli hunter.
+Dialogue: 0,0:12:14.49,0:12:17.84,Main,Gark,0000,0000,0000,,Voglio coltivare un rapporto con lui\Nanche per l'Associazione.
+Dialogue: 0,0:12:18.54,0:12:22.03,Main,Gark,0000,0000,0000,,L'incarico sembra piuttosto pericoloso,\Nma la ricompensa è adeguata.
+Dialogue: 0,0:12:22.67,0:12:23.55,Main,Gark,0000,0000,0000,,Accettalo.
+Dialogue: 0,0:12:23.55,0:12:26.06,Main,Krai,0000,0000,0000,,Non può farlo qualcun altro?
+Dialogue: 0,0:12:26.40,0:12:28.54,Main,Gark,0000,0000,0000,,Ti ho detto che vogliono te!
+Dialogue: 0,0:12:28.54,0:12:32.30,Main,Krai,0000,0000,0000,,Sì, però credo sia meglio\Nche se ne occupi Ark.
+Dialogue: 0,0:12:32.80,0:12:35.80,Main,Gark,0000,0000,0000,,Non hai accettato alcun lavoro\Nquesto semestre.
+Dialogue: 0,0:12:35.80,0:12:38.15,Main,Gark,0000,0000,0000,,Sai che c'è una quota da raggiungere, no?
+Dialogue: 0,0:12:38.15,0:12:39.06,Main,Krai,0000,0000,0000,,Mmm?
+Dialogue: 0,0:12:39.36,0:12:43.87,Main,Kaina,0000,0000,0000,,Se non accetti alcun incarico\Nper tre semestri di fila sarai espulso.
+Dialogue: 0,0:12:43.87,0:12:46.55,Main,Krai,0000,0000,0000,,Oh, e sono a—
+Dialogue: 0,0:12:46.55,0:12:48.82,Main,Gark,0000,0000,0000,,Sei a metà del terzo semestre!
+Dialogue: 0,0:12:48.82,0:12:51.87,Main,Gark,0000,0000,0000,,Verrai espulso tra tre mesi!
+Dialogue: 0,0:12:51.87,0:12:57.09,Main,Kaina,0000,0000,0000,,Non è che tu non abbia fatto nulla,\Nnoi lo sappiamo.
+Dialogue: 0,0:12:57.36,0:13:00.48,Main,Gark,0000,0000,0000,,Ad esempio col caso\Ndella Tana del Lupo Bianco,
+Dialogue: 0,0:13:00.48,0:13:02.58,Main,Gark,0000,0000,0000,,ma lasci sempre il merito agli altri.
+Dialogue: 0,0:13:02.90,0:13:07.41,Main,Gark,0000,0000,0000,,È inammissibile che un livello 8 venga\Nespulso per non aver raggiunto la quota!
+Dialogue: 0,0:13:07.41,0:13:11.84,Italics,Krai(M),0000,0000,0000,,Lasciare il merito agli altri?\NIn realtà non ho fatto un bel niente.
+Dialogue: 0,0:13:12.08,0:13:13.18,Main,Gark,0000,0000,0000,,Non c'è tempo.
+Dialogue: 0,0:13:13.18,0:13:16.48,Main,Gark,0000,0000,0000,,Prendi la lettera e dirigiti\Nal feudo dei Gladis, su a nord.
+Dialogue: 0,0:13:16.48,0:13:18.64,Main,Gark,0000,0000,0000,,Manderò Chloe insieme a te.
+Dialogue: 0,0:13:19.22,0:13:21.74,Main,Krai,0000,0000,0000,,Non che abbia deciso di accettare...
+Dialogue: 0,0:13:22.21,0:13:24.42,Main,Krai,0000,0000,0000,,ma verrò a prenderla\Nquando sarò pronto.
+Dialogue: 0,0:13:25.75,0:13:27.99,Italics,Krai(M),0000,0000,0000,,Aaah, parlano di quote e cose del genere.
+Dialogue: 0,0:13:27.99,0:13:30.28,Italics,Krai(M),0000,0000,0000,,Ma so già che se hanno richiesto me\Nsarà una seccatura.
+Dialogue: 0,0:13:30.28,0:13:32.66,Italics,Krai(M),0000,0000,0000,,Non c'è un modo per farlo fare ad Ark?
+Dialogue: 0,0:13:32.66,0:13:34.58,Main,Artbaran,0000,0000,0000,,Da quanto tempo, Krai.
+Dialogue: 0,0:13:35.24,0:13:38.25,Main,Krai,0000,0000,0000,,Già, è davvero... da parecchio.
+Dialogue: 0,0:13:39.73,0:13:41.06,Italics,Krai(M),0000,0000,0000,,Eh? Ma chi sono?
+Dialogue: 0,0:13:41.06,0:13:43.08,Main,Artbaran,0000,0000,0000,,Vorremmo parlarti.
+Dialogue: 0,0:13:43.08,0:13:45.26,Main,Mary,0000,0000,0000,,Non ci vorrà molto.
+Dialogue: 0,0:13:45.26,0:13:47.68,Italics,Krai(M),0000,0000,0000,,Quindi, in sostanza...
+Dialogue: 0,0:13:48.16,0:13:49.26,Italics,Krai(M),0000,0000,0000,,chi siete?!
+Dialogue: 0,0:13:51.00,0:13:53.27,Main,Artbaran,0000,0000,0000,,Andrò dritto al punto.
+Dialogue: 0,0:13:53.27,0:13:55.89,Main,Artbaran,0000,0000,0000,,Lascia perdere questo caso.
+Dialogue: 0,0:13:55.89,0:14:00.58,Main,Artbaran,0000,0000,0000,,È vero che catturando Noctus Cochlear\Nti sei avvicinato al livello 9.
+Dialogue: 0,0:14:00.58,0:14:05.13,Main,Artbaran,0000,0000,0000,,Tuttavia, in origine\NAkasha era una nostra preda.
+Dialogue: 0,0:14:05.13,0:14:08.79,Main,Artbaran,0000,0000,0000,,Eliminare anche chi è rimasto\Nsarebbe contro ogni logica.
+Dialogue: 0,0:14:08.79,0:14:10.40,Main,Artbaran,0000,0000,0000,,Non sei d'accordo?
+Dialogue: 0,0:14:11.50,0:14:14.25,Italics,Krai(M),0000,0000,0000,,Non ho proprio idea\Ndi cosa tu stia parlando.
+Dialogue: 0,0:14:14.99,0:14:18.59,Italics,Krai(M),0000,0000,0000,,Ma seriamente,\Nsi può sapere chi siete voi due?
+Dialogue: 0,0:14:17.02,0:14:20.14,Main Top,Mary,0000,0000,0000,,Arty, sei troppo provocatorio.
+Dialogue: 0,0:14:20.14,0:14:22.20,Main,Artbaran,0000,0000,0000,,Mary, dubito fortemente che noi due
+Dialogue: 0,0:14:22.20,0:14:26.09,Main,Artbaran,0000,0000,0000,,avremmo qualche possibilità se\Nnegoziassimo col geniale Mille Trucchi.
+Dialogue: 0,0:14:26.09,0:14:27.74,Main Top,Mary,0000,0000,0000,,Però...
+Dialogue: 0,0:14:26.78,0:14:28.69,Italics,Krai(M),0000,0000,0000,,Questa torta è buonissima.
+Dialogue: 0,0:14:27.74,0:14:28.71,Main Top,Artbaran,0000,0000,0000,,Krai.
+Dialogue: 0,0:14:29.17,0:14:33.18,Main,Artbaran,0000,0000,0000,,È possibile che il direttore Gark\Nstia pensando a un cambio generazionale.
+Dialogue: 0,0:14:33.45,0:14:36.06,Main,Artbaran,0000,0000,0000,,Sono conscio dei costanti progressi\Ndei Dolenti,
+Dialogue: 0,0:14:36.06,0:14:39.76,Main,Artbaran,0000,0000,0000,,ma tu hai meno esperienza\Nrispetto agli altri livelli 8.
+Dialogue: 0,0:14:39.76,0:14:41.25,Italics,Krai(M),0000,0000,0000,,Anche il tè è delizioso.
+Dialogue: 0,0:14:41.25,0:14:43.18,Main,Artbaran,0000,0000,0000,,Se ora salissi al livello 9,
+Dialogue: 0,0:14:43.51,0:14:45.41,Main,Artbaran,0000,0000,0000,,ci faremmo una figuraccia.
+Dialogue: 0,0:14:45.41,0:14:47.86,Main,Krai,0000,0000,0000,,Sì, hai proprio ragione, Arty.
+Dialogue: 0,0:14:51.68,0:14:53.67,Main,Krai,0000,0000,0000,,E va bene, lascerò perdere.
+Dialogue: 0,0:14:53.67,0:14:55.03,Main,Mary,0000,0000,0000,,Dici sul serio?!
+Dialogue: 0,0:14:55.03,0:14:55.69,Main,Krai,0000,0000,0000,,Sì.
+Dialogue: 0,0:14:55.94,0:15:01.25,Main,Krai,0000,0000,0000,,Tanto per cominciare, non mi interessano\Nné quei rimasugli né il livello 9.
+Dialogue: 0,0:15:01.25,0:15:03.95,Main,Krai,0000,0000,0000,,Mi interessa molto di più questa torta.
+Dialogue: 0,0:15:03.95,0:15:08.06,Main,Mary,0000,0000,0000,,Uhm, credevo di aver sentito\Nche non ti piacciono i dolci.
+Dialogue: 0,0:15:08.06,0:15:10.38,Main,Krai,0000,0000,0000,,Non è bene essere schizzinosi.
+Dialogue: 0,0:15:10.98,0:15:14.89,Italics,Krai(M),0000,0000,0000,,Sitri o Liz staranno\Ndi sicuro facendo qualcosa.
+Dialogue: 0,0:15:14.89,0:15:17.22,Italics,Krai(M),0000,0000,0000,,Mi scuserò con loro più tardi.
+Dialogue: 0,0:15:17.22,0:15:19.57,Main,Artbaran,0000,0000,0000,,Grazie infinite, Krai.
+Dialogue: 0,0:15:19.57,0:15:22.00,Main,Artbaran,0000,0000,0000,,Meno male che siamo venuti\Na chiedertelo direttamente.
+Dialogue: 0,0:15:22.67,0:15:23.73,Main,Artbaran,0000,0000,0000,,Che volete?
+Dialogue: 0,0:15:23.73,0:15:25.58,Main,Arnold,0000,0000,0000,,Da voi due nulla.
+Dialogue: 0,0:15:25.58,0:15:27.97,Main,Arnold,0000,0000,0000,,Siamo qui per quest'uomo.
+Dialogue: 0,0:15:28.23,0:15:30.07,Main,Arnold,0000,0000,0000,,Ci rincontriamo, Mille Trucchi.
+Dialogue: 0,0:15:31.48,0:15:34.12,Main,Krai,0000,0000,0000,,Ehm... Voi chi sareste?
+Dialogue: 0,0:15:34.12,0:15:35.36,Main,Arnold,0000,0000,0000,,Bastardo!
+Dialogue: 0,0:15:35.36,0:15:36.86,Main,Juster,0000,0000,0000,,Come osi?!
+Dialogue: 0,0:15:36.86,0:15:38.73,Main,Krai,0000,0000,0000,,Stavo scherzando!
+Dialogue: 0,0:15:38.73,0:15:40.50,Main,Krai,0000,0000,0000,,Ma sapete bene che vi affronterò
+Dialogue: 0,0:15:40.50,0:15:43.82,Main,Krai,0000,0000,0000,,solo dopo che avrete sconfitto\Ni membri chiave del nostro clan.
+Dialogue: 0,0:15:42.42,0:15:44.38,Main Top,Juster,0000,0000,0000,,Non ce ne frega!
+Dialogue: 0,0:15:44.38,0:15:47.31,Main,Eigh,0000,0000,0000,,Tu... e quelle donne del tuo gruppo...
+Dialogue: 0,0:15:47.31,0:15:48.88,Main,Eigh,0000,0000,0000,,Non vi perdoneremo mai!
+Dialogue: 0,0:15:49.38,0:15:51.95,Main,Arnold,0000,0000,0000,,Cominceremo da te, Mille Trucchi!
+Dialogue: 0,0:15:52.93,0:15:54.94,Main,Artbaran,0000,0000,0000,,Io non lo farei, bifolco.
+Dialogue: 0,0:15:55.39,0:15:57.61,Main,Artbaran,0000,0000,0000,,Lasciate in pace il nostro ospite.
+Dialogue: 0,0:15:58.15,0:16:00.42,Main,Eigh,0000,0000,0000,,Eh? Vedi di non interferire!
+Dialogue: 0,0:16:00.42,0:16:03.90,Main,Artbaran,0000,0000,0000,,Krai, questo è per scusarmi\Ndella mia scortesia.
+Dialogue: 0,0:16:03.90,0:16:05.70,Main,Artbaran,0000,0000,0000,,Ce ne occuperemo noi.
+Dialogue: 0,0:16:05.70,0:16:07.52,Main,Krai,0000,0000,0000,,Ah? Eh?
+Dialogue: 0,0:16:07.52,0:16:10.64,Main,Artbaran,0000,0000,0000,,Scolpitevelo in quei minuscoli cervelli.
+Dialogue: 0,0:16:11.28,0:16:13.89,Main,Artbaran,0000,0000,0000,,Il mio nome è Artbaran Henning.
+Dialogue: 0,0:16:13.89,0:16:16.21,Main,Artbaran,0000,0000,0000,,Sono un membro di Hidden Curse.
+Dialogue: 0,0:16:16.21,0:16:18.16,Main,Mary,0000,0000,0000,,Anch'io, e mi chiamo Mary Auden.
+Dialogue: 0,0:16:20.49,0:16:22.20,Main,Arnold,0000,0000,0000,,Hidden Curse...
+Dialogue: 0,0:16:22.20,0:16:26.92,Main,Eigh,0000,0000,0000,,Il clan di maghi guidato da Inferno\NAbissale, la maga più forte della città?!
+Dialogue: 0,0:16:26.92,0:16:27.89,Main,Krai,0000,0000,0000,,Ah!
+Dialogue: 0,0:16:28.99,0:16:29.91,Main,Krai,0000,0000,0000,,Ehm, Arty.
+Dialogue: 0,0:16:29.91,0:16:31.43,Main,Artbaran,0000,0000,0000,,Sì...
+Dialogue: 0,0:16:32.25,0:16:34.81,Main,Krai,0000,0000,0000,,Ti spiace se vado al bagno?
+Dialogue: 0,0:16:38.43,0:16:40.02,Italics,Krai(M),0000,0000,0000,,Giusto.
+Dialogue: 0,0:16:40.02,0:16:41.42,Italics,Krai(M),0000,0000,0000,,Hidden Curse.
+Dialogue: 0,0:16:41.42,0:16:44.18,Italics,Krai(M),0000,0000,0000,,Sapevo di averli già visti\Nda qualche parte.
+Dialogue: 0,0:16:44.43,0:16:46.35,Italics,Krai(M),0000,0000,0000,,Arnold e simili sono una cosa,
+Dialogue: 0,0:16:46.35,0:16:48.41,Italics,Krai(M),0000,0000,0000,,ma se finisco invischiato\Ncon Inferno Abissale,
+Dialogue: 0,0:16:48.41,0:16:50.44,Italics,Krai(M),0000,0000,0000,,potrebbe incenerire l'intero clan...
+Dialogue: 0,0:16:50.44,0:16:52.69,Italics,Krai(M),0000,0000,0000,,Meglio andare dritto a casa, comunque.
+Dialogue: 0,0:16:53.06,0:16:54.58,Main,Girl1,0000,0000,0000,,Ehi, ma quello è...
+Dialogue: 0,0:16:54.58,0:16:55.69,Main,Girl2,0000,0000,0000,,Aspetta, sul serio?
+Dialogue: 0,0:16:55.69,0:16:57.55,Main,Krai,0000,0000,0000,,Prima la richiesta diretta, poi la quota!
+Dialogue: 0,0:16:57.55,0:17:00.90,Main,Krai,0000,0000,0000,,E come se non bastasse\Nmi imbatto negli Hidden Curse!
+Dialogue: 0,0:16:59.82,0:17:00.90,Main Top,Girl3,0000,0000,0000,,Mammina!
+Dialogue: 0,0:17:00.90,0:17:01.70,Main Top,Mom,0000,0000,0000,,Non guardare!
+Dialogue: 0,0:17:01.97,0:17:03.48,Italics,Krai(M),0000,0000,0000,,Quando è troppo è troppo.
+Dialogue: 0,0:17:03.48,0:17:04.71,Italics,Krai(M),0000,0000,0000,,Io sono impegnato!
+Dialogue: 0,0:17:05.13,0:17:08.86,Italics,Krai(M),0000,0000,0000,,Voglio padroneggiare Miraggio Danzante\Nquanto prima!
+Dialogue: 0,0:17:08.86,0:17:10.36,Main,Girl1,0000,0000,0000,,Quello sarebbe l'aspetto di Ark?
+Dialogue: 0,0:17:10.36,0:17:11.72,Main,Girl2,0000,0000,0000,,Non ne sarei così sicura...
+Dialogue: 0,0:17:11.72,0:17:13.51,Main,Girl4,0000,0000,0000,,Luccicava.
+Dialogue: 0,0:17:13.97,0:17:15.91,Main,All,0000,0000,0000,,Allora immagino fosse Ark.
+Dialogue: 0,0:17:15.91,0:17:17.18,Main,Krai,0000,0000,0000,,Sono a casa.
+Dialogue: 0,0:17:17.97,0:17:20.22,Main,Eva,0000,0000,0000,,Ce l'hai fatta, Krai!
+Dialogue: 0,0:17:20.22,0:17:21.70,Main,Krai,0000,0000,0000,,Eh? Che cosa?
+Dialogue: 0,0:17:21.70,0:17:25.24,Main,Eva,0000,0000,0000,,Hai finalmente ricevuto un invito\Nper il Raduno delle Lame Bianche!
+Dialogue: 0,0:17:25.24,0:17:25.73,Main,Krai,0000,0000,0000,,Come?
+Dialogue: 0,0:17:25.98,0:17:27.96,Main,Eva,0000,0000,0000,,Sarà tra tre settimane,
+Dialogue: 0,0:17:27.96,0:17:32.23,Main,Eva,0000,0000,0000,,si tratta di un prestigioso evento\Nche l'Imperatore organizza per gli hunter!
+Dialogue: 0,0:17:32.75,0:17:34.24,Italics,Krai(M),0000,0000,0000,,Questa è una giornata maledetta.
+Dialogue: 0,0:17:34.24,0:17:39.75,Main,Eva,0000,0000,0000,,Vengono invitati solo gli hunter\Ndi livello più alto e i cavalieri d'élite!
+Dialogue: 0,0:17:40.29,0:17:42.99,Italics,Krai(M),0000,0000,0000,,Sembra una rottura. Non ci andrò mai.
+Dialogue: 0,0:17:43.26,0:17:46.02,Main,Eva,0000,0000,0000,,In giro dicevano che\Ni Dolenti venivano esclusi
+Dialogue: 0,0:17:46.02,0:17:48.52,Main,Eva,0000,0000,0000,,perché non hanno\Nuna buona reputazione.
+Dialogue: 0,0:17:48.82,0:17:51.50,Italics,Krai(M),0000,0000,0000,,Fuggirò. Verso un posto lontano!
+Dialogue: 0,0:17:51.50,0:17:55.25,Main,Eva,0000,0000,0000,,L'Imperatore ti ha infine riconosciuto,\NKrai!
+Dialogue: 0,0:17:56.00,0:17:58.21,Main,Krai,0000,0000,0000,,Io vado in vacanza.
+Dialogue: 0,0:17:58.21,0:17:59.11,Main,Eva,0000,0000,0000,,Prego?
+Dialogue: 0,0:17:59.11,0:18:00.75,Main,Krai,0000,0000,0000,,Al Raduno delle Lame Bianche...
+Dialogue: 0,0:18:01.14,0:18:03.12,Main,Krai,0000,0000,0000,,ci andrò se faccio in tempo.
+Dialogue: 0,0:18:05.75,0:18:06.58,Main,Eva,0000,0000,0000,,Come?
+Dialogue: 0,0:18:07.85,0:18:09.25,Main,Liz,0000,0000,0000,,In vacanza?!
+Dialogue: 0,0:18:09.25,0:18:10.77,Main,Liz,0000,0000,0000,,Certo che ci vengo!
+Dialogue: 0,0:18:11.05,0:18:12.14,Main,Liz,0000,0000,0000,,Quando partiamo?
+Dialogue: 0,0:18:12.14,0:18:13.39,Main,Liz,0000,0000,0000,,Quante persone ammazziamo?
+Dialogue: 0,0:18:13.39,0:18:14.93,Main,Krai,0000,0000,0000,,Partiamo oggi.
+Dialogue: 0,0:18:14.93,0:18:16.97,Main,Krai,0000,0000,0000,,Verrà solo chi ne ha il tempo.
+Dialogue: 0,0:18:16.97,0:18:18.83,Main,Krai,0000,0000,0000,,Ah, e non uccideremo nessuno.
+Dialogue: 0,0:18:18.83,0:18:19.88,Main,Liz,0000,0000,0000,,Dici sul serio?!
+Dialogue: 0,0:18:19.88,0:18:21.77,Main,Sitri,0000,0000,0000,,Qual è la destinazione?
+Dialogue: 0,0:18:21.77,0:18:26.95,Main,Krai,0000,0000,0000,,Mmm, da qualche parte in cui restare\Nalmeno tre settimane, viaggio incluso.
+Dialogue: 0,0:18:26.95,0:18:28.04,Main,Krai,0000,0000,0000,,Oh, ci sono!
+Dialogue: 0,0:18:28.04,0:18:30.45,Main,Krai,0000,0000,0000,,Approfittiamone per vederci\Ncon Luke e gli altri!
+Dialogue: 0,0:18:30.45,0:18:32.29,Main,Krai,0000,0000,0000,,Perciò ci dirigeremo al Night Palace!
+Dialogue: 0,0:18:32.29,0:18:33.77,Main,Liz,0000,0000,0000,,Bell'idea!
+Dialogue: 0,0:18:33.77,0:18:36.80,Main,Sitri,0000,0000,0000,,L'indagine riguardo Akasha\Nperò è ancora...
+Dialogue: 0,0:18:36.80,0:18:38.79,Main,Krai,0000,0000,0000,,Aka... Oh!
+Dialogue: 0,0:18:38.79,0:18:41.64,Flashback Top,Artbaran,0000,0000,0000,,Tuttavia, in origine,\NAkasha era una nostra blabla.
+Dialogue: 0,0:18:40.37,0:18:43.35,Italics,Krai(M),0000,0000,0000,,Ecco di che parlavano Arty\Ne quella ragazza!
+Dialogue: 0,0:18:41.64,0:18:43.81,Flashback Top,Mary,0000,0000,0000,,Akasha blabla...
+Dialogue: 0,0:18:44.07,0:18:46.64,Main,Krai,0000,0000,0000,,Ho chiesto agli Hidden Curse\Ndi occuparsene.
+Dialogue: 0,0:18:46.64,0:18:47.30,Main,Sitri,0000,0000,0000,,Eh?!
+Dialogue: 0,0:18:47.30,0:18:49.11,Main,Liz,0000,0000,0000,,Degno del nostro Krai!
+Dialogue: 0,0:18:49.11,0:18:51.31,Main,Sitri,0000,0000,0000,,Scusa per aver posto il problema.
+Dialogue: 0,0:18:52.59,0:18:56.09,Main,Liz,0000,0000,0000,,È passato un po' dall'ultima volta che\Nabbiamo lasciato la capitale con Krai!
+Dialogue: 0,0:18:56.09,0:18:57.78,Main,Liz,0000,0000,0000,,Possiamo portare anche Ti?
+Dialogue: 0,0:18:57.78,0:19:00.06,Main,Sitri,0000,0000,0000,,E io posso portare Killiam e Drink?
+Dialogue: 0,0:19:00.06,0:19:02.57,Main,Krai,0000,0000,0000,,Sì, non c'è problema per me.
+Dialogue: 0,0:19:03.86,0:19:05.80,Main,Liz,0000,0000,0000,,State a sentire!
+Dialogue: 0,0:19:05.80,0:19:09.42,Main,Liz,0000,0000,0000,,Krai partirà per andare in vacanza.
+Dialogue: 0,0:19:09.42,0:19:11.58,Main,Liz,0000,0000,0000,,Chi vuole venire con noi?
+Dialogue: 0,0:19:13.83,0:19:14.86,Main,Lyle,0000,0000,0000,,Aaah!
+Dialogue: 0,0:19:14.86,0:19:15.84,Main,Leseph,0000,0000,0000,,Lyle!
+Dialogue: 0,0:19:16.21,0:19:19.34,Main,Lyle,0000,0000,0000,,Mi spiace, Krai!\NIl mio stomaco, all'improvviso...
+Dialogue: 0,0:19:19.34,0:19:22.34,Main,Women,0000,0000,0000,,Domani c'è il matrimonio di mia sorella!
+Dialogue: 0,0:19:22.34,0:19:24.30,Main,Guy,0000,0000,0000,,Io ho il funerale di mia nonna!
+Dialogue: 0,0:19:24.30,0:19:26.51,Main,Guy2,0000,0000,0000,,Io ho appuntamento col dentista!
+Dialogue: 0,0:19:26.51,0:19:27.70,Main,Liz,0000,0000,0000,,Come?
+Dialogue: 0,0:19:27.70,0:19:30.47,Main,Krai,0000,0000,0000,,Beh, dai, non possiamo mica forzarli.
+Dialogue: 0,0:19:30.47,0:19:34.30,Italics,Krai(M),0000,0000,0000,,Se fosse venuto l'intero clan\Nsarebbe stato migliore come pretesto,
+Dialogue: 0,0:19:34.30,0:19:37.31,Italics,Krai(M),0000,0000,0000,,ma far partecipare troppe persone\Nsarebbe anche...
+Dialogue: 0,0:19:41.49,0:19:43.60,Main,Liz,0000,0000,0000,,Ti! Svegliati!
+Dialogue: 0,0:19:43.60,0:19:44.70,Main,Tino,0000,0000,0000,,Maestra!
+Dialogue: 0,0:19:44.70,0:19:49.11,Main,Tino,0000,0000,0000,,Non è come pensi! Non ero in me\Nquando la maschera ha detto quelle cose!
+Dialogue: 0,0:19:49.11,0:19:54.60,Main,Tino,0000,0000,0000,,Io non volevo!\NDimenticalo, ti prego, ti prego, ti prego!
+Dialogue: 0,0:19:49.96,0:19:50.99,Main Top,Liz,0000,0000,0000,,Roba da matti.
+Dialogue: 0,0:19:51.99,0:19:54.63,Main Top,Liz,0000,0000,0000,,Guarda che non importa a nessuno!
+Dialogue: 0,0:19:58.27,0:20:00.13,Main,Liz,0000,0000,0000,,Avanti, preparati.
+Dialogue: 0,0:20:00.13,0:20:02.09,Main,Liz,0000,0000,0000,,Andiamo in vacanza con Krai!
+Dialogue: 0,0:20:02.43,0:20:03.65,Main,Tino,0000,0000,0000,,In vacanza?
+Dialogue: 0,0:20:03.65,0:20:04.84,Main,Tino,0000,0000,0000,,Col capo?!
+Dialogue: 0,0:20:05.13,0:20:06.57,Main,Tino,0000,0000,0000,,N-Non posso!
+Dialogue: 0,0:20:06.57,0:20:08.32,Main,Tino,0000,0000,0000,,Morirei dall'imbarazzo!
+Dialogue: 0,0:20:08.32,0:20:10.72,Main,Tino,0000,0000,0000,,E poi non sarebbe una vacanza...
+Dialogue: 0,0:20:09.25,0:20:10.72,Overlap,Liz,0000,0000,0000,,Ti darò 5 minuti.
+Dialogue: 0,0:20:11.14,0:20:16.34,Main,Liz,0000,0000,0000,,Se non ti prepari, ti trascinerò da Krai\Nper quei capelli spettinati.
+Dialogue: 0,0:20:18.54,0:20:22.27,Main,Sitri,0000,0000,0000,,Loro tre ci daranno una mano\Ndurante la vacanza.
+Dialogue: 0,0:20:22.27,0:20:24.77,Main,Sitri,0000,0000,0000,,Su, salutate Krai.
+Dialogue: 0,0:20:29.03,0:20:30.04,Main,Sitri,0000,0000,0000,,Click.
+Dialogue: 0,0:20:34.67,0:20:36.03,Main,Sitri,0000,0000,0000,,Salutate.
+Dialogue: 0,0:20:36.03,0:20:38.84,Main,Black,0000,0000,0000,,M-Mi chiamo Nero.\NSono brava a uccidere.
+Dialogue: 0,0:20:38.84,0:20:41.14,Main,White,0000,0000,0000,,Bianco. Ammazzerò qualsiasi cosa!
+Dialogue: 0,0:20:41.14,0:20:43.55,Main,Gray,0000,0000,0000,,Grigio.\NLa salute è la cosa più importante!
+Dialogue: 0,0:20:43.55,0:20:45.90,Main,All,0000,0000,0000,,È un piacere conoscerla!
+Dialogue: 0,0:20:45.90,0:20:48.06,Main,Krai,0000,0000,0000,,Ah... Piacere mio...
+Dialogue: 0,0:20:48.43,0:20:49.62,Main,Krai,0000,0000,0000,,Sono tuoi amici?
+Dialogue: 0,0:20:49.62,0:20:51.32,Main,Sitri,0000,0000,0000,,Più degli aiutanti.
+Dialogue: 0,0:20:50.57,0:20:53.55,Main Top,Tino,0000,0000,0000,,Maestra! Non posso farlo!
+Dialogue: 0,0:20:53.55,0:20:57.01,Main,Tino,0000,0000,0000,,Non sarà una vacanza!\NDi sicuro ci saranno 1.000 prove!
+Dialogue: 0,0:20:57.01,0:20:58.06,Main,Liz,0000,0000,0000,,Chiudi il becco!
+Dialogue: 0,0:20:58.69,0:21:00.65,Main,Liz,0000,0000,0000,,Ehilà, Krai.
+Dialogue: 0,0:21:00.65,0:21:02.29,Main,Liz,0000,0000,0000,,Ho portato anche Ti!
+Dialogue: 0,0:21:02.29,0:21:04.10,Main Top,Tino,0000,0000,0000,,Eh?! Ma, ma...
+Dialogue: 0,0:21:05.58,0:21:08.37,Main,Sitri,0000,0000,0000,,Su, preparatevi per la partenza.
+Dialogue: 0,0:21:08.37,0:21:09.19,Main,All,0000,0000,0000,,Subito!
+Dialogue: 0,0:21:10.03,0:21:12.99,Main Top,Tino,0000,0000,0000,,Ti prego, ti supplico!
+Dialogue: 0,0:21:10.51,0:21:12.99,Overlap,Liz,0000,0000,0000,,{\an8}Ma insomma, e sta' zitta!
+Dialogue: 0,0:21:12.11,0:21:13.48,Main,Sitri,0000,0000,0000,,Forza, sbrigatevi!
+Dialogue: 0,0:21:13.48,0:21:16.33,Italics,Krai(M),0000,0000,0000,,Eppure... è una vacanza.
+Dialogue: 0,0:21:19.20,0:21:22.08,Main,Eigh,0000,0000,0000,,Mille Trucchi ha lasciato la capitale?!
+Dialogue: 0,0:21:22.33,0:21:24.68,Main,Juster,0000,0000,0000,,Sì, è andato in vacanza, pare.
+Dialogue: 0,0:21:24.68,0:21:27.09,Main,Juster,0000,0000,0000,,Dei testimoni l'hanno visto uscire\Ndal cancello nord su una carrozza.
+Dialogue: 0,0:21:27.09,0:21:28.59,Main,Arnold,0000,0000,0000,,Quello lì...
+Dialogue: 0,0:21:28.59,0:21:31.85,Main,Arnold,0000,0000,0000,,Prima è scappato dal bagno e ora\Ndalla città! Stento a crederci!
+Dialogue: 0,0:21:32.22,0:21:34.18,Main,Arnold,0000,0000,0000,,Procuratevi una carrozza!\NLo inseguiremo all'istante!
+Dialogue: 0,0:21:34.18,0:21:35.01,Main,Both,0000,0000,0000,,Sì!
+Dialogue: 0,0:21:35.71,0:21:37.99,Main,Gark,0000,0000,0000,,Ha già lasciato la capitale?
+Dialogue: 0,0:21:37.99,0:21:39.34,Main,Kaina,0000,0000,0000,,Ecco...
+Dialogue: 0,0:21:39.34,0:21:43.62,Main,Chloe,0000,0000,0000,,È quanto pare è uscito dal cancello nord\Nsenza avvertirci.
+Dialogue: 0,0:21:43.62,0:21:45.94,Main,Chloe,0000,0000,0000,,Parlava di una vacanza...
+Dialogue: 0,0:21:45.94,0:21:50.06,Main,Gark,0000,0000,0000,,Assurdo che definisca vacanza\Nla richiesta di un nobile.
+Dialogue: 0,0:21:50.06,0:21:52.89,Main,Gark,0000,0000,0000,,Aspetta, e la lettera del conte Gladis?!
+Dialogue: 0,0:21:52.89,0:21:53.97,Main,Chloe,0000,0000,0000,,Uhm...
+Dialogue: 0,0:21:53.97,0:21:55.12,Main,Kain,0000,0000,0000,,Oh...
+Dialogue: 0,0:21:55.12,0:21:57.72,Main,Gark,0000,0000,0000,,Chloe, procurati una scorta\Ne inseguilo immediatamente!
+Dialogue: 0,0:21:57.99,0:22:00.63,Main,Gark,0000,0000,0000,,Quella vale anche come\Nprova di identità. Fa' presto!
+Dialogue: 0,0:22:00.63,0:22:01.91,Main,Chloe,0000,0000,0000,,S-Sì!
+Dialogue: 0,0:22:03.57,0:22:07.19,Main,Gilbert,0000,0000,0000,,Siamo gli unici disponibili,\Nvista la richiesta improvvisa.
+Dialogue: 0,0:22:07.19,0:22:08.46,Main,Gilbert,0000,0000,0000,,Ti sta bene?
+Dialogue: 0,0:22:08.81,0:22:10.64,Main,Rhuda,0000,0000,0000,,Sta pure piovendo.
+Dialogue: 0,0:22:10.64,0:22:11.99,Main,Chloe,0000,0000,0000,,Andrete benissimo.
+Dialogue: 0,0:22:11.99,0:22:15.63,Main,Chloe,0000,0000,0000,,Dobbiamo raggiungere Krai e gli altri\Nil prima possibile!
+Dialogue: 0,0:22:16.37,0:22:21.15,Main,Chloe(M),0000,0000,0000,,Ciò detto, viaggiare sulla via principale\Nin così pochi è un rischio.
+Dialogue: 0,0:22:21.62,0:22:23.83,Main,Chloe,0000,0000,0000,,Se qualcuno andasse dalla stessa parte...
+Dialogue: 0,0:22:23.83,0:22:25.39,Main,Arnold,0000,0000,0000,,Se solo sapessi dov'è diretto...
+Dialogue: 0,0:22:25.39,0:22:27.91,Main,Arnold,0000,0000,0000,,... potrei inseguire Mille Trucchi.
+Dialogue: 0,0:22:25.39,0:22:27.91,Overlap,Chloe,0000,0000,0000,,... potrei inseguire Krai.
+Dialogue: 0,0:22:31.90,0:22:33.95,Main,Lyle,0000,0000,0000,,Vacanza un corno.
+Dialogue: 0,0:22:33.95,0:22:35.96,Main,Lyle,0000,0000,0000,,Figurati se ci casco.
+Dialogue: 0,0:22:35.96,0:22:38.28,Main,Lyle,0000,0000,0000,,Scommetto che si tratta\Ndi altre 1.000 prove.
+Dialogue: 0,0:22:38.28,0:22:39.57,Main,Dattara,0000,0000,0000,,Già, hai proprio ragione!
+Dialogue: 0,0:22:39.57,0:22:41.95,Main,Dattara,0000,0000,0000,,Non siamo mica come Liz e gli altri!
+Dialogue: 0,0:22:42.59,0:22:43.67,Main,Dinley,0000,0000,0000,,È terribile!
+Dialogue: 0,0:22:43.67,0:22:47.43,Main,Dinley,0000,0000,0000,,Gli Hidden Curse stanno per iniziare una\Nguerra contro ciò che resta di Akasha!
+Dialogue: 0,0:22:47.43,0:22:49.43,Main,Dinley,0000,0000,0000,,Coinvolgerà anche noi!
+Dialogue: 0,0:22:49.43,0:22:50.93,Overlap,Dinley,0000,0000,0000,,State attenti!
+Dialogue: 0,0:22:49.43,0:22:52.69,Main,Dattara,0000,0000,0000,,Il nostro capo... è in vacanza?
+Dialogue: 0,0:22:52.69,0:22:56.03,Main Top,Lyle,0000,0000,0000,,Ci ha fregati di nuovooo!
+Dialogue: 0,0:22:55.04,0:22:57.72,Narration,Narrator,0000,0000,0000,,Ignaro del caos nella capitale,
+Dialogue: 0,0:22:57.72,0:23:00.96,Narration,Narrator,0000,0000,0000,,il nostro Krai Andrey si dirige a nord.
+Dialogue: 0,0:23:01.42,0:23:04.43,Narration,Narrator,0000,0000,0000,,Vacanza, vacanza,\Nuna vacanza divertente.
+Dialogue: 0,0:23:04.43,0:23:06.17,Narration,Narrator,0000,0000,0000,,Scoprite che succederà\Nnei prossimi episodi!
+Dialogue: 0,0:23:06.17,0:23:06.95,Narration,Narrator,0000,0000,0000,,Non perdeteveli!
+Dialogue: 0,0:23:07.34,0:23:10.55,Italics,Tino(M),0000,0000,0000,,Dice che è una vacanza,\Nma so che ci saranno delle prove.
+Dialogue: 0,0:23:10.55,0:23:12.45,Italics,Tino(M),0000,0000,0000,,Stavolta muoio davvero.
+Dialogue: 0,0:23:12.45,0:23:17.46,Italics,Krai(M),0000,0000,0000,,Se non sbaglio Gark aveva detto che\Nil feudo dei Gladis è a nord...
+Dialogue: 0,0:23:17.81,0:23:20.65,Italics,Krai(M),0000,0000,0000,,Se non mi ci avvicino\Ndovrei essere a posto.
+Dialogue: 0,0:23:20.65,0:23:21.98,Italics,Krai(M),0000,0000,0000,,Già, già.
+Dialogue: 0,0:23:22.95,0:23:24.08,Main Top,Mary,0000,0000,0000,,Arty, Arty, ascolta!
+Dialogue: 0,0:23:22.96,0:23:42.06,EpTitle,sign,0000,0000,0000,,{\fs15\pos(515,355.11)}By: Mary e Arty
+Dialogue: 0,0:23:24.08,0:23:27.79,Main Top,Mary,0000,0000,0000,,So che Mille Trucchi ha preso i suoi amici\Ned è uscito dal cancello nord!
+Dialogue: 0,0:23:27.79,0:23:28.19,Main Top,Arty,0000,0000,0000,,Eh?!
+Dialogue: 0,0:23:28.19,0:23:29.46,Main Top,Mary,0000,0000,0000,,Ma c'è di più! Senti!
+Dialogue: 0,0:23:29.46,0:23:32.14,Main Top,Mary,0000,0000,0000,,A quanto pare i tizi di oggi\Nl'hanno seguito in tutta fretta,
+Dialogue: 0,0:23:32.14,0:23:33.44,Main Top,Mary,0000,0000,0000,,insieme all'Associazione!
+Dialogue: 0,0:23:33.44,0:23:34.11,Main Top,Arty,0000,0000,0000,,Oh, capisco.
+Dialogue: 0,0:23:34.11,0:23:34.67,Main Top,Marty,0000,0000,0000,,Si comincia!
+Dialogue: 0,0:23:34.67,0:23:36.21,Main Top,Marty,0000,0000,0000,,Insegui, vieni inseguito e cacci via!
+Dialogue: 0,0:23:36.21,0:23:37.89,Main Top,Marty,0000,0000,0000,,Si scatenerà un vortice\Ndi spiriti maligni
+Dialogue: 0,0:23:37.89,0:23:39.98,Main Top,Marty,0000,0000,0000,,lungo una strada costellata\Nda pile di cadaveri!
+Dialogue: 0,0:23:39.98,0:23:41.49,Main Top,Arty,0000,0000,0000,,Nel prossimo episodio\Ndi {\i1}Let This Grieving Soul{\i0}...
+Dialogue: 0,0:23:41.49,0:23:42.53,Main Top,Mary,0000,0000,0000,,... {\i1}Retire{\i0}!
+Dialogue: 0,0:23:42.06,0:23:50.06,EpTitle,sign,0000,0000,0000,,{\c&H00BAFF&\pos(320.52,100.623)}Episodio 16
+Dialogue: 0,0:23:42.06,0:23:50.06,EpTitle,sign,0000,0000,0000,,{\fs30\bord3\pos(322.143,238.714)\c&HD1D1D1&}Affido a voi la pace della città
+Dialogue: 0,0:23:42.53,0:23:44.76,Main,Krai,0000,0000,0000,,"Affido a voi la pace della città".
+Dialogue: 0,0:23:44.76,0:23:45.74,Main,Mary,0000,0000,0000,,Arty?
+Dialogue: 0,0:23:45.74,0:23:48.70,Main,Arty,0000,0000,0000,,Quindi si tratta di un ingegnoso piano\Ndi Mille Trucchi...
+

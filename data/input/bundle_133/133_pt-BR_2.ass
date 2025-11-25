@@ -1,0 +1,44 @@
+[Script Info]
+Title: Português (Brasil)
+Original Script: cr_pt  [http://www.crunchyroll.com/user/cr_pt]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: DefaultTop,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,0
+Style: DefaultOverlap,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00666666,&H00666666,-1,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Flashback,Trebuchet MS,22,&H00FBFBFE,&H000000FF,&H005C0718,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,0
+Style: Signs,Arial,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0030,0030,0010,0
+Style: Signs_BText,Times New Roman,12,&H00000000,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,9,0030,0030,0010,0
+Style: Signs_EpTitle,Times New Roman,16,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0030,0030,0010,0
+Style: Signs_NextEp,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,8,0030,0030,0010,0
+Style: Jikai,Times New Roman,20,&H001F221F,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0000,0000,0080,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:01:31.61,0:01:36.65,Signs,SIGN,0000,0000,0000,,{\fad(857,1)\blur0.25\fs30\fnGeorgia\fsp3.9\c&HFFFE65&\pos(328,254)\clip(109,253,547,294)\t(3943,4986,\clip(109,253,110,294))}e a Jornada para o Além
+Dialogue: 0,0:02:38.01,0:02:41.01,Signs_EpTitle,EPTITLE,0000,0000,0000,,{\blur0.2\c&HFAFFF7&\pos(414,270.5)}Episódio 17: Se cuidem
+Dialogue: 0,0:12:54.00,0:13:03.01,Signs_BText,SIGN,0000,0000,0000,,{\blur0.2\pos(588.5,16)}29 anos se passaram desde a morte do Herói Himmel.\NEstamos na Cordilheira Offen, nas Terras do Norte.
+Dialogue: 0,0:24:20.39,0:24:21.90,Jikai,SIGN,0000,0000,0000,,{\fad(300,300)\pos(134.429,129.571)}Posso\Ndar\Numa\Nolhada\Nnisso?
+Dialogue: 0,0:24:20.93,0:24:21.90,Jikai,SIGN,0000,0000,0000,,{\fs20\fad(300,300)\pos(424,70)}Pois\Ntente
+Dialogue: 0,0:24:21.91,0:24:23.10,Jikai,SIGN,0000,0000,0000,,{\fs17\fad(300,300)\pos(105.857,179.857)\pos(572,141)}Acho\Nque\Nvou\Ndescansar\Num\Npouco.
+Dialogue: 0,0:24:21.91,0:24:23.10,Jikai,SIGN,0000,0000,0000,,{\fs18\fad(300,300)\pos(536.429,256)}Os\Nparticipantes\Ndeste\Nano
+Dialogue: 0,0:24:23.10,0:24:24.31,Jikai,SIGN,0000,0000,0000,,{\fs18\fad(300,300)\pos(536.429,256)}parecem\Nextraordinários.
+Dialogue: 0,0:24:23.10,0:24:24.31,Jikai,SIGN,0000,0000,0000,,{\fad(300,300)\pos(135.286,148.143)}Quer\Nbrigar,\Né?
+Dialogue: 0,0:24:24.31,0:24:27.25,Jikai,SIGN,0000,0000,0000,,{\fad(300,300)\pos(52.286,237.143)}Não\Ndou\Nconta\Ndisso\Nsozinha
+Dialogue: 0,0:24:24.31,0:24:27.25,Jikai,SIGN,0000,0000,0000,,{\fs15\fad(300,300)\pos(338,178)}Você\Ntem\No\Nolhar\Nde\Numa\Nassassina
+Dialogue: 0,0:24:25.23,0:24:27.25,Jikai,SIGN,0000,0000,0000,,{\fs17\fad(300,300)\pos(494,223)}Não me chame de maga idosa
+Dialogue: 0,0:24:26.73,0:24:27.98,Jikai,SIGN,0000,0000,0000,,{\fad(300,300)\pos(312,247)}Sei\Nlá
+Dialogue: 0,0:24:27.57,0:24:30.02,Signs_NextEp,SIGN,0000,0000,0000,,{\fad(229,1)\blur3\t(20,312,\blur0.2)\pos(320,113.5)\c&H000000&\t(312,646,\c&HF6F6F6&)\fsp1.6\t(\fsp1)}Episódio 18\N\N\N\N\N\N\N\NExame do primeiro nível de magos

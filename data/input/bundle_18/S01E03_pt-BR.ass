@@ -1,0 +1,335 @@
+[Script Info]
+Title: [Erai-raws] Português (Brasil)
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: main,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0040,0040,0015,1
+Style: italics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: flashback,Trebuchet MS,22,&H00FBFBFE,&H000000FF,&H005C0718,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,0
+Style: sign_81788_789_Walking_Over_Cor,Times New Roman,20,&H00F3F4F2,&H000000FF,&H000A0A09,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0200,1
+Style: sign_3370_33_The_Rising_of_th,Times New Roman,30,&H0022009A,&H000000FF,&H00000000,&H001F273C,-1,0,0,0,100,100,0,0,1,2,3,8,0030,0030,0020,1
+Style: sign_336_5_Animal_Needle_Sh,Trebuchet MS,16,&H00F0FBF6,&H000000FF,&H00506041,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,1,0195,0030,0270,1
+Style: sign_3394_14_Onda_de_Cat__str,Times New Roman,22,&H00E3F5F2,&H000000FF,&H0022312F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0029,0402,0062,1
+Style: sign_7889_88_Armadura_B__rbar,Times New Roman,18,&H00D8E7E7,&H000000FF,&H00121620,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0234,0234,0080,1
+Style: sign_13135_142_Um_Dia_Antes_da_,Times New Roman,18,&H00D8E7E7,&H000000FF,&H00121620,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0158,0158,0080,1
+Style: EpTitle,Times New Roman,22,&H00E3F5F2,&H000000FF,&H0022312F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0035,0010,0057,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:03.17,0:00:04.48,main,R,0000,0000,0000,,Espere!
+Dialogue: 0,0:00:04.87,0:00:07.33,italics,N,0000,0000,0000,,Faz uma semana desde a batalha na mina,
+Dialogue: 0,0:00:07.03,0:00:08.20,main,R,0000,0000,0000,,{\an8}Volte aqui!
+Dialogue: 0,0:00:13.42,0:00:18.51,italics,N,0000,0000,0000,,e desde então meu escudo ganhou\Ntantas habilidades que perdi as contas.
+Dialogue: 0,0:00:13.99,0:00:14.66,sign_336_5_Animal_Needle_Sh,,0000,0000,0000,,{\fad(1,521)}Escudo de Agulha de Animal
+Dialogue: 0,0:00:18.51,0:00:22.27,italics,N,0000,0000,0000,,Mas fiquei com a guarda\Nbaixa e tomei dano.
+Dialogue: 0,0:00:26.11,0:00:27.38,main,R,0000,0000,0000,,Naofumi-sama!
+Dialogue: 0,0:00:28.97,0:00:30.43,main,N,0000,0000,0000,,Prisão de Escudo!
+Dialogue: 0,0:00:40.04,0:00:42.11,italics,N,0000,0000,0000,,As Ondas estão quase chegando.
+Dialogue: 0,0:00:42.79,0:00:45.52,italics,N,0000,0000,0000,,Acho que já está na hora de\Ntrocarmos nosso equipamento.
+Dialogue: 0,0:00:45.52,0:00:46.92,main,R,0000,0000,0000,,Naofumi-sama!
+Dialogue: 0,0:00:47.44,0:00:48.94,main,R,0000,0000,0000,,Consegui!
+Dialogue: 0,0:02:21.53,0:02:25.79,EpTitle,Title,0000,0000,0000,,{\fad(438,596)}Onda de Catástrofe
+Dialogue: 0,0:02:21.54,0:02:24.51,main,Erh,0000,0000,0000,,Nossa, quase não te reconheci!
+Dialogue: 0,0:02:27.08,0:02:29.57,main,Erh,0000,0000,0000,,Você se tornou uma garota muito bonita.
+Dialogue: 0,0:02:31.12,0:02:32.87,main,Erh,0000,0000,0000,,Faz tempo que não te vejo.
+Dialogue: 0,0:02:32.87,0:02:34.08,main,Erh,0000,0000,0000,,O que tem feito?
+Dialogue: 0,0:02:34.08,0:02:36.89,main,R,0000,0000,0000,,O taverneiro me ensinou etiqueta à mesa.
+Dialogue: 0,0:02:37.41,0:02:40.52,main,R,0000,0000,0000,,Eu quero comer direito,\Nque nem o Naofumi-sama.
+Dialogue: 0,0:02:40.52,0:02:41.84,main,Erh,0000,0000,0000,,Ah, é?
+Dialogue: 0,0:02:42.17,0:02:43.67,main,Erh,0000,0000,0000,,Você cresceu tanto.
+Dialogue: 0,0:02:43.67,0:02:45.59,main,Erh,0000,0000,0000,,Diferente da pirralha que você era.
+Dialogue: 0,0:02:47.94,0:02:49.05,main,N,0000,0000,0000,,Você acha?
+Dialogue: 0,0:02:50.54,0:02:51.85,main,Erh,0000,0000,0000,,Mas ué?
+Dialogue: 0,0:02:52.60,0:02:55.02,main,Erh,0000,0000,0000,,Alguém aqui é difícil de agradar.
+Dialogue: 0,0:02:55.37,0:02:57.45,main,N,0000,0000,0000,,Eu estou chocado também.
+Dialogue: 0,0:02:57.89,0:03:00.23,main,N,0000,0000,0000,,Esse país é cheio de lolicons.
+Dialogue: 0,0:03:01.97,0:03:03.98,flashback,G,0000,0000,0000,,Nossa, você é adorável.
+Dialogue: 0,0:03:03.98,0:03:05.77,flashback,G,0000,0000,0000,,Tome mais um, por minha conta.
+Dialogue: 0,0:03:05.77,0:03:08.96,main,N,0000,0000,0000,,Entendo que garotinhas são fofas, mas...
+Dialogue: 0,0:03:09.90,0:03:11.64,flashback,G,0000,0000,0000,,Leve isso também.
+Dialogue: 0,0:03:11.64,0:03:13.15,flashback,R,0000,0000,0000,,Bem...
+Dialogue: 0,0:03:13.94,0:03:15.86,main,N,0000,0000,0000,,Vocês passam dos limites.
+Dialogue: 0,0:03:17.21,0:03:18.92,main,Erh,0000,0000,0000,,Diga, rapaz.
+Dialogue: 0,0:03:18.92,0:03:21.76,main,Erh,0000,0000,0000,,Não sabe como demi-humanos são?
+Dialogue: 0,0:03:21.76,0:03:22.75,main,R,0000,0000,0000,,Chefe!
+Dialogue: 0,0:03:22.75,0:03:24.18,main,R,0000,0000,0000,,Esqueça isso!
+Dialogue: 0,0:03:24.18,0:03:27.06,main,R,0000,0000,0000,,Estamos aqui para comprar uma\Narmadura pro Naofumi-sama!
+Dialogue: 0,0:03:27.08,0:03:29.39,main,R,0000,0000,0000,,Tem alguma sugestão?
+Dialogue: 0,0:03:29.95,0:03:31.73,main,N,0000,0000,0000,,Do que está falando?
+Dialogue: 0,0:03:31.73,0:03:33.46,main,N,0000,0000,0000,,É pra comprar {\i1}seus{\i0} equipamentos.
+Dialogue: 0,0:03:33.46,0:03:34.89,main,R,0000,0000,0000,,Fico feliz pela consideração,
+Dialogue: 0,0:03:34.89,0:03:37.52,main,R,0000,0000,0000,,mas pense em si primeiro!
+Dialogue: 0,0:03:37.52,0:03:40.74,main,R,0000,0000,0000,,Esqueceu como se machucou lá no campo?
+Dialogue: 0,0:03:40.74,0:03:43.22,main,N,0000,0000,0000,,Mas você precisa de armas...
+Dialogue: 0,0:03:43.22,0:03:44.25,main,R,0000,0000,0000,,Naofumi-sama...
+Dialogue: 0,0:03:44.25,0:03:47.04,main,R,0000,0000,0000,,Melhor parar com essa palhaçada...
+Dialogue: 0,0:03:48.13,0:03:49.99,main,R,0000,0000,0000,,Você vai acabar morrendo.
+Dialogue: 0,0:03:52.34,0:03:55.46,main,R,0000,0000,0000,,Chefe! Essa espada parece bem afiada!
+Dialogue: 0,0:03:55.46,0:03:56.96,main,Erh,0000,0000,0000,,É ferro mágico.
+Dialogue: 0,0:03:56.96,0:03:58.59,main,Erh,0000,0000,0000,,Quer experimentar?
+Dialogue: 0,0:03:58.59,0:04:00.41,main,R,0000,0000,0000,,Vai nos dar desconto?
+Dialogue: 0,0:04:00.41,0:04:03.60,main,Erh,0000,0000,0000,,Por você, faço qualquer coisa.
+Dialogue: 0,0:04:04.39,0:04:05.90,main,R,0000,0000,0000,,Muito obrigada!
+Dialogue: 0,0:04:05.90,0:04:08.71,main,R,0000,0000,0000,,Aliás, poderia nos mostrar\Numas armaduras também?
+Dialogue: 0,0:04:08.71,0:04:10.01,main,Erh,0000,0000,0000,,Claro.
+Dialogue: 0,0:04:10.64,0:04:12.85,italics,N,0000,0000,0000,,Ela ficou independente agora...
+Dialogue: 0,0:04:12.85,0:04:15.16,italics,N,0000,0000,0000,,Ou só irritante mesmo...
+Dialogue: 0,0:04:16.01,0:04:18.88,main,R,0000,0000,0000,,Nosso orçamento é cerca\Nde 180 moedas de prata.
+Dialogue: 0,0:04:19.27,0:04:20.11,main,Erh,0000,0000,0000,,Nesse caso...
+Dialogue: 0,0:04:22.04,0:04:23.82,main,Erh,0000,0000,0000,,O que acha disso?
+Dialogue: 0,0:04:24.52,0:04:26.85,main,N,0000,0000,0000,,Não acho que seja meu estilo...
+Dialogue: 0,0:04:27.26,0:04:28.50,main,R,0000,0000,0000,,Bem...
+Dialogue: 0,0:04:28.50,0:04:32.28,main,R,0000,0000,0000,,É, vai destoar muito da\Npersonalidade do Naofumi-sama.
+Dialogue: 0,0:04:32.28,0:04:36.41,main,Erh,0000,0000,0000,,Nesse caso, posso fazer sob medida.
+Dialogue: 0,0:04:36.41,0:04:37.86,main,R,0000,0000,0000,,Sob medida?!
+Dialogue: 0,0:04:37.86,0:04:38.59,main,Erh,0000,0000,0000,,É.
+Dialogue: 0,0:04:38.59,0:04:41.87,main,Erh,0000,0000,0000,,Se usar os materiais que tenho em\Nmãos, posso entregar amanhã...
+Dialogue: 0,0:04:41.87,0:04:43.83,main,R,0000,0000,0000,,Sim, por favor!
+Dialogue: 0,0:04:45.21,0:04:48.12,main,R,0000,0000,0000,,Ainda bem que ele deu um\Ndesconto na espada, né?
+Dialogue: 0,0:04:48.47,0:04:49.25,main,N,0000,0000,0000,,É.
+Dialogue: 0,0:04:49.84,0:04:53.47,main,R,0000,0000,0000,,Ele realmente é um cara legal.
+Dialogue: 0,0:04:54.07,0:04:55.44,main,N,0000,0000,0000,,Não tenho certeza...
+Dialogue: 0,0:04:56.72,0:04:59.00,main,R,0000,0000,0000,,Não olhe pra mim!
+Dialogue: 0,0:04:59.00,0:05:00.15,main,N,0000,0000,0000,,Foi aqui.
+Dialogue: 0,0:05:00.60,0:05:01.91,main,G,0000,0000,0000,,Já vão pedir?
+Dialogue: 0,0:05:02.30,0:05:04.69,main,N,0000,0000,0000,,Eu vou pegar o almoço mais barato daqui
+Dialogue: 0,0:05:04.69,0:05:06.42,main,N,0000,0000,0000,,e pra ela é um almoço infantil.
+Dialogue: 0,0:05:07.20,0:05:10.30,main,R,0000,0000,0000,,Naofumi-sama! Não sou mais uma criança!
+Dialogue: 0,0:05:10.39,0:05:12.67,main,R,0000,0000,0000,,Eu vou pegar o almoço\Nmais barato também!
+Dialogue: 0,0:05:13.01,0:05:14.79,main,G,0000,0000,0000,,C-Certo.
+Dialogue: 0,0:05:14.79,0:05:17.43,main,N,0000,0000,0000,,Não precisa se fazer de adulta.
+Dialogue: 0,0:05:18.04,0:05:19.62,main,R,0000,0000,0000,,Não estou me fazendo!
+Dialogue: 0,0:05:22.13,0:05:24.63,main,N,0000,0000,0000,,Isso não me faz parecer um cara mal?
+Dialogue: 0,0:05:25.20,0:05:26.30,main,R,0000,0000,0000,,Tão maneiro...
+Dialogue: 0,0:05:26.74,0:05:29.00,main,R,0000,0000,0000,,Combina perfeitamente\Ncom você! Ficou ótimo!
+Dialogue: 0,0:05:29.00,0:05:31.84,top,Erh,0000,0000,0000,,Eu a chamo de Armadura Bárbara!
+Dialogue: 0,0:05:29.01,0:05:37.48,sign_7889_88_Armadura_B__rbar,Sign,0000,0000,0000,,Armadura Bárbara
+Dialogue: 0,0:05:31.84,0:05:33.55,top,Erh,0000,0000,0000,,Ficou bem em você.
+Dialogue: 0,0:05:33.55,0:05:34.93,top,Erh,0000,0000,0000,,Agora você parece um bandido.
+Dialogue: 0,0:05:35.40,0:05:37.47,top,N,0000,0000,0000,,Teoricamente, eu sou um Herói, sabia?
+Dialogue: 0,0:05:37.47,0:05:38.99,main,R,0000,0000,0000,,Está maravilhoso!
+Dialogue: 0,0:05:38.99,0:05:41.02,main,N,0000,0000,0000,,Bom, você fez isso pra mim.
+Dialogue: 0,0:05:41.02,0:05:42.99,main,N,0000,0000,0000,,Seria um desperdício não usar.
+Dialogue: 0,0:05:55.70,0:05:58.94,main,R,0000,0000,0000,,Toda a vila está preocupada agora.
+Dialogue: 0,0:05:59.34,0:06:01.17,main,N,0000,0000,0000,,Afinal de contas, a Onda está próxima.
+Dialogue: 0,0:06:01.17,0:06:04.61,main,N,0000,0000,0000,,Se ao menos soubesse\Nquando e onde isso começa,
+Dialogue: 0,0:06:04.61,0:06:06.39,main,N,0000,0000,0000,,eu poderia fazer um plano.
+Dialogue: 0,0:06:06.39,0:06:09.84,main,Erh,0000,0000,0000,,Hã? Ninguém te disse?
+Dialogue: 0,0:06:12.56,0:06:15.19,main,Erh,0000,0000,0000,,Sabe aquela igreja que\Ndá pra ver da praça?
+Dialogue: 0,0:06:15.19,0:06:17.08,main,Erh,0000,0000,0000,,Tem uma grande ampulheta lá dentro.
+Dialogue: 0,0:06:17.69,0:06:21.66,main,Erh,0000,0000,0000,,Quando o último grão de areia\Ncair, os heróis e seus grupos
+Dialogue: 0,0:06:21.66,0:06:24.41,main,Erh,0000,0000,0000,,serão enviados para o lugar onde\Na Onda começa, pelo que ouvi.
+Dialogue: 0,0:06:28.12,0:06:29.38,main,W,0000,0000,0000,,Por aqui.
+Dialogue: 0,0:06:36.10,0:06:40.34,main,N,0000,0000,0000,,Essa é a ampulheta do\Ndragão que o rei comentou?
+Dialogue: 0,0:06:48.97,0:06:52.65,main,N,0000,0000,0000,,Está fazendo contagem\Nregressiva pra Onda?
+Dialogue: 0,0:06:52.65,0:06:54.87,main,Mot,0000,0000,0000,,É o Naofumi que tá aí?
+Dialogue: 0,0:06:58.73,0:06:59.86,main,Mot,0000,0000,0000,,Cara,
+Dialogue: 0,0:07:00.34,0:07:03.31,main,Mot,0000,0000,0000,,você ainda está com esses\Nequipamentos fracos?
+Dialogue: 0,0:07:04.65,0:07:07.44,main,R,0000,0000,0000,,Quem são eles, Naofumi-sama?
+Dialogue: 0,0:07:11.60,0:07:14.82,main,Myne,0000,0000,0000,,Ei! O Motoyasu-sama\Nestá falando com você!
+Dialogue: 0,0:07:19.69,0:07:20.89,main,Mot,0000,0000,0000,,Prazer.
+Dialogue: 0,0:07:21.57,0:07:25.11,main,Mot,0000,0000,0000,,Sou Kitamura Motoyasu, o Herói de Lança.
+Dialogue: 0,0:07:25.11,0:07:27.09,main,R,0000,0000,0000,,V-Você é um Herói?
+Dialogue: 0,0:07:27.09,0:07:28.48,main,Mot,0000,0000,0000,,Que fofa!
+Dialogue: 0,0:07:28.92,0:07:32.15,main,Myne,0000,0000,0000,,Motoyasu-sama, por que está\Nelogiando uma demi-humana?
+Dialogue: 0,0:07:32.91,0:07:36.14,main,Mot,0000,0000,0000,,Uma garota adorável como você\Nnão deveria empunhar uma espada.
+Dialogue: 0,0:07:36.14,0:07:38.01,main,Mot,0000,0000,0000,,Eu irei protegê-la.
+Dialogue: 0,0:07:42.78,0:07:43.91,main,R,0000,0000,0000,,Com licença!
+Dialogue: 0,0:07:43.91,0:07:46.81,main,R,0000,0000,0000,,Eu decidi que irei lutar\Nao lado de Naofumi-sama!
+Dialogue: 0,0:07:46.81,0:07:48.14,main,Mot,0000,0000,0000,,Com o Naofumi?
+Dialogue: 0,0:07:48.52,0:07:49.80,main,Mot,0000,0000,0000,,Não pode ser.
+Dialogue: 0,0:07:49.80,0:07:52.10,main,Mot,0000,0000,0000,,Se ficar com ele, você\Nvai estar em perigo—
+Dialogue: 0,0:07:53.82,0:07:54.74,main,Mot,0000,0000,0000,,O que é?
+Dialogue: 0,0:07:54.74,0:07:56.67,main,Mot,0000,0000,0000,,Não estou certo?
+Dialogue: 0,0:08:00.09,0:08:01.22,main,N,0000,0000,0000,,Vamos!
+Dialogue: 0,0:08:02.55,0:08:06.61,main,Mot,0000,0000,0000,,Você deve ter ouvido os\Nboatos que dizem dele, não?
+Dialogue: 0,0:08:08.92,0:08:10.05,italics,R,0000,0000,0000,,Boatos?
+Dialogue: 0,0:08:15.15,0:08:16.81,main,Its,0000,0000,0000,,Te vejo na Onda.
+Dialogue: 0,0:08:16.81,0:08:18.81,main,Ren,0000,0000,0000,,Não nos atrapalhe.
+Dialogue: 0,0:08:32.29,0:08:33.57,main,R,0000,0000,0000,,A-Ah...
+Dialogue: 0,0:08:34.04,0:08:34.74,main,N,0000,0000,0000,,O quê?
+Dialogue: 0,0:08:35.24,0:08:38.49,main,R,0000,0000,0000,,Algo aconteceu entre\Nvocê e os outros heróis?
+Dialogue: 0,0:08:39.41,0:08:41.46,main,N,0000,0000,0000,,Não é da sua conta.
+Dialogue: 0,0:08:42.38,0:08:43.75,main,R,0000,0000,0000,,Naofumi-sama...
+Dialogue: 0,0:08:44.53,0:08:45.58,main,R,0000,0000,0000,,Eu...
+Dialogue: 0,0:08:49.95,0:08:51.59,main,R,0000,0000,0000,,Vou dormir primeiro.
+Dialogue: 0,0:08:52.62,0:08:53.97,main,R,0000,0000,0000,,Boa noite.
+Dialogue: 0,0:08:57.40,0:09:00.43,italics,N,0000,0000,0000,,Mesmo que eu fale a verdade,
+Dialogue: 0,0:09:01.11,0:09:03.15,italics,N,0000,0000,0000,,ninguém acredita em mim.
+Dialogue: 0,0:09:07.82,0:09:10.90,sign_13135_142_Um_Dia_Antes_da_,Sign,0000,0000,0000,,{\fad(107,1)}Um dia antes da Onda de Catástrofe
+Dialogue: 0,0:09:15.24,0:09:16.86,main,R,0000,0000,0000,,Naofumi-sama...
+Dialogue: 0,0:09:17.36,0:09:18.38,main,N,0000,0000,0000,,O que foi?
+Dialogue: 0,0:09:22.73,0:09:26.54,main,R,0000,0000,0000,,Bom, eu só queria dizer...
+Dialogue: 0,0:09:27.69,0:09:32.42,main,R,0000,0000,0000,,Eu sou muito grata por ter te conhecido.
+Dialogue: 0,0:09:33.24,0:09:38.94,main,R,0000,0000,0000,,Você curou minha doença\Ne me deu comida quente.
+Dialogue: 0,0:09:40.09,0:09:43.71,main,R,0000,0000,0000,,Você me ensinou a viver.
+Dialogue: 0,0:09:44.33,0:09:46.31,flashback,N,0000,0000,0000,,Seus pais não voltarão,
+Dialogue: 0,0:09:46.31,0:09:51.04,flashback,N,0000,0000,0000,,mas podemos prevenir que outras\Ncrianças como você passem por isso.
+Dialogue: 0,0:09:56.26,0:10:00.66,main,R,0000,0000,0000,,E você me deu uma razão pra lutar...
+Dialogue: 0,0:10:01.21,0:10:03.46,main,R,0000,0000,0000,,Uma razão pra lutar contra as Ondas.
+Dialogue: 0,0:10:06.45,0:10:08.49,main,R,0000,0000,0000,,Eu sou sua espada!
+Dialogue: 0,0:10:10.83,0:10:13.91,main,R,0000,0000,0000,,Onde quer que você vá, eu irei junto.
+Dialogue: 0,0:10:16.26,0:10:17.17,main,N,0000,0000,0000,,É mesmo?
+Dialogue: 0,0:10:44.22,0:10:45.27,main,N,0000,0000,0000,,Onde estamos?
+Dialogue: 0,0:10:48.17,0:10:49.24,main,N,0000,0000,0000,,É aquilo.
+Dialogue: 0,0:10:53.67,0:10:55.41,main,N,0000,0000,0000,,A Onda de Catástrofe.
+Dialogue: 0,0:11:12.78,0:11:15.42,main,N,0000,0000,0000,,Aqueles caras... Raphtalia, vamos!
+Dialogue: 0,0:11:15.42,0:11:16.94,main,R,0000,0000,0000,,Olhe ali, Naofumi-sama!
+Dialogue: 0,0:11:16.94,0:11:18.43,main,R,0000,0000,0000,,É o vilarejo de Lute!
+Dialogue: 0,0:11:19.55,0:11:21.16,main,N,0000,0000,0000,,A população foi evacuada?
+Dialogue: 0,0:11:25.20,0:11:26.41,main,N,0000,0000,0000,,Um sinalizador?
+Dialogue: 0,0:11:27.21,0:11:30.33,main,N,0000,0000,0000,,Acham que o trabalho é só mandar\Na localização pros cavaleiros?
+Dialogue: 0,0:11:31.41,0:11:34.94,italics,N,0000,0000,0000,,O castelo não é longe,\Nmas até os cavaleiros chegarem,
+Dialogue: 0,0:11:34.94,0:11:36.46,italics,N,0000,0000,0000,,o vilarejo será dizimado!
+Dialogue: 0,0:11:38.17,0:11:39.12,main,N,0000,0000,0000,,Vamos!
+Dialogue: 0,0:11:39.87,0:11:41.02,main,N,0000,0000,0000,,Para o vilarejo de Lute!
+Dialogue: 0,0:11:41.02,0:11:41.63,main,R,0000,0000,0000,,Certo!
+Dialogue: 0,0:11:53.63,0:11:54.56,main,R,0000,0000,0000,,Você está bem?
+Dialogue: 0,0:11:56.17,0:11:58.95,main,N,0000,0000,0000,,Raphtalia, ajude os\Nmoradores a evacuarem.
+Dialogue: 0,0:11:59.87,0:12:01.13,main,R,0000,0000,0000,,Mas e você?
+Dialogue: 0,0:12:01.61,0:12:02.91,main,N,0000,0000,0000,,Eu...
+Dialogue: 0,0:12:03.40,0:12:04.99,main,N,0000,0000,0000,,Vou distrair os inimigos!
+Dialogue: 0,0:12:15.99,0:12:17.29,main,V,0000,0000,0000,,Um dos heróis!
+Dialogue: 0,0:12:17.91,0:12:20.32,main,V,0000,0000,0000,,O Herói de Escudo está aqui por nós!
+Dialogue: 0,0:12:22.14,0:12:23.54,main,N,0000,0000,0000,,Ouçam!
+Dialogue: 0,0:12:23.54,0:12:25.12,main,N,0000,0000,0000,,Vou mantê-los ocupados!
+Dialogue: 0,0:12:25.12,0:12:26.51,main,N,0000,0000,0000,,Enquanto isso, saiam daqui!
+Dialogue: 0,0:12:29.98,0:12:31.43,top,V,0000,0000,0000,,S-Socorro!
+Dialogue: 0,0:12:30.45,0:12:31.94,main,N,0000,0000,0000,,Escudo de Ataque Aéreo!
+Dialogue: 0,0:12:34.01,0:12:34.98,main,N,0000,0000,0000,,Fuja logo!
+Dialogue: 0,0:12:34.98,0:12:36.61,main,G,0000,0000,0000,,Mãe!
+Dialogue: 0,0:12:37.10,0:12:38.35,main,N,0000,0000,0000,,Prisão de Escudo!
+Dialogue: 0,0:12:37.52,0:12:38.73,top,,0000,0000,0000,,Mãe!
+Dialogue: 0,0:12:43.54,0:12:44.52,main,N,0000,0000,0000,,Droga!
+Dialogue: 0,0:12:56.33,0:12:58.12,main,N,0000,0000,0000,,Malditos zumbis, por aqui!
+Dialogue: 0,0:12:58.72,0:13:00.67,main,N,0000,0000,0000,,Venham com tudo!
+Dialogue: 0,0:13:04.33,0:13:06.92,italics,N,0000,0000,0000,,Por que estou defendendo\Ndesconhecidos com minha vida?
+Dialogue: 0,0:13:10.32,0:13:12.03,italics,N,0000,0000,0000,,Sou um idiota.
+Dialogue: 0,0:13:13.14,0:13:15.73,main,R,0000,0000,0000,,Por aqui, pessoal!
+Dialogue: 0,0:13:16.59,0:13:17.71,main,R,0000,0000,0000,,Depressa!
+Dialogue: 0,0:13:31.10,0:13:34.01,main,N,0000,0000,0000,,Tem muitos deles.
+Dialogue: 0,0:13:34.43,0:13:36.54,main,N,0000,0000,0000,,Como posso minimizar\Nos danos ao vilarejo?
+Dialogue: 0,0:13:40.38,0:13:42.10,main,N,0000,0000,0000,,Escudo de Ataque Aéreo!
+Dialogue: 0,0:13:45.71,0:13:47.00,main,G,0000,0000,0000,,F-Fiquem longe!
+Dialogue: 0,0:13:47.00,0:13:48.32,main,G,0000,0000,0000,,Droga! Fiquem longe!
+Dialogue: 0,0:13:52.05,0:13:55.02,main,G,0000,0000,0000,,Não... Pare!
+Dialogue: 0,0:14:00.42,0:14:01.31,main,N,0000,0000,0000,,Merda!
+Dialogue: 0,0:14:01.31,0:14:03.51,main,N,0000,0000,0000,,Não vejo sinais de que vá acabar tão cedo.
+Dialogue: 0,0:14:03.51,0:14:05.27,main,N,0000,0000,0000,,O que eles estão fazendo?
+Dialogue: 0,0:14:05.27,0:14:06.65,main,N,0000,0000,0000,,Depressa...
+Dialogue: 0,0:14:53.82,0:14:55.22,main,N,0000,0000,0000,,Consegui?
+Dialogue: 0,0:14:55.22,0:14:56.91,main,V,0000,0000,0000,,Senhor Herói!
+Dialogue: 0,0:14:57.45,0:14:59.41,main,N,0000,0000,0000,,Por que voltou?
+Dialogue: 0,0:14:59.92,0:15:04.12,main,V,0000,0000,0000,,Mudamos de ideia depois de\Nte ver lutando tão bravamente.
+Dialogue: 0,0:15:04.12,0:15:06.91,main,V,0000,0000,0000,,Esse vilarejo é nosso lar.
+Dialogue: 0,0:15:07.33,0:15:09.42,main,V,0000,0000,0000,,Não podemos fugir.
+Dialogue: 0,0:15:10.40,0:15:12.22,main,V,0000,0000,0000,,Vamos lutar com você.
+Dialogue: 0,0:15:12.68,0:15:13.60,main,N,0000,0000,0000,,Entendi.
+Dialogue: 0,0:15:13.91,0:15:17.21,main,N,0000,0000,0000,,Então me ajude na linha de\Nfrente até a evacuação acabar.
+Dialogue: 0,0:15:24.26,0:15:25.82,main,V,0000,0000,0000,,Morra, monstro!
+Dialogue: 0,0:15:30.78,0:15:33.60,main,N,0000,0000,0000,,Esse é muito forte, retirem-se!
+Dialogue: 0,0:15:34.17,0:15:35.48,main,V,0000,0000,0000,,Mas...
+Dialogue: 0,0:15:35.48,0:15:37.29,main,N,0000,0000,0000,,Pensem em suas famílias!
+Dialogue: 0,0:15:37.29,0:15:39.48,main,N,0000,0000,0000,,Não morram em vão num lugar desses!
+Dialogue: 0,0:15:39.48,0:15:41.20,main,R,0000,0000,0000,,Naofumi-sama!
+Dialogue: 0,0:15:41.67,0:15:42.37,main,N,0000,0000,0000,,Raphtalia!
+Dialogue: 0,0:15:43.83,0:15:45.00,main,N,0000,0000,0000,,Conto com você!
+Dialogue: 0,0:15:51.44,0:15:52.92,main,N,0000,0000,0000,,Muito bem.
+Dialogue: 0,0:15:52.92,0:15:54.79,main,V,0000,0000,0000,,I-Incrível.
+Dialogue: 0,0:15:55.73,0:15:57.89,main,R,0000,0000,0000,,Vamos dar um jeito aqui.\NSaiam daqui, rápido.
+Dialogue: 0,0:15:57.89,0:15:58.97,main,V,0000,0000,0000,,Certo.
+Dialogue: 0,0:15:59.54,0:16:00.93,main,V,0000,0000,0000,,Por favor, fiquem vivos.
+Dialogue: 0,0:16:03.38,0:16:04.55,main,N,0000,0000,0000,,Bom...
+Dialogue: 0,0:16:06.18,0:16:08.19,main,N,0000,0000,0000,,A quantidade de inimigos não diminui.
+Dialogue: 0,0:16:08.19,0:16:09.29,main,N,0000,0000,0000,,E agora?
+Dialogue: 0,0:16:14.09,0:16:15.02,main,N,0000,0000,0000,,O que é aquilo?
+Dialogue: 0,0:16:17.34,0:16:18.28,main,N,0000,0000,0000,,Raphtalia!
+Dialogue: 0,0:16:34.76,0:16:36.77,main,Cap,0000,0000,0000,,Conseguimos queimá-los\Ntodos de uma vez.
+Dialogue: 0,0:16:40.41,0:16:41.97,main,Cap,0000,0000,0000,,O Herói de Escudo?
+Dialogue: 0,0:16:41.97,0:16:43.62,main,Cap,0000,0000,0000,,Você é bem durão.
+Dialogue: 0,0:16:44.21,0:16:47.43,main,N,0000,0000,0000,,Aff, eles nem se importaram conosco...
+Dialogue: 0,0:16:53.46,0:16:55.15,main,R,0000,0000,0000,,Sabiam que Naofumi-sama estava aqui?
+Dialogue: 0,0:16:55.15,0:16:57.20,main,R,0000,0000,0000,,Diga talvez e terá consequências!
+Dialogue: 0,0:16:57.71,0:16:58.61,main,Cap,0000,0000,0000,,Desembainhar espadas.
+Dialogue: 0,0:17:00.23,0:17:02.32,main,Cap,0000,0000,0000,,Você está com o Herói de Escudo?
+Dialogue: 0,0:17:02.66,0:17:04.37,main,R,0000,0000,0000,,Eu sou a espada de Naofumi-sama.
+Dialogue: 0,0:17:04.37,0:17:06.08,main,R,0000,0000,0000,,Ninguém o desrespeita\Nem minha presença.
+Dialogue: 0,0:17:06.08,0:17:10.51,main,Cap,0000,0000,0000,,Você, uma demi-humana, ousa\Ncontrariar um cavaleiro do reino?
+Dialogue: 0,0:17:10.98,0:17:14.37,main,R,0000,0000,0000,,Que tipo de cavaleiro negligencia\No povo que deve defender?
+Dialogue: 0,0:17:14.37,0:17:16.69,main,N,0000,0000,0000,,Esqueça, Raphtalia.
+Dialogue: 0,0:17:17.17,0:17:18.12,main,R,0000,0000,0000,,Mas...
+Dialogue: 0,0:17:18.12,0:17:19.01,main,N,0000,0000,0000,,Pare.
+Dialogue: 0,0:17:19.01,0:17:20.71,main,Cap,0000,0000,0000,,Isso mesmo.
+Dialogue: 0,0:17:20.71,0:17:22.48,main,Cap,0000,0000,0000,,Se ficar quietinha,
+Dialogue: 0,0:17:22.48,0:17:24.76,main,Cap,0000,0000,0000,,não seremos forçados a cometer erros.
+Dialogue: 0,0:17:25.73,0:17:26.97,main,N,0000,0000,0000,,Imagino que sim.
+Dialogue: 0,0:17:27.62,0:17:32.13,main,N,0000,0000,0000,,Eu poderia sentar e vê-los\Nvirarem ração de monstro.
+Dialogue: 0,0:17:32.69,0:17:34.65,main,N,0000,0000,0000,,Não parece má ideia!
+Dialogue: 0,0:17:36.65,0:17:39.62,main,Cap,0000,0000,0000,,Não se desesperem! Voltem á formação...
+Dialogue: 0,0:17:41.19,0:17:43.77,main,N,0000,0000,0000,,Quer ter uma morte honrosa em batalha?
+Dialogue: 0,0:17:43.77,0:17:44.70,main,N,0000,0000,0000,,Raphtalia!
+Dialogue: 0,0:17:44.70,0:17:45.56,main,R,0000,0000,0000,,Sim!
+Dialogue: 0,0:17:51.16,0:17:53.51,main,N,0000,0000,0000,,Ouçam! Nós vamos ganhar tempo!
+Dialogue: 0,0:17:53.86,0:17:55.48,main,N,0000,0000,0000,,Aproveitem para entrar em formação!
+Dialogue: 0,0:17:56.61,0:17:59.22,main,N,0000,0000,0000,,Vamos, Raphtalia.
+Dialogue: 0,0:17:59.22,0:18:00.01,main,R,0000,0000,0000,,Certo!
+Dialogue: 0,0:18:14.90,0:18:16.57,main,Cap,0000,0000,0000,,Deixe o Escudeiro lidar com isso.
+Dialogue: 0,0:18:16.57,0:18:19.18,main,Cap,0000,0000,0000,,Vamos até onde os três heróis estão!
+Dialogue: 0,0:18:23.28,0:18:24.50,main,N,0000,0000,0000,,Agora!
+Dialogue: 0,0:18:27.33,0:18:30.34,main,Vice,0000,0000,0000,,Suporte ao Herói de Escudo!\NFormação falange!
+Dialogue: 0,0:18:32.65,0:18:34.35,main,All,0000,0000,0000,,Falange!
+Dialogue: 0,0:18:34.35,0:18:35.25,main,Vice,0000,0000,0000,,Atacar!
+Dialogue: 0,0:18:37.94,0:18:40.60,main,R,0000,0000,0000,,Naofumi-sama, olhe os cavaleiros.
+Dialogue: 0,0:18:41.63,0:18:43.33,main,Cap,0000,0000,0000,,Esqueça-os. Vamos.
+Dialogue: 0,0:18:47.10,0:18:48.65,main,Its,0000,0000,0000,,Flecha de Vento!
+Dialogue: 0,0:18:49.29,0:18:50.43,main,Ren,0000,0000,0000,,Espada Escarlate!
+Dialogue: 0,0:18:52.27,0:18:53.60,main,Mot,0000,0000,0000,,Eu acabo com isso!
+Dialogue: 0,0:18:54.54,0:18:55.56,main,Mot,0000,0000,0000,,Tome!
+Dialogue: 0,0:18:55.56,0:18:58.81,main,Mot,0000,0000,0000,,Lança Elétrica!
+Dialogue: 0,0:19:01.71,0:19:04.59,main,R,0000,0000,0000,,Naofumi-sama... Olhe para o céu.
+Dialogue: 0,0:19:11.01,0:19:13.09,main,Mot,0000,0000,0000,,Acho que é isso.
+Dialogue: 0,0:19:13.09,0:19:15.38,main,Ren,0000,0000,0000,,O chefe foi mamão com açúcar.
+Dialogue: 0,0:19:15.38,0:19:18.54,main,Its,0000,0000,0000,,De fato. A próxima Onda\Ndeve ser fácil também.
+Dialogue: 0,0:19:19.30,0:19:21.26,main,Mot,0000,0000,0000,,Aliás, onde tá o Naofumi?
+Dialogue: 0,0:19:21.26,0:19:23.37,main,Myne,0000,0000,0000,,Que bom que ele não tava aqui.
+Dialogue: 0,0:19:23.37,0:19:25.62,main,Myne,0000,0000,0000,,Ele só iria nos atrasar.
+Dialogue: 0,0:19:26.31,0:19:27.59,main,Mot,0000,0000,0000,,É verdade!
+Dialogue: 0,0:19:27.59,0:19:29.22,main,Cap,0000,0000,0000,,Heróis!
+Dialogue: 0,0:19:32.26,0:19:33.47,main,Cap,0000,0000,0000,,Muito bem!
+Dialogue: 0,0:19:33.47,0:19:35.19,main,Ren,0000,0000,0000,,Esses são os cavaleiros?
+Dialogue: 0,0:19:35.19,0:19:37.41,main,Mot,0000,0000,0000,,É meio tarde pra aparecer, não?
+Dialogue: 0,0:19:37.41,0:19:39.07,main,Its,0000,0000,0000,,Não é?
+Dialogue: 0,0:19:39.07,0:19:41.91,main,Cap,0000,0000,0000,,Ora, não digam isso.
+Dialogue: 0,0:19:42.48,0:19:44.91,main,Cap,0000,0000,0000,,Vossa alteza tem recompensas pra vocês.
+Dialogue: 0,0:19:44.91,0:19:47.26,main,Cap,0000,0000,0000,,Vamos lá encontrá-lo.
+Dialogue: 0,0:20:13.87,0:20:15.31,main,R,0000,0000,0000,,Naofumi-sama...
+Dialogue: 0,0:20:17.07,0:20:20.19,main,R,0000,0000,0000,,Eu matei todos os monstros\Nremanescentes no vilarejo.
+Dialogue: 0,0:20:21.23,0:20:22.37,main,N,0000,0000,0000,,Certo.
+Dialogue: 0,0:20:23.44,0:20:24.76,main,R,0000,0000,0000,,Nós...
+Dialogue: 0,0:20:25.98,0:20:27.39,main,R,0000,0000,0000,,Ganhamos?
+Dialogue: 0,0:20:29.66,0:20:30.97,main,V,0000,0000,0000,,Senhor Herói...
+Dialogue: 0,0:20:33.66,0:20:35.46,main,V,0000,0000,0000,,Muito obrigado.
+Dialogue: 0,0:20:36.53,0:20:41.29,main,V,0000,0000,0000,,Se não fossem vocês,\Nnão estaríamos a salvo.
+Dialogue: 0,0:20:43.43,0:20:45.33,main,N,0000,0000,0000,,Não agradeçam a mim.
+Dialogue: 0,0:20:45.75,0:20:46.76,main,V,0000,0000,0000,,Não.
+Dialogue: 0,0:20:47.25,0:20:51.84,main,V,0000,0000,0000,,Sua presença é o que nos manteve vivos.
+Dialogue: 0,0:20:52.48,0:20:55.23,main,V,0000,0000,0000,,Nunca esqueceremos o que fez por nós.
+Dialogue: 0,0:20:55.23,0:20:56.61,main,N,0000,0000,0000,,Façam como quiserem.
+Dialogue: 0,0:21:05.75,0:21:07.78,main,R,0000,0000,0000,,Eles pareciam realmente gratos.
+Dialogue: 0,0:21:09.57,0:21:10.73,main,N,0000,0000,0000,,Talvez.
+Dialogue: 0,0:21:13.34,0:21:19.27,main,R,0000,0000,0000,,Conseguimos prevenir que algumas\Ncrianças passassem pelo o que passei, né?
+Dialogue: 0,0:21:20.97,0:21:21.70,main,N,0000,0000,0000,,É.
+Dialogue: 0,0:21:22.50,0:21:23.65,main,R,0000,0000,0000,,Eu...
+Dialogue: 0,0:21:25.76,0:21:27.65,main,N,0000,0000,0000,,Você foi bem.
+Dialogue: 0,0:21:28.44,0:21:31.71,main,R,0000,0000,0000,,Eu matei vários monstros.
+Dialogue: 0,0:21:32.88,0:21:33.63,main,N,0000,0000,0000,,É.
+Dialogue: 0,0:23:36.22,0:23:39.97,sign_81788_789_Walking_Over_Cor,,0000,0000,0000,,{\fad(356,1)}Canção de Ninar da Madrugada
+

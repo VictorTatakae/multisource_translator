@@ -1,0 +1,430 @@
+[Script Info]
+Title: [Erai-raws] Português (Brasil)
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: main,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0040,0040,0015,1
+Style: italics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: flashback,Trebuchet MS,22,&H00FBFBFE,&H000000FF,&H005C0718,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,0
+Style: sign_81788_789_Walking_Over_Cor,Times New Roman,20,&H00F3F4F2,&H000000FF,&H000A0A09,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0200,1
+Style: sign_6970_33_Walking_Over_Cor,Times New Roman,14,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0085,0030,0055,1
+Style: sign_3370_33_The_Rising_of_th,Times New Roman,30,&H0022009A,&H000000FF,&H00000000,&H001F273C,-1,0,0,0,100,100,0,0,1,2,3,8,0030,0030,0020,1
+Style: sign_7295_24_Soul_Soothing_Po,Trebuchet MS,12,&H00E4E7E7,&H000000FF,&H00898989,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0030,0030,0175,1
+Style: sign_17001_92_Soul_Eater_Shiel,Trebuchet MS,16,&H00EFE5EB,&H000000FF,&H008C858A,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,1,0210,0030,0280,1
+Style: sign_5367_37_Lullaby_at_Dawn,Times New Roman,14,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0090,0030,0055,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:38.85,0:00:41.22,main,N,0000,0000,0000,,O que estão fazendo?
+Dialogue: 0,0:00:42.93,0:00:44.39,main,R,0000,0000,0000,,Naofumi-sama!
+Dialogue: 0,0:00:44.39,0:00:46.48,main,F,0000,0000,0000,,Mestre!
+Dialogue: 0,0:00:47.48,0:00:48.35,main,Mel,0000,0000,0000,,Que coisa...
+Dialogue: 0,0:00:48.35,0:00:50.61,main,Mel,0000,0000,0000,,Você tinha que dormir tanto?
+Dialogue: 0,0:00:52.32,0:00:54.03,italics,N,0000,0000,0000,,O que foi?
+Dialogue: 0,0:00:59.62,0:01:03.91,sign_5367_37_Lullaby_at_Dawn,,0000,0000,0000,,{\fad(481,500)\fs19\pos(15,60)}Retorno Triunfante de Naofumi
+Dialogue: 0,0:01:00.08,0:01:03.66,italics,N,0000,0000,0000,,Depois da batalha contra o Papa,\Neu perdi a consciência.
+Dialogue: 0,0:01:03.66,0:01:07.50,italics,N,0000,0000,0000,,Trouxeram-me aqui, na clínica,\Nque servem a família real,
+Dialogue: 0,0:01:07.50,0:01:09.79,italics,N,0000,0000,0000,,e passei três dias dormindo.
+Dialogue: 0,0:01:10.67,0:01:12.34,italics,N,0000,0000,0000,,De acordo com a Raphtalia,
+Dialogue: 0,0:01:12.34,0:01:15.88,italics,N,0000,0000,0000,,a rainha fez tudo o que\Npodia pra salvar minha vida.
+Dialogue: 0,0:01:18.89,0:01:20.97,main,N,0000,0000,0000,,Um mês para me recuperar?
+Dialogue: 0,0:01:21.43,0:01:24.60,main,N,0000,0000,0000,,Os ferimentos curaram\Nrapidinho com magia.
+Dialogue: 0,0:01:25.43,0:01:27.23,main,N,0000,0000,0000,,Quando se trata de maldições potentes,
+Dialogue: 0,0:01:27.81,0:01:31.19,main,N,0000,0000,0000,,o único tratamento é o tempo.
+Dialogue: 0,0:01:31.44,0:01:34.90,italics,N,0000,0000,0000,,O Escudo da Ira, Sacrifício de Sangue...
+Dialogue: 0,0:01:35.61,0:01:37.24,italics,N,0000,0000,0000,,É uma habilidade poderosa,
+Dialogue: 0,0:01:37.24,0:01:40.78,italics,N,0000,0000,0000,,mas destrói tanto o meu\Ncorpo quanto o do alvo.
+Dialogue: 0,0:01:42.20,0:01:44.87,italics,N,0000,0000,0000,,Os outros três não foram\Ntão afetados pela maldição,
+Dialogue: 0,0:01:44.87,0:01:46.33,italics,N,0000,0000,0000,,graças à Fitoria, eu acho.
+Dialogue: 0,0:01:48.50,0:01:51.12,main,Shad,0000,0000,0000,,Estamos aqui para trocar\Nsuas bandagens, eu diria.
+Dialogue: 0,0:01:51.84,0:01:53.30,main,N,0000,0000,0000,,"Eu diria"?
+Dialogue: 0,0:01:53.30,0:01:55.88,main,R,0000,0000,0000,,Mas ele foi tratado há pouco.
+Dialogue: 0,0:01:56.92,0:01:59.01,main,N,0000,0000,0000,,Elas não são médicas.
+Dialogue: 0,0:01:59.01,0:01:59.93,main,N,0000,0000,0000,,São Sombras, não é?
+Dialogue: 0,0:02:01.72,0:02:05.09,main,Mir,0000,0000,0000,,Eu ouvi que você despertou,\Nentão vim correndo.
+Dialogue: 0,0:02:06.73,0:02:10.06,main,Mir,0000,0000,0000,,Estou realmente aliviada que\Nsua vida não está em perigo.
+Dialogue: 0,0:02:10.06,0:02:12.69,main,Mel,0000,0000,0000,,Mãe... Digo, Majestade!
+Dialogue: 0,0:02:13.65,0:02:15.65,main,Mir,0000,0000,0000,,Permita me apresentar novamente.
+Dialogue: 0,0:02:15.92,0:02:18.40,main,Mir,0000,0000,0000,,Sou a rainha de Melromarc,
+Dialogue: 0,0:02:18.40,0:02:20.61,main,Mir,0000,0000,0000,,Mirelia Q. Melromarc.
+Dialogue: 0,0:02:21.16,0:02:25.11,main,R,0000,0000,0000,,Muito obrigada por salvar\Na vida do Naofumi-sama!
+Dialogue: 0,0:02:25.42,0:02:28.46,main,Mir,0000,0000,0000,,Imagina, só fiz o óbvio.
+Dialogue: 0,0:02:28.46,0:02:31.17,main,Mir,0000,0000,0000,,Iwatani-sama é um dos\NQuatro Heróis Cardinais,
+Dialogue: 0,0:02:31.17,0:02:34.59,main,Mir,0000,0000,0000,,alguém que defende nosso\Nmundo das Ondas de Catástrofes.
+Dialogue: 0,0:02:34.59,0:02:39.09,main,N,0000,0000,0000,,Mesmo assim, este país parece\Nodiar o Herói de Escudo.
+Dialogue: 0,0:02:39.68,0:02:42.39,main,N,0000,0000,0000,,Mesmo antes de me\Nincriminarem falsamente.
+Dialogue: 0,0:02:42.80,0:02:44.22,main,R,0000,0000,0000,,Naofumi-sama...
+Dialogue: 0,0:02:44.81,0:02:47.18,main,Mir,0000,0000,0000,,Eu lhe contarei tudo.
+Dialogue: 0,0:02:49.02,0:02:54.94,main,Mir,0000,0000,0000,,Eu estava participando de um fórum\Ninternacional para combater as Ondas,
+Dialogue: 0,0:02:54.94,0:02:57.99,main,Mir,0000,0000,0000,,e por isso estava longe de\NMelromarc quando isso aconteceu.
+Dialogue: 0,0:02:58.82,0:03:03.91,main,Mir,0000,0000,0000,,O fórum decidiu que grandes\Nnações deveriam invocar um Herói
+Dialogue: 0,0:03:03.91,0:03:07.66,main,Mir,0000,0000,0000,,e lutaríamos contra as Ondas juntos.
+Dialogue: 0,0:03:08.70,0:03:12.83,main,Mir,0000,0000,0000,,Mas nesse momento, Melromarc já tinha
+Dialogue: 0,0:03:12.83,0:03:15.75,main,Mir,0000,0000,0000,,invocado os quatro Heróis Cardinais.
+Dialogue: 0,0:03:16.80,0:03:18.96,main,Mir,0000,0000,0000,,Isso enfureceu as outras nações,
+Dialogue: 0,0:03:18.96,0:03:22.05,main,Mir,0000,0000,0000,,e eu passei muito tempo\Ntentando acalmar os ânimos.
+Dialogue: 0,0:03:22.68,0:03:26.81,main,N,0000,0000,0000,,Então aquele rei inútil e aquela\Nbiscate fizeram isso por conta?
+Dialogue: 0,0:03:28.02,0:03:33.65,main,Mir,0000,0000,0000,,Claro que tentei segurar as ações deles
+Dialogue: 0,0:03:33.65,0:03:37.11,main,Mir,0000,0000,0000,,deixando as coisas por conta\Nde um nobre que confio.
+Dialogue: 0,0:03:37.11,0:03:38.02,main,Mir,0000,0000,0000,,Porém...
+Dialogue: 0,0:03:38.44,0:03:43.24,main,Mel,0000,0000,0000,,Ele tragicamente perdeu sua vida na primeira\NOnda enquanto sua Majestade estava ausente.
+Dialogue: 0,0:03:43.24,0:03:46.74,main,Mel,0000,0000,0000,,Ele era o líder de Seyaette.
+Dialogue: 0,0:03:48.16,0:03:49.79,main,N,0000,0000,0000,,Seyaette?
+Dialogue: 0,0:03:50.95,0:03:52.58,main,N,0000,0000,0000,,Entendi.
+Dialogue: 0,0:03:53.83,0:03:55.17,main,N,0000,0000,0000,,Aliás, Melty.
+Dialogue: 0,0:03:56.25,0:03:58.84,main,N,0000,0000,0000,,Você tá falando estranho.
+Dialogue: 0,0:03:59.34,0:04:02.59,main,Mel,0000,0000,0000,,O-O que posso fazer? Estou\Nna frente da Majestade!
+Dialogue: 0,0:04:04.01,0:04:08.26,main,Mir,0000,0000,0000,,Fico feliz por poder ver um\Nlado diferente seu, Melty.
+Dialogue: 0,0:04:08.26,0:04:12.35,main,Mir,0000,0000,0000,,Espero que continue\Namiga do Iwatani-sama.
+Dialogue: 0,0:04:12.35,0:04:13.44,main,Mel,0000,0000,0000,,Mãe!
+Dialogue: 0,0:04:14.08,0:04:15.10,main,N,0000,0000,0000,,Então?
+Dialogue: 0,0:04:15.85,0:04:19.35,main,N,0000,0000,0000,,Por que só eu, de Escudo,\Nprecisei passar por tudo isso?
+Dialogue: 0,0:04:22.40,0:04:26.78,main,Mir,0000,0000,0000,,Aultcray já odiava o Herói\Nde Escudo por uma razão.
+Dialogue: 0,0:04:27.20,0:04:30.70,main,Mir,0000,0000,0000,,A Igreja dos Três Heróis\Nusaram isso para manipulá-lo.
+Dialogue: 0,0:04:30.70,0:04:33.37,main,N,0000,0000,0000,,Ele odiava o Herói anterior?
+Dialogue: 0,0:04:33.71,0:04:36.63,main,N,0000,0000,0000,,O que isso tem a ver comigo?
+Dialogue: 0,0:04:37.00,0:04:41.26,main,Mir,0000,0000,0000,,Até Malty entrou nessa para te enganar.
+Dialogue: 0,0:04:41.63,0:04:45.97,main,N,0000,0000,0000,,As coisas poderiam ser bem diferentes se\Neu tivesse sido invocado em outro país, né?
+Dialogue: 0,0:04:45.97,0:04:49.97,main,Mir,0000,0000,0000,,De fato. Por exemplo, Siltvelt onde\Nhá supremacia dos demi-humanos.
+Dialogue: 0,0:04:49.97,0:04:53.81,main,Mir,0000,0000,0000,,Lá, eles adoram o Herói de Escudo.
+Dialogue: 0,0:04:54.81,0:04:56.97,main,N,0000,0000,0000,,Talvez eu deva ir pra Siltvelt.
+Dialogue: 0,0:04:57.40,0:05:01.07,main,Mir,0000,0000,0000,,Não podemos tirar seu direito de ir até lá.
+Dialogue: 0,0:05:01.57,0:05:02.44,main,Mir,0000,0000,0000,,Porém...
+Dialogue: 0,0:05:03.19,0:05:07.24,main,Mir,0000,0000,0000,,Eu prometo limpar o seu nome
+Dialogue: 0,0:05:07.24,0:05:10.15,main,Mir,0000,0000,0000,,e acabar com a humilhação\Nque você tem passado.
+Dialogue: 0,0:05:10.78,0:05:15.91,main,Mir,0000,0000,0000,,E para recompensá-lo por lutar contra as Ondas\Ne ter se livrado da Igreja dos Três Heróis,
+Dialogue: 0,0:05:15.91,0:05:19.00,main,Mir,0000,0000,0000,,vamos honrá-lo com a maior premiação
+Dialogue: 0,0:05:19.00,0:05:22.46,main,Mir,0000,0000,0000,,que Melromarc tem a oferecer\Ne mais 500 peças de ouro.
+Dialogue: 0,0:05:23.30,0:05:24.62,main,R,0000,0000,0000,,Naofumi-sama!
+Dialogue: 0,0:05:25.34,0:05:28.39,main,F,0000,0000,0000,,Eu posso comer bastante com isso?
+Dialogue: 0,0:05:28.39,0:05:29.80,main,Mel,0000,0000,0000,,Claro!
+Dialogue: 0,0:05:29.80,0:05:31.22,main,F,0000,0000,0000,,Eba!
+Dialogue: 0,0:05:31.76,0:05:33.39,top,F,0000,0000,0000,,Mal posso esperar!
+Dialogue: 0,0:05:32.43,0:05:36.45,main,Mir,0000,0000,0000,,Por fim, tem algo que quero\Ndiscutir com você em particular.
+Dialogue: 0,0:05:37.52,0:05:41.31,main,Mel,0000,0000,0000,,Raphtalia-san, Filo-chan,\Nvamos voltar pra dentro.
+Dialogue: 0,0:05:41.31,0:05:42.48,main,R,0000,0000,0000,,T-Tá.
+Dialogue: 0,0:05:42.48,0:05:44.91,main,F,0000,0000,0000,,Claro! Tô com fome.
+Dialogue: 0,0:05:46.90,0:05:48.03,main,Mir,0000,0000,0000,,Não está satisfeito?
+Dialogue: 0,0:05:48.03,0:05:51.08,main,N,0000,0000,0000,,Bom, com certeza tem algo por trás.
+Dialogue: 0,0:05:52.03,0:05:57.29,main,Mir,0000,0000,0000,,Melromarc não tem outro caminho para\Nsobrevivência a não ser confiar em você.
+Dialogue: 0,0:05:57.29,0:05:59.88,main,N,0000,0000,0000,,Eu não planejo ficar neste país.
+Dialogue: 0,0:06:00.88,0:06:04.63,main,N,0000,0000,0000,,Eu irei para onde houver\NOndas e irei lutar.
+Dialogue: 0,0:06:05.17,0:06:09.01,italics,N,0000,0000,0000,,Esse é o caminho mais curto\Npara voltar ao meu mundo.
+Dialogue: 0,0:06:10.09,0:06:11.34,main,Mir,0000,0000,0000,,Eu entendo.
+Dialogue: 0,0:06:11.76,0:06:14.89,main,Mir,0000,0000,0000,,A propósito, Iwatani-sama,\Ncomo está sua recuperação?
+Dialogue: 0,0:06:14.89,0:06:15.64,main,N,0000,0000,0000,,Hã?
+Dialogue: 0,0:06:16.27,0:06:18.56,main,N,0000,0000,0000,,Como pode ver, ao menos consigo andar.
+Dialogue: 0,0:06:19.06,0:06:23.07,main,Mir,0000,0000,0000,,Neste caso, poderia ir até\No Castelo Real amanhã?
+Dialogue: 0,0:06:23.07,0:06:24.23,main,N,0000,0000,0000,,Castelo?
+Dialogue: 0,0:06:24.23,0:06:27.95,main,Mir,0000,0000,0000,,Para limpar o seu nome perante o povo.
+Dialogue: 0,0:06:28.45,0:06:32.41,main,Mir,0000,0000,0000,,E para que o Rei Aultcray e Malty...
+Dialogue: 0,0:06:35.79,0:06:39.46,main,Mir,0000,0000,0000,,Somente eu e você sabemos sobre isso.
+Dialogue: 0,0:06:39.46,0:06:44.63,main,Mir,0000,0000,0000,,Isso irá acontecer independente\Nde você nos ajudar ou não.
+Dialogue: 0,0:06:44.63,0:06:46.55,main,Mir,0000,0000,0000,,Esse é o jeito de Melromarc...
+Dialogue: 0,0:06:46.55,0:06:49.51,main,Mir,0000,0000,0000,,Não, é o meu jeito de fazer\Nas coisas, como Rainha.
+Dialogue: 0,0:06:50.51,0:06:53.43,main,N,0000,0000,0000,,Tem certeza? É seu marido e sua filha.
+Dialogue: 0,0:06:54.01,0:06:56.35,main,Mir,0000,0000,0000,,É o que deve ser feito.
+Dialogue: 0,0:06:56.35,0:06:59.44,main,Mir,0000,0000,0000,,Essa é a gravidade do que cometeram.
+Dialogue: 0,0:07:00.60,0:07:03.44,main,Mir,0000,0000,0000,,Já foi avisado ao povo para
+Dialogue: 0,0:07:03.44,0:07:08.28,main,Mir,0000,0000,0000,,que se reúnam no castelo\Npara um importante anúncio.
+Dialogue: 0,0:07:08.55,0:07:13.20,main,Mir,0000,0000,0000,,Eu gostaria muito que você\Ncomparecesse amanhã.
+Dialogue: 0,0:07:13.20,0:07:17.91,main,Mir,0000,0000,0000,,Claro que não acredito que\Nisso vá acalmar sua fúria,
+Dialogue: 0,0:07:18.25,0:07:19.41,main,Mir,0000,0000,0000,,mas, por favor.
+Dialogue: 0,0:07:22.79,0:07:23.92,main,F,0000,0000,0000,,Viu?
+Dialogue: 0,0:07:23.92,0:07:25.63,main,Mel,0000,0000,0000,,Isso é legal!
+Dialogue: 0,0:07:25.63,0:07:28.17,main,F,0000,0000,0000,,O mestre que me ensinou.
+Dialogue: 0,0:07:28.59,0:07:31.55,main,R,0000,0000,0000,,O que a rainha conversou com você?
+Dialogue: 0,0:07:31.55,0:07:33.26,main,N,0000,0000,0000,,Nada demais.
+Dialogue: 0,0:07:33.68,0:07:37.10,main,N,0000,0000,0000,,Ela me pediu pra ir ao castelo\Namanhã pra limpar meu nome.
+Dialogue: 0,0:07:37.89,0:07:39.43,main,R,0000,0000,0000,,Sério?!
+Dialogue: 0,0:07:39.43,0:07:40.44,main,N,0000,0000,0000,,E-Ei...
+Dialogue: 0,0:07:40.44,0:07:41.69,main,R,0000,0000,0000,,Que bom!
+Dialogue: 0,0:07:41.69,0:07:46.86,main,R,0000,0000,0000,,Finalmente todos saberão que\Nvocê não fez nada de errado!
+Dialogue: 0,0:07:48.94,0:07:50.81,main,R,0000,0000,0000,,Estou tão feliz!
+Dialogue: 0,0:08:03.62,0:08:05.58,main,N,0000,0000,0000,,Que olhar é esse?
+Dialogue: 0,0:08:05.58,0:08:07.71,main,N,0000,0000,0000,,Você está recebendo o que merece!
+Dialogue: 0,0:08:08.83,0:08:12.34,main,N,0000,0000,0000,,Vocês fizeram algo digno da morte!
+Dialogue: 0,0:08:19.93,0:08:21.35,main,R,0000,0000,0000,,Naofumi-sama?
+Dialogue: 0,0:08:23.44,0:08:25.17,main,R,0000,0000,0000,,Aconteceu algo?
+Dialogue: 0,0:08:25.48,0:08:27.44,main,N,0000,0000,0000,,Não, estou bem.
+Dialogue: 0,0:08:27.44,0:08:28.27,main,R,0000,0000,0000,,Mas...
+Dialogue: 0,0:08:28.27,0:08:29.69,main,N,0000,0000,0000,,Vamos acordar cedo amanhã.
+Dialogue: 0,0:08:30.11,0:08:31.40,main,N,0000,0000,0000,,Descanse bem.
+Dialogue: 0,0:08:34.03,0:08:37.53,italics,N,0000,0000,0000,,Eu não deveria me importar\Ncom o que vai acontecer a eles!
+Dialogue: 0,0:08:47.46,0:08:50.67,main,Mald,0000,0000,0000,,Por que não podemos entrar no castelo?
+Dialogue: 0,0:08:50.67,0:08:54.09,main,Mald,0000,0000,0000,,Apenas o grupo do Herói de\NEscudo? O que isso significa?
+Dialogue: 0,0:08:54.09,0:08:56.01,main,Lecia,0000,0000,0000,,F-Fique calmo, Mald-san!
+Dialogue: 0,0:08:56.01,0:08:57.06,main,Mald,0000,0000,0000,,Calada!
+Dialogue: 0,0:08:59.93,0:09:02.27,main,R,0000,0000,0000,,Tinha bastante gente lá fora.
+Dialogue: 0,0:09:02.27,0:09:02.96,main,N,0000,0000,0000,,É.
+Dialogue: 0,0:09:02.96,0:09:04.69,main,F,0000,0000,0000,,Cadê a Mel-chan?
+Dialogue: 0,0:09:04.69,0:09:08.49,main,R,0000,0000,0000,,Assim que chegamos aqui,\Nela foi na frente com os cavaleiros.
+Dialogue: 0,0:09:08.49,0:09:11.03,main,N,0000,0000,0000,,Ela deve estar com a rainha.
+Dialogue: 0,0:09:12.28,0:09:14.03,main,Its,0000,0000,0000,,Ficamos felizes que esteja bem.
+Dialogue: 0,0:09:14.03,0:09:17.61,main,Ren,0000,0000,0000,,Você parece bem depois de usar\Naquele poder que parece uma trapaça.
+Dialogue: 0,0:09:17.61,0:09:20.37,main,N,0000,0000,0000,,Acreditem ou não, estou\Nacabado por dentro.
+Dialogue: 0,0:09:20.37,0:09:22.66,main,Mot,0000,0000,0000,,Aliás, vocês viram a Myne?
+Dialogue: 0,0:09:22.66,0:09:25.12,main,Mot,0000,0000,0000,,Não a vejo desde aquele dia.
+Dialogue: 0,0:09:25.12,0:09:27.68,main,Ren,0000,0000,0000,,Ela deve estar ocupada com\Nsuas tarefas de princesa.
+Dialogue: 0,0:09:28.00,0:09:31.84,main,Its,0000,0000,0000,,Pode ser que ela esteja preparando uma\Nfesta surpresa por derrotarmos o Papa!
+Dialogue: 0,0:09:31.84,0:09:34.29,main,Mot,0000,0000,0000,,Ah, entendi. Deve ser isso.
+Dialogue: 0,0:09:35.26,0:09:37.13,main,Min,0000,0000,0000,,Quatro Heróis Cardinais...
+Dialogue: 0,0:09:37.13,0:09:38.84,main,Min,0000,0000,0000,,Por favor, entrem.
+Dialogue: 0,0:09:44.02,0:09:48.27,main,Mir,0000,0000,0000,,Eu agradeço a presença de\Nvocês, Heróis Cardinais.
+Dialogue: 0,0:09:48.90,0:09:50.31,main,Mot,0000,0000,0000,,Cadê a Myne?
+Dialogue: 0,0:09:50.31,0:09:51.90,main,Its,0000,0000,0000,,Não vejo o rei também.
+Dialogue: 0,0:09:52.82,0:09:54.50,main,Mir,0000,0000,0000,,Tragam os dois.
+Dialogue: 0,0:09:57.53,0:09:58.19,main,Mot,0000,0000,0000,,Myne!
+Dialogue: 0,0:09:58.66,0:10:00.36,main,Myne,0000,0000,0000,,Motoyasu-sama! Socorro!
+Dialogue: 0,0:10:00.36,0:10:02.33,main,Ren,0000,0000,0000,,Até o rei está algemado?
+Dialogue: 0,0:10:02.33,0:10:03.70,main,Ren,0000,0000,0000,,O que tá acontecendo?
+Dialogue: 0,0:10:03.70,0:10:06.62,main,Mir,0000,0000,0000,,Como podem ver, eles são criminosos.
+Dialogue: 0,0:10:08.21,0:10:10.16,main,Mir,0000,0000,0000,,Agora, vamos começar...
+Dialogue: 0,0:10:10.51,0:10:14.55,main,Mir,0000,0000,0000,,O julgamento do rei tolo\Ne da primeira princesa!
+Dialogue: 0,0:10:18.84,0:10:20.06,main,C,0000,0000,0000,,Julgamento?
+Dialogue: 0,0:10:20.06,0:10:22.30,main,C,0000,0000,0000,,Para o rei e a princesa?
+Dialogue: 0,0:10:22.30,0:10:25.52,main,Elh,0000,0000,0000,,As coisas ficaram interessantes, moleque.
+Dialogue: 0,0:10:25.52,0:10:28.28,main,Myne,0000,0000,0000,,Mamãe, isso é muito cruel!
+Dialogue: 0,0:10:28.28,0:10:31.90,main,Aul,0000,0000,0000,,Minha rainha, o que a\Nfaz cometer tal ultraje?
+Dialogue: 0,0:10:31.90,0:10:33.40,main,Aul,0000,0000,0000,,Não é do seu feitio!
+Dialogue: 0,0:10:33.86,0:10:36.57,main,Mir,0000,0000,0000,,Com a presença dos\NQuatro Heróis Cardinais,
+Dialogue: 0,0:10:36.57,0:10:39.82,main,Mir,0000,0000,0000,,este julgamento punirá os responsáveis\Npor abalar a essência deste país,
+Dialogue: 0,0:10:39.82,0:10:43.24,main,Mir,0000,0000,0000,,e eu, a rainha, sou a juíza e executora.
+Dialogue: 0,0:10:43.24,0:10:44.45,main,Aul,0000,0000,0000,,O quê?
+Dialogue: 0,0:10:44.45,0:10:48.08,main,Aul,0000,0000,0000,,Não me diga que... O Diabo de Escudo\Nfez uma lavagem cerebral em você?
+Dialogue: 0,0:10:49.79,0:10:52.75,main,Mir,0000,0000,0000,,O Herói de Escudo não\Ntem essa habilidade.
+Dialogue: 0,0:10:52.75,0:10:55.30,main,Mir,0000,0000,0000,,Isso deveria ser claro,\Né só pensar um pouco.
+Dialogue: 0,0:10:55.30,0:10:56.96,main,Myne,0000,0000,0000,,O-O que é isso?
+Dialogue: 0,0:10:56.96,0:10:58.80,main,Mir,0000,0000,0000,,Para garantir um julgamento justo,
+Dialogue: 0,0:10:58.80,0:11:01.34,main,Mir,0000,0000,0000,,você terá uma maldição\Nde escravo temporária.
+Dialogue: 0,0:11:01.34,0:11:02.51,main,Myne,0000,0000,0000,,Mamãe?!
+Dialogue: 0,0:11:04.72,0:11:05.81,italics,N,0000,0000,0000,,Maldição de escravo?
+Dialogue: 0,0:11:07.55,0:11:10.06,main,Mot,0000,0000,0000,,Como pode fazer isso\Ncom sua própria filha!
+Dialogue: 0,0:11:10.06,0:11:12.94,main,Mir,0000,0000,0000,,Para a Malty é necessário,\Nela é uma mentirosa patológica.
+Dialogue: 0,0:11:12.94,0:11:16.73,main,Myne,0000,0000,0000,,Como assim? Eu sou\Nhonesta, uma boa garota!
+Dialogue: 0,0:11:17.53,0:11:20.32,main,Myne,0000,0000,0000,,Pare com isso, mamãe!
+Dialogue: 0,0:11:32.37,0:11:34.92,main,Mir,0000,0000,0000,,Vamos começar\Noficialmente o julgamento.
+Dialogue: 0,0:11:34.92,0:11:35.63,main,Mir,0000,0000,0000,,Dito isso,
+Dialogue: 0,0:11:35.63,0:11:37.42,main,Mir,0000,0000,0000,,os crimes que cometeram estão claros
+Dialogue: 0,0:11:37.42,0:11:40.01,main,Mir,0000,0000,0000,,a ponto de não conseguirem se livrar.
+Dialogue: 0,0:11:40.34,0:11:42.97,main,Mot,0000,0000,0000,,Não sabemos disso ainda!
+Dialogue: 0,0:11:42.97,0:11:46.01,main,Mot,0000,0000,0000,,Quais crimes eles cometeram?
+Dialogue: 0,0:11:46.68,0:11:48.10,italics,N,0000,0000,0000,,Vamos partir daí?
+Dialogue: 0,0:11:48.10,0:11:50.52,main,Mir,0000,0000,0000,,Primeiro, vamos começar\Ncom os eventos recentes.
+Dialogue: 0,0:11:50.52,0:11:52.69,main,Mir,0000,0000,0000,,Usando uma arma sagrada falsa,
+Dialogue: 0,0:11:52.69,0:11:57.65,main,Mir,0000,0000,0000,,o Papa da Igreja dos Três Heróis tentou\Nassassinar os Heróis deste mundo,
+Dialogue: 0,0:11:57.65,0:11:59.49,main,Mir,0000,0000,0000,,mas ele foi derrotado no ato.
+Dialogue: 0,0:11:59.49,0:12:02.99,main,Mir,0000,0000,0000,,Estamos reunindo os fiéis\Nremanescentes da igreja.
+Dialogue: 0,0:12:03.33,0:12:05.28,main,Mot,0000,0000,0000,,E daí?
+Dialogue: 0,0:12:05.28,0:12:10.20,main,Mir,0000,0000,0000,,Aparentemente, o rei e a primeira princesa\Nestavam conspirando com a Igreja.
+Dialogue: 0,0:12:10.20,0:12:11.83,main,Mot,0000,0000,0000,,O-O quê?
+Dialogue: 0,0:12:11.83,0:12:13.79,main,Mir,0000,0000,0000,,Há objeções quanto a isso?
+Dialogue: 0,0:12:13.79,0:12:16.16,main,Myne,0000,0000,0000,,Por que eu iria conspirar com a Igreja...
+Dialogue: 0,0:12:18.96,0:12:22.97,main,Mir,0000,0000,0000,,Pensar que a primeira princesa\Niria tentar um golpe de estado...
+Dialogue: 0,0:12:22.97,0:12:24.34,main,Myne,0000,0000,0000,,N-Não!
+Dialogue: 0,0:12:24.34,0:12:27.81,main,Myne,0000,0000,0000,,Não só o do Escudo, mas eles\Ntentaram matar todos os Heróis!
+Dialogue: 0,0:12:27.81,0:12:29.43,main,Myne,0000,0000,0000,,E a família real também!
+Dialogue: 0,0:12:29.43,0:12:33.31,main,Myne,0000,0000,0000,,Eu nunca me envolveria\Nem algo tão terrível!
+Dialogue: 0,0:12:34.10,0:12:35.15,main,Mot,0000,0000,0000,,V-Viu?
+Dialogue: 0,0:12:35.15,0:12:37.03,main,Mot,0000,0000,0000,,A Myne realmente não fez nada de errado!
+Dialogue: 0,0:12:36.44,0:12:40.44,top,Mir,0000,0000,0000,,Então, e aquela vez que tentou\Nassassinar Melty, herdeira do trono,
+Dialogue: 0,0:12:40.44,0:12:43.65,top,Mir,0000,0000,0000,,e incriminar o Herói de Escudo?
+Dialogue: 0,0:12:43.65,0:12:46.57,main,Myne,0000,0000,0000,,S-Sinceramente, eu não fiz isso!
+Dialogue: 0,0:12:47.78,0:12:48.99,main,Mel,0000,0000,0000,,Irmã...
+Dialogue: 0,0:12:48.99,0:12:51.58,main,Aul,0000,0000,0000,,M-Malty? Isso é verdade?
+Dialogue: 0,0:12:51.58,0:12:54.42,main,Myne,0000,0000,0000,,N-Não! Papai, não é verdade!
+Dialogue: 0,0:12:54.42,0:12:55.33,main,Myne,0000,0000,0000,,Eu...
+Dialogue: 0,0:12:56.79,0:12:59.00,main,Mir,0000,0000,0000,,Você conspirou com a igreja,
+Dialogue: 0,0:12:59.00,0:13:03.42,main,Mir,0000,0000,0000,,e tentou matar Melty, assim\Npoderia herdar o trono.
+Dialogue: 0,0:13:03.42,0:13:07.14,main,Mir,0000,0000,0000,,Para isso, você até incriminou o\NHerói de Escudo por tê-la raptado,
+Dialogue: 0,0:13:07.14,0:13:09.89,main,Mir,0000,0000,0000,,e até mesmo ateou fogo na\Nfloresta que Melty fugiu.
+Dialogue: 0,0:13:09.89,0:13:11.06,main,Mir,0000,0000,0000,,Estou errada?
+Dialogue: 0,0:13:11.81,0:13:14.64,main,Myne,0000,0000,0000,,Melty é minha querida irmã!
+Dialogue: 0,0:13:14.64,0:13:17.02,main,Myne,0000,0000,0000,,Claro que não é verdade!
+Dialogue: 0,0:13:17.44,0:13:22.28,main,Ren,0000,0000,0000,,É, de fato ela parecia querer matar\Nde verdade a segunda princesa.
+Dialogue: 0,0:13:22.28,0:13:24.53,main,Its,0000,0000,0000,,Realmente. Vimos com nossos olhos.
+Dialogue: 0,0:13:24.53,0:13:25.40,main,Mot,0000,0000,0000,,O quê?
+Dialogue: 0,0:13:25.40,0:13:28.12,top,Aul,0000,0000,0000,,M-Malty... Como pôde!
+Dialogue: 0,0:13:27.24,0:13:30.11,main,Mir,0000,0000,0000,,Você também trabalhou com a igreja
+Dialogue: 0,0:13:30.45,0:13:34.25,main,Mir,0000,0000,0000,,para invocar os Quatro Heróis Cardinais\Nde uma vez, enquanto estive ausente.
+Dialogue: 0,0:13:34.66,0:13:39.76,main,Aul,0000,0000,0000,,Nós precisávamos muito do poder dos\NHeróis por conta das terríveis Ondas!
+Dialogue: 0,0:13:39.76,0:13:43.80,main,Aul,0000,0000,0000,,Mas o Herói de Escudo cometeu o mais\Ngrave crime possível contra nossa filha!
+Dialogue: 0,0:13:43.80,0:13:46.89,main,Mot,0000,0000,0000,,Isso mesmo! O Naofumi abusou de Myne!
+Dialogue: 0,0:13:47.72,0:13:49.60,main,Mir,0000,0000,0000,,Então perguntarei à Malty.
+Dialogue: 0,0:13:49.60,0:13:52.72,main,Mir,0000,0000,0000,,Você foi abusada pelo Herói de Escudo?
+Dialogue: 0,0:13:52.72,0:13:56.69,main,Myne,0000,0000,0000,,I-Isso! O Diabo de Escudo\Nquase me estuprou...
+Dialogue: 0,0:14:04.47,0:14:07.24,main,Mot,0000,0000,0000,,N-Não pode ser! Isso tá errado!
+Dialogue: 0,0:14:07.24,0:14:11.49,main,Mir,0000,0000,0000,,Então, Herói de Lança, gostaria de fazer\Num pacto de escravo junto com Malty?
+Dialogue: 0,0:14:11.49,0:14:15.45,main,Mot,0000,0000,0000,,C-Certo! Eu irei provar\Nque Myne é inocente!
+Dialogue: 0,0:14:18.25,0:14:19.58,main,Mot,0000,0000,0000,,Certo, Myne.
+Dialogue: 0,0:14:19.58,0:14:23.84,main,Mot,0000,0000,0000,,Aquela noite, você foi atacada pelo Naofumi\Ne foi me procurar para ajudá-la, certo?
+Dialogue: 0,0:14:23.84,0:14:24.51,main,Myne,0000,0000,0000,,É, não é?!
+Dialogue: 0,0:14:24.51,0:14:28.86,main,Myne,0000,0000,0000,,Isso, eu estava com medo!\NEntão procurei por você...
+Dialogue: 0,0:14:30.55,0:14:32.22,main,C,0000,0000,0000,,O quê? Era mentira?
+Dialogue: 0,0:14:32.22,0:14:34.18,main,C,0000,0000,0000,,Pensando bem, faz sentido.
+Dialogue: 0,0:14:34.18,0:14:36.35,main,C,0000,0000,0000,,Ela fez tudo isso pra\Nincriminar o do Escudo?
+Dialogue: 0,0:14:36.35,0:14:39.19,italics,N,0000,0000,0000,,Depois disso, a farsa\Ndesagradável ainda continuou.
+Dialogue: 0,0:14:39.69,0:14:42.40,italics,N,0000,0000,0000,,Meu nome foi limpo\Nperante os olhos do povo,
+Dialogue: 0,0:14:42.40,0:14:46.65,italics,N,0000,0000,0000,,e mesmo assim, meu coração\Nnão estava aliviado.
+Dialogue: 0,0:14:47.36,0:14:49.86,italics,N,0000,0000,0000,,Será que é porque eu\Nsei o que vem depois?
+Dialogue: 0,0:14:49.86,0:14:52.83,italics,N,0000,0000,0000,,Será que estou ansioso por isso?
+Dialogue: 0,0:14:53.70,0:14:55.79,main,Mir,0000,0000,0000,,Imagino que tenham entendido agora.
+Dialogue: 0,0:14:56.16,0:14:59.08,main,Mir,0000,0000,0000,,Apesar de serem da realeza,\Nusaram as piores trapaças
+Dialogue: 0,0:14:59.08,0:15:03.54,main,Mir,0000,0000,0000,,para eliminar aqueles que se opunham a eles,\Nao invés de fazer o melhor para a nação,
+Dialogue: 0,0:15:03.54,0:15:08.67,main,Mir,0000,0000,0000,,e buscaram obter poder\Npor razões egoístas.
+Dialogue: 0,0:15:08.67,0:15:11.01,main,Myne,0000,0000,0000,,N-Não... Eu...
+Dialogue: 0,0:15:13.05,0:15:16.68,main,Aul,0000,0000,0000,,Talvez minhas ações foram\Nimpróprias para a realeza.
+Dialogue: 0,0:15:17.47,0:15:21.77,main,Aul,0000,0000,0000,,Mas eu fiz isso pelo meu\Namado povo e família!
+Dialogue: 0,0:15:22.40,0:15:25.36,main,Aul,0000,0000,0000,,É por isso que eu queria\Nacabar com o de Escudo!
+Dialogue: 0,0:15:25.72,0:15:26.94,main,Aul,0000,0000,0000,,O de Escudo é o diabo!
+Dialogue: 0,0:15:26.94,0:15:30.99,main,Aul,0000,0000,0000,,Ele com certeza trará a calamidade\Nque uma vez trouxe à minha família!
+Dialogue: 0,0:15:30.99,0:15:33.48,main,Aul,0000,0000,0000,,Jamais deixarei que aconteça!
+Dialogue: 0,0:15:33.48,0:15:34.70,main,Aul,0000,0000,0000,,Jamais!
+Dialogue: 0,0:15:35.08,0:15:37.62,italics,N,0000,0000,0000,,Ele jogou sua última chance fora.
+Dialogue: 0,0:15:38.08,0:15:40.66,italics,N,0000,0000,0000,,Ele odeia tanto assim o Herói de Escudo?
+Dialogue: 0,0:15:42.33,0:15:44.25,main,Mir,0000,0000,0000,,Agora darei meu veredito.
+Dialogue: 0,0:15:44.25,0:15:48.88,main,Mir,0000,0000,0000,,Eu considero Aultcray Melromarc\NXXXII e Malty Melromarc
+Dialogue: 0,0:15:48.88,0:15:53.47,main,Mir,0000,0000,0000,,culpados por alta traição e\Nconspiração, retiro seus títulos.
+Dialogue: 0,0:15:53.47,0:15:56.14,main,Mir,0000,0000,0000,,E os sentencio à morte!
+Dialogue: 0,0:15:59.56,0:16:02.01,main,Myne,0000,0000,0000,,N-Não!
+Dialogue: 0,0:16:02.01,0:16:03.31,main,C,0000,0000,0000,,Morte?
+Dialogue: 0,0:16:03.31,0:16:04.15,main,C,0000,0000,0000,,Sério?
+Dialogue: 0,0:16:04.15,0:16:05.90,italics,Mel,0000,0000,0000,,Isso é demais, majestade!
+Dialogue: 0,0:16:05.90,0:16:08.15,main,C,0000,0000,0000,,É! Pena de morte é demais pra eles!
+Dialogue: 0,0:16:08.15,0:16:09.57,main,C,0000,0000,0000,,Eu me sinto mal pela princesa!
+Dialogue: 0,0:16:09.57,0:16:12.86,italics,Mir,0000,0000,0000,,Esses dois deveriam\Nproteger o nosso povo,
+Dialogue: 0,0:16:12.86,0:16:14.66,italics,Mir,0000,0000,0000,,mas só querem lutar por poder.
+Dialogue: 0,0:16:14.66,0:16:17.79,italics,Mir,0000,0000,0000,,Mesmo depois das Ondas,\Nnão buscaram salvar seu povo.
+Dialogue: 0,0:16:18.24,0:16:22.79,italics,Mir,0000,0000,0000,,Quem sabe quantas pessoas foram\Nferidas e mortas por causa disso?
+Dialogue: 0,0:16:22.79,0:16:24.63,italics,Mir,0000,0000,0000,,Isso é imperdoável!
+Dialogue: 0,0:16:24.93,0:16:28.42,main,Mir,0000,0000,0000,,Você deve ter visto com os próprios olhos.
+Dialogue: 0,0:16:28.42,0:16:30.67,main,Mir,0000,0000,0000,,A tristeza e raiva de muitos.
+Dialogue: 0,0:16:32.22,0:16:33.55,main,Mel,0000,0000,0000,,Bom...
+Dialogue: 0,0:16:36.14,0:16:39.35,main,Mir,0000,0000,0000,,A execução irá acontecer imediatamente.
+Dialogue: 0,0:16:39.35,0:16:43.64,main,Mir,0000,0000,0000,,Dê a morte para estes pecadores\Nem frente ao nosso povo!
+Dialogue: 0,0:16:48.11,0:16:49.53,main,F,0000,0000,0000,,Isso é um festival?
+Dialogue: 0,0:16:51.03,0:16:52.95,italics,N,0000,0000,0000,,É a mesma coisa que sonhei.
+Dialogue: 0,0:16:58.45,0:17:01.41,main,Mir,0000,0000,0000,,Os pecadores serão decapitados.
+Dialogue: 0,0:17:01.41,0:17:05.25,main,Mir,0000,0000,0000,,Aqueles que foram contra o país\Ne seu povo merecem a morte.
+Dialogue: 0,0:17:05.25,0:17:08.38,main,Mir,0000,0000,0000,,Especialmente se forem da realeza.
+Dialogue: 0,0:17:08.38,0:17:10.80,main,Mir,0000,0000,0000,,Iremos provar isso aqui e agora!
+Dialogue: 0,0:17:11.46,0:17:13.12,main,C,0000,0000,0000,,É! Façam isso!
+Dialogue: 0,0:17:13.12,0:17:15.22,main,C,0000,0000,0000,,Minha filha morreu por sua causa!
+Dialogue: 0,0:17:15.22,0:17:18.47,main,C,0000,0000,0000,,Devolva minha casa e família!
+Dialogue: 0,0:17:18.76,0:17:21.64,main,Myne,0000,0000,0000,,Não, não, não...
+Dialogue: 0,0:17:21.64,0:17:24.15,italics,N,0000,0000,0000,,Isso é realmente o que deve ser feito?
+Dialogue: 0,0:17:26.06,0:17:27.60,main,Myne,0000,0000,0000,,Socorro!
+Dialogue: 0,0:17:28.31,0:17:30.60,main,Myne,0000,0000,0000,,Socorro, Motoyasu-sama!
+Dialogue: 0,0:17:30.60,0:17:32.94,main,Myne,0000,0000,0000,,Motoyasu-sama!
+Dialogue: 0,0:17:43.45,0:17:45.08,main,Myne,0000,0000,0000,,...mi-sama...
+Dialogue: 0,0:17:46.54,0:17:48.04,main,Myne,0000,0000,0000,,Naofumi-sama!
+Dialogue: 0,0:17:48.04,0:17:48.75,main,Myne,0000,0000,0000,,Eu imploro!
+Dialogue: 0,0:17:48.75,0:17:52.17,main,Myne,0000,0000,0000,,Socorro, Naofumi-sama!
+Dialogue: 0,0:17:52.17,0:17:55.38,main,Myne,0000,0000,0000,,Naofumi-sama!
+Dialogue: 0,0:18:00.30,0:18:01.39,main,N,0000,0000,0000,,Esperem!
+Dialogue: 0,0:18:05.73,0:18:08.98,main,N,0000,0000,0000,,A pena de morte é muito leve pra eles.
+Dialogue: 0,0:18:08.98,0:18:10.60,main,N,0000,0000,0000,,A morte é algo instantâneo.
+Dialogue: 0,0:18:10.60,0:18:13.86,main,N,0000,0000,0000,,Eles passarão por algo tão leve assim?
+Dialogue: 0,0:18:14.86,0:18:17.56,main,N,0000,0000,0000,,A maldição de escravo não reagiu.
+Dialogue: 0,0:18:18.16,0:18:20.37,main,N,0000,0000,0000,,Ela é tão casca grossa,
+Dialogue: 0,0:18:20.37,0:18:24.45,main,N,0000,0000,0000,,que ela está implorando de verdade\Nsua vida pra um cara que tentou matar!
+Dialogue: 0,0:18:24.45,0:18:28.62,main,N,0000,0000,0000,,Com casca tão grossa assim, talvez\Na guilhotina nem corte, não é?
+Dialogue: 0,0:18:30.54,0:18:32.13,main,R,0000,0000,0000,,Naofumi-sama!
+Dialogue: 0,0:18:34.33,0:18:36.76,main,N,0000,0000,0000,,Eu tenho uma proposta!
+Dialogue: 0,0:18:36.76,0:18:41.29,main,N,0000,0000,0000,,O rei deverá mudar seu nome para\N"Lixo" e a princesa, para "Biscate"!
+Dialogue: 0,0:18:41.29,0:18:42.68,main,Aul,0000,0000,0000,,Lixo?
+Dialogue: 0,0:18:42.68,0:18:44.69,main,Myne,0000,0000,0000,,B-Biscate?!
+Dialogue: 0,0:18:44.69,0:18:47.89,main,N,0000,0000,0000,,Irão viver o resto de suas\Nvidas com estes nomes.
+Dialogue: 0,0:18:47.89,0:18:50.93,main,N,0000,0000,0000,,Se não gostarem, podem\Nmorrer agora mesmo.
+Dialogue: 0,0:18:50.93,0:18:55.90,main,Mir,0000,0000,0000,,Aliás, parece que Malty tem o\Nnome de "Myne" como aventureira.
+Dialogue: 0,0:18:55.90,0:18:56.82,main,Mir,0000,0000,0000,,E esse nome?
+Dialogue: 0,0:18:56.82,0:19:01.28,main,N,0000,0000,0000,,O nome de aventureira da\NBiscate será "Vagabunda"!
+Dialogue: 0,0:19:04.28,0:19:08.75,main,Mir,0000,0000,0000,,A pessoa que mais tem se esforçado\Nsobre este caso, o Herói de Escudo,
+Dialogue: 0,0:19:08.75,0:19:11.29,main,Mir,0000,0000,0000,,mostrou sua enorme\Nmisericórdia aos opressores.
+Dialogue: 0,0:19:11.29,0:19:14.50,main,Mir,0000,0000,0000,,Então, o rei Aultcray\Nserá chamado de "Lixo",
+Dialogue: 0,0:19:14.88,0:19:20.22,main,Mir,0000,0000,0000,,e a princesa Malty será "Biscate", com\No nome de aventureira "Vagabunda".
+Dialogue: 0,0:19:20.22,0:19:25.56,main,Mir,0000,0000,0000,,E a Igreja dos Três Heróis,\Nraiz dos problemas, será abolida.
+Dialogue: 0,0:19:25.56,0:19:29.56,main,Mir,0000,0000,0000,,Melromarc irá adotar a nova crença\Nda Igreja dos Quatro Heróis Cardinais.
+Dialogue: 0,0:19:29.56,0:19:30.94,main,C,0000,0000,0000,,Igreja dos Quatro Heróis?
+Dialogue: 0,0:19:30.94,0:19:33.52,main,C,0000,0000,0000,,Uma igreja que adora os\NQuatro Heróis igualmente!
+Dialogue: 0,0:19:33.52,0:19:34.77,main,C,0000,0000,0000,,Parece bom!
+Dialogue: 0,0:19:38.55,0:19:42.28,main,N,0000,0000,0000,,Nem a Igreja dos Três Heróis e nem a\NIgreja do Escudo se verão como inimigas.
+Dialogue: 0,0:19:42.28,0:19:43.53,main,N,0000,0000,0000,,Entendi.
+Dialogue: 0,0:19:43.53,0:19:46.49,main,N,0000,0000,0000,,Ela deve ser a política mais\Ninteligente entre todos.
+Dialogue: 0,0:19:50.21,0:19:52.12,main,Mot,0000,0000,0000,,E-Ei, Naofumi!
+Dialogue: 0,0:19:52.12,0:19:53.63,main,Ren,0000,0000,0000,,Onde você vai?
+Dialogue: 0,0:19:53.63,0:19:55.63,main,Its,0000,0000,0000,,A animação do povo tá no ápice.
+Dialogue: 0,0:19:56.13,0:20:00.60,main,Mir,0000,0000,0000,,Realmente não irá\Ncontribuir com nosso país?
+Dialogue: 0,0:20:01.01,0:20:03.64,main,Mir,0000,0000,0000,,Eu gostaria de conduzir uma cerimônia
+Dialogue: 0,0:20:03.64,0:20:06.97,main,Mir,0000,0000,0000,,para conferir suas\Ncondecorações e recompensas.
+Dialogue: 0,0:20:07.81,0:20:09.27,main,Mir,0000,0000,0000,,Por favor, ao menos aceite isso.
+Dialogue: 0,0:20:09.27,0:20:12.31,main,N,0000,0000,0000,,Eu não fico feliz em receber isso.
+Dialogue: 0,0:20:12.73,0:20:14.86,main,N,0000,0000,0000,,Mas eu irei trabalhar com vocês.
+Dialogue: 0,0:20:15.13,0:20:16.14,main,Mir,0000,0000,0000,,Hã?
+Dialogue: 0,0:20:16.14,0:20:18.11,main,N,0000,0000,0000,,Mas não só com Melromarc.
+Dialogue: 0,0:20:18.40,0:20:20.24,main,N,0000,0000,0000,,Irei ajudar todas as nações do mundo.
+Dialogue: 0,0:20:20.69,0:20:24.82,main,N,0000,0000,0000,,Nós somos os Quatro Heróis Cardinais\Nque salvarão o mundo das Ondas, não é?
+Dialogue: 0,0:20:25.66,0:20:26.78,main,Mot,0000,0000,0000,,Você...
+Dialogue: 0,0:20:29.41,0:20:30.91,main,Mir,0000,0000,0000,,Está corretíssimo.
+Dialogue: 0,0:20:30.91,0:20:34.08,main,Mir,0000,0000,0000,,Contudo, assim as coisas\Nnão parecem justas ainda.
+Dialogue: 0,0:20:34.08,0:20:37.75,main,Mir,0000,0000,0000,,Se há algo que queira,\Narranjaremos, seja o que for.
+Dialogue: 0,0:20:38.34,0:20:39.80,main,N,0000,0000,0000,,Pensarei sobre isso.
+Dialogue: 0,0:20:40.26,0:20:43.51,main,Mot,0000,0000,0000,,Bom, acho que só a\Ngente vai pra cerimônia.
+Dialogue: 0,0:20:43.51,0:20:44.39,main,Its,0000,0000,0000,,É.
+Dialogue: 0,0:20:43.51,0:20:44.39,main,Ren,0000,0000,0000,,Certo.
+Dialogue: 0,0:20:51.77,0:20:53.27,main,Mel,0000,0000,0000,,Obrigada por tudo.
+Dialogue: 0,0:20:53.27,0:20:54.95,main,F,0000,0000,0000,,Vamos também, Mel-chan.
+Dialogue: 0,0:20:54.95,0:20:57.31,main,R,0000,0000,0000,,Não seja mimada, Filo.
+Dialogue: 0,0:20:58.36,0:21:00.73,main,Mel,0000,0000,0000,,Obrigada também, Raphtalia-san.
+Dialogue: 0,0:21:00.73,0:21:05.70,main,Mel,0000,0000,0000,,Eu prometo mudar Melromarc num país\Nonde demi-humanos possam viver melhor.
+Dialogue: 0,0:21:05.70,0:21:06.28,main,R,0000,0000,0000,,Sim.
+Dialogue: 0,0:21:06.28,0:21:09.12,main,R,0000,0000,0000,,Eu acredito que você consegue.
+Dialogue: 0,0:21:10.04,0:21:13.08,main,N,0000,0000,0000,,Rápido, Raphtalia e Filo!\NVou deixar vocês pra trás!
+Dialogue: 0,0:21:13.08,0:21:14.25,main,Bo,0000,0000,0000,,J-Já vamos!
+Dialogue: 0,0:21:14.25,0:21:14.96,main,R,0000,0000,0000,,Até.
+Dialogue: 0,0:21:14.96,0:21:16.75,main,F,0000,0000,0000,,Até mais, Mel-chan.
+Dialogue: 0,0:21:17.92,0:21:20.21,main,Mel,0000,0000,0000,,O Naofumi é um tonto!
+Dialogue: 0,0:21:20.21,0:21:21.90,main,Mel,0000,0000,0000,,Por que ele é tão frio?
+Dialogue: 0,0:21:21.90,0:21:24.89,main,Mel,0000,0000,0000,,E suas maneiras? Ele deveria ser mais...
+Dialogue: 0,0:21:28.55,0:21:29.55,main,Mel,0000,0000,0000,,Mamãe?
+Dialogue: 0,0:21:29.83,0:21:33.50,main,Mir,0000,0000,0000,,Se o Iwatani-sama não\Ntivesse parado a execução,
+Dialogue: 0,0:21:33.50,0:21:37.78,main,Mir,0000,0000,0000,,eu iria oferecer minha vida\Npara que poupassem a deles.
+Dialogue: 0,0:21:39.00,0:21:43.36,main,Mir,0000,0000,0000,,Talvez ele tenha percebido isso.
+Dialogue: 0,0:21:44.20,0:21:45.40,main,Mel,0000,0000,0000,,Naofumi!
+Dialogue: 0,0:21:50.81,0:21:54.74,main,R,0000,0000,0000,,A Melty-san não disse nada\Na você, Naofumi-sama.
+Dialogue: 0,0:21:54.74,0:21:56.41,main,N,0000,0000,0000,,É assim mesmo.
+Dialogue: 0,0:21:56.77,0:22:00.12,main,R,0000,0000,0000,,Não, é porque você não\Ndeu brecha pra isso.
+Dialogue: 0,0:22:00.12,0:22:01.27,main,N,0000,0000,0000,,Tanto faz.
+Dialogue: 0,0:22:01.27,0:22:02.29,main,R,0000,0000,0000,,Que coisa.
+Dialogue: 0,0:22:04.58,0:22:05.92,main,C,0000,0000,0000,,Salvador!
+Dialogue: 0,0:22:05.92,0:22:07.21,main,C,0000,0000,0000,,Herói de Escudo!
+Dialogue: 0,0:22:07.66,0:22:10.10,main,R,0000,0000,0000,,Naofumi-sama, são eles!
+Dialogue: 0,0:22:13.51,0:22:17.49,main,R,0000,0000,0000,,Guarda para honrar o Herói de Escudo!
+Dialogue: 0,0:22:21.20,0:22:22.64,main,N,0000,0000,0000,,Eles são os...
+Dialogue: 0,0:22:28.27,0:22:29.61,main,Elh,0000,0000,0000,,Isso aí, moleque.
+Dialogue: 0,0:22:29.39,0:22:30.92,top,C,0000,0000,0000,,Tome cuidado!
+Dialogue: 0,0:22:29.88,0:22:31.23,main,C,0000,0000,0000,,Senhor Herói!
+Dialogue: 0,0:22:32.44,0:22:33.94,main,Mel,0000,0000,0000,,Naofumi!
+Dialogue: 0,0:22:38.14,0:22:42.33,main,Mel,0000,0000,0000,,Naofumi, obrigada por me trazer até aqui!
+Dialogue: 0,0:22:42.76,0:22:47.50,main,Mel,0000,0000,0000,,Obrigada por salvar meu pai e minha irmã!
+Dialogue: 0,0:22:50.85,0:22:52.98,main,N,0000,0000,0000,,Claro. Até mais.
+Dialogue: 0,0:22:54.85,0:22:55.88,main,Mel,0000,0000,0000,,Sim!
+Dialogue: 0,0:22:58.93,0:23:01.05,italics,N,0000,0000,0000,,Quando eu passei aqui pela primeira vez,
+Dialogue: 0,0:23:01.05,0:23:04.46,italics,N,0000,0000,0000,,todo a minha confiança, meu dinheiro,\Nrespeito e dignidade como herói
+Dialogue: 0,0:23:04.46,0:23:06.20,italics,N,0000,0000,0000,,estavam perdidos.
+Dialogue: 0,0:23:06.20,0:23:08.58,italics,N,0000,0000,0000,,Foi tudo porque me\Ntornei o Herói de Escudo.
+Dialogue: 0,0:23:08.91,0:23:13.79,italics,N,0000,0000,0000,,Eu não acho que recuperei\Ntudo e nem quero isso.
+Dialogue: 0,0:23:14.09,0:23:18.95,italics,N,0000,0000,0000,,Eu ganhei coisas mais importantes\Nao me tornar o Herói de Escudo.
+Dialogue: 0,0:23:21.71,0:23:23.16,italics,N,0000,0000,0000,,Onde quer que aconteça as Ondas,
+Dialogue: 0,0:23:23.49,0:23:26.37,italics,N,0000,0000,0000,,eu irei com meus amigos.
+Dialogue: 0,0:23:27.45,0:23:32.44,italics,N,0000,0000,0000,,Esse é o dever dos Heróis,\Ndo Herói de Escudo!
+Dialogue: 0,0:23:36.31,0:23:40.05,sign_81788_789_Walking_Over_Cor,Title,0000,0000,0000,,{\fad(356,1)}Conselho dos Quatro Heróis
+

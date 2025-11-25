@@ -1,0 +1,348 @@
+[Script Info]
+Title: [Erai-raws] Deutsch
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Internal,Arial,23,&H00FFFFFF,&H000000FF,&H001E0200,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Flashback,Arial,23,&H00F7ECEB,&H000000FF,&H004D0701,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Flashback Internal,Arial,23,&H00F7ECEB,&H000000FF,&H004D0701,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Flashback Top,Arial,23,&H00F7ECEB,&H000000FF,&H004D0701,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0000,0000,0020,0
+Style: Overlap,Arial,23,&H00F3EDE3,&H000000FF,&H00362B17,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Top,Arial,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0000,0000,0020,1
+Style: Narrator,Arial,23,&H00F2F2F9,&H000000FF,&H00000050,&H00000050,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: TypePlaceholder,Arial,19,&H00200960,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,4,1,8,0010,0010,0020,1
+Style: type,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: EpTitle(blur2),Georgia,17,&H00FFFFFF,&H000000FF,&H78000000,&H00000000,0,0,0,0,115,115,0,0,1,1,0,7,0085,0000,0050,1
+Style: Next,Georgia,17,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,115,115,0,0,1,0,0,8,0000,0000,0205,1
+Style: sign_7645_49_Schild_des_Sklav(fad0;250/blur8),Georgia,11,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,115,115,0,0,1,1,0,1,0299,0215,0251,1
+Style: sign_10816_114_Heiltrankverst__(fad250;0),Arial,11,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,115,115,0,0,1,0,0,2,0000,0000,0173,1
+Style: sign_25249_267_Voice_Gengar_Shi(blur8/fad0;250),Georgia,11,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,115,115,0,0,1,1,0,1,0197,0250,0271,1
+Style: sign_15602_137_Samen_der_Bio_Pl(blur8/fad250;0),Georgia,11,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,115,115,0,0,1,1,0,1,0206,0333,0245,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:01:30.94,0:01:36.24,EpTitle(blur2),,0000,0000,0000,,{\blur2\fad(500,750)}Der Heilige des himmlischen Vogels
+Dialogue: 0,0:01:34.57,0:01:38.20,Flashback,,0000,0000,0000,,Es geht um die Auslieferung dieser Herbizide,\Nwerter Held des Schilds.
+Dialogue: 0,0:01:38.78,0:01:43.70,Flashback,,0000,0000,0000,,Sie gehen an ein Dorf im Süden.\NEine Großlieferung muss schnellstens dorthin.
+Dialogue: 0,0:01:43.70,0:01:46.83,Flashback,,0000,0000,0000,,Nur Sie mit Ihrem Göttervogel\Nkönnen das schaffen.
+Dialogue: 0,0:01:47.92,0:01:51.38,Internal,,0000,0000,0000,,Sie brauchen dringend ein Herbizid?\NZudem noch in rauen Mengen?
+Dialogue: 0,0:01:52.29,0:01:55.46,Default,,0000,0000,0000,,Meister? Diese Pflanzen sind überall.
+Dialogue: 0,0:02:00.34,0:02:03.06,Default,,0000,0000,0000,,Tatsächlich. Die brauchen das Herbizid.
+Dialogue: 0,0:02:03.51,0:02:05.60,Default,,0000,0000,0000,,Meister Naofumi, was ist das?
+Dialogue: 0,0:02:08.19,0:02:10.27,Default,,0000,0000,0000,,Bring uns dorthin, Filo!
+Dialogue: 0,0:02:10.27,0:02:11.86,Default,,0000,0000,0000,,Jawohl!
+Dialogue: 0,0:02:16.86,0:02:18.53,Default,,0000,0000,0000,,Sie hat der Himmel geschickt.
+Dialogue: 0,0:02:18.53,0:02:21.49,Default,,0000,0000,0000,,Wir waren kurz davor,\Nvon den Ranken zerdrückt zu werden.
+Dialogue: 0,0:02:22.03,0:02:24.12,Default,,0000,0000,0000,,Hätten Sie sie nicht\Nabbrennen können?
+Dialogue: 0,0:02:24.74,0:02:28.29,Default,,0000,0000,0000,,Wir haben wirklich\Nschon alles versucht.
+Dialogue: 0,0:02:28.29,0:02:31.96,Default,,0000,0000,0000,,Wir haben bereits Abenteurer herbeigerufen.\NAber wie Sie sehen können, …
+Dialogue: 0,0:02:32.96,0:02:35.88,Default,,0000,0000,0000,,ist selbst das Dorf\Nschon von Ranken übersät.
+Dialogue: 0,0:02:35.88,0:02:40.22,Default,,0000,0000,0000,,Und diese Pflanzen sind wie\NUngeheuer und greifen Menschen an.
+Dialogue: 0,0:02:40.22,0:02:41.18,Default,,0000,0000,0000,,Wie Ungeheuer?
+Dialogue: 0,0:02:43.97,0:02:46.14,Default,,0000,0000,0000,,Um ihr Level zu erhöhen,
+Dialogue: 0,0:02:46.14,0:02:49.56,Default,,0000,0000,0000,,sind die Abenteurer\Nins Dorf aufgebrochen …
+Dialogue: 0,0:02:49.56,0:02:51.23,Default,,0000,0000,0000,,Wir versuchten, sie aufzuhalten, aber …
+Dialogue: 0,0:02:52.31,0:02:55.02,Default,,0000,0000,0000,,Filo, hol die Abenteurer hierher zurück!
+Dialogue: 0,0:02:56.15,0:02:59.49,Default,,0000,0000,0000,,Jo. Bin sofort zurück.
+Dialogue: 0,0:03:05.99,0:03:08.80,Default,,0000,0000,0000,,Die Pflanzenungeheuer\Nsind überall herumgewuselt
+Dialogue: 0,0:03:08.80,0:03:11.62,Default,,0000,0000,0000,,und manche haben\Nsogar Gift oder Säure gespuckt.
+Dialogue: 0,0:03:11.62,0:03:16.17,Default,,0000,0000,0000,,Wieso sind die Schwächlinge dort hingegangen?\NDie müssen blöd sein.
+Dialogue: 0,0:03:16.17,0:03:18.34,Default,,0000,0000,0000,,Letzteres hättest du dir sparen können.
+Dialogue: 0,0:03:18.71,0:03:19.80,Default,,0000,0000,0000,,Ach?
+Dialogue: 0,0:03:19.80,0:03:21.47,Default,,0000,0000,0000,,Schluss mit „ach“.
+Dialogue: 0,0:03:21.47,0:03:22.55,Default,,0000,0000,0000,,Och …
+Dialogue: 0,0:03:22.55,0:03:24.01,Top,,0000,0000,0000,,Das gilt auch für „och“.
+Dialogue: 0,0:03:22.55,0:03:25.26,Default,,0000,0000,0000,,Moment mal … Der Vogel spricht.\NIst das etwa …?
+Dialogue: 0,0:03:24.01,0:03:25.26,Top,,0000,0000,0000,,Püh.
+Dialogue: 0,0:03:25.64,0:03:27.97,Default,,0000,0000,0000,,Das muss ein Göttervogel sein!
+Dialogue: 0,0:03:25.72,0:03:27.26,Top,,0000,0000,0000,,Schluss mit „püh“!
+Dialogue: 0,0:03:27.26,0:03:29.85,Top,,0000,0000,0000,,Du hast aber auch\Nimmer was zu meckern.
+Dialogue: 0,0:03:27.97,0:03:30.98,Default,,0000,0000,0000,,Das heißt, dass der Prophet\Ndes himmlischen Vogels unser Dorf …
+Dialogue: 0,0:03:29.85,0:03:30.98,Top,,0000,0000,0000,,Wie bitte?!
+Dialogue: 0,0:03:30.98,0:03:32.45,Default,,0000,0000,0000,,Sind Sie etwa der Heilige,
+Dialogue: 0,0:03:32.45,0:03:36.27,Default,,0000,0000,0000,,der in einem Wagen reist,\Nder von einem Göttervogel gezogen wird?
+Dialogue: 0,0:03:36.27,0:03:37.82,Default,,0000,0000,0000,,Sie müssen mich verwechseln.
+Dialogue: 0,0:03:37.82,0:03:39.44,Default,,0000,0000,0000,,Meister Naofumi …
+Dialogue: 0,0:03:39.44,0:03:40.90,Default,,0000,0000,0000,,Ah! Ich bitte Sie inständigst!
+Dialogue: 0,0:03:40.90,0:03:44.62,Default,,0000,0000,0000,,Könnten Sie Ihre Kraft nicht zur\NHeilung unserer Kranken einsetzen?
+Dialogue: 0,0:03:44.62,0:03:46.87,Default,,0000,0000,0000,,Sie haben Kranke hier?
+Dialogue: 0,0:03:50.25,0:03:55.04,Default,,0000,0000,0000,,Wie Sie sehen, sind die Pflanzen\Nin ihre Körper eingedrungen.
+Dialogue: 0,0:03:55.38,0:03:58.13,Default,,0000,0000,0000,,Sie haben also auch\Nparasitäre Fähigkeiten?
+Dialogue: 0,0:03:58.13,0:04:02.01,Default,,0000,0000,0000,,Ich bitte Sie inständigst,\Nuns mit Ihrer Kraft zu helfen!
+Dialogue: 0,0:04:02.34,0:04:04.93,Default,,0000,0000,0000,,Ob ich ihnen helfen kann, seh ich erst,\Nwenn ich es versucht habe.
+Dialogue: 0,0:04:09.97,0:04:11.60,sign_10816_114_Heiltrankverst__(fad250;0),,0000,0000,0000,,{\fad(250,0)}Trankverstärkung
+Dialogue: 0,0:04:21.57,0:04:22.61,Default,,0000,0000,0000,,Der Nächste bitte.
+Dialogue: 0,0:04:22.61,0:04:23.20,Default,,0000,0000,0000,,Jawohl.
+Dialogue: 0,0:04:25.24,0:04:26.16,Default,,0000,0000,0000,,Das lief ja gut.
+Dialogue: 0,0:04:26.49,0:04:30.04,Default,,0000,0000,0000,,Ja. Sobald wir das Geld für die Behandlung\Nerhalten haben, verschwinden wir.
+Dialogue: 0,0:04:30.04,0:04:32.33,Default,,0000,0000,0000,,Alles Weitere wäre nur unnötiger Stress.
+Dialogue: 0,0:04:34.29,0:04:36.63,Default,,0000,0000,0000,,Ich glaube, das wird nicht so einfach …
+Dialogue: 0,0:04:37.50,0:04:40.21,Default,,0000,0000,0000,,Werter Heiliger, dessen Wagen von\Neinem himmlischen Vogel gezogen wird.
+Dialogue: 0,0:04:40.21,0:04:42.76,Default,,0000,0000,0000,,Wir bitten Sie inständigst,\Nunser Dorf zu retten!
+Dialogue: 0,0:04:46.93,0:04:51.60,Default,,0000,0000,0000,,Der Held des Speers besuchte unser Dorf\Nwährend einer schweren Hungersnot.
+Dialogue: 0,0:04:53.02,0:04:55.06,Default,,0000,0000,0000,,Als er unsere\NGeschichte gehört hatte,
+Dialogue: 0,0:04:55.06,0:05:00.07,Default,,0000,0000,0000,,hat er uns einen Samen mitgebracht, der in\Neiner nahen Ruine versiegelt worden war.
+Dialogue: 0,0:05:02.40,0:05:04.82,Default,,0000,0000,0000,,Er sagte, es sei ein Wundersamen.
+Dialogue: 0,0:05:04.82,0:05:07.03,Default,,0000,0000,0000,,Ein Wundersamen,\Nder in einer Ruine versiegelt wurde?
+Dialogue: 0,0:05:09.12,0:05:10.83,Default,,0000,0000,0000,,Das Ding also?
+Dialogue: 0,0:05:10.83,0:05:13.58,Default,,0000,0000,0000,,Zu Anfang wuchs die Pflanze\Nstetig und wir freuten uns,
+Dialogue: 0,0:05:13.58,0:05:16.29,Default,,0000,0000,0000,,dass sie schnell Früchte hervorbrachte.
+Dialogue: 0,0:05:16.29,0:05:17.54,Default,,0000,0000,0000,,Aber dann …
+Dialogue: 0,0:05:17.54,0:05:21.34,Default,,0000,0000,0000,,Wurde sie immer größer\Nund verschlang das Dorf?
+Dialogue: 0,0:05:21.34,0:05:24.51,Default,,0000,0000,0000,,Genau. Als wir nach einer\NGegenmaßnahme suchten,
+Dialogue: 0,0:05:24.51,0:05:27.51,Default,,0000,0000,0000,,fiel uns eine Legende ein,\Ndie man sich im Dorf erzählte.
+Dialogue: 0,0:05:27.51,0:05:32.60,Default,,0000,0000,0000,,Vor langer Zeit hat ein Alchemist in der Nähe\Ngelebt, der einen Samen züchtete,
+Dialogue: 0,0:05:32.60,0:05:35.02,Default,,0000,0000,0000,,aber dann aus irgendeinem\NGrund versiegelte.
+Dialogue: 0,0:05:35.02,0:05:41.19,Default,,0000,0000,0000,,Die Legende besagte auch, dass diese Gegend\Neinige Zeit von Pflanzen überwuchert war.
+Dialogue: 0,0:05:41.19,0:05:42.82,Default,,0000,0000,0000,,Moment mal …
+Dialogue: 0,0:05:42.82,0:05:46.99,Default,,0000,0000,0000,,Hat sich denn trotz dieser Legende\Nkeiner Sorgen wegen des Samens gemacht?
+Dialogue: 0,0:05:48.41,0:05:53.45,Default,,0000,0000,0000,,Ihr habt euch also eingebildet, es ginge keine Gefahr\Ndavon aus, weil ein Held es mitgebracht hat …
+Dialogue: 0,0:05:55.83,0:05:58.87,Default,,0000,0000,0000,,Wir werden für die Behandlung\Nund die Vernichtung der Ungeheuer
+Dialogue: 0,0:05:58.87,0:06:01.59,Default,,0000,0000,0000,,im Voraus bezahlen.
+Dialogue: 0,0:06:01.59,0:06:04.80,Default,,0000,0000,0000,,Bitte retten Sie unser Dorf!
+Dialogue: 0,0:06:08.38,0:06:11.55,Default,,0000,0000,0000,,Mir widerstrebt es zwar,\NMotoyasus Suppe auszulöffeln,
+Dialogue: 0,0:06:11.55,0:06:13.85,Default,,0000,0000,0000,,aber ich arbeite, wofür ich bezahlt wurde.
+Dialogue: 0,0:06:16.39,0:06:18.94,Default,,0000,0000,0000,,Dieser Schild … Sind Sie etwa …
+Dialogue: 0,0:06:18.94,0:06:20.23,Default,,0000,0000,0000,,Los, komm, Filo!
+Dialogue: 0,0:06:20.23,0:06:22.73,Default,,0000,0000,0000,,Oh, ich komme.
+Dialogue: 0,0:06:47.01,0:06:50.47,Default,,0000,0000,0000,,Wenn die erledigt ist, ist es vorbei.\NSo wär’s zumindest schön.
+Dialogue: 0,0:06:50.47,0:06:53.55,Default,,0000,0000,0000,,Meister, ich kümmere mich darum!
+Dialogue: 0,0:06:54.97,0:06:55.89,Default,,0000,0000,0000,,Warte, Filo!
+Dialogue: 0,0:06:57.56,0:06:58.93,Default,,0000,0000,0000,,Air Strike Shield!
+Dialogue: 0,0:07:12.41,0:07:16.54,Internal,,0000,0000,0000,,Sie regeneriert sich zu schnell.\NWenn normale Angriffe nicht wirken …
+Dialogue: 0,0:07:16.54,0:07:17.49,Default,,0000,0000,0000,,Raphtalia!
+Dialogue: 0,0:07:17.87,0:07:19.91,Default,,0000,0000,0000,,Trag das Herbizid direkt\Nauf den Augapfel auf.
+Dialogue: 0,0:07:19.91,0:07:21.08,Default,,0000,0000,0000,,Jawohl!
+Dialogue: 0,0:07:21.08,0:07:23.33,Default,,0000,0000,0000,,Auf geht’s, Filo!
+Dialogue: 0,0:07:23.33,0:07:24.54,Default,,0000,0000,0000,,Ja!
+Dialogue: 0,0:07:33.51,0:07:36.05,Default,,0000,0000,0000,,Komm mir nicht in Quere!
+Dialogue: 0,0:07:36.05,0:07:37.10,Default,,0000,0000,0000,,I-In die Quere?!
+Dialogue: 0,0:07:37.10,0:07:37.76,Default,,0000,0000,0000,,Vorsicht!
+Dialogue: 0,0:07:44.23,0:07:46.36,Default,,0000,0000,0000,,Filo, du hast gerade gelacht, oder?!
+Dialogue: 0,0:07:46.36,0:07:48.03,Default,,0000,0000,0000,,Hab ich nicht.
+Dialogue: 0,0:07:48.03,0:07:50.24,Default,,0000,0000,0000,,Spaß beiseite. Das Herbizid.
+Dialogue: 0,0:07:50.24,0:07:51.82,Default,,0000,0000,0000,,Spaß beiseite?!
+Dialogue: 0,0:07:59.45,0:08:01.91,Internal,,0000,0000,0000,,Sie hat sich wieder regeneriert?
+Dialogue: 0,0:08:02.58,0:08:04.21,Internal,,0000,0000,0000,,Da fällt mir auf …
+Dialogue: 0,0:08:04.67,0:08:07.75,Internal,,0000,0000,0000,,Wenn die Trankverstärkung\Nauch bei dem Herbizid wirkt …
+Dialogue: 0,0:08:11.42,0:08:13.59,Default,,0000,0000,0000,,Vorsicht, Meister Naofumi!
+Dialogue: 0,0:08:26.10,0:08:29.02,Default,,0000,0000,0000,,Meister, das war echt toll!
+Dialogue: 0,0:08:29.02,0:08:32.03,Default,,0000,0000,0000,,Das ist die Kraft\Ndes Helden des Schilds?
+Dialogue: 0,0:08:33.40,0:08:34.36,sign_10816_114_Heiltrankverst__(fad250;0),,0000,0000,0000,,{\fad(250,0)}Trankverstärkung
+Dialogue: 0,0:08:43.16,0:08:44.08,Default,,0000,0000,0000,,Es wirkt!
+Dialogue: 0,0:08:49.25,0:08:50.96,Default,,0000,0000,0000,,Weg da, ihr beiden!
+Dialogue: 0,0:09:03.73,0:09:07.27,Default,,0000,0000,0000,,Die könnten noch mal gefährlich werden.\NWir sammeln die Samen ein.
+Dialogue: 0,0:09:12.32,0:09:14.74,Default,,0000,0000,0000,,Ich wollte die einsammeln.
+Dialogue: 0,0:09:14.74,0:09:15.95,Default,,0000,0000,0000,,Ich war vor dir da!
+Dialogue: 0,0:09:15.95,0:09:17.53,Default,,0000,0000,0000,,Ich!
+Dialogue: 0,0:09:17.53,0:09:18.41,Default,,0000,0000,0000,,Nein, Filo!
+Dialogue: 0,0:09:19.28,0:09:20.41,Default,,0000,0000,0000,,Ich war zuerst!
+Dialogue: 0,0:09:20.41,0:09:21.54,Top,,0000,0000,0000,,Nein, Filo!
+Dialogue: 0,0:09:20.95,0:09:23.12,Default,,0000,0000,0000,,Was soll ich mit\Nden beiden nur machen?
+Dialogue: 0,0:09:25.79,0:09:27.08,sign_25249_267_Voice_Gengar_Shi(blur8/fad0;250),,0000,0000,0000,,{\fad(250,0)\blur8}Bio Plant Shield
+Dialogue: 0,0:09:27.71,0:09:29.33,Default,,0000,0000,0000,,Pflanzenmanipulation?
+Dialogue: 0,0:09:44.06,0:09:46.23,Default,,0000,0000,0000,,Was machst du da?
+Dialogue: 0,0:09:46.23,0:09:50.44,Default,,0000,0000,0000,,Ich habe einen Skill namens\N„Pflanzenmanipulation“ erlernt und ausprobiert.
+Dialogue: 0,0:09:51.48,0:09:55.44,Default,,0000,0000,0000,,Wir haben Sie gerade erst besiegt.\NLass den gefährlichen Kram!
+Dialogue: 0,0:09:59.07,0:10:03.74,Default,,0000,0000,0000,,Vielen Dank, werter Heiliger!\NNein, werter Held des Schilds!
+Dialogue: 0,0:10:05.00,0:10:06.45,Default,,0000,0000,0000,,Ich habe die Ungeheuer besiegt,
+Dialogue: 0,0:10:06.45,0:10:09.08,Default,,0000,0000,0000,,aber die verwelkten Ranken\Nmüsst ihr selbst beseitigen.
+Dialogue: 0,0:10:09.08,0:10:10.54,Default,,0000,0000,0000,,Äh, ja.
+Dialogue: 0,0:10:10.54,0:10:11.84,Default,,0000,0000,0000,,Ich bin müde und werde mich hinlegen.
+Dialogue: 0,0:10:11.84,0:10:13.05,Default,,0000,0000,0000,,J-Ja.
+Dialogue: 0,0:10:26.60,0:10:27.52,Default,,0000,0000,0000,,Hier, bitte.
+Dialogue: 0,0:10:27.52,0:10:28.98,Default,,0000,0000,0000,,Danke.
+Dialogue: 0,0:10:28.98,0:10:33.61,Default,,0000,0000,0000,,Der Held des Schilds\Nist schwer zu durchschauen.
+Dialogue: 0,0:10:34.07,0:10:34.82,Default,,0000,0000,0000,,Ja …
+Dialogue: 0,0:10:36.03,0:10:38.15,Default,,0000,0000,0000,,Er ist so ruhig und beeindruckend.
+Dialogue: 0,0:10:39.07,0:10:40.86,Default,,0000,0000,0000,,Äh, ja …
+Dialogue: 0,0:10:47.12,0:10:48.04,sign_10816_114_Heiltrankverst__(fad250;0),,0000,0000,0000,,{\fad(250,0)}Pflanzenanalyse-Skill freigeschaltet
+Dialogue: 0,0:10:50.71,0:10:54.54,sign_15602_137_Samen_der_Bio_Pl(blur8/fad250;0),,0000,0000,0000,,{\blur8\fad(250,0)}Samen der Bio Plant
+Dialogue: 0,0:10:54.54,0:10:56.17,Default,,0000,0000,0000,,Das sollte es gewesen sein?
+Dialogue: 0,0:10:57.17,0:10:58.51,Default,,0000,0000,0000,,Meister Naofumi?
+Dialogue: 0,0:11:01.18,0:11:02.89,Default,,0000,0000,0000,,Du kannst ruhig noch weiterschlafen.
+Dialogue: 0,0:11:02.89,0:11:06.56,Default,,0000,0000,0000,,Nein. Schon in Ordnung.\NIst das der von gestern?
+Dialogue: 0,0:11:07.06,0:11:08.02,Default,,0000,0000,0000,,Schau mal.
+Dialogue: 0,0:11:08.52,0:11:12.06,Default,,0000,0000,0000,,Meister Naofumi, ich hatte doch gesagt,\Ndass das zu gefährlich ist …
+Dialogue: 0,0:11:21.86,0:11:23.57,Default,,0000,0000,0000,,Das hat wohl geklappt.
+Dialogue: 0,0:11:25.20,0:11:27.16,Default,,0000,0000,0000,,Die sehen lecker aus!
+Dialogue: 0,0:11:28.83,0:11:31.29,Default,,0000,0000,0000,,Ich habe ihre Fortpflanzungs-\Nund Mutationsfähigkeit unterdrückt
+Dialogue: 0,0:11:31.29,0:11:34.08,Default,,0000,0000,0000,,und dann ihre Wachstumsgeschwindigkeit\Nund den Ertrag erhöht.
+Dialogue: 0,0:11:34.08,0:11:37.55,Default,,0000,0000,0000,,Sie sollten nun viele Früchte tragen,\Nohne zu Ungeheuern zu werden.
+Dialogue: 0,0:11:38.96,0:11:41.88,Default,,0000,0000,0000,,Euer Dorf wird wohl nie wieder\Neine Hungersnot erleben.
+Dialogue: 0,0:11:41.88,0:11:44.05,Default,,0000,0000,0000,,Vielen Dank, werter Held!
+Dialogue: 0,0:11:44.05,0:11:46.60,Default,,0000,0000,0000,,Sie haben unser Dorf nicht nur\Nvor der Gefahr gerettet,
+Dialogue: 0,0:11:46.60,0:11:49.18,Default,,0000,0000,0000,,sondern uns auch noch\Nein solches Wunder geschenkt …
+Dialogue: 0,0:11:49.18,0:11:51.06,Default,,0000,0000,0000,,Wer hat was von „geschenkt“ gesagt?
+Dialogue: 0,0:11:51.85,0:11:54.65,Default,,0000,0000,0000,,Wir machen ein Geschäft.\NIch verkaufe euch diese Samen.
+Dialogue: 0,0:11:54.65,0:11:56.98,Default,,0000,0000,0000,,Für einen passenden Preis natürlich.
+Dialogue: 0,0:11:56.98,0:11:59.36,Default,,0000,0000,0000,,Meister Naofumi, du bist ein Raffzahn.
+Dialogue: 0,0:11:59.36,0:12:03.11,Default,,0000,0000,0000,,A-Aber … Die Ungeheuervernichtung\Nund die Behandlung der Kranken
+Dialogue: 0,0:12:03.11,0:12:05.07,Default,,0000,0000,0000,,hat uns alles Geld gekostet …
+Dialogue: 0,0:12:05.07,0:12:07.24,Default,,0000,0000,0000,,Ich nehme auch Naturalien.
+Dialogue: 0,0:12:07.24,0:12:10.33,Default,,0000,0000,0000,,Oh nein …\NWir haben hier doch nichts mehr …
+Dialogue: 0,0:12:13.87,0:12:15.42,Default,,0000,0000,0000,,So ein Spaß!
+Dialogue: 0,0:12:15.96,0:12:18.67,Default,,0000,0000,0000,,Die waren echt harte\NVerhandlungspartner.
+Dialogue: 0,0:12:17.46,0:12:19.63,Top,,0000,0000,0000,,Und es tut gut!
+Dialogue: 0,0:12:18.67,0:12:20.40,Default,,0000,0000,0000,,So viele, wie wir haben,
+Dialogue: 0,0:12:20.40,0:12:23.09,Default,,0000,0000,0000,,verschimmeln die uns noch,\Nbevor wir sie essen können.
+Dialogue: 0,0:12:23.47,0:12:25.80,Default,,0000,0000,0000,,Ach, einen Abnehmer haben wir doch.
+Dialogue: 0,0:12:27.51,0:12:30.22,Default,,0000,0000,0000,,Dieser Samen ist\Ntatsächlich hervorragend.
+Dialogue: 0,0:12:30.22,0:12:33.60,Default,,0000,0000,0000,,Ich werde sie euch zusammen mit\Nden Früchten abkaufen.
+Dialogue: 0,0:12:33.60,0:12:35.23,Default,,0000,0000,0000,,Des Geschäft steht also.
+Dialogue: 0,0:12:35.23,0:12:40.11,Default,,0000,0000,0000,,Sie haben mehrere formidable Produkte vorgestellt,\Num sich einen Vorteil zu verschaffen.
+Dialogue: 0,0:12:40.11,0:12:43.15,Default,,0000,0000,0000,,Sie sind wirklich ein Händler,\Nwie er im Buche steht!
+Dialogue: 0,0:12:43.15,0:12:44.86,Default,,0000,0000,0000,,Wer weiß?
+Dialogue: 0,0:12:44.86,0:12:49.49,Default,,0000,0000,0000,,Ach, übrigens. Wenn Sie nicht beschäftigt sind,\Nkönnten Sie etwas für mich erledigen?
+Dialogue: 0,0:12:52.75,0:12:56.46,Default,,0000,0000,0000,,In der Nähe befindet sich ein Badeort.
+Dialogue: 0,0:12:56.46,0:12:59.67,Default,,0000,0000,0000,,Ich würde Sie bitten, Waren in eins\Nder Gasthäuser dort zu befördern.
+Dialogue: 0,0:13:00.13,0:13:03.42,Default,,0000,0000,0000,,Ja. Ich bestätige hiermit, dass ich\Ndie bestellte Ware erhalten habe.
+Dialogue: 0,0:13:03.42,0:13:04.59,Default,,0000,0000,0000,,Auf Wiedersehen.
+Dialogue: 0,0:13:06.05,0:13:09.39,Internal,,0000,0000,0000,,Dass es hier auch\NBadeorte geben würde …
+Dialogue: 0,0:13:10.89,0:13:13.10,Default,,0000,0000,0000,,So schön warm!
+Dialogue: 0,0:13:13.60,0:13:17.48,Default,,0000,0000,0000,,Du, Meister, ich würde auch gern\Nin diesem „Onsen“ baden.
+Dialogue: 0,0:13:17.48,0:13:20.86,Default,,0000,0000,0000,,Im Onsen … Was ist mit dir, Raphtalia?
+Dialogue: 0,0:13:22.15,0:13:25.32,Default,,0000,0000,0000,,Ich bin nicht wirklich interessiert …
+Dialogue: 0,0:13:25.32,0:13:28.91,Default,,0000,0000,0000,,Aber wenn du und Filo\Nbaden wollt, dann …
+Dialogue: 0,0:13:30.70,0:13:32.95,Default,,0000,0000,0000,,Gut. Dann übernachten wir heute hier.
+Dialogue: 0,0:13:34.04,0:13:34.91,Default,,0000,0000,0000,,Danke!
+Dialogue: 0,0:13:34.91,0:13:37.04,Default,,0000,0000,0000,,Meister!
+Dialogue: 0,0:13:37.04,0:13:38.46,Default,,0000,0000,0000,,Ich hab dich lieb!
+Dialogue: 0,0:13:45.01,0:13:47.93,Default,,0000,0000,0000,,Ich freu mich, dass wir in einem\Nder Gasthäuser übernachten,
+Dialogue: 0,0:13:47.93,0:13:50.89,Default,,0000,0000,0000,,aber Filo hängt Meister Naofumi\Nzu sehr auf der Pelle.
+Dialogue: 0,0:13:51.64,0:13:53.52,Default,,0000,0000,0000,,Dabei möchte ich doch auch …
+Dialogue: 0,0:14:00.31,0:14:03.36,Default,,0000,0000,0000,,Die Geschichte dieser Quelle\Nund ihre Wirkung?
+Dialogue: 0,0:14:03.36,0:14:07.03,Default,,0000,0000,0000,,Huch? Was hat ein silberner Eber\Nmit einer heißen Quelle zu tun?
+Dialogue: 0,0:14:07.03,0:14:08.45,Default,,0000,0000,0000,,Was soll’s …?
+Dialogue: 0,0:14:08.45,0:14:12.41,Default,,0000,0000,0000,,Die Wirkung ist … Glück in der Liebe?!
+Dialogue: 0,0:14:12.41,0:14:14.90,Default,,0000,0000,0000,,Wenn eine Frau und ein Mann\Nhier gemeinsam baden,
+Dialogue: 0,0:14:14.90,0:14:16.75,Default,,0000,0000,0000,,werden sie ein Leben lang verbunden?!
+Dialogue: 0,0:14:17.33,0:14:21.84,Default,,0000,0000,0000,,Wenn ich also z-zusammen mit\NMeister Naofumi bade …
+Dialogue: 0,0:14:24.38,0:14:26.22,Default,,0000,0000,0000,,N-Nein, Meister Naofumi!
+Dialogue: 0,0:14:26.22,0:14:30.14,Default,,0000,0000,0000,,W-Wenn wir uns küssen,\Nwerde ich noch schwanger!
+Dialogue: 0,0:14:30.14,0:14:31.85,Default,,0000,0000,0000,,Oh, ein Bad unter freiem Himmel?
+Dialogue: 0,0:14:33.14,0:14:34.31,Default,,0000,0000,0000,,Meister Naofumi?!
+Dialogue: 0,0:14:38.81,0:14:41.27,Default,,0000,0000,0000,,Ah! So viel Platz!
+Dialogue: 0,0:14:42.52,0:14:44.48,Default,,0000,0000,0000,,Filo! Im Bad wird nicht geschwommen.
+Dialogue: 0,0:14:44.90,0:14:46.36,Default,,0000,0000,0000,,Wirklich nicht?
+Dialogue: 0,0:14:46.36,0:14:49.11,Top,,0000,0000,0000,,Hm. Vielleicht darf man es in dieser Welt?
+Dialogue: 0,0:14:47.49,0:14:51.82,Default,,0000,0000,0000,,Ich hatte mich schon gewundert, wo sie bleibt.\NAber dass sie bei Meister Naofumi ist …
+Dialogue: 0,0:14:52.78,0:14:54.58,Default,,0000,0000,0000,,Du solltest auch schwimmen, Meister.
+Dialogue: 0,0:14:54.58,0:14:55.91,Default,,0000,0000,0000,,Werd ich nicht.
+Dialogue: 0,0:14:55.91,0:14:57.66,Default,,0000,0000,0000,,Dann wasch meine Haare.
+Dialogue: 0,0:14:57.66,0:14:59.79,Default,,0000,0000,0000,,Kannst du das nicht alleine?
+Dialogue: 0,0:15:06.63,0:15:10.30,Internal,,0000,0000,0000,,Schlussendlich war Filo\Ndie ganze Zeit bei Meister Naofumi …
+Dialogue: 0,0:15:11.55,0:15:14.89,Internal,,0000,0000,0000,,Aber nun werde ich mit\NMeister Naofumi das hier …
+Dialogue: 0,0:15:15.76,0:15:18.27,Default,,0000,0000,0000,,Das fühlt sich gut an, Meister.
+Dialogue: 0,0:15:18.81,0:15:21.90,Default,,0000,0000,0000,,Du hast zu viele Haare.\NDenen wird man kaum Herr.
+Dialogue: 0,0:15:21.90,0:15:23.86,Default,,0000,0000,0000,,Wirklich?
+Dialogue: 0,0:15:24.27,0:15:26.61,Default,,0000,0000,0000,,Raphtalia hatte viel kürzere Haare.
+Dialogue: 0,0:15:27.07,0:15:29.40,Internal,,0000,0000,0000,,Das hat er früher bei mir auch gemacht.
+Dialogue: 0,0:15:31.32,0:15:32.57,Default,,0000,0000,0000,,Ähm …
+Dialogue: 0,0:15:32.57,0:15:33.53,Default,,0000,0000,0000,,Ich will auch …
+Dialogue: 0,0:15:33.53,0:15:35.87,Default,,0000,0000,0000,,Meister, ich habe Durst.
+Dialogue: 0,0:15:35.87,0:15:36.83,Default,,0000,0000,0000,,Nicht zappeln.
+Dialogue: 0,0:15:36.83,0:15:39.16,Default,,0000,0000,0000,,Sonst kämme ich nicht weiter.
+Dialogue: 0,0:15:39.16,0:15:42.46,Default,,0000,0000,0000,,Nein! Das fühlt sich gut an. Mach weiter!
+Dialogue: 0,0:15:42.46,0:15:45.04,Default,,0000,0000,0000,,Und bitte auch die Federn noch!
+Dialogue: 0,0:15:45.04,0:15:46.84,Default,,0000,0000,0000,,Das machst du selbst.
+Dialogue: 0,0:15:46.84,0:15:48.00,Default,,0000,0000,0000,,Och …
+Dialogue: 0,0:15:48.63,0:15:49.88,Default,,0000,0000,0000,,Was ist denn, Raphtalia?
+Dialogue: 0,0:15:49.88,0:15:51.68,Default,,0000,0000,0000,,Überhaupt nichts.
+Dialogue: 0,0:15:54.97,0:15:56.68,Default,,0000,0000,0000,,Ah! Davon will ich auch was!
+Dialogue: 0,0:15:59.14,0:16:00.60,Default,,0000,0000,0000,,Echt jetzt?
+Dialogue: 0,0:16:06.56,0:16:10.07,Internal,,0000,0000,0000,,Wenn ich nichts unternehme,\Nwird Filo Meister Naofumi …
+Dialogue: 0,0:16:14.16,0:16:17.33,Internal,,0000,0000,0000,,Um die Sache zu meinen\NGunsten zu entscheiden …
+Dialogue: 0,0:16:22.50,0:16:24.75,Internal,,0000,0000,0000,,Um die Aufmerksamkeit\Ndes Geliebten zu erhalten,
+Dialogue: 0,0:16:24.75,0:16:28.42,Internal,,0000,0000,0000,,eignen sich am besten Geschenke.\NHat meine Mama mal gesagt.
+Dialogue: 0,0:16:29.38,0:16:33.13,Internal,,0000,0000,0000,,Sie hat sich auch in Papa verliebt,\Nnachdem er ihr etwas geschenkt hat.
+Dialogue: 0,0:16:38.85,0:16:40.77,Internal,,0000,0000,0000,,Wenn ich ihm Latium mitbringe …
+Dialogue: 0,0:16:41.35,0:16:43.56,Flashback,,0000,0000,0000,,Du, hast du schon mal\Nvon Latium gehört?
+Dialogue: 0,0:16:43.56,0:16:46.94,Flashback,,0000,0000,0000,,Ja, das ist doch ein ungewöhnlicher Kristall,\Nden man hier finden kann, oder?
+Dialogue: 0,0:16:46.94,0:16:51.07,Flashback,,0000,0000,0000,,Er soll besonders wirksam\Nals Liebestalisman sein.
+Dialogue: 0,0:16:51.07,0:16:52.82,Flashback,,0000,0000,0000,,Was? Im Ernst?
+Dialogue: 0,0:16:53.65,0:16:55.90,Internal,,0000,0000,0000,,Ein Vogel namens\NGagocco soll sie sammeln.
+Dialogue: 0,0:16:55.90,0:16:58.87,Internal,,0000,0000,0000,,Ich muss also einfach\Nnur sein Nest finden!
+Dialogue: 0,0:16:58.87,0:17:03.20,Internal,,0000,0000,0000,,Dann kann ich Meister Naofumi\NLatium schenken und …
+Dialogue: 0,0:17:05.00,0:17:08.25,Default,,0000,0000,0000,,Gar nicht gut, Meister Naofumi.\NWenn wir uns küssen, werde ich doch …
+Dialogue: 0,0:17:08.25,0:17:10.00,Default,,0000,0000,0000,,Was ist mit dem Meister?
+Dialogue: 0,0:17:10.00,0:17:11.96,Default,,0000,0000,0000,,Hä?! Das ist doch die Stimme von …
+Dialogue: 0,0:17:12.71,0:17:13.67,Default,,0000,0000,0000,,Filo!
+Dialogue: 0,0:17:14.38,0:17:18.43,Internal,,0000,0000,0000,,Warum ist sie hier in den Bergen?\NIst sie auch hinter dem Latium her?
+Dialogue: 0,0:17:18.43,0:17:21.10,Default,,0000,0000,0000,,Du bist doch auch\Nhinter den Eiern her, oder?
+Dialogue: 0,0:17:21.10,0:17:21.93,Default,,0000,0000,0000,,Hä?
+Dialogue: 0,0:17:21.93,0:17:24.56,Default,,0000,0000,0000,,Ich hab es von dem\Nalten Mann im Gasthaus gehört.
+Dialogue: 0,0:17:24.56,0:17:28.15,Default,,0000,0000,0000,,Die Eier von dem Vogel namens Gagocco\Nsollen ungewöhnlich und schmackhaft sein.
+Dialogue: 0,0:17:28.73,0:17:32.98,Internal,,0000,0000,0000,,Ah, sie hat wieder nur Hunger.\NSie ist echt noch ein Kind.
+Dialogue: 0,0:17:33.32,0:17:37.07,Default,,0000,0000,0000,,Wenn ich dem Meister etwas\NUngewöhnliches und Schmackhaftes mitbringe,
+Dialogue: 0,0:17:37.07,0:17:41.33,Default,,0000,0000,0000,,wird er mich sicher streicheln\Nund mein Partner werden!
+Dialogue: 0,0:17:41.33,0:17:42.70,Default,,0000,0000,0000,,P-Partner?!
+Dialogue: 0,0:17:42.70,0:17:44.87,Default,,0000,0000,0000,,Partner bedeutet heiraten!
+Dialogue: 0,0:17:44.87,0:17:46.87,Default,,0000,0000,0000,,Dass selbst Filo\Nschon so weit denkt …
+Dialogue: 0,0:17:47.42,0:17:50.67,Default,,0000,0000,0000,,Deshalb gebe ich dir\Ndavon auch keine ab!
+Dialogue: 0,0:17:52.09,0:17:53.38,Default,,0000,0000,0000,,Moment mal!
+Dialogue: 0,0:17:55.92,0:18:00.64,Default,,0000,0000,0000,,Eier! Eier! Leckere Eier!
+Dialogue: 0,0:18:02.72,0:18:05.52,Default,,0000,0000,0000,,Wieso machen wir da\Nein Wettrennen draus?
+Dialogue: 0,0:18:06.56,0:18:08.48,Default,,0000,0000,0000,,Du bist echt langsam!
+Dialogue: 0,0:18:09.19,0:18:10.49,Default,,0000,0000,0000,,Filo, pass auf!
+Dialogue: 0,0:18:19.82,0:18:21.99,Default,,0000,0000,0000,,Aua.
+Dialogue: 0,0:18:21.99,0:18:24.08,Default,,0000,0000,0000,,Ist alles in Ordnung?
+Dialogue: 0,0:18:24.08,0:18:26.45,Default,,0000,0000,0000,,Ja. Bei dir auch?
+Dialogue: 0,0:18:26.45,0:18:28.79,Default,,0000,0000,0000,,Ja. Danke.
+Dialogue: 0,0:18:29.83,0:18:34.21,Default,,0000,0000,0000,,Wir hatten echt Glück,\Ndass hier eine Art Polster rumlag.
+Dialogue: 0,0:18:46.27,0:18:47.31,Default,,0000,0000,0000,,Was machen wir jetzt?!
+Dialogue: 0,0:18:47.31,0:18:49.73,Default,,0000,0000,0000,,Los, steig auf!
+Dialogue: 0,0:19:03.12,0:19:04.66,Default,,0000,0000,0000,,Das war mal ’ne Überraschung.
+Dialogue: 0,0:19:06.20,0:19:08.04,Default,,0000,0000,0000,,Filo, danke!
+Dialogue: 0,0:19:08.04,0:19:08.75,Default,,0000,0000,0000,,Huch?
+Dialogue: 0,0:19:08.75,0:19:10.87,Default,,0000,0000,0000,,Jetzt sind wir wieder quitt, was?
+Dialogue: 0,0:19:12.71,0:19:13.84,Default,,0000,0000,0000,,Ja.
+Dialogue: 0,0:19:19.01,0:19:20.93,Default,,0000,0000,0000,,Das ist das Nest eines Gagocco.
+Dialogue: 0,0:19:20.93,0:19:22.47,Default,,0000,0000,0000,,Eier! Eier!
+Dialogue: 0,0:19:32.10,0:19:35.94,Default,,0000,0000,0000,,Entschuldige, dass ich dich erschreckt habe.\NIch brauche unbedingt diesen Stein!
+Dialogue: 0,0:19:49.04,0:19:51.25,Default,,0000,0000,0000,,Meine Eier …
+Dialogue: 0,0:19:57.80,0:19:59.30,Default,,0000,0000,0000,,Schwester …
+Dialogue: 0,0:19:59.30,0:20:00.17,Default,,0000,0000,0000,,Ja.
+Dialogue: 0,0:20:14.31,0:20:18.27,Internal,,0000,0000,0000,,Schlussendlich haben wir kein\Nweiteres Gagocco-Nest gefunden …
+Dialogue: 0,0:20:22.24,0:20:25.87,Internal,,0000,0000,0000,,Ob er sich über dieses\NMitbringsel freuen wird?
+Dialogue: 0,0:20:25.87,0:20:28.08,Default,,0000,0000,0000,,Hey! Ihr beiden!
+Dialogue: 0,0:20:29.08,0:20:32.41,Default,,0000,0000,0000,,Ist das etwa ein Silver Razorback?
+Dialogue: 0,0:20:32.41,0:20:33.41,Default,,0000,0000,0000,,Ein was?
+Dialogue: 0,0:20:33.41,0:20:34.71,Default,,0000,0000,0000,,So einer wie der.
+Dialogue: 0,0:20:35.58,0:20:36.96,Default,,0000,0000,0000,,Ah!
+Dialogue: 0,0:20:36.96,0:20:38.59,Default,,0000,0000,0000,,Würdet ihr ihn uns verkaufen?
+Dialogue: 0,0:20:38.59,0:20:42.74,Default,,0000,0000,0000,,Silver Razorbacks werden für viele\NRituale in dieser Stadt benötigt
+Dialogue: 0,0:20:42.74,0:20:44.18,Default,,0000,0000,0000,,und sind sehr wertvoll.
+Dialogue: 0,0:20:44.47,0:20:46.64,Default,,0000,0000,0000,,Ich bitte euch.\NWir machen euch einen guten Preis!
+Dialogue: 0,0:20:47.39,0:20:48.51,Default,,0000,0000,0000,,Einen guten Preis …
+Dialogue: 0,0:20:48.51,0:20:49.85,Default,,0000,0000,0000,,Schwester …
+Dialogue: 0,0:20:50.64,0:20:51.81,Default,,0000,0000,0000,,Ja!
+Dialogue: 0,0:20:51.81,0:20:53.10,Default,,0000,0000,0000,,Der ist für mich?
+Dialogue: 0,0:20:53.10,0:20:54.14,Default,,0000,0000,0000,,Ja.
+Dialogue: 0,0:20:54.14,0:20:56.56,Default,,0000,0000,0000,,Den habe ich zusammen\Nmit Filo ausgesucht.
+Dialogue: 0,0:20:56.56,0:20:59.61,Default,,0000,0000,0000,,Du hattest dir doch Werkzeug\Nfür die Metallverarbeitung gewünscht.
+Dialogue: 0,0:20:59.61,0:21:03.78,Default,,0000,0000,0000,,Ja … Aber der war\Ndoch sicher teuer, oder?
+Dialogue: 0,0:21:04.32,0:21:10.20,Default,,0000,0000,0000,,Das ist ein Zeichen unserer Dankbarkeit dafür,\Ndass du immer so gut zu uns bist.
+Dialogue: 0,0:21:10.20,0:21:13.79,Default,,0000,0000,0000,,Genau. Ein Geschenk für dich.
+Dialogue: 0,0:21:13.79,0:21:17.42,Default,,0000,0000,0000,,Danke. Ich werde ihn in Ehren halten.
+Dialogue: 0,0:21:17.42,0:21:19.17,Default,,0000,0000,0000,,Und nun …
+Dialogue: 0,0:21:21.13,0:21:23.21,Default,,0000,0000,0000,,Geht baden.
+Dialogue: 0,0:21:28.30,0:21:30.89,Internal,,0000,0000,0000,,Er behandelt mich immer\Nnoch wie ein Kind,
+Dialogue: 0,0:21:31.89,0:21:35.81,Internal,,0000,0000,0000,,aber eines Tages werde ich dafür sorgen,\Ndass er mich als Frau sieht.
+Dialogue: 0,0:21:35.81,0:21:37.27,Default,,0000,0000,0000,,Oder, Filo?
+Dialogue: 0,0:21:38.98,0:21:39.77,Default,,0000,0000,0000,,Ja.
+Dialogue: 0,0:23:13.91,0:23:15.41,Default,,0000,0000,0000,,Auf Wiedersehen.
+Dialogue: 0,0:23:15.87,0:23:17.70,Default,,0000,0000,0000,,Eine Epidemie im Osten?
+Dialogue: 0,0:23:17.70,0:23:20.87,Default,,0000,0000,0000,,Ja. Medizin verkauft sich wohl\Nwie warme Semmeln.
+Dialogue: 0,0:23:23.25,0:23:26.17,Default,,0000,0000,0000,,Meister Naofumi, wo reisen wir\Nals Nächstes hin?
+Dialogue: 0,0:23:27.51,0:23:28.92,Default,,0000,0000,0000,,Nach Osten.
+Dialogue: 0,0:23:36.18,0:23:40.06,Next,,0000,0000,0000,,{\fad(150,0)}Der Fluchschild
+

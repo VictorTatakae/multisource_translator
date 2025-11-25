@@ -1,0 +1,82 @@
+[Script Info]
+Title: Español (España)
+Original Script: crunchyroll_es  [http://www.crunchyroll.com/user/crunchyroll_es]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Gen_Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Gen_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Gen_Main_Up,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00090909,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Gen_Italics_top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Cart_A_Tre,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_C_Tre,Trebuchet MS,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_A_Tim,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_C_Tim,Times New Roman,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_A_Verd,Verdana,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,110,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_EpiTitle,Times New Roman,20,&H00FFFFFF,&H000000FF,&H32494949,&H00494949,0,0,0,0,100,100,0,0,1,0,0,6,0020,0020,0020,1
+Style: Cart_Serieslogo,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,10,0,1,0,0,8,0005,0005,0000,1
+Style: Cart_C_Verd,Verdana,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_EndCards,Times New Roman,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,8,0020,0020,0020,1
+Style: Cart_NextTitle,Times New Roman,20,&H00000000,&H000000FF,&H32494949,&H00494949,0,0,0,0,100,100,0,0,1,0,0,5,0020,0020,0020,1
+Style: Cart_Opening,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00494949,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_Ending,Times New Roman,20,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:22.62,0:00:25.04,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}Un cuento de hadas parece,
+Dialogue: 0,0:00:25.21,0:00:27.46,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}mas la historia\Nha llegado a su desenlace.
+Dialogue: 0,0:00:27.63,0:00:30.38,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}Un solo camino es el que tomo
+Dialogue: 0,0:00:30.55,0:00:32.00,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}de un viaje tan prolongado.
+Dialogue: 0,0:00:32.17,0:00:36.68,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}Sobre esta aldea el mal proyectó\Nuna sombra que nos aterrorizó.
+Dialogue: 0,0:00:36.85,0:00:41.47,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}Los recuerdos de tan breve viaje atesoro\Njunto al héroe que a ese mal derrotó.
+Dialogue: 0,0:00:42.24,0:00:51.23,Cart_Serieslogo,CARTEL,0000,0000,0000,,{\fsp1\fad(0,550)\fsp4\pos(320,245)\c&HFFFFFF&\t(1000,4450,\c&HEEC36B&)\t(6300,7500,\c&HEAD347&)}Tras finalizar el viaje
+Dialogue: 0,0:00:51.53,0:00:56.28,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}La historia, pues, concluyó,\Ny el héroe así se durmió.
+Dialogue: 0,0:00:56.45,0:01:00.79,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}Esta tierra abandonó\Ny paz y sosiego en ella dejó.
+Dialogue: 0,0:01:00.96,0:01:05.45,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}Cuán cruel es ver el tiempo marchar,\Npues a las personas hace olvidar.
+Dialogue: 0,0:01:05.62,0:01:08.25,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}Hasta las huellas\Nque a su paso fue dejando
+Dialogue: 0,0:01:08.42,0:01:10.04,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}se van oxidando.
+Dialogue: 0,0:01:10.21,0:01:11.88,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}Pero en mí prevalecerán,
+Dialogue: 0,0:01:12.05,0:01:14.17,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}pues tus palabras, deseos y valor
+Dialogue: 0,0:01:14.34,0:01:17.51,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}siguen viviendo en mi interior
+Dialogue: 0,0:01:17.68,0:01:19.39,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}y no morirán.
+Dialogue: 0,0:01:20.22,0:01:24.06,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}El mismo camino decidimos recorrer,\Ny es que así debía ser.
+Dialogue: 0,0:01:24.23,0:01:25.60,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}El momento llegó.
+Dialogue: 0,0:01:25.77,0:01:31.23,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}Quise comprender el motivo\Npor el que aquella vez lloré.
+Dialogue: 0,0:01:31.40,0:01:34.69,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}En el presente, si el viaje\Nque hicimos vuelvo a recorrer,
+Dialogue: 0,0:01:34.86,0:01:38.24,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}aunque a mi lado no estés,
+Dialogue: 0,0:01:38.41,0:01:39.91,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}encontrarlo sé que podré.
+Dialogue: 0,0:01:52.00,0:01:55.01,Cart_A_Tim,CARTEL,0000,0000,0000,,{\an3\pos(562,285)\b0\fad(0,0)}Episodio 13\NNo me gustan los que son como yo
+Dialogue: 0,0:01:55.01,0:02:00.01,Cart_A_Tim,CARTEL,0000,0000,0000,,{\blur.3\an7\bord0\fs17\pos(26,39)}29 años después de la muerte\Ndel héroe Himmel,\Nen los bosques de Alt,\Nen las tierras del norte
+Dialogue: 0,0:22:50.16,0:22:52.67,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}¿Va todo bien?
+Dialogue: 0,0:22:53.25,0:22:55.17,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}¿Puedes oírme?
+Dialogue: 0,0:22:56.09,0:23:02.05,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}Las vías solitarias del tren recorro
+Dialogue: 0,0:23:02.22,0:23:04.39,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}mientras en exceso lloro.
+Dialogue: 0,0:23:05.01,0:23:07.55,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}Tu sonrisa deseo ver.
+Dialogue: 0,0:23:07.72,0:23:13.60,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}Me aferro a los recuerdos\Nque vivos anhelo mantener.
+Dialogue: 0,0:23:13.77,0:23:20.07,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}Palabras más valiosas que una despedida\Nson las que quisiera expresarte.
+Dialogue: 0,0:23:20.24,0:23:25.74,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}Normales y corrientes, pero especiales.
+Dialogue: 0,0:23:25.91,0:23:29.28,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}Existen cosas\Nque no habría podido presenciar
+Dialogue: 0,0:23:29.45,0:23:32.33,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}si con esta vista\Nno hubiese podido contar.
+Dialogue: 0,0:23:32.50,0:23:37.08,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}Ignoro por qué estas imágenes\Nempezaron a rebosar.
+Dialogue: 0,0:23:37.25,0:23:43.17,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}Lo tengo claro,\Nque si volviera a nacer,
+Dialogue: 0,0:23:43.34,0:23:49.01,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}este mismo lugar volvería a escoger.
+Dialogue: 0,0:23:49.18,0:23:55.02,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}E igual de claro tengo\Nque, si nos volviéramos a encontrar,
+Dialogue: 0,0:23:55.19,0:24:00.77,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}de la mano jamás te iba a soltar\Ny en el presente querría habitar.
+Dialogue: 0,0:24:00.94,0:24:03.74,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}Aunque a mi palabra faltase,
+Dialogue: 0,0:24:03.91,0:24:06.65,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}aunque en días de soledad me perdiese,
+Dialogue: 0,0:24:06.82,0:24:12.80,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}mis lágrimas de alegría serán,\Npues un nuevo amanecer llegará.
+Dialogue: 0,0:24:13.00,0:24:15.41,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}Al oído esta nana te canto
+Dialogue: 0,0:24:15.67,0:24:19.42,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}para que a casa vuelvas sano y salvo.
+Dialogue: 0,0:24:27.57,0:24:30.03,Cart_A_Tim,CARTEL,0000,0000,0000,,{\fsp1\b0\fad(500,0)\pos(320,86)\bord0\c&H201B1C&\blur5\t(0,271,\blur0)\t(312,1188,\c&HFFFFFF&)\t(\fsp0)}Episodio 14\N{\fs30}Un privilegio de la juventud

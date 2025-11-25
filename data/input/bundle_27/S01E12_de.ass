@@ -1,0 +1,270 @@
+[Script Info]
+Title: [Erai-raws] Deutsch
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial Bold,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Internal,Arial Bold Italic,23,&H00FFFFFF,&H000000FF,&H001E0200,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Flashback,Arial Bold,23,&H00F7ECEB,&H000000FF,&H004D0701,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Overlap,Arial Bold,23,&H00F3EDE3,&H000000FF,&H00362B17,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Top,Arial Bold,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0000,0000,0020,1
+Style: EpTitle(blur2),Georgia,17,&H00FFFFFF,&H000000FF,&H78000000,&H00000000,0,0,0,0,115,115,0,0,1,1,0,7,0085,0000,0050,1
+Style: Next,Georgia,17,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,115,115,0,0,1,0,0,8,0000,0000,0205,1
+Style: sign_10816_114_Heiltrankverst__(fad250;0),Arial,11,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,115,115,0,0,1,0,0,2,0000,0000,0173,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:15.28,0:00:17.74,Default,,0000,0000,0000,,Mein Name ist Glass.
+Dialogue: 0,0:00:17.74,0:00:24.17,Default,,0000,0000,0000,,Ihr könnt mich als Feind\Nvon euch Helden betrachten.
+Dialogue: 0,0:00:24.17,0:00:28.21,Default,,0000,0000,0000,,Sie hat einen Soul Eater\Nmit einem Angriff erledigt?!
+Dialogue: 0,0:00:28.21,0:00:30.21,Default,,0000,0000,0000,,Man kann’s mit dem Cheaten\Nauch übertreiben.
+Dialogue: 0,0:00:31.01,0:00:33.38,Default,,0000,0000,0000,,Ich kann gar nicht aufhören zu zittern.
+Dialogue: 0,0:00:34.43,0:00:35.72,Default,,0000,0000,0000,,Ich bin Naofumi.
+Dialogue: 0,0:00:36.09,0:00:38.47,Default,,0000,0000,0000,,Naofumi also?
+Dialogue: 0,0:00:40.81,0:00:43.81,Default,,0000,0000,0000,,Nun denn … Sollen wir anfangen?
+Dialogue: 0,0:00:44.44,0:00:46.98,Default,,0000,0000,0000,,Mit dem wahren Kampf dieser Welle?
+Dialogue: 0,0:02:29.92,0:02:33.96,Default,,0000,0000,0000,,Willst du mich nicht angreifen,\NHeld Naofumi?
+Dialogue: 0,0:02:30.37,0:02:36.76,EpTitle(blur2),,0000,0000,0000,,{\blur2\fad(500,500)}Der pechschwarze Eindringling
+Dialogue: 0,0:02:33.96,0:02:37.05,Default,,0000,0000,0000,,Du könntest doch auch deine\NWasserträger dort in den Kampf schicken.
+Dialogue: 0,0:02:37.05,0:02:39.26,Default,,0000,0000,0000,,Wasserträger?!
+Dialogue: 0,0:02:39.26,0:02:40.63,Default,,0000,0000,0000,,Meinst du uns?!
+Dialogue: 0,0:02:40.63,0:02:41.68,Default,,0000,0000,0000,,Naofumis Wasserträger?!
+Dialogue: 0,0:02:41.68,0:02:43.89,Default,,0000,0000,0000,,Willst du uns verarschen?!
+Dialogue: 0,0:02:58.69,0:02:59.99,Default,,0000,0000,0000,,Meteorklinge!
+Dialogue: 0,0:02:59.99,0:03:01.24,Default,,0000,0000,0000,,Meteorspeer!
+Dialogue: 0,0:03:01.24,0:03:02.41,Default,,0000,0000,0000,,Meteorpfeil!
+Dialogue: 0,0:03:16.92,0:03:19.42,Default,,0000,0000,0000,,Bei solch schwachen Angriffen …
+Dialogue: 0,0:03:21.88,0:03:25.39,Default,,0000,0000,0000,,Reigen, Aufstellung null:\NUmgekehrte Jahreszeiten!
+Dialogue: 0,0:03:36.44,0:03:39.24,Default,,0000,0000,0000,,Ihr seid also doch Wasserträger.
+Dialogue: 0,0:03:40.36,0:03:41.90,Default,,0000,0000,0000,,Sie ist stark …
+Dialogue: 0,0:03:44.41,0:03:46.74,sign_10816_114_Heiltrankverst__(fad250;0),,0000,0000,0000,,{\fad(250,0)\pos(320,234)}Seelenberuhigungstrank\NStellt SP wieder her.
+Dialogue: 0,0:03:47.16,0:03:49.62,Default,,0000,0000,0000,,Sorg doch mal für ein bisschen mehr Stimmung.
+Dialogue: 0,0:03:51.21,0:03:53.54,Default,,0000,0000,0000,,Tut mir leid,\Naber da steht mir die Laune nicht nach.
+Dialogue: 0,0:03:53.54,0:03:55.08,Default,,0000,0000,0000,,Shield Prison!
+Dialogue: 0,0:03:59.88,0:04:01.01,Default,,0000,0000,0000,,Raphtalia!
+Dialogue: 0,0:04:13.52,0:04:16.36,Default,,0000,0000,0000,,Dachtest du etwa, dass dieses\Nschwache Gift mich besiegen würde?
+Dialogue: 0,0:04:17.15,0:04:17.82,Default,,0000,0000,0000,,Filo!
+Dialogue: 0,0:04:17.82,0:04:19.53,Default,,0000,0000,0000,,High Quick!
+Dialogue: 0,0:04:20.94,0:04:24.28,Default,,0000,0000,0000,,Acht Tritte in einer Sekunde.\NNicht schlecht.
+Dialogue: 0,0:04:24.28,0:04:26.16,Default,,0000,0000,0000,,Aber sie erreichen mich nicht.
+Dialogue: 0,0:04:30.91,0:04:32.79,Default,,0000,0000,0000,,Da wird wohl kein Schuh draus.
+Dialogue: 0,0:04:40.46,0:04:42.17,Default,,0000,0000,0000,,Hinter mich, ihr beiden!
+Dialogue: 0,0:04:43.38,0:04:45.05,Default,,0000,0000,0000,,Shield Prison!
+Dialogue: 0,0:04:46.76,0:04:48.47,Default,,0000,0000,0000,,Umgekehrte Jahreszeiten!
+Dialogue: 0,0:04:58.44,0:05:01.94,Default,,0000,0000,0000,,Du stehst noch, obwohl dich\Nmein Angriff getroffen hat.
+Dialogue: 0,0:05:01.94,0:05:07.41,Default,,0000,0000,0000,,Wann setzt du endlich diesen\NFlammenschild von vorhin ein?
+Dialogue: 0,0:05:08.53,0:05:09.49,Default,,0000,0000,0000,,Meister Naofumi …
+Dialogue: 0,0:05:20.42,0:05:23.01,Default,,0000,0000,0000,,Komm hervor, Zornschild!
+Dialogue: 0,0:05:40.31,0:05:43.15,Default,,0000,0000,0000,,Ich hab doch gesagt,\Ndass du mich nicht erreichst.
+Dialogue: 0,0:05:47.24,0:05:48.66,Default,,0000,0000,0000,,Filo!
+Dialogue: 0,0:05:48.66,0:05:50.62,Default,,0000,0000,0000,,Raphtalia, kümmre dich um Filo!
+Dialogue: 0,0:06:06.34,0:06:09.76,Default,,0000,0000,0000,,Um mich zu verbrennen,\Nist es viel zu kühl.
+Dialogue: 0,0:06:14.93,0:06:18.60,Default,,0000,0000,0000,,Reigen, Aufstellung der Zerstörung:\NSchildkrötenpanzerspalter.
+Dialogue: 0,0:06:23.90,0:06:24.90,Default,,0000,0000,0000,,Meister Naofumi!
+Dialogue: 0,0:06:25.23,0:06:28.40,Default,,0000,0000,0000,,Auch dieser Angriff fällt dich nicht?
+Dialogue: 0,0:06:28.40,0:06:32.07,Default,,0000,0000,0000,,Anscheinend ist zumindest deine\NVerteidigung auf dem Niveau eines Helden.
+Dialogue: 0,0:06:32.07,0:06:34.66,Default,,0000,0000,0000,,Ach. Danke für die Blumen.
+Dialogue: 0,0:06:34.66,0:06:39.33,Default,,0000,0000,0000,,Aber deine dunklen Flammen aktivieren\Nsich nur im Nahkampf.
+Dialogue: 0,0:06:39.33,0:06:42.13,Default,,0000,0000,0000,,Auf Entfernung aktivieren sie sich nicht.
+Dialogue: 0,0:06:42.84,0:06:45.09,Default,,0000,0000,0000,,Du hast doch noch\Nein Ass im Ärmel, oder?
+Dialogue: 0,0:06:45.09,0:06:47.80,Default,,0000,0000,0000,,Bitte halt dich nicht zurück.\NZeig, was du kannst.
+Dialogue: 0,0:06:48.34,0:06:51.59,Default,,0000,0000,0000,,Wenn du unbedingt darauf bestehst,\Nwerd ich dir den Gefallen tun.
+Dialogue: 0,0:06:51.59,0:06:53.18,Default,,0000,0000,0000,,Shield Prison!
+Dialogue: 0,0:06:55.76,0:06:57.14,Default,,0000,0000,0000,,Change Shield!
+Dialogue: 0,0:06:57.14,0:06:59.27,Default,,0000,0000,0000,,Iron Maiden!
+Dialogue: 0,0:07:16.41,0:07:19.54,Default,,0000,0000,0000,,Das richtet weniger Schaden an,\Nals ich dachte.
+Dialogue: 0,0:07:23.00,0:07:25.38,Default,,0000,0000,0000,,Das ist enttäuschend.
+Dialogue: 0,0:07:25.38,0:07:28.55,Internal,,0000,0000,0000,,Was soll ich tun? Gibt es da nichts?
+Dialogue: 0,0:07:32.68,0:07:36.56,Default,,0000,0000,0000,,Ist die Zeit schon abgelaufen?\NDass das so schnell gehen würde …
+Dialogue: 0,0:07:37.76,0:07:40.73,Default,,0000,0000,0000,,Auf mein Signal hin\Nbenutzt du Lichtmagie.
+Dialogue: 0,0:07:43.31,0:07:47.61,Default,,0000,0000,0000,,Ich werde dafür sorgen, dass der Kampf\Nder Welle mit unserem Sieg endet.
+Dialogue: 0,0:07:47.61,0:07:50.07,Default,,0000,0000,0000,,Ich hab zwar nichts\Ngegen dich persönlich, aber …
+Dialogue: 0,0:07:50.36,0:07:51.45,Default,,0000,0000,0000,,Jetzt!
+Dialogue: 0,0:07:51.45,0:07:52.70,Default,,0000,0000,0000,,Fast Light!
+Dialogue: 0,0:07:56.33,0:07:57.49,Default,,0000,0000,0000,,Fast Heal!
+Dialogue: 0,0:08:00.04,0:08:00.75,Default,,0000,0000,0000,,Schnell weg!
+Dialogue: 0,0:08:01.29,0:08:03.25,Default,,0000,0000,0000,,Sinnlose Gegenwehr!
+Dialogue: 0,0:08:19.89,0:08:21.35,Default,,0000,0000,0000,,Meister Naofumi! Sie greift an!
+Dialogue: 0,0:08:27.11,0:08:28.52,Default,,0000,0000,0000,,Air Strike Shield!
+Dialogue: 0,0:08:49.38,0:08:52.59,Default,,0000,0000,0000,,Auf diese Entfernung kann\Nich sie nicht besiegen?
+Dialogue: 0,0:08:52.59,0:08:57.84,Default,,0000,0000,0000,,Ich muss leider gehen. Auf diesem Niveau werdet\Nihr unser nächstes Treffen nicht überleben.
+Dialogue: 0,0:08:59.81,0:09:04.64,Default,,0000,0000,0000,,Vergesst also nicht, dass wir als Sieger\Naus den Wellen hervorgehen werden.
+Dialogue: 0,0:09:20.78,0:09:22.29,Default,,0000,0000,0000,,Ist es vorbei?
+Dialogue: 0,0:09:29.67,0:09:33.96,Default,,0000,0000,0000,,Haben wir es irgendwie geschafft,\Nzu entkommen?
+Dialogue: 0,0:09:48.56,0:09:51.23,Internal,,0000,0000,0000,,Da erschien plötzlich ein Countdown.
+Dialogue: 0,0:09:51.23,0:09:54.86,Internal,,0000,0000,0000,,{\fad(0,1017)}Das ist wahrscheinlich der Countdown\Nbis zum Ende der Welle.
+Dialogue: 0,0:09:55.24,0:09:58.41,Internal,,0000,0000,0000,,Aber was sind diese Wellen überhaupt?
+Dialogue: 0,0:09:58.41,0:10:01.07,Internal,,0000,0000,0000,,Sollten sie nicht Katastrophen sein,\Ndie die Welt vernichten?
+Dialogue: 0,0:10:01.74,0:10:06.37,Internal,,0000,0000,0000,,Diese Frau namens Glass wollte mich\Nunbedingt besiegen, weil ich ein Held bin.
+Dialogue: 0,0:10:07.12,0:10:10.00,Flashback,,0000,0000,0000,,Mit dem wahren Kampf dieser Welle …
+Dialogue: 0,0:10:14.30,0:10:16.38,Internal,,0000,0000,0000,,Es gibt so viel, das ich nicht verstehe.
+Dialogue: 0,0:10:17.51,0:10:22.22,Internal,,0000,0000,0000,,Aber bis zur nächsten Welle\Nmuss ich unbedingt stärker werden.
+Dialogue: 0,0:10:22.60,0:10:25.52,Internal,,0000,0000,0000,,Wenn nicht, werden wir\Nbeim nächsten Mal wirklich sterben.
+Dialogue: 0,0:10:25.52,0:10:30.48,Internal,,0000,0000,0000,,Wenn ich dem Schild die besiegten\NMonster verfüttere, erhalte ich neue Skills,
+Dialogue: 0,0:10:29.06,0:10:36.69,sign_10816_114_Heiltrankverst__(fad250;0),,0000,0000,0000,,{\fad(250,400)\fnGeorgia\pos(270.5,69)}Soul Eater Shield
+Dialogue: 0,0:10:30.48,0:10:35.65,Internal,,0000,0000,0000,,aber um grundsätzlich stärker zu werden,\Nmüssen Raphtalia und Filo ein Class-Up machen.
+Dialogue: 0,0:10:36.99,0:10:39.45,Default,,0000,0000,0000,,Ähm … Werter Held!
+Dialogue: 0,0:10:41.82,0:10:44.83,Default,,0000,0000,0000,,Kommen Sie sofort ins Schloss,\Num Bericht zu erstatten.
+Dialogue: 0,0:10:45.99,0:10:46.91,Default,,0000,0000,0000,,Hä?
+Dialogue: 0,0:10:48.87,0:10:50.33,Flashback,,0000,0000,0000,,Shield Prison!
+Dialogue: 0,0:10:52.67,0:10:54.00,Flashback,,0000,0000,0000,,Change Shield!
+Dialogue: 0,0:11:00.01,0:11:01.68,Flashback,,0000,0000,0000,,Iron Maiden!
+Dialogue: 0,0:11:19.86,0:11:22.53,Default,,0000,0000,0000,,Wir haben über die Kristallkugel zugeschaut.
+Dialogue: 0,0:11:22.53,0:11:27.54,Default,,0000,0000,0000,,Danke, dass du die Welle besiegt hast.\NAuch wenn es Uns widerstrebt, das zu sagen.
+Dialogue: 0,0:11:27.99,0:11:30.62,Internal,,0000,0000,0000,,So bedankt man sich hier bei Leuten?
+Dialogue: 0,0:11:31.42,0:11:33.63,Flashback,,0000,0000,0000,,Bitte, werter Held!
+Dialogue: 0,0:11:33.63,0:11:35.19,Flashback,,0000,0000,0000,,Ich weiß, wie Sie sich fühlen.
+Dialogue: 0,0:11:35.19,0:11:37.84,Flashback,,0000,0000,0000,,Aber bitte gehen Sie mit\Ndem Kommandanten der Ritter!
+Dialogue: 0,0:11:41.63,0:11:43.97,Default,,0000,0000,0000,,Wir hätten da eine Frage.
+Dialogue: 0,0:11:43.97,0:11:47.31,Default,,0000,0000,0000,,Wie bist du so stark geworden?
+Dialogue: 0,0:11:47.64,0:11:48.14,Default,,0000,0000,0000,,Hä?
+Dialogue: 0,0:11:48.14,0:11:51.89,Default,,0000,0000,0000,,Du besitzt Kräfte, die unpassend\Nfür den Helden des Schilds sind.
+Dialogue: 0,0:11:51.89,0:11:55.11,Default,,0000,0000,0000,,Du musst Uns dieses Geheimnis verraten.
+Dialogue: 0,0:11:55.61,0:11:59.78,Default,,0000,0000,0000,,Raus damit! Jedes kleine Detail\Nohne jegliche Lüge!
+Dialogue: 0,0:12:02.86,0:12:05.49,Default,,0000,0000,0000,,Wenn du es wissen willst,\Nmusst du erst vor mir auf die Knie gehen.
+Dialogue: 0,0:12:07.33,0:12:09.49,Default,,0000,0000,0000,,In der Welt, aus der ich komme,
+Dialogue: 0,0:12:09.49,0:12:13.50,Default,,0000,0000,0000,,wird sich bis auf den Boden verneigt,\Nwenn man etwas erfragt.
+Dialogue: 0,0:12:13.92,0:12:19.00,Default,,0000,0000,0000,,Und man sagt: „Ich bitte Sie.\NTeilen Sie Ihr Wissen mit mir, dem Unwissenden.“
+Dialogue: 0,0:12:19.00,0:12:20.21,Default,,0000,0000,0000,,Du Schwein!
+Dialogue: 0,0:12:20.96,0:12:25.84,Default,,0000,0000,0000,,Ich könnte euch jederzeit alle umbringen\Nund unbehelligt durch das Haupttor rausgehen.
+Dialogue: 0,0:12:26.51,0:12:27.80,Default,,0000,0000,0000,,Das ist doch ein Bluff!
+Dialogue: 0,0:12:31.10,0:12:35.52,Default,,0000,0000,0000,,Gibt es hier jemanden, der sich mit jemandem\Nanlegen möchte, der eine Welle besiegt hat?
+Dialogue: 0,0:12:44.11,0:12:49.49,Default,,0000,0000,0000,,Ich werde euch zumindest helfen, bis alle\NWellen besiegt sind, damit ich heimkehren kann.
+Dialogue: 0,0:12:49.49,0:12:51.91,Default,,0000,0000,0000,,Aber kommt mir bloß\Nnie mehr in die Quere.
+Dialogue: 0,0:12:54.00,0:12:58.00,Default,,0000,0000,0000,,Wir werden deinen Mangel an Respekt\NUns gegenüber nicht verzeihen, Schild!
+Dialogue: 0,0:12:59.75,0:13:01.34,Default,,0000,0000,0000,,Genau …
+Dialogue: 0,0:13:01.34,0:13:05.84,Default,,0000,0000,0000,,Wir sorgen dafür, dass deine liederlichen Sklaven\Nfür deine Schandtaten bestraft werden …
+Dialogue: 0,0:13:09.64,0:13:13.27,Default,,0000,0000,0000,,Verwende ruhig jeden dreckigen Trick,\Nder dir einfällt.
+Dialogue: 0,0:13:13.27,0:13:16.69,Default,,0000,0000,0000,,Ich werde meine Kameraden\Nauf jeden Fall beschützen.
+Dialogue: 0,0:13:16.69,0:13:19.02,Default,,0000,0000,0000,,Du wirst mir nichts mehr nehmen.
+Dialogue: 0,0:13:19.73,0:13:22.53,Default,,0000,0000,0000,,Wenn du auch nur versuchst,\Nihnen ein Haar zu krümmen,
+Dialogue: 0,0:13:22.53,0:13:24.58,Default,,0000,0000,0000,,verfolge ich dich bis ans Ende der Welt
+Dialogue: 0,0:13:24.58,0:13:27.49,Default,,0000,0000,0000,,und sorge dafür, dass du\Ndeine eigene Geburt bereust.
+Dialogue: 0,0:13:32.99,0:13:37.83,Default,,0000,0000,0000,,Verdammter Schild!
+Dialogue: 0,0:13:46.17,0:13:50.76,Default,,0000,0000,0000,,Sie haben Ihre Sache diesmal\Nhervorragend gemacht. So sei es.
+Dialogue: 0,0:13:50.76,0:13:52.06,Default,,0000,0000,0000,,Hä?
+Dialogue: 0,0:13:52.06,0:13:58.06,Default,,0000,0000,0000,,Niemand kann mehr Ihre\NLeistungen ignorieren, werter Held.
+Dialogue: 0,0:13:58.06,0:14:04.28,Default,,0000,0000,0000,,Denn Sie verwenden auch Kräfte, die Ihnen\Nselbst schaden, werter Held des Schilds.
+Dialogue: 0,0:14:05.03,0:14:09.61,Default,,0000,0000,0000,,Es erscheint rechtschaffen, doch dahinter\Nverbergen sich Hinterhältigkeit und Intrigen.
+Dialogue: 0,0:14:10.12,0:14:14.70,Default,,0000,0000,0000,,Sie sollten mit äußerster\NVorsicht vorgehen.
+Dialogue: 0,0:14:14.70,0:14:15.91,Default,,0000,0000,0000,,So sei es.
+Dialogue: 0,0:14:22.00,0:14:23.00,Default,,0000,0000,0000,,„So sei es“?
+Dialogue: 0,0:14:25.38,0:14:28.38,Default,,0000,0000,0000,,Oh, Melty. Was bringt dich zu mir?
+Dialogue: 0,0:14:30.18,0:14:34.76,Default,,0000,0000,0000,,Ich habe gehört, dass Sie ein Gespräch mit\Ndem werten Helden des Schilds geführt haben.
+Dialogue: 0,0:14:36.35,0:14:40.40,Default,,0000,0000,0000,,Dieses Gespräch soll sehr\Nunschön geendet sein.
+Dialogue: 0,0:14:43.36,0:14:47.69,Default,,0000,0000,0000,,Vater, wenn Sie Ihre Probleme mit dem Helden\Ndes Schilds nicht aus der Welt schaffen,
+Dialogue: 0,0:14:47.69,0:14:52.62,Default,,0000,0000,0000,,können wir die Wellen nicht mehr bekämpfen,\Nwas das Königreich in Gefahr bringt.
+Dialogue: 0,0:14:52.62,0:14:54.12,Default,,0000,0000,0000,,Könnten Sie sich nicht mit ihm vertragen?
+Dialogue: 0,0:14:55.08,0:14:56.91,Default,,0000,0000,0000,,Uns mit diesem Schwein vertragen?!
+Dialogue: 0,0:14:58.29,0:15:00.96,Default,,0000,0000,0000,,Ah … Wir haben Uns\Nnicht über dich aufgeregt.
+Dialogue: 0,0:15:02.00,0:15:06.67,Default,,0000,0000,0000,,Warum hassen Sie den Helden\Ndes Schilds so sehr, Vater?
+Dialogue: 0,0:15:06.67,0:15:08.47,Default,,0000,0000,0000,,Na ja …
+Dialogue: 0,0:15:09.22,0:15:13.68,Default,,0000,0000,0000,,Wenn wir ihn und die Demis ihre Sache\Nmachen lassen, wird unsere Familie wieder …
+Dialogue: 0,0:15:14.22,0:15:16.01,Default,,0000,0000,0000,,Vater?
+Dialogue: 0,0:15:16.01,0:15:18.31,Default,,0000,0000,0000,,Deine Einmischung ist ein Affront.
+Dialogue: 0,0:15:19.73,0:15:23.65,Default,,0000,0000,0000,,Solange die Königin abwesend ist,\Ngilt das Wort des Königs.
+Dialogue: 0,0:15:23.65,0:15:27.36,Default,,0000,0000,0000,,Und auch für uns Prinzessinnen\Ngibt es da keine Ausnahme.
+Dialogue: 0,0:15:27.36,0:15:29.11,Default,,0000,0000,0000,,Schwester …
+Dialogue: 0,0:15:29.11,0:15:31.36,Default,,0000,0000,0000,,Unser Vater ist der König.
+Dialogue: 0,0:15:32.45,0:15:34.96,Default,,0000,0000,0000,,Auch wenn du die\NEntscheidungen nicht verstehst,
+Dialogue: 0,0:15:34.96,0:15:37.37,Default,,0000,0000,0000,,so wurden sie zum Wohl\Ndes Reichs getroffen.
+Dialogue: 0,0:15:37.83,0:15:42.87,Default,,0000,0000,0000,,Ich weiß, dass du in dem Alter bist, in dem du\Nnoch von Vater verhätschelt werden möchtest.
+Dialogue: 0,0:15:42.87,0:15:46.63,Default,,0000,0000,0000,,Es wäre also besser,\Nwenn du dich zurückhalten würdest, Melty.
+Dialogue: 0,0:15:47.84,0:15:49.88,Default,,0000,0000,0000,,Nimm das als guten Rat deiner Schwester an.
+Dialogue: 0,0:15:50.51,0:15:52.88,Default,,0000,0000,0000,,Danke für den guten Rat.
+Dialogue: 0,0:15:52.88,0:15:55.76,Default,,0000,0000,0000,,Aber du hast hier definitiv\Nnichts zu melden.
+Dialogue: 0,0:15:57.26,0:16:02.48,Default,,0000,0000,0000,,Genau wie bei Vater und Mutter ist das Wohl\Ndes Königreichs meine oberste Priorität.
+Dialogue: 0,0:16:02.48,0:16:03.23,Default,,0000,0000,0000,,Denn das ist …
+Dialogue: 0,0:16:04.15,0:16:07.44,Default,,0000,0000,0000,,auch die Aufgabe der Thronfolgerin.
+Dialogue: 0,0:16:08.53,0:16:10.65,Default,,0000,0000,0000,,Melty … Du …
+Dialogue: 0,0:16:12.40,0:16:14.32,Default,,0000,0000,0000,,Ich werde mich nun verabschieden, Vater.
+Dialogue: 0,0:16:17.70,0:16:18.74,Default,,0000,0000,0000,,Melty …
+Dialogue: 0,0:16:18.74,0:16:19.66,Default,,0000,0000,0000,,Papa?
+Dialogue: 0,0:16:42.23,0:16:45.90,Default,,0000,0000,0000,,Dass du dich tatsächlich mit\Ndem König anlegen würdest …
+Dialogue: 0,0:16:45.90,0:16:49.11,Default,,0000,0000,0000,,Ich hab mich nicht mit ihm angelegt.\NEr hat sich mit mir angelegt.
+Dialogue: 0,0:16:49.11,0:16:52.53,Default,,0000,0000,0000,,Mensch. Aber dein Geld legst\Ndu besser nur bei mir an.
+Dialogue: 0,0:16:53.45,0:16:56.53,Default,,0000,0000,0000,,Und was wollt ihr nun\Nbezüglich des Class-Up tun?
+Dialogue: 0,0:16:56.53,0:17:01.66,Default,,0000,0000,0000,,Wenn das so bleibt, werden sie euch\Ndie Drachensanduhr doch kaum benutzen lassen.
+Dialogue: 0,0:17:01.66,0:17:05.37,Default,,0000,0000,0000,,Ich werde entweder nach Siltvelt\Noder Schildfrieden reisen.
+Dialogue: 0,0:17:05.37,0:17:09.59,Default,,0000,0000,0000,,Mir war schon klar, dass du das\Nirgendwann tun würdest, Kleiner.
+Dialogue: 0,0:17:09.59,0:17:12.17,Default,,0000,0000,0000,,Ich würde dir Schildfrieden empfehlen.
+Dialogue: 0,0:17:12.71,0:17:15.93,Default,,0000,0000,0000,,Der Sklavenhändler hat mir\Nauch Schildfrieden empfohlen.
+Dialogue: 0,0:17:15.93,0:17:19.14,Default,,0000,0000,0000,,Als Land der Demis,\Ndas Menschen wohlgesonnen ist.
+Dialogue: 0,0:17:19.14,0:17:25.73,Default,,0000,0000,0000,,Genau. In Siltvelt hingegen sehen die Demis\Nsich als absolut überlegen an.
+Dialogue: 0,0:17:25.73,0:17:27.65,Default,,0000,0000,0000,,Aber du bist der Held des Schilds, also …
+Dialogue: 0,0:17:27.65,0:17:30.57,Default,,0000,0000,0000,,Meister? Gehen wir wieder auf Reisen?
+Dialogue: 0,0:17:31.82,0:17:33.82,Default,,0000,0000,0000,,Juhuu!
+Dialogue: 0,0:17:33.82,0:17:35.94,Default,,0000,0000,0000,,Mit dem Wagen würde\Nes einen Monat dauern.
+Dialogue: 0,0:17:34.40,0:17:40.91,Top,,0000,0000,0000,,Eine Reise! Eine Reise!\NIch kann’s kaum erwarten!
+Dialogue: 0,0:17:35.94,0:17:38.62,Default,,0000,0000,0000,,Aber die junge Vogeldame\Nschafft es sicher schneller.
+Dialogue: 0,0:17:38.62,0:17:42.95,Default,,0000,0000,0000,,Ich werde euch alles, was ihr braucht,\Nauf den Wagen laden.
+Dialogue: 0,0:17:40.91,0:17:42.95,Top,,0000,0000,0000,,Juhuu!
+Dialogue: 0,0:17:43.20,0:17:45.75,Default,,0000,0000,0000,,Ach, wir brauchen auch ein\Nneues Schwert für Raphtalia …
+Dialogue: 0,0:17:45.75,0:17:47.54,Default,,0000,0000,0000,,Ich habe noch ein Ersatzschwert.
+Dialogue: 0,0:17:47.54,0:17:48.71,Default,,0000,0000,0000,,Aber …
+Dialogue: 0,0:17:48.71,0:17:51.96,Default,,0000,0000,0000,,Es wird eine lange Reise werden.\NWir sollten sparsamer sein.
+Dialogue: 0,0:17:56.22,0:17:58.89,Default,,0000,0000,0000,,Wer hätte gedacht,\Ndass wir so schnell aufbrechen würden?
+Dialogue: 0,0:17:58.89,0:18:01.97,Default,,0000,0000,0000,,Herr Elhart ist fix bei der Arbeit.
+Dialogue: 0,0:18:02.76,0:18:03.77,Default,,0000,0000,0000,,Jo.
+Dialogue: 0,0:18:08.77,0:18:10.44,Default,,0000,0000,0000,,Kleiner,
+Dialogue: 0,0:18:10.44,0:18:13.98,Default,,0000,0000,0000,,zum Abschied hab ich euch\Nein paar nette Spielzeuge eingepackt.
+Dialogue: 0,0:18:13.98,0:18:15.94,Default,,0000,0000,0000,,Nutzt sie, wenn sie euch gefallen.
+Dialogue: 0,0:18:16.49,0:18:19.91,Default,,0000,0000,0000,,Für dich habe ich ein Zusatzmodul\Nfür den Schild beigelegt.
+Dialogue: 0,0:18:19.91,0:18:24.66,Default,,0000,0000,0000,,Es gibt dir mehr Informationen über\Nden Schild und … Ach, alles Mögliche halt.
+Dialogue: 0,0:18:24.99,0:18:27.46,Default,,0000,0000,0000,,Für die junge Dame gibt es ein Schwert.
+Dialogue: 0,0:18:27.46,0:18:32.54,Default,,0000,0000,0000,,Es ist das gleiche Modell wie das zerbrochene.\NIst doch besser, sich nicht umgewöhnen zu müssen.
+Dialogue: 0,0:18:33.13,0:18:35.17,Default,,0000,0000,0000,,Auch für die junge Dame …
+Dialogue: 0,0:18:35.56,0:18:36.67,Default,,0000,0000,0000,,Ein Mana-Schwert.
+Dialogue: 0,0:18:38.01,0:18:39.97,Default,,0000,0000,0000,,Gut gegen Feinde\Nohne körperliche Form.
+Dialogue: 0,0:18:43.22,0:18:44.85,Default,,0000,0000,0000,,Für den Fall der Fälle …
+Dialogue: 0,0:18:45.43,0:18:49.35,Default,,0000,0000,0000,,Noch etwas, falls euer Vogelmädchen\Nden Wagen nicht mehr ziehen kann.
+Dialogue: 0,0:18:50.65,0:18:54.98,Default,,0000,0000,0000,,Mit denen wird man so stark wie 100 Männer.\NSelbst du könntest damit den Wagen ziehen.
+Dialogue: 0,0:19:16.59,0:19:21.18,Internal,,0000,0000,0000,,Reisen sind schön.\NMan ist frei und niemand hält einen auf.
+Dialogue: 0,0:19:21.18,0:19:24.26,Internal,,0000,0000,0000,,Man muss sich auch nicht mit der Königsfamilie\Noder den anderen Helden abgeben.
+Dialogue: 0,0:19:26.35,0:19:27.77,Default,,0000,0000,0000,,Hab ich euch endlich gefunden!
+Dialogue: 0,0:19:35.23,0:19:37.28,Default,,0000,0000,0000,,Ah! Melly!
+Dialogue: 0,0:19:37.28,0:19:40.86,Default,,0000,0000,0000,,Hallo! Lange nicht gesehen!
+Dialogue: 0,0:19:38.78,0:19:40.20,Overlap,,0000,0000,0000,,Filo!
+Dialogue: 0,0:19:40.20,0:19:43.49,Default,,0000,0000,0000,,Meister Naofumi …\NEs mag zwar nicht für lange gewesen sein,
+Dialogue: 0,0:19:40.86,0:19:46.12,Top,,0000,0000,0000,,Melly! Mach schnell! Hierher! Hierher!
+Dialogue: 0,0:19:43.49,0:19:46.66,Default,,0000,0000,0000,,aber wir sind doch\Nschon mal zusammen gereist.
+Dialogue: 0,0:19:46.66,0:19:49.95,Default,,0000,0000,0000,,Meister, Melly ist ein liebes Mädchen.
+Dialogue: 0,0:20:01.05,0:20:02.51,Default,,0000,0000,0000,,Werter Held des Schilds, …
+Dialogue: 0,0:20:03.47,0:20:07.60,Default,,0000,0000,0000,,kommen Sie bitte zurück in die Hauptstadt\Nund beenden Sie Ihren Streit mit König Aultcray.
+Dialogue: 0,0:20:07.60,0:20:08.68,Default,,0000,0000,0000,,Kannst du knicken.
+Dialogue: 0,0:20:12.64,0:20:15.94,Default,,0000,0000,0000,,Ich wünsche mir, dass Sie sich bei\Nihm entschuldigen und sich vertragen.
+Dialogue: 0,0:20:15.94,0:20:16.98,Default,,0000,0000,0000,,Kannst du knicken!
+Dialogue: 0,0:20:19.23,0:20:23.74,Default,,0000,0000,0000,,Wir benötigen die Kraft der Helden,\Num die Wellen aufzuhalten.
+Dialogue: 0,0:20:23.74,0:20:27.95,Default,,0000,0000,0000,,Ohne die Unterstützung des Königs\Nhätten Sie damit doch Probleme.
+Dialogue: 0,0:20:28.53,0:20:33.00,Default,,0000,0000,0000,,Unterstützung? Ich bin doch derjenige,\Nder hier jemanden unterstützt.
+Dialogue: 0,0:20:33.00,0:20:35.08,Default,,0000,0000,0000,,Natürlich nur, bis die Wellen aufhören.
+Dialogue: 0,0:20:38.09,0:20:39.55,Default,,0000,0000,0000,,Meister Naofumi …
+Dialogue: 0,0:20:40.76,0:20:42.38,Default,,0000,0000,0000,,Die ist auch Teil der Königsfamilie.
+Dialogue: 0,0:20:43.09,0:20:44.22,Default,,0000,0000,0000,,Warum …?
+Dialogue: 0,0:20:45.72,0:20:49.06,Default,,0000,0000,0000,,Warum seid ihr so?!\NSie und auch mein Vater …
+Dialogue: 0,0:20:50.27,0:20:55.02,Default,,0000,0000,0000,,Ein Held und der König dürfen\Nsich nicht streiten! Auf keinen Fall!
+Dialogue: 0,0:20:55.02,0:20:56.35,Default,,0000,0000,0000,,Melly?
+Dialogue: 0,0:20:56.35,0:20:58.02,Default,,0000,0000,0000,,Du stimmst mir doch zu, oder, Filo?
+Dialogue: 0,0:20:58.02,0:20:59.07,Default,,0000,0000,0000,,Ähm …
+Dialogue: 0,0:20:59.07,0:21:00.90,Default,,0000,0000,0000,,Du doch auch, Fräulein Raphtalia?!
+Dialogue: 0,0:21:01.28,0:21:05.11,Default,,0000,0000,0000,,I-Ich bin Meister Naofumis Schwert, also …
+Dialogue: 0,0:21:05.11,0:21:07.95,Default,,0000,0000,0000,,Da hörst du es!\NDie haben mir alle zugestimmt!
+Dialogue: 0,0:21:07.95,0:21:09.33,Default,,0000,0000,0000,,Haben sie nicht.
+Dialogue: 0,0:21:09.33,0:21:12.33,Default,,0000,0000,0000,,Schluss jetzt!\NEntschuldige dich bei meinem Vater!
+Dialogue: 0,0:21:12.33,0:21:15.33,Default,,0000,0000,0000,,Wenn du das nicht machst, bekommt mein\NVater einen Abriss von meiner Mutter!
+Dialogue: 0,0:21:16.46,0:21:19.88,Internal,,0000,0000,0000,,Die kann sich genauso gut\Naufregen wie ihr Vater.
+Dialogue: 0,0:21:19.88,0:21:23.17,Internal,,0000,0000,0000,,Äh? Ihr Vater bekommt einen Abriss\Nvon ihrer Mutter?
+Dialogue: 0,0:21:23.67,0:21:25.80,Default,,0000,0000,0000,,Hör bitte zu, wenn man mit dir spricht!
+Dialogue: 0,0:21:37.56,0:21:39.02,Internal,,0000,0000,0000,,Dieses Gefühl …
+Dialogue: 0,0:21:39.73,0:21:41.57,Internal,,0000,0000,0000,,Es fühlt sich genau so an wie damals.
+Dialogue: 0,0:21:42.36,0:21:45.45,Internal,,0000,0000,0000,,Es riecht nach einer Falle!
+Dialogue: 0,0:21:56.54,0:21:57.62,Default,,0000,0000,0000,,Also komm zurück in die Hauptsta…
+Dialogue: 0,0:23:36.26,0:23:40.14,Next,,0000,0000,0000,,{\fad(125,0)}Der Teufel des Schilds
+

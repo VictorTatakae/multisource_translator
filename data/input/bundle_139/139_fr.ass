@@ -1,0 +1,282 @@
+[Script Info]
+Title: Français (France)
+Original Script: cr_fr  [http://www.crunchyroll.com/user/cr_fr]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,1,2,0002,0002,0025,1
+Style: Italique,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1,1,2,0002,0002,0025,1
+Style: Sign,Arial,18,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,8,0002,0002,0025,1
+Style: TiretsItalique,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1,1,1,0020,0002,0025,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:03.85,Sign,sign,0000,0000,0000,,{\fnVerdana\bord0\blur0.4\fs11\b1\fad(0,0)\an9\pos(551.469,41.493)}CONTRÉES DU NORD,\NTOMBEAU DES ROIS DÉCHUS
+Dialogue: 0,0:00:06.45,0:00:09.37,Default,Sense,0000,0000,0000,,À vous tous\Nqui avez réussi la première épreuve,
+Dialogue: 0,0:00:09.69,0:00:13.20,Sign,sign,0000,0000,0000,,{\fnVerdana\shad\bord0.5\blur5\fs12\b1\fad(0,0)\an2\c&HFFFFFF&\1a&H14&\pos(322.046,286.062)\3c&H000000&\3a&HB8&}EXAMINATRICE DE LA DEUXIÈME ÉPREUVE\NSENSE, MAGE DE PREMIER NIVEAU
+Dialogue: 0,0:00:10.32,0:00:13.20,Default,Sense,0000,0000,0000,,{\an8}je tiens d’abord\Nà adresser mes félicitations.
+Dialogue: 0,0:00:14.16,0:00:16.94,Default,Sense,0000,0000,0000,,Ensuite, je crois savoir\Nque mes épreuves
+Dialogue: 0,0:00:17.24,0:00:21.95,Default,Sense,0000,0000,0000,,sont l’objet\Nde conjectures en tout genre.
+Dialogue: 0,0:00:23.90,0:00:27.37,Default,Sense,0000,0000,0000,,Certains d’entre vous en ont\Nsans doute déjà entendu parler,
+Dialogue: 0,0:00:27.82,0:00:30.07,Default,Sense,0000,0000,0000,,mais nul besoin de vous méfier.
+Dialogue: 0,0:00:31.04,0:00:33.20,Default,Sense,0000,0000,0000,,En soi, l’épreuve est simple.
+Dialogue: 0,0:00:33.90,0:00:38.31,Default,Sense,0000,0000,0000,,Un mage qui souhaite accéder\Nau premier niveau la réussira aisément.
+Dialogue: 0,0:00:40.03,0:00:44.07,Default,Sense,0000,0000,0000,,Je vais maintenant\Nvous en expliquer le déroulement.
+Dialogue: 0,0:02:14.98,0:02:17.99,Sign,sign,0000,0000,0000,,{\fnTimes New Roman\bord0.2\blur2\an9\fs14\fad(0,0)\3c&HFFFFFF&\3a&HD7&\pos(614.362,316.754)}ÉPISODE 23 : LA CONQUÊTE DU DONJON
+Dialogue: 0,0:02:19.19,0:02:21.87,Default,Sense,0000,0000,0000,,L’épreuve se déroulera\Ndans un donjon.
+Dialogue: 0,0:02:22.34,0:02:26.09,Default,Sense,0000,0000,0000,,Vous devrez surmonter les obstacles\Ndu tombeau du roi déchu.
+Dialogue: 0,0:02:27.80,0:02:30.02,Default,Sense,0000,0000,0000,,Vous avez un seul objectif,
+Dialogue: 0,0:02:30.52,0:02:33.86,Default,Sense,0000,0000,0000,,atteindre la salle\Nau plus profond de la crypte.
+Dialogue: 0,0:02:35.37,0:02:39.45,Default,Sense,0000,0000,0000,,Étant profondément pacifiste,\Nje n’aime pas le conflit.
+Dialogue: 0,0:02:39.75,0:02:43.51,Default,Sense,0000,0000,0000,,Quiconque atteindra cet endroit\Naura réussi l’épreuve.
+Dialogue: 0,0:02:43.80,0:02:44.68,Default,Blei,0000,0000,0000,,Un instant.
+Dialogue: 0,0:02:45.73,0:02:50.27,Default,Blei,0000,0000,0000,,Nombre d’aventuriers ne sont\Njamais sortis vivants d’ici.
+Dialogue: 0,0:02:50.59,0:02:53.01,Default,Blei,0000,0000,0000,,Vous ne laisserez donc\Npersonne réussir ?
+Dialogue: 0,0:02:53.19,0:02:54.52,Default,Sense,0000,0000,0000,,Je te demande pardon ?
+Dialogue: 0,0:02:55.82,0:02:59.40,Default,Sense,0000,0000,0000,,Vous souhaitez rejoindre\Nl’élite des mages.
+Dialogue: 0,0:03:00.36,0:03:03.65,Default,Sense,0000,0000,0000,,Rendre l’impossible possible,\Nc’est notre raison d’être.
+Dialogue: 0,0:03:04.33,0:03:09.05,Default,Sense,0000,0000,0000,,Même s’il n’a jamais été exploré,\Nvous trouverez un moyen.
+Dialogue: 0,0:03:10.45,0:03:14.97,Default,Methode,0000,0000,0000,,Et comment allons-nous prouver\Nque nous avons atteint cet endroit ?
+Dialogue: 0,0:03:15.29,0:03:18.01,Default,Methode,0000,0000,0000,,En vous rapportant\Nun quelconque trésor ?
+Dialogue: 0,0:03:18.46,0:03:20.52,Default,Sense,0000,0000,0000,,Vous n’aurez rien à prouver.
+Dialogue: 0,0:03:20.97,0:03:23.64,Default,Sense,0000,0000,0000,,Je progresserai avec vous\Ndans les profondeurs.
+Dialogue: 0,0:03:24.03,0:03:27.07,Default,Sense,0000,0000,0000,,Sans vous prêter main-forte,\Nbien entendu.
+Dialogue: 0,0:03:28.13,0:03:32.28,Default,Sense,0000,0000,0000,,Enfin, je vous fais don à chacun\Nde cette petite fiole.
+Dialogue: 0,0:03:34.24,0:03:37.02,Default,Sense,0000,0000,0000,,C’est une invention\Nde mon condisciple Lernen,
+Dialogue: 0,0:03:37.38,0:03:39.17,Default,Sense,0000,0000,0000,,un golem d’évacuation.
+Dialogue: 0,0:03:40.31,0:03:42.60,Default,Sense,0000,0000,0000,,Brisez la fiole, et il apparaîtra.
+Dialogue: 0,0:03:42.97,0:03:45.48,Default,Sense,0000,0000,0000,,Il vous emmènera hors du donjon.
+Dialogue: 0,0:03:46.39,0:03:49.25,Default,Sense,0000,0000,0000,,C’est un prototype,\Nmais il est assez fiable.
+Dialogue: 0,0:03:49.85,0:03:52.07,Default,Sense,0000,0000,0000,,L’utiliser vous disqualifiera,
+Dialogue: 0,0:03:52.21,0:03:56.56,Default,Sense,0000,0000,0000,,mais n’hésitez pas si une blessure\Nvous met hors d’état de continuer.
+Dialogue: 0,0:03:57.07,0:04:00.62,Default,Sense,0000,0000,0000,,Je refuse de laisser mourir\Nde jeunes pousses prometteuses.
+Dialogue: 0,0:04:01.93,0:04:06.55,Default,Sense,0000,0000,0000,,Sachez que demain, à l’aube,\Nla fiole se brisera automatiquement.
+Dialogue: 0,0:04:07.56,0:04:10.05,Default,Sense,0000,0000,0000,,Ça sonnera la fin\Nde la deuxième épreuve.
+Dialogue: 0,0:04:12.46,0:04:14.46,Default,Sense,0000,0000,0000,,Vous pouvez commencer.
+Dialogue: 0,0:04:36.05,0:04:38.08,Default,Richter,0000,0000,0000,,Il y a plusieurs entrées.
+Dialogue: 0,0:04:38.26,0:04:41.51,Default,Denken,0000,0000,0000,,Ce qui semble indiquer\Nun legs de la dynastie unifiée.
+Dialogue: 0,0:04:41.96,0:04:45.62,Default,Denken,0000,0000,0000,,Les donjons de cette époque\Nont tous plusieurs portes
+Dialogue: 0,0:04:45.76,0:04:48.32,Default,Denken,0000,0000,0000,,qui mènent toutes\Ndans les profondeurs.
+Dialogue: 0,0:04:48.51,0:04:53.77,Default,Denken,0000,0000,0000,,Explorer chaque chemin nous apprendra\Nla structure des lieux.
+Dialogue: 0,0:04:54.46,0:04:56.27,Default,Denken,0000,0000,0000,,Formons des groupes.
+Dialogue: 0,0:04:56.42,0:04:59.02,Default,Ton,0000,0000,0000,,Et pourquoi\Ndevrions-nous coopérer ?
+Dialogue: 0,0:05:04.67,0:05:08.03,Default,Denken,0000,0000,0000,,Parce que cet examen\Nn’est pas une compétition.
+Dialogue: 0,0:05:08.21,0:05:11.29,Default,Denken,0000,0000,0000,,S’entraider bénéficiera\Nà chacun d’entre nous.
+Dialogue: 0,0:05:11.78,0:05:13.54,Default,Ton,0000,0000,0000,,J’en doute fortement.
+Dialogue: 0,0:05:15.63,0:05:20.04,Default,Ton,0000,0000,0000,,La survie d’autrui ne conditionne pas\Nla réussite à cette épreuve.
+Dialogue: 0,0:05:20.38,0:05:23.55,Default,Ton,0000,0000,0000,,Rien ne nous forcerait\Nà sauver nos équipiers.
+Dialogue: 0,0:05:24.20,0:05:27.50,Default,Ton,0000,0000,0000,,C’est courir le risque\Nd’être sacrifié le moment venu.
+Dialogue: 0,0:05:28.92,0:05:32.00,Default,Ton,0000,0000,0000,,Surtout par un aussi fin connaisseur\Ndes donjons.
+Dialogue: 0,0:05:33.53,0:05:35.25,Default,Ton,0000,0000,0000,,Moi, je pars seul.
+Dialogue: 0,0:05:48.54,0:05:51.90,Default,Wirbel,0000,0000,0000,,On a tous tissé des liens\Ndurant la première épreuve.
+Dialogue: 0,0:05:52.18,0:05:55.86,Default,Wirbel,0000,0000,0000,,Je ne me vois pas faire équipe\Navec de parfaits inconnus.
+Dialogue: 0,0:05:59.15,0:06:00.24,Default,Wirbel,0000,0000,0000,,En piste.
+Dialogue: 0,0:06:01.89,0:06:04.44,Default,Ehre,0000,0000,0000,,Attends-nous !
+Dialogue: 0,0:06:08.07,0:06:09.45,Default,Denken,0000,0000,0000,,Quels jeunes benêts !
+Dialogue: 0,0:06:10.08,0:06:13.68,Default,Denken,0000,0000,0000,,Ils ne voient pas\Nque coopérer serait à notre avantage.
+Dialogue: 0,0:06:14.54,0:06:15.83,Default,Frieren,0000,0000,0000,,Entrons, Fern.
+Dialogue: 0,0:06:16.66,0:06:18.56,Default,Fern,0000,0000,0000,,Vous êtes sûre ?
+Dialogue: 0,0:06:19.10,0:06:20.92,Default,Frieren,0000,0000,0000,,Personne ne coopérera.
+Dialogue: 0,0:06:21.29,0:06:22.94,Default,Frieren,0000,0000,0000,,Ça ne donnera rien.
+Dialogue: 0,0:06:28.42,0:06:29.95,Default,Sense,0000,0000,0000,,Bon…
+Dialogue: 0,0:06:31.19,0:06:33.97,Default,Sense,0000,0000,0000,,Je vais vous accompagner.
+Dialogue: 0,0:06:35.12,0:06:38.98,Default,Sense,0000,0000,0000,,Vous êtes les plus susceptibles\Nd’arriver tout en bas.
+Dialogue: 0,0:06:40.21,0:06:41.89,Default,Frieren,0000,0000,0000,,Ne nous ralentis pas.
+Dialogue: 0,0:06:42.82,0:06:45.96,Default,Sense,0000,0000,0000,,Je ne ferai rien.\NNi dans un sens ni dans l’autre.
+Dialogue: 0,0:06:53.62,0:06:56.12,Default,Frieren,0000,0000,0000,,C’est le chemin le plus sûr.
+Dialogue: 0,0:06:58.62,0:07:01.50,Default,Frieren,0000,0000,0000,,Avançons prudemment\Nen cartographiant les lieux.
+Dialogue: 0,0:07:14.07,0:07:15.37,Default,Frieren,0000,0000,0000,,Fais attention.
+Dialogue: 0,0:07:15.96,0:07:17.54,Default,Frieren,0000,0000,0000,,Le sol est piégé, ici.
+Dialogue: 0,0:07:23.82,0:07:26.64,Default,Fern,0000,0000,0000,,Vous avez l’œil,\Ncomme toujours en donjon.
+Dialogue: 0,0:07:27.31,0:07:30.16,Default,Frieren,0000,0000,0000,,Je m’y connaissais\Nbien moins auparavant.
+Dialogue: 0,0:07:31.55,0:07:33.94,Default,Frieren,0000,0000,0000,,Mais comme Himmel adorait ça…
+Dialogue: 0,0:07:34.72,0:07:38.18,Default,Frieren,0000,0000,0000,,On en a exploré beaucoup,\Npour éliminer des monstres.
+Dialogue: 0,0:07:39.34,0:07:42.56,Default,Fern,0000,0000,0000,,Comment ça, il adorait ça ?
+Dialogue: 0,0:07:43.19,0:07:45.06,Default,Frieren,0000,0000,0000,,C’était littéralement sa passion.
+Dialogue: 0,0:07:45.56,0:07:47.40,Default,Frieren,0000,0000,0000,,Il trouvait ça palpitant.
+Dialogue: 0,0:07:48.15,0:07:50.02,Default,Frieren,0000,0000,0000,,C’est à n’y rien comprendre.
+Dialogue: 0,0:07:53.70,0:07:56.76,Italique,Eisen,0000,0000,0000,,Cet escalier mène\Nà l’étage du dessous.
+Dialogue: 0,0:07:58.53,0:08:01.57,Italique,Himmel,0000,0000,0000,,Zut, c’était le mauvais chemin.
+Dialogue: 0,0:08:02.27,0:08:04.37,Italique,Himmel,0000,0000,0000,,Revenons au dernier croisement.
+Dialogue: 0,0:08:04.66,0:08:06.11,Italique,Heiter,0000,0000,0000,,Faisons ça, oui.
+Dialogue: 0,0:08:07.30,0:08:08.35,Italique,Eisen,0000,0000,0000,,Pourquoi ?
+Dialogue: 0,0:08:08.48,0:08:11.96,Italique,Eisen,0000,0000,0000,,On est là pour tuer le monstre\Nau cœur du donjon.
+Dialogue: 0,0:08:12.70,0:08:15.22,Italique,Himmel,0000,0000,0000,,Tu n’apprendras donc jamais,\NEisen ?
+Dialogue: 0,0:08:16.63,0:08:21.34,Italique,Himmel,0000,0000,0000,,On ne passe pas à l’étage suivant\Nsans avoir ratissé le précédent.
+Dialogue: 0,0:08:21.69,0:08:23.51,Italique,Himmel,0000,0000,0000,,C’est du bon sens d’aventurier.
+Dialogue: 0,0:08:23.66,0:08:25.31,Italique,Eisen,0000,0000,0000,,Du bon sens dans ta tête.
+Dialogue: 0,0:08:26.94,0:08:29.22,Italique,Himmel,0000,0000,0000,,Tu trouves\Nque j’ai l’air d’un pitre ?
+Dialogue: 0,0:08:31.48,0:08:35.44,Italique,Himmel,0000,0000,0000,,On aide quelqu’un en s’amusant.\NC’est allier l’utile à l’agréable.
+Dialogue: 0,0:08:35.89,0:08:38.16,Italique,Frieren,0000,0000,0000,,Ce ne sera pas toujours possible.
+Dialogue: 0,0:08:38.29,0:08:41.03,Italique,Frieren,0000,0000,0000,,Le danger ira croissant\Nau cours du voyage.
+Dialogue: 0,0:08:41.15,0:08:42.50,Italique,Eisen,0000,0000,0000,,Elle a raison.
+Dialogue: 0,0:08:43.34,0:08:45.08,Italique,Himmel,0000,0000,0000,,Je m’en fais déjà une joie.
+Dialogue: 0,0:08:45.90,0:08:48.75,Italique,Himmel,0000,0000,0000,,S’amuser en voyageant,\Nexplorer des donjons,
+Dialogue: 0,0:08:48.90,0:08:51.76,Italique,Himmel,0000,0000,0000,,terrasser des monstres,\Ntrouver des trésors,
+Dialogue: 0,0:08:52.19,0:08:54.76,Italique,Himmel,0000,0000,0000,,et un beau jour,\Navoir sauvé le monde.
+Dialogue: 0,0:08:56.67,0:08:58.28,Italique,Himmel,0000,0000,0000,,C’est le périple que je veux.
+Dialogue: 0,0:09:00.17,0:09:01.08,Italique,Himmel,0000,0000,0000,,Et tu sais,
+Dialogue: 0,0:09:02.12,0:09:06.52,Italique,Himmel,0000,0000,0000,,au détour d’un croisement,\Non peut trouver un grimoire rare.
+Dialogue: 0,0:09:06.97,0:09:09.34,Italique,Frieren,0000,0000,0000,,On rebrousse chemin,\Nne traînez pas !
+Dialogue: 0,0:09:09.47,0:09:10.68,Italique,Himmel,0000,0000,0000,,Non mais l’autre…
+Dialogue: 0,0:09:11.78,0:09:14.70,Default,Frieren,0000,0000,0000,,Vraiment,\Nc’est à n’y rien comprendre.
+Dialogue: 0,0:09:28.18,0:09:30.00,Default,Lawine,0000,0000,0000,,Viens avec moi, Kanne.
+Dialogue: 0,0:09:43.53,0:09:46.25,Default,Richter,0000,0000,0000,,Finalement,\Nil ne reste que nous cinq.
+Dialogue: 0,0:09:46.96,0:09:50.39,Default,Denken,0000,0000,0000,,En unissant nos forces\Net en répartissant les rôles,
+Dialogue: 0,0:09:50.53,0:09:53.48,Default,Denken,0000,0000,0000,,nous aurions pu\Nvenir à bout du tombeau.
+Dialogue: 0,0:09:54.40,0:09:58.24,Default,Denken,0000,0000,0000,,Nous avions le parfait éventail\Ndes compétences nécessaires.
+Dialogue: 0,0:09:58.95,0:10:02.90,Default,Richter,0000,0000,0000,,Denken, tout le monde n’a pas\Nton vécu et ta sagesse.
+Dialogue: 0,0:10:03.52,0:10:07.22,Default,Richter,0000,0000,0000,,Tu l’as d’ailleurs bien dit\Nà la fin de la première épreuve.
+Dialogue: 0,0:10:10.91,0:10:12.75,Default,Richter,0000,0000,0000,,Ça ne leur plaisait pas, voilà.
+Dialogue: 0,0:10:13.37,0:10:17.40,Default,Richter,0000,0000,0000,,Les éléments les plus malins sont là.\NVois le verre à moitié plein.
+Dialogue: 0,0:10:17.99,0:10:19.86,Default,Richter,0000,0000,0000,,Parmi les gens ici présents,
+Dialogue: 0,0:10:20.13,0:10:24.77,Default,Richter,0000,0000,0000,,personne n’est assez sot pour se jeter\Ndans la gueule du premier mimic venu.
+Dialogue: 0,0:10:25.41,0:10:27.28,Default,Richter,0000,0000,0000,,C’est déjà bien assez, Denken.
+Dialogue: 0,0:10:27.96,0:10:31.82,Default,Denken,0000,0000,0000,,Aucun candidat à cet examen\Nne ferait une chose aussi stupide.
+Dialogue: 0,0:10:32.83,0:10:34.10,Default,Denken,0000,0000,0000,,Entrons.
+Dialogue: 0,0:10:43.80,0:10:45.22,Default,Frieren,0000,0000,0000,,Tout ce mana…
+Dialogue: 0,0:10:46.56,0:10:48.04,Default,Frieren,0000,0000,0000,,Je flaire un grimoire.
+Dialogue: 0,0:10:48.59,0:10:52.54,Default,Fern,0000,0000,0000,,Frieren, l’analyse du mikheit\Nest formelle.
+Dialogue: 0,0:10:54.02,0:10:55.34,Default,Fern,0000,0000,0000,,C’est un mimic.
+Dialogue: 0,0:10:56.53,0:10:57.42,Default,Frieren,0000,0000,0000,,Fern…
+Dialogue: 0,0:10:57.84,0:11:01.21,Default,Frieren,0000,0000,0000,,Ce sort n’est précis qu’à 99 %.
+Dialogue: 0,0:11:01.35,0:11:03.43,Default,Fern,0000,0000,0000,,Et donc, quel est le problème ?
+Dialogue: 0,0:11:03.89,0:11:08.78,Default,Frieren,0000,0000,0000,,Sans la bravoure des mages\Nqui ont constaté cette marge d’erreur,
+Dialogue: 0,0:11:08.91,0:11:11.29,Default,Frieren,0000,0000,0000,,pas de découverte historique.
+Dialogue: 0,0:11:16.60,0:11:18.16,Default,Frieren,0000,0000,0000,,Je suis sûre de moi.
+Dialogue: 0,0:11:20.01,0:11:22.68,Default,Frieren,0000,0000,0000,,Ce coffre abrite\Nun précieux grimoire.
+Dialogue: 0,0:11:23.89,0:11:27.68,Default,Frieren,0000,0000,0000,,C’est ce que dit mon instinct\Nde mage avisée.
+Dialogue: 0,0:11:33.60,0:11:36.94,Default,Frieren,0000,0000,0000,,Il fait tout noir ! J’ai peur !
+Dialogue: 0,0:11:38.33,0:11:39.84,Default,Frieren,0000,0000,0000,,Je vois rien, à l’aide !
+Dialogue: 0,0:11:41.31,0:11:42.84,Default,Frieren,0000,0000,0000,,Pitié ! Au secours !
+Dialogue: 0,0:11:56.19,0:11:59.55,Italique,Sense,0000,0000,0000,,Me serais-je trompée\Nde groupe à suivre ?
+Dialogue: 0,0:12:09.16,0:12:13.40,Default,Denken,0000,0000,0000,,Ne foulez pas les dalles au centre,\Nle plafond vous tomberait dessus.
+Dialogue: 0,0:12:17.08,0:12:19.83,Default,Laufen,0000,0000,0000,,La trace à forme humaine,\Nvous croyez que c’est…
+Dialogue: 0,0:12:20.69,0:12:23.94,Default,Richter,0000,0000,0000,,C’est sinistre.\NMême ses ossements ont disparu.
+Dialogue: 0,0:12:45.15,0:12:46.38,Default,Laufen,0000,0000,0000,,Gargouilles !
+Dialogue: 0,0:13:44.74,0:13:46.82,Default,Richter,0000,0000,0000,,Denken, une fille a été enfermée.
+Dialogue: 0,0:13:46.97,0:13:47.97,Default,Denken,0000,0000,0000,,J’ai vu ça.
+Dialogue: 0,0:13:48.41,0:13:49.68,Default,Richter,0000,0000,0000,,Derrière le mur.
+Dialogue: 0,0:13:51.77,0:13:53.31,Default,Denken,0000,0000,0000,,Reculez.
+Dialogue: 0,0:14:00.40,0:14:01.82,Default,Denken,0000,0000,0000,,Cela ne sert à rien…
+Dialogue: 0,0:14:02.42,0:14:03.57,Default,Denken,0000,0000,0000,,Plus le choix.
+Dialogue: 0,0:14:03.83,0:14:05.30,Default,Denken,0000,0000,0000,,Brise la fiole !
+Dialogue: 0,0:14:22.12,0:14:23.51,Default,Laufen,0000,0000,0000,,C’est fortiche…
+Dialogue: 0,0:14:23.63,0:14:26.34,Default,Denken,0000,0000,0000,,Ça fait déjà\Nune paire de bras en moins.
+Dialogue: 0,0:14:30.02,0:14:32.85,Default,Denken,0000,0000,0000,,Le moindre faux pas\Npeut nous coûter la vie.
+Dialogue: 0,0:14:34.54,0:14:37.16,Default,Denken,0000,0000,0000,,Le tombeau est fidèle\Nà sa réputation.
+Dialogue: 0,0:14:47.91,0:14:50.74,Default,Frieren,0000,0000,0000,,Attends, Fern.\NÉcoute-moi vite fait.
+Dialogue: 0,0:14:51.21,0:14:54.24,Default,Frieren,0000,0000,0000,,Arrête de me tirer.\NMon corps va finir déchiré en deux.
+Dialogue: 0,0:14:54.99,0:14:55.72,Default,Fern,0000,0000,0000,,D’accord.
+Dialogue: 0,0:14:57.47,0:15:00.91,Default,Frieren,0000,0000,0000,,Pour me sortir de là,\Nen fait, tu dois me pousser.
+Dialogue: 0,0:15:01.24,0:15:04.08,Default,Frieren,0000,0000,0000,,Le mimic aura envie de vomir\Net me relâchera.
+Dialogue: 0,0:15:05.88,0:15:07.88,Default,Fern,0000,0000,0000,,C’est un petit chien, ou quoi ?
+Dialogue: 0,0:15:11.62,0:15:13.06,Default,Frieren,0000,0000,0000,,Je me sens mieux !
+Dialogue: 0,0:15:14.25,0:15:15.51,Default,Fern,0000,0000,0000,,Vous alors…
+Dialogue: 0,0:15:16.03,0:15:18.59,Default,Fern,0000,0000,0000,,Comment vous faisiez,\Nen voyageant seule ?
+Dialogue: 0,0:15:19.02,0:15:22.24,Default,Frieren,0000,0000,0000,,Je l’explosais de l’intérieur\Navec un sort offensif.
+Dialogue: 0,0:15:23.04,0:15:26.75,Default,Frieren,0000,0000,0000,,Mais ça me frise les cheveux,\Nalors je préfère éviter.
+Dialogue: 0,0:15:26.89,0:15:28.03,Italique,Frieren,0000,0000,0000,,Je suis de retour…
+Dialogue: 0,0:15:28.63,0:15:30.82,Italique,Frieren,0000,0000,0000,,Regarde-moi ces boucles.
+Dialogue: 0,0:15:31.47,0:15:35.62,Default,Fern,0000,0000,0000,,Je me demandais d’où venaient\Ntoutes ces expériences capillaires…
+Dialogue: 0,0:15:35.88,0:15:36.93,Italique,Fern,0000,0000,0000,,Au secours.
+Dialogue: 0,0:15:37.87,0:15:40.08,Default,Frieren,0000,0000,0000,,Bon, remettons-nous en action.
+Dialogue: 0,0:15:40.85,0:15:42.58,Default,Frieren,0000,0000,0000,,On continue à explorer ?
+Dialogue: 0,0:15:50.79,0:15:52.09,Default,Frieren,0000,0000,0000,,C’est des gargouilles.
+Dialogue: 0,0:15:52.65,0:15:54.61,Default,Frieren,0000,0000,0000,,Ne les laissons pas s’animer.
+Dialogue: 0,0:15:58.49,0:15:59.47,Default,Fern,0000,0000,0000,,Ces médaillons,
+Dialogue: 0,0:15:59.87,0:16:01.72,Default,Fern,0000,0000,0000,,on en trouve souvent.
+Dialogue: 0,0:16:01.87,0:16:04.70,Default,Frieren,0000,0000,0000,,Il y a un amateur\Nqui les collectionne.
+Dialogue: 0,0:16:09.66,0:16:12.53,Default,Frieren,0000,0000,0000,,C’est la bonne direction,\Nrebroussons chemin.
+Dialogue: 0,0:16:12.66,0:16:13.82,Default,Fern,0000,0000,0000,,Pourquoi ?
+Dialogue: 0,0:16:18.16,0:16:19.95,Default,Fern,0000,0000,0000,,Ça se passe mieux que prévu.
+Dialogue: 0,0:16:20.81,0:16:24.23,Default,Frieren,0000,0000,0000,,Oui. Je trouve ça bizarre,\Npour un donjon jamais exploré.
+Dialogue: 0,0:16:24.49,0:16:27.69,Default,Frieren,0000,0000,0000,,Vu l’agencement des lieux,\Non approche du cœur du donjon.
+Dialogue: 0,0:16:28.50,0:16:30.95,Default,Frieren,0000,0000,0000,,Dans tous les cas, restons alertes.
+Dialogue: 0,0:16:31.62,0:16:35.00,Default,Frieren,0000,0000,0000,,Faisons une pause\Nà la prochaine chambre mortuaire.
+Dialogue: 0,0:16:38.11,0:16:40.50,Default,Frieren,0000,0000,0000,,On a récupéré un beau petit butin.
+Dialogue: 0,0:16:40.71,0:16:42.85,Default,Fern,0000,0000,0000,,Encore du bric-à-brac, oui…
+Dialogue: 0,0:16:48.51,0:16:49.95,Default,Sense,0000,0000,0000,,J’admets ma perplexité.
+Dialogue: 0,0:16:50.31,0:16:51.48,Default,Fern,0000,0000,0000,,Pas étonnant.
+Dialogue: 0,0:16:52.55,0:16:54.90,Default,Fern,0000,0000,0000,,Qui se réjouirait\Nde tout ce fouillis ?
+Dialogue: 0,0:16:56.62,0:16:58.18,Default,Fern,0000,0000,0000,,Elle leur fait des câlins…
+Dialogue: 0,0:17:00.14,0:17:02.98,Default,Sense,0000,0000,0000,,C’est toi qui me laisses perplexe,\NFern.
+Dialogue: 0,0:17:04.34,0:17:08.60,Default,Sense,0000,0000,0000,,Je n’ai jamais vu une mage\Naussi brillante à ton âge.
+Dialogue: 0,0:17:09.17,0:17:11.55,Default,Sense,0000,0000,0000,,Tu t’es imposé\Nun entraînement rigoureux.
+Dialogue: 0,0:17:12.35,0:17:15.57,Default,Sense,0000,0000,0000,,Pourtant, je ne sens ni passion\Nni engouement chez toi.
+Dialogue: 0,0:17:15.72,0:17:17.15,Default,Sense,0000,0000,0000,,Tu es un vrai mystère.
+Dialogue: 0,0:17:21.02,0:17:23.85,Default,Fern,0000,0000,0000,,Je voulais prouver ma gratitude\Nà mon bienfaiteur,
+Dialogue: 0,0:17:24.10,0:17:26.44,Default,Fern,0000,0000,0000,,alors je suis devenue\Nune mage accomplie.
+Dialogue: 0,0:17:29.72,0:17:32.44,Default,Fern,0000,0000,0000,,Plus petite,\Nc’était ma raison de vivre.
+Dialogue: 0,0:17:33.57,0:17:34.57,Default,Fern,0000,0000,0000,,Je m’y suis vouée.
+Dialogue: 0,0:17:35.21,0:17:38.44,Default,Fern,0000,0000,0000,,Je ne pensais pas\Nque ça me mènerait autre part.
+Dialogue: 0,0:17:40.89,0:17:42.36,Default,Fern,0000,0000,0000,,Pendant cette période,
+Dialogue: 0,0:17:42.97,0:17:46.92,Default,Fern,0000,0000,0000,,je crois avoir épuisé\Nmon quota d’enthousiasme et de passion.
+Dialogue: 0,0:17:48.53,0:17:52.59,Default,Sense,0000,0000,0000,,Pourquoi continues-tu à arpenter\Nles voies de la magie, alors ?
+Dialogue: 0,0:17:55.82,0:17:58.42,Default,Fern,0000,0000,0000,,Vous ne trouvez pas\Nque Frieren s’amuse ?
+Dialogue: 0,0:17:58.56,0:17:59.85,Default,Sense,0000,0000,0000,,Si, c’est vrai.
+Dialogue: 0,0:18:01.14,0:18:03.90,Default,Fern,0000,0000,0000,,Le jour de mon premier donjon,
+Dialogue: 0,0:18:04.87,0:18:10.36,Default,Fern,0000,0000,0000,,elle amassait ses bricoles magiques\Navec un grand sourire aux lèvres.
+Dialogue: 0,0:18:15.72,0:18:17.82,Default,Fern,0000,0000,0000,,Sa bonne humeur m’a contaminée.
+Dialogue: 0,0:18:18.61,0:18:22.91,Default,Fern,0000,0000,0000,,J’aime la voir aussi joyeuse,\Nc’est plus fort que moi,
+Dialogue: 0,0:18:23.32,0:18:26.13,Default,Fern,0000,0000,0000,,alors je la suis\Ndans sa quête de magie.
+Dialogue: 0,0:18:29.99,0:18:31.88,Default,Fern,0000,0000,0000,,Reprenons notre route.
+Dialogue: 0,0:18:37.00,0:18:40.55,Default,Sense,0000,0000,0000,,Tout bien réfléchi,\Nvous accompagner était le bon choix.
+Dialogue: 0,0:18:41.25,0:18:42.71,Default,Sense,0000,0000,0000,,Vous deux, au moins,
+Dialogue: 0,0:18:42.85,0:18:46.08,Default,Sense,0000,0000,0000,,vous profiterez pleinement\Nde ce donjon éprouvant.
+Dialogue: 0,0:19:10.34,0:19:12.03,Default,Scharf,0000,0000,0000,,L’ambiance a changé.
+Dialogue: 0,0:19:13.00,0:19:15.44,Default,Wirbel,0000,0000,0000,,On doit approcher\Ndu cœur du donjon.
+Dialogue: 0,0:19:18.32,0:19:19.36,Default,Ehre,0000,0000,0000,,Wirbel…
+Dialogue: 0,0:19:19.76,0:19:21.69,Default,Wirbel,0000,0000,0000,,Quoi ? Tu tiens plus debout ?
+Dialogue: 0,0:19:21.82,0:19:23.31,Default,Ehre,0000,0000,0000,,Je suis paralysée.
+Dialogue: 0,0:19:23.71,0:19:26.39,Default,Ehre,0000,0000,0000,,Il y a trois mages\Nqui masquent leur mana.
+Dialogue: 0,0:19:26.53,0:19:27.64,Default,Ehre,0000,0000,0000,,C’est un guet-apens.
+Dialogue: 0,0:19:33.57,0:19:35.32,Default,Wirbel,0000,0000,0000,,Scharf, bloque-leur la vue.
+Dialogue: 0,0:19:35.46,0:19:37.48,Default,Wirbel,0000,0000,0000,,Ehre a subi un sorganeil.
+Dialogue: 0,0:19:37.99,0:19:38.99,Default,Scharf,0000,0000,0000,,Je sais bien.
+Dialogue: 0,0:19:54.55,0:19:58.24,Default,Wirbel,0000,0000,0000,,Voilà qui explique la difficulté\Ndu tombeau du roi déchu.
+Dialogue: 0,0:20:00.14,0:20:04.16,Default,Wirbel,0000,0000,0000,,Difficile d’anticiper\Nce genre de joyeuseté.
+Dialogue: 0,0:20:05.96,0:20:07.31,Default,Wirbel,0000,0000,0000,,Scharf, vise-moi.
+Dialogue: 0,0:20:07.61,0:20:09.56,Default,Wirbel,0000,0000,0000,,Ehre, occupe-toi de Scharf.
+Dialogue: 0,0:20:09.83,0:20:11.91,Default,Wirbel,0000,0000,0000,,Moi, j’écraserai Ehre.
+Dialogue: 0,0:20:13.57,0:20:14.95,Default,Wirbel,0000,0000,0000,,On va se les faire.
+Dialogue: 0,0:20:55.34,0:20:58.98,Default,Denken,0000,0000,0000,,Ce sont des répliques\Ncréées par magie.
+Dialogue: 0,0:20:59.77,0:21:02.35,Default,Denken,0000,0000,0000,,Sûrement l’œuvre\Nd’un démon ou d’un monstre.
+Dialogue: 0,0:21:03.43,0:21:07.87,Default,Denken,0000,0000,0000,,De ma vie, je n’avais jamais vu\Nune réplique aussi fidèle.
+Dialogue: 0,0:21:08.77,0:21:12.31,Default,Denken,0000,0000,0000,,Elle avait peu ou prou\Nautant de mana que Laufen.
+Dialogue: 0,0:21:13.19,0:21:14.87,Default,Denken,0000,0000,0000,,Les mêmes mouvements, aussi.
+Dialogue: 0,0:21:15.02,0:21:18.50,Default,Denken,0000,0000,0000,,Il y a une chance non nulle\Nque notre mémoire soit exploitée.
+Dialogue: 0,0:21:19.56,0:21:21.63,Default,Laufen,0000,0000,0000,,Ça s’annonce plutôt mal.
+Dialogue: 0,0:21:22.47,0:21:24.26,Default,Richter,0000,0000,0000,,Notre planche de salut,
+Dialogue: 0,0:21:24.69,0:21:27.64,Default,Richter,0000,0000,0000,,c’est qu’on distingue le clone\Nau premier coup d’œil.
+Dialogue: 0,0:21:28.42,0:21:31.89,Default,Richter,0000,0000,0000,,On ne risque pas de s’entre-tuer.
+Dialogue: 0,0:21:32.42,0:21:34.49,Default,Methode,0000,0000,0000,,La mauvaise nouvelle,
+Dialogue: 0,0:21:34.62,0:21:37.98,Default,Methode,0000,0000,0000,,c’est que s’il maintient\Nplusieurs clones en même temps,
+Dialogue: 0,0:21:38.11,0:21:40.60,Default,Methode,0000,0000,0000,,le coupable sera\Nune effroyable menace.
+Dialogue: 0,0:21:43.13,0:21:47.21,Default,Denken,0000,0000,0000,,Dans tous les cas,\Nnous avons bien fait de faire équipe.
+Dialogue: 0,0:21:50.85,0:21:53.58,Default,Denken,0000,0000,0000,,Cela nous donne\Nplus de moyens de lutter.
+Dialogue: 0,0:22:18.73,0:22:19.56,Default,Richter,0000,0000,0000,,Denken…
+Dialogue: 0,0:22:20.20,0:22:22.07,Default,Richter,0000,0000,0000,,Tu luttes comment, face à ça ?
+Dialogue: 0,0:22:28.01,0:22:30.15,Default,Denken,0000,0000,0000,,Je n’ai qu’une chose à dire.
+Dialogue: 0,0:22:30.91,0:22:35.80,Default,Denken,0000,0000,0000,,Si ce n’était pas un examen,\Nje briserais ma fiole séance tenante.
+Dialogue: 0,0:24:12.93,0:24:16.47,Default,Crédits,0000,0000,0000,,{\fad(500,500)}Traduction, adaptation :\NKevin Stocker
+Dialogue: 0,0:24:16.47,0:24:19.97,Default,Crédits,0000,0000,0000,,{\fad(500,0)}Repérage : Elouan Tapounie\NRelecture : Ninon Masella
+Dialogue: 0,0:24:20.31,0:24:23.86,TiretsItalique,,0257,0000,0000,,– Que faire ?\N– Tu sens bon.
+Dialogue: 0,0:24:24.00,0:24:25.73,TiretsItalique,Methode,0222,0000,0000,,– La chance fera tout.\N– L’horreur.
+Dialogue: 0,0:24:25.85,0:24:27.90,Italique,,0000,0000,0000,,Donc ce n’est pas impossible.
+Dialogue: 1,0:24:27.55,0:24:29.90,Sign,sign,0000,0000,0000,,{\fnTimes New Roman\bord0\an2\fad(316,0)\blur4\c&H0A0A0A&\t(0,316,\blur0.5)\t(316,391,\c&H616462&)\t(399,735,\c&HE6E9E6&)\fsp1\t(\fsp0.5)\t(\fs17.5)\pos(320.569,142.158)}ÉPISODE 24
+Dialogue: 0,0:24:27.55,0:24:29.90,Sign,sign,0000,0000,0000,,{\fnTimes New Roman\bord0\an2\fad(316,0)\blur4\c&H0A0A0A&\1a&HFC&\t(0,316,\blur0.5)\t(390,391,\c&H3B403D&)\t(399,735,\c&HEDEEED&)\fsp1\t(\fsp0.5)\t(1233,1233,\bord0.5\blur2\3c&HE6E9E6&\3a&HDF&)\t(\fs17.5)\pos(320.569,142.158)}ÉPISODE 24
+Dialogue: 1,0:24:27.55,0:24:29.90,Sign,sign,0000,0000,0000,,{\fnTimes New Roman\bord0\an8\fad(316,0)\blur4\c&H0A0A0A&\t(0,316,\blur0.5)\t(316,391,\c&H616462&)\t(399,735,\c&HE6E9E6&)\fsp1\t(\fsp0.5)\fs26\t(\fs25.5)\pos(320.569,220.642)}DES COPIES CONFORMES
+Dialogue: 0,0:24:28.03,0:24:29.90,Italique,Genau,0000,0000,0000,,Ce sont des copies conformes.

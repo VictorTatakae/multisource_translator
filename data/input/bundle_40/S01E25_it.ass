@@ -1,0 +1,486 @@
+[Script Info]
+Title: [Erai-raws] Italiano
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: main,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0015,0
+Style: top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,0010,0010,0015,0
+Style: italics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,0,2,0010,0010,0015,0
+Style: italicstop,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,0,8,0010,0010,0015,0
+Style: flashback,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: flashbackitalics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+Style: flashbacktop,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,0
+Style: flashbackitalicstop,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,0
+Style: doublespeak,Trebuchet MS,22,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,4,2,0010,0010,0015,0
+Style: flashdoublespeak,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,4,2,0010,0010,0018,0
+Style: overlap,Trebuchet MS,22,&H00109000,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+Style: Location,Trebuchet MS,14,&H00E6EEF4,&H000000FF,&H0030343C,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0010,0010,0065,1
+Style: NextEp,Times New Roman,20,&H00F3F4F2,&H000000FF,&H000A0A09,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0010,0010,0200,1
+Style: Logo Sigla,Verdana,34,&H002A0496,&H000000FF,&H000E075B,&H000E075B,-1,0,0,0,100,100,0,0,1,0,2,7,0372,0010,0017,1
+Style: TitoloEp,Times New Roman,16,&H00DCDFDE,&H000000FF,&H00BBBBBB,&H00000000,-1,0,0,0,100,100,0,0,1,0,1,7,0038,0010,0050,1
+Style: Messaggi,Arial,14,&H00EFF4FF,&H000000FF,&H00120F26,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,0010,0010,0229,1
+Style: Schermate,Trebuchet MS,16,&H00FFFFFD,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,1,0168,0010,0284,1
+Style: Eyecatch,Verdana,10,&H00290298,&H000000FF,&H00D9D5FE,&H000E075B,-1,0,0,0,100,100,0,0,1,1,0,1,0568,0000,0071,1
+Style: Cartelli,Trebuchet MS,16,&H00E1E9E5,&H000000FF,&H000C1410,&H00000000,-1,-1,0,0,100,100,0,0,1,1,0,2,0010,0010,0050,1
+Style: doppelganger,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+Style: sign_16006_140_DEsideri_il_pote,Arial,40,&H002400D8,&H000000FF,&H00120F26,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0010,0010,0229,1
+Style: flashbackdoublespeak,Trebuchet MS,22,&H00400000,&H000000FF,&H00FFFFFF,&H00400000,-1,0,0,0,100,100,0,0,1,2,4,2,0010,0010,0015,0
+Style: Chatlog,Trebuchet MS,12,&H00C3F6A1,&H000000FF,&H001B2011,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,1,0035,0010,0070,1
+Style: sign_2885_15_Delle_quattro_ar(fad0;925),Times New Roman,16,&H004E4E69,&H000000FF,&H00120F26,&H00000000,-1,0,0,0,100,100,0,20.38,1,3,0,2,0238,0251,0226,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:03.61,0:00:06.50,main,G,0000,0000,0000,,Le operazioni di recupero saranno completate a breve.
+Dialogue: 0,0:00:06.50,0:00:08.64,main,Mir,0000,0000,0000,,Avete svolto tutti un ottimo lavoro.
+Dialogue: 0,0:00:11.96,0:00:14.61,top,Mir,0000,0000,0000,,Tuttavia, non sembra che l'Ondata finirà tanto presto...
+Dialogue: 0,0:00:14.92,0:00:19.12,top,Mir,0000,0000,0000,,Significa che non terminerà fino a che\Nnon avremo sconfitto quelle persone?
+Dialogue: 0,0:00:19.44,0:00:21.15,main,Mir,0000,0000,0000,,Una sfida di tale portata...
+Dialogue: 0,0:00:21.15,0:00:24.55,main,Mir,0000,0000,0000,,Non abbiamo altra scelta che lasciare tutto\Nnelle mani di messer Iwatani.
+Dialogue: 0,0:00:27.79,0:00:30.53,italics,N,0000,0000,0000,,Il Wrath Shield è l'unica cosa che la preoccupa?
+Dialogue: 0,0:00:32.51,0:00:33.63,main,R,0000,0000,0000,,Signor Naofumi!
+Dialogue: 0,0:00:38.68,0:00:40.36,top,N,0000,0000,0000,,Il Soul Eater Shield.
+Dialogue: 0,0:00:40.99,0:00:43.04,italicstop,N,0000,0000,0000,,Assorbe i punti abilità dell'avversario.
+Dialogue: 0,0:00:43.55,0:00:44.91,italicstop,N,0000,0000,0000,,Che significa quella reazione?
+Dialogue: 0,0:00:44.91,0:00:46.95,italicstop,N,0000,0000,0000,,È la prima volta che vedo Glass esitare.
+Dialogue: 0,0:00:46.95,0:00:47.52,main,Th,0000,0000,0000,,Ti prego!
+Dialogue: 0,0:00:47.95,0:00:51.10,main,Th,0000,0000,0000,,Che tu possa diventare la pietra\Nsu cui si fonderà il nostro futuro!
+Dialogue: 0,0:00:51.10,0:00:51.73,main,Th,0000,0000,0000,,Pirosseno...
+Dialogue: 0,0:00:51.73,0:00:52.82,top,N,0000,0000,0000,,Scudo Meteoritico!
+Dialogue: 0,0:00:52.82,0:00:54.24,top,Th,0000,0000,0000,,...Esplosione Costrittiva!
+Dialogue: 0,0:00:56.20,0:00:57.81,main,Mel,0000,0000,0000,,Questo sarebbe un incantesimo?!
+Dialogue: 0,0:00:57.81,0:01:00.38,main,N,0000,0000,0000,,Già. A quanto pare usa i gioielli!
+Dialogue: 0,0:01:01.60,0:01:03.87,main,N,0000,0000,0000,,È la tecnica che l'altra volta\Nha spazzato via Motoyasu e gli altri?
+Dialogue: 0,0:01:03.87,0:01:06.09,main,Th,0000,0000,0000,,Oh, potere dei gioielli di ogni dove.
+Dialogue: 0,0:01:06.83,0:01:08.88,main,Th,0000,0000,0000,,Rispondi al mio richiamo e manifestati.
+Dialogue: 0,0:01:08.88,0:01:10.33,italics,N,0000,0000,0000,,Dannazione!
+Dialogue: 0,0:01:10.33,0:01:12.63,italics,N,0000,0000,0000,,Anche loro due possono usare delle abilità combinate?
+Dialogue: 0,0:01:13.03,0:01:17.76,main,Th,0000,0000,0000,,Amici miei! Scatenate una tempesta di ghiaccio\Nche spazzi via i miei bersagli!
+Dialogue: 0,0:01:17.76,0:01:19.45,main,N,0000,0000,0000,,Shield Prison!
+Dialogue: 0,0:01:21.01,0:01:22.64,main,Th,0000,0000,0000,,Pirosseno, Bufera di Neve!
+Dialogue: 0,0:01:22.64,0:01:25.81,main,Gl,0000,0000,0000,,Forma combinata: Grandine di neve, luna e fiori inversi!
+Dialogue: 0,0:01:33.53,0:01:34.95,main,R,0000,0000,0000,,Signor Naofumi!
+Dialogue: 0,0:01:34.95,0:01:36.34,main,Mel,0000,0000,0000,,Naofumi, stai bene?
+Dialogue: 0,0:01:36.34,0:01:38.88,main,N,0000,0000,0000,,Sì... più o meno...
+Dialogue: 0,0:01:40.06,0:01:44.29,main,Gl,0000,0000,0000,,Quindi nemmeno un'abilità combinata\Nè riuscita ad abbatterti, eh?
+Dialogue: 0,0:01:44.29,0:01:48.08,main,Gl,0000,0000,0000,,A quanto pare ciò che so su di te\Nnon ha più alcuna utilità.
+Dialogue: 0,0:01:49.70,0:01:53.11,main,N,0000,0000,0000,,Salire di livello a Cal Mira è stata un'ottima mossa.
+Dialogue: 0,0:01:53.11,0:01:53.98,main,R,0000,0000,0000,,Già!
+Dialogue: 0,0:01:55.03,0:01:56.92,italics,N,0000,0000,0000,,Ma non è tutto.
+Dialogue: 0,0:01:57.31,0:02:00.68,italics,N,0000,0000,0000,,La reazione che Glass ha avuto poco fa\Ndi fronte al Soul Eater Shield...
+Dialogue: 0,0:02:01.42,0:02:02.89,italics,N,0000,0000,0000,,Che sia...
+Dialogue: 0,0:02:03.19,0:02:04.25,main,N,0000,0000,0000,,Ragazze.
+Dialogue: 0,0:02:04.58,0:02:07.07,main,N,0000,0000,0000,,Lasciate che di Glass me ne occupi io.
+Dialogue: 0,0:02:07.60,0:02:09.31,main,Mel,0000,0000,0000,,Ma è una follia!
+Dialogue: 0,0:02:09.31,0:02:12.00,main,N,0000,0000,0000,,A voi affido il compito di pensare a L'Arc e Terris.
+Dialogue: 0,0:02:12.00,0:02:13.91,main,R,0000,0000,0000,,Signor Naofumi, non vorrai...
+Dialogue: 0,0:02:13.91,0:02:16.24,main,N,0000,0000,0000,,Serve proprio a evitare di usare quello scudo.
+Dialogue: 0,0:02:18.35,0:02:19.57,main,R,0000,0000,0000,,Ho capito.
+Dialogue: 0,0:02:19.57,0:02:22.05,main,Mel,0000,0000,0000,,In tal caso, lascia fare a noi!
+Dialogue: 0,0:02:22.05,0:02:23.95,main,F,0000,0000,0000,,Sì! Ce la metterò tutta!
+Dialogue: 0,0:02:23.95,0:02:25.11,main,N,0000,0000,0000,,Andiamo!
+Dialogue: 0,0:02:26.89,0:02:28.05,main,Gl,0000,0000,0000,,Non mi sfuggirai!
+Dialogue: 0,0:02:28.05,0:02:30.62,main,R,0000,0000,0000,,Voi due ve la vedrete con noi!
+Dialogue: 0,0:02:31.84,0:02:32.92,main,L,0000,0000,0000,,Interessante!
+Dialogue: 0,0:02:38.20,0:02:39.90,main,Gl,0000,0000,0000,,Uno scontro uno contro uno?
+Dialogue: 0,0:02:39.90,0:02:42.41,main,Gl,0000,0000,0000,,Era ciò che desideravo anche io.
+Dialogue: 0,0:02:42.41,0:02:43.51,main,Gl,0000,0000,0000,,Tuttavia...
+Dialogue: 0,0:02:44.21,0:02:47.52,main,Gl,0000,0000,0000,,hai affidato a loro il compito \Ndi affrontare L'Arc e Terris...
+Dialogue: 0,0:02:47.52,0:02:50.77,main,Gl,0000,0000,0000,,Riponi davvero molta fiducia nelle tue compagne.
+Dialogue: 0,0:02:51.40,0:02:52.94,main,N,0000,0000,0000,,L'Arc ha detto una cosa.
+Dialogue: 0,0:02:53.33,0:02:55.82,main,N,0000,0000,0000,,Che è un Eroe proveniente da un altro mondo.
+Dialogue: 0,0:02:56.62,0:02:58.71,main,N,0000,0000,0000,,Vale lo stesso anche per te, Glass?
+Dialogue: 0,0:03:00.19,0:03:01.34,main,Gl,0000,0000,0000,,Proprio così.
+Dialogue: 0,0:03:01.34,0:03:05.08,main,Gl,0000,0000,0000,,Anche io sono una dei portatori di Armi Serventi\Nche difendono il mondo dalle Ondate...
+Dialogue: 0,0:03:05.08,0:03:06.49,main,Gl,0000,0000,0000,,Sono l'Eroina dei Ventagli.
+Dialogue: 0,0:03:07.29,0:03:08.70,main,N,0000,0000,0000,,"Armi Serventi"?
+Dialogue: 0,0:03:10.33,0:03:11.96,main,Gl,0000,0000,0000,,Preparati!
+Dialogue: 0,0:03:12.04,0:03:16.96,Logo Sigla,,0000,0000,0000,,{\fad(300,0)\shad0\c&H2E09BD&\t(320,1447,\c&H4712ED&)}The Rising\Nof the\NShield Hero
+Dialogue: 0,0:03:17.45,0:03:22.60,main,Th,0000,0000,0000,,Amici miei! Create un muro di fuoco\Nper fermare l'avanzata dei miei bersagli!
+Dialogue: 0,0:03:17.46,0:03:22.59,TitoloEp,,0000,0000,0000,,{\fad(481,1)\shad0\bord1\blur2\3c&H222A2D&\c&HF4FBF3&}2   5      {\fs20}L'ascesa dell'Eroe dello Scudo
+Dialogue: 0,0:03:22.60,0:03:24.14,main,Th,0000,0000,0000,,Pirosseno, Muro di Fiamme!
+Dialogue: 0,0:03:25.45,0:03:27.51,main,Mel,0000,0000,0000,,Zweit Aqua Slash!
+Dialogue: 0,0:03:30.68,0:03:32.44,main,F,0000,0000,0000,,Non ci provare!
+Dialogue: 0,0:03:33.15,0:03:33.98,main,L,0000,0000,0000,,Accidenti a te!
+Dialogue: 0,0:03:38.11,0:03:39.52,main,L,0000,0000,0000,,Niente male.
+Dialogue: 0,0:03:39.52,0:03:41.36,main,L,0000,0000,0000,,Siete degne compagne di Naofumi.
+Dialogue: 0,0:03:41.96,0:03:43.24,main,R,0000,0000,0000,,Signor Naofumi...
+Dialogue: 0,0:03:48.16,0:03:49.30,italics,N,0000,0000,0000,,È veloce.
+Dialogue: 0,0:03:49.30,0:03:51.62,italics,N,0000,0000,0000,,Ma i suoi attacchi si sono fatti meno incisivi.
+Dialogue: 0,0:03:51.62,0:03:52.59,italics,N,0000,0000,0000,,Posso farcela!
+Dialogue: 0,0:03:52.59,0:03:54.88,main,Gl,0000,0000,0000,,Ridda, forma mediana:\NFrattura del guscio di tartaruga!
+Dialogue: 0,0:03:55.77,0:03:57.07,main,N,0000,0000,0000,,Dog Bite!
+Dialogue: 0,0:04:00.42,0:04:01.93,main,N,0000,0000,0000,,Change Shield!
+Dialogue: 0,0:04:01.93,0:04:04.39,main,N,0000,0000,0000,,Soul Eater Shield!
+Dialogue: 0,0:04:07.01,0:04:08.54,main,N,0000,0000,0000,,È proprio come pensavo!
+Dialogue: 0,0:04:08.54,0:04:11.02,italics,N,0000,0000,0000,,Il punto debole di Glass è il Soul Eat!
+Dialogue: 0,0:04:11.29,0:04:12.52,main,L,0000,0000,0000,,Signorina Glass!
+Dialogue: 0,0:04:13.92,0:04:15.32,main,Gl,0000,0000,0000,,Naofumi...
+Dialogue: 0,0:04:15.32,0:04:18.48,main,N,0000,0000,0000,,Contro un normale essere umano,\Nquesta tecnica si limita ad assorbine i PA,
+Dialogue: 0,0:04:18.48,0:04:22.08,main,N,0000,0000,0000,,ma sembra che a te\Nprosciughi direttamente la forza vitale.
+Dialogue: 0,0:04:22.74,0:04:24.31,main,N,0000,0000,0000,,Questa sfida è decisa!
+Dialogue: 0,0:04:24.69,0:04:27.13,main,N,0000,0000,0000,,Se ti ritiri, l'Ondata terminerà, giusto?
+Dialogue: 0,0:04:27.13,0:04:28.74,main,N,0000,0000,0000,,Quindi chiudiamola qui.
+Dialogue: 0,0:04:29.25,0:04:30.80,main,Gl,0000,0000,0000,,Chiuderla qui?
+Dialogue: 0,0:04:30.80,0:04:31.76,main,Gl,0000,0000,0000,,Scordatelo.
+Dialogue: 0,0:04:31.76,0:04:36.09,main,Gl,0000,0000,0000,,Questa battaglia non terminerà fino a che\Nuno di noi due non sarà morto!
+Dialogue: 0,0:04:36.09,0:04:37.88,main,Gl,0000,0000,0000,,Non permetterò che finisca!
+Dialogue: 0,0:04:38.80,0:04:39.75,main,N,0000,0000,0000,,Ehi!
+Dialogue: 0,0:04:42.92,0:04:45.93,main,N,0000,0000,0000,,Smettila! Di questo passo ci lascerai la pelle!
+Dialogue: 0,0:04:46.82,0:04:49.77,main,Gl,0000,0000,0000,,Finché avrò vita in corpo...
+Dialogue: 0,0:04:49.77,0:04:52.48,main,Gl,0000,0000,0000,,continuerò ad attaccarti con lo scopo di ucciderti.
+Dialogue: 0,0:04:53.18,0:04:55.81,main,Gl,0000,0000,0000,,Devo farlo per il bene del mio amato mondo!
+Dialogue: 0,0:04:56.89,0:05:00.69,main,Gl,0000,0000,0000,,Pertanto, anche tu non hai altra scelta\Nche uccidermi, se vuoi liberarti di me!
+Dialogue: 0,0:05:00.69,0:05:03.53,main,Gl,0000,0000,0000,,Se non lo farai, questo mondo sarà distrutto!
+Dialogue: 0,0:05:04.11,0:05:05.58,main,Mel,0000,0000,0000,,Non è possibile!
+Dialogue: 0,0:05:06.17,0:05:07.36,main,R,0000,0000,0000,,Signor Naofumi...
+Dialogue: 0,0:05:07.36,0:05:09.99,main,Gl,0000,0000,0000,,Naofumi, per te non è forse lo stesso?
+Dialogue: 0,0:05:10.38,0:05:12.78,main,Gl,0000,0000,0000,,Vuoi proteggere questo mondo, dico bene?!
+Dialogue: 0,0:05:12.78,0:05:15.69,main,Gl,0000,0000,0000,,In tal caso, devi sconfiggermi qui e ora!
+Dialogue: 0,0:05:16.77,0:05:17.68,main,N,0000,0000,0000,,Io...
+Dialogue: 0,0:05:18.92,0:05:22.01,italics,N,0000,0000,0000,,voglio proteggere... questo mondo?
+Dialogue: 0,0:05:23.04,0:05:25.42,italics,N,0000,0000,0000,,Questo mondo in cui sono stato evocato\Ncontro la mia volontà...
+Dialogue: 0,0:05:25.42,0:05:27.47,italics,N,0000,0000,0000,,e dove ho passato le pene dell'inferno?
+Dialogue: 0,0:05:27.47,0:05:30.93,italics,N,0000,0000,0000,,Voglio proteggerlo con la stessa determinazione\Ncon cui lei vuole proteggere il suo?
+Dialogue: 0,0:05:31.59,0:05:34.14,italics,N,0000,0000,0000,,Per quale motivo combatto contro le Ondate?
+Dialogue: 0,0:05:41.30,0:05:42.32,italics,N,0000,0000,0000,,Che succede?
+Dialogue: 0,0:05:42.32,0:05:44.45,main,Gl,0000,0000,0000,,Ci stanno tutti aspettando.
+Dialogue: 0,0:05:46.17,0:05:51.04,main,Gl,0000,0000,0000,,La nostra gente sta affrontando le Ondate,\Nin attesa del nostro ritorno!
+Dialogue: 0,0:05:51.49,0:05:53.53,italics,N,0000,0000,0000,,Questo è il mondo di Glass?
+Dialogue: 0,0:05:53.53,0:05:55.75,main,Gl,0000,0000,0000,,Quindi non posso assolutamente perdere!
+Dialogue: 0,0:05:57.21,0:05:58.85,main,Gl,0000,0000,0000,,Siamo alle ultime battute.
+Dialogue: 0,0:05:58.85,0:06:00.46,main,Gl,0000,0000,0000,,Affrontami, Naofumi!
+Dialogue: 0,0:06:00.83,0:06:05.55,italics,N,0000,0000,0000,,Voglio proteggere così tanto questo mondo\Nal punto da calpestare le sue speranze?
+Dialogue: 0,0:06:05.55,0:06:06.72,main,L,0000,0000,0000,,Signorina Glass!
+Dialogue: 0,0:06:08.31,0:06:09.43,main,N,0000,0000,0000,,Una pozione lenisci-anima?
+Dialogue: 0,0:06:09.67,0:06:13.57,main,L,0000,0000,0000,,A me permette solo di recuperare le forze\Nper usare di nuovo le mie tecniche.
+Dialogue: 0,0:06:13.57,0:06:14.56,main,L,0000,0000,0000,,Ma su di lei...
+Dialogue: 0,0:06:14.56,0:06:15.88,main,N,0000,0000,0000,,Maledizione!
+Dialogue: 0,0:06:20.07,0:06:21.26,main,R,0000,0000,0000,,Signor Naofumi!
+Dialogue: 0,0:06:22.56,0:06:23.36,main,N,0000,0000,0000,,Raphtalia!
+Dialogue: 0,0:06:25.96,0:06:27.51,main,N,0000,0000,0000,,Scema! Perché sei venuta qui?!
+Dialogue: 0,0:06:27.51,0:06:31.40,main,R,0000,0000,0000,,Perché sono la spada dell'Eroe dello Scudo...\NSono la tua spada!
+Dialogue: 0,0:06:31.87,0:06:38.46,main,R,0000,0000,0000,,Non permetterò che altre persone a questo mondo\Nsubiscano la stessa sorte capitata a me e a Riphana!
+Dialogue: 0,0:06:38.46,0:06:39.49,main,R,0000,0000,0000,,Quindi...
+Dialogue: 0,0:06:40.13,0:06:41.18,main,N,0000,0000,0000,,Raphtalia...
+Dialogue: 0,0:06:41.18,0:06:44.55,main,R,0000,0000,0000,,Quindi nemmeno noi possiamo permetterci di perdere!
+Dialogue: 0,0:06:46.02,0:06:47.02,main,N,0000,0000,0000,,Non te lo permetterò!
+Dialogue: 0,0:06:47.02,0:06:48.47,main,N,0000,0000,0000,,Erst Shield!
+Dialogue: 0,0:06:49.43,0:06:51.01,main,R,0000,0000,0000,,Signor Naofumi!
+Dialogue: 0,0:06:53.27,0:06:56.18,main,R,0000,0000,0000,,Dark Gas Burning!
+Dialogue: 0,0:06:58.81,0:06:59.94,main,Gl,0000,0000,0000,,Naofumi! Raphtalia!
+Dialogue: 0,0:07:00.41,0:07:01.77,main,L,0000,0000,0000,,Signorina Glass!
+Dialogue: 0,0:07:04.15,0:07:08.47,main,Mir,0000,0000,0000,,Non c'è nulla...\NNon c'è nulla che possiamo fare?
+Dialogue: 0,0:07:09.32,0:07:11.10,main,Lec,0000,0000,0000,,Vostra Maestà!
+Dialogue: 0,0:07:13.33,0:07:14.83,main,Mir,0000,0000,0000,,Ci sono!
+Dialogue: 0,0:07:19.41,0:07:20.75,main,N,0000,0000,0000,,L'ha bloccato?
+Dialogue: 0,0:07:23.21,0:07:24.49,main,N,0000,0000,0000,,Ma questo...
+Dialogue: 0,0:07:25.17,0:07:27.80,main,Gl,0000,0000,0000,,Il prossimo attacco... sarà l'ultimo.
+Dialogue: 0,0:07:28.09,0:07:30.48,main,L,0000,0000,0000,,Signorina! È troppo pericoloso!
+Dialogue: 0,0:07:30.48,0:07:32.05,main,Th,0000,0000,0000,,Glass, fermati!
+Dialogue: 0,0:07:32.57,0:07:34.18,main,Gl,0000,0000,0000,,Ridda, forma del vuoto...
+Dialogue: 0,0:07:37.00,0:07:38.95,main,R,0000,0000,0000,,Signor Naofumi, fermati!
+Dialogue: 0,0:07:38.95,0:07:40.42,main,R,0000,0000,0000,,Non puoi usare quello scudo!
+Dialogue: 0,0:07:40.42,0:07:42.54,main,N,0000,0000,0000,,Io sono uno straniero.
+Dialogue: 0,0:07:42.54,0:07:46.46,main,N,0000,0000,0000,,Una volta terminate le Ondate,\Nfarò ritorno nel mio mondo.
+Dialogue: 0,0:07:48.94,0:07:49.90,main,N,0000,0000,0000,,Tuttavia...
+Dialogue: 0,0:07:50.11,0:07:51.15,main,N,0000,0000,0000,,Raphtalia...
+Dialogue: 0,0:07:51.15,0:07:52.97,main,N,0000,0000,0000,,Filo... Melty...
+Dialogue: 0,0:07:53.47,0:07:55.62,main,N,0000,0000,0000,,In questo mondo ci siete voi.
+Dialogue: 0,0:07:55.62,0:07:58.42,main,N,0000,0000,0000,,È una ragione più che sufficiente\Nper usare questo scudo.
+Dialogue: 0,0:07:59.21,0:08:01.83,main,N,0000,0000,0000,,Più che sufficiente per sconfiggere Glass!
+Dialogue: 0,0:08:02.38,0:08:03.96,main,R,0000,0000,0000,,Signor Naofumi...
+Dialogue: 0,0:08:06.14,0:08:10.30,main,N,0000,0000,0000,,Stolto peccatore, la pena che ti verrà inflitta\Nsarà gridare mentre vieni sacrificato a Dio.
+Dialogue: 0,0:08:10.59,0:08:12.63,top,R,0000,0000,0000,,Aspetta... Fermati!
+Dialogue: 0,0:08:11.29,0:08:14.84,main,N,0000,0000,0000,,Tra le fauci del drago\Nnato dalla mia carne e dal mio sangue,
+Dialogue: 0,0:08:15.09,0:08:18.08,main,N,0000,0000,0000,,diventerai un'offerta,\Nurlando tra atroci sofferenze!
+Dialogue: 0,0:08:18.43,0:08:20.18,main,R,0000,0000,0000,,No!
+Dialogue: 0,0:08:21.85,0:08:23.33,main,N,0000,0000,0000,,Blood Sacri—
+Dialogue: 0,0:08:22.60,0:08:24.34,top,Mir,0000,0000,0000,,Messer Iwatani!
+Dialogue: 0,0:08:25.40,0:08:27.82,main,Lec,0000,0000,0000,,Io sono la fonte del tuo potere,\Nrispondi al mio comando.
+Dialogue: 0,0:08:27.82,0:08:31.15,main,Lec,0000,0000,0000,,Decifra ancora una volta le leggi della natura\Ne scatena un pugno di vento!
+Dialogue: 0,0:08:31.15,0:08:32.94,main,Lec,0000,0000,0000,,Fast Wind Blow!
+Dialogue: 0,0:08:35.31,0:08:36.66,main,Lec,0000,0000,0000,,Usateli, per favore!
+Dialogue: 0,0:08:36.66,0:08:37.62,main,N,0000,0000,0000,,Ma quelli...
+Dialogue: 0,0:08:38.17,0:08:39.87,main,N,0000,0000,0000,,Scudo Meteoritico!
+Dialogue: 0,0:08:44.58,0:08:46.33,main,R,0000,0000,0000,,Hai fatto esplodere i barili a mezz'aria?
+Dialogue: 0,0:08:47.45,0:08:49.42,main,Gl,0000,0000,0000,,Cos'è questa roba?
+Dialogue: 0,0:08:49.79,0:08:51.67,main,L,0000,0000,0000,,Aspetta... non sarà...
+Dialogue: 0,0:08:52.02,0:08:53.86,main,N,0000,0000,0000,,All'interno c'erano frutti di lucol.
+Dialogue: 0,0:08:53.86,0:08:56.26,main,R,0000,0000,0000,,Quelli con cui si preparano gli alcolici?
+Dialogue: 0,0:08:56.57,0:09:00.72,main,N,0000,0000,0000,,A quanto pare su di me non hanno alcun effetto.
+Dialogue: 0,0:09:01.25,0:09:03.39,main,N,0000,0000,0000,,Che vuoi fare? Vuoi continuare a combattere?
+Dialogue: 0,0:09:03.39,0:09:05.60,main,Gl,0000,0000,0000,,Sì... Chiuderò la partita.
+Dialogue: 0,0:09:07.12,0:09:08.18,main,N,0000,0000,0000,,L'Arc?
+Dialogue: 0,0:09:08.18,0:09:09.47,main,R,0000,0000,0000,,Terris!
+Dialogue: 0,0:09:09.47,0:09:11.90,main,L,0000,0000,0000,,La battaglia è finita. Non abbiamo più tempo.
+Dialogue: 0,0:09:14.93,0:09:18.15,main,L,0000,0000,0000,,Detto questo, per stavolta avete vinto voi.
+Dialogue: 0,0:09:18.15,0:09:20.74,main,Th,0000,0000,0000,,Affrontiamoci di nuovo\Nquando ricapiterà l'occasione.
+Dialogue: 0,0:09:20.74,0:09:22.84,main,Gl,0000,0000,0000,,Che state facendo voi due?
+Dialogue: 0,0:09:22.84,0:09:25.29,main,Gl,0000,0000,0000,,Se non sconfiggiamo Naofumi adesso...
+Dialogue: 0,0:09:25.29,0:09:27.50,main,L,0000,0000,0000,,Piantala. Stai per vomitare l'anima.
+Dialogue: 0,0:09:28.37,0:09:30.09,main,L,0000,0000,0000,,Alla prossima, Naofumi.
+Dialogue: 0,0:09:31.26,0:09:32.97,main,L,0000,0000,0000,,Mi suona proprio strano...
+Dialogue: 0,0:09:32.97,0:09:34.68,main,L,0000,0000,0000,,Penso continuerò a chiamarti "giovanotto".
+Dialogue: 0,0:09:35.96,0:09:37.12,main,N,0000,0000,0000,,L'Arc!
+Dialogue: 0,0:09:42.21,0:09:43.43,main,Myne,0000,0000,0000,,Nobile Motoyasu!
+Dialogue: 0,0:09:44.14,0:09:45.97,main,Mot,0000,0000,0000,,Ma cosa... E l'Ondata?
+Dialogue: 0,0:09:46.89,0:09:49.28,main,Its,0000,0000,0000,,A quanto pare... è finita.
+Dialogue: 0,0:09:49.28,0:09:51.36,main,Ren,0000,0000,0000,,L'ha respinta di nuovo Naofumi da solo?
+Dialogue: 0,0:09:51.36,0:09:54.73,main,Mir,0000,0000,0000,,No. Ognuno di noi ha dato il proprio apporto.
+Dialogue: 0,0:09:55.31,0:09:56.96,main,Mir,0000,0000,0000,,Questa vittoria appartiene a tutti!
+Dialogue: 0,0:10:00.19,0:10:01.99,main,Lec,0000,0000,0000,,Basta bere...
+Dialogue: 0,0:10:02.87,0:10:06.71,Eyecatch,,0000,0000,0000,,{\fad(500,1)}The Rising\Nof the\NShield Hero
+Dialogue: 0,0:10:07.59,0:10:11.17,main,R,0000,0000,0000,,Signor Naofumi, c'è un negozio di bigiotteria.\NDiamo un'occhiata?
+Dialogue: 0,0:10:14.17,0:10:17.92,italics,N,0000,0000,0000,,Al termine dell'Ondata abbiamo stabilito\Ndi aver guadagnato abbastanza livelli,
+Dialogue: 0,0:10:17.92,0:10:20.70,italics,N,0000,0000,0000,,così abbiamo deciso di lasciare Cal Mira\Nnonostante fosse ancora attiva,
+Dialogue: 0,0:10:20.70,0:10:22.64,italics,N,0000,0000,0000,,e di fare ritorno a Melromarc.
+Dialogue: 0,0:10:23.25,0:10:24.14,italics,N,0000,0000,0000,,Tuttavia...
+Dialogue: 0,0:10:25.15,0:10:28.10,main,R,0000,0000,0000,,Le vedi quelle nuvole scure all'orizzonte?
+Dialogue: 0,0:10:28.40,0:10:30.98,main,R,0000,0000,0000,,Finché non spariranno non potremo lasciare l'isola.
+Dialogue: 0,0:10:31.77,0:10:33.98,main,N,0000,0000,0000,,La sai lunga sul mare, eh, Raphtalia?
+Dialogue: 0,0:10:36.45,0:10:38.43,main,F,0000,0000,0000,,Ne hai preso un altro!
+Dialogue: 0,0:10:38.43,0:10:40.24,main,R,0000,0000,0000,,Vengo da un villaggio di pescatori, dopotutto.
+Dialogue: 0,0:10:41.36,0:10:42.70,main,N,0000,0000,0000,,Giusto.
+Dialogue: 0,0:10:43.24,0:10:48.29,italics,N,0000,0000,0000,,Data la tempesta in mare aperto,\Nci tocca prolungare la nostra vacanza.
+Dialogue: 0,0:10:48.29,0:10:49.75,italics,N,0000,0000,0000,,Tuttavia...
+Dialogue: 0,0:10:50.12,0:10:52.25,italics,N,0000,0000,0000,,non riesco proprio a rilassarmi.
+Dialogue: 0,0:10:52.68,0:10:55.14,italics,N,0000,0000,0000,,L'Arc e Terris, che affermano\Ndi essere Eroi di un altro mondo...
+Dialogue: 0,0:10:55.14,0:10:56.32,italics,N,0000,0000,0000,,E poi Glass...
+Dialogue: 0,0:10:56.89,0:10:59.76,italics,N,0000,0000,0000,,Anche loro affrontano le Ondate nel proprio mondo.
+Dialogue: 0,0:10:59.76,0:11:04.04,italics,N,0000,0000,0000,,E per difendere il loro mondo dalle Ondate\Ndevono sconfiggere gli Eroi di un altro mondo...
+Dialogue: 0,0:11:04.35,0:11:07.17,italics,N,0000,0000,0000,,In pratica, devono sconfiggere noi.
+Dialogue: 0,0:11:09.46,0:11:11.02,main,R,0000,0000,0000,,Cosa faremo
+Dialogue: 0,0:11:11.25,0:11:12.65,main,R,0000,0000,0000,,una volta rientrati?
+Dialogue: 0,0:11:12.65,0:11:15.18,main,N,0000,0000,0000,,Ovviamente ci prepareremo alla prossima Ondata.
+Dialogue: 0,0:11:15.55,0:11:16.23,main,R,0000,0000,0000,,Giusto.
+Dialogue: 0,0:11:17.23,0:11:20.20,italics,N,0000,0000,0000,,Però, se dovessimo trovarci di nuovo davanti\Nil gruppo di Glass...
+Dialogue: 0,0:11:20.66,0:11:22.51,italics,N,0000,0000,0000,,sarò in grado di ucciderli?
+Dialogue: 0,0:11:23.63,0:11:26.90,flashback,Fit,0000,0000,0000,,Non so esattamente dopo quante Ondate,
+Dialogue: 0,0:11:26.90,0:11:30.37,flashback,Fit,0000,0000,0000,,ma verrà un momento in cui il mondo\Nesigerà un sacrificio da tutti quanti.
+Dialogue: 0,0:11:30.82,0:11:35.04,flashback,Fit,0000,0000,0000,,{\fad(0,575)}Durante quella battaglia,\Ngli Eroi dovranno fare una scelta.
+Dialogue: 0,0:11:35.04,0:11:36.50,italics,N,0000,0000,0000,,Una scelta...
+Dialogue: 0,0:11:36.50,0:11:38.68,italics,N,0000,0000,0000,,Quale dei due mondi sacrificare?
+Dialogue: 0,0:11:38.68,0:11:41.46,italics,N,0000,0000,0000,,È questo che intendevi, Fitoria?
+Dialogue: 0,0:11:41.46,0:11:42.51,main,R,0000,0000,0000,,Signor Naofumi?
+Dialogue: 0,0:11:42.51,0:11:44.20,main,R,0000,0000,0000,,Qualcosa non va?
+Dialogue: 0,0:11:44.20,0:11:45.47,main,N,0000,0000,0000,,Ah, no...
+Dialogue: 0,0:11:45.47,0:11:49.43,main,N,0000,0000,0000,,Stavo solo pensando che\Ndovremmo aumentare la nostra potenza in battaglia.
+Dialogue: 0,0:11:49.43,0:11:50.97,main,R,0000,0000,0000,,Giusto.
+Dialogue: 0,0:11:50.97,0:11:53.83,main,R,0000,0000,0000,,Melty è impegnata con i doveri di corte.
+Dialogue: 0,0:11:53.83,0:11:57.63,main,N,0000,0000,0000,,Dovremmo recuperare più gente e armi possibili.
+Dialogue: 0,0:11:57.63,0:12:00.37,main,N,0000,0000,0000,,Non è certo che la prossima volta\Nriusciremo a respingere Glass e i suoi.
+Dialogue: 0,0:12:01.11,0:12:04.12,main,N,0000,0000,0000,,Se noi Quattro Eroi Sacri dovessimo morire,
+Dialogue: 0,0:12:04.12,0:12:06.40,main,N,0000,0000,0000,,rimarreste soltanto voi a difesa di questo mondo.
+Dialogue: 0,0:12:06.80,0:12:07.36,main,R,0000,0000,0000,,Senti...
+Dialogue: 0,0:12:07.36,0:12:09.23,main,F,0000,0000,0000,,Padroncino!
+Dialogue: 0,0:12:12.72,0:12:14.29,main,R,0000,0000,0000,,S-Si voleva affogare?!
+Dialogue: 0,0:12:15.74,0:12:17.67,main,F,0000,0000,0000,,L'ho salvata io!
+Dialogue: 0,0:12:17.67,0:12:19.42,main,N,0000,0000,0000,,Se non sbaglio fa parte del gruppo di Itsuki.
+Dialogue: 0,0:12:19.71,0:12:21.64,main,Mel,0000,0000,0000,,Il suo nome dovrebbe essere Rishia.
+Dialogue: 0,0:12:22.07,0:12:27.33,main,Mel,0000,0000,0000,,Sembra che abbia perso ogni speranza\Ndopo essere stata cacciata dal gruppo dell'Eroe dell'Arco.
+Dialogue: 0,0:12:27.33,0:12:28.85,main,N,0000,0000,0000,,È stata cacciata?
+Dialogue: 0,0:12:28.85,0:12:30.89,main,Mel,0000,0000,0000,,Pare sia stata accusata ingiustamente.
+Dialogue: 0,0:12:32.90,0:12:34.60,main,Lec,0000,0000,0000,,Io non ho fatto nulla!
+Dialogue: 0,0:12:34.90,0:12:39.78,main,Lec,0000,0000,0000,,{\fad(0,325)}Mi hanno accusata di aver rotto\Nun oggetto a cui il nobile Itsuki teneva molto.
+Dialogue: 0,0:12:40.10,0:12:41.57,main,R,0000,0000,0000,,Ma è tremendo.
+Dialogue: 0,0:12:41.57,0:12:43.65,main,Mel,0000,0000,0000,,Un'ottima scusa per sbarazzarsi di lei.
+Dialogue: 0,0:12:43.65,0:12:49.36,main,N,0000,0000,0000,,Probabilmente i suoi compagni se la saranno presa\Nperché solo lei si è distinta durante l'Ondata.
+Dialogue: 0,0:12:49.36,0:12:54.04,main,N,0000,0000,0000,,Conoscendo Itsuki, ha creduto ciecamente\N alle loro parole e l'ha sbattuta fuori dal gruppo.
+Dialogue: 0,0:12:55.84,0:13:00.07,main,Lec,0000,0000,0000,,Il nobile Itsuki mi ha abbandonata!\NNon ho altra scelta che morire!
+Dialogue: 0,0:13:00.07,0:13:01.76,main,N,0000,0000,0000,,Ti chiami Rishia, giusto?
+Dialogue: 0,0:13:02.24,0:13:04.76,main,N,0000,0000,0000,,Intendi accettare in silenzio queste false accuse?
+Dialogue: 0,0:13:05.10,0:13:09.45,main,Lec,0000,0000,0000,,Io sono debole e inutile,\Nquindi non hanno tutti i torti...
+Dialogue: 0,0:13:09.45,0:13:13.43,main,N,0000,0000,0000,,Non vorresti dare una bella lezione\Na Itsuki e a quel branco di idioti che ti ha cacciata?
+Dialogue: 0,0:13:14.23,0:13:16.39,main,N,0000,0000,0000,,Durante l'Ondata mi sei stata di grande aiuto.
+Dialogue: 0,0:13:18.65,0:13:22.17,main,Lec,0000,0000,0000,,Io vi avrei aiutato, nobile Eroe dello Scudo?
+Dialogue: 0,0:13:22.17,0:13:23.96,main,N,0000,0000,0000,,Hai salvato tutti quanti.
+Dialogue: 0,0:13:23.96,0:13:26.49,main,N,0000,0000,0000,,Hai coraggio a sufficienza per diventare più forte.
+Dialogue: 0,0:13:26.49,0:13:30.21,main,Lec,0000,0000,0000,,Dite davvero? Io posso diventare più forte?
+Dialogue: 0,0:13:30.21,0:13:33.07,main,N,0000,0000,0000,,Proprio così. Quindi unisciti a noi.
+Dialogue: 0,0:13:33.07,0:13:36.71,main,N,0000,0000,0000,,Ti darò una mano finché\Nnon avrai dissipato ogni dubbio su di te.
+Dialogue: 0,0:13:38.35,0:13:40.33,main,R,0000,0000,0000,,Diventiamo forti insieme.
+Dialogue: 0,0:13:40.33,0:13:42.21,main,F,0000,0000,0000,,Ti insegnerò io a nuotare.
+Dialogue: 0,0:13:43.89,0:13:46.97,main,Lec,0000,0000,0000,,M-Mi affido a voi!
+Dialogue: 0,0:13:46.97,0:13:49.56,main,N,0000,0000,0000,,Vuoi addestrare la compagna di un altro Eroe...
+Dialogue: 0,0:13:49.56,0:13:51.50,main,N,0000,0000,0000,,Sei proprio un bonaccione, Naofumi.
+Dialogue: 0,0:13:51.50,0:13:54.49,main,N,0000,0000,0000,,Se i compagni di quei tre idioti\Nrestano inutili come adesso,
+Dialogue: 0,0:13:54.49,0:13:56.21,main,N,0000,0000,0000,,in futuro avremo problemi.
+Dialogue: 0,0:13:59.71,0:14:02.23,main,F,0000,0000,0000,,Ehi, ma quand'è che si mangia?
+Dialogue: 0,0:14:04.27,0:14:06.60,main,N,0000,0000,0000,,D'accordo. Per prima cosa riempiamoci la pancia.
+Dialogue: 0,0:14:06.60,0:14:07.86,main,R,0000,0000,0000,,Va bene!
+Dialogue: 0,0:14:06.60,0:14:07.86,overlap,F,0000,0000,0000,,Sì!
+Dialogue: 0,0:14:08.66,0:14:10.94,italics,N,0000,0000,0000,,Dopodiché, una volta passata la tempesta,
+Dialogue: 0,0:14:10.94,0:14:13.12,italics,N,0000,0000,0000,,abbiamo fatto ritorno a Melromarc.
+Dialogue: 0,0:14:14.08,0:14:15.75,main,Mir,0000,0000,0000,,Nobile Eroe dello Scudo.
+Dialogue: 0,0:14:15.75,0:14:19.83,main,Mir,0000,0000,0000,,Lasciate che vi ringrazi nuovamente\Nper tutto ciò che avete fatto in questa occasione.
+Dialogue: 0,0:14:20.12,0:14:22.54,main,N,0000,0000,0000,,Da solo non avrei potuto fare nulla.
+Dialogue: 0,0:14:22.54,0:14:24.23,main,N,0000,0000,0000,,È merito delle mie compagne.
+Dialogue: 0,0:14:24.23,0:14:25.82,main,N,0000,0000,0000,,E anche merito tuo...
+Dialogue: 0,0:14:25.82,0:14:26.80,main,N,0000,0000,0000,,Maestà.
+Dialogue: 0,0:14:27.96,0:14:29.76,main,Mir,0000,0000,0000,,Le vostre parole mi fanno onore.
+Dialogue: 0,0:14:30.02,0:14:32.73,main,N,0000,0000,0000,,Tuttavia, non sappiamo se anche la prossima volta \Nandrà così bene.
+Dialogue: 0,0:14:32.73,0:14:35.51,main,N,0000,0000,0000,,Gli altri tre Eroi sono fin troppo inutili.
+Dialogue: 0,0:14:35.51,0:14:37.02,main,Mir,0000,0000,0000,,Avete perfettamente ragione.
+Dialogue: 0,0:14:37.02,0:14:39.82,main,N,0000,0000,0000,,Mi toccherà parlare di nuovo con loro.
+Dialogue: 0,0:14:39.82,0:14:42.61,main,Mir,0000,0000,0000,,Già. E ritengo vada fatto il prima possibile.
+Dialogue: 0,0:14:42.85,0:14:46.87,main,Mir,0000,0000,0000,,Cambiando discorso, messer Iwatani,\Navete deciso cosa volete come ricompensa?
+Dialogue: 0,0:14:47.57,0:14:53.38,main,Mir,0000,0000,0000,,Cosa posso offrirvi\Nper ringraziarvi di aver sconfitto il Papa?
+Dialogue: 0,0:14:54.78,0:14:57.38,main,Mir,0000,0000,0000,,Devo anche ricompensarvi\Nper ciò che avete fatto qui a Cal Mira.
+Dialogue: 0,0:14:57.38,0:15:01.57,main,Mir,0000,0000,0000,,Di questo passo, rischio di non potervi\Nripagare a sufficienza, per quanti sforzi possa fare.
+Dialogue: 0,0:15:02.64,0:15:05.69,main,N,0000,0000,0000,,In tal caso, avrei un'idea...
+Dialogue: 0,0:15:08.81,0:15:12.68,main,Mir,0000,0000,0000,,Farò ciò che chiedete, nobile Eroe dello Scudo.
+Dialogue: 0,0:15:13.71,0:15:15.39,main,Elh,0000,0000,0000,,Sei tornato, ragazzo!
+Dialogue: 0,0:15:15.72,0:15:18.76,main,Elh,0000,0000,0000,,Stavolta dove hai accalappiato questa ragazza?
+Dialogue: 0,0:15:18.76,0:15:23.15,main,N,0000,0000,0000,,Lascia stare. Ho bisogno che\Nprepari dell'equipaggiamento per noi e per lei.
+Dialogue: 0,0:15:23.15,0:15:26.29,main,N,0000,0000,0000,,Devo ringraziarti per l'altra volta.\NComprerò tutto ciò che posso.
+Dialogue: 0,0:15:26.29,0:15:28.05,main,Elh,0000,0000,0000,,Proprio quello che volevo sentire!
+Dialogue: 0,0:15:28.05,0:15:30.08,main,Elh,0000,0000,0000,,Rimarrai qui per un po'?
+Dialogue: 0,0:15:30.08,0:15:33.01,main,N,0000,0000,0000,,No, ripartiremo presto.\NDobbiamo raggiungere un certo posto.
+Dialogue: 0,0:15:33.01,0:15:34.53,main,Elh,0000,0000,0000,,Ah, giusto.
+Dialogue: 0,0:15:35.29,0:15:37.16,main,R,0000,0000,0000,,Capo, tu sai qualcosa?
+Dialogue: 0,0:15:37.98,0:15:39.54,main,Elh,0000,0000,0000,,No! Nulla di nulla!
+Dialogue: 0,0:15:39.54,0:15:41.11,main,Elh,0000,0000,0000,,Vero, ragazzo?
+Dialogue: 0,0:15:41.11,0:15:41.95,main,N,0000,0000,0000,,Già.
+Dialogue: 0,0:15:41.95,0:15:45.04,main,R,0000,0000,0000,,Accidenti a voi! Parlate!
+Dialogue: 0,0:15:45.04,0:15:48.04,main,Elh,0000,0000,0000,,Sei davvero fortunata, signorina.
+Dialogue: 0,0:15:49.01,0:15:52.34,main,Elh,0000,0000,0000,,Tornate pure a trovarmi quando vi servirà qualcosa!
+Dialogue: 0,0:15:55.11,0:15:56.52,main,R,0000,0000,0000,,Signor Naofumi...
+Dialogue: 0,0:15:57.58,0:16:00.43,main,R,0000,0000,0000,,Perché non vuoi dirmi dove siamo diretti?
+Dialogue: 0,0:16:00.43,0:16:01.69,main,N,0000,0000,0000,,Ah, scusa.
+Dialogue: 0,0:16:02.12,0:16:04.80,main,N,0000,0000,0000,,Stiamo andando a riscuotere\Nla ricompensa della regina.
+Dialogue: 0,0:16:05.38,0:16:06.83,main,R,0000,0000,0000,,Quella di cui avete parlato sulla nave?
+Dialogue: 0,0:16:09.78,0:16:10.98,main,R,0000,0000,0000,,Senti...
+Dialogue: 0,0:16:11.56,0:16:14.15,main,R,0000,0000,0000,,Tu rimarrai sempre con noi, vero?
+Dialogue: 0,0:16:16.44,0:16:18.41,main,R,0000,0000,0000,,C'è odore di mare...
+Dialogue: 0,0:16:19.05,0:16:21.86,main,N,0000,0000,0000,,Lo immaginavo, te ne sei accorta.
+Dialogue: 0,0:16:21.86,0:16:22.97,main,R,0000,0000,0000,,Non saremo diretti...
+Dialogue: 0,0:16:22.97,0:16:25.39,main,N,0000,0000,0000,,Esatto. Arriveremo a breve.
+Dialogue: 0,0:16:37.78,0:16:39.14,main,K,0000,0000,0000,,Raphtalia!
+Dialogue: 0,0:16:39.14,0:16:40.58,main,R,0000,0000,0000,,Keel!
+Dialogue: 0,0:16:40.58,0:16:43.20,main,R,0000,0000,0000,,Che bello! Ti sei ripreso!
+Dialogue: 0,0:16:43.20,0:16:47.31,main,V,0000,0000,0000,,Sta così bene che è quello che\Nogni giorno lavora di più.
+Dialogue: 0,0:16:47.31,0:16:49.61,main,R,0000,0000,0000,,Signor Van! Cosa ci fa qui?
+Dialogue: 0,0:16:49.61,0:16:52.15,main,V,0000,0000,0000,,Oh? Non l'hai saputo?
+Dialogue: 0,0:16:52.91,0:16:55.36,main,Mel,0000,0000,0000,,Naofumi è davvero una pessima persona.
+Dialogue: 0,0:16:56.11,0:16:57.43,main,F,0000,0000,0000,,Mel!
+Dialogue: 0,0:16:58.62,0:17:01.33,main,R,0000,0000,0000,,Signor Naofumi, ma che sta succedendo?
+Dialogue: 0,0:17:02.08,0:17:03.77,main,N,0000,0000,0000,,Sta' a guardare e lo capirai.
+Dialogue: 0,0:17:04.54,0:17:07.49,main,Mel,0000,0000,0000,,Come rappresentante della regina di Melromarc,
+Dialogue: 0,0:17:08.02,0:17:10.94,main,Mel,0000,0000,0000,,io, la principessa secondogenita, Melty Melromarc,
+Dialogue: 0,0:17:10.94,0:17:14.97,main,Mel,0000,0000,0000,,conferisco pieni poteri di governo\Nsulla regione semi-umana di Sayette
+Dialogue: 0,0:17:14.97,0:17:19.39,main,Mel,0000,0000,0000,,al qui presente Naofumi Iwatani, l'Eroe dello Scudo.
+Dialogue: 0,0:17:20.45,0:17:23.48,main,N,0000,0000,0000,,Per farla breve,\Nquesta è la ricompensa che ho chiesto alla regina.
+Dialogue: 0,0:17:23.48,0:17:25.94,main,N,0000,0000,0000,,Sono diventato il signore di queste terre.
+Dialogue: 0,0:17:26.31,0:17:27.85,main,R,0000,0000,0000,,Veramente?
+Dialogue: 0,0:17:28.35,0:17:32.38,main,N,0000,0000,0000,,In un'ottica futura, avremo bisogno di una base.
+Dialogue: 0,0:17:32.38,0:17:35.82,main,Mel,0000,0000,0000,,Ma avresti potuto stabilirti nella capitale.
+Dialogue: 0,0:17:35.82,0:17:40.45,main,N,0000,0000,0000,,Se l'avessi fatto, avrei corso il rischio\Ndi incontrare Feccia o Stronza.
+Dialogue: 0,0:17:40.45,0:17:41.72,main,Mel,0000,0000,0000,,Ma tu pensa...
+Dialogue: 0,0:17:41.72,0:17:43.37,main,F,0000,0000,0000,,Mel, giochiamo!
+Dialogue: 0,0:17:43.97,0:17:44.97,main,N,0000,0000,0000,,Raphtalia.
+Dialogue: 0,0:17:43.98,0:17:44.73,top,Mel,0000,0000,0000,,D'accordo.
+Dialogue: 0,0:17:45.72,0:17:46.90,main,N,0000,0000,0000,,Seguimi.
+Dialogue: 0,0:17:46.90,0:17:48.58,main,N,0000,0000,0000,,C'è dell'altro che voglio mostrarti.
+Dialogue: 0,0:17:52.68,0:17:53.46,main,R,0000,0000,0000,,Delle navi?
+Dialogue: 0,0:17:53.46,0:17:56.56,main,N,0000,0000,0000,,Ricominciare a pescare\Naiuterà questa zona a riprendersi.
+Dialogue: 0,0:17:56.56,0:17:58.84,main,N,0000,0000,0000,,E poi ci sei anche tu, l'esperta di pesca.
+Dialogue: 0,0:18:00.38,0:18:02.84,main,N,0000,0000,0000,,Vorrei che insegnassi le basi ai nuovi arrivati.
+Dialogue: 0,0:18:06.63,0:18:07.63,main,N,0000,0000,0000,,Siamo arrivati.
+Dialogue: 0,0:18:09.07,0:18:11.13,main,Gran,0000,0000,0000,,Oh, nobile Eroe dello Scudo.
+Dialogue: 0,0:18:11.13,0:18:13.30,main,N,0000,0000,0000,,Nonnina, vedo che ti stai dando da fare!
+Dialogue: 0,0:18:13.30,0:18:16.97,main,Gran,0000,0000,0000,,Lascia fare a me!\NPenserò io ad addestrare tutte le nuove reclute!
+Dialogue: 0,0:18:16.97,0:18:18.72,main,N,0000,0000,0000,,Ma certo. Conto su di te.
+Dialogue: 0,0:18:18.72,0:18:21.51,main,N,0000,0000,0000,,Ti ho anche portato una discepola molto promettente.
+Dialogue: 0,0:18:22.12,0:18:23.87,main,Gran,0000,0000,0000,,Non vedo l'ora di metterla alla prova!
+Dialogue: 0,0:18:24.40,0:18:25.26,main,,0000,0000,0000,,Ehilà.
+Dialogue: 0,0:18:25.26,0:18:27.68,main,Med,0000,0000,0000,,Abbiamo finito di sistemare tutti i medicinali.
+Dialogue: 0,0:18:27.68,0:18:30.13,main,Wit,0000,0000,0000,,Se serve altro, fatecelo sapere, d'accordo?
+Dialogue: 0,0:18:30.47,0:18:32.74,main,R,0000,0000,0000,,Vi siete trasferiti tutti qui?
+Dialogue: 0,0:18:32.74,0:18:37.57,main,N,0000,0000,0000,,Quando hanno saputo che sarei diventato il signore\Ndi queste terre, hanno insistito per dare una mano.
+Dialogue: 0,0:18:44.26,0:18:47.73,main,N,0000,0000,0000,,Di questo passo,\Nricostruiremo il villaggio in men che non si dica.
+Dialogue: 0,0:18:48.01,0:18:49.17,main,R,0000,0000,0000,,Perché?
+Dialogue: 0,0:18:49.93,0:18:52.22,main,N,0000,0000,0000,,È da un po' che pensavo a questo posto.
+Dialogue: 0,0:18:52.80,0:18:55.58,main,N,0000,0000,0000,,Il tuo villaggio è stato distrutto durante un'Ondata,
+Dialogue: 0,0:18:55.58,0:18:58.44,main,N,0000,0000,0000,,diventerà il simbolo\Ndella nostra lotta contro di esse.
+Dialogue: 0,0:18:58.88,0:19:01.32,main,N,0000,0000,0000,,Recluteremo altre persone oltre a Rishia.
+Dialogue: 0,0:19:01.32,0:19:05.66,main,N,0000,0000,0000,,Le addestreremo e creeremo un'armata \Nche non sfigurerà di fronte a quelle degli altri Eroi.
+Dialogue: 0,0:19:05.66,0:19:06.58,main,N,0000,0000,0000,,Così facendo, forse...
+Dialogue: 0,0:19:08.45,0:19:09.58,main,N,0000,0000,0000,,Raphtalia?
+Dialogue: 0,0:19:10.24,0:19:13.63,main,R,0000,0000,0000,,Signor Naofumi... non dire altro...
+Dialogue: 0,0:19:14.21,0:19:15.51,main,R,0000,0000,0000,,Così...
+Dialogue: 0,0:19:15.51,0:19:16.97,main,R,0000,0000,0000,,Così è come...
+Dialogue: 0,0:19:16.97,0:19:20.93,main,R,0000,0000,0000,,se ci stessi preparando a vivere senza di te!
+Dialogue: 0,0:19:21.42,0:19:24.33,main,R,0000,0000,0000,,Non importa se Glass, L'Arc e Terris\Nappariranno di nuovo!
+Dialogue: 0,0:19:24.33,0:19:27.13,main,R,0000,0000,0000,,Respingeremo sia loro che le Ondate, ne sono certa!
+Dialogue: 0,0:19:27.13,0:19:29.20,main,R,0000,0000,0000,,Quindi tu non morirai!
+Dialogue: 0,0:19:29.20,0:19:31.00,main,R,0000,0000,0000,,Non permetterò che tu muoia!
+Dialogue: 0,0:19:31.00,0:19:31.81,main,N,0000,0000,0000,,Raphtalia...
+Dialogue: 0,0:19:31.81,0:19:34.44,main,R,0000,0000,0000,,Tuttavia, una volta terminate le Ondate,
+Dialogue: 0,0:19:34.44,0:19:38.04,main,R,0000,0000,0000,,tu farai ritorno nel tuo mondo.
+Dialogue: 0,0:19:38.04,0:19:39.70,main,R,0000,0000,0000,,Non ti vedrò mai più.
+Dialogue: 0,0:19:39.70,0:19:41.57,main,R,0000,0000,0000,,Non voglio che accada!
+Dialogue: 0,0:19:41.57,0:19:42.62,main,N,0000,0000,0000,,Beh...
+Dialogue: 0,0:19:42.62,0:19:44.65,main,R,0000,0000,0000,,Non voglio! Mi rifiuto di accettarlo!
+Dialogue: 0,0:19:44.65,0:19:48.77,main,R,0000,0000,0000,,Al solo pensiero di una vita senza di te, io...
+Dialogue: 0,0:19:48.77,0:19:49.54,main,R,0000,0000,0000,,io...
+Dialogue: 0,0:19:49.92,0:19:53.56,main,R,0000,0000,0000,,Non andartene, signor Naofumi!\NResta qui per sempre!
+Dialogue: 0,0:19:53.56,0:19:55.00,main,R,0000,0000,0000,,Anche al termine delle Ondate...
+Dialogue: 0,0:19:55.42,0:19:58.25,main,R,0000,0000,0000,,resta qui insieme a noi... per sempre!
+Dialogue: 0,0:20:02.29,0:20:04.37,main,N,0000,0000,0000,,Ti sei tenuta dentro questa cosa\N per tutto questo tempo...
+Dialogue: 0,0:20:06.06,0:20:07.51,main,N,0000,0000,0000,,Scusami.
+Dialogue: 0,0:20:07.51,0:20:10.81,main,R,0000,0000,0000,,No! Non hai nulla di cui scusarti, signor Naofumi!
+Dialogue: 0,0:20:11.25,0:20:14.15,main,N,0000,0000,0000,,In effetti, fino a poco tempo fa ero titubante.
+Dialogue: 0,0:20:19.57,0:20:21.53,main,N,0000,0000,0000,,Ma ora non più.
+Dialogue: 0,0:20:22.39,0:20:23.93,main,N,0000,0000,0000,,Per questo sono venuto qui.
+Dialogue: 0,0:20:27.91,0:20:29.20,main,N,0000,0000,0000,,Ricominceremo da qui.
+Dialogue: 0,0:20:29.89,0:20:32.75,main,N,0000,0000,0000,,Combattere le Ondate e trovare nuovi compagni...
+Dialogue: 0,0:20:33.87,0:20:35.41,main,N,0000,0000,0000,,Inizierà tutto da qui.
+Dialogue: 0,0:20:36.83,0:20:41.09,main,N,0000,0000,0000,,Incontrarti mi ha aiutato a trovare un motivo\Nper affrontare le Ondate.
+Dialogue: 0,0:20:41.09,0:20:45.16,main,N,0000,0000,0000,,Incontrare Filo e Melty\Nmi ha spinto a combattere per i miei compagni.
+Dialogue: 0,0:20:45.59,0:20:47.80,main,N,0000,0000,0000,,Incontrare tutte queste persone
+Dialogue: 0,0:20:47.80,0:20:51.18,main,N,0000,0000,0000,,mi ha fatto capire che\Nvoglio proteggere questo mondo come Eroe dello Scudo.
+Dialogue: 0,0:20:52.10,0:20:54.29,main,N,0000,0000,0000,,Quindi, questo sarà il nostro punto di partenza.
+Dialogue: 0,0:20:54.29,0:20:56.27,main,N,0000,0000,0000,,E anche il luogo a cui fare ritorno.
+Dialogue: 0,0:20:56.85,0:20:57.94,main,R,0000,0000,0000,,Signor Naofumi...
+Dialogue: 0,0:20:58.46,0:21:02.40,main,N,0000,0000,0000,,Spero che d'ora in avanti\Ncontinuerai ad aiutarmi come mia spada, Raphtalia.
+Dialogue: 0,0:21:02.86,0:21:03.59,main,R,0000,0000,0000,,Sì.
+Dialogue: 0,0:21:03.59,0:21:05.62,main,R,0000,0000,0000,,Certamente, signor Naofumi!
+Dialogue: 0,0:21:08.06,0:21:09.45,main,F,0000,0000,0000,,Uffa, non è giusto!
+Dialogue: 0,0:21:11.96,0:21:14.44,main,F,0000,0000,0000,,Anche io voglio abbracciare il padroncino!
+Dialogue: 0,0:21:17.77,0:21:19.50,main,F,0000,0000,0000,,Mel, vieni anche tu!
+Dialogue: 0,0:21:19.50,0:21:22.00,main,Mel,0000,0000,0000,,D-Declino l'offerta!
+Dialogue: 0,0:21:25.46,0:21:26.68,main,Ke,0000,0000,0000,,Vado!
+Dialogue: 0,0:21:27.00,0:21:28.21,main,Ke,0000,0000,0000,,Oh issa!
+Dialogue: 0,0:21:33.22,0:21:35.39,main,R,0000,0000,0000,,Riphana, ci stai guardando?
+Dialogue: 0,0:21:35.39,0:21:38.69,main,R,0000,0000,0000,,La nostra bandiera\Nsventola nuovamente su questo villaggio.
+Dialogue: 0,0:21:38.93,0:21:41.65,main,Lec,0000,0000,0000,,Quella bandiera con lo scudo è davvero splendida.
+Dialogue: 0,0:21:55.54,0:21:58.29,sign_2885_15_Delle_quattro_ar(fad0;925),R,0000,0000,0000,,{\fad(425,1150)\frz343.5\pos(335.936,93.301)\c&H8C8DB0&\3c&H5D587C&}Delle quattro armi sacre
+Dialogue: 0,0:21:57.19,0:21:58.71,main,R,0000,0000,0000,,Signor Naofumi...
+Dialogue: 0,0:22:01.34,0:22:02.51,main,N,0000,0000,0000,,Sì.
+Dialogue: 0,0:22:02.51,0:22:06.61,main,N,0000,0000,0000,,La storia dell'Eroe dello Scudo ricomincia da qui!
+Dialogue: 0,0:22:25.03,0:22:27.90,main,Its,0000,0000,0000,,Capisco. Naofumi è diventato un feudatario.
+Dialogue: 0,0:22:28.17,0:22:31.99,top,Its,0000,0000,0000,,A quanto pare siamo gli unici che possono\N girare il mondo per renderlo un posto migliore.
+Dialogue: 0,0:22:34.33,0:22:36.37,italics,Ren,0000,0000,0000,,Diventerò ancora più forte.
+Dialogue: 0,0:22:36.37,0:22:39.58,italics,Ren,0000,0000,0000,,Naofumi! Diventerò tanto forte da superarti!
+Dialogue: 0,0:22:39.82,0:22:43.72,main,Myne,0000,0000,0000,,È assurdo che venga dato un feudo\Nal Diavolo dello Scudo!
+Dialogue: 0,0:22:43.72,0:22:45.71,main,Myne,0000,0000,0000,,Non lo pensate anche voi, nobile Motoyasu?
+Dialogue: 0,0:22:45.93,0:22:47.64,top,Mot,0000,0000,0000,,Mah, non vedo il problema.
+Dialogue: 0,0:22:47.64,0:22:49.50,top,Mot,0000,0000,0000,,Andiamo a farci un giro, prossimamente.
+Dialogue: 0,0:22:49.50,0:22:51.55,top,Mot,0000,0000,0000,,Non mi spiacerebbe rivedere la cara Filo.
+Dialogue: 0,0:22:53.61,0:22:56.97,top,Mot,0000,0000,0000,,È importante tenere una mentalità un po' aperta, invero.
+Dialogue: 0,0:22:56.97,0:22:58.52,top,Myne,0000,0000,0000,,"Invero"?
+Dialogue: 0,0:22:59.24,0:23:00.69,top,Mot,0000,0000,0000,,Ma che ho detto?
+Dialogue: 0,0:23:00.69,0:23:02.76,top,Aul,0000,0000,0000,,Conto su di voi.
+Dialogue: 0,0:23:08.28,0:23:12.16,main,SM,0000,0000,0000,,L'Eroe dello Scudo\Nha fatto davvero una mossa ardita.
+Dialogue: 0,0:23:12.16,0:23:15.95,main,SM,0000,0000,0000,,Immagino che per un po'\Nnon si farà vedere da queste parti.
+Dialogue: 0,0:23:16.28,0:23:19.34,main,SM,0000,0000,0000,,Tuttavia, mi aspetto grandi cose da te.
+Dialogue: 0,0:23:19.34,0:23:24.92,main,SM,0000,0000,0000,,Sono certo che diventerai ancor di più\Nuna fonte inesauribile di guadagni per me.
+

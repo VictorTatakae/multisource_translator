@@ -1,0 +1,444 @@
+[Script Info]
+Title: [Erai-raws] Italiano
+ScaledBorderAndShadow: yes
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: main,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0015,0
+Style: top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,0010,0010,0015,0
+Style: italics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,0,2,0010,0010,0015,0
+Style: italicstop,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,0,8,0010,0010,0015,0
+Style: flashback,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: flashback italics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: flashbacktop,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,0
+Style: flashbackitalicstop,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,0
+Style: overlap,Trebuchet MS,22,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+Style: overlaptop,Trebuchet MS,22,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,0
+Style: overlap italics,Trebuchet MS,22,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+Style: doublespeak,Trebuchet MS,22,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,4,2,0010,0010,0015,0
+Style: sign_81788_789_Walking_Over_Cor,Times New Roman,20,&H00F3F4F2,&H000000FF,&H000A0A09,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0200,1
+Style: sign_3005_15_The_Records_of_t,Times New Roman,16,&H007C87A3,&H000000FF,&H005E5682,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0030,0030,0020,1
+Style: sign_1787_24_Pekkul_Kigurumi,Trebuchet MS,16,&H05FFFFFF,&H000000FF,&H4BA1B8B6,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,1,0030,0030,0020,1
+Style: sign_5878_69_The_Rising_of_th,Times New Roman,30,&H00712B7A,&H000000FF,&H00D49CD8,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0030,0030,0020,1
+Style: sign_6006_70_Episode_1__A_New,Times New Roman,16,&H00F3F4F2,&H000000FF,&H960A0A09,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,1,0030,0030,0020,1
+Style: sign_22640_194_If_a_______summo,Times New Roman,15,&H00000000,&H000000FF,&H00232E31,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0030,0030,0020,1
+Style: sign_904_11_tl_dr___don_t_ca,Arial,15,&H05212918,&H000000FF,&H19A1B8B6,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,1,0030,0030,0020,1
+Style: sign_1870_10_Illustration__Su,Georgia,8,&H05FFFFFF,&H000000FF,&H19000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,1,0030,0030,0020,1
+Style: sign_34289_276_Thank_you__,Arial,25,&H05434643,&H000000FF,&H19A1B8B6,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,9,0030,0030,0020,1
+Style: flashbackitalics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:07.49,0:00:08.64,flashback italics,Naofumi,0000,0000,0000,,Cos'ha fatto Motoyasu?
+Dialogue: 0,0:00:10.69,0:00:15.40,flashback,Mirelia,0000,0000,0000,,Pare sia partito in cerca dei suo compagni,\Nda cui si è separato dopo lo scontro con la Tartaruga.
+Dialogue: 0,0:00:15.72,0:00:21.37,flashback,Mirelia,0000,0000,0000,,Abbiamo saputo che uno di loro \Nsi trova in una città vicino a Melromarc.
+Dialogue: 0,0:00:21.65,0:00:23.04,flashback,Naofumi,0000,0000,0000,,Capisco.
+Dialogue: 0,0:00:23.56,0:00:25.99,flashback,Naofumi,0000,0000,0000,,E gli altri suoi compagni che fino hanno fatto?
+Dialogue: 0,0:00:25.99,0:00:27.97,flashback,Mirelia,0000,0000,0000,,Mi spiace, non lo sappiamo.
+Dialogue: 0,0:00:27.97,0:00:28.91,flashback,Mirelia,0000,0000,0000,,Mal...
+Dialogue: 0,0:00:30.26,0:00:33.14,flashback,Mirelia,0000,0000,0000,,Stronza, come ho già avuto modo di dirvi,
+Dialogue: 0,0:00:33.14,0:00:36.52,flashback,Mirelia,0000,0000,0000,,è stata avvistata l'ultima volta \Nvicino al confine nord.
+Dialogue: 0,0:00:36.91,0:00:39.67,flashback,Naofumi,0000,0000,0000,,Non possiamo usare\N il suo sigillo da schiava per stanarla?
+Dialogue: 0,0:00:39.67,0:00:44.47,flashback,Mirelia,0000,0000,0000,,Lo sta bloccando in qualche modo, \Nal momento è impossibile.
+Dialogue: 0,0:00:45.33,0:00:47.56,flashback,Naofumi,0000,0000,0000,,E riguardo a Ren e a Itsuki?
+Dialogue: 0,0:00:48.28,0:00:50.73,flashback,Mirelia,0000,0000,0000,,Al momento non ne sappiamo ancora nulla.
+Dialogue: 0,0:00:51.20,0:00:55.20,flashback,Mirelia,0000,0000,0000,,Tuttavia, abbiamo avuto conferma che\Ni compagni dell'Eroe della Spada
+Dialogue: 0,0:00:55.20,0:00:58.07,flashback,Mirelia,0000,0000,0000,,sono morti tutti quanti.
+Dialogue: 0,0:00:58.79,0:01:02.96,flashback,Mirelia,0000,0000,0000,,Messer Iwatani, manca pochissimo \Nal risveglio della Fenice.
+Dialogue: 0,0:01:02.96,0:01:07.91,flashback,Mirelia,0000,0000,0000,,Vi chiedo la cortesia di sfruttare l'occasione\Nper persuadere l'Eroe della Lancia.
+Dialogue: 0,0:01:11.23,0:01:13.25,main,Naofumi,0000,0000,0000,,Persuaderlo...
+Dialogue: 0,0:01:14.64,0:01:16.39,flashback italics,Naofumi,0000,0000,0000,,Chiedimelo pure quante volte vuoi.
+Dialogue: 0,0:01:16.39,0:01:18.72,flashback italics,Naofumi,0000,0000,0000,,Non ho intenzione di fare pace con quegli idioti!
+Dialogue: 0,0:01:19.32,0:01:21.87,flashback italics,Fitoria,0000,0000,0000,,Se gli Eroi si ostineranno a litigare tra loro,
+Dialogue: 0,0:01:22.60,0:01:24.31,flashback,Fitoria,0000,0000,0000,,per il bene del mondo...
+Dialogue: 0,0:01:24.86,0:01:26.65,flashback,Fitoria,0000,0000,0000,,ucciderò i Quattro Eroi Sacri.
+Dialogue: 0,0:01:32.87,0:01:36.23,main,Naofumi,0000,0000,0000,,Posso lasciare il feudo nelle mani di Eclair...
+Dialogue: 0,0:01:37.37,0:01:38.94,main,Naofumi,0000,0000,0000,,e iniziare con Motoyasu.
+Dialogue: 0,0:01:53.50,0:01:56.46,italics,Motoyasu,0000,0000,0000,,Dove siete finiti tutti?
+Dialogue: 0,0:01:57.01,0:01:59.43,italics,Motoyasu,0000,0000,0000,,Dobbiamo ricompattarci...
+Dialogue: 0,0:01:59.43,0:02:00.56,italics,Motoyasu,0000,0000,0000,,Al più presto...
+Dialogue: 0,0:02:03.35,0:02:04.31,italics,Motoyasu,0000,0000,0000,,Elena...
+Dialogue: 0,0:02:04.89,0:02:05.86,italics,Motoyasu,0000,0000,0000,,Myne...
+Dialogue: 0,0:02:14.86,0:02:24.24,sign_5878_69_The_Rising_of_th,sign,0000,0000,0000,,{\bord1\3c&HD49CD8&\3a&HC8&\shad1\4c&H000000&\4a&HC8&\c&HC1B0C9&\t(1,110,\c&HF6FFFB&)\t(235,611,\c&H643CE9&)}The Rising of the Shield Hero
+Dialogue: 0,0:03:38.65,0:03:43.82,sign_6006_70_Episode_1__A_New,Sign,0000,0000,0000,,{\blur2\fad(550,764)\3c&H0A0A09&\3a&H7D&\fscx90\pos(362,312)}Episodio 4\h\h\h\h\h\h{\fscx65}L'operazione di cattura dell'Eroe della Lancia
+Dialogue: 0,0:03:49.67,0:03:52.06,main,Elrasla,0000,0000,0000,,Yah! Yah!
+Dialogue: 0,0:03:52.06,0:03:53.59,main,Elrasla,0000,0000,0000,,Yaaah!
+Dialogue: 0,0:03:53.99,0:03:56.05,main,Elrasla,0000,0000,0000,,Mantenete il respiro regolare!
+Dialogue: 0,0:03:56.37,0:03:59.25,main,Eclair,0000,0000,0000,,Concentratevi sulla spada dall'elsa alla punta!
+Dialogue: 0,0:04:01.41,0:04:04.25,main,Studenti,0000,0000,0000,,Yah! Yah!
+Dialogue: 0,0:04:04.25,0:04:05.06,main,Studenti,0000,0000,0000,,Yah!
+Dialogue: 0,0:04:13.29,0:04:14.81,main,Studenti,0000,0000,0000,,Grazie!
+Dialogue: 0,0:04:14.81,0:04:15.98,main,Studenti,0000,0000,0000,,Non sembra male!
+Dialogue: 0,0:04:17.24,0:04:18.12,main,Studenti,0000,0000,0000,,Ok!
+Dialogue: 0,0:04:18.90,0:04:21.90,main,Semi-umano,0000,0000,0000,,Naofumi!
+Dialogue: 0,0:04:21.90,0:04:24.20,main,Semi-umana 2,0000,0000,0000,,Ehi! Devi chiamarlo "mio signore"!
+Dialogue: 0,0:04:24.62,0:04:26.67,main,Semi-umano 3,0000,0000,0000,,Prepara la colazione!
+Dialogue: 0,0:04:27.01,0:04:29.15,main,Semi-umano 4,0000,0000,0000,,Ho famissima!
+Dialogue: 0,0:04:29.80,0:04:32.39,main,Naofumi,0000,0000,0000,,Ok! Va bene, va bene!
+Dialogue: 0,0:04:32.39,0:04:34.37,main,Semi-umani,0000,0000,0000,,Evviva!
+Dialogue: 0,0:04:34.79,0:04:37.85,main,Raphtalia,0000,0000,0000,,Sembra si siano già acclimatati tutti quanti.
+Dialogue: 0,0:04:37.85,0:04:39.04,main,Melty,0000,0000,0000,,Eh, sì.
+Dialogue: 0,0:04:39.04,0:04:42.04,main,Melty,0000,0000,0000,,Grazie a questo la cinta muraria\N sarà pronta molto prima della previsto.
+Dialogue: 0,0:04:42.04,0:04:46.19,main,Melty,0000,0000,0000,,Il problema ora è trovare i fondi \Nper le spese quotidiane e per lo sviluppo del feudo.
+Dialogue: 0,0:04:46.19,0:04:47.84,main,Naofumi,0000,0000,0000,,Potremmo rivolgerci al regno.
+Dialogue: 0,0:04:47.84,0:04:49.62,main,Melty,0000,0000,0000,,Non otterremmo granché.
+Dialogue: 0,0:04:49.62,0:04:52.86,main,Melty,0000,0000,0000,,Numerose città sono attualmente\N impegnate con la ricostruzione.
+Dialogue: 0,0:04:52.86,0:04:53.76,main,Naofumi,0000,0000,0000,,Capisco.
+Dialogue: 0,0:04:57.38,0:05:01.93,main,Melty,0000,0000,0000,,A voi invece come va \Ncon il reset del livello di Sadina e di Fohl?
+Dialogue: 0,0:05:01.93,0:05:03.79,main,Naofumi,0000,0000,0000,,Già fatto.
+Dialogue: 0,0:05:03.79,0:05:07.19,main,Naofumi,0000,0000,0000,,Pare che serva loro un po' di riabilitazione \Nper compensare la perdita,
+Dialogue: 0,0:05:07.67,0:05:09.99,main,Naofumi,0000,0000,0000,,ma le cose sembrano promettenti.
+Dialogue: 0,0:05:10.51,0:05:14.94,main,Raphtalia,0000,0000,0000,,Sia la signorina Sadina che Fohl hanno lavorato sodo\N ogni giorno per raggiungere quel risultato.
+Dialogue: 0,0:05:15.40,0:05:20.78,main,Naofumi,0000,0000,0000,,A differenza delle statistiche, ciò che si è guadagnato \Nallenandosi non viene perso dopo un reset.
+Dialogue: 0,0:05:22.87,0:05:25.63,main,Naofumi,0000,0000,0000,,Ora non resta che salire di livello\N in vista dello scontro con la Fenice.
+Dialogue: 0,0:05:25.63,0:05:28.22,main,Naofumi,0000,0000,0000,,Il problema ci sarà \Nquando avranno raggiunto i loro limiti.
+Dialogue: 0,0:05:28.22,0:05:30.40,main,Raphtalia,0000,0000,0000,,Allenarsi individualmente è l'unica opzione?
+Dialogue: 0,0:05:31.24,0:05:32.89,main,Naofumi,0000,0000,0000,,Probabilmente sì.
+Dialogue: 0,0:05:32.89,0:05:35.09,main,Filo,0000,0000,0000,,È pronta la pappa?
+Dialogue: 0,0:05:35.09,0:05:37.49,main,Filo,0000,0000,0000,,Ho tanta fame!
+Dialogue: 0,0:05:37.79,0:05:41.24,main,Naofumi,0000,0000,0000,,Ci vuole ancora un pochino, \Nandate laggiù a giocare.
+Dialogue: 0,0:05:41.24,0:05:42.44,main,Filo,0000,0000,0000,,Va bene...
+Dialogue: 0,0:05:44.08,0:05:46.66,main,Filo,0000,0000,0000,,Non ci vedo più dalla fame...
+Dialogue: 0,0:05:56.85,0:05:58.54,main,Sadina,0000,0000,0000,,Accidenti!
+Dialogue: 0,0:05:58.80,0:06:02.52,main,Sadina,0000,0000,0000,,Ma quanta bella roba che c'è, \Npotrei mangiarmi tutto!
+Dialogue: 0,0:06:02.97,0:06:04.99,main,Naofumi,0000,0000,0000,,È troppo presto per iniziare ad alcolizzarsi.
+Dialogue: 0,0:06:04.99,0:06:06.25,main,Sadina,0000,0000,0000,,Guarda che lo so!
+Dialogue: 0,0:06:13.37,0:06:16.03,main,Naofumi,0000,0000,0000,,E tu chi saresti?
+Dialogue: 0,0:06:16.41,0:06:17.96,main,S'yne,0000,0000,0000,,Mi {\i1}c{\fs14}h{\fs16}i{\fs26}a{\fs20}m{\fs22\i0}o S'yne.
+Dialogue: 0,0:06:21.55,0:06:23.39,main,Filo,0000,0000,0000,,Sei la sorellona clown, vero?
+Dialogue: 0,0:06:23.75,0:06:24.67,main,Raphtalia,0000,0000,0000,,Clown?
+Dialogue: 0,0:06:24.67,0:06:26.11,main,Naofumi,0000,0000,0000,,La conosci, Filo?
+Dialogue: 0,0:06:26.46,0:06:29.01,main,Filo,0000,0000,0000,,L'hai incontrata anche tu, padroncino!
+Dialogue: 0,0:06:29.01,0:06:30.58,main,S'yne,0000,0000,0000,,Così dovresti {\i1}c{\fs14}a{\fs16}p{\fs26}i{\fs20}r{\i0\fs22}e.
+Dialogue: 0,0:06:32.86,0:06:34.31,main,Naofumi,0000,0000,0000,,Murder Clown?!
+Dialogue: 0,0:06:34.31,0:06:35.11,main,Naofumi,0000,0000,0000,,Come puoi essere qui?
+Dialogue: 0,0:06:35.65,0:06:36.45,main,S'yne,0000,0000,0000,,Ho camminato?
+Dialogue: 0,0:06:36.45,0:06:38.17,main,Naofumi,0000,0000,0000,,Non ti ho chiesto come hai fatto ad arrivare!
+Dialogue: 0,0:06:38.49,0:06:40.30,main,Filo,0000,0000,0000,,Sei venuta a mangiare la pappa?
+Dialogue: 0,0:06:40.30,0:06:40.88,main,S'yne,0000,0000,0000,,Sì.
+Dialogue: 0,0:06:40.88,0:06:43.81,main,Naofumi,0000,0000,0000,,Mettiamo le cose in chiaro,\N questo non è cibo gratis.
+Dialogue: 0,0:06:43.81,0:06:45.46,main,Naofumi,0000,0000,0000,,È il pasto degli abitanti.
+Dialogue: 0,0:06:45.46,0:06:46.34,main,S'yne,0000,0000,0000,,D'accordo.
+Dialogue: 0,0:06:46.68,0:06:48.92,main,S'yne,0000,0000,0000,,In tal caso... {\i1}t{\fs26}i{\fs16}e{\fs20}n{\fs22\i0}i.
+Dialogue: 0,0:06:51.66,0:06:54.40,main,Naofumi,0000,0000,0000,,Non è questione di soldi.
+Dialogue: 0,0:06:54.40,0:06:55.97,main,Naofumi,0000,0000,0000,,Ciò che intendo dire...
+Dialogue: 0,0:06:57.30,0:06:58.97,main,Naofumi,0000,0000,0000,,Vattene dal villaggio e basta!
+Dialogue: 0,0:06:59.35,0:07:01.85,main,S'yne,0000,0000,0000,,Anche se ho {\i1}p{\fs14}r{\fs16}o{\fs26}t{\fs24}e{\fs18}t{\fs20}t{\fs22\i0}o gli altri {\i1}d{\fs16}a{\fs26}g{\fs20}l{\fs22\i0}i schiavisti?
+Dialogue: 0,0:07:02.18,0:07:03.22,main,S'yne,0000,0000,0000,,Perché?
+Dialogue: 0,0:07:03.22,0:07:04.47,main,Raphtalia,0000,0000,0000,,Signor Naofumi...
+Dialogue: 0,0:07:04.47,0:07:05.21,main,Naofumi,0000,0000,0000,,Scordatelo.
+Dialogue: 0,0:07:05.21,0:07:06.33,main,Naofumi,0000,0000,0000,,Non posso fidarmi.
+Dialogue: 0,0:07:07.58,0:07:08.63,main,S'yne,0000,0000,0000,,Capisco...
+Dialogue: 0,0:07:35.27,0:07:36.67,main,Naofumi,0000,0000,0000,,Ah, Filo.
+Dialogue: 0,0:07:36.67,0:07:38.27,main,Naofumi,0000,0000,0000,,Ho buone notizie per te.
+Dialogue: 0,0:07:38.55,0:07:40.97,main,Naofumi,0000,0000,0000,,Ma prima facciamo colazione.
+Dialogue: 0,0:07:42.16,0:07:45.03,main,Filo,0000,0000,0000,,Carro, carro, carro, carro, carro!
+Dialogue: 0,0:07:45.75,0:07:47.65,main,Filo,0000,0000,0000,,Il mio carro!
+Dialogue: 0,0:07:48.91,0:07:51.11,main,Filo,0000,0000,0000,,Evviva, evviva!
+Dialogue: 0,0:07:52.15,0:07:53.07,main,Naofumi,0000,0000,0000,,Bene!
+Dialogue: 0,0:07:53.35,0:07:55.25,main,Naofumi,0000,0000,0000,,Voi pensate a salire di livello.
+Dialogue: 0,0:07:55.25,0:07:56.46,main,Fohl,0000,0000,0000,,Sì, sì!
+Dialogue: 0,0:07:56.46,0:07:57.68,main,Sadina,0000,0000,0000,,Certamente!
+Dialogue: 0,0:07:57.68,0:07:59.60,main,Sadina,0000,0000,0000,,Farò del mio meglio!
+Dialogue: 0,0:08:00.35,0:08:03.52,main,Elrasla,0000,0000,0000,,Tu invece ti allenerai con me,\N Rishia, mia allieva.
+Dialogue: 0,0:08:04.13,0:08:05.58,main,Eclair,0000,0000,0000,,Darò una mano anche io.
+Dialogue: 0,0:08:07.41,0:08:10.71,main,Naofumi,0000,0000,0000,,Non accogliete nel villaggio \Ngente sospetta, mentre sono via.
+Dialogue: 0,0:08:11.08,0:08:12.48,main,Melty,0000,0000,0000,,Sì, lo sappiamo.
+Dialogue: 0,0:08:12.48,0:08:13.39,main,Naofumi,0000,0000,0000,,Andiamo.
+Dialogue: 0,0:08:13.39,0:08:14.49,main,Filo,0000,0000,0000,,Agli ordini!
+Dialogue: 0,0:08:14.49,0:08:15.70,main,Tutti,0000,0000,0000,,Fate buon viaggio!
+Dialogue: 0,0:08:15.13,0:08:16.32,top,Tutti,0000,0000,0000,,Divertitevi!
+Dialogue: 0,0:08:15.82,0:08:17.42,main,Raphtalia,0000,0000,0000,,A presto!
+Dialogue: 0,0:08:25.05,0:08:28.58,main,Raphtalia,0000,0000,0000,,Era da parecchio che \Nnon viaggiavamo soltanto noi tre.
+Dialogue: 0,0:08:28.58,0:08:30.84,main,Raphtalia,0000,0000,0000,,Mi tornano in mente i primi tempi.
+Dialogue: 0,0:08:30.84,0:08:31.81,main,Naofumi,0000,0000,0000,,Hai ragione.
+Dialogue: 0,0:08:32.22,0:08:34.58,main,Naofumi,0000,0000,0000,,Al ritorno potremmo commerciare un po'.
+Dialogue: 0,0:08:34.58,0:08:35.87,main,Filo/Raphtalia,0000,0000,0000,,Va bene!
+Dialogue: 0,0:08:44.54,0:08:46.90,main,Elena,0000,0000,0000,,Come ho fatto a ridurmi così?
+Dialogue: 0,0:08:58.88,0:09:00.02,main,Raphtalia,0000,0000,0000,,Guarda...
+Dialogue: 0,0:09:01.24,0:09:02.22,main,Naofumi,0000,0000,0000,,Lo so.
+Dialogue: 0,0:09:02.63,0:09:05.18,main,Naofumi,0000,0000,0000,,Ma ora dobbiamo pensare agli Eroi Sacri.
+Dialogue: 0,0:09:05.64,0:09:08.40,main,Cittadino,0000,0000,0000,,Ah, in tal caso provate nella strada laggiù.
+Dialogue: 0,0:09:08.76,0:09:10.16,main,Raphtalia,0000,0000,0000,,La ringrazio molto.
+Dialogue: 0,0:09:10.16,0:09:13.01,main,Cittadino,0000,0000,0000,,Di nulla. Potreste anche andare\N in una delle taverne di periferia.
+Dialogue: 0,0:09:13.01,0:09:15.03,main,Cittadino,0000,0000,0000,,Ho visto un tipo che sembrava un eroe.
+Dialogue: 0,0:09:15.03,0:09:15.91,main,Naofumi,0000,0000,0000,,Grazie.
+Dialogue: 0,0:09:19.07,0:09:20.82,main,Raphtalia,0000,0000,0000,,Dovrebbe essere da queste parti.
+Dialogue: 0,0:09:21.81,0:09:24.07,main,Motoyasu,0000,0000,0000,,Elena! Sei ancora viva!
+Dialogue: 0,0:09:24.40,0:09:26.76,main,Motoyasu,0000,0000,0000,,Meno male! \NTemevo non ti avrei più rivista!
+Dialogue: 0,0:09:26.76,0:09:29.09,main,Elena,0000,0000,0000,,Ma guarda, il valoroso Eroe della Lancia.
+Dialogue: 0,0:09:29.09,0:09:30.79,main,Motoyasu,0000,0000,0000,,M-Ma che hai?
+Dialogue: 0,0:09:31.08,0:09:32.51,main,Elena,0000,0000,0000,,Non saprei come rispondere.
+Dialogue: 0,0:09:32.82,0:09:34.13,main,Motoyasu,0000,0000,0000,,Ascolta, Elena...
+Dialogue: 0,0:09:34.13,0:09:36.95,main,Motoyasu,0000,0000,0000,,Abbiamo viaggiato in lungo e in largo, ricordi?
+Dialogue: 0,0:09:36.95,0:09:39.54,main,Motoyasu,0000,0000,0000,,Ripartiamo insieme per salvare il mondo, ti va?
+Dialogue: 0,0:09:39.54,0:09:41.34,main,Elena,0000,0000,0000,,Mi spiace, ma non se ne parla.
+Dialogue: 0,0:09:42.25,0:09:44.76,main,Elena,0000,0000,0000,,Devo occuparmi dell'attività di famiglia.
+Dialogue: 0,0:09:44.76,0:09:45.81,main,Elena,0000,0000,0000,,Buona giornata.
+Dialogue: 0,0:09:48.13,0:09:51.03,main,Elena,0000,0000,0000,,Recatevi alla taverna, se cercate dei compagni.
+Dialogue: 0,0:09:51.03,0:09:52.89,main,Motoyasu,0000,0000,0000,,No, io voglio te...
+Dialogue: 0,0:09:52.89,0:09:56.52,main,Elena,0000,0000,0000,,Messer Motoyasu... \NAnzi, valoroso Eroe della Lancia...
+Dialogue: 0,0:09:56.52,0:09:59.49,main,Elena,0000,0000,0000,,Non ne posso più di viaggiare con voi.
+Dialogue: 0,0:09:59.49,0:10:00.74,main,Motoyasu,0000,0000,0000,,Ma cosa...
+Dialogue: 0,0:10:00.74,0:10:04.28,main,Elena,0000,0000,0000,,I vostri giorni di fama e ricchezza\N ormai sono storia passata.
+Dialogue: 0,0:10:04.28,0:10:06.07,main,Elena,0000,0000,0000,,Sapete cosa siete in questo momento?
+Dialogue: 0,0:10:06.07,0:10:08.12,main,Motoyasu,0000,0000,0000,,Io... sono un eroe...
+Dialogue: 0,0:10:08.12,0:10:10.12,main,Elena,0000,0000,0000,,Siete in disgrazia.
+Dialogue: 0,0:10:10.12,0:10:12.84,main,Elena,0000,0000,0000,,Se volete viaggiare con me, dovete affermarvi.
+Dialogue: 0,0:10:12.84,0:10:14.70,main,Elena,0000,0000,0000,,Proprio come l'Eroe dello Scudo.
+Dialogue: 0,0:10:21.23,0:10:22.83,main,Motoyasu,0000,0000,0000,,N-Naofumi?!
+Dialogue: 0,0:10:22.83,0:10:25.13,main,Naofumi,0000,0000,0000,,Finalmente ti abbiamo trovato, Motoyasu.
+Dialogue: 0,0:10:28.66,0:10:30.27,main,Naofumi,0000,0000,0000,,Ehi, fermo!
+Dialogue: 0,0:10:30.27,0:10:31.65,main,Naofumi,0000,0000,0000,,Ascolta ciò che ho da dirti!
+Dialogue: 0,0:10:31.99,0:10:33.19,main,Naofumi,0000,0000,0000,,Motoyasu!
+Dialogue: 0,0:10:38.25,0:10:39.17,main,Naofumi,0000,0000,0000,,Merda...
+Dialogue: 0,0:10:40.25,0:10:42.13,main,Raphtalia,0000,0000,0000,,Dov'è andato?
+Dialogue: 0,0:10:42.13,0:10:43.66,main,Naofumi,0000,0000,0000,,Non ne ho idea.
+Dialogue: 0,0:10:43.66,0:10:46.65,main,Naofumi,0000,0000,0000,,Dunque... \NÈ da una vita che non ci parliamo.
+Dialogue: 0,0:10:52.70,0:10:54.87,main,Elena,0000,0000,0000,,Ovviamente offrirete voi, vero?
+Dialogue: 0,0:10:54.87,0:10:57.34,main,Naofumi,0000,0000,0000,,In cambio però devi dirci tutto.
+Dialogue: 0,0:10:57.67,0:10:59.15,main,Elena,0000,0000,0000,,D'accordo.
+Dialogue: 0,0:11:01.14,0:11:05.82,main,Elena,0000,0000,0000,,Messer Motoyasu si è recato \Ndallo Spirito Tartaruga con l'intento di anticiparvi.
+Dialogue: 0,0:11:13.64,0:11:14.72,flashback,Motoyasu,0000,0000,0000,,Non dovete scappare!
+Dialogue: 0,0:11:14.72,0:11:17.69,flashback,Motoyasu,0000,0000,0000,,Io, l'Eroe della Lancia,\N farò fuori quella bestia in un attimo!
+Dialogue: 0,0:11:18.11,0:11:22.33,flashback,Motoyasu,0000,0000,0000,,Imprimetevi bene in mente \Nquanto io sia più forte dell'Eroe dello Scudo!
+Dialogue: 0,0:11:22.33,0:11:22.90,flashback,Motoyasu's Party,0000,0000,0000,,Giusto!
+Dialogue: 0,0:11:23.38,0:11:24.50,flashback,Motoyasu,0000,0000,0000,,Andiamo!
+Dialogue: 0,0:11:24.86,0:11:26.34,flashback,Myne,0000,0000,0000,,Zweit Hellfire!
+Dialogue: 0,0:11:32.94,0:11:34.97,flashback,Motoyasu,0000,0000,0000,,Prendi, prendi, prendi, prendi!
+Dialogue: 0,0:11:35.36,0:11:35.99,flashback,Motoyasu,0000,0000,0000,,E hop!
+Dialogue: 0,0:11:43.26,0:11:44.13,flashback,Motoyasu,0000,0000,0000,,Preparati!
+Dialogue: 0,0:11:44.57,0:11:46.83,flashback,Motoyasu,0000,0000,0000,,Lancia del Lampo!
+Dialogue: 0,0:11:55.02,0:11:56.07,flashback,Motoyasu,0000,0000,0000,,M-Ma che...
+Dialogue: 0,0:11:56.07,0:11:57.15,flashback,Elena,0000,0000,0000,,Messer Motoyasu!
+Dialogue: 0,0:11:57.15,0:11:58.11,flashback,Motoyasu,0000,0000,0000,,A-Ah, sì!
+Dialogue: 0,0:11:58.48,0:11:59.70,flashback,Motoyasu,0000,0000,0000,,Lancia Meteoritica!
+Dialogue: 0,0:12:00.83,0:12:03.08,flashback,Motoyasu,0000,0000,0000,,Lightning Spear!
+Dialogue: 0,0:12:06.27,0:12:07.12,flashback,Myne,0000,0000,0000,,Sentite...
+Dialogue: 0,0:12:07.75,0:12:09.91,flashback,Myne,0000,0000,0000,,Non sembra... molto...
+Dialogue: 0,0:12:13.93,0:12:15.33,flashback,Motoyasu,0000,0000,0000,,M-Maledetto!
+Dialogue: 0,0:12:16.85,0:12:20.04,main,Elena,0000,0000,0000,,Ho scelto proprio\N la persona sbagliata da ingraziarmi.
+Dialogue: 0,0:12:20.50,0:12:23.77,main,Elena,0000,0000,0000,,Ah, per vostra informazioni, \Narrestarmi non servirà a nulla.
+Dialogue: 0,0:12:23.77,0:12:26.35,main,Elena,0000,0000,0000,,Ho già riferito tutto quanto a palazzo.
+Dialogue: 0,0:12:26.98,0:12:29.36,main,Elena,0000,0000,0000,,Che volete? Questo è tutto ciò che so.
+Dialogue: 0,0:12:29.36,0:12:31.22,main,Naofumi,0000,0000,0000,,Voglio sapere un'altra cosa.
+Dialogue: 0,0:12:31.53,0:12:33.67,main,Naofumi,0000,0000,0000,,L'ubicazione delle taverne di questa città.
+Dialogue: 0,0:12:36.92,0:12:38.06,main,BG,0000,0000,0000,,Veramente?
+Dialogue: 0,0:12:39.30,0:12:40.61,main,BG,0000,0000,0000,,Sembra squisito!
+Dialogue: 0,0:12:42.12,0:12:43.56,main,BG,0000,0000,0000,,Mi scusi!
+Dialogue: 0,0:12:53.97,0:12:55.15,main,Ren,0000,0000,0000,,Naofumi...
+Dialogue: 0,0:12:56.66,0:12:58.87,main,Naofumi,0000,0000,0000,,Ne è passato di tempo, Ren.
+Dialogue: 0,0:13:00.53,0:13:01.85,main,Naofumi,0000,0000,0000,,No, aspetta!
+Dialogue: 0,0:13:01.85,0:13:04.80,main,Naofumi,0000,0000,0000,,Non sono certo venuto qui per catturarti.
+Dialogue: 0,0:13:07.05,0:13:08.81,main,Naofumi,0000,0000,0000,,Raphtalia, Filo...
+Dialogue: 0,0:13:08.81,0:13:11.49,main,Naofumi,0000,0000,0000,,Vi spiacerebbe cercare Motoyasu al posto mio?
+Dialogue: 0,0:13:11.49,0:13:12.51,main,Raphtalia,0000,0000,0000,,Ma...
+Dialogue: 0,0:13:12.86,0:13:14.36,main,Naofumi,0000,0000,0000,,Lasciateci soli per un po'.
+Dialogue: 0,0:13:14.36,0:13:15.88,main,Raphtalia,0000,0000,0000,,D'accordo.
+Dialogue: 0,0:13:15.88,0:13:16.98,main,Filo,0000,0000,0000,,Va bene.
+Dialogue: 0,0:13:20.92,0:13:22.79,main,Naofumi,0000,0000,0000,,Intanto sediamoci, che dici?
+Dialogue: 0,0:13:26.20,0:13:28.55,main,Naofumi,0000,0000,0000,,Poco fa ho incontrato Motoyasu.
+Dialogue: 0,0:13:28.55,0:13:31.36,main,Naofumi,0000,0000,0000,,Pare sia venuto in questa città\N per incontrare una sua compagna.
+Dialogue: 0,0:13:31.36,0:13:33.91,main,Naofumi,0000,0000,0000,,Ma se l'è filata prima che potessimo parlare.
+Dialogue: 0,0:13:33.91,0:13:35.07,main,Ren,0000,0000,0000,,Capisco.
+Dialogue: 0,0:13:35.07,0:13:36.58,main,Ren,0000,0000,0000,,Allora i suo compagni sono vivi.
+Dialogue: 0,0:13:37.02,0:13:38.15,main,Naofumi,0000,0000,0000,,Ho saputo.
+Dialogue: 0,0:13:38.15,0:13:39.29,main,Naofumi,0000,0000,0000,,I tuoi compagni...
+Dialogue: 0,0:13:39.56,0:13:41.86,main,Ren,0000,0000,0000,,Sì. Sono tutti morti.
+Dialogue: 0,0:13:47.10,0:13:50.25,main,Ren,0000,0000,0000,,Sono stato sconfitto perché loro erano deboli.
+Dialogue: 0,0:13:50.25,0:13:51.64,main,Ren,0000,0000,0000,,Non è colpa mia.
+Dialogue: 0,0:13:54.16,0:13:56.43,main,Ren,0000,0000,0000,,Io non c'entro! \NNon ho commesso sbagli!
+Dialogue: 0,0:13:57.91,0:14:01.09,main,Naofumi,0000,0000,0000,,Ren, ciò che è accaduto al tuo gruppo \Nè una vera disgrazia,
+Dialogue: 0,0:14:01.09,0:14:03.52,main,Naofumi,0000,0000,0000,,ma tu puoi ancora combattere.
+Dialogue: 0,0:14:03.52,0:14:06.46,main,Naofumi,0000,0000,0000,,Non c'è molto tempo\Nprima che la Fenice si liberi!
+Dialogue: 0,0:14:06.77,0:14:10.42,main,Naofumi,0000,0000,0000,,Stavolta dobbiamo affrontarla \Ntutti e quattro insieme.
+Dialogue: 0,0:14:10.42,0:14:12.53,main,Naofumi,0000,0000,0000,,Ti prego, dammi una mano.
+Dialogue: 0,0:14:13.00,0:14:14.26,main,Ren,0000,0000,0000,,D'accordo.
+Dialogue: 0,0:14:16.93,0:14:19.54,main,Naofumi,0000,0000,0000,,Andiamo subito al punto e parliamo della Fenice.
+Dialogue: 0,0:14:19.54,0:14:20.54,main,Naofumi,0000,0000,0000,,Il tempo...
+Dialogue: 0,0:14:20.54,0:14:23.50,main,Myne,0000,0000,0000,,Non dovete fidarvi del Diavolo dello Scudo!
+Dialogue: 0,0:14:24.77,0:14:25.73,main,Naofumi,0000,0000,0000,,Stronza!
+Dialogue: 0,0:14:26.02,0:14:30.68,main,Myne,0000,0000,0000,,Avevate detto di potervi fidare \Nunicamente di me, messer Ren!
+Dialogue: 0,0:14:31.02,0:14:33.54,main,Ren,0000,0000,0000,,Non ho mai detto nulla di simile...
+Dialogue: 0,0:14:33.54,0:14:35.97,main,Ren,0000,0000,0000,,E Motoyasu sta ancora cercando i suoi compagni.
+Dialogue: 0,0:14:35.97,0:14:38.70,main,Myne,0000,0000,0000,,La Lancia non ha la stoffa dell'eroe!
+Dialogue: 0,0:14:38.70,0:14:40.37,main,Myne,0000,0000,0000,,Credevo di avervelo detto.
+Dialogue: 0,0:14:40.37,0:14:43.18,main,Myne,0000,0000,0000,,Dal primo istante in cui\N ho posato lo sguardo su di voi,
+Dialogue: 0,0:14:43.18,0:14:46.04,main,Myne,0000,0000,0000,,mi sono convinta che siete voi \Nl'eroe che salverà questo mondo.
+Dialogue: 0,0:14:46.04,0:14:48.87,main,Myne,0000,0000,0000,,Inoltre, l'Eroe della Lancia \Nmi ha presa con la forza,
+Dialogue: 0,0:14:48.87,0:14:50.78,main,Myne,0000,0000,0000,,proprio come l'Eroe dello Scudo...
+Dialogue: 0,0:14:50.78,0:14:52.74,main,Ren,0000,0000,0000,,Quel vile di Motoyasu...
+Dialogue: 0,0:14:52.98,0:14:56.88,main,Naofumi,0000,0000,0000,,E dai, Ren! Non dirmi che credi \Nalle parole di questa tizia!
+Dialogue: 0,0:14:56.88,0:14:58.47,main,Naofumi,0000,0000,0000,,Hai assistito al processo a palazzo!
+Dialogue: 0,0:14:58.47,0:15:01.46,main,Myne,0000,0000,0000,,Smettila! \NVuoi farmi di nuovo provare vergogna?
+Dialogue: 0,0:15:01.72,0:15:06.56,main,Myne,0000,0000,0000,,Messer Ren, quel processo era una farsa,\Nserviva a contestare il mio diritto di salire al trono!
+Dialogue: 0,0:15:06.56,0:15:11.30,main,Myne,0000,0000,0000,,Mia madre si è alleata\Ncon il deplorevole Scudo al fine di umiliarmi,
+Dialogue: 0,0:15:11.30,0:15:14.51,main,Myne,0000,0000,0000,,così che Melty, la sua marionetta, \Npotesse ereditare la corona!
+Dialogue: 0,0:15:16.28,0:15:18.53,main,Myne,0000,0000,0000,,Inoltre, a manovrare lo Spirito Tartaruga
+Dialogue: 0,0:15:18.53,0:15:22.57,main,Myne,0000,0000,0000,,per guadagnarsi la fiducia del popolo, \Nal prezzo delle vite dei vostri compagni,
+Dialogue: 0,0:15:22.57,0:15:25.37,main,Myne,0000,0000,0000,,è stato il Diavolo dello Scudo, è tutta opera sua!
+Dialogue: 0,0:15:25.83,0:15:27.08,main,Naofumi,0000,0000,0000,,Maledetta...
+Dialogue: 0,0:15:27.08,0:15:28.82,main,Ren,0000,0000,0000,,È... È la verità?
+Dialogue: 0,0:15:28.82,0:15:29.72,main,Naofumi,0000,0000,0000,,Ehi, Ren!
+Dialogue: 0,0:15:29.72,0:15:31.53,main,Myne,0000,0000,0000,,Non vi sto affatto mentendo.
+Dialogue: 0,0:15:31.82,0:15:35.05,main,Myne,0000,0000,0000,,Ne è prova il fatto che \Nil mio sigillo da schiava non sia attivato.
+Dialogue: 0,0:15:36.47,0:15:37.99,main,Naofumi,0000,0000,0000,,Com'è possibile?!
+Dialogue: 0,0:15:38.43,0:15:40.94,main,Myne,0000,0000,0000,,Ora finalmente vi fidate di me?
+Dialogue: 0,0:15:40.94,0:15:41.71,main,Ren,0000,0000,0000,,Io...
+Dialogue: 0,0:15:44.37,0:15:47.69,main,Myne,0000,0000,0000,,Tengo a voi più di chiunque altro.
+Dialogue: 0,0:15:47.69,0:15:51.05,main,Myne,0000,0000,0000,,Anche se il mondo intero\N dovesse darvi del criminale,
+Dialogue: 0,0:15:51.05,0:15:52.54,main,Myne,0000,0000,0000,,io crederò in voi.
+Dialogue: 0,0:15:52.54,0:15:55.78,main,Myne,0000,0000,0000,,Sarò convinta che combattiate\N per il bene del mondo.
+Dialogue: 0,0:15:57.80,0:15:59.15,italics,Naofumi,0000,0000,0000,,Che stronza...
+Dialogue: 0,0:16:04.37,0:16:08.80,main,Myne,0000,0000,0000,,Anche se voi non credete più a nessuno, \Nio credo in voi.
+Dialogue: 0,0:16:08.80,0:16:09.75,main,Myne,0000,0000,0000,,Credo in voi, messer Ren...
+Dialogue: 0,0:16:09.75,0:16:12.24,main,Myne,0000,0000,0000,,Anzi, valoroso Eroe della Spada!
+Dialogue: 0,0:16:12.59,0:16:13.71,main,Naofumi,0000,0000,0000,,Basta con le stronzate!
+Dialogue: 0,0:16:13.25,0:16:14.33,overlap,Motoyasu,0000,0000,0000,,Fermi tutti!
+Dialogue: 0,0:16:14.96,0:16:16.39,main,Naofumi,0000,0000,0000,,Motoyasu?!
+Dialogue: 0,0:16:17.09,0:16:18.70,main,Motoyasu,0000,0000,0000,,Perché sei insieme a Ren?
+Dialogue: 0,0:16:18.70,0:16:20.74,main,Motoyasu,0000,0000,0000,,Ti ho cercata per tutto questo tempo!
+Dialogue: 0,0:16:21.05,0:16:22.95,main,Motoyasu,0000,0000,0000,,Myne... C-Cioè, Sgualdrina!
+Dialogue: 0,0:16:22.95,0:16:25.90,main,Mune,0000,0000,0000,,Messer Ren, avete udito le sue parole?
+Dialogue: 0,0:16:25.90,0:16:28.79,main,Mune,0000,0000,0000,,Ha detto che mi ha cercata tutto il tempo \Ne poi mi ha chiamato sgualdrina!
+Dialogue: 0,0:16:29.42,0:16:31.82,main,Mune,0000,0000,0000,,È la prova che ogni notte si approfittava di me!
+Dialogue: 0,0:16:31.82,0:16:35.29,main,Mune,0000,0000,0000,,Diceva che avrebbe ucciso mio padre, \Nse mi fossi rifiutata!
+Dialogue: 0,0:16:35.29,0:16:36.43,main,Motoyasu,0000,0000,0000,,Non mentire!
+Dialogue: 0,0:16:36.70,0:16:38.19,main,Ren,0000,0000,0000,,L'hai fatto davvero?
+Dialogue: 0,0:16:38.19,0:16:40.66,main,Motoyasu,0000,0000,0000,,No, Ren! \NSgualdrina ti sta mentendo!
+Dialogue: 0,0:16:40.66,0:16:41.65,main,Motoyasu,0000,0000,0000,,Devi credermi!
+Dialogue: 0,0:16:41.65,0:16:43.09,main,Ren,0000,0000,0000,,E come potrei farlo?!
+Dialogue: 0,0:16:43.31,0:16:44.76,main,Motoyasu,0000,0000,0000,,Ascoltami, Ren!
+Dialogue: 0,0:16:43.31,0:16:46.11,flashback italics,Myne,0000,0000,0000,,... e mi ha strappato di dosso i vestiti!
+Dialogue: 0,0:16:43.99,0:16:47.57,flashbackitalicstop,Motoyasu,0000,0000,0000,,Se lei non mi avesse chiesto \Ndi attendere il mattino e chiamare i cavalieri,
+Dialogue: 0,0:16:44.76,0:16:47.94,main,Motoyasu,0000,0000,0000,,Non le ho fatto nulla! Non l'ho mai minacciata!
+Dialogue: 0,0:16:47.57,0:16:50.12,flashbackitalicstop,Motoyasu,0000,0000,0000,,ti avrei fatto a pezzi con le mie stesse mani!
+Dialogue: 0,0:16:48.43,0:16:52.84,flashback italics,Ren,0000,0000,0000,,Intendi scappare non appena \Nle cose si mettono male?
+Dialogue: 0,0:16:52.40,0:16:54.07,top,Motoyasu,0000,0000,0000,,Come Eroe della Lancia, io...
+Dialogue: 0,0:16:52.84,0:16:54.07,flashback italics,Ren,0000,0000,0000,,Fai proprio schifo.
+Dialogue: 0,0:16:56.55,0:16:58.24,main,Naofumi,0000,0000,0000,,Sono allibito.
+Dialogue: 0,0:16:58.24,0:17:01.63,main,Naofumi,0000,0000,0000,,Stento a credere a quante menzogne \Nescono dalla tua bocca, Stronza.
+Dialogue: 0,0:17:01.63,0:17:03.39,main,Ren,0000,0000,0000,,N-Non ti avvicinare a Myne!
+Dialogue: 0,0:17:03.39,0:17:07.74,main,Naofumi,0000,0000,0000,,Ehi, Ren. Rifletti molto bene \Nsu chi sia più affidabile tra me e lei.
+Dialogue: 0,0:17:08.04,0:17:09.11,main,Ren,0000,0000,0000,,Taci!
+Dialogue: 0,0:17:09.11,0:17:12.64,main,Ren,0000,0000,0000,,Myne ha ragione, c'eri tu dietro a tutto quanto!
+Dialogue: 0,0:17:12.64,0:17:16.18,main,Ren,0000,0000,0000,,Sei tu il motivo per cui i miei compagni \Nsono morti e per cui danno la colpa a me!
+Dialogue: 0,0:17:16.18,0:17:17.72,main,Ren,0000,0000,0000,,È tutta colpa tua, Naofumi!
+Dialogue: 0,0:17:20.34,0:17:22.83,main,Naofumi,0000,0000,0000,,Capisco, ora è tutto chiaro.
+Dialogue: 0,0:17:22.83,0:17:26.41,main,Naofumi,0000,0000,0000,,Se è così che vuoi metterla, \Nlascia che anch'io mi tolga qualche sassolino.
+Dialogue: 0,0:17:26.41,0:17:28.21,main,Naofumi,0000,0000,0000,,Sai perché i tuoi compagni sono morti?
+Dialogue: 0,0:17:28.21,0:17:30.61,main,Naofumi,0000,0000,0000,,Perché consideri questa storia\N come un videogioco!
+Dialogue: 0,0:17:30.61,0:17:31.36,main,Ren,0000,0000,0000,,Cosa?!
+Dialogue: 0,0:17:31.58,0:17:33.32,main,Naofumi,0000,0000,0000,,Non hai fatto nulla di male?
+Dialogue: 0,0:17:33.32,0:17:36.31,main,Naofumi,0000,0000,0000,,Certo, è molto più semplice \Ndare la colpa a qualcun altro!
+Dialogue: 0,0:17:36.60,0:17:38.59,main,Naofumi,0000,0000,0000,,Qui non siamo dentro a un videogioco.
+Dialogue: 0,0:17:38.59,0:17:41.37,main,Naofumi,0000,0000,0000,,Hai trovato delle persone \Nche credevano in te e ti hanno seguito.
+Dialogue: 0,0:17:41.37,0:17:42.24,main,Naofumi,0000,0000,0000,,E tu...
+Dialogue: 0,0:17:42.96,0:17:46.72,main,Naofumi,0000,0000,0000,,Al momento non sei un fallimento come eroe, \Nma proprio come essere umano!
+Dialogue: 0,0:17:47.85,0:17:50.81,main,Ren,0000,0000,0000,,Ti sbagli! Io non... \NNon ho fatto nulla di male!
+Dialogue: 0,0:17:50.81,0:17:53.92,main,Myne,0000,0000,0000,,Messer Ren! Non dovete farvi ingannare\N dalle parole del Diavolo dello Scudo!
+Dialogue: 0,0:17:53.92,0:17:55.17,main,Naofumi,0000,0000,0000,,Stanne fuori, Stronza!
+Dialogue: 0,0:17:55.17,0:17:56.67,main,Naofumi,0000,0000,0000,,Chiudi il becco, se non vuoi morire!
+Dialogue: 0,0:17:57.70,0:18:00.42,main,Naofumi,0000,0000,0000,,Ormai dovresti aver capito tutto, no?
+Dialogue: 0,0:18:00.81,0:18:05.38,main,Naofumi,0000,0000,0000,,Dovresti sapere cosa fare, \Nma rifiuti di ammettere i tuoi errori e giri la faccia!
+Dialogue: 0,0:18:05.38,0:18:06.49,main,Naofumi,0000,0000,0000,,Mi sbaglio, forse?
+Dialogue: 0,0:18:06.49,0:18:07.38,main,Ren,0000,0000,0000,,Taci!
+Dialogue: 0,0:18:07.38,0:18:08.34,main,Ren,0000,0000,0000,,Chiudi la bocca!
+Dialogue: 0,0:18:08.34,0:18:09.97,main,Naofumi,0000,0000,0000,,Te lo ripeterò all'infinito!
+Dialogue: 0,0:18:09.97,0:18:14.34,main,Naofumi,0000,0000,0000,,Dovresti sapere benissimo cosa devi fare ora!
+Dialogue: 0,0:18:14.34,0:18:19.24,main,Naofumi,0000,0000,0000,,E posso quantomeno assicurarti che \Nnon devi dare retta alle parole di quella merda umana.
+Dialogue: 0,0:18:19.66,0:18:21.53,main,Ren,0000,0000,0000,,Taci!
+Dialogue: 0,0:18:24.63,0:18:26.61,main,Ren,0000,0000,0000,,Non è colpa mia...
+Dialogue: 0,0:18:26.61,0:18:28.09,main,Ren,0000,0000,0000,,Io non c'entro!
+Dialogue: 0,0:18:28.34,0:18:30.69,main,Naofumi,0000,0000,0000,,Vuoi usare un'abilità in un posto del genere?!
+Dialogue: 0,0:18:34.57,0:18:38.59,main,Ren,0000,0000,0000,,Combatterò per Myne... \Nper la persona che crede in me!
+Dialogue: 0,0:18:38.59,0:18:39.22,main,Naofumi,0000,0000,0000,,Fermo!
+Dialogue: 0,0:18:39.56,0:18:41.04,main,Ren,0000,0000,0000,,Lama Meteoritica!
+Dialogue: 0,0:18:45.59,0:18:47.03,main,Raphtalia,0000,0000,0000,,Signor Naofumi!
+Dialogue: 0,0:18:49.74,0:18:50.91,main,Folla,0000,0000,0000,,Che casino!
+Dialogue: 0,0:18:56.13,0:18:57.22,main,Ren,0000,0000,0000,,Non ci credo...
+Dialogue: 0,0:18:57.22,0:18:59.72,main,Myne,0000,0000,0000,,Messer Ren, andiamocene da qui!
+Dialogue: 0,0:19:01.91,0:19:03.23,main,Ren,0000,0000,0000,,Non è possibile.
+Dialogue: 0,0:19:03.23,0:19:04.79,main,Ren,0000,0000,0000,,Stai barando, ne sono certo!
+Dialogue: 0,0:19:04.79,0:19:05.95,main,Naofumi,0000,0000,0000,,Guarda in faccia la realtà.
+Dialogue: 0,0:19:07.88,0:19:09.16,main,Ren,0000,0000,0000,,Lama Fulminea!
+Dialogue: 0,0:19:10.20,0:19:11.57,main,Myne,0000,0000,0000,,Messer Ren!
+Dialogue: 0,0:19:14.00,0:19:15.79,main,Myne,0000,0000,0000,,Levami le mani di dosso!
+Dialogue: 0,0:19:16.71,0:19:18.70,main,Myne,0000,0000,0000,,Mi hai abbandonata!
+Dialogue: 0,0:19:20.03,0:19:20.94,main,Myne,0000,0000,0000,,Adesso!
+Dialogue: 0,0:19:20.94,0:19:21.85,main,Ren,0000,0000,0000,,Lama del Portale!
+Dialogue: 0,0:19:31.88,0:19:33.76,main,Naofumi,0000,0000,0000,,Sei tu che hai abbandonato lui.
+Dialogue: 0,0:19:34.23,0:19:35.65,main,Raphtalia,0000,0000,0000,,Signor Naofumi!
+Dialogue: 0,0:19:36.19,0:19:37.33,main,Raphtalia,0000,0000,0000,,Va tutto bene?
+Dialogue: 0,0:19:37.33,0:19:38.39,main,Naofumi,0000,0000,0000,,Sì.
+Dialogue: 0,0:19:38.39,0:19:39.64,main,Naofumi,0000,0000,0000,,Almeno per me...
+Dialogue: 0,0:19:40.27,0:19:43.03,top,Motoyasu,0000,0000,0000,,Perché? Perché sia Stronza che Elena...
+Dialogue: 0,0:19:40.74,0:19:42.45,main,Naofumi,0000,0000,0000,,Motoyasu.
+Dialogue: 0,0:19:42.45,0:19:43.77,main,Naofumi,0000,0000,0000,,Ehi, Motoyasu!
+Dialogue: 0,0:19:43.03,0:19:44.50,top,Motoyasu,0000,0000,0000,,Mi fidavo di tutti...
+Dialogue: 0,0:19:44.50,0:19:45.60,main,Motoyasu,0000,0000,0000,,Perché va sempre così?
+Dialogue: 0,0:19:45.60,0:19:47.86,main,Motoyasu,0000,0000,0000,,I cittadini sono tutti freddi con me, \Nsono stanco...
+Dialogue: 0,0:19:48.41,0:19:50.14,top,Motoyasu,0000,0000,0000,,Non mi fiderò mai più di una donna...
+Dialogue: 0,0:19:49.06,0:19:50.90,main,Raphtalia,0000,0000,0000,,Se la caverà?
+Dialogue: 0,0:19:50.14,0:19:51.62,top,Motoyasu,0000,0000,0000,,Fanno troppa paura...
+Dialogue: 0,0:19:50.90,0:19:51.62,main,Naofumi,0000,0000,0000,,Ah, boh.
+Dialogue: 0,0:19:52.91,0:19:55.79,main,Naofumi,0000,0000,0000,,Vi spiacerebbe occuparvi dei feriti?
+Dialogue: 0,0:19:57.43,0:19:58.88,main,Naofumi,0000,0000,0000,,Sono stanco morto.
+Dialogue: 0,0:20:05.46,0:20:08.43,italics,Motoyasu,0000,0000,0000,,Perché capitano tutte a me?
+Dialogue: 0,0:20:09.70,0:20:12.00,italics,Motoyasu,0000,0000,0000,,Perché... queste cose...
+Dialogue: 0,0:20:12.88,0:20:15.19,italics,Motoyasu,0000,0000,0000,,Con le donne... ormai...
+Dialogue: 0,0:20:13.78,0:20:19.56,italicstop,Filo,0000,0000,0000,,Ricorda le nuvole soffici soffici!
+Dialogue: 0,0:20:19.56,0:20:25.07,italicstop,Filo,0000,0000,0000,,Cambiano forma ogni secondo che passa!
+Dialogue: 0,0:20:25.07,0:20:28.24,italicstop,Filo,0000,0000,0000,,Quelle di ieri sono diverse da quelle di oggi...
+Dialogue: 0,0:20:28.24,0:20:31.12,italicstop,Filo,0000,0000,0000,,Chissà domani come saranno.
+Dialogue: 0,0:20:31.12,0:20:37.00,italicstop,Filo,0000,0000,0000,,Non importa se le cose non vanno come vuoi tu...
+Dialogue: 0,0:20:37.00,0:20:42.38,italicstop,Filo,0000,0000,0000,,Sono certa che ciò che vuoi che\N diventi grande e forte
+Dialogue: 0,0:20:43.54,0:20:45.84,italicstop,Filo,0000,0000,0000,,è davvero molto importante!
+Dialogue: 0,0:20:46.38,0:20:49.53,italicstop,Filo,0000,0000,0000,,Quindi, su con la testa!
+Dialogue: 0,0:20:51.60,0:20:57.85,italicstop,Filo,0000,0000,0000,,Raccoglierò in una scatola \Ntutto ciò che brilla e te la donerò!
+Dialogue: 0,0:20:57.85,0:21:03.72,italicstop,Filo,0000,0000,0000,,La chiuderò con un fiocco molto speciale!
+Dialogue: 0,0:21:03.72,0:21:09.36,italicstop,Filo,0000,0000,0000,,Soffierà un vento che \Nporterà via tutti i tuoi problemi!
+Dialogue: 0,0:21:09.36,0:21:15.09,italicstop,Filo,0000,0000,0000,,Tieniti forte e restami vicino!
+Dialogue: 0,0:21:15.09,0:21:17.91,italicstop,Filo,0000,0000,0000,,Su, afferra la mia mano e...
+Dialogue: 0,0:21:17.91,0:21:18.55,italicstop,Filo,0000,0000,0000,,stringila!
+Dialogue: 0,0:21:18.86,0:21:20.02,main,Motoyasu,0000,0000,0000,,Piccola Filo...
+Dialogue: 0,0:21:21.98,0:21:24.25,main,Raphtalia,0000,0000,0000,,Signor Naofumi, cos'è questa roba?
+Dialogue: 0,0:21:24.25,0:21:27.38,main,Naofumi,0000,0000,0000,,Forse è qualcosa che le è rimasto \Nda quando era una Humming Fairy.
+Dialogue: 0,0:21:34.86,0:21:37.94,main,Filo,0000,0000,0000,,Mangia e tirati su col morale!
+Dialogue: 0,0:21:42.81,0:21:44.10,main,Motoyasu,0000,0000,0000,,Piccola Filo!
+Dialogue: 0,0:21:44.40,0:21:48.07,main,Motoyasu,0000,0000,0000,,Piccola Filo!
+Dialogue: 0,0:21:52.79,0:21:55.50,main,Naofumi,0000,0000,0000,,Motoyasu, mi fa piacere ti sia ripreso.
+Dialogue: 0,0:21:56.13,0:21:58.71,main,Naofumi,0000,0000,0000,,Fidati del modo \Nper diventare più forte di cui ti ho parlato
+Dialogue: 0,0:21:59.00,0:22:00.84,main,Naofumi,0000,0000,0000,,e mettiti sotto ad allenarti.
+Dialogue: 0,0:22:00.84,0:22:02.09,main,Motoyasu,0000,0000,0000,,Ricevuto!
+Dialogue: 0,0:22:07.66,0:22:09.29,main,Naofumi,0000,0000,0000,,Abbiamo preso tutto, giusto?
+Dialogue: 0,0:22:09.29,0:22:11.10,main,Raphtalia,0000,0000,0000,,E l'Eroe della Lancia?
+Dialogue: 0,0:22:11.10,0:22:14.11,top,Naofumi,0000,0000,0000,,Visto come stanno le cose, \Nè ancora presto per portarlo con noi.
+Dialogue: 0,0:22:14.11,0:22:16.78,top,Naofumi,0000,0000,0000,,Spiegheremo la situazione alla regina\N e torneremo al villaggio.
+Dialogue: 0,0:22:18.28,0:22:21.51,main,Filo,0000,0000,0000,,Non vedo l'ora di tornare a casa...
+Dialogue: 0,0:22:22.98,0:22:25.23,main,Motoyasu,0000,0000,0000,,Buongiorno, papà!
+Dialogue: 0,0:22:30.65,0:22:32.13,main,Naofumi,0000,0000,0000,,"Papà"?
+Dialogue: 0,0:22:32.13,0:22:32.92,main,Motoyasu,0000,0000,0000,,Sì!
+Dialogue: 0,0:22:35.25,0:22:39.53,top,Motoyasu,0000,0000,0000,,Tua figlia mi ha salvato dal baratro\Ne mi ha fatto scoprire cos'è il vero amore.
+Dialogue: 0,0:22:39.53,0:22:43.00,top,Motoyasu,0000,0000,0000,,Prometto di renderla felice in questa vita \Ne in tutte le altre che verranno.
+Dialogue: 0,0:22:44.12,0:22:45.97,main,Motoyasu,0000,0000,0000,,Concedimi la mano di tua figlia!
+Dialogue: 0,0:22:52.17,0:22:55.88,top,Motoyasu,0000,0000,0000,,Viviamo felici e contenti, mia cara Filo!
+Dialogue: 0,0:22:55.88,0:22:57.25,main,Filo,0000,0000,0000,,Nooooo!
+Dialogue: 0,0:22:59.33,0:23:01.11,main,Raphtalia,0000,0000,0000,,Smettila, per favore!
+Dialogue: 0,0:23:01.44,0:23:03.94,main,Motoyasu,0000,0000,0000,,Non intrometterti, prociona cicciona!
+Dialogue: 0,0:23:07.15,0:23:08.36,main,Raphtalia,0000,0000,0000,,"Cicciona"?
+Dialogue: 0,0:23:10.34,0:23:12.35,main,Raphtalia,0000,0000,0000,,Approfittiamone per partire.
+Dialogue: 0,0:23:12.35,0:23:13.87,main,Naofumi,0000,0000,0000,,O-Ok...
+Dialogue: 0,0:23:21.63,0:23:23.78,main,Motoyasu,0000,0000,0000,,Mia cara Filo! Mia cara Filo!
+Dialogue: 0,0:23:23.78,0:23:25.45,main,Motoyasu,0000,0000,0000,,Non mi lasciare!
+Dialogue: 0,0:23:25.96,0:23:32.68,top,Motoyasu,0000,0000,0000,,Mia cara Filo!
+Dialogue: 0,0:23:36.18,0:23:39.93,sign_81788_789_Walking_Over_Cor,Sign,0000,0000,0000,,{\fad(356,1)\bord0}Le rispettive strade
+

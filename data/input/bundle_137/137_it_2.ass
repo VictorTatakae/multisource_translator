@@ -1,0 +1,54 @@
+[Script Info]
+Title: Italiano
+Original Script: cr_it  [http://www.crunchyroll.com/user/cr_it]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Main_Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,1
+Style: Main_Overlap,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H006C6C6C,&H006C6C6C,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Italics_Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00730200,&H00730200,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Flashback_Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00730200,&H00730200,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,1
+Style: Flashback_Overlap,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00BC8200,&H00BC8200,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00730200,&H00730200,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Narrator,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H001C187B,&H001C187B,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Narrator_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H001C187B,&H001C187B,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Narrator_Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H001C187B,&H001C187B,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,1
+Style: sign,Arial,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,0010,0010,0012,1
+Style: TitoloFrieren,Georgia,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,0010,0010,0015,0
+Style: CartelliFrieren,Times New Roman,15,&H00FFFFFF,&H000000FF,&H00618FB2,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0010,0010,0012,1
+Style: EpisodioFrieren,Times New Roman,18,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,1,0010,0010,0012,1
+Style: ProxEpFrieren,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0010,0010,0012,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:01:07.63,0:01:12.59,TitoloFrieren,Cartello,0000,0000,0000,,{\fad(939,0)\blur3\t(0,939,\blur0)\pos(320,288)\fsp6\c&HC3FF5E&\clip(136,266,499,268)}Oltre {\1a&H00&\c&HC3FF5E&\t(4817,4859,\1a&HFF&)}la {\1a&H00&\c&HC3FF5E&\t(4692,4859,\1a&HFF&)}fine {\1a&H00&\c&HC3FF5E&\t(4442,4734,\1a&HFF&)}del {\1a&H00&\c&HC3FF5E&\t(4067,4359,\1a&HFF&)}viaggio
+Dialogue: 0,0:01:07.63,0:01:12.59,TitoloFrieren,Cartello,0000,0000,0000,,{\fad(939,0)\blur3\t(0,939,\blur0)\pos(320,288)\fsp6\c&HC8FF5F&\clip(136,268,499,270)}Oltre {\1a&H00&\c&HC8FF5F&\t(4817,4859,\1a&HFF&)}la {\1a&H00&\c&HC8FF5F&\t(4692,4859,\1a&HFF&)}fine {\1a&H00&\c&HC8FF5F&\t(4442,4734,\1a&HFF&)}del {\1a&H00&\c&HC8FF5F&\t(4067,4359,\1a&HFF&)}viaggio
+Dialogue: 0,0:01:07.63,0:01:12.59,TitoloFrieren,Cartello,0000,0000,0000,,{\fad(939,0)\blur3\t(0,939,\blur0)\pos(320,288)\fsp6\c&HCDFF5F&\clip(136,270,499,272)}Oltre {\1a&H00&\c&HCDFF5F&\t(4817,4859,\1a&HFF&)}la {\1a&H00&\c&HCDFF5F&\t(4692,4859,\1a&HFF&)}fine {\1a&H00&\c&HCDFF5F&\t(4442,4734,\1a&HFF&)}del {\1a&H00&\c&HCDFF5F&\t(4067,4359,\1a&HFF&)}viaggio
+Dialogue: 0,0:01:07.63,0:01:12.59,TitoloFrieren,Cartello,0000,0000,0000,,{\fad(939,0)\blur3\t(0,939,\blur0)\pos(320,288)\fsp6\c&HD2FF60&\clip(136,272,499,274)}Oltre {\1a&H00&\c&HD2FF60&\t(4817,4859,\1a&HFF&)}la {\1a&H00&\c&HD2FF60&\t(4692,4859,\1a&HFF&)}fine {\1a&H00&\c&HD2FF60&\t(4442,4734,\1a&HFF&)}del {\1a&H00&\c&HD2FF60&\t(4067,4359,\1a&HFF&)}viaggio
+Dialogue: 0,0:01:07.63,0:01:12.59,TitoloFrieren,Cartello,0000,0000,0000,,{\fad(939,0)\blur3\t(0,939,\blur0)\pos(320,288)\fsp6\c&HD7FF61&\clip(136,274,499,276)}Oltre {\1a&H00&\c&HD7FF61&\t(4817,4859,\1a&HFF&)}la {\1a&H00&\c&HD7FF61&\t(4692,4859,\1a&HFF&)}fine {\1a&H00&\c&HD7FF61&\t(4442,4734,\1a&HFF&)}del {\1a&H00&\c&HD7FF61&\t(4067,4359,\1a&HFF&)}viaggio
+Dialogue: 0,0:01:07.63,0:01:12.59,TitoloFrieren,Cartello,0000,0000,0000,,{\fad(939,0)\blur3\t(0,939,\blur0)\pos(320,288)\fsp6\c&HDCFF62&\clip(136,276,499,278)}Oltre {\1a&H00&\c&HDCFF62&\t(4817,4859,\1a&HFF&)}la {\1a&H00&\c&HDCFF62&\t(4692,4859,\1a&HFF&)}fine {\1a&H00&\c&HDCFF62&\t(4442,4734,\1a&HFF&)}del {\1a&H00&\c&HDCFF62&\t(4067,4359,\1a&HFF&)}viaggio
+Dialogue: 0,0:01:07.63,0:01:12.59,TitoloFrieren,Cartello,0000,0000,0000,,{\fad(939,0)\blur3\t(0,939,\blur0)\pos(320,288)\fsp6\c&HE0FF62&\clip(136,278,499,280)}Oltre {\1a&H00&\c&HE0FF62&\t(4817,4859,\1a&HFF&)}la {\1a&H00&\c&HE0FF62&\t(4692,4859,\1a&HFF&)}fine {\1a&H00&\c&HE0FF62&\t(4442,4734,\1a&HFF&)}del {\1a&H00&\c&HE0FF62&\t(4067,4359,\1a&HFF&)}viaggio
+Dialogue: 0,0:01:07.63,0:01:12.59,TitoloFrieren,Cartello,0000,0000,0000,,{\fad(939,0)\blur3\t(0,939,\blur0)\pos(320,288)\fsp6\c&HE5FF63&\clip(136,280,499,282)}Oltre {\1a&H00&\c&HE5FF63&\t(4817,4859,\1a&HFF&)}la {\1a&H00&\c&HE5FF63&\t(4692,4859,\1a&HFF&)}fine {\1a&H00&\c&HE5FF63&\t(4442,4734,\1a&HFF&)}del {\1a&H00&\c&HE5FF63&\t(4067,4359,\1a&HFF&)}viaggio
+Dialogue: 0,0:01:07.63,0:01:12.59,TitoloFrieren,Cartello,0000,0000,0000,,{\fad(939,0)\blur3\t(0,939,\blur0)\pos(320,288)\fsp6\c&HEAFF64&\clip(136,282,499,284)}Oltre {\1a&H00&\c&HEAFF64&\t(4817,4859,\1a&HFF&)}la {\1a&H00&\c&HEAFF64&\t(4692,4859,\1a&HFF&)}fine {\1a&H00&\c&HEAFF64&\t(4442,4734,\1a&HFF&)}del {\1a&H00&\c&HEAFF64&\t(4067,4359,\1a&HFF&)}viaggio
+Dialogue: 0,0:01:07.63,0:01:12.59,TitoloFrieren,Cartello,0000,0000,0000,,{\fad(939,0)\blur3\t(0,939,\blur0)\pos(320,288)\fsp6\c&HEFFF65&\clip(136,284,499,286)}Oltre {\1a&H00&\c&HEFFF65&\t(4817,4859,\1a&HFF&)}la {\1a&H00&\c&HEFFF65&\t(4692,4859,\1a&HFF&)}fine {\1a&H00&\c&HEFFF65&\t(4442,4734,\1a&HFF&)}del {\1a&H00&\c&HEFFF65&\t(4067,4359,\1a&HFF&)}viaggio
+Dialogue: 0,0:01:07.63,0:01:12.59,TitoloFrieren,Cartello,0000,0000,0000,,{\fad(939,0)\blur3\t(0,939,\blur0)\pos(320,288)\fsp6\c&HF4FF65&\clip(136,286,499,288)}Oltre {\1a&H00&\c&HF4FF65&\t(4817,4859,\1a&HFF&)}la {\1a&H00&\c&HF4FF65&\t(4692,4859,\1a&HFF&)}fine {\1a&H00&\c&HF4FF65&\t(4442,4734,\1a&HFF&)}del {\1a&H00&\c&HF4FF65&\t(4067,4359,\1a&HFF&)}viaggio
+Dialogue: 0,0:01:07.63,0:01:12.59,TitoloFrieren,Cartello,0000,0000,0000,,{\fad(939,0)\blur3\t(0,939,\blur0)\pos(320,288)\fsp6\c&HF9FF66&\clip(136,288,499,290)}Oltre {\1a&H00&\c&HF9FF66&\t(4817,4859,\1a&HFF&)}la {\1a&H00&\c&HF9FF66&\t(4692,4859,\1a&HFF&)}fine {\1a&H00&\c&HF9FF66&\t(4442,4734,\1a&HFF&)}del {\1a&H00&\c&HF9FF66&\t(4067,4359,\1a&HFF&)}viaggio
+Dialogue: 0,0:02:13.98,0:02:16.99,EpisodioFrieren,Cartello,0000,0000,0000,,{\pos(410.33,288)}Episodio 21\NNel mondo della magia
+Dialogue: 0,0:24:27.57,0:24:30.03,ProxEpFrieren,Cartello,0000,0000,0000,,{\fad(730,0)\move(320,125,320,127)\fs19\t(\fs18)\c&H000000&\t(0,438,\c&HFFFFFF&)}Episodio 22
+Dialogue: 0,0:24:27.57,0:24:30.03,ProxEpFrieren,Cartello,0000,0000,0000,,{\fad(730,0)\move(320,235,320,233)\fs24\t(\fs23)\c&H000000&\t(0,438,\c&HFFFFFF&)}Dalla prossima saremo avversarie

@@ -1,0 +1,319 @@
+[Script Info]
+Title: [Erai-raws] Español (España)
+ScaledBorderAndShadow: yes
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Gen_Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Gen_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Gen_Main_Up,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00090909,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Gen_Italics_top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Cart_TitleEp,Times New Roman,20,&H00FFFFFF,&H000000FF,&H6F000000,&H00797979,-1,0,0,0,100,110,0,0,1,1,0,1,0020,0040,0020,1
+Style: Cart_A_Tre,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_C_Tre,Trebuchet MS,24,&H00323232,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_A_Tim,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00303030,&H00303030,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0020,1
+Style: Cart_C_Tim,Times New Roman,24,&H00323232,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0020,1
+Style: Cart_A_Ari,Arial,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0020,1
+Style: Cart_C_Ari,Arial,24,&H00323232,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_Tre_NoShad,Trebuchet MS,20,&H00000000,&H000000FF,&H00FFFFFF,&H00D9D9D9,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_SeriesTitle,Times New Roman,30,&H00320EEB,&H000000FF,&H00FBFCFA,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0030,0030,0020,1
+Style: Cart_Avance,Trebuchet MS,16,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0018,1
+Style: Cart_Nota,Trebuchet MS,9,&H00FFFFFF,&HFF0000FF,&H00000000,&H00000000,-1,0,0,0,90,100,0,0,1,0,0,1,0020,0020,0020,1
+Style: Cart_Next,Times New Roman,26,&H00F8FFFF,&H000000FF,&H00110D3A,&H005B5D5F,0,0,0,0,100,100,0,0,1,0,0,8,0020,0020,0130,1
+Style: Cart_TitleSeries,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00494949,&H00797979,0,0,0,0,100,110,0,0,1,1,0,5,0020,0040,0020,1
+Style: Cart_SeriesTitle2,Trebuchet MS,28,&H00BEBEBE,&H000000FF,&H00FBFCFA,&H00000000,0,0,0,0,100,100,0,0,1,0,0,8,0033,0030,0053,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:03.94,0:00:06.49,Gen_Italics,naofumi,0000,0000,0000,,Quedan dos meses\Npara que reviva el Fénix.
+Dialogue: 0,0:00:07.90,0:00:09.74,Gen_Italics,naofumi,0000,0000,0000,,Y para vencerlo,
+Dialogue: 0,0:00:09.91,0:00:13.45,Gen_Italics,naofumi,0000,0000,0000,,los Cuatro Héroes\Ndeben fortalecerse y estar unidos.
+Dialogue: 0,0:00:15.04,0:00:18.82,Gen_Italics,naofumi,0000,0000,0000,,Al mismo tiempo, debemos preparar\Nlas defensas de la aldea.
+Dialogue: 0,0:00:39.52,0:00:42.24,Gen_Italics,naofumi,0000,0000,0000,,Espero que consigamos arreglar esto.
+Dialogue: 0,0:00:52.41,0:00:53.86,Gen_Main,naofumi,0000,0000,0000,,Ya está.
+Dialogue: 0,0:00:56.58,0:00:57.70,Gen_Main,syne,0000,0000,0000,,Qué buena {\alpha&HFF&}pinta{\alpha&H00&}.
+Dialogue: 1,0:00:56.58,0:00:57.70,Gen_Main,syne,0000,0000,0000,,{\fry180\pos(369.33,342)}pinta
+Dialogue: 0,0:00:57.87,0:01:00.33,Gen_Main,raphtalia,0000,0000,0000,,Espera un poco. Enseguida estará listo.
+Dialogue: 0,0:01:01.83,0:01:05.00,Gen_Main,keel,0000,0000,0000,,¡Qué bien huele! Tengo hambre.
+Dialogue: 0,0:01:05.54,0:01:07.68,Gen_Main,keel,0000,0000,0000,,¡Dadnos de comer ya!
+Dialogue: 0,0:01:08.42,0:01:10.97,Gen_Main,naofumi/raphtalia,0000,0000,0000,,-¿Eres…?\N-¿Keel?
+Dialogue: 0,0:01:12.64,0:01:16.44,Gen_Main,keel,0000,0000,0000,,¿A que mola?\NMe lo ha enseñado la tata Sadeena.
+Dialogue: 0,0:01:17.35,0:01:21.39,Gen_Main,sadeena,0000,0000,0000,,Tenía potencial para transformarse,\Nasí que se lo he enseñado.
+Dialogue: 0,0:01:21.56,0:01:23.48,Gen_Main,naofumi,0000,0000,0000,,¿Y qué hay de sus capacidades?
+Dialogue: 0,0:01:23.77,0:01:25.38,Gen_Main,sadeena,0000,0000,0000,,Dependen de la raza,
+Dialogue: 0,0:01:25.56,0:01:27.68,Gen_Main,sadeena,0000,0000,0000,,pero suelen mejorar.
+Dialogue: 0,0:01:29.19,0:01:32.90,Gen_Main,sadeena,0000,0000,0000,,Fohl también tiene potencial.
+Dialogue: 0,0:01:34.45,0:01:36.53,Gen_Main,rishia,0000,0000,0000,,¡Keel está más mono!
+Dialogue: 0,0:01:37.87,0:01:39.78,Gen_Main,keel,0000,0000,0000,,Para, me haces cosquillas.
+Dialogue: 0,0:01:39.95,0:01:41.66,Gen_Main,rishia/keel,0000,0000,0000,,-Qué monada.\N-¡Eh!
+Dialogue: 0,0:01:42.25,0:01:44.29,Gen_Main,naofumi,0000,0000,0000,,¡Vamos a comer!
+Dialogue: 0,0:01:51.84,0:01:53.68,Gen_Main,naofumi,0000,0000,0000,,¿Podemos hablar, Ren?
+Dialogue: 0,0:01:54.09,0:01:55.12,Gen_Main,ren,0000,0000,0000,,Sí.
+Dialogue: 0,0:01:57.89,0:01:59.00,Gen_Main,ren,0000,0000,0000,,¿Qué pasa?
+Dialogue: 0,0:01:59.64,0:02:02.23,Gen_Main,naofumi,0000,0000,0000,,Toma. ¿Quieres hacerlo tú?
+Dialogue: 0,0:02:05.56,0:02:09.87,Gen_Main,eclair,0000,0000,0000,,El héroe de la espada\Nnos servirá la comida, chicos.
+Dialogue: 0,0:02:10.04,0:02:11.11,Gen_Main,eclair,0000,0000,0000,,Reuníos.
+Dialogue: 0,0:02:11.28,0:02:13.49,Gen_Main,keel,0000,0000,0000,,¡Corre, señor de la espada!
+Dialogue: 0,0:02:13.64,0:02:14.65,Gen_Main,niños,0000,0000,0000,,Eso, eso.
+Dialogue: 0,0:02:14.82,0:02:16.02,Gen_Main_Up,niños,0000,0000,0000,,Tenemos hambre.
+Dialogue: 0,0:02:14.82,0:02:18.36,Gen_Main,ren,0000,0000,0000,,Ya voy. Esperad un segundo.
+Dialogue: 0,0:02:16.20,0:02:18.83,Gen_Main_Up,niños,0000,0000,0000,,¡Venga!
+Dialogue: 0,0:02:19.70,0:02:21.54,Gen_Italics,naofumi,0000,0000,0000,,Esa niña…
+Dialogue: 0,0:02:22.71,0:02:24.44,Gen_Main,naofumi,0000,0000,0000,,¿Se llamaba Wyndia?
+Dialogue: 0,0:02:32.00,0:02:41.22,Cart_SeriesTitle,,0000,0000,0000,,{\c&HAB82B3&\1a&H85&\t(0,150,\alpha&H00&\1c&HFFFFFF&\bord0\blur1)\t(300,820,\1c&H653FE4&\shad1.4\bord0\blur0.4)\4c&H000000&\4a&H63&}The Rising of The Shield Hero
+Dialogue: 0,0:02:33.18,0:02:41.22,Cart_C_Tim,,0000,0000,0000,,{\fad(500,0)\1c&HFFFFFF&\fsp4\shad0\fs16\t(0,455,\bord1\blur2)\4c&H000000&\1c&HFFFFFF&\3c&HFFFFFF&\t(500,705,\4a&H2C&\1c&H7CA0A6&\shad1\bord0\blur0.3)\pos(377.6,56)}TEMPORADA
+Dialogue: 0,0:02:33.18,0:02:41.22,Cart_C_Tim,,0000,0000,0000,,{\fad(500,0)\1c&HFFFFFF&\fsp4\an5\shad0\fs36\t(0,455,\bord1\blur2)\4c&H000000&\1c&HFFFFFF&\3c&HFFFFFF&\t(500,705,\4a&H2C&\1c&H7CA0A6&\shad1\bord0\blur0.3)\pos(452.8,64)}3
+Dialogue: 0,0:03:55.51,0:03:58.97,Cart_TitleEp,,0000,0000,0000,,{\fad(700,0)\an1\blur2\pos(40,310.67)}Episodio 7: La niña y el dragón
+Dialogue: 0,0:04:01.43,0:04:06.64,Gen_Main,filo,0000,0000,0000,,¡Ayuda, amo!
+Dialogue: 0,0:04:08.69,0:04:10.38,Gen_Main,rat,0000,0000,0000,,¡Estate quieta!
+Dialogue: 0,0:04:11.90,0:04:14.32,Gen_Main,filo,0000,0000,0000,,¡No!
+Dialogue: 0,0:04:17.78,0:04:20.18,Gen_Main,filo,0000,0000,0000,,¡Amo!
+Dialogue: 0,0:04:25.95,0:04:27.14,Gen_Main,raphtalia,0000,0000,0000,,¡Filo!
+Dialogue: 0,0:04:27.66,0:04:29.34,Gen_Main,filo,0000,0000,0000,,¡Amo!
+Dialogue: 0,0:04:33.63,0:04:35.06,Gen_Main,naofumi,0000,0000,0000,,¿Quién es esa?
+Dialogue: 0,0:04:35.25,0:04:39.04,Gen_Main,filo,0000,0000,0000,,De golpe la tenía pegada a la espalda.
+Dialogue: 0,0:04:39.34,0:04:41.39,Gen_Main,rat,0000,0000,0000,,¿Eres el héroe del escudo?
+Dialogue: 0,0:04:42.01,0:04:43.10,Gen_Main,naofumi,0000,0000,0000,,Sí.
+Dialogue: 0,0:04:47.56,0:04:49.80,Gen_Main,rat,0000,0000,0000,,Me llamo Ratotille Anthreya.
+Dialogue: 0,0:04:50.10,0:04:53.32,Gen_Main,rat,0000,0000,0000,,Mis amigos me llaman Rat. Encantada.
+Dialogue: 0,0:04:55.19,0:04:57.53,Gen_Main,rat,0000,0000,0000,,Es normal que desconfiéis.
+Dialogue: 0,0:05:00.95,0:05:03.98,Gen_Main,rat,0000,0000,0000,,Échale un vistazo a esto.
+Dialogue: 0,0:05:05.62,0:05:07.24,Gen_Main,naofumi,0000,0000,0000,,¿Es de la reina?
+Dialogue: 0,0:05:08.79,0:05:10.50,Gen_Main,raphtalia,0000,0000,0000,,¿Qué dice?
+Dialogue: 0,0:05:11.12,0:05:15.78,Gen_Main,naofumi,0000,0000,0000,,Que es una alquimista a la que exiliaron\Nde Faubley por problemática,
+Dialogue: 0,0:05:16.00,0:05:21.56,Gen_Main,naofumi,0000,0000,0000,,pero que si la usamos bien, puede\Nayudarnos a desarrollar el territorio.
+Dialogue: 0,0:05:21.88,0:05:24.30,Gen_Main,rat,0000,0000,0000,,Permíteme corregir una cosa.
+Dialogue: 0,0:05:24.47,0:05:29.48,Gen_Main,rat,0000,0000,0000,,Me exiliaron porque esos inútiles\Nno comprenden mi investigación.
+Dialogue: 0,0:05:29.64,0:05:31.19,Gen_Main,naofumi,0000,0000,0000,,¿En qué te especializas?
+Dialogue: 0,0:05:31.60,0:05:33.14,Gen_Main,rat,0000,0000,0000,,En monstruos.
+Dialogue: 0,0:05:33.35,0:05:36.70,Gen_Main,rat,0000,0000,0000,,Mi trabajo consiste\Nen modificarlos y fortalecerlos.
+Dialogue: 0,0:05:37.36,0:05:41.56,Gen_Main,rat,0000,0000,0000,,Pero ellos dijeron que era\Nuna investigación demoníaca,
+Dialogue: 0,0:05:41.74,0:05:44.96,Gen_Main,rat,0000,0000,0000,,destruyeron mi laboratorio\Ny mataron a mis sujetos.
+Dialogue: 0,0:05:45.12,0:05:47.04,Gen_Main,rat,0000,0000,0000,,Fue horrible.
+Dialogue: 0,0:05:47.49,0:05:48.62,Gen_Main,rat,0000,0000,0000,,Aunque…
+Dialogue: 0,0:05:50.20,0:05:52.70,Gen_Main,rat,0000,0000,0000,,Quizás he salido ganando.
+Dialogue: 0,0:05:52.87,0:05:57.20,Gen_Main,rat,0000,0000,0000,,He conocido a una Filolial\Nque entiende a los humanos.
+Dialogue: 0,0:05:59.46,0:06:02.80,Gen_Main,filo,0000,0000,0000,,¡Ayúdame, Mel!
+Dialogue: 0,0:06:02.97,0:06:05.72,Gen_Main,rat,0000,0000,0000,,Mi valioso sujeto…
+Dialogue: 0,0:06:05.89,0:06:07.48,Gen_Main,naofumi,0000,0000,0000,,Era Ratotille, ¿verdad?
+Dialogue: 0,0:06:08.01,0:06:09.18,Gen_Main,rat,0000,0000,0000,,Llámame Rat.
+Dialogue: 0,0:06:09.60,0:06:11.27,Gen_Main,naofumi,0000,0000,0000,,¿Qué es lo que quieres?
+Dialogue: 0,0:06:11.77,0:06:13.58,Gen_Main,rat,0000,0000,0000,,Si tuviera que decir algo…
+Dialogue: 0,0:06:14.73,0:06:15.85,Gen_Main,rat,0000,0000,0000,,Los Filolial.
+Dialogue: 0,0:06:16.19,0:06:17.56,Gen_Main,raphtalia,0000,0000,0000,,¿Filo?
+Dialogue: 0,0:06:18.15,0:06:20.76,Gen_Main,rat,0000,0000,0000,,Es una especie muy útil para nosotros.
+Dialogue: 0,0:06:21.03,0:06:22.89,Gen_Main,rat,0000,0000,0000,,Hasta la reina de las leyendas
+Dialogue: 0,0:06:23.07,0:06:26.26,Gen_Main,rat,0000,0000,0000,,nos ayudaría a movernos\Ny a transportar cosas.
+Dialogue: 0,0:06:26.49,0:06:29.02,Gen_Main,rat,0000,0000,0000,,Quiero crear un monstruo así.
+Dialogue: 0,0:06:29.87,0:06:32.44,Gen_Main,rat,0000,0000,0000,,¿Ese es el establo de monstruos?
+Dialogue: 0,0:06:33.41,0:06:35.84,Gen_Main,rat,0000,0000,0000,,¿Puedo ver cómo es?
+Dialogue: 0,0:06:36.25,0:06:39.21,Gen_Main,rat,0000,0000,0000,,Me interesan los monstruos\Nque ha criado un héroe.
+Dialogue: 0,0:06:41.26,0:06:42.70,Gen_Main,raphtalia,0000,0000,0000,,¿Qué hacemos?
+Dialogue: 0,0:06:43.97,0:06:46.54,Gen_Main,naofumi,0000,0000,0000,,De momento, vigilarla.
+Dialogue: 0,0:06:55.39,0:06:59.32,Gen_Main,rat,0000,0000,0000,,Nunca había visto un Caterpiland\Ntan grande a este nivel.
+Dialogue: 0,0:07:00.44,0:07:03.40,Gen_Main,naofumi,0000,0000,0000,,Uno, dos, ¿tres?
+Dialogue: 0,0:07:04.57,0:07:06.48,Gen_Main,raphtalia,0000,0000,0000,,Hay uno más.
+Dialogue: 0,0:07:06.86,0:07:08.46,Gen_Main,naofumi,0000,0000,0000,,¿De dónde ha salido?
+Dialogue: 0,0:07:08.62,0:07:09.69,Gen_Main,wyndia,0000,0000,0000,,¡No!
+Dialogue: 0,0:07:10.28,0:07:12.60,Gen_Main,wyndia,0000,0000,0000,,¡No! ¡Quieto!
+Dialogue: 0,0:07:13.45,0:07:15.71,Gen_Main,wyndia,0000,0000,0000,,Aquí no hay nadie.
+Dialogue: 0,0:07:15.87,0:07:17.88,Gen_Main,naofumi,0000,0000,0000,,¿Qué hace?
+Dialogue: 0,0:07:18.04,0:07:19.06,Gen_Main,raphtalia,0000,0000,0000,,Ni idea.
+Dialogue: 0,0:07:22.59,0:07:23.88,Gen_Main,raphtalia,0000,0000,0000,,¿Qué será esto?
+Dialogue: 0,0:07:26.55,0:07:28.96,Gen_Main,raphtalia,0000,0000,0000,,Mire, amo Naofumi.
+Dialogue: 0,0:07:34.22,0:07:36.10,Gen_Main,niños,0000,0000,0000,,¡Los cuidaremos!
+Dialogue: 0,0:07:36.27,0:07:37.92,Gen_Main,niños,0000,0000,0000,,¡No los tiréis, por favor!
+Dialogue: 0,0:07:38.10,0:07:42.02,Gen_Main,naofumi,0000,0000,0000,,Esperad. Son demasiados para criarlos.
+Dialogue: 0,0:07:42.19,0:07:43.90,Gen_Main,rat,0000,0000,0000,,Yo puedo hacerlo.
+Dialogue: 0,0:07:45.69,0:07:49.56,Gen_Italics,naofumi,0000,0000,0000,,Para fortalecer a los monstruos\Nnecesitaremos a una experta.
+Dialogue: 0,0:07:52.53,0:07:57.56,Gen_Main,naofumi,0000,0000,0000,,Odio que me mientan. Tendrás\Nque llevar un distintivo de esclava.
+Dialogue: 0,0:07:58.04,0:07:59.12,Gen_Main,naofumi,0000,0000,0000,,¿Aceptas?
+Dialogue: 0,0:07:59.63,0:08:02.21,Gen_Main,rat,0000,0000,0000,,Sí. Si es para poder investigar…
+Dialogue: 0,0:08:02.71,0:08:03.76,Gen_Main,naofumi,0000,0000,0000,,De acuerdo.
+Dialogue: 0,0:08:05.30,0:08:08.02,Gen_Main,rat,0000,0000,0000,,Decidido, pues. Encantada, conde.
+Dialogue: 0,0:08:08.38,0:08:10.88,Gen_Main,wyndia,0000,0000,0000,,Héroe del escudo.
+Dialogue: 0,0:08:11.89,0:08:16.18,Gen_Main,wyndia,0000,0000,0000,,Han llegado suministros de Siltvelt.
+Dialogue: 0,0:08:16.56,0:08:18.22,Gen_Main,raphtalia,0000,0000,0000,,¿De Siltvelt?
+Dialogue: 0,0:08:19.23,0:08:21.86,Gen_Main,naofumi,0000,0000,0000,,¿De qué es ese huevo enorme?
+Dialogue: 0,0:08:22.36,0:08:23.60,Gen_Main,rat,0000,0000,0000,,De dragón.
+Dialogue: 0,0:08:23.77,0:08:26.82,Gen_Main,wyndia,0000,0000,0000,,¿Es un huevo de dragón?
+Dialogue: 0,0:08:27.15,0:08:29.30,Gen_Main,naofumi,0000,0000,0000,,A Filo no le gustará.
+Dialogue: 0,0:08:29.49,0:08:30.86,Gen_Main,raphtalia,0000,0000,0000,,No.
+Dialogue: 0,0:08:31.70,0:08:36.32,Gen_Main,rat,0000,0000,0000,,El problema de los dragones superiores\Nes que procrean con cualquier especie.
+Dialogue: 0,0:08:36.50,0:08:38.74,Gen_Main,rat,0000,0000,0000,,Destrozan un ecosistema fácilmente.
+Dialogue: 0,0:08:39.16,0:08:42.76,Gen_Main,wyndia,0000,0000,0000,,No es verdad.\NLos dragones son fuertes y geniales.
+Dialogue: 0,0:08:42.92,0:08:45.96,Gen_Main,rat,0000,0000,0000,,Estoy hablando de ecosistemas.
+Dialogue: 0,0:08:46.26,0:08:49.68,Gen_Main,rat,0000,0000,0000,,Yo podría crear monstruos\Nmás fuertes que un dragón.
+Dialogue: 0,0:08:50.26,0:08:54.46,Gen_Main,wyndia,0000,0000,0000,,¡Si lo crío yo,\Nel dragón será aún más fuerte!
+Dialogue: 0,0:08:55.10,0:08:57.46,Gen_Main,naofumi,0000,0000,0000,,Supongo que podemos criarlo.
+Dialogue: 0,0:08:57.68,0:08:59.43,Gen_Main,naofumi,0000,0000,0000,,¿Te encargas tú, Rat?
+Dialogue: 0,0:08:59.89,0:09:02.68,Gen_Main,rat,0000,0000,0000,,Lo primero es ponerle\Nun emblema de monstruo.
+Dialogue: 0,0:09:02.94,0:09:05.65,Gen_Main,rat,0000,0000,0000,,Y quiero pedirte un favor, conde.
+Dialogue: 0,0:09:11.86,0:09:13.66,Gen_Main,erhart,0000,0000,0000,,¿Qué haces, chaval?
+Dialogue: 0,0:09:14.95,0:09:17.52,Gen_Main,raphtalia,0000,0000,0000,,Si él calienta el huevo,
+Dialogue: 0,0:09:17.70,0:09:20.58,Gen_Main,raphtalia,0000,0000,0000,,afectará positivamente\Na sus características.
+Dialogue: 0,0:09:20.87,0:09:22.62,Gen_Main,niños,0000,0000,0000,,¿Por qué yo?
+Dialogue: 0,0:09:23.42,0:09:26.90,Gen_Main,naofumi,0000,0000,0000,,Ren, ¿podrías encargarte tú de esto?
+Dialogue: 0,0:09:29.30,0:09:31.98,Gen_Main,ren,0000,0000,0000,,No, lo siento. Por culpa de la Maldición
+Dialogue: 0,0:09:32.13,0:09:35.55,Gen_Main,ren,0000,0000,0000,,parece que todo lo que toco degenera.
+Dialogue: 0,0:09:36.76,0:09:37.78,Gen_Main,wyndia,0000,0000,0000,,¡No!
+Dialogue: 0,0:09:41.98,0:09:44.42,Gen_Main,wyndia,0000,0000,0000,,El héroe de la espada no.
+Dialogue: 0,0:09:47.32,0:09:48.78,Gen_Main,erhart,0000,0000,0000,,Así que te toca a ti.
+Dialogue: 0,0:09:49.74,0:09:51.40,Gen_Main,naofumi,0000,0000,0000,,¿Dónde está Raph?
+Dialogue: 0,0:09:51.57,0:09:54.70,Gen_Main,raphtalia,0000,0000,0000,,¿Por qué menciona a Raph ahora?
+Dialogue: 2,0:09:56.49,0:10:01.08,Gen_Main,erhart,0000,0000,0000,,Esta es la espada\Nde meteorito metálico que pediste.
+Dialogue: 1,0:09:59.06,0:10:04.79,Cart_Nota,,0000,0000,0000,,{\c&H74CE39& \blur2\4c&H000000&\3c&H232323&\pos(34.91,285.82)}{\c&H628FE8&)}{\c&H438FEA&}Creación {\c&HFFFFFF&}Suplementos x5\N\N{\c&H74CE39&}Habilidad {\c&HFFFFFF&}Escudo de eggu azul (Evaluar 1) activado\N\N{\c&H438FEA&}Resultado {\c&HFFFFFF&}Espada de meteorito metálico  Calidad: Alta
+Dialogue: 0,0:10:00.32,0:10:04.78,Cart_A_Tre,,0000,0000,0000,,{\fad(100,0)\bord1\shad0\fs14\fsp1\blur2\an5\3c&H4C4C4E&\pos(320,143.27)}RESULTADO
+Dialogue: 0,0:10:00.41,0:10:04.78,Cart_A_Tre,,0000,0000,0000,,{\fad(100,0)\bord1\shad0\fs11\blur2\an5\3c&H4C4C4E&\pos(320.73,185.45)}Espada de meteorito metálico  Calidad: Alta
+Dialogue: 0,0:10:05.17,0:10:07.78,Gen_Main,erhart,0000,0000,0000,,Hacía tiempo que no forjaba una espada.
+Dialogue: 0,0:10:08.05,0:10:10.63,Gen_Main,erhart,0000,0000,0000,,Aún no estoy al nivel del maestro.
+Dialogue: 0,0:10:10.80,0:10:12.88,Gen_Main,raphtalia,0000,0000,0000,,La cojo un momento.
+Dialogue: 0,0:10:13.30,0:10:14.32,Gen_Main,erhart,0000,0000,0000,,Claro.
+Dialogue: 0,0:10:16.39,0:10:17.70,Gen_Main,raphtalia,0000,0000,0000,,He terminado.
+Dialogue: 0,0:10:17.97,0:10:20.92,Gen_Main,raphtalia,0000,0000,0000,,Tiene la habilidad\Nhoja de polvo de estrellas.
+Dialogue: 0,0:10:21.18,0:10:24.14,Gen_Main,naofumi,0000,0000,0000,,Puede que sea similar\Na la espada meteoro de Ren.
+Dialogue: 0,0:10:24.31,0:10:25.74,Gen_Main,naofumi,0000,0000,0000,,Ya lo probaremos.
+Dialogue: 0,0:10:25.90,0:10:28.69,Gen_Main,raphtalia,0000,0000,0000,,Sí. Muchas gracias.
+Dialogue: 0,0:10:29.65,0:10:32.66,Gen_Main,erhart,0000,0000,0000,,Avisadme si necesitáis algo más.
+Dialogue: 0,0:10:32.82,0:10:34.52,Gen_Main,naofumi,0000,0000,0000,,Sí. Volveremos.
+Dialogue: 0,0:10:34.74,0:10:38.91,Gen_Main,erhart,0000,0000,0000,,Cuando haya reparado el equipo que me…
+Dialogue: 0,0:10:43.46,0:10:45.16,Gen_Main,erhart,0000,0000,0000,,Se han ido.
+Dialogue: 0,0:10:56.93,0:10:58.32,Gen_Main,fohl,0000,0000,0000,,¿No puedes dormir?
+Dialogue: 0,0:11:02.22,0:11:03.58,Gen_Main,fohl,0000,0000,0000,,Métete en la cama.
+Dialogue: 0,0:11:08.31,0:11:11.56,Gen_Main,atla,0000,0000,0000,,Quiero que me cantes aquella canción.
+Dialogue: 0,0:11:12.65,0:11:15.36,Gen_Main,fohl,0000,0000,0000,,¿La nana de mamá?
+Dialogue: 0,0:11:16.57,0:11:17.60,Gen_Main,atla,0000,0000,0000,,Sí.
+Dialogue: 0,0:11:20.33,0:11:27.06,Gen_Italics,fohl,0000,0000,0000,,¿Qué pierde alguien
+Dialogue: 0,0:11:28.25,0:11:35.68,Gen_Italics,fohl,0000,0000,0000,,al pensar en otra persona?
+Dialogue: 0,0:11:36.26,0:11:43.22,Gen_Italics,fohl,0000,0000,0000,,El tiempo busca lo que soltó
+Dialogue: 0,0:11:44.14,0:11:51.14,Gen_Italics,fohl,0000,0000,0000,,dentro del tiempo.
+Dialogue: 0,0:11:52.19,0:11:54.14,Gen_Italics,fohl,0000,0000,0000,,Como siempre…
+Dialogue: 0,0:11:59.07,0:12:02.04,Gen_Main,fohl,0000,0000,0000,,Es gentil y cálida.
+Dialogue: 0,0:12:02.74,0:12:04.34,Gen_Main,fohl,0000,0000,0000,,Como el sol.
+Dialogue: 0,0:12:09.79,0:12:12.52,Gen_Main,atla,0000,0000,0000,,Buenas noches, hermano.
+Dialogue: 0,0:12:26.60,0:12:28.64,Gen_Main,naofumi,0000,0000,0000,,¿Otra vez?
+Dialogue: 0,0:12:33.27,0:12:36.06,Gen_Main,atla,0000,0000,0000,,Buenos días, señor Naofumi.
+Dialogue: 0,0:12:37.94,0:12:39.65,Gen_Main,naofumi,0000,0000,0000,,¿Cuántas veces van ya?
+Dialogue: 0,0:12:40.16,0:12:44.88,Gen_Main,atla,0000,0000,0000,,Es la tercera vez\Nque comparto cama con usted.
+Dialogue: 0,0:12:45.41,0:12:48.46,Gen_Main,naofumi,0000,0000,0000,,¿No te duele el distintivo de esclava?
+Dialogue: 0,0:12:48.62,0:12:51.22,Gen_Main,atla,0000,0000,0000,,Me llena el corazón\Ny eso supera el dolor.
+Dialogue: 0,0:12:51.42,0:12:53.58,Gen_Main,naofumi,0000,0000,0000,,¿Y qué hace Fohl?
+Dialogue: 0,0:12:53.75,0:12:57.50,Gen_Main,atla,0000,0000,0000,,Está durmiendo en nuestra habitación.
+Dialogue: 0,0:12:59.59,0:13:01.76,Gen_Main,raphtalia,0000,0000,0000,,Buenos días, amo Naofumi.
+Dialogue: 0,0:13:02.89,0:13:04.74,Gen_Main,raphtalia,0000,0000,0000,,¿Otra vez, Atla?
+Dialogue: 0,0:13:04.89,0:13:06.14,Gen_Main,atla,0000,0000,0000,,Buenos días.
+Dialogue: 0,0:13:06.52,0:13:10.89,Gen_Main,raphtalia,0000,0000,0000,,¿Cuántas veces he de decirte\Nque no puedes entrar aquí?
+Dialogue: 0,0:13:11.06,0:13:13.40,Gen_Main,atla,0000,0000,0000,,Soy el escudo del señor Naofumi.
+Dialogue: 0,0:13:13.56,0:13:16.53,Gen_Main,atla,0000,0000,0000,,Debo estar con él a todas horas.
+Dialogue: 0,0:13:16.69,0:13:21.78,Gen_Main,raphtalia,0000,0000,0000,,Si eres su escudo,\Nno deberías molestarle mientras duerme.
+Dialogue: 0,0:13:21.95,0:13:24.40,Gen_Main,atla,0000,0000,0000,,Él dirá si molesto o no.
+Dialogue: 0,0:13:24.57,0:13:26.16,Gen_Main,fohl,0000,0000,0000,,¡Atla!
+Dialogue: 0,0:13:26.54,0:13:29.52,Gen_Main,fohl,0000,0000,0000,,Te he dicho que no vengas aquí y tú…
+Dialogue: 0,0:13:29.70,0:13:31.12,Gen_Main,atla,0000,0000,0000,,¡Silencio!
+Dialogue: 0,0:13:34.88,0:13:37.59,Gen_Main,raphtalia,0000,0000,0000,,En fin, nos vamos.
+Dialogue: 0,0:13:38.13,0:13:39.90,Gen_Main,atla,0000,0000,0000,,¡No quiero!
+Dialogue: 0,0:13:41.22,0:13:44.02,Gen_Main,atla,0000,0000,0000,,¡Quiero quedarme con el señor Naofumi!
+Dialogue: 0,0:13:52.06,0:13:54.34,Gen_Italics,naofumi,0000,0000,0000,,Empiezo mal la mañana.
+Dialogue: 0,0:14:08.83,0:14:09.95,Gen_Main,naofumi,0000,0000,0000,,¿Qué pasa?
+Dialogue: 0,0:14:10.41,0:14:12.82,Gen_Main,melty,0000,0000,0000,,Te pega, Naofumi.
+Dialogue: 0,0:14:13.04,0:14:15.98,Gen_Main,melty,0000,0000,0000,,Eres atento y buen cocinero.
+Dialogue: 0,0:14:16.25,0:14:18.66,Gen_Main,melty,0000,0000,0000,,Serías un gran padre.
+Dialogue: 0,0:14:19.05,0:14:21.90,Gen_Main,naofumi,0000,0000,0000,,Así no me dejáis trabajar. Largaos.
+Dialogue: 0,0:14:22.09,0:14:26.20,Gen_Main,melty,0000,0000,0000,,Encima que vengo en el poco tiempo\Nen el que no estoy ocupada.
+Dialogue: 0,0:14:28.72,0:14:31.35,Gen_Main,peluche syne,0000,0000,0000,,Buen trabajo, Iwatani.
+Dialogue: 0,0:14:31.52,0:14:33.66,Gen_Main,keel,0000,0000,0000,,¿Es un peluche mío?
+Dialogue: 0,0:14:33.89,0:14:35.54,Gen_Main,melty,0000,0000,0000,,¡Qué mono!
+Dialogue: 0,0:14:35.69,0:14:39.32,Gen_Main,peluche syne,0000,0000,0000,,Sí. Me he basado en tu forma de bestia.
+Dialogue: 0,0:14:39.48,0:14:42.53,Gen_Main,naofumi,0000,0000,0000,,Ahora hablas mucho mejor.
+Dialogue: 0,0:14:42.69,0:14:44.24,Gen_Main,syne,0000,0000,0000,,He  {\c&HFFFFFF&\alpha&HFF&}arreglado{\c&HFFFFFF&\alpha&H00&}…
+Dialogue: 0,0:14:42.69,0:14:44.24,Gen_Main,syne,0000,0000,0000,,{\fry180\pos(329,342)}arreglado
+Dialogue: 0,0:14:44.40,0:14:48.66,Gen_Main,peluche syne,0000,0000,0000,,He arreglado un accesorio\Nque tenía uno de aquellos hombres
+Dialogue: 0,0:14:48.87,0:14:51.34,Gen_Main,peluche syne,0000,0000,0000,,y ya puede usarse el traductor.
+Dialogue: 0,0:14:51.49,0:14:53.64,Gen_Main,naofumi,0000,0000,0000,,¿No puedes usarlo tú misma?
+Dialogue: 0,0:14:55.29,0:14:57.66,Gen_Main,peluche syne,0000,0000,0000,,El arma vasalla lo repele.
+Dialogue: 0,0:14:58.00,0:14:59.25,Gen_Main,peluche syne,0000,0000,0000,,Sería complicado.
+Dialogue: 0,0:14:59.79,0:15:03.20,Gen_Main,naofumi,0000,0000,0000,,Ya veo. ¿Y a qué venías?
+Dialogue: 0,0:15:05.63,0:15:06.97,Gen_Main,naofumi,0000,0000,0000,,Vamos a comer.
+Dialogue: 0,0:15:16.56,0:15:18.28,Gen_Main,eclair,0000,0000,0000,,¿Es melromarqués? {idioma}
+Dialogue: 0,0:15:19.94,0:15:21.04,Gen_Main,eclair,0000,0000,0000,,A ver.
+Dialogue: 0,0:15:22.57,0:15:25.58,Gen_Main,eclair,0000,0000,0000,,La ortografía correcta de esto es…
+Dialogue: 0,0:15:32.20,0:15:33.26,Gen_Main,eclair,0000,0000,0000,,¿Qué pasa?
+Dialogue: 0,0:15:33.87,0:15:35.00,Gen_Main,ren,0000,0000,0000,,Nada.
+Dialogue: 0,0:15:37.04,0:15:38.96,Gen_Main,raphtalia,0000,0000,0000,,Buen trabajo.
+Dialogue: 0,0:15:39.33,0:15:41.76,Gen_Main,naofumi,0000,0000,0000,,Cada vez somos más.
+Dialogue: 0,0:15:42.09,0:15:44.52,Gen_Main,raphtalia,0000,0000,0000,,Habrá que pensar en algo.
+Dialogue: 0,0:15:44.80,0:15:47.18,Gen_Main,naofumi,0000,0000,0000,,Tendremos que comprar otra olla.
+Dialogue: 0,0:15:47.93,0:15:50.30,Gen_Main,raphtalia,0000,0000,0000,,En Zeltbull había unas buenas.
+Dialogue: 0,0:15:52.97,0:15:54.46,Gen_Main,raphtalia,0000,0000,0000,,¿Cuándo ha…?
+Dialogue: 0,0:16:00.90,0:16:03.82,Gen_Main,naofumi,0000,0000,0000,,¿Ya lo has terminado, Rat?
+Dialogue: 0,0:16:04.57,0:16:06.48,Gen_Main,rat,0000,0000,0000,,Te estaba esperando, conde.
+Dialogue: 0,0:16:08.03,0:16:11.00,Gen_Main,rat,0000,0000,0000,,Se llama planta de acampada.
+Dialogue: 0,0:16:11.32,0:16:15.12,Gen_Main,rat,0000,0000,0000,,Solo hay que plantar la semilla\Npara tener donde residir.
+Dialogue: 0,0:16:15.95,0:16:19.34,Gen_Main,rat,0000,0000,0000,,Acumula luz solar\Ny las flores brillan al oscurecer.
+Dialogue: 0,0:16:19.67,0:16:21.06,Gen_Main,naofumi,0000,0000,0000,,Es revolucionario.
+Dialogue: 0,0:16:22.49,0:16:23.50,Gen_Main,naofumi,0000,0000,0000,,¿Qué pasa?
+Dialogue: 0,0:16:24.17,0:16:25.22,Gen_Main,raphtalia,0000,0000,0000,,Nada.
+Dialogue: 0,0:16:25.63,0:16:29.64,Gen_Main,raphtalia,0000,0000,0000,,Es que cada vez se aleja más\Nde la aldea que conocía.
+Dialogue: 0,0:16:30.64,0:16:33.78,Gen_Main,rat,0000,0000,0000,,Tranquila, tengo herbicida preparado.
+Dialogue: 0,0:16:34.22,0:16:37.78,Gen_Main,raphtalia,0000,0000,0000,,Si facilita la vida de los habitantes,\Nno me quejo.
+Dialogue: 0,0:16:41.65,0:16:42.92,Gen_Main,raphtalia,0000,0000,0000,,¡Una grieta!
+Dialogue: 0,0:16:51.16,0:16:52.78,Gen_Main,wyndia,0000,0000,0000,,¿Aún no ha salido?
+Dialogue: 0,0:16:53.12,0:16:55.38,Gen_Main,naofumi,0000,0000,0000,,¿Qué comen los dragones?
+Dialogue: 0,0:16:55.58,0:16:57.45,Gen_Main,rat,0000,0000,0000,,Generalmente, de todo.
+Dialogue: 0,0:16:57.83,0:16:59.32,Gen_Main,rat,0000,0000,0000,,Son omnívoros.
+Dialogue: 0,0:17:06.96,0:17:09.78,Gen_Main,naofumi,0000,0000,0000,,No es como me imaginaba.
+Dialogue: 0,0:17:09.97,0:17:11.58,Gen_Main,raphtalia,0000,0000,0000,,Es muy mono.
+Dialogue: 0,0:17:11.93,0:17:14.26,Gen_Main,raphtalia,0000,0000,0000,,Me recuerda a Filo de polluelo.
+Dialogue: 0,0:17:15.68,0:17:18.35,Gen_Main,rat,0000,0000,0000,,Sí. Parece estar bien.
+Dialogue: 0,0:17:18.85,0:17:20.68,Gen_Main,rat,0000,0000,0000,,Es un macho.
+Dialogue: 0,0:17:21.19,0:17:22.81,Gen_Main,naofumi,0000,0000,0000,,¿De qué tipo es?
+Dialogue: 0,0:17:22.98,0:17:24.20,Gen_Main,rat,0000,0000,0000,,Es un dragón wyr.
+Dialogue: 0,0:17:24.56,0:17:27.72,Gen_Main,rat,0000,0000,0000,,Son de los dragones más leales.
+Dialogue: 0,0:17:32.36,0:17:34.54,Gen_Main,wyndia,0000,0000,0000,,Te llamarás…
+Dialogue: 0,0:17:35.41,0:17:36.74,Gen_Main,wyndia,0000,0000,0000,,¿Gaelion?
+Dialogue: 0,0:17:37.49,0:17:39.56,Gen_Main,wyndia,0000,0000,0000,,Sí. ¡Gaelion!
+Dialogue: 0,0:17:41.46,0:17:43.22,Gen_Main,wyndia,0000,0000,0000,,Te gusta, ¿eh?
+Dialogue: 0,0:17:44.04,0:17:46.56,Gen_Main,rat,0000,0000,0000,,¿No vas a ponerle nombre tú?
+Dialogue: 0,0:17:46.75,0:17:49.76,Gen_Main,naofumi,0000,0000,0000,,Si él está de acuerdo, a mí me da igual.
+Dialogue: 0,0:17:50.47,0:17:55.06,Gen_Main,naofumi,0000,0000,0000,,Wyndia, le has puesto nombre tú,\Nasí que tendrás que cuidar de él.
+Dialogue: 0,0:19:19.68,0:19:21.98,Gen_Main,raphtalia,0000,0000,0000,,¿Qué ha ocurrido, amo Naofumi?
+Dialogue: 0,0:19:24.23,0:19:27.14,Gen_Main,naofumi,0000,0000,0000,,Veamos quién es el responsable.
+Dialogue: 0,0:19:30.86,0:19:32.11,Gen_Main,naofumi,0000,0000,0000,,¿Has sido tú?
+Dialogue: 0,0:19:32.86,0:19:34.24,Gen_Main,raphtalia,0000,0000,0000,,¡Gaelion!
+Dialogue: 0,0:19:35.99,0:19:37.74,Gen_Main,naofumi,0000,0000,0000,,¿Dónde está Wyndia?
+Dialogue: 0,0:19:39.49,0:19:45.04,Gen_Main,naofumi,0000,0000,0000,,Alguien llevaba días\Nllamando a mi puerta y huyendo.
+Dialogue: 0,0:19:45.21,0:19:47.40,Gen_Main,naofumi,0000,0000,0000,,Resulta que era él.
+Dialogue: 0,0:19:47.67,0:19:48.88,Gen_Main,wyndia,0000,0000,0000,,¿Por qué?
+Dialogue: 0,0:19:51.54,0:19:54.76,Gen_Main,wyndia,0000,0000,0000,,Dice que quería jugar contigo.
+Dialogue: 0,0:19:56.05,0:19:59.28,Gen_Main,naofumi,0000,0000,0000,,Y como no lo hacía, ¿me gastó una broma?
+Dialogue: 0,0:20:00.64,0:20:03.54,Gen_Main,raphtalia,0000,0000,0000,,Puede que sea algo positivo.
+Dialogue: 0,0:20:05.18,0:20:06.76,Gen_Main,raphtalia,0000,0000,0000,,Servirá contra Atla.
+Dialogue: 0,0:20:07.02,0:20:11.18,Gen_Main,raphtalia,0000,0000,0000,,Podría echarla antes\Nde que se meta en su cama.
+Dialogue: 0,0:20:19.03,0:20:21.12,Gen_Main,naofumi,0000,0000,0000,,Será mi perro guardián.
+Dialogue: 0,0:20:26.87,0:20:28.76,Gen_Main,sadeena,0000,0000,0000,,¿Qué es eso?
+Dialogue: 0,0:20:29.12,0:20:34.90,Gen_Main,naofumi,0000,0000,0000,,Un núcleo de emperador dragón\Ndel mundo de Kizuna.
+Dialogue: 0,0:20:36.67,0:20:39.10,Gen_Main,sadeena,0000,0000,0000,,¡Quitádselo!
+Dialogue: 0,0:20:41.93,0:20:44.51,Gen_Main,naofumi,0000,0000,0000,,¿Qué pasa? Escúpelo.
+Dialogue: 0,0:20:46.64,0:20:48.10,Gen_Main,naofumi,0000,0000,0000,,¡Agua, Raphtalia!
+Dialogue: 0,0:20:48.56,0:20:49.73,Gen_Main,raphtalia,0000,0000,0000,,¡Voy!
+Dialogue: 0,0:20:50.85,0:20:52.38,Gen_Main,naofumi,0000,0000,0000,,¡Gaelion!
+Dialogue: 0,0:20:52.65,0:20:54.22,Gen_Main,sadeena,0000,0000,0000,,¡Aléjate de él!
+Dialogue: 0,0:20:57.86,0:21:00.48,Gen_Main,wyndia,0000,0000,0000,,¿Qué está pasando?
+Dialogue: 0,0:21:03.91,0:21:05.79,Gen_Main,wyndia,0000,0000,0000,,¿Gaelion?
+Dialogue: 0,0:21:09.74,0:21:10.42,Cart_Nota,,0000,0000,0000,,{\c&H74CE39&\blur2\4c&H000000&\3c&H232323&\pos(34.91,285.82)}{\c&H628FE8&)}{\c&H74CE39&}Habilidad {\c&HFFFFFF&}Escudo de vibra (Prisión de escudo) activada\N\N{\c&H74CE39&}Habilidad {\c&HFFFFFF&}Escudo de meteorito metálico (Escudo meteoro) activado\N\N{\c&H74CE39&}Habilidad {\c&HFFFFFF&}Escudo de eggu azul (Evaluar 1) activado
+Dialogue: 0,0:21:10.42,0:21:14.71,Cart_Nota,,0000,0000,0000,,{\c&H74CE39&\blur2\4c&H000000&\3c&H232323&\pos(34.91,285.82)}{\c&H628FE8&)}{\c&H74CE39&}Habilidad {\c&HFFFFFF&}Escudo de meteorito metálico (Escudo meteoro) activado\N\N{\c&H74CE39&}Habilidad {\c&HFFFFFF&}Escudo de eggu azul (Evaluar 1) activado\N\N{\c&H438FEA&\alpha&HFF&\t(266,599,\alpha&H00&)}Resultado {\c&HFFFFFF&}Gaelion Nv. 37 ATQ684/DEF451/AGI
+Dialogue: 0,0:21:14.88,0:21:15.92,Gen_Main,naofumi,0000,0000,0000,,¡Mierda!
+Dialogue: 0,0:21:16.13,0:21:19.58,Gen_Main,rat,0000,0000,0000,,Haz algo antes\Nde que destruya la aldea, conde.
+Dialogue: 0,0:21:19.84,0:21:21.84,Gen_Main,naofumi,0000,0000,0000,,¿Cómo puedo ayudarlo?
+Dialogue: 0,0:21:22.05,0:21:23.78,Gen_Main,wyndia,0000,0000,0000,,¡Gaelion!
+Dialogue: 0,0:21:55.59,0:21:57.08,Gen_Main,wyndia,0000,0000,0000,,Gaelion…
+Dialogue: 0,0:23:32.72,0:23:34.98,Cart_A_Tim,,0000,0000,0000,,{\fad(500,0)\fs12\bord1\blur2\shad0\3c&H000000&\pos(149.82,17.45)}Traducción: Iris de la Fuente y Nicolás Sepúlveda\NPautado: Iris de la Fuente\NEdición: Sergio Vaca\NControl de calidad: Nicolás Sepúlveda
+Dialogue: 0,0:23:36.16,0:23:41.70,Cart_Next,,0000,0000,0000,,{\fad(230,0)\pos(320,140)}El nido del dragón
+

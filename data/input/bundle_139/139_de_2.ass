@@ -1,0 +1,89 @@
+[Script Info]
+Title: Deutsch
+Original Script: cr_de  [http://www.crunchyroll.com/user/cr_de]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Internal,Arial,23,&H00FFFFFF,&H000000FF,&H001E0200,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Top,Arial,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0000,0000,0020,1
+Style: Top Internal,Arial,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,8,0000,0000,0020,1
+Style: Overlap,Arial,23,&H00F3EDE3,&H000000FF,&H00362B17,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Overlap Internal,Arial,23,&H00F3EDE3,&H000000FF,&H00362B17,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Overlap Top,Arial,23,&H00F3EDE3,&H000000FF,&H00362B17,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0000,0000,0020,0
+Style: Flashback,Arial,23,&H00F7ECEB,&H000000FF,&H004D0701,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Flashback Internal,Arial,23,&H00F7ECEB,&H000000FF,&H004D0701,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Flashback Top,Arial,23,&H00F7ECEB,&H000000FF,&H004D0701,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0000,0000,0020,0
+Style: Narrator,Arial,23,&H00F2F2F9,&H000000FF,&H00000050,&H00000050,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: TypePlaceholder,Verdana,19,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,8,0010,0010,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:03.85,TypePlaceholder,Type,0000,0000,0000,,{\fs15\an9\c&HFFFFFF&\pos(540,41)}Das Grab des gefallenen Königs\Nin den Nördlichen Ländern
+Dialogue: 0,0:00:09.69,0:00:13.20,TypePlaceholder,Type,0000,0000,0000,,{\fs15\an2\c&HFFFFFF&\bord1\blur2\3a&HCD&\3c&H000000&\pos(333,280)}Leiterin der zweiten Prüfung\NSense – Magierin des ersten Ranges
+Dialogue: 0,0:01:08.75,0:01:13.58,TypePlaceholder,SIGN,0000,0000,0000,,{\fnGeorgia\fsp1\fs25\fad(925,0)\c&HFFF871&\blur2\t(0,900,\blur0)\pos(320,270)}Na{\t(4720,4720,\alpha&HFF&}ch dem En{\t(4600,4600,\alpha&HFF&}de {\t(4350,4350,\alpha&HFF&}de{\t(4220,4220,\alpha&HFF&}r R{\t(4100,4100,\alpha&HFF&}eise
+Dialogue: 0,0:01:13.08,0:01:21.59,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}Bei geöffneten Augenlidern\Nwirken deine Augen wie aus Glas.
+Dialogue: 0,0:01:21.59,0:01:28.47,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}Es roch ein klein wenig\Nnach dem aufklarenden Himmel.
+Dialogue: 0,0:01:34.27,0:01:39.44,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}Es ist klar und scheint.\NO Blumen, erblüht!
+Dialogue: 0,0:01:39.44,0:01:43.66,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}Sie blühen, weil der Himmel aufgeklärt ist.
+Dialogue: 0,0:01:43.66,0:01:48.08,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}Wenn es aufhört zu regnen,\Nwerden selbst die Tropfen
+Dialogue: 0,0:01:48.08,0:01:53.08,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}erstrahlen und dich schmücken.
+Dialogue: 0,0:01:53.08,0:01:58.46,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}O Geräusche in meiner Brust, werdet still.
+Dialogue: 0,0:01:58.46,0:02:02.42,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}Wir sind der klärende Frühlingswind.
+Dialogue: 0,0:02:02.42,0:02:06.85,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}Geh über jene Wolken hinaus.
+Dialogue: 0,0:02:06.85,0:02:11.60,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}Ganz weit, bis ganz weit weg.
+Dialogue: 0,0:02:14.98,0:02:17.99,TypePlaceholder,Type,0000,0000,0000,,{\fnGeorgia\an3\c&HFFFFFF&\pos(560,280)}Episode 23   Eroberung des Labyrinths
+Dialogue: 0,0:22:50.01,0:22:52.23,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}And I’m alright.
+Dialogue: 0,0:22:50.97,0:22:56.60,TypePlaceholder,SIGN,0000,0000,0000,,{\fad(725,575)\bord1\blur1\an4\fnGeorgia\fs10\an1\pos(380,180)}Übersetzung:\N{\fs12}Sascha Berkel\N\N{\fs10}Spotting, Revision & Typesetting:\N{\fs12}Jörg Bauer\N\N{\fs10}Qualitätskontrolle:\N{\fs12}Christina Rinnerthaler\N\N{\fs10}Projektleitung:\N{\fs12}Tobias Philippi
+Dialogue: 0,0:22:51.47,0:22:53.60,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\fs-2\bord2.5\c&HA38557&\3c&HFFFFFF&}I’ll be alright.
+Dialogue: 0,0:22:53.06,0:22:55.14,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Yeah, I hear you.
+Dialogue: 0,0:22:54.39,0:22:56.56,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\fs-2\bord2.5\c&HA38557&\3c&HFFFFFF&}I care about you.
+Dialogue: 0,0:22:55.98,0:23:01.78,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Der Wind umspielt mein langes Haar.
+Dialogue: 0,0:23:01.78,0:23:04.20,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Alles hat einen Sinn.
+Dialogue: 0,0:23:04.70,0:23:07.20,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Auch die Tage,\Nan denen wir stillstanden.
+Dialogue: 0,0:23:07.87,0:23:13.79,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Jetzt, wo ich dich eingeholt habe,\Nist mir das klar geworden.
+Dialogue: 0,0:23:13.79,0:23:20.38,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Schau, wenn diese Augen nicht wären,\Nkönnte ich diese Dinge nicht sehen.
+Dialogue: 0,0:23:20.38,0:23:25.01,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Warum nur?\NSie beginnen überzuquellen.
+Dialogue: 0,0:23:25.01,0:23:31.39,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Wenigstens werde ich nicht sagen,\Ndass ich dich vermisse.
+Dialogue: 0,0:23:31.39,0:23:37.02,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Aber darf ich mich zumindest\Nheute an dich erinnern?
+Dialogue: 0,0:23:37.02,0:23:43.15,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Deswegen, wenn ich dir\Nnoch einmal begegnen sollte,
+Dialogue: 0,0:23:43.15,0:23:49.16,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}dann würde ich dich nicht mehr loslassen\Nund die Gegenwart wählen.
+Dialogue: 0,0:23:50.12,0:23:51.62,Default,ED,0000,0000,0000,,{\alpha&HFF&\fnTimes New Roman\b0\bord2.5\c&HA38557&\3c&HFFFFFF&}Anytime. Anywhere.
+Dialogue: 0,0:23:50.16,0:23:52.99,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\fs-2\bord2.5\c&HA38557&\3c&HFFFFFF&}Anytime. Anywhere.
+Dialogue: 0,0:23:51.62,0:23:54.54,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Wohin du auch gehst.
+Dialogue: 0,0:23:52.99,0:23:55.37,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\fs-2\bord2.5\c&HA38557&\3c&HFFFFFF&}Anytime. Anywhere.
+Dialogue: 0,0:23:54.54,0:23:57.67,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Zeig mir dein Lächeln.
+Dialogue: 0,0:23:55.37,0:23:56.29,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\fs-2\bord2.5\c&HA38557&\3c&HFFFFFF&}I’ll be there.
+Dialogue: 0,0:23:56.29,0:23:59.21,Overlap,ED,0000,0000,0000,,{\fnTimes New Roman\b0\fs-2\bord2.5\c&HA38557&\3c&HFFFFFF&}Anytime. Anywhere.
+Dialogue: 0,0:23:57.67,0:24:00.63,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Immer, wenn du deine Augen schließt.
+Dialogue: 0,0:24:00.63,0:24:06.42,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Auch wenn es keine Garantie gäbe,\Nwürde es dich trotzdem immer erreichen.
+Dialogue: 0,0:24:06.42,0:24:12.93,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Selbst diese Tränen sind nicht schlimm,\Ndenn der Morgen wird garantiert anbrechen.
+Dialogue: 0,0:24:12.93,0:24:19.98,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}I’m whispering our lullaby\Nfor you to come back home.
+Dialogue: 0,0:24:20.73,0:24:22.94,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(248.5,30.5,252.5,50.5)}Also\Ndann,
+Dialogue: 0,0:24:21.06,0:24:23.31,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1330,0,2,\blur10)\move(502,284,488,274)}Du riechst gut.
+Dialogue: 0,0:24:21.31,0:24:23.56,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(381,38,376,61)}Wir sollten uns
+Dialogue: 0,0:24:21.98,0:24:24.23,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(338.5,101.5,335.5,121.5)}unsere\NNiederlage\Neingestehen.
+Dialogue: 0,0:24:21.98,0:24:24.27,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(183,104,193,124)}was\Nmachen\Nwir jetzt?
+Dialogue: 0,0:24:22.39,0:24:25.02,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs19\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(519.5,43.5,501.5,63.5)}Da wir\Ngleich stark\Nsind,
+Dialogue: 0,0:24:23.85,0:24:26.15,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs20\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1330,0,2,\blur10)\move(99,40.5,120,67.5)}Das\Nist nicht\Nlustig.
+Dialogue: 0,0:24:24.06,0:24:26.31,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs19\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(456.5,107,446.5,122)}entscheidet\Ndas Glück
+Dialogue: 0,0:24:24.52,0:24:26.77,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs19\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(323,29.5,321,47.5)}Bitte
+Dialogue: 0,0:24:24.81,0:24:27.11,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs19\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(405,171.5,399,182.5)}über\NSieg und\NNiederlage.
+Dialogue: 0,0:24:25.10,0:24:27.36,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs19\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(274,62.5,279,82.5)}schau\Nmir
+Dialogue: 0,0:24:25.48,0:24:27.69,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs19\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(212.5,102.5,226.5,127.5)}in die\NAugen.
+Dialogue: 0,0:24:25.81,0:24:27.98,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs20\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(84.5,151.5,108.5,161.5)}Das\Nsollte doch\Nmöglich\Nsein.
+Dialogue: 0,0:24:26.56,0:24:27.98,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(524.5,55,504.5,75)}Wie\Nviel Zeit
+Dialogue: 0,0:24:27.06,0:24:28.40,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(470.5,119.5,450.5,139.5)}brauchst\Ndu?
+Dialogue: 0,0:24:27.53,0:24:29.98,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,0)\fnGeorgia\fsp1.5\fsp2\t(0.3,\fsp0)\blur10\t(10,300,\blur0)\pos(320,182)\t(250,750,\c&HE2E2E2&)}Episode 24\N\N\N\N\N\N\N\N\N{\fs+3}Perfekte Kopien

@@ -1,0 +1,482 @@
+[Script Info]
+Title: [Erai-raws] Italiano
+ScaledBorderAndShadow: yes
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0015,0
+Style: Default - italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0020,0020,0015,0
+Style: Default - flashback,Trebuchet MS,24,&H00E4D5D4,&H000000FF,&H0067482E,&H0067482E,0,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0015,0
+Style: Default - margin,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0015,0
+Style: Default - upper,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0015,0
+Style: Default - italics - overlap,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H007A7776,&H007A7776,0,-1,0,0,100,100,0,0,1,2,1,2,0020,0020,0015,0
+Style: sign_1219_5_Miso_Natto_,Times New Roman,24,&H00374259,&H000000FF,&H0070746A,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0404,0100,0300,0
+Style: sign_7096_50_Contacts,Trebuchet MS,16,&H00709382,&H000000FF,&H00A9F1DA,&H00000000,0,0,0,0,100,100,0,0,1,3,0,8,0286,0286,0015,0
+Style: sign_7096_51_City_Hall__Dad__,Trebuchet MS,14,&H009FA09C,&H000000FF,&H00F9FAF6,&H00000000,0,0,0,0,100,100,0,0,1,3,0,7,0289,0285,0045,0
+Style: sign_7096_50__Phone_Menu_,Trebuchet MS,16,&H0071736D,&H000000FF,&H00A9F1DA,&H00000000,0,0,0,0,100,100,0,0,1,3,0,8,0267,0267,0015,0
+Style: sign_7096_51__1_Contacts__2_G,Trebuchet MS,15,&H0071736D,&H000000FF,&H00F5F7F0,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,7,0010,0010,0045,0
+Style: sign_7174_55_Out_of_Range,Trebuchet MS,23,&H00798B4D,&H000000FF,&H00F4F4E6,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0010,0010,0015,0
+Style: Default - overlap,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H007A7776,&H007A7776,0,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0015,0
+Style: Episode Title,Times New Roman,28,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0010,0010,0020,0
+Style: SignA,Arial,24,&H00696ECC,&H000000FF,&H00060200,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0040,0040,0020,0
+Style: Italics - flashback,Trebuchet MS,24,&H00E4D5D4,&H000000FF,&H0067482E,&H0067482E,0,-1,0,0,100,100,0,0,1,2,1,2,0020,0020,0015,0
+Style: Default-flashbackoverlap,Trebuchet MS,24,&H00A0A0A0,&H000000FF,&H004D0701,&H004D0701,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+Style: finale,Arial,32,&H00B1AAA9,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,0,0,2,0010,0010,0110,1
+Style: Default - flashback - upper,Trebuchet MS,24,&H00E4D5D4,&H000000FF,&H0067482E,&H0067482E,0,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0015,0
+Style: sign_36406_423_Missing,Arial,26,&H00F8F8F8,&H000000FF,&H00414141,&H000A0A0A,-1,0,0,0,100,100,0,0,1,4,0,7,0020,0350,0020,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:04.80,0:00:06.94,Default,Kenichi,0000,0000,0000,,Eddai, non vorrai mica ignorarmi?
+Dialogue: 0,0:00:08.99,0:00:09.88,Default,Subaru,0000,0000,0000,,Ehi!
+Dialogue: 0,0:00:09.88,0:00:11.61,Default,Subaru,0000,0000,0000,,Ahia!
+Dialogue: 0,0:00:11.61,0:00:14.00,Default,Subaru,0000,0000,0000,,{\an8}Ahiahiahi, che male!
+Dialogue: 0,0:00:11.61,0:00:16.18,Default,Kenichi,0000,0000,0000,,Che ti prende? Ti alleni tutti i giorni\Ne vuoi farti battere così da un uomo di mezza età?
+Dialogue: 0,0:00:16.18,0:00:17.53,Default,Subaru,0000,0000,0000,,Ahiaaaaa!
+Dialogue: 0,0:00:16.18,0:00:17.53,Default - overlap,Kenichi,0000,0000,0000,,Ehi, fermo un—
+Dialogue: 0,0:00:17.53,0:00:20.16,Default - upper,Kenichi,0000,0000,0000,,Ahiahiahiahiahi!
+Dialogue: 0,0:00:18.55,0:00:21.38,Default,Subaru,0000,0000,0000,,Un contrattacco andato a segno?\NPapà, stai proprio invecchiando!
+Dialogue: 0,0:00:21.38,0:00:22.66,Default,Subaru,0000,0000,0000,,La vittoria per decisione si—
+Dialogue: 0,0:00:22.66,0:00:26.36,Default,Subaru,0000,0000,0000,,Eh no! Non vale ribaltarmi così!
+Dialogue: 0,0:00:24.98,0:00:27.63,Default,Kenichi,0000,0000,0000,,{\an8}Allora? Sei pronto ad arrenderti?
+Dialogue: 0,0:00:26.83,0:00:27.63,Default,Subaru,0000,0000,0000,,Ahiaaaaa!
+Dialogue: 0,0:00:28.18,0:00:31.31,Default,Nahoko,0000,0000,0000,,Scusate, ragazzi...
+Dialogue: 0,0:00:32.33,0:00:37.26,Default,Nahoko,0000,0000,0000,,Mi piacerebbe fare colazione, \Nsto iniziando ad avere un po' fame.
+Dialogue: 0,0:00:37.26,0:00:38.81,Default,Kenichi,0000,0000,0000,,Ops...
+Dialogue: 0,0:00:38.81,0:00:40.01,Default,Kenichi,0000,0000,0000,,Scusami davvero,
+Dialogue: 0,0:00:40.01,0:00:42.92,Default,Kenichi,0000,0000,0000,,l'uno-contro-uno con Subaru mi ha distratto.
+Dialogue: 0,0:00:42.92,0:00:44.99,Default,Kenichi,0000,0000,0000,,Però potevi iniziare senza di noi.
+Dialogue: 0,0:00:44.99,0:00:48.36,Default,Nahoko,0000,0000,0000,,Perché dovrei farlo, se possiamo mangiare\Ninsieme come una famiglia?
+Dialogue: 0,0:00:48.36,0:00:51.32,Default,Kenichi,0000,0000,0000,,Perfettamente ragionevole,\Nproprio come mi aspetterei da mia moglie!
+Dialogue: 0,0:00:51.72,0:00:54.17,Default,Nahoko,0000,0000,0000,,Vieni, Subaru, è ora di colazione.
+Dialogue: 0,0:00:54.93,0:00:59.03,Default,Nahoko,0000,0000,0000,,Oggi ho fatto qualcosa di speciale, solo per te.
+Dialogue: 0,0:01:01.97,0:01:05.89,Default,Kenichi,0000,0000,0000,,Accidenti, Subaru, la tua ciotola \Nsembra una vera e propria foresta.
+Dialogue: 0,0:01:05.89,0:01:09.71,Default,Subaru,0000,0000,0000,,Mamma, mi spieghi perché mi hai dato\Nuna camionata di piselli?
+Dialogue: 0,0:01:09.71,0:01:12.20,Default,Nahoko,0000,0000,0000,,Su, ora non metterti a fare i capricci sul cibo.
+Dialogue: 0,0:01:12.20,0:01:15.04,Default,Nahoko,0000,0000,0000,,Approfitta di quest'occasione \Nper superare questo tuo problema.
+Dialogue: 0,0:01:15.33,0:01:19.46,Default,Subaru,0000,0000,0000,,Ma di che occasione parli? \NNon è mica un giorno speciale o chissà che.
+Dialogue: 0,0:01:17.86,0:01:20.61,Default,Kenichi,0000,0000,0000,,{\an8}Che ingenuità, Subaru. Ogni giorno è...
+Dialogue: 0,0:01:20.61,0:01:26.19,Default,Kenichi,0000,0000,0000,,Ma che dico? Ogni momento di ogni giorno \Nrappresenta un istante prezioso e irripetibile.
+Dialogue: 0,0:01:25.48,0:01:27.52,Default,Subaru,0000,0000,0000,,{\an8}Sì, ma che c'entra adesso?
+Dialogue: 0,0:01:27.77,0:01:28.92,Default,Subaru,0000,0000,0000,,Buon appetito.
+Dialogue: 0,0:01:28.92,0:01:30.77,Default,Nahoko,0000,0000,0000,,Prego, buon appetito.
+Dialogue: 0,0:01:31.52,0:01:35.15,Default,Subaru,0000,0000,0000,,Mi sono sempre chiesto come mai questo strano mix \Ndi cibo giapponese e occidentale?
+Dialogue: 0,0:01:35.15,0:01:37.97,Default,Nahoko,0000,0000,0000,,Non c'è niente che mi piaccia di più \Ndelle alghe wakame nella zuppa di miso,
+Dialogue: 0,0:01:37.97,0:01:40.32,Default,Nahoko,0000,0000,0000,,e della marmellata di fragole sui toast.
+Dialogue: 0,0:01:42.88,0:01:46.25,Default,Subaru,0000,0000,0000,,Qui stiamo continuando a passarci il piatto e basta, \Nmi spiegate che ci vogliamo fare?
+Dialogue: 0,0:01:46.25,0:01:48.95,Default,Nahoko,0000,0000,0000,,Beh, a me non piacciono i piselli.
+Dialogue: 0,0:01:48.95,0:01:51.28,Default,Subaru,0000,0000,0000,,E sarei io quello che deve smettere\Ndi fare i capricci sul cibo?!
+Dialogue: 0,0:01:51.53,0:01:53.18,Default,Nahoko,0000,0000,0000,,Ah, ma non fraintendermi,
+Dialogue: 0,0:01:53.18,0:01:57.26,Default,Nahoko,0000,0000,0000,,a me non piace tutto il cibo piccolo e rotondo.
+Dialogue: 0,0:01:56.53,0:01:58.26,Default - overlap,Subaru,0000,0000,0000,,E che c'è da fraintendere?!
+Dialogue: 0,0:01:58.26,0:02:00.87,Default,Subaru,0000,0000,0000,,Anzi, adesso ho ancora più dubbi!
+Dialogue: 0,0:02:00.87,0:02:03.58,Default,Subaru,0000,0000,0000,,Sei suo marito, questa cosa è responsabilità tua.
+Dialogue: 0,0:02:04.40,0:02:08.70,Default,Kenichi,0000,0000,0000,,Subaru, di questi tempi sono rare le famiglie \Ncome la nostra, che vanno così d'accordo.
+Dialogue: 0,0:02:09.14,0:02:12.82,Default,Kenichi,0000,0000,0000,,Quello che intendo dire è che ciò che\Nnon piace a tua madre non piace nemmeno a me!
+Dialogue: 0,0:02:13.17,0:02:16.69,Default,Subaru,0000,0000,0000,,Allora non era proprio destino \Nche questa foresta verdeggiante rendesse felice qualcuno!
+Dialogue: 0,0:02:16.69,0:02:19.11,Default,Kenichi,0000,0000,0000,,La trasformerò in qualcosa \Nche piace a tutti, il riso pilaf!
+Dialogue: 0,0:02:20.80,0:02:23.12,Default,Nahoko,0000,0000,0000,,Non riesco nemmeno a guardarlo.
+Dialogue: 0,0:02:27.87,0:02:28.83,Default,Kenichi,0000,0000,0000,,Subaru.
+Dialogue: 0,0:02:28.83,0:02:29.71,Default,Subaru,0000,0000,0000,,Ok.
+Dialogue: 0,0:02:31.26,0:02:33.14,Default,Subaru,0000,0000,0000,,Grazie, era buonissimo.
+Dialogue: 0,0:02:33.14,0:02:34.29,Default,Kenichi,0000,0000,0000,,Figurati!
+Dialogue: 0,0:02:34.29,0:02:35.96,Default,Kenichi,0000,0000,0000,,Ora forza, mettiamo i piatti nel lavandino,
+Dialogue: 0,0:02:35.96,0:02:38.40,Default,Kenichi,0000,0000,0000,,poi faremo una corsa fino a scuola \Nper aiutare la digestione!
+Dialogue: 0,0:02:38.40,0:02:42.44,Default,Subaru,0000,0000,0000,,Piantala con questo scenario \Nche finisce con me che vado a scuola.
+Dialogue: 0,0:02:43.30,0:02:44.56,Default,Subaru,0000,0000,0000,,Torno a dormire fino a mezzogiorno.
+Dialogue: 0,0:02:45.44,0:02:46.64,Default,Subaru,0000,0000,0000,,Ahi...
+Dialogue: 0,0:02:47.24,0:02:48.50,Default,Both,0000,0000,0000,,Subaru?
+Dialogue: 0,0:02:48.50,0:02:49.94,Default,Subaru,0000,0000,0000,,Non è niente.
+Dialogue: 0,0:02:56.36,0:02:57.70,Default,Subaru,0000,0000,0000,,Ma che mi succede?}
+Dialogue: 0,0:02:58.15,0:03:00.53,Default,Subaru,0000,0000,0000,,Cos'è questa strana sensazione?
+Dialogue: 0,0:03:10.06,0:03:11.92,Default,Subaru,0000,0000,0000,,Passate le otto...
+Dialogue: 0,0:03:29.32,0:03:31.74,Default,Subaru,0000,0000,0000,,Ormai è impossibile che arrivi a scuola in tempo.
+Dialogue: 0,0:03:32.57,0:03:35.56,Default,Subaru,0000,0000,0000,,Non ho altra scelta. No, non ho proprio scelta...
+Dialogue: 0,0:03:37.44,0:03:38.48,Default,Subaru,0000,0000,0000,,Ma perché?
+Dialogue: 0,0:03:38.48,0:03:40.78,Default,Subaru,0000,0000,0000,,Di solito così si calma...
+Dialogue: 0,0:03:45.56,0:03:48.25,Default,Kenichi,0000,0000,0000,,Posso entrare, Subaru?
+Dialogue: 0,0:03:48.92,0:03:53.40,Default,Subaru,0000,0000,0000,,Che senso ha chiedermelo se tanto entri comunque \Nprima che possa risponderti?
+Dialogue: 0,0:03:53.40,0:03:57.32,Default,Kenichi,0000,0000,0000,,Dai, visto il rapporto che abbiamo,\Nc'è davvero bisogno di chie—
+Dialogue: 0,0:03:57.32,0:03:58.70,Default,Kenichi,0000,0000,0000,,Accidenti, mi sa di sì!
+Dialogue: 0,0:03:58.70,0:04:01.59,Default,Kenichi,0000,0000,0000,,Scusami, dimentico sempre che\Nsei un adolescente, torno dopo!
+Dialogue: 0,0:04:01.59,0:04:03.60,Default,Subaru,0000,0000,0000,,Guarda che non stavo facendo niente!
+Dialogue: 0,0:04:03.97,0:04:04.68,Default,Subaru,0000,0000,0000,,Che c'è?
+Dialogue: 0,0:04:06.21,0:04:07.56,Default,Kenichi,0000,0000,0000,,Beh...
+Dialogue: 0,0:04:08.68,0:04:11.10,Default,Kenichi,0000,0000,0000,,Subaru, c'è qualche ragazza che ti piace?
+Dialogue: 0,0:04:11.40,0:04:12.42,Default,Subaru,0000,0000,0000,,Ma dove siamo, alle medie?!
+Dialogue: 0,0:04:13.44,0:04:14.56,Default,Kenichi,0000,0000,0000,,Che barba che sei.
+Dialogue: 0,0:04:14.56,0:04:17.42,Default,Subaru,0000,0000,0000,,Sul serio, cosa vuoi?
+Dialogue: 0,0:04:17.42,0:04:19.98,Default,Kenichi,0000,0000,0000,,Beh, ecco...
+Dialogue: 0,0:04:19.98,0:04:21.57,Default,Kenichi,0000,0000,0000,,Fuori è proprio una bella giornata...
+Dialogue: 0,0:04:22.70,0:04:26.16,Default,Kenichi,0000,0000,0000,,Usciamo a farci una chiacchierata\N fra padre e figlio.
+Dialogue: 0,0:04:33.67,0:04:36.50,Default,Kenichi,0000,0000,0000,,Accidenti, ma che gli prende a tutti?
+Dialogue: 0,0:04:36.50,0:04:40.34,Default,Kenichi,0000,0000,0000,,Mi vedono in giro durante il mio giorno libero \Ne danno per scontato che abbia perso il lavoro.
+Dialogue: 0,0:04:42.28,0:04:46.48,Default,Kenichi,0000,0000,0000,,Dai, guarda che bella giornata,\Nnon fare una faccia così da funerale.
+Dialogue: 0,0:04:46.48,0:04:49.34,Default,Subaru,0000,0000,0000,,Colpa tua che mi hai trascinato fuori di casa.
+Dialogue: 0,0:04:49.34,0:04:51.56,Default,Kenichi,0000,0000,0000,,Non fare tanto il diffidente.
+Dialogue: 0,0:04:51.56,0:04:53.92,Default,Kenichi,0000,0000,0000,,Non voglio mica fare discorsi terribili.
+Dialogue: 0,0:04:53.92,0:04:55.95,Default,Kenichi,0000,0000,0000,,È solo una chiacchierata fra padre e figlio.
+Dialogue: 0,0:04:55.95,0:04:58.05,Default,Subaru,0000,0000,0000,,Chiacchierata fra padre e figlio, eh?
+Dialogue: 0,0:04:58.48,0:05:01.46,Default,Old,0000,0000,0000,,Ken, ragazzo mio, quanto tempo che non ti vedevo!
+Dialogue: 0,0:05:01.46,0:05:03.93,Default,Old,0000,0000,0000,,Eh? Non dirmi che quello è...
+Dialogue: 0,0:05:04.48,0:05:06.98,Default,Kenichi,0000,0000,0000,,Eh sì, è proprio mio figlio...
+Dialogue: 0,0:05:06.98,0:05:10.82,Default,Kenichi,0000,0000,0000,,Anzi, il mio {\i1}amato{\i0} figliolo.
+Dialogue: 0,0:05:10.82,0:05:13.67,Default,Old,0000,0000,0000,,Ah, allora avevo ragione.
+Dialogue: 0,0:05:13.67,0:05:16.73,Default,Old,0000,0000,0000,,È veramente identico a te quando avevi la sua...
+Dialogue: 0,0:05:16.73,0:05:19.71,Default,Old,0000,0000,0000,,Anzi, ora che ti guardo bene... \Nsomigli un sacco alla tua mamma, vero?
+Dialogue: 0,0:05:20.08,0:05:23.66,Default,Subaru,0000,0000,0000,,Beh, in effetti non è la prima persona che lo dice.
+Dialogue: 0,0:05:23.66,0:05:25.29,Default,Subaru,0000,0000,0000,,Soprattutto gli occhi.
+Dialogue: 0,0:05:25.29,0:05:26.83,Default,Old,0000,0000,0000,,Vero.
+Dialogue: 0,0:05:26.83,0:05:31.08,Default,Old,0000,0000,0000,,Ken, ragazzo mio, quasi non ci credo \Nche hai un figlio così grande.
+Dialogue: 0,0:05:32.08,0:05:33.02,Default,Old,0000,0000,0000,,Ora che ci penso...
+Dialogue: 0,0:05:33.36,0:05:35.47,Default,Old,0000,0000,0000,,Oggi è lunedì, giusto?
+Dialogue: 0,0:05:35.47,0:05:37.85,Default,Old,0000,0000,0000,,Che ci fai in giro con tuo padre a quest'ora?
+Dialogue: 0,0:05:42.65,0:05:44.08,Default,Subaru,0000,0000,0000,,Scusi...
+Dialogue: 0,0:05:45.13,0:05:46.28,Default,Kenichi,0000,0000,0000,,Ehi, Subaru!
+Dialogue: 0,0:05:48.36,0:05:52.38,Default,Kenichi,0000,0000,0000,,Mi dispiace. Continueremo la chiacchierata\Nun'altra volta, quando ci sarà tempo.
+Dialogue: 0,0:05:52.38,0:05:56.29,Default,Old,0000,0000,0000,,Ah, nessun problema.\NTemo di aver detto qualcosa che non dovevo.
+Dialogue: 0,0:05:56.54,0:05:58.42,Default,Old,0000,0000,0000,,Puoi fargli le mie scuse, per favore?
+Dialogue: 0,0:05:58.68,0:06:01.17,Default,Kenichi,0000,0000,0000,,Ma no, non c'è niente di cui scusarsi.
+Dialogue: 0,0:06:01.58,0:06:04.38,Default,Kenichi,0000,0000,0000,,Dev'essere lui a risolvere questo problema.
+Dialogue: 0,0:06:06.01,0:06:09.72,Default,Kenichi,0000,0000,0000,,Ecco qui, una deliziosa bibita fresca, \Nun regalo del tuo papà, con tanto amore.
+Dialogue: 0,0:06:15.03,0:06:18.44,Default,Subaru,0000,0000,0000,,Non fare versi di delusione,\Nti conosco fin troppo bene.
+Dialogue: 0,0:06:18.44,0:06:20.25,Default,Subaru,0000,0000,0000,,Ecco, ora ho la mano tutta appiccicosa.
+Dialogue: 0,0:06:22.50,0:06:24.61,Default,Kenichi,0000,0000,0000,,Come stai, ti senti meglio?
+Dialogue: 0,0:06:25.12,0:06:26.35,Default,Subaru,0000,0000,0000,,Bella domanda.
+Dialogue: 0,0:06:27.04,0:06:29.75,Default,Kenichi,0000,0000,0000,,A quanto pare non ti senti per niente bene.
+Dialogue: 0,0:06:30.16,0:06:33.25,Default,Kenichi,0000,0000,0000,,Vuoi tornare a casa? Dai, vieni, ti porto in spalla.
+Dialogue: 0,0:06:33.25,0:06:36.41,Default,Subaru,0000,0000,0000,,Non ce n'è bisogno,\Ne non c'è bisogno nemmeno di tornare a casa.
+Dialogue: 0,0:06:37.36,0:06:39.87,Default,Subaru,0000,0000,0000,,Tanto non è che lì le cose sarebbero diverse.
+Dialogue: 0,0:06:46.30,0:06:49.59,Default,Kenichi,0000,0000,0000,,Senti, Subaru... non per cambiare argomento, ma...
+Dialogue: 0,0:06:51.29,0:06:53.55,Default,Kenichi,0000,0000,0000,,C'è qualche ragazza che ti piace?
+Dialogue: 0,0:06:57.76,0:06:58.27,Default - italics,Emilia,0000,0000,0000,,Subaru...
+Dialogue: 0,0:06:59.16,0:06:59.76,Default,Subaru,0000,0000,0000,,Eh?
+Dialogue: 0,0:07:03.79,0:07:04.56,Default,Kenichi,0000,0000,0000,,Che succede?
+Dialogue: 0,0:07:05.02,0:07:07.95,Default,Subaru,0000,0000,0000,,Sbaglio... o qualcuno mi ha appena chiamato?
+Dialogue: 0,0:07:08.81,0:07:09.82,Default,Kenichi,0000,0000,0000,,No...
+Dialogue: 0,0:07:12.69,0:07:14.78,Default,Subaru,0000,0000,0000,,Ma allora che cavolo era?
+Dialogue: 0,0:07:16.80,0:07:19.36,Default,Kenichi,0000,0000,0000,,Allora? C'è qualche ragazza che ti piace?
+Dialogue: 0,0:07:19.36,0:07:21.14,Default,Subaru,0000,0000,0000,,Come mai continui a chiedermelo?
+Dialogue: 0,0:07:21.14,0:07:23.10,Default,Subaru,0000,0000,0000,,Smettila di girarci attorno, dai.
+Dialogue: 0,0:07:23.66,0:07:27.63,Default,Subaru,0000,0000,0000,,Chiedimi direttamente come mai\Nnon sono andato a scuola.
+Dialogue: 0,0:07:28.36,0:07:32.12,Default,Kenichi,0000,0000,0000,,E pensare che stavo cercando\N di essere premuroso, per una volta.
+Dialogue: 0,0:07:32.65,0:07:37.82,Default,Kenichi,0000,0000,0000,,Beh, in effetti volevo parlarti\Nproprio di questo, quindi hai ragione.
+Dialogue: 0,0:07:40.08,0:07:43.25,Default,Subaru,0000,0000,0000,,So che è una mancanza di rispetto\Nverso di te e verso la mamma.
+Dialogue: 0,0:07:43.25,0:07:45.86,Default,Kenichi,0000,0000,0000,,Non c'è bisogno di metterla giù così.
+Dialogue: 0,0:07:45.86,0:07:48.78,Default,Kenichi,0000,0000,0000,,Ho la sensazione che abbia avuto\N i tuoi motivi per non esserci andato
+Dialogue: 0,0:07:49.05,0:07:50.36,Default,Kenichi,0000,0000,0000,,ma anche in caso contrario,
+Dialogue: 0,0:07:50.36,0:07:53.80,Default,,0000,0000,0000,,sono pronto ad accettare che\Nsia qualcosa per cui non posso fare niente.
+Dialogue: 0,0:07:59.36,0:08:02.36,Default,Kenichi,0000,0000,0000,,Non so come la pensi il resto del mondo,
+Dialogue: 0,0:08:02.36,0:08:05.43,Default,Kenichi,0000,0000,0000,,ma personalmente non sono dell'idea\Nche la scuola sia tutto.
+Dialogue: 0,0:08:05.43,0:08:06.81,Default,Kenichi,0000,0000,0000,,Va bene anche così, no?
+Dialogue: 0,0:08:08.88,0:08:09.51,Default,Subaru,0000,0000,0000,,Perché?
+Dialogue: 0,0:08:12.59,0:08:16.14,Default,Subaru,0000,0000,0000,,Perché hai deciso di farmi questo discorso proprio oggi?
+Dialogue: 0,0:08:16.77,0:08:20.64,Default,Subaru,0000,0000,0000,,Non è mica un giorno speciale o una ricorrenza.
+Dialogue: 0,0:08:20.64,0:08:23.46,Default,Subaru,0000,0000,0000,,È... il Giorno dei Piselli, fine.
+Dialogue: 0,0:08:25.09,0:08:28.04,Default,Kenichi,0000,0000,0000,,Beh, effettivamente ne avevi una ciotola piena.
+Dialogue: 0,0:08:30.12,0:08:32.09,Default,Kenichi,0000,0000,0000,,Il perché non lo so, in realtà.
+Dialogue: 0,0:08:32.71,0:08:36.70,Default,Kenichi,0000,0000,0000,,Forse perché stamattina sembravi avere \Nun'espressione leggermente migliore del solito.
+Dialogue: 0,0:08:37.39,0:08:39.73,Default,Subaru,0000,0000,0000,,Avevo... un aspetto migliore?
+Dialogue: 0,0:08:39.73,0:08:41.73,Default,Kenichi,0000,0000,0000,,No, un'espressione migliore.
+Dialogue: 0,0:08:41.73,0:08:43.44,Default,Kenichi,0000,0000,0000,,Hai gli occhi di tua madre,
+Dialogue: 0,0:08:43.44,0:08:46.71,Default,,0000,0000,0000,,perciò il tuo aspetto da cattivo è quello di sempre.
+Dialogue: 0,0:08:47.82,0:08:50.69,Default,Subaru,0000,0000,0000,,Guarda che non ho niente di diverso!
+Dialogue: 0,0:08:50.69,0:08:53.72,Default,Subaru,0000,0000,0000,,A me va benissimo così e anche in futuro—
+Dialogue: 0,0:08:55.90,0:08:58.53,Default,Kenichi,0000,0000,0000,,Ehi, a me sembra che tu stia davvero male!
+Dialogue: 0,0:08:58.53,0:08:59.85,Default,Kenichi,0000,0000,0000,,Come ti senti?
+Dialogue: 0,0:09:02.12,0:09:03.34,Default,Kenichi,0000,0000,0000,,Subaru...
+Dialogue: 0,0:09:07.23,0:09:09.12,Default - italics,Emilia,0000,0000,0000,,È stata dura, vero?
+Dialogue: 0,0:09:26.59,0:09:28.00,Default,Emilia,0000,0000,0000,,Grazie, Subaru.
+Dialogue: 0,0:09:29.05,0:09:30.04,Default - italics,Subaru,0000,0000,0000,,E tu chi sei?
+Dialogue: 0,0:09:30.52,0:09:32.08,Default,Emilia,0000,0000,0000,,Di avermi salvato.
+Dialogue: 0,0:09:32.08,0:09:33.27,Default - italics,Subaru,0000,0000,0000,,Cosa?
+Dialogue: 0,0:09:33.27,0:09:35.16,Default - italics,Subaru,0000,0000,0000,,Cosa? Ma che... che sta succedendo?
+Dialogue: 0,0:09:35.16,0:09:35.86,Default,Emilia,0000,0000,0000,,Subaru...
+Dialogue: 0,0:09:35.86,0:09:38.58,Default - italics,Subaru,0000,0000,0000,,Chi sei? Chi sei? Chi sei?
+Dialogue: 0,0:09:38.58,0:09:41.90,Default,Emilia,0000,0000,0000,,Che la benedizione degli spiriti sia con te.
+Dialogue: 0,0:09:38.58,0:09:41.90,Default - italics,Subaru,0000,0000,0000,,{\an8}Chi sei? Chi sei? Chi sei?
+Dialogue: 0,0:09:45.64,0:09:48.48,Default,Emilia,0000,0000,0000,,Io trovo che tu sia\N molto più straordinario di me.
+Dialogue: 0,0:09:51.42,0:09:54.56,Default,Emilia,0000,0000,0000,,Perché vuoi salvarmi sempre?
+Dialogue: 0,0:10:08.66,0:10:11.25,Default,Subaru,0000,0000,0000,,Scusa. Ora mi sento meglio.
+Dialogue: 0,0:10:11.25,0:10:14.60,Default,Kenichi,0000,0000,0000,,Davvero? Beh, a me basta questo.
+Dialogue: 0,0:10:14.60,0:10:16.72,Default,Kenichi,0000,0000,0000,,Però non farmi più preoccupare così, d'accordo?
+Dialogue: 0,0:10:16.72,0:10:19.03,Default,Subaru,0000,0000,0000,,Sì, scusami.
+Dialogue: 0,0:10:20.68,0:10:23.95,Default,Subaru,0000,0000,0000,,E... a proposito di quella domanda...
+Dialogue: 0,0:10:26.79,0:10:28.88,Default,Subaru,0000,0000,0000,,In effetti una ragazza c'è.
+Dialogue: 0,0:10:29.50,0:10:31.27,Default,Subaru,0000,0000,0000,,Quindi stai tranquillo, ora...
+Dialogue: 0,0:10:32.05,0:10:33.18,Default,Subaru,0000,0000,0000,,ora starò meglio.
+Dialogue: 0,0:10:40.69,0:10:42.68,Default,Subaru,0000,0000,0000,,Ora ricordo tutto.
+Dialogue: 0,0:10:42.68,0:10:46.95,Default,Subaru,0000,0000,0000,,Ricordo tutto quello che mi preoccupava così tanto, \Nperché ero così spaventato.
+Dialogue: 0,0:10:47.94,0:10:51.42,Default,Subaru,0000,0000,0000,,No, in realtà sapevo già tutto.
+Dialogue: 0,0:10:51.88,0:10:54.46,Default,Subaru,0000,0000,0000,,Sapevo tutto, ma fingevo di non vederlo.
+Dialogue: 0,0:10:55.71,0:11:01.17,Default,Subaru,0000,0000,0000,,Ero l'unico che stava male, e volevo che tu e la mamma\Nmi diceste chiaro e tondo che ero un debole.
+Dialogue: 0,0:11:02.42,0:11:05.02,Default,Subaru,0000,0000,0000,,Volevo sentirmi dire \Nche ero una persona insignificante,
+Dialogue: 0,0:11:05.02,0:11:06.70,Default,,0000,0000,0000,,un povero idiota, mai bravo abbastanza,
+Dialogue: 0,0:11:06.70,0:11:08.89,Default,Subaru,0000,0000,0000,,uno stronzo arrogante.
+Dialogue: 0,0:11:08.89,0:11:12.85,Default,Subaru,0000,0000,0000,,Volevo che me lo inculcaste in testa\Ne che mi faceste arrendere.
+Dialogue: 0,0:11:13.70,0:11:18.17,Default,Subaru,0000,0000,0000,,Sono sempre riuscito a farcela \Nper un pelo in tutto, sai?
+Dialogue: 0,0:11:19.09,0:11:21.07,Default,Subaru,0000,0000,0000,,Nello studio, negli sport...
+Dialogue: 0,0:11:25.60,0:11:28.33,Default - flashback,People,0000,0000,0000,,{\i1}Sì, sei proprio tutto tuo padre!{\i0}
+Dialogue: 0,0:11:28.84,0:11:31.08,Default,Subaru,0000,0000,0000,,Però... non ricordo quando sia iniziato...
+Dialogue: 0,0:11:31.80,0:11:35.21,Default,Subaru,0000,0000,0000,,A un tratto, non ero più il migliore\Nin tutte quelle cose in cui ero il migliore.
+Dialogue: 0,0:11:36.69,0:11:39.71,Default,Subaru,0000,0000,0000,,Il mio meglio diventava \Nqualcosa di sempre più piccolo.
+Dialogue: 0,0:11:42.09,0:11:45.52,Default,Subaru,0000,0000,0000,,Così ho iniziato a pensare che nulla avesse più senso.
+Dialogue: 0,0:11:46.40,0:11:49.06,Default,Subaru,0000,0000,0000,,Impegnarmi a scuola mi sembrava un'idiozia.
+Dialogue: 0,0:11:49.06,0:11:51.66,Default,Subaru,0000,0000,0000,,E poi, che senso aveva vantarsi di saper correre veloce?
+Dialogue: 0,0:11:52.48,0:11:56.76,Default,Subaru,0000,0000,0000,,Riuscire a far ridere gli altri mi sembrava molto più figo,
+Dialogue: 0,0:11:56.76,0:11:57.90,Default,Subaru,0000,0000,0000,,e mi riusciva anche meglio.
+Dialogue: 0,0:11:58.24,0:12:00.90,Default - flashback,People,0000,0000,0000,,{\i1}Sì, sei proprio tutto tuo padre!{\i0}
+Dialogue: 0,0:12:01.18,0:12:03.91,Default,Subaru,0000,0000,0000,,Ma era chiaro che non potevo continuare così,
+Dialogue: 0,0:12:04.43,0:12:07.08,Default,Subaru,0000,0000,0000,,o avrei dovuto fare qualcosa\Ndi più grosso ogni volta.
+Dialogue: 0,0:12:07.80,0:12:09.62,Default,Subaru,0000,0000,0000,,Non volevo che la gente mi trovasse noioso.
+Dialogue: 0,0:12:10.70,0:12:12.72,Default,Subaru,0000,0000,0000,,Ero convinto di poter fare qualunque cosa.
+Dialogue: 0,0:12:13.33,0:12:15.56,Default,Subaru,0000,0000,0000,,Facevo credere a tutti che avrei fatto qualunque cosa.
+Dialogue: 0,0:12:16.01,0:12:19.74,Default,Subaru,0000,0000,0000,,E così ho iniziato a fare cose sempre più stupide.
+Dialogue: 0,0:12:20.46,0:12:22.92,Default,Subaru,0000,0000,0000,,Non riflettevo su niente di niente, \Nero fuori controllo.
+Dialogue: 0,0:12:27.14,0:12:29.60,Default,Subaru,0000,0000,0000,,Sapevo che erano un branco di idioti.
+Dialogue: 0,0:12:30.03,0:12:31.50,Default,Subaru,0000,0000,0000,,Volevo che pensassero
+Dialogue: 0,0:12:31.50,0:12:34.31,Default,Subaru,0000,0000,0000,,che senza di me \Nnon si sarebbero mai divertiti tanto.
+Dialogue: 0,0:12:34.31,0:12:36.47,Default,Subaru,0000,0000,0000,,Che valesse la pena trovarsi\Nad avere dei rimpianti
+Dialogue: 0,0:12:36.47,0:12:39.64,Default,Subaru,0000,0000,0000,,pur di passare quei momenti noiosi insieme\Na divertirci facendo cazzate.
+Dialogue: 0,0:12:39.64,0:12:42.24,Default,Subaru,0000,0000,0000,,Avevo deciso di puntare ancora più in alto.
+Dialogue: 0,0:12:46.01,0:12:49.95,Default,Subaru,0000,0000,0000,,E poi, un giorno mi sono guardato attorno...
+Dialogue: 0,0:12:50.93,0:12:52.90,Default,Subaru,0000,0000,0000,,ed ero da solo.
+Dialogue: 0,0:12:55.79,0:12:58.89,Default,Subaru,0000,0000,0000,,È stato allora che mi sono reso conto
+Dialogue: 0,0:13:00.26,0:13:05.73,Default,Subaru,0000,0000,0000,,che non c'era veramente niente di speciale in me.
+Dialogue: 0,0:13:16.15,0:13:18.75,Default - flashback,People,0000,0000,0000,,{\i1}Sì, sei proprio tutto tuo padre!{\i0}
+Dialogue: 0,0:13:25.72,0:13:30.21,Default,Subaru,0000,0000,0000,,Da lì in poi ho fatto di tutto \Nper cercare di non farmi mai notare.
+Dialogue: 0,0:13:31.50,0:13:33.96,Default,Subaru,0000,0000,0000,,È stato così che ho superato le medie,
+Dialogue: 0,0:13:34.62,0:13:35.95,Default,Subaru,0000,0000,0000,,e poi sono arrivato alle superiori...
+Dialogue: 0,0:13:38.20,0:13:41.98,Default,Subaru,0000,0000,0000,,Ecco, devo dire che il mio debutto come studente \Ndelle superiori è andato veramente da schifo.
+Dialogue: 0,0:13:41.98,0:13:43.47,Default,Subaru,0000,0000,0000,,Però era inevitabile.
+Dialogue: 0,0:13:43.96,0:13:47.34,Default,Subaru,0000,0000,0000,,Non avevo mai avuto nessun vero\Nrapporto umano fino ad allora.
+Dialogue: 0,0:13:47.34,0:13:49.47,Default,Subaru,0000,0000,0000,,E le superiori \Nnon avrebbero certo migliorato le cose.
+Dialogue: 0,0:13:51.28,0:13:53.85,Default,Subaru,0000,0000,0000,,È stato allora che l'ho capito...
+Dialogue: 0,0:13:55.62,0:13:56.56,Default,Subaru,0000,0000,0000,,Io non...
+Dialogue: 0,0:13:56.56,0:13:59.54,Default,Subaru,0000,0000,0000,,non volevo andarci, a scuola.
+Dialogue: 0,0:14:02.70,0:14:05.04,Default,Subaru,0000,0000,0000,,Da lì in poi le cose sono solo peggiorate.
+Dialogue: 0,0:14:05.72,0:14:08.85,Default,Subaru,0000,0000,0000,,Ho iniziato saltando un giorno la settimana,\Npoi uno ogni tre giorni,
+Dialogue: 0,0:14:08.85,0:14:10.81,Default,Subaru,0000,0000,0000,,poi uno sì e uno no...
+Dialogue: 0,0:14:11.52,0:14:16.12,Default,Subaru,0000,0000,0000,,Non erano passati nemmeno tre mesi\Nquando ho smesso completamente di andarci.
+Dialogue: 0,0:14:17.36,0:14:22.57,Default,Subaru,0000,0000,0000,,Eppure, non importava quanto fossi patetico,\Ntu e la mamma continuavate
+Dialogue: 0,0:14:23.14,0:14:24.50,Default,Subaru,0000,0000,0000,,a trattarmi come sempre.
+Dialogue: 0,0:14:25.32,0:14:27.70,Default,Subaru,0000,0000,0000,,Era questo a spaventarmi davvero.
+Dialogue: 0,0:14:28.26,0:14:31.27,Default,Subaru,0000,0000,0000,,Volevo che mi diceste "Non ti vogliamo più bene".
+Dialogue: 0,0:14:31.27,0:14:32.96,Default,Subaru,0000,0000,0000,,"Sei disgustoso."
+Dialogue: 0,0:14:33.49,0:14:36.89,Default,Subaru,0000,0000,0000,,"Non sei nostro figlio."
+Dialogue: 0,0:14:37.87,0:14:40.98,Default,Subaru,0000,0000,0000,,Volevo sentirmi dire che mi avreste cacciato di casa.
+Dialogue: 0,0:14:41.64,0:14:44.73,Default,Subaru,0000,0000,0000,,Volevo che mi costringeste ad arrendermi.
+Dialogue: 0,0:14:47.74,0:14:48.72,Default,Subaru,0000,0000,0000,,Però...
+Dialogue: 0,0:14:48.72,0:14:50.69,Default - italics,Rem,0000,0000,0000,,È facile arrendersi.
+Dialogue: 0,0:14:51.69,0:14:55.00,Default - italics,Rem,0000,0000,0000,,Ma non fa per te.
+Dialogue: 0,0:14:58.30,0:15:00.36,Default,Rem,0000,0000,0000,,Beh, io ti amo,
+Dialogue: 0,0:15:00.36,0:15:01.94,Default,Rem,0000,0000,0000,,Subaru!
+Dialogue: 0,0:15:03.20,0:15:04.86,Default,Rem,0000,0000,0000,,Ricominciamo da qui.
+Dialogue: 0,0:15:05.69,0:15:06.68,Default,Rem,0000,0000,0000,,Dal punto di partenza.
+Dialogue: 0,0:15:07.25,0:15:08.12,Default,Rem,0000,0000,0000,,Anzi,
+Dialogue: 0,0:15:08.92,0:15:09.93,Default,Rem,0000,0000,0000,,da zero!
+Dialogue: 0,0:15:10.87,0:15:11.78,Default,Rem,0000,0000,0000,,Va bene!
+Dialogue: 0,0:15:11.78,0:15:15.51,Default,Rem,0000,0000,0000,,Il mio eroe è il migliore del mondo!
+Dialogue: 0,0:15:19.31,0:15:20.41,Default,Kenichi,0000,0000,0000,,Subaru...
+Dialogue: 0,0:15:25.27,0:15:27.38,Default,Kenichi,0000,0000,0000,,Testata Paterna!
+Dialogue: 0,0:15:28.81,0:15:32.16,Default,Kenichi,0000,0000,0000,,Visto, Subaru? Quella era la versione\Npiù amorevole della mia Testata Paterna,
+Dialogue: 0,0:15:32.16,0:15:33.83,Default,Kenichi,0000,0000,0000,,{\an8}carica di rabbia!
+Dialogue: 0,0:15:32.16,0:15:35.08,Default,Subaru,0000,0000,0000,,Quello era un calcio ad ascia! Altro che testata!
+Dialogue: 0,0:15:35.08,0:15:37.59,Default,Kenichi,0000,0000,0000,,Riesco ad alzare un sacco la gamba, eh?
+Dialogue: 0,0:15:38.24,0:15:41.40,Default,Kenichi,0000,0000,0000,,Però devo proprio dirtelo, \Nsei veramente scemo, lo sai?
+Dialogue: 0,0:15:41.40,0:15:42.50,Default,Subaru,0000,0000,0000,,E-Eh?
+Dialogue: 0,0:15:42.80,0:15:46.10,Default,Kenichi,0000,0000,0000,,Hai detto un sacco di cose che mi disturbano,\Nma sai qual è la peggiore?
+Dialogue: 0,0:15:46.10,0:15:47.46,Default,Kenichi,0000,0000,0000,,Che volevi che ti odiassi,
+Dialogue: 0,0:15:47.46,0:15:50.26,Default,,0000,0000,0000,,e hai cercato di spingermi a farlo\Nsaltando la scuola, ma sei scemo?!
+Dialogue: 0,0:15:50.26,0:15:53.31,Default,Kenichi,0000,0000,0000,,Se vuoi che ti cacci di casa\Ndovrai trovare un metodo più attivo!
+Dialogue: 0,0:15:53.31,0:15:57.10,Default,Kenichi,0000,0000,0000,,Che razza di persona caccerebbe di casa\Nil proprio figlio perché si è chiuso nel suo guscio?!
+Dialogue: 0,0:15:57.10,0:15:59.88,Default,Kenichi,0000,0000,0000,,Un ragionamento così contorto\Nè veramente da imbecilli!
+Dialogue: 0,0:15:59.88,0:16:03.23,Default,Kenichi,0000,0000,0000,,Se vuoi posso rimetterti in carreggiata\N con la forza, eh...
+Dialogue: 0,0:16:04.07,0:16:06.34,Default,Kenichi,0000,0000,0000,,Ma a quanto pare\N sei già stato buttato a terra
+Dialogue: 0,0:16:06.34,0:16:09.63,Default,,0000,0000,0000,,e ti sei già rialzato, perciò non ce n'è bisogno.
+Dialogue: 0,0:16:13.74,0:16:17.06,Default,Subaru,0000,0000,0000,,Ricordi cos'ho detto? C'è una ragazza che mi piace.
+Dialogue: 0,0:16:17.57,0:16:22.50,Default,Subaru,0000,0000,0000,,E c'è anche una ragazza che ha detto di amarmi\Nanche se sono fatto così.
+Dialogue: 0,0:16:23.91,0:16:28.55,Default,Subaru,0000,0000,0000,,E nessuna delle due sa \Nche sono il figlio di Natsuki Kenichi.
+Dialogue: 0,0:16:29.20,0:16:32.94,Default,Subaru,0000,0000,0000,,Per loro sono semplicemente Natsuki Subaru.
+Dialogue: 0,0:16:33.59,0:16:36.39,Default,Subaru,0000,0000,0000,,Anzi, per loro...
+Dialogue: 0,0:16:37.21,0:16:38.78,Default,Subaru,0000,0000,0000,,{\b1\i1}ero{\b0\i0} Natsuki Subaru.
+Dialogue: 0,0:16:40.26,0:16:42.23,Default,Subaru,0000,0000,0000,,Finalmente l'ho capito.
+Dialogue: 0,0:16:42.98,0:16:45.04,Default,Kenichi,0000,0000,0000,,Ce ne hai messo di tempo.
+Dialogue: 0,0:16:45.04,0:16:48.71,Default,Kenichi,0000,0000,0000,,E mi stai dicendo tutto quanto solo ora?\NMeriteresti un paio di legnate.
+Dialogue: 0,0:16:48.71,0:16:51.72,Default,Subaru,0000,0000,0000,,Ma se mi hai tirato un calcio in testa\N giusto un attimo fa!
+Dialogue: 0,0:16:51.72,0:16:53.17,Default,Kenichi,0000,0000,0000,,Ah, vero, scusa.
+Dialogue: 0,0:16:53.17,0:16:59.04,Default,Kenichi,0000,0000,0000,,Colpa mia che non mi sono accorto dell'alta\N opinione che avevi del tuo splendido padre.
+Dialogue: 0,0:16:59.04,0:17:02.45,Default,Kenichi,0000,0000,0000,,Mi dispiace di essere stato una presenza\Ntroppo ingombrante nella tua vita!
+Dialogue: 0,0:17:02.45,0:17:05.21,Default,Subaru,0000,0000,0000,,È vero, ma vorrei davvero non doverlo ammettere!
+Dialogue: 0,0:17:05.80,0:17:08.96,Default,Kenichi,0000,0000,0000,,Però tutto sommato mi hai tolto\Nun bel peso dalle spalle.
+Dialogue: 0,0:17:09.37,0:17:12.88,Default,Kenichi,0000,0000,0000,,Ora non resta che parlare del futuro.\NAbbiamo appena iniziato.
+Dialogue: 0,0:17:12.88,0:17:16.92,Default,Subaru,0000,0000,0000,,Giusto. E, beh, scusami per tutto—
+Dialogue: 0,0:17:15.77,0:17:18.16,Default,Kenichi,0000,0000,0000,,{\an8}Se ti dispiace, non devi far altro
+Dialogue: 0,0:17:18.16,0:17:21.31,Default,Kenichi,0000,0000,0000,,che farti perdonare, ma coi tuoi tempi.
+Dialogue: 0,0:17:22.96,0:17:26.89,Default,Kenichi,0000,0000,0000,,Prenditi buona cura di me e della tua mamma,\Nquando saremo vecchi,
+Dialogue: 0,0:17:28.08,0:17:29.23,Default,Kenichi,0000,0000,0000,,figlio mio.
+Dialogue: 0,0:17:40.75,0:17:42.41,Default,Subaru,0000,0000,0000,,M-Mi dispiace.
+Dialogue: 0,0:17:43.19,0:17:44.17,Default,Kenichi,0000,0000,0000,,Subaru?
+Dialogue: 0,0:17:44.58,0:17:45.88,Default,Subaru,0000,0000,0000,,Mi dispiace.
+Dialogue: 0,0:17:45.88,0:17:47.62,Default,Subaru,0000,0000,0000,,Io... Io...
+Dialogue: 0,0:17:49.18,0:17:50.92,Default,Subaru,0000,0000,0000,,Io... non...
+Dialogue: 0,0:17:50.92,0:17:53.42,Default,Subaru,0000,0000,0000,,M-Mi dispiace.
+Dialogue: 0,0:17:54.24,0:17:59.59,Default,Subaru,0000,0000,0000,,Sono convinto... che prima che riesca a farmi \Nperdonare da voi... non potrò mai più vedervi...
+Dialogue: 0,0:18:00.12,0:18:01.55,Default,Subaru,0000,0000,0000,,Mi dispiace.
+Dialogue: 0,0:18:01.55,0:18:03.70,Default,Subaru,0000,0000,0000,,M-Mi dispiace, mi dispiace...
+Dialogue: 0,0:18:04.22,0:18:07.45,Default,Subaru,0000,0000,0000,,Mi dispiace così... così tanto...
+Dialogue: 0,0:18:08.32,0:18:09.91,Default,Subaru,0000,0000,0000,,Mi dispiace!
+Dialogue: 0,0:18:09.91,0:18:13.73,Default,Kenichi,0000,0000,0000,,Non importa quanto tempo passi,\Nsei sempre un bel grattacapo, figlio mio.
+Dialogue: 0,0:18:13.73,0:18:15.10,Default,Kenichi,0000,0000,0000,,Che roba.
+Dialogue: 0,0:18:23.23,0:18:26.41,Default,Kenichi,0000,0000,0000,,Io torno a casa facendo il giro lungo,
+Dialogue: 0,0:18:26.41,0:18:28.52,Default,Kenichi,0000,0000,0000,,ho voglia di camminare ancora un po'.
+Dialogue: 0,0:18:29.32,0:18:31.91,Default,Subaru,0000,0000,0000,,D'accordo, io ti precedo.
+Dialogue: 0,0:18:37.52,0:18:38.84,Default,Kenichi,0000,0000,0000,,Ehi, Subaru...
+Dialogue: 0,0:18:39.32,0:18:42.36,Default,Kenichi,0000,0000,0000,,So che anche tu hai un sacco di cose a cui pensare,
+Dialogue: 0,0:18:42.36,0:18:45.43,Default,Kenichi,0000,0000,0000,,perciò voglio dirti una cosa sola.
+Dialogue: 0,0:18:46.21,0:18:47.49,Default,Kenichi,0000,0000,0000,,Dacci dentro!
+Dialogue: 0,0:18:48.22,0:18:50.27,Default,Kenichi,0000,0000,0000,,Mi aspetto il meglio da te, figlio mio.
+Dialogue: 0,0:18:51.16,0:18:54.19,Default,Subaru,0000,0000,0000,,Sicuro. Puoi contare su di me, papà.
+Dialogue: 0,0:18:56.02,0:18:58.75,Default,Subaru,0000,0000,0000,,Il mio nome è Natsuki Subaru!
+Dialogue: 0,0:18:58.75,0:19:00.87,Default,Subaru,0000,0000,0000,,Sono il figlio di Natsuki Kenichi!
+Dialogue: 0,0:19:01.47,0:19:04.87,Default,Subaru,0000,0000,0000,,Significa che posso fare qualunque cosa,\Nche {\b1\i1}farò{\b0\i0} qualunque cosa!
+Dialogue: 0,0:19:05.36,0:19:07.66,Default,Subaru,0000,0000,0000,,Perché tuo figlio è troppo figo!
+Dialogue: 0,0:19:08.80,0:19:12.86,Default,Kenichi,0000,0000,0000,,Lo so, che credi? Dopotutto sei per metà me.
+Dialogue: 0,0:19:24.56,0:19:27.37,Default,Subaru,0000,0000,0000,,Natsuki Subaru modalità studente, completata.
+Dialogue: 0,0:19:27.96,0:19:30.64,Default,Subaru,0000,0000,0000,,Quanto tempo è passato, tre mesi?
+Dialogue: 0,0:19:39.49,0:19:41.45,Default,Nahoko,0000,0000,0000,,Che c'è, sei nervoso?
+Dialogue: 0,0:19:42.13,0:19:44.95,Default,Nahoko,0000,0000,0000,,Vuoi mangiare un po' di maionese insieme a me?
+Dialogue: 0,0:19:45.24,0:19:47.63,Default,Subaru,0000,0000,0000,,No, grazie, non ne ho voglia.
+Dialogue: 0,0:19:47.63,0:19:49.25,Default,Nahoko,0000,0000,0000,,Giusto.
+Dialogue: 0,0:19:49.25,0:19:53.42,Default,Nahoko,0000,0000,0000,,In effetti la maionese non ti piace così tanto.
+Dialogue: 0,0:19:53.92,0:19:54.38,Default,Subaru,0000,0000,0000,,Eh?
+Dialogue: 0,0:19:54.86,0:19:59.84,Default,Nahoko,0000,0000,0000,,Piace sia a me che a tuo padre,\Nperciò ti sei semplicemente adattato.
+Dialogue: 0,0:19:59.84,0:20:01.93,Default,Subaru,0000,0000,0000,,C-Cosa te lo fa—
+Dialogue: 0,0:20:01.93,0:20:05.07,Default,Nahoko,0000,0000,0000,,Allora dimmi,\Ncosa sceglieresti fra il mondo e la maionese?
+Dialogue: 0,0:20:05.07,0:20:06.26,Default,Subaru,0000,0000,0000,,Il mondo, che domande!
+Dialogue: 0,0:20:06.52,0:20:07.35,Default,Nahoko,0000,0000,0000,,Visto?
+Dialogue: 0,0:20:07.35,0:20:09.22,Default,Subaru,0000,0000,0000,,Cos'è quell'espressione compiaciuta?!
+Dialogue: 0,0:20:09.47,0:20:12.72,Default,Subaru,0000,0000,0000,,Chi ti risponde "la maionese" non lo fa mica\Nperché ama follemente la maionese!
+Dialogue: 0,0:20:12.72,0:20:14.56,Default,,0000,0000,0000,,Lo fa perché odia il mondo!
+Dialogue: 0,0:20:15.61,0:20:16.94,Default,Nahoko,0000,0000,0000,,Vero.
+Dialogue: 0,0:20:17.91,0:20:20.62,Default,Subaru,0000,0000,0000,,Beh, io vado.
+Dialogue: 0,0:20:20.62,0:20:22.56,Default,Nahoko,0000,0000,0000,,Vai a scuola?
+Dialogue: 0,0:20:22.56,0:20:26.60,Default,Nahoko,0000,0000,0000,,Mi fa piacere, ma non pensi che\Nattirerai attenzioni indesiderate?
+Dialogue: 0,0:20:26.60,0:20:28.76,Default,Nahoko,0000,0000,0000,,Perché non lasciare a domani\Nquello che puoi fare domani?
+Dialogue: 0,0:20:28.76,0:20:32.08,Default,Subaru,0000,0000,0000,,Tuo figlio ha appena trovato la motivazione\Nper fare qualcosa, non rovinare il momento!
+Dialogue: 0,0:20:32.08,0:20:35.47,Default,Subaru,0000,0000,0000,,Sei già troppo dura con tutti e troppo buona con me!
+Dialogue: 0,0:20:35.47,0:20:38.17,Default,Nahoko,0000,0000,0000,,Beh, se fossi stato come tutti gli altri,
+Dialogue: 0,0:20:38.70,0:20:43.13,Default,Nahoko,0000,0000,0000,,avrei avuto molti meno problemi, questo è vero.
+Dialogue: 0,0:20:48.85,0:20:51.71,Default,Subaru,0000,0000,0000,,Ma perché mi stai seguendo?!
+Dialogue: 0,0:20:51.71,0:20:54.09,Default,Subaru,0000,0000,0000,,Già sto cercando di superare il mio isolamento totale,
+Dialogue: 0,0:20:54.09,0:20:56.07,Default,,0000,0000,0000,,farmi accompagnare a scuola dalla mamma è troppo!
+Dialogue: 0,0:20:56.07,0:20:58.20,Default,Nahoko,0000,0000,0000,,Non ti seguo mica fino a scuola.
+Dialogue: 0,0:20:58.20,0:21:00.11,Default,Nahoko,0000,0000,0000,,Devo solo andare al konbini.
+Dialogue: 0,0:21:01.35,0:21:05.61,Default,Nahoko,0000,0000,0000,,È da parecchio che io e te non facciamo\Nqualche passo assieme, vero?
+Dialogue: 0,0:21:05.61,0:21:06.78,Default,Subaru,0000,0000,0000,,Ah sì?
+Dialogue: 0,0:21:07.41,0:21:09.72,Default,Nahoko,0000,0000,0000,,Di cosa avete parlato tu e tuo padre?
+Dialogue: 0,0:21:09.72,0:21:11.78,Default,Subaru,0000,0000,0000,,Niente di che.
+Dialogue: 0,0:21:11.78,0:21:13.37,Default,Subaru,0000,0000,0000,,Vecchi fasti, cose passate, eccetera...
+Dialogue: 0,0:21:13.75,0:21:15.09,Default,Nahoko,0000,0000,0000,,Uhm...
+Dialogue: 0,0:21:15.09,0:21:18.92,Default,Nahoko,0000,0000,0000,,E rievocare il passato ti ha fatto\Nvenire voglia di tornare a scuola?
+Dialogue: 0,0:21:18.92,0:21:21.19,Default,Subaru,0000,0000,0000,,Beh, per metterla giù in modo semplice, direi di sì.
+Dialogue: 0,0:21:21.19,0:21:24.26,Default,Subaru,0000,0000,0000,,Ho potuto ripensare a un sacco di cose, e...
+Dialogue: 0,0:21:24.64,0:21:29.85,Default,Nahoko,0000,0000,0000,,Quindi hai smesso \Ndi voler imitare tuo padre in ogni cosa?
+Dialogue: 0,0:21:31.08,0:21:33.39,Default,Nahoko,0000,0000,0000,,Sei sempre stato uno che si impegnava molto,
+Dialogue: 0,0:21:33.39,0:21:35.60,Default,Nahoko,0000,0000,0000,,e che riusciva in un sacco di cose col minimo sforzo.
+Dialogue: 0,0:21:36.16,0:21:38.96,Default,Nahoko,0000,0000,0000,,E con un padre così,\Ninteressato a un sacco di cose diverse,
+Dialogue: 0,0:21:38.96,0:21:41.05,Default,Nahoko,0000,0000,0000,,hai avuto un sacco di occasioni.
+Dialogue: 0,0:21:41.52,0:21:43.17,Default,Nahoko,0000,0000,0000,,Roba che sfinisce, eh?
+Dialogue: 0,0:21:43.95,0:21:46.46,Default,Subaru,0000,0000,0000,,Mamma, quanto...
+Dialogue: 0,0:21:49.22,0:21:51.20,Default,Nahoko,0000,0000,0000,,Sai una cosa, Subaru?
+Dialogue: 0,0:21:51.20,0:21:56.21,Default,Nahoko,0000,0000,0000,,I genitori tengono d'occhio i propri figli\Ncon molta più attenzione di quanto loro non credano.
+Dialogue: 0,0:21:56.70,0:21:59.90,Default,Nahoko,0000,0000,0000,,Anche io ti tengo sempre d'occhio, Subaru.
+Dialogue: 0,0:22:00.65,0:22:04.00,Default,Nahoko,0000,0000,0000,,Quando eri piccolo ti ho anche\Ndovuto mettere una supposta,
+Dialogue: 0,0:22:04.00,0:22:06.48,Default,Nahoko,0000,0000,0000,,perciò ho visto perfino il buco del tuo culetto.
+Dialogue: 0,0:22:06.48,0:22:09.46,Default,Subaru,0000,0000,0000,,Scusa, ma la conversazione stava\N andando bene finora, non devi per forza
+Dialogue: 0,0:22:09.46,0:22:10.76,Default,Subaru,0000,0000,0000,,dare sempre voce a {\b1\i1}ogni{\b0\i0} pensiero.
+Dialogue: 0,0:22:11.11,0:22:15.32,Default,Nahoko,0000,0000,0000,,Vale anche per la maionese\Ne per i tuoi motivi per non andare a scuola...
+Dialogue: 0,0:22:15.86,0:22:19.74,Default,Nahoko,0000,0000,0000,,Se ci fosse stato qualcosa che\Npotevo fare per te, l'avrei fatto,
+Dialogue: 0,0:22:20.12,0:22:24.40,Default,Nahoko,0000,0000,0000,,ma avevo la sensazione che nulla di ciò\Nche potevo tentare avrebbe mai funzionato.
+Dialogue: 0,0:22:25.41,0:22:26.15,Default,Nahoko,0000,0000,0000,,Però...
+Dialogue: 0,0:22:26.57,0:22:31.89,Default,Nahoko,0000,0000,0000,,Qualcun altro ha fatto qualcosa per te, \Nqualcuno che non sono io e non è tuo padre, vero?
+Dialogue: 0,0:22:32.43,0:22:35.76,Default,Nahoko,0000,0000,0000,,La trovo una cosa molto bella.
+Dialogue: 0,0:22:35.76,0:22:37.82,Default,Nahoko,0000,0000,0000,,Dovremmo essere grati a queste persone.
+Dialogue: 0,0:22:39.93,0:22:42.37,Default,Subaru,0000,0000,0000,,Sì, vero.
+Dialogue: 0,0:22:42.37,0:22:44.67,Default,Subaru,0000,0000,0000,,È merito loro se ora posso prendere questa strada.
+Dialogue: 0,0:22:44.67,0:22:46.55,Default,Subaru,0000,0000,0000,,Sono delle persone straordinarie.
+Dialogue: 0,0:22:47.02,0:22:48.47,Default,Subaru,0000,0000,0000,,Non le merito.
+Dialogue: 0,0:22:48.93,0:22:51.60,Default,Nahoko,0000,0000,0000,,Però non vuoi cederle a nessuno, vero?
+Dialogue: 0,0:22:51.60,0:22:53.36,Default,Subaru,0000,0000,0000,,Puoi scommetterci!
+Dialogue: 0,0:22:53.36,0:22:56.51,Default,Subaru,0000,0000,0000,,Il punto non è che io sia degno di loro o meno.
+Dialogue: 0,0:22:56.51,0:23:00.48,Default,Subaru,0000,0000,0000,,Se mi dicessero che devo lasciarle andare,\Nle farei mie anche se non le merito!
+Dialogue: 0,0:23:00.48,0:23:03.21,Default,Subaru,0000,0000,0000,,E dopo farei in modo di essere degno di loro.
+Dialogue: 0,0:23:03.86,0:23:05.23,Default,Nahoko,0000,0000,0000,,Eh sì...
+Dialogue: 0,0:23:06.52,0:23:09.90,Default,Nahoko,0000,0000,0000,,Sì, sei proprio figlio suo!
+Dialogue: 0,0:23:14.96,0:23:17.98,Default,Subaru,0000,0000,0000,,Sto... sto andando bene?
+Dialogue: 0,0:23:19.11,0:23:22.62,Default,Subaru,0000,0000,0000,,Sono all'altezza delle aspettative per suo figlio?
+Dialogue: 0,0:23:24.94,0:23:26.82,Default,Nahoko,0000,0000,0000,,Non preoccuparti.
+Dialogue: 0,0:23:26.82,0:23:30.86,Default,Nahoko,0000,0000,0000,,Dopotutto sei per metà me.
+Dialogue: 0,0:23:31.26,0:23:35.97,Default,Nahoko,0000,0000,0000,,Saresti a posto anche se diventassi figo\N solo la metà di tuo padre.
+Dialogue: 0,0:23:36.55,0:23:39.54,Default,Nahoko,0000,0000,0000,,Prendi metà dello stile di tuo padre,
+Dialogue: 0,0:23:40.04,0:23:43.48,Default,Nahoko,0000,0000,0000,,e l'altra metà potrà essere semplicemente Subaru.
+Dialogue: 0,0:23:45.98,0:23:50.46,Default,Nahoko,0000,0000,0000,,E così potrai fare del tuo meglio a modo tuo.
+Dialogue: 0,0:23:50.46,0:23:52.18,Default,Nahoko,0000,0000,0000,,Almeno, io la vedo così.
+Dialogue: 0,0:23:54.20,0:23:57.45,Default,Subaru,0000,0000,0000,,A modo mio, eh?
+Dialogue: 0,0:23:57.74,0:23:58.92,Default,Nahoko,0000,0000,0000,,Già.
+Dialogue: 0,0:23:58.92,0:24:01.88,Default,Nahoko,0000,0000,0000,,Puoi anche desiderare di essere\Ncome tuo papà
+Dialogue: 0,0:24:01.88,0:24:03.65,Default,Nahoko,0000,0000,0000,,mentre diventi Subaru.
+Dialogue: 0,0:24:05.91,0:24:09.96,Default,Nahoko,0000,0000,0000,,Beh, io devo andare da questa parte,\Ntu ce la fai a continuare da solo?
+Dialogue: 0,0:24:09.96,0:24:11.68,Default,Subaru,0000,0000,0000,,Certo.
+Dialogue: 0,0:24:11.68,0:24:12.67,Default,Nahoko,0000,0000,0000,,D'accordo.
+Dialogue: 0,0:24:13.22,0:24:15.17,Default,Nahoko,0000,0000,0000,,Allora mi raccomando, metticela tutta.
+Dialogue: 0,0:24:24.64,0:24:25.76,Default,Subaru,0000,0000,0000,,Mamma!
+Dialogue: 0,0:24:27.93,0:24:29.98,Default,Subaru,0000,0000,0000,,Ho una cosa da fare!
+Dialogue: 0,0:24:30.40,0:24:33.07,Default,Subaru,0000,0000,0000,,Non... non ci vedremo per un bel po'!
+Dialogue: 0,0:24:33.81,0:24:37.34,Default,Subaru,0000,0000,0000,,Devo andare molto lontano,\Nnon credo riuscirò a tenermi in contatto!
+Dialogue: 0,0:24:37.84,0:24:40.10,Default,Subaru,0000,0000,0000,,Ma ovunque vada...
+Dialogue: 0,0:24:40.10,0:24:43.08,Default,Subaru,0000,0000,0000,,vi penserò sempre!
+Dialogue: 0,0:24:44.04,0:24:46.83,Default,Subaru,0000,0000,0000,,E non... non vi dimenticherò mai.
+Dialogue: 0,0:24:47.46,0:24:48.38,Default,Nahoko,0000,0000,0000,,Subaru...
+Dialogue: 0,0:24:48.38,0:24:53.04,Default,Subaru,0000,0000,0000,,Non desidererò mai più di non essere figlio vostro...
+Dialogue: 0,0:24:53.04,0:24:56.67,Default,Subaru,0000,0000,0000,,E non farò mai più nulla che mi spinga a odiarmi!
+Dialogue: 0,0:24:59.81,0:25:01.06,Default,Nahoko,0000,0000,0000,,Subaru...
+Dialogue: 0,0:25:01.68,0:25:03.20,Default,Nahoko,0000,0000,0000,,Non preoccuparti.
+Dialogue: 0,0:25:04.69,0:25:08.98,Default,Nahoko,0000,0000,0000,,So cosa stai cercando di dire.
+Dialogue: 0,0:25:09.63,0:25:11.66,Default,Subaru,0000,0000,0000,,Tu... davvero?
+Dialogue: 0,0:25:12.72,0:25:13.57,Default,,0000,0000,0000,,Come fai?
+Dialogue: 0,0:25:13.91,0:25:19.35,Default,Nahoko,0000,0000,0000,,Beh, ma è ovvio, è perché sono tua madre.
+Dialogue: 0,0:25:29.64,0:25:31.81,Default,Subaru,0000,0000,0000,,Mi dispiace, mamma.
+Dialogue: 0,0:25:32.84,0:25:37.80,Default,Subaru,0000,0000,0000,,Non sono mai... mai riuscito \Na fare niente per voi, e ora...
+Dialogue: 0,0:25:37.80,0:25:41.57,Default,Nahoko,0000,0000,0000,,Non ti abbiamo avuto \Nperché ci aspettavamo che facessi qualcosa per noi.
+Dialogue: 0,0:25:42.68,0:25:45.52,Default,Nahoko,0000,0000,0000,,Casomai tutto il contrario.
+Dialogue: 0,0:25:46.68,0:25:49.17,Default,Subaru,0000,0000,0000,,Sto... mi sto comportando da bambino...
+Dialogue: 0,0:25:50.08,0:25:51.17,Default,Subaru,0000,0000,0000,,Patetico...
+Dialogue: 0,0:25:51.84,0:25:53.86,Default,Nahoko,0000,0000,0000,,Non c'è niente di male a piangere.
+Dialogue: 0,0:25:54.36,0:25:55.74,Default,Nahoko,0000,0000,0000,,Puoi piangere finché vuoi.
+Dialogue: 0,0:25:56.20,0:26:00.01,Default,Nahoko,0000,0000,0000,,Se, alla fine, riuscirai a sorridere, \Ntutto andrà a posto.
+Dialogue: 0,0:26:00.65,0:26:04.04,Default,Nahoko,0000,0000,0000,,Ciò che conta non è come inizi \No cosa succede nel mezzo.
+Dialogue: 0,0:26:04.69,0:26:06.37,Default,Nahoko,0000,0000,0000,,Importa solo come tutto finisce.
+Dialogue: 0,0:26:09.30,0:26:13.21,Default,Subaru,0000,0000,0000,,Vuoi dire che importa solamente\N che le cose finiscano bene?
+Dialogue: 0,0:26:13.51,0:26:16.74,Default,Nahoko,0000,0000,0000,,Non era così che volevo tu vedessi la questione.
+Dialogue: 0,0:26:17.16,0:26:19.56,Default,Nahoko,0000,0000,0000,,Prendilo come una specie\Ndi compito a casa che ti ho assgnato.
+Dialogue: 0,0:26:25.45,0:26:27.69,Default,Subaru,0000,0000,0000,,Beh, io vado.
+Dialogue: 0,0:26:37.88,0:26:39.78,Default,Nahoko,0000,0000,0000,,Ah, giusto!
+Dialogue: 0,0:26:39.78,0:26:42.14,Default,Nahoko,0000,0000,0000,,Subaru, Subaru! Quasi dimenticavo!
+Dialogue: 0,0:26:45.35,0:26:46.66,Default,Nahoko,0000,0000,0000,,Sta' attento.
+Dialogue: 0,0:26:57.02,0:26:58.09,Default - flashback,Nahoko,0000,0000,0000,,Sta' attento.
+Dialogue: 0,0:27:19.52,0:27:20.81,Default,Subaru,0000,0000,0000,,Sicuro!
+Dialogue: 0,0:27:34.40,0:27:35.29,Default,Subaru,0000,0000,0000,,Forza.
+Dialogue: 0,0:27:42.64,0:27:46.00,Default,Echidna,0000,0000,0000,,Sei arrivato prima di quanto mi aspettassi.
+Dialogue: 0,0:27:46.00,0:27:47.16,Default,Echidna,0000,0000,0000,,Benvenuto.
+Dialogue: 0,0:27:48.24,0:27:51.00,Default,Echidna,0000,0000,0000,,E così hai avuto del tempo per affrontare il tuo passato.
+Dialogue: 0,0:27:51.00,0:27:53.98,Default,Echidna,0000,0000,0000,,Cosa ne hai tratto?
+Dialogue: 0,0:27:54.98,0:27:59.99,Episode Title,Title,0000,0000,0000,,{\c&H6D6E6C&}Genitori {\c&H000000&}e {\c&H506484&}Figli
+

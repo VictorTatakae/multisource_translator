@@ -1,0 +1,452 @@
+[Script Info]
+Title: [Erai-raws] Português (Brasil)
+ScaledBorderAndShadow: yes
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Yuusha-Main,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: Yuusha-Main-Top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0040,0040,0015,0
+Style: Yuusha-Italics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,0
+Style: Yuusha-Italics-Top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,1,8,0040,0040,0015,0
+Style: Yuusha-Flashback,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: Yuusha-Flashback-Top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,-1,0,0,0,100,100,0,0,1,2,1,8,0040,0040,0015,1
+Style: Yuusha-Flashback-Italics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,-1,-1,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: Yuusha-Flashback-Italics-Top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,-1,-1,0,0,100,100,0,0,1,2,1,8,0040,0040,0015,1
+Style: Yuusha-Flashback-Inside,Trebuchet MS,22,&H00CCCCCC,&H000000FF,&H00400000,&H00400000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: Yuusha-Flashback-Inside-Italics,Trebuchet MS,22,&H00CCCCCC,&H000000FF,&H00400000,&H00400000,-1,-1,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: Yuusha-EpTitle,Times New Roman,18,&H00F3F4F2,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,0005,0005,0282,1
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: italicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashback italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashbacktop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0018,0
+Style: flashbackitalicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: overlaptop,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap italics,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: doublespeak,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,4,2,0010,0010,0018,0
+Style: sign_81788_789_Walking_Over_Cor,Times New Roman,20,&H00F3F4F2,&H000000FF,&H000A0A09,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0200,1
+Style: sign_3005_15_The_Records_of_t,Times New Roman,16,&H007C87A3,&H000000FF,&H005E5682,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0030,0030,0020,1
+Style: sign_1787_24_Pekkul_Kigurumi,Trebuchet MS,16,&H05FFFFFF,&H000000FF,&H4BA1B8B6,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,1,0030,0030,0020,1
+Style: sign_5878_69_The_Rising_of_th,Times New Roman,30,&H00712B7A,&H000000FF,&H00D49CD8,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0030,0030,0020,1
+Style: sign_6006_70_Episode_1__A_New,Times New Roman,16,&H00F3F4F2,&H000000FF,&H960A0A09,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,1,0030,0030,0020,1
+Style: sign_22640_194_If_a_______summo,Times New Roman,15,&H00000000,&H000000FF,&H00232E31,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0030,0030,0020,1
+Style: sign_904_11_tl_dr___don_t_ca,Arial,15,&H05212918,&H000000FF,&H19A1B8B6,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,1,0030,0030,0020,1
+Style: sign_1870_10_Illustration__Su,Georgia,8,&H05FFFFFF,&H000000FF,&H19000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,1,0030,0030,0020,1
+Style: sign_34289_276_Thank_you__,Arial,25,&H05434643,&H000000FF,&H19A1B8B6,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,9,0030,0030,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:07.49,0:00:08.64,Yuusha-Flashback,Naofumi,0000,0000,0000,,Motoyasu...
+Dialogue: 0,0:00:10.69,0:00:13.24,Yuusha-Flashback,Mirelia,0000,0000,0000,,Parece que está buscando\Nas companheiras que dispersaram
+Dialogue: 0,0:00:13.24,0:00:15.40,Yuusha-Flashback,Mirelia,0000,0000,0000,,após a luta contra o Espírito da Tartaruga.
+Dialogue: 0,0:00:15.72,0:00:21.37,Yuusha-Flashback,Mirelia,0000,0000,0000,,Sabemos que uma delas está em\Numa cidade perto de Melromarc.
+Dialogue: 0,0:00:21.65,0:00:23.04,Yuusha-Flashback,Naofumi,0000,0000,0000,,Entendi.
+Dialogue: 0,0:00:23.56,0:00:25.99,Yuusha-Flashback,Naofumi,0000,0000,0000,,E o que os outros estão fazendo?
+Dialogue: 0,0:00:25.99,0:00:27.97,Yuusha-Flashback,Mirelia,0000,0000,0000,,Ainda não sabemos.
+Dialogue: 0,0:00:27.97,0:00:28.91,Yuusha-Flashback,Mirelia,0000,0000,0000,,A Mal...
+Dialogue: 0,0:00:30.26,0:00:36.52,Yuusha-Flashback,Mirelia,0000,0000,0000,,A Biscate... como conversamos,\Nfoi vista por último na fronteira norte.
+Dialogue: 0,0:00:36.91,0:00:39.67,Yuusha-Flashback,Naofumi,0000,0000,0000,,Você não pode achá-la\Nusando o Brasão de Escravo?
+Dialogue: 0,0:00:39.67,0:00:44.47,Yuusha-Flashback,Mirelia,0000,0000,0000,,Não conseguimos, pois parece que\Nela está bloqueando de alguma forma.
+Dialogue: 0,0:00:45.33,0:00:47.56,Yuusha-Flashback,Naofumi,0000,0000,0000,,E o Ren e o Itsuki?
+Dialogue: 0,0:00:48.28,0:00:50.73,Yuusha-Flashback,Mirelia,0000,0000,0000,,Por ora, não sabemos onde estão.
+Dialogue: 0,0:00:51.20,0:00:58.07,Yuusha-Flashback,Mirelia,0000,0000,0000,,Mas soubemos que todos os companheiros\Ndo Herói de Espada morreram.
+Dialogue: 0,0:00:58.79,0:01:02.96,Yuusha-Flashback,Mirelia,0000,0000,0000,,Iwatani-sama, não temos tempo\Naté o renascimento da Fênix.
+Dialogue: 0,0:01:02.96,0:01:07.91,Yuusha-Flashback,Mirelia,0000,0000,0000,,Por favor, quero que persuada o\NHerói de Lança enquanto há tempo.
+Dialogue: 0,0:01:11.23,0:01:13.25,Yuusha-Italics,Naofumi,0000,0000,0000,,Persuadi-lo, é?
+Dialogue: 0,0:01:14.64,0:01:16.35,Yuusha-Flashback-Italics,Naofumi,0000,0000,0000,,Não importa quantas vezes peça,
+Dialogue: 0,0:01:16.35,0:01:18.72,Yuusha-Flashback-Italics,Naofumi,0000,0000,0000,,não tenho intenção de\Nme reconciliar com eles.
+Dialogue: 0,0:01:19.32,0:01:21.87,Yuusha-Flashback,Fitoria,0000,0000,0000,,Se os heróis lutarem entre si
+Dialogue: 0,0:01:22.60,0:01:24.31,Yuusha-Flashback,Fitoria,0000,0000,0000,,em vez de lutarem nas\NOndas de Catástrofe,
+Dialogue: 0,0:01:24.86,0:01:26.65,Yuusha-Flashback,Fitoria,0000,0000,0000,,eu devo matar os Quatro Heróis Cardinais.
+Dialogue: 0,0:01:32.87,0:01:36.23,Yuusha-Main,Naofumi,0000,0000,0000,,Posso deixar a Eclair a\Ncargo do meu território...
+Dialogue: 0,0:01:37.37,0:01:38.94,Yuusha-Main,Naofumi,0000,0000,0000,,Vou começar pelo Motoyasu.
+Dialogue: 0,0:01:53.50,0:01:56.46,Yuusha-Italics,Motoyasu,0000,0000,0000,,Pessoal... aonde foram?
+Dialogue: 0,0:01:57.01,0:01:59.43,Yuusha-Italics,Motoyasu,0000,0000,0000,,Voltem...
+Dialogue: 0,0:01:59.43,0:02:00.56,Yuusha-Italics,Motoyasu,0000,0000,0000,,Logo.
+Dialogue: 0,0:02:03.35,0:02:04.31,Yuusha-Italics,Motoyasu,0000,0000,0000,,Elena...
+Dialogue: 0,0:02:04.89,0:02:05.86,Yuusha-Italics,Motoyasu,0000,0000,0000,,Myne...
+Dialogue: 0,0:02:14.86,0:02:24.24,sign_5878_69_The_Rising_of_th,Sign,0000,0000,0000,,{\bord1\3c&HD49CD8&\3a&HC8&\shad1\4c&H000000&\4a&HC8&\c&HC1B0C9&\t(1,110,\c&HF6FFFB&)\t(235,611,\c&H9263F2&)}The Rising of the Shield Hero
+Dialogue: 0,0:03:38.65,0:03:43.82,sign_6006_70_Episode_1__A_New,Sign,0000,0000,0000,,{\blur2\fad(550,764)\3c&H0A0A09&\3a&H7D&\pos(286,312)}Episódio 4\h\h\hA Operação de Captura do Herói de Lança
+Dialogue: 0,0:03:53.99,0:03:56.05,Yuusha-Main,Old Lady,0000,0000,0000,,Mantenham a respiração!
+Dialogue: 0,0:03:56.37,0:03:59.25,Yuusha-Main,Eclair,0000,0000,0000,,Mantenham o foco por toda\Na espada, até sua ponta!
+Dialogue: 0,0:04:13.29,0:04:14.81,Yuusha-Main,Students,0000,0000,0000,,Obrigado!
+Dialogue: 0,0:04:14.81,0:04:15.98,Yuusha-Main,Students,0000,0000,0000,,Parece bom!
+Dialogue: 0,0:04:17.24,0:04:18.12,Yuusha-Main,Students,0000,0000,0000,,Ok!
+Dialogue: 0,0:04:18.90,0:04:21.90,Yuusha-Main,Demi-Human,0000,0000,0000,,Naofumi-chan!
+Dialogue: 0,0:04:21.90,0:04:24.20,Yuusha-Main,Demi-Human 2,0000,0000,0000,,Ei, chame ele de senhor!
+Dialogue: 0,0:04:24.62,0:04:26.67,Yuusha-Main,Demi-Human 3,0000,0000,0000,,Quero café da manhã !
+Dialogue: 0,0:04:27.01,0:04:29.15,Yuusha-Main,Demi-Human 4,0000,0000,0000,,Tô morto de fome!
+Dialogue: 0,0:04:29.80,0:04:32.39,Yuusha-Main,Naofumi,0000,0000,0000,,Tá, tá.
+Dialogue: 0,0:04:32.39,0:04:34.37,Yuusha-Main,Kids,0000,0000,0000,,Eba!
+Dialogue: 0,0:04:34.79,0:04:37.85,Yuusha-Main,Raphtalia,0000,0000,0000,,Parece que todos já se\Nacostumaram com a vida aqui.
+Dialogue: 0,0:04:37.85,0:04:42.04,Yuusha-Main,Melty,0000,0000,0000,,Sim. Graças a isso, parece que vamos\Nterminar as muralhas antes do planejado.
+Dialogue: 0,0:04:42.04,0:04:44.91,Yuusha-Main,Melty,0000,0000,0000,,O problema agora é ter o dinheiro\Npara comida e outras coisas,
+Dialogue: 0,0:04:44.91,0:04:46.33,Yuusha-Main,Melty,0000,0000,0000,,e para desenvolver nosso domínio.
+Dialogue: 0,0:04:46.33,0:04:47.84,Yuusha-Main,Naofumi,0000,0000,0000,,Não conseguimos um apoio do governo?
+Dialogue: 0,0:04:47.84,0:04:49.62,Yuusha-Main,Melty,0000,0000,0000,,Não dá para esperar muita coisa.
+Dialogue: 0,0:04:49.62,0:04:52.86,Yuusha-Main,Melty,0000,0000,0000,,Todas as cidades estão\Nsofrendo com a reconstrução.
+Dialogue: 0,0:04:52.86,0:04:53.76,Yuusha-Main,Naofumi,0000,0000,0000,,Entendi.
+Dialogue: 0,0:04:57.38,0:05:01.93,Yuusha-Main,Melty,0000,0000,0000,,E como foi resetar o nível\Nda Sadeena-san e do Fohl?
+Dialogue: 0,0:05:01.93,0:05:03.79,Yuusha-Main,Naofumi,0000,0000,0000,,Ah, deu certo.
+Dialogue: 0,0:05:03.79,0:05:07.19,Yuusha-Main,Naofumi,0000,0000,0000,,Soube que precisam se\Nrecuperar um pouco dos efeitos.
+Dialogue: 0,0:05:07.67,0:05:09.99,Yuusha-Main,Naofumi,0000,0000,0000,,Mas pelo jeito estão bem.
+Dialogue: 0,0:05:10.51,0:05:14.94,Yuusha-Main,Raphtalia,0000,0000,0000,,Os dois se esforçaram\Nmuito para chegar aqui.
+Dialogue: 0,0:05:15.40,0:05:20.78,Yuusha-Main,Naofumi,0000,0000,0000,,Diferente do status você não perde o que\Nfortaleceu com treinos mesmo resetando.
+Dialogue: 0,0:05:22.87,0:05:25.63,Yuusha-Main,Naofumi,0000,0000,0000,,Agora só precisamos subir de\Nnível para a luta com a Fênix.
+Dialogue: 0,0:05:25.63,0:05:28.22,Yuusha-Main,Naofumi,0000,0000,0000,,O problema é depois que\Nchegarem a seus limites.
+Dialogue: 0,0:05:28.22,0:05:30.40,Yuusha-Main,Raphtalia,0000,0000,0000,,Só nos resta o treino individual?
+Dialogue: 0,0:05:31.24,0:05:32.89,Yuusha-Main,Naofumi,0000,0000,0000,,Provavelmente.
+Dialogue: 0,0:05:32.89,0:05:35.09,Yuusha-Main,Filo,0000,0000,0000,,A comida não tá pronta?
+Dialogue: 0,0:05:35.09,0:05:37.49,Yuusha-Main,Filo,0000,0000,0000,,Tô com fome!
+Dialogue: 0,0:05:37.79,0:05:41.24,Yuusha-Main,Naofumi,0000,0000,0000,,Logo eu termino. Brinquem para lá.
+Dialogue: 0,0:05:41.24,0:05:42.44,Yuusha-Main,Filo,0000,0000,0000,,Tá.
+Dialogue: 0,0:05:44.08,0:05:46.66,Yuusha-Main,Filo,0000,0000,0000,,Tô morta de fome...
+Dialogue: 0,0:05:58.80,0:06:02.52,Yuusha-Main,Sadeena,0000,0000,0000,,Isso está de lamber os beiços!
+Dialogue: 0,0:06:02.97,0:06:04.99,Yuusha-Main,Naofumi,0000,0000,0000,,Não é para beber logo cedo.
+Dialogue: 0,0:06:04.99,0:06:06.25,Yuusha-Main,Sadeena,0000,0000,0000,,Eu sei!
+Dialogue: 0,0:06:13.37,0:06:16.03,Yuusha-Main,Naofumi,0000,0000,0000,,E quem é você?
+Dialogue: 0,0:06:16.41,0:06:17.96,Yuusha-Main,S'yne,0000,0000,0000,,Sou S'yne.
+Dialogue: 0,0:06:21.55,0:06:23.39,Yuusha-Main,Filo,0000,0000,0000,,Ela é a moça palhaço, né?
+Dialogue: 0,0:06:23.75,0:06:24.67,Yuusha-Main,Raphtalia,0000,0000,0000,,Palhaço?
+Dialogue: 0,0:06:24.67,0:06:26.11,Yuusha-Main,Naofumi,0000,0000,0000,,Você a conhece, Filo?
+Dialogue: 0,0:06:26.46,0:06:29.01,Yuusha-Main,Filo,0000,0000,0000,,Você também a conhece, mestre!
+Dialogue: 0,0:06:29.01,0:06:30.58,Yuusha-Main,S'yne,0000,0000,0000,,Assim você deve lembrar.
+Dialogue: 0,0:06:32.86,0:06:34.31,Yuusha-Main,Naofumi,0000,0000,0000,,Palhaço Assassino?
+Dialogue: 0,0:06:34.31,0:06:35.11,Yuusha-Main,Naofumi,0000,0000,0000,,Por que está aqui?
+Dialogue: 0,0:06:35.65,0:06:36.45,Yuusha-Main,S'yne,0000,0000,0000,,Vim andando?
+Dialogue: 0,0:06:36.45,0:06:38.17,Yuusha-Main,Naofumi,0000,0000,0000,,Não quero saber como veio.
+Dialogue: 0,0:06:38.49,0:06:40.30,Yuusha-Main,Filo,0000,0000,0000,,Veio comer?
+Dialogue: 0,0:06:40.30,0:06:40.88,Yuusha-Main,S'yne,0000,0000,0000,,Sim.
+Dialogue: 0,0:06:40.88,0:06:43.81,Yuusha-Main,Naofumi,0000,0000,0000,,Já vou avisando que isso\Nnão é refeição grátis.
+Dialogue: 0,0:06:43.81,0:06:45.46,Yuusha-Main,Naofumi,0000,0000,0000,,É a comida dos moradores.
+Dialogue: 0,0:06:45.46,0:06:46.34,Yuusha-Main,S'yne,0000,0000,0000,,Tá bom.
+Dialogue: 0,0:06:46.68,0:06:48.92,Yuusha-Main,S'yne,0000,0000,0000,,Então te dou isto.
+Dialogue: 0,0:06:51.66,0:06:54.40,Yuusha-Main,Naofumi,0000,0000,0000,,Não é questão de dinheiro.
+Dialogue: 0,0:06:54.40,0:06:55.97,Yuusha-Main,Naofumi,0000,0000,0000,,O que quero dizer...
+Dialogue: 0,0:06:57.30,0:06:58.97,Yuusha-Main,Naofumi,0000,0000,0000,,Só saia do vilarejo.
+Dialogue: 0,0:06:59.35,0:07:01.85,Yuusha-Main,S'yne,0000,0000,0000,,Mesmo eu tendo protegido\Ntodo mundo dos escravagistas?
+Dialogue: 0,0:07:02.18,0:07:03.22,Yuusha-Main,S'yne,0000,0000,0000,,Por quê?
+Dialogue: 0,0:07:03.22,0:07:04.47,Yuusha-Main,Raphtalia,0000,0000,0000,,Naofumi-sama?
+Dialogue: 0,0:07:04.47,0:07:05.21,Yuusha-Main,Naofumi,0000,0000,0000,,Não.
+Dialogue: 0,0:07:05.21,0:07:06.33,Yuusha-Main,Naofumi,0000,0000,0000,,Não consigo confiar.
+Dialogue: 0,0:07:07.58,0:07:08.63,Yuusha-Main,Syne,0000,0000,0000,,Entendi.
+Dialogue: 0,0:07:35.27,0:07:36.67,Yuusha-Main,Naofumi,0000,0000,0000,,Ei, Filo.
+Dialogue: 0,0:07:36.67,0:07:38.25,Yuusha-Main,Naofumi,0000,0000,0000,,Tenho boas notícias para você.
+Dialogue: 0,0:07:38.55,0:07:40.97,Yuusha-Main,Naofumi,0000,0000,0000,,Mas primeiro, termine o café da manhã.
+Dialogue: 0,0:07:42.16,0:07:45.03,Yuusha-Main,Filo,0000,0000,0000,,Carruagem! Carruagem! Carruagem!
+Dialogue: 0,0:07:45.75,0:07:47.65,Yuusha-Main,Filo,0000,0000,0000,,Minha carruagem!
+Dialogue: 0,0:07:48.91,0:07:51.11,Yuusha-Main,Filo,0000,0000,0000,,Eba! Eba!
+Dialogue: 0,0:07:52.15,0:07:53.07,Yuusha-Main,Naofumi,0000,0000,0000,,Certo.
+Dialogue: 0,0:07:53.35,0:07:55.25,Yuusha-Main,Naofumi,0000,0000,0000,,Vocês precisam subir de nível.
+Dialogue: 0,0:07:55.25,0:07:56.46,Yuusha-Main,Fohl,0000,0000,0000,,Eu sei.
+Dialogue: 0,0:07:56.46,0:07:57.68,Yuusha-Main,Sadeena,0000,0000,0000,,Tá bom!
+Dialogue: 0,0:07:57.68,0:07:59.60,Yuusha-Main,Sadeena,0000,0000,0000,,Vou me esforçar!
+Dialogue: 0,0:08:00.35,0:08:03.52,Yuusha-Main,Old Lady,0000,0000,0000,,Você vai treinar comigo, aprendiz Rishia.
+Dialogue: 0,0:08:04.13,0:08:05.58,Yuusha-Main,Eclair,0000,0000,0000,,Também vou junto.
+Dialogue: 0,0:08:07.41,0:08:10.71,Yuusha-Main,Naofumi,0000,0000,0000,,Não deixe ninguém\Nsuspeito entrar no vilarejo.
+Dialogue: 0,0:08:11.08,0:08:12.48,Yuusha-Main,Melty,0000,0000,0000,,Eu sei.
+Dialogue: 0,0:08:12.48,0:08:13.39,Yuusha-Main,Naofumi,0000,0000,0000,,Vamos.
+Dialogue: 0,0:08:13.39,0:08:14.49,Yuusha-Main,Filo,0000,0000,0000,,Tá!
+Dialogue: 0,0:08:14.49,0:08:15.70,Yuusha-Main,All,0000,0000,0000,,Vão com cuidado!
+Dialogue: 0,0:08:15.13,0:08:16.32,Yuusha-Main-Top,All,0000,0000,0000,,Divirtam-se!
+Dialogue: 0,0:08:15.82,0:08:17.42,Yuusha-Main,Raphtalia,0000,0000,0000,,Até mais!
+Dialogue: 0,0:08:25.05,0:08:28.58,Yuusha-Main,Raphtalia,0000,0000,0000,,Faz tempo que não viajamos só os três.
+Dialogue: 0,0:08:28.58,0:08:30.84,Yuusha-Main,Raphtalia,0000,0000,0000,,Isso me lembra o começo de tudo.
+Dialogue: 0,0:08:30.84,0:08:31.81,Yuusha-Main,Naofumi,0000,0000,0000,,Sim.
+Dialogue: 0,0:08:32.22,0:08:34.58,Yuusha-Main,Naofumi,0000,0000,0000,,Podemos fazer alguns negócios na volta.
+Dialogue: 0,0:08:34.58,0:08:35.87,Yuusha-Main,Filo/Raphtalia,0000,0000,0000,,Tá!
+Dialogue: 0,0:08:44.54,0:08:46.90,Yuusha-Main,Elena,0000,0000,0000,,Por que estou fazendo isso?
+Dialogue: 0,0:08:58.88,0:09:00.02,Yuusha-Main,Raphtalia,0000,0000,0000,,Isso é...
+Dialogue: 0,0:09:01.24,0:09:02.22,Yuusha-Main,Naofumi,0000,0000,0000,,É...
+Dialogue: 0,0:09:02.63,0:09:05.18,Yuusha-Main,Naofumi,0000,0000,0000,,Primeiro precisamos\Nachar o Herói Cardinal.
+Dialogue: 0,0:09:05.64,0:09:08.38,Yuusha-Main,Townsperson,0000,0000,0000,,Ó, nesse caso, é só ir na próxima rua.
+Dialogue: 0,0:09:08.76,0:09:10.16,Yuusha-Main,Raphtalia,0000,0000,0000,,Muito obrigada.
+Dialogue: 0,0:09:10.16,0:09:13.01,Yuusha-Main,Townsperson,0000,0000,0000,,Ah, e também podem ir na\Ntaverna mais na periferia.
+Dialogue: 0,0:09:13.01,0:09:15.03,Yuusha-Main,Townsperson,0000,0000,0000,,Eu vi alguém que parecia ser um herói.
+Dialogue: 0,0:09:15.03,0:09:15.91,Yuusha-Main,Naofumi,0000,0000,0000,,Obrigado.
+Dialogue: 0,0:09:19.07,0:09:20.82,Yuusha-Main,Raphtalia,0000,0000,0000,,Será que é por aqui?
+Dialogue: 0,0:09:21.81,0:09:24.07,Yuusha-Main,Motoyasu,0000,0000,0000,,Elena, você está viva!
+Dialogue: 0,0:09:24.40,0:09:26.76,Yuusha-Main,Motoyasu,0000,0000,0000,,Que bom!\NAchei que não a veria mais!
+Dialogue: 0,0:09:26.76,0:09:29.09,Yuusha-Main,Elena,0000,0000,0000,,Ah, se não é o Herói de Lança.
+Dialogue: 0,0:09:29.09,0:09:30.79,Yuusha-Main,Motoyasu,0000,0000,0000,,O-O que foi?
+Dialogue: 0,0:09:31.08,0:09:32.51,Yuusha-Main,Elena,0000,0000,0000,,Não sei o que te dizer.
+Dialogue: 0,0:09:32.82,0:09:34.13,Yuusha-Main,Motoyasu,0000,0000,0000,,Então, Elena.
+Dialogue: 0,0:09:34.13,0:09:36.95,Yuusha-Main,Motoyasu,0000,0000,0000,,A gente tem viajado junto\Ntodo esse tempo, poxa.
+Dialogue: 0,0:09:36.95,0:09:39.54,Yuusha-Main,Motoyasu,0000,0000,0000,,Vamos juntos salvar o mundo novamente!
+Dialogue: 0,0:09:39.54,0:09:41.34,Yuusha-Main,Elena,0000,0000,0000,,Desculpa, mas não dá.
+Dialogue: 0,0:09:42.25,0:09:44.76,Yuusha-Main,Elena,0000,0000,0000,,Eu fui forçada a herdar\Nos negócios da família.
+Dialogue: 0,0:09:44.76,0:09:45.81,Yuusha-Main,Elena,0000,0000,0000,,Com licença.
+Dialogue: 0,0:09:48.13,0:09:51.03,Yuusha-Main,Elena,0000,0000,0000,,Se quer parceiros, pode ir até a taverna.
+Dialogue: 0,0:09:51.03,0:09:52.89,Yuusha-Main,Motoyasu,0000,0000,0000,,Não, quero você...
+Dialogue: 0,0:09:52.89,0:09:56.52,Yuusha-Main,Elena,0000,0000,0000,,Motoyasu-sama... Não, Herói de Lança.
+Dialogue: 0,0:09:56.52,0:09:59.49,Yuusha-Main,Elena,0000,0000,0000,,Eu já estava no meu\Nlimite ao viajar contigo.
+Dialogue: 0,0:09:59.49,0:10:00.74,Yuusha-Main,Motoyasu,0000,0000,0000,,Como... assim?
+Dialogue: 0,0:10:00.74,0:10:04.28,Yuusha-Main,Elena,0000,0000,0000,,Seus dias de fama e\Ndinheiro estão no passado.
+Dialogue: 0,0:10:04.28,0:10:06.07,Yuusha-Main,Elena,0000,0000,0000,,O que você é agora?
+Dialogue: 0,0:10:06.07,0:10:08.12,Yuusha-Main,Motoyasu,0000,0000,0000,,Sou um herói...
+Dialogue: 0,0:10:08.12,0:10:10.12,Yuusha-Main,Elena,0000,0000,0000,,Você decaiu.
+Dialogue: 0,0:10:10.12,0:10:12.84,Yuusha-Main,Elena,0000,0000,0000,,Se quiser ficar comigo, então suba na vida.
+Dialogue: 0,0:10:12.84,0:10:14.70,Yuusha-Main,Elena,0000,0000,0000,,Assim como o Herói de Escudo.
+Dialogue: 0,0:10:21.23,0:10:22.83,Yuusha-Main,Motoyasu,0000,0000,0000,,N-Naofumi!
+Dialogue: 0,0:10:22.83,0:10:25.13,Yuusha-Main,Naofumi,0000,0000,0000,,Finalmente te achei, Motoyasu!
+Dialogue: 0,0:10:28.66,0:10:30.27,Yuusha-Main,Naofumi,0000,0000,0000,,Ei, espere!
+Dialogue: 0,0:10:30.27,0:10:31.65,Yuusha-Main,Naofumi,0000,0000,0000,,Ouça aqui!
+Dialogue: 0,0:10:31.99,0:10:33.19,Yuusha-Main,Naofumi,0000,0000,0000,,Motoyasu!
+Dialogue: 0,0:10:38.25,0:10:39.17,Yuusha-Main,Naofumi,0000,0000,0000,,Droga.
+Dialogue: 0,0:10:40.25,0:10:42.13,Yuusha-Main,Raphtalia,0000,0000,0000,,Aonde ele foi?
+Dialogue: 0,0:10:42.13,0:10:43.66,Yuusha-Main,Naofumi,0000,0000,0000,,Não sei.
+Dialogue: 0,0:10:43.66,0:10:46.65,Yuusha-Main,Naofumi,0000,0000,0000,,Bom, faz tempo que\Nnão falamos com ela...
+Dialogue: 0,0:10:52.70,0:10:54.87,Yuusha-Main,Elena,0000,0000,0000,,Claro que você vai pagar, né?
+Dialogue: 0,0:10:54.87,0:10:57.34,Yuusha-Main,Naofumi,0000,0000,0000,,Em troca, quero que me conte tudo.
+Dialogue: 0,0:10:57.67,0:10:59.15,Yuusha-Main,Elena,0000,0000,0000,,Eu sei.
+Dialogue: 0,0:11:01.14,0:11:04.00,Yuusha-Main,Elena,0000,0000,0000,,O Motoyasu-sama foi para o\NReino Espírito da Tartaruga
+Dialogue: 0,0:11:04.00,0:11:05.82,Yuusha-Main,Elena,0000,0000,0000,,com a intenção de te superar.
+Dialogue: 0,0:11:13.64,0:11:15.47,Yuusha-Flashback,Motoyasu,0000,0000,0000,,Não precisam fugir!
+Dialogue: 0,0:11:15.47,0:11:18.11,Yuusha-Flashback,Motoyasu,0000,0000,0000,,Eu, o Herói de Lança,\Nirei acabar com isso rapidinho!
+Dialogue: 0,0:11:18.11,0:11:22.33,Yuusha-Flashback,Motoyasu,0000,0000,0000,,Vejam que sou muito mais\Nforte que o Herói de Escudo!
+Dialogue: 0,0:11:22.33,0:11:22.90,Yuusha-Flashback,Motoyasu's Party,0000,0000,0000,,Sim!
+Dialogue: 0,0:11:23.38,0:11:24.50,Yuusha-Flashback,Motoyasu,0000,0000,0000,,Vamos!
+Dialogue: 0,0:11:24.86,0:11:26.34,Yuusha-Flashback,Myne,0000,0000,0000,,Fogo Infernal Zweit!
+Dialogue: 0,0:11:32.94,0:11:34.97,Yuusha-Flashback,Motoyasu,0000,0000,0000,,Toma isso!
+Dialogue: 0,0:11:43.26,0:11:44.13,Yuusha-Flashback,Motoyasu,0000,0000,0000,,Lá vai!
+Dialogue: 0,0:11:44.57,0:11:46.83,Yuusha-Flashback,Motoyasu,0000,0000,0000,,Lança de Trovão!
+Dialogue: 0,0:11:55.02,0:11:56.07,Yuusha-Flashback,Motoyasu,0000,0000,0000,,O-O quê...?
+Dialogue: 0,0:11:56.07,0:11:57.15,Yuusha-Flashback,Elena,0000,0000,0000,,Motoyasu-sama!
+Dialogue: 0,0:11:57.15,0:11:58.11,Yuusha-Flashback,Motoyasu,0000,0000,0000,,C-Certo!
+Dialogue: 0,0:11:58.48,0:11:59.70,Yuusha-Flashback,Motoyasu,0000,0000,0000,,Lança de Meteoro!
+Dialogue: 0,0:12:00.83,0:12:03.08,Yuusha-Flashback,Motoyasu,0000,0000,0000,,Lança Elétrica!
+Dialogue: 0,0:12:06.27,0:12:07.12,Yuusha-Flashback,Myne,0000,0000,0000,,Ei...
+Dialogue: 0,0:12:07.75,0:12:09.91,Yuusha-Flashback,Myne,0000,0000,0000,,Acho que não...
+Dialogue: 0,0:12:13.79,0:12:15.33,Yuusha-Flashback,Motoyasu,0000,0000,0000,,Toma!
+Dialogue: 0,0:12:16.85,0:12:20.04,Yuusha-Main,Elena,0000,0000,0000,,Eu realmente errei na minha escolha.
+Dialogue: 0,0:12:20.50,0:12:23.77,Yuusha-Main,Elena,0000,0000,0000,,Ah, não adianta tentar me capturar.
+Dialogue: 0,0:12:23.77,0:12:26.35,Yuusha-Main,Elena,0000,0000,0000,,Eu já passei todas as\Ninformações ao castelo.
+Dialogue: 0,0:12:26.98,0:12:29.36,Yuusha-Main,Elena,0000,0000,0000,,O quê? É tudo o que sei.
+Dialogue: 0,0:12:29.36,0:12:31.22,Yuusha-Main,Naofumi,0000,0000,0000,,Tem mais uma coisa que quero fazer.
+Dialogue: 0,0:12:31.53,0:12:33.67,Yuusha-Main,Naofumi,0000,0000,0000,,Onde fica a taverna desta cidade?
+Dialogue: 0,0:12:36.92,0:12:38.06,Yuusha-Main,Background Chatter,0000,0000,0000,,Sério?
+Dialogue: 0,0:12:39.30,0:12:40.61,Yuusha-Main,Background Chatter,0000,0000,0000,,Isso parece gostoso!
+Dialogue: 0,0:12:42.12,0:12:43.56,Yuusha-Main,Background Chatter,0000,0000,0000,,Garçonete!
+Dialogue: 0,0:12:53.97,0:12:55.15,Yuusha-Main,Ren,0000,0000,0000,,Naofumi...
+Dialogue: 0,0:12:56.66,0:12:58.87,Yuusha-Main,Naofumi,0000,0000,0000,,Há quanto tempo, Ren.
+Dialogue: 0,0:13:00.53,0:13:01.85,Yuusha-Main,Naofumi,0000,0000,0000,,Espere, espere.
+Dialogue: 0,0:13:01.85,0:13:04.80,Yuusha-Main,Naofumi,0000,0000,0000,,Eu não vim te capturar nem nada!
+Dialogue: 0,0:13:07.05,0:13:08.81,Yuusha-Main,Naofumi,0000,0000,0000,,Raphtalia, Filo...
+Dialogue: 0,0:13:08.81,0:13:11.49,Yuusha-Main,Naofumi,0000,0000,0000,,Desculpa, mas poderiam\Nprocurar pelo Motoyasu?
+Dialogue: 0,0:13:11.49,0:13:12.51,Yuusha-Main,Raphtalia,0000,0000,0000,,Mas...
+Dialogue: 0,0:13:12.86,0:13:14.36,Yuusha-Main,Naofumi,0000,0000,0000,,Deixe-nos a sós.
+Dialogue: 0,0:13:14.36,0:13:15.88,Yuusha-Main,Raphtalia,0000,0000,0000,,Tudo bem.
+Dialogue: 0,0:13:15.88,0:13:16.98,Yuusha-Main,Filo,0000,0000,0000,,Tá.
+Dialogue: 0,0:13:20.92,0:13:22.79,Yuusha-Main,Naofumi,0000,0000,0000,,Vamos sentar então.
+Dialogue: 0,0:13:26.20,0:13:28.55,Yuusha-Main,Naofumi,0000,0000,0000,,Eu acabei de ver o Motoyasu.
+Dialogue: 0,0:13:28.55,0:13:31.36,Yuusha-Main,Naofumi,0000,0000,0000,,Parece que ele veio nesta cidade\Npara encontrar suas companheiras.
+Dialogue: 0,0:13:31.36,0:13:33.91,Yuusha-Main,Naofumi,0000,0000,0000,,No fim, ele fugiu sem nem me ouvir.
+Dialogue: 0,0:13:33.91,0:13:35.07,Yuusha-Main,Ren,0000,0000,0000,,Entendo.
+Dialogue: 0,0:13:35.07,0:13:36.58,Yuusha-Main,Ren,0000,0000,0000,,As companheiras dele estão vivas.
+Dialogue: 0,0:13:37.02,0:13:38.15,Yuusha-Main,Naofumi,0000,0000,0000,,Eu fiquei sabendo.
+Dialogue: 0,0:13:38.15,0:13:39.29,Yuusha-Main,Naofumi,0000,0000,0000,,Os seus...
+Dialogue: 0,0:13:39.56,0:13:41.86,Yuusha-Main,Ren,0000,0000,0000,,Sim, todos morreram.
+Dialogue: 0,0:13:47.10,0:13:50.25,Yuusha-Main,Ren,0000,0000,0000,,Eu perdi porque eles eram fracos.
+Dialogue: 0,0:13:50.25,0:13:51.64,Yuusha-Main,Ren,0000,0000,0000,,A culpa não é minha.
+Dialogue: 0,0:13:54.16,0:13:56.43,Yuusha-Main,Ren,0000,0000,0000,,Não é! Não é mesmo!
+Dialogue: 0,0:13:57.91,0:14:01.09,Yuusha-Main,Naofumi,0000,0000,0000,,Ren, sinto muito pelos seus companheiros.
+Dialogue: 0,0:14:01.09,0:14:03.52,Yuusha-Main,Naofumi,0000,0000,0000,,Mas você ainda pode lutar.
+Dialogue: 0,0:14:03.52,0:14:06.46,Yuusha-Main,Naofumi,0000,0000,0000,,Não temos tempo até que\No selo da Fênix se desfaça.
+Dialogue: 0,0:14:06.77,0:14:10.42,Yuusha-Main,Naofumi,0000,0000,0000,,Dessa vez, os heróis precisam\Nse unir para enfrentá-la.
+Dialogue: 0,0:14:10.42,0:14:12.53,Yuusha-Main,Naofumi,0000,0000,0000,,Por favor, me ajude.
+Dialogue: 0,0:14:13.00,0:14:14.26,Yuusha-Main,Ren,0000,0000,0000,,Tá bom.
+Dialogue: 0,0:14:16.93,0:14:20.54,Yuusha-Main,Naofumi,0000,0000,0000,,Então já vamos falar sobre a Fênix...
+Dialogue: 0,0:14:20.54,0:14:23.50,Yuusha-Main,Myne,0000,0000,0000,,Você não pode acreditar\Nno Diabo de Escudo!
+Dialogue: 0,0:14:24.77,0:14:25.73,Yuusha-Main,Naofumi,0000,0000,0000,,Biscate!
+Dialogue: 0,0:14:26.02,0:14:30.68,Yuusha-Main,Myne,0000,0000,0000,,Você não falou que iria\Nconfiar apenas em mim?
+Dialogue: 0,0:14:31.02,0:14:33.54,Yuusha-Main,Ren,0000,0000,0000,,Eu não disse que confiaria.
+Dialogue: 0,0:14:33.54,0:14:36.03,Yuusha-Main,Ren,0000,0000,0000,,E o Motoyasu ainda está\Nprocurando por seus companheiros.
+Dialogue: 0,0:14:36.03,0:14:38.70,Yuusha-Main,Myne,0000,0000,0000,,O Lança não é digno de ser um herói.
+Dialogue: 0,0:14:38.70,0:14:40.37,Yuusha-Main,Myne,0000,0000,0000,,Eu já te falei!
+Dialogue: 0,0:14:40.37,0:14:43.18,Yuusha-Main,Myne,0000,0000,0000,,Eu disse que, desde o dia que o vi,
+Dialogue: 0,0:14:43.18,0:14:46.04,Yuusha-Main,Myne,0000,0000,0000,,eu sabia que você seria o\Nherói que salvaria o mundo!
+Dialogue: 0,0:14:46.04,0:14:50.78,Yuusha-Main,Myne,0000,0000,0000,,E assim como o Escudo,\No Lança me forçou a...
+Dialogue: 0,0:14:50.78,0:14:52.74,Yuusha-Main,Ren,0000,0000,0000,,Motoyasu... Maldito!
+Dialogue: 0,0:14:52.98,0:14:56.88,Yuusha-Main,Naofumi,0000,0000,0000,,Qual é, Ren? Você vai mesmo\Nacreditar na ladainha dela?
+Dialogue: 0,0:14:56.88,0:14:58.47,Yuusha-Main,Naofumi,0000,0000,0000,,Você viu o julgamento no castelo.
+Dialogue: 0,0:14:58.47,0:15:01.12,Yuusha-Main,Myne,0000,0000,0000,,Pare! Quer me fazer\Npassar vergonha de novo?
+Dialogue: 0,0:15:01.72,0:15:06.56,Yuusha-Main,Myne,0000,0000,0000,,Ren-sama, aquele julgamento foi uma\Nfarsa para roubar o trono de mim!
+Dialogue: 0,0:15:06.56,0:15:11.30,Yuusha-Main,Myne,0000,0000,0000,,Minha mãe juntou forças com o\Ncanalha de Escudo para me humilhar,
+Dialogue: 0,0:15:11.30,0:15:14.51,Yuusha-Main,Myne,0000,0000,0000,,e conseguir fazer a Melty, que faz tudo\No que ela manda, tornar-se a sucessora!
+Dialogue: 0,0:15:16.28,0:15:19.75,Yuusha-Main,Myne,0000,0000,0000,,E o Diabo de Escudo secretamente\Ncontrolou o Espírito da Tartaruga
+Dialogue: 0,0:15:19.75,0:15:22.57,Yuusha-Main,Myne,0000,0000,0000,,para que pudesse ganhar\Na confiança dos outros,
+Dialogue: 0,0:15:22.57,0:15:25.37,Yuusha-Main,Myne,0000,0000,0000,,a ponto de matar todos do seu grupo!
+Dialogue: 0,0:15:25.83,0:15:27.08,Yuusha-Main,Naofumi,0000,0000,0000,,Desgraçada...
+Dialogue: 0,0:15:27.08,0:15:28.82,Yuusha-Main,Ren,0000,0000,0000,,Isso é verdade?
+Dialogue: 0,0:15:28.82,0:15:29.72,Yuusha-Main,Naofumi,0000,0000,0000,,Ren!
+Dialogue: 0,0:15:29.72,0:15:31.53,Yuusha-Main,Myne,0000,0000,0000,,Não estou mentindo.
+Dialogue: 0,0:15:31.82,0:15:35.05,Yuusha-Main,Myne,0000,0000,0000,,Veja, meu Brasão de Escravo\Nnão ativou e prova meu ponto.
+Dialogue: 0,0:15:36.47,0:15:37.99,Yuusha-Main,Naofumi,0000,0000,0000,,Como?!
+Dialogue: 0,0:15:38.43,0:15:40.94,Yuusha-Main,Myne,0000,0000,0000,,Acredita em mim agora?
+Dialogue: 0,0:15:40.94,0:15:41.71,Yuusha-Main,Ren,0000,0000,0000,,Eu...
+Dialogue: 0,0:15:44.37,0:15:47.69,Yuusha-Main,Myne,0000,0000,0000,,Eu me importo com você\Nmais do que qualquer um!
+Dialogue: 0,0:15:47.69,0:15:51.18,Yuusha-Main,Myne,0000,0000,0000,,O mundo inteiro pode\Nchamá-lo de criminoso,
+Dialogue: 0,0:15:51.18,0:15:52.54,Yuusha-Main,Myne,0000,0000,0000,,mas eu acredito em você!
+Dialogue: 0,0:15:52.54,0:15:55.78,Yuusha-Main,Myne,0000,0000,0000,,Que você lutou pelo bem deste mundo!
+Dialogue: 0,0:15:57.80,0:15:59.15,Yuusha-Italics,Naofumi,0000,0000,0000,,Maldita...
+Dialogue: 0,0:16:04.37,0:16:08.80,Yuusha-Main,Myne,0000,0000,0000,,Mesmo que não consiga acreditar\Nem ninguém, eu acredito em você!
+Dialogue: 0,0:16:08.80,0:16:12.24,Yuusha-Main,Myne,0000,0000,0000,,Ren-sama...\NNão, grande Herói de Espada!
+Dialogue: 0,0:16:12.59,0:16:13.71,Yuusha-Main,Naofumi,0000,0000,0000,,Chega de palhaçada!
+Dialogue: 0,0:16:13.25,0:16:14.33,Yuusha-Main-Top,Motoyasu,0000,0000,0000,,Espere!
+Dialogue: 0,0:16:14.96,0:16:16.39,Yuusha-Main,Naofumi,0000,0000,0000,,Motoyasu?
+Dialogue: 0,0:16:17.09,0:16:18.70,Yuusha-Main,Motoyasu,0000,0000,0000,,Por que está com o Ren?
+Dialogue: 0,0:16:18.70,0:16:20.74,Yuusha-Main,Motoyasu,0000,0000,0000,,Eu estive procurando\Nvocê todo esse tempo!
+Dialogue: 0,0:16:21.05,0:16:22.95,Yuusha-Main,Motoyasu,0000,0000,0000,,Myne... Digo, Vagabunda!
+Dialogue: 0,0:16:22.95,0:16:25.90,Yuusha-Main,Mune,0000,0000,0000,,Ren-sama, ouviu isso?
+Dialogue: 0,0:16:25.90,0:16:28.79,Yuusha-Main,Mune,0000,0000,0000,,Disse que esteve me procurando,\Nmas me chamou de vagabunda!
+Dialogue: 0,0:16:29.42,0:16:31.95,Yuusha-Main,Mune,0000,0000,0000,,É a prova de que me forçou\Na ficar com ele toda noite,
+Dialogue: 0,0:16:31.95,0:16:35.29,Yuusha-Main,Mune,0000,0000,0000,,caso contrário iria matar meu pai!
+Dialogue: 0,0:16:35.29,0:16:36.43,Yuusha-Main,Motoyasu,0000,0000,0000,,Mentirosa!
+Dialogue: 0,0:16:36.70,0:16:38.19,Yuusha-Main,Ren,0000,0000,0000,,Você fez isso?
+Dialogue: 0,0:16:38.19,0:16:40.66,Yuusha-Main,Motoyasu,0000,0000,0000,,Não, Ren!\NA Vagabunda está mentindo!
+Dialogue: 0,0:16:40.66,0:16:41.65,Yuusha-Main,Motoyasu,0000,0000,0000,,Acredite em mim!
+Dialogue: 0,0:16:41.65,0:16:43.09,Yuusha-Main,Ren,0000,0000,0000,,Como vou confiar?
+Dialogue: 0,0:16:43.31,0:16:46.29,Yuusha-Flashback-Italics-Top,Myne (Flashback),0000,0000,0000,,E rasgou toda a minha roupa!
+Dialogue: 0,0:16:43.48,0:16:44.76,Yuusha-Main,Motoyasu,0000,0000,0000,,Ouça, Ren!
+Dialogue: 0,0:16:44.76,0:16:47.94,Yuusha-Main,Motoyasu,0000,0000,0000,,Eu não fiz nada a ela!\NMuito menos a ameacei!
+Dialogue: 0,0:16:46.29,0:16:47.81,Yuusha-Flashback-Italics-Top,Motoyasu (Flashback),0000,0000,0000,,Se ela não tivesse dito\Npra esperar amanhecer
+Dialogue: 0,0:16:47.81,0:16:50.12,Yuusha-Flashback-Italics-Top,Motoyasu (Flashback),0000,0000,0000,,e chamar os guardas,\Neu mesmo teria te ferido!
+Dialogue: 0,0:16:48.43,0:16:52.57,Yuusha-Flashback-Italics,Ren (Flashback),0000,0000,0000,,Você vai fugir só porque se deu mal?
+Dialogue: 0,0:16:52.40,0:16:54.06,Yuusha-Main-Top,Motoyasu,0000,0000,0000,,Como Herói de Lança, eu...
+Dialogue: 0,0:16:56.55,0:17:01.63,Yuusha-Main,Naofumi,0000,0000,0000,,Fico impressionado que consiga\Nfalar tantas mentiras, Biscate.
+Dialogue: 0,0:17:01.63,0:17:03.39,Yuusha-Main,Ren,0000,0000,0000,,Fique longe da Myne!
+Dialogue: 0,0:17:03.39,0:17:07.74,Yuusha-Main,Naofumi,0000,0000,0000,,Ouça, Ren. Pense bem se você\Ndeve confiar em mim ou na Biscate.
+Dialogue: 0,0:17:08.04,0:17:09.11,Yuusha-Main,Ren,0000,0000,0000,,Cale-se!
+Dialogue: 0,0:17:09.11,0:17:12.64,Yuusha-Main,Ren,0000,0000,0000,,Assim como a Myne disse,\Nvocê é o culpado de tudo!
+Dialogue: 0,0:17:12.64,0:17:16.18,Yuusha-Main,Ren,0000,0000,0000,,A razão pela qual meus parceiros\Nmorreram e o fato de eu ter sido culpado,
+Dialogue: 0,0:17:16.18,0:17:17.72,Yuusha-Main,Ren,0000,0000,0000,,é tudo por sua causa, Naofumi!
+Dialogue: 0,0:17:20.34,0:17:22.83,Yuusha-Main,Naofumi,0000,0000,0000,,É mesmo então?
+Dialogue: 0,0:17:22.83,0:17:26.41,Yuusha-Main,Naofumi,0000,0000,0000,,Se você vai tomar esse partido,\Nentão tenho umas coisas para te falar.
+Dialogue: 0,0:17:26.41,0:17:28.21,Yuusha-Main,Naofumi,0000,0000,0000,,Seus parceiros morreram?
+Dialogue: 0,0:17:28.21,0:17:30.60,Yuusha-Main,Naofumi,0000,0000,0000,,É porque você achou que isso\Naqui era um jogo, não acha?
+Dialogue: 0,0:17:30.60,0:17:31.66,Yuusha-Main,Ren,0000,0000,0000,,O quê?
+Dialogue: 0,0:17:31.66,0:17:33.32,Yuusha-Main,Naofumi,0000,0000,0000,,Não é culpa sua?
+Dialogue: 0,0:17:33.32,0:17:36.31,Yuusha-Main,Naofumi,0000,0000,0000,,É, é mais fácil colocar a culpa nos outros!
+Dialogue: 0,0:17:36.60,0:17:38.59,Yuusha-Main,Naofumi,0000,0000,0000,,Esse mundo não é um jogo.
+Dialogue: 0,0:17:38.59,0:17:41.37,Yuusha-Main,Naofumi,0000,0000,0000,,Você tinha parceiros que\Nconfiavam em você e o seguia!
+Dialogue: 0,0:17:41.37,0:17:42.24,Yuusha-Main,Naofumi,0000,0000,0000,,E você...
+Dialogue: 0,0:17:42.96,0:17:46.72,Yuusha-Main,Naofumi,0000,0000,0000,,O você de agora não é nem herói...\NÉ uma falha de ser humano!
+Dialogue: 0,0:17:47.85,0:17:50.81,Yuusha-Main,Ren,0000,0000,0000,,Não! Eu não... não estou errado!
+Dialogue: 0,0:17:50.81,0:17:53.92,Yuusha-Main,Myne,0000,0000,0000,,Ren-sama! Não seja enganado\Npelas palavras do Diabo de Escudo!
+Dialogue: 0,0:17:53.92,0:17:55.17,Yuusha-Main,Naofumi,0000,0000,0000,,Cai fora, Biscate!
+Dialogue: 0,0:17:55.17,0:17:57.13,Yuusha-Main,Naofumi,0000,0000,0000,,Se não quiser morrer, cale a boca.
+Dialogue: 0,0:17:57.70,0:18:00.42,Yuusha-Main,Naofumi,0000,0000,0000,,Você sabe bem qual é a real.
+Dialogue: 0,0:18:00.81,0:18:05.38,Yuusha-Main,Naofumi,0000,0000,0000,,Mas você está fugindo do que deve fazer\Nporque não quer reconhecer seu erro!
+Dialogue: 0,0:18:05.38,0:18:06.49,Yuusha-Main,Naofumi,0000,0000,0000,,Estou errado?
+Dialogue: 0,0:18:06.49,0:18:07.38,Yuusha-Main,Ren,0000,0000,0000,,Calado!
+Dialogue: 0,0:18:07.38,0:18:08.34,Yuusha-Main,Ren,0000,0000,0000,,Cale a boca!
+Dialogue: 0,0:18:08.34,0:18:09.97,Yuusha-Main,Naofumi,0000,0000,0000,,Vou falar quantas vezes eu quiser.
+Dialogue: 0,0:18:09.97,0:18:14.34,Yuusha-Main,Naofumi,0000,0000,0000,,Você sabe o que realmente deveria fazer.
+Dialogue: 0,0:18:14.34,0:18:19.24,Yuusha-Main,Naofumi,0000,0000,0000,,Bom, eu posso te garantir que com\Ncerteza não é acreditar nessa piranha.
+Dialogue: 0,0:18:19.66,0:18:21.36,Yuusha-Main,Ren,0000,0000,0000,,Calado!
+Dialogue: 0,0:18:24.63,0:18:26.61,Yuusha-Main,Ren,0000,0000,0000,,A culpa não é minha!
+Dialogue: 0,0:18:26.61,0:18:28.09,Yuusha-Main,Ren,0000,0000,0000,,Não é!
+Dialogue: 0,0:18:28.34,0:18:30.69,Yuusha-Main,Naofumi,0000,0000,0000,,Você vai usar uma habilidade aqui dentro?
+Dialogue: 0,0:18:34.57,0:18:38.60,Yuusha-Main,Ren,0000,0000,0000,,Eu vou lutar pela Myne...\NE por quem acredita em mim!
+Dialogue: 0,0:18:38.60,0:18:39.56,Yuusha-Main,Naofumi,0000,0000,0000,,Não faça isso!
+Dialogue: 0,0:18:39.56,0:18:41.04,Yuusha-Main,Ren,0000,0000,0000,,Corte de Meteoro!
+Dialogue: 0,0:18:45.59,0:18:47.03,Yuusha-Main,Raphtalia,0000,0000,0000,,Naofumi-sama!
+Dialogue: 0,0:18:49.74,0:18:50.91,Yuusha-Main,Crowd,0000,0000,0000,,Essa não!
+Dialogue: 0,0:18:56.13,0:18:57.22,Yuusha-Main,Ren,0000,0000,0000,,Impossível!
+Dialogue: 0,0:18:57.22,0:18:59.72,Yuusha-Main,Myne,0000,0000,0000,,Ren-sama, vamos recuar!
+Dialogue: 0,0:19:01.91,0:19:03.23,Yuusha-Main,Ren,0000,0000,0000,,É impossível!
+Dialogue: 0,0:19:03.23,0:19:04.79,Yuusha-Main,Ren,0000,0000,0000,,Você está trapaceando!
+Dialogue: 0,0:19:04.79,0:19:05.94,Yuusha-Main,Naofumi,0000,0000,0000,,Encare a realidade.
+Dialogue: 0,0:19:07.88,0:19:09.16,Yuusha-Main,Ren,0000,0000,0000,,Espada Ofuscante!
+Dialogue: 0,0:19:10.20,0:19:11.57,Yuusha-Main,Myne,0000,0000,0000,,Ren-sama!
+Dialogue: 0,0:19:14.00,0:19:15.79,Yuusha-Main,Myne,0000,0000,0000,,Me larga!
+Dialogue: 0,0:19:16.71,0:19:18.70,Yuusha-Main,Myne,0000,0000,0000,,Você me abandonou!
+Dialogue: 0,0:19:20.03,0:19:20.94,Yuusha-Main,Myne,0000,0000,0000,,Agora!
+Dialogue: 0,0:19:20.94,0:19:21.85,Yuusha-Main,Ren,0000,0000,0000,,Espada Portal!
+Dialogue: 0,0:19:31.88,0:19:33.76,Yuusha-Main,Naofumi,0000,0000,0000,,Você que o abandonou.
+Dialogue: 0,0:19:34.23,0:19:37.33,Yuusha-Main,Raphtalia,0000,0000,0000,,Naofumi-sama, você está bem?
+Dialogue: 0,0:19:37.33,0:19:39.64,Yuusha-Main,Naofumi,0000,0000,0000,,Sim. Eu estou.
+Dialogue: 0,0:19:40.27,0:19:43.03,Yuusha-Main-Top,Motoyasu,0000,0000,0000,,Por quê?\NPor que a Biscate e a Elena...?
+Dialogue: 0,0:19:40.74,0:19:43.77,Yuusha-Main,Naofumi,0000,0000,0000,,Motoyasu! Ei, Motoyasu!
+Dialogue: 0,0:19:43.03,0:19:44.50,Yuusha-Main-Top,Motoyasu,0000,0000,0000,,Eu confiei nelas...
+Dialogue: 0,0:19:44.50,0:19:45.60,Yuusha-Main,Motoyasu,0000,0000,0000,,Por que isso fica acontecendo?
+Dialogue: 0,0:19:45.60,0:19:47.86,Yuusha-Main,Motoyasu,0000,0000,0000,,O povo da cidade é tão frio comigo...\NEstou cansado.
+Dialogue: 0,0:19:48.41,0:19:50.47,Yuusha-Main-Top,Motoyasu,0000,0000,0000,,Nunca mais confiarei em mulher...
+Dialogue: 0,0:19:49.06,0:19:50.90,Yuusha-Main,Raphtalia,0000,0000,0000,,Será que ele está bem?
+Dialogue: 0,0:19:50.90,0:19:51.62,Yuusha-Main,Naofumi,0000,0000,0000,,Tô nem aí.
+Dialogue: 0,0:19:52.91,0:19:55.79,Yuusha-Main,Naofumi,0000,0000,0000,,Poderiam ver se há feridos?
+Dialogue: 0,0:19:57.43,0:19:58.88,Yuusha-Main,Naofumi,0000,0000,0000,,Estou cansado...
+Dialogue: 0,0:20:05.46,0:20:08.43,Yuusha-Main,Motoyasu,0000,0000,0000,,Por que só eu....?
+Dialogue: 0,0:20:09.35,0:20:13.78,Yuusha-Italics-Top,Filo,0000,0000,0000,,Quando der aquela vontade de chorar
+Dialogue: 0,0:20:09.70,0:20:12.00,Yuusha-Main,Motoyasu,0000,0000,0000,,Por que isso...?
+Dialogue: 0,0:20:12.88,0:20:15.19,Yuusha-Main,Motoyasu,0000,0000,0000,,Eu nunca mais quero\Nfalar com uma mulher...
+Dialogue: 0,0:20:13.78,0:20:19.56,Yuusha-Italics-Top,Filo,0000,0000,0000,,Lembre-se das nuvens fofinhas no céu!
+Dialogue: 0,0:20:19.56,0:20:25.07,Yuusha-Italics-Top,Filo,0000,0000,0000,,De como elas mudam sempre de forma!
+Dialogue: 0,0:20:25.07,0:20:28.54,Yuusha-Italics-Top,Filo,0000,0000,0000,,Ontem e agora são diferentes, não é?
+Dialogue: 0,0:20:28.54,0:20:31.12,Yuusha-Italics-Top,Filo,0000,0000,0000,,E amanhã então?
+Dialogue: 0,0:20:31.12,0:20:37.00,Yuusha-Italics-Top,Filo,0000,0000,0000,,Tudo bem se nada for do seu jeito
+Dialogue: 0,0:20:37.00,0:20:45.84,Yuusha-Italics-Top,Filo,0000,0000,0000,,Tenho certeza que as coisas são importantes\Ndesde que você queira ficar grande e forte.
+Dialogue: 0,0:20:46.38,0:20:49.53,Yuusha-Italics-Top,Filo,0000,0000,0000,,Então levante a cabeça!
+Dialogue: 0,0:20:51.27,0:20:57.85,Yuusha-Italics-Top,Filo,0000,0000,0000,,Eu vou colocar um monte de\Nbrilho numa caixa e te dar
+Dialogue: 0,0:20:57.85,0:21:03.90,Yuusha-Italics-Top,Filo,0000,0000,0000,,Vou amarrar com um laço especial
+Dialogue: 0,0:21:03.90,0:21:09.58,Yuusha-Italics-Top,Filo,0000,0000,0000,,Um vento irá soprar todos\Nos seus problemas embora
+Dialogue: 0,0:21:09.58,0:21:15.09,Yuusha-Italics-Top,Filo,0000,0000,0000,,Então aguente firme e fique perto de mim
+Dialogue: 0,0:21:15.09,0:21:17.91,Yuusha-Italics-Top,Filo,0000,0000,0000,,Vamos, pegue minha mão!
+Dialogue: 0,0:21:17.91,0:21:18.55,Yuusha-Italics-Top,Filo,0000,0000,0000,,E aperte!
+Dialogue: 0,0:21:18.86,0:21:20.02,Yuusha-Main,Motoyasu,0000,0000,0000,,Filo-chan...
+Dialogue: 0,0:21:21.98,0:21:24.25,Yuusha-Main,Raphtalia,0000,0000,0000,,Naofumi-sama, que isso?
+Dialogue: 0,0:21:24.25,0:21:27.38,Yuusha-Main,Naofumi,0000,0000,0000,,Acho que isso é algo de quando\Nela era uma fada cantarolante.
+Dialogue: 0,0:21:34.86,0:21:37.94,Yuusha-Main,Filo,0000,0000,0000,,Coma isto e fique bem!
+Dialogue: 0,0:21:42.81,0:21:44.10,Yuusha-Main,Motoyasu,0000,0000,0000,,Filo-chan!
+Dialogue: 0,0:21:44.40,0:21:48.07,Yuusha-Main,Motoyasu,0000,0000,0000,,Filo-chan!
+Dialogue: 0,0:21:52.79,0:21:54.03,Yuusha-Main,Naofumi,0000,0000,0000,,Motoyasu...
+Dialogue: 0,0:21:54.03,0:21:56.13,Yuusha-Main,Naofumi,0000,0000,0000,,Estou feliz que tenha melhorado.
+Dialogue: 0,0:21:56.13,0:22:00.84,Yuusha-Main,Naofumi,0000,0000,0000,,Acredite no método que te passei e fique forte.\NTrabalhe para se preparar para a luta.
+Dialogue: 0,0:22:00.84,0:22:02.09,Yuusha-Main,Motoyasu,0000,0000,0000,,Entendido!
+Dialogue: 0,0:22:04.34,0:22:10.35,Yuusha-Italics-Top,Filo,0000,0000,0000,,Se sua barriga ficar cheinha
+Dialogue: 0,0:22:07.66,0:22:09.29,Yuusha-Main,Naofumi,0000,0000,0000,,Isso é tudo?
+Dialogue: 0,0:22:09.29,0:22:11.10,Yuusha-Main,Raphtalia,0000,0000,0000,,E o Herói de Lança?
+Dialogue: 0,0:22:10.35,0:22:15.81,Yuusha-Italics-Top,Filo,0000,0000,0000,,As lágrimas não terão tempo de sair
+Dialogue: 0,0:22:11.10,0:22:14.11,Yuusha-Main,Naofumi,0000,0000,0000,,Pelo jeito, não dá para levá-lo conosco.
+Dialogue: 0,0:22:14.11,0:22:16.78,Yuusha-Main,Naofumi,0000,0000,0000,,Eu vou explicar a situação para a\Nrainha e voltar para o meu vilarejo.
+Dialogue: 0,0:22:15.81,0:22:21.53,Yuusha-Italics-Top,Filo,0000,0000,0000,,Pode ser aos poucos, sem pressa
+Dialogue: 0,0:22:18.28,0:22:21.51,Yuusha-Main,Filo,0000,0000,0000,,Eu quero voltar logo...
+Dialogue: 0,0:22:21.53,0:22:27.62,Yuusha-Italics-Top,Filo,0000,0000,0000,,Com certeza a felicidade virá, devagar
+Dialogue: 0,0:22:22.98,0:22:25.22,Yuusha-Main,Motoyasu,0000,0000,0000,,Bom dia, sogro!
+Dialogue: 0,0:22:28.66,0:22:32.91,Yuusha-Italics-Top,Filo,0000,0000,0000,,Resguardar.\NNão é uma boa ideia? Eu acho!
+Dialogue: 0,0:22:30.65,0:22:32.13,Yuusha-Main,Naofumi,0000,0000,0000,,"Sogro"?
+Dialogue: 0,0:22:32.13,0:22:32.92,Yuusha-Main,Motoyasu,0000,0000,0000,,Sim.
+Dialogue: 0,0:22:33.54,0:22:39.59,Yuusha-Italics-Top,Filo,0000,0000,0000,,Se ficar fofinho e abraçar agora
+Dialogue: 0,0:22:35.25,0:22:39.53,Yuusha-Main,Motoyasu,0000,0000,0000,,Sua filha me salvou e notei\Nque era amor verdadeiro!
+Dialogue: 0,0:22:39.53,0:22:43.00,Yuusha-Main,Motoyasu,0000,0000,0000,,Eu prometo fazê-la feliz,\Nmesmo depois de renascer muitas vezes!
+Dialogue: 0,0:22:39.59,0:22:45.47,Yuusha-Italics-Top,Filo,0000,0000,0000,,Você vai ficar quentinho e ficará bem
+Dialogue: 0,0:22:44.12,0:22:45.97,Yuusha-Main,Motoyasu,0000,0000,0000,,Por favor, entregue-me sua filha!
+Dialogue: 0,0:22:45.47,0:22:51.18,Yuusha-Italics-Top,Filo,0000,0000,0000,,Vamos ter uma aventura empolgante
+Dialogue: 0,0:22:51.18,0:22:55.44,Yuusha-Italics-Top,Filo,0000,0000,0000,,Se você se cercar de coisas legais,\Nconseguirá seguir em frente
+Dialogue: 0,0:22:52.17,0:22:55.88,Yuusha-Main,Motoyasu,0000,0000,0000,,Vamos ser felizes juntos, Filo-tan!
+Dialogue: 0,0:22:55.44,0:22:59.44,Yuusha-Italics-Top,Filo,0000,0000,0000,,Eu vou colocar um monte de\Nbrilho numa caixa e te dar
+Dialogue: 0,0:22:55.88,0:22:57.25,Yuusha-Main,Filo,0000,0000,0000,,Não!
+Dialogue: 0,0:22:59.33,0:23:01.11,Yuusha-Main,Raphtalia,0000,0000,0000,,Pare com isso!
+Dialogue: 0,0:22:59.44,0:23:06.32,Yuusha-Italics-Top,Filo,0000,0000,0000,,Vamos brilhar e sorrir!
+Dialogue: 0,0:23:01.44,0:23:03.94,Yuusha-Main,Motoyasu,0000,0000,0000,,Não me atrapalhe, sua porca-guaxinim!
+Dialogue: 0,0:23:07.15,0:23:08.36,Yuusha-Main,Raphtalia,0000,0000,0000,,"Porca"?
+Dialogue: 0,0:23:10.34,0:23:12.35,Yuusha-Main,Raphtalia,0000,0000,0000,,Vamos embora agora.
+Dialogue: 0,0:23:11.87,0:23:18.75,Yuusha-Italics-Top,Filo,0000,0000,0000,,Vamos, pegue minha mão!
+Dialogue: 0,0:23:12.35,0:23:13.87,Yuusha-Main,Naofumi,0000,0000,0000,,T-Tá...
+Dialogue: 0,0:23:21.63,0:23:23.78,Yuusha-Main,Motoyasu,0000,0000,0000,,Filo-tan! Filo-tan!
+Dialogue: 0,0:23:21.63,0:23:26.47,Yuusha-Italics-Top,Filo,0000,0000,0000,,E aperte!
+Dialogue: 0,0:23:23.78,0:23:25.45,Yuusha-Main,Motoyasu,0000,0000,0000,,Não me abandone!
+Dialogue: 0,0:23:25.96,0:23:32.68,Yuusha-Main,Motoyasu,0000,0000,0000,,Filo-tan!
+Dialogue: 0,0:23:36.18,0:23:39.93,sign_81788_789_Walking_Over_Cor,Sign,0000,0000,0000,,{\fad(356,1)\bord0}Cada um dos Caminhos
+

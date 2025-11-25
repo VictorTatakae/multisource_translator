@@ -1,0 +1,299 @@
+[Script Info]
+Title: [Erai-raws] Deutsch
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial Bold,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Internal,Arial Bold Italic,23,&H00FFFFFF,&H000000FF,&H001E0200,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Flashback,Arial Bold,23,&H00F7ECEB,&H000000FF,&H004D0701,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Overlap,Arial Bold,23,&H00F3EDE3,&H000000FF,&H00362B17,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: EpTitle(blur2),Georgia,17,&H00FFFFFF,&H000000FF,&H78000000,&H00000000,0,0,0,0,115,115,0,0,1,1,0,7,0085,0000,0050,1
+Style: Next,Georgia,17,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,115,115,0,0,1,0,0,8,0000,0000,0205,1
+Style: sign_10816_114_Heiltrankverst__(fad250;0),Arial,11,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,115,115,0,0,1,0,0,2,0000,0000,0173,1
+Style: Top,Arial Bold,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0000,0000,0020,1
+Style: type,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:13.95,0:00:19.33,Default,,0000,0000,0000,,Eure Majestät. Bitte entschuldigt,\Naber müsst Ihr wirklich selbst eingreifen?
+Dialogue: 0,0:00:19.79,0:00:24.62,Default,,0000,0000,0000,,Das Königreich, nein, die gesamte Welt,\Nist in höchster Gefahr.
+Dialogue: 0,0:00:24.62,0:00:29.71,Default,,0000,0000,0000,,Ich bin noch nicht so alt, dass ich einfach\Nnur in Sicherheit auf die Berichte warte.
+Dialogue: 0,0:00:29.71,0:00:30.42,Default,,0000,0000,0000,,Wie Ihr wünscht.
+Dialogue: 0,0:00:31.51,0:00:33.30,Default,,0000,0000,0000,,Entschuldigt die Umstände.
+Dialogue: 0,0:00:33.55,0:00:36.89,Default,,0000,0000,0000,,Schon gut.\NWir würden es niemals infrage stellen.
+Dialogue: 0,0:00:55.20,0:00:59.58,Default,,0000,0000,0000,,Wir werden nun ausrücken, um den Verräter,\Nden Papst der Drei-Helden-Kirche
+Dialogue: 0,0:00:59.58,0:01:03.29,Default,,0000,0000,0000,,Bisca T. Balmus, und seine\NAnhänger zu bestrafen.
+Dialogue: 0,0:01:03.58,0:01:04.79,Default,,0000,0000,0000,,Jawohl!
+Dialogue: 0,0:01:04.79,0:01:08.00,Default,,0000,0000,0000,,Wir brechen sofort auf!\NDie Kavallerie rückt vor!
+Dialogue: 0,0:01:11.75,0:01:16.43,Default,,0000,0000,0000,,Bitte haltet durch, Held des Schilds …
+Dialogue: 0,0:01:16.43,0:01:17.43,Default,,0000,0000,0000,,und Melty.
+Dialogue: 0,0:01:24.27,0:01:30.19,EpTitle(blur2),,0000,0000,0000,,{\blur2\fad(950,0)}Der Kampf von Gut gegen Böse
+Dialogue: 0,0:01:36.15,0:01:39.12,Default,,0000,0000,0000,,Mächtige Mehrzaubererverteidigungsmagie:
+Dialogue: 0,0:01:39.70,0:01:41.78,Default,,0000,0000,0000,,Kathedrale!
+Dialogue: 0,0:02:13.65,0:02:15.11,Default,,0000,0000,0000,,Blitzschlagklinge!
+Dialogue: 0,0:02:15.11,0:02:16.57,Default,,0000,0000,0000,,Thunder Shoot!
+Dialogue: 0,0:02:21.78,0:02:23.49,Default,,0000,0000,0000,,Filo! Raphtalia!
+Dialogue: 0,0:02:23.49,0:02:24.16,Overlap,,0000,0000,0000,,Jawohl!
+Dialogue: 0,0:02:23.49,0:02:24.87,Default,,0000,0000,0000,,Ja!
+Dialogue: 0,0:02:29.08,0:02:31.00,Default,,0000,0000,0000,,High Quick!
+Dialogue: 0,0:02:41.80,0:02:43.60,Default,,0000,0000,0000,,Heile mein Ziel!
+Dialogue: 0,0:02:43.60,0:02:45.56,Default,,0000,0000,0000,,Zweit Heal!
+Dialogue: 0,0:02:52.02,0:02:54.02,Default,,0000,0000,0000,,Filo, direkt noch mal!
+Dialogue: 0,0:02:54.02,0:02:55.27,Default,,0000,0000,0000,,Ja!
+Dialogue: 0,0:02:55.27,0:02:56.28,Default,,0000,0000,0000,,Motoyasu kommt mit!
+Dialogue: 0,0:02:56.78,0:02:57.65,Default,,0000,0000,0000,,Was?!
+Dialogue: 0,0:02:58.49,0:02:59.90,Default,,0000,0000,0000,,Herr Motoyasu!
+Dialogue: 0,0:02:59.90,0:03:02.11,Default,,0000,0000,0000,,Zweit Aqua Shell!
+Dialogue: 0,0:03:05.91,0:03:07.95,Default,,0000,0000,0000,,Schwester, konzentrier dich!
+Dialogue: 0,0:03:08.83,0:03:12.08,Default,,0000,0000,0000,,Motoyasu, greif mich an,\Nsobald wir in der Nähe des Papstes sind!
+Dialogue: 0,0:03:12.08,0:03:14.29,Default,,0000,0000,0000,,Was?! Wie bitte?!
+Dialogue: 0,0:03:17.63,0:03:18.34,Default,,0000,0000,0000,,Jetzt!
+Dialogue: 0,0:03:18.34,0:03:19.84,Default,,0000,0000,0000,,Ich mach ja schon!
+Dialogue: 0,0:03:22.76,0:03:25.55,Default,,0000,0000,0000,,Nimm das!
+Dialogue: 0,0:03:37.02,0:03:39.07,Default,,0000,0000,0000,,Der Fluch wurde im\NHandumdrehen abgewehrt?!
+Dialogue: 0,0:03:39.07,0:03:42.82,Default,,0000,0000,0000,,Innerhalb dieser Kathedrale\Nsind Flüche sinnlos.
+Dialogue: 0,0:03:42.82,0:03:48.16,Default,,0000,0000,0000,,Denn wir befinden uns auf heiligem Land,\Ndas von Gott gesegnet wurde.
+Dialogue: 0,0:03:56.75,0:03:58.34,Default,,0000,0000,0000,,Wie kann der so stark sein?
+Dialogue: 0,0:03:59.55,0:04:01.55,Default,,0000,0000,0000,,Hörst du mich, Bischof?
+Dialogue: 0,0:04:02.26,0:04:07.26,Default,,0000,0000,0000,,Um die Macht Gottes zu demonstrieren,\Nsind noch mehr Gebete vonnöten.
+Dialogue: 0,0:04:07.55,0:04:10.35,Default,,0000,0000,0000,,Aber schon etwa\Nein Drittel von uns sind
+Dialogue: 0,0:04:10.35,0:04:12.73,Default,,0000,0000,0000,,am Ende ihrer magischen\NKräfte angekommen …
+Dialogue: 0,0:04:13.14,0:04:16.48,Default,,0000,0000,0000,,Wenn sie weitermachen,\Nbegeben sie sich womöglich in Lebensgefahr.
+Dialogue: 0,0:04:16.48,0:04:18.48,Default,,0000,0000,0000,,Und damit gibt es ein Problem?
+Dialogue: 0,0:04:19.61,0:04:22.74,Default,,0000,0000,0000,,Das hier ist ein Kampf\Nzwischen Gott und dem Teufel.
+Dialogue: 0,0:04:22.74,0:04:26.70,Default,,0000,0000,0000,,Hier als Märtyrer zu sterben,\Nist doch für einen wahren Gläubigen
+Dialogue: 0,0:04:26.70,0:04:30.24,Default,,0000,0000,0000,,der Drei-Helden-Kirche\Ndie größte aller Ehren.
+Dialogue: 0,0:04:30.24,0:04:31.91,Default,,0000,0000,0000,,Es ist, wie Sie sagen.
+Dialogue: 0,0:04:33.54,0:04:37.58,Default,,0000,0000,0000,,Werte Gläubige! Richtet noch\Nmehr Gebete auf unseren Papst!
+Dialogue: 0,0:04:39.04,0:04:43.76,Default,,0000,0000,0000,,So etwas von denen zu verlangen,\Ndie an einen glauben …
+Dialogue: 0,0:04:43.76,0:04:47.14,Default,,0000,0000,0000,,Aber sie werden ihm\Nsicher Gefolgschaft leisten.
+Dialogue: 0,0:04:47.14,0:04:51.31,Default,,0000,0000,0000,,Genau, wir sind ein Körper\Nund eine Seele.
+Dialogue: 0,0:04:51.31,0:04:52.98,Default,,0000,0000,0000,,Mit der Kraft ihrer Gebete
+Dialogue: 0,0:04:52.98,0:04:56.15,Default,,0000,0000,0000,,und dem mächtigsten\NAngriff der heiligen Waffe
+Dialogue: 0,0:04:56.15,0:05:00.15,Default,,0000,0000,0000,,werde ich euch alle\Nvollständig exorzieren.
+Dialogue: 0,0:05:00.65,0:05:04.70,Default,,0000,0000,0000,,Das ist die höchste Gnade,\Ndie Gott spenden kann.
+Dialogue: 0,0:05:06.03,0:05:08.57,Default,,0000,0000,0000,,Das stinkt nach Ärger.
+Dialogue: 0,0:05:08.57,0:05:10.33,Default,,0000,0000,0000,,Er sammelt magische Kraft.
+Dialogue: 0,0:05:10.91,0:05:14.79,Default,,0000,0000,0000,,Wenn sie sich bis zur Decke aufstaut, …
+Dialogue: 0,0:05:14.79,0:05:17.75,Default,,0000,0000,0000,,wird wohl ein mächtiger\NAngriff folgen, oder?
+Dialogue: 0,0:05:17.75,0:05:21.42,Default,,0000,0000,0000,,Du, kannst du nicht irgendwas\Nmit deinem Schild ausrichten?
+Dialogue: 0,0:05:21.42,0:05:22.46,Default,,0000,0000,0000,,Hm?
+Dialogue: 0,0:05:22.46,0:05:25.72,Default,,0000,0000,0000,,Na ja, dein Schild ist\Ndoch fast wie ein Cheat.
+Dialogue: 0,0:05:25.72,0:05:27.13,Default,,0000,0000,0000,,Nun hör mal …
+Dialogue: 0,0:05:27.13,0:05:27.93,Default,,0000,0000,0000,,Er hat recht.
+Dialogue: 0,0:05:29.14,0:05:32.77,Default,,0000,0000,0000,,Dass du wie wir kämpfen kannst,\Nobwohl dein Level niedriger ist,
+Dialogue: 0,0:05:32.77,0:05:34.52,Default,,0000,0000,0000,,liegt doch am Schild, oder?
+Dialogue: 0,0:05:34.52,0:05:38.40,Internal,,0000,0000,0000,,Ihr wisst einfach nur nicht,\Nwie ihr eure Waffen verwenden müsst.
+Dialogue: 0,0:05:38.40,0:05:40.65,Default,,0000,0000,0000,,Hat der nicht noch\Nirgendwelche speziellen Skills?
+Dialogue: 0,0:05:40.65,0:05:42.36,Default,,0000,0000,0000,,Als ob der so was hätte …
+Dialogue: 0,0:05:45.89,0:05:46.94,Internal,,0000,0000,0000,,Was ist los?
+Dialogue: 0,0:05:50.82,0:05:53.54,Flashback,,0000,0000,0000,,Die Kraft der Curse Series\Nist eine verfluchte Kraft.
+Dialogue: 0,0:05:54.33,0:05:56.54,Flashback,,0000,0000,0000,,Bitte verwende sie nicht weiter.
+Dialogue: 0,0:05:57.41,0:05:58.50,Default,,0000,0000,0000,,Naofumi?
+Dialogue: 0,0:06:04.63,0:06:08.13,Default,,0000,0000,0000,,Es ist mit einem hohen Risiko verbunden,\Naber ich kann das hier machen.
+Dialogue: 0,0:06:08.13,0:06:09.84,Default,,0000,0000,0000,,Wusst ich’s doch!
+Dialogue: 0,0:06:11.30,0:06:13.47,Default,,0000,0000,0000,,Du willst wieder diese Kraft …
+Dialogue: 0,0:06:15.72,0:06:19.31,Default,,0000,0000,0000,,Letztes Mal hat es auch geklappt.\NAuch diesmal komme ich wieder zurück.
+Dialogue: 0,0:06:20.06,0:06:22.73,Default,,0000,0000,0000,,Ja. Ich glaube an dich.
+Dialogue: 0,0:06:22.73,0:06:24.11,Default,,0000,0000,0000,,Ich auch!
+Dialogue: 0,0:06:37.54,0:06:42.13,Default,,0000,0000,0000,,Meine Fesseln zu lösen,\Nwar die richtige Wahl.
+Dialogue: 0,0:06:50.51,0:06:54.97,Default,,0000,0000,0000,,Lass deinem Zorn freien Lauf\Nund du wirst nicht mehr leiden.
+Dialogue: 0,0:06:55.93,0:06:58.18,Default,,0000,0000,0000,,Kannst du … knicken!
+Dialogue: 0,0:07:06.48,0:07:12.32,Default,,0000,0000,0000,,Dein Zorn wird mich\Nnicht übermannen!
+Dialogue: 0,0:07:12.32,0:07:17.20,Default,,0000,0000,0000,,Dieser Zorn ist nicht nur der meine,\Nder eines Drachens,
+Dialogue: 0,0:07:17.20,0:07:20.75,Default,,0000,0000,0000,,Er kommt aus deinem\Neigenen Herzen!
+Dialogue: 0,0:07:20.75,0:07:21.75,Default,,0000,0000,0000,,Wie bitte?
+Dialogue: 0,0:07:30.13,0:07:32.18,Default,,0000,0000,0000,,Der Zorn, weil du\Nhintergangen wurdest.
+Dialogue: 0,0:07:33.64,0:07:37.60,Default,,0000,0000,0000,,Der Zorn über die Scham\Nund Erniedrigung.
+Dialogue: 0,0:07:39.56,0:07:45.56,Default,,0000,0000,0000,,Der Zorn darüber, dass du einseitig verfolgt\Nwurdest und dich nie verteidigen konntest.
+Dialogue: 0,0:07:45.98,0:07:49.53,Default,,0000,0000,0000,,Das ist alles dein Zorn.
+Dialogue: 0,0:07:49.53,0:07:51.78,Default,,0000,0000,0000,,Mein …
+Dialogue: 0,0:07:51.78,0:07:57.12,Default,,0000,0000,0000,,Lass deinen angestauten\NZorn und Hass raus!
+Dialogue: 0,0:07:57.12,0:07:58.49,Default,,0000,0000,0000,,Alles …
+Dialogue: 0,0:08:00.70,0:08:04.83,Default,,0000,0000,0000,,Verwende allen Zorn,\Nden du angesammelt hast!
+Dialogue: 0,0:08:04.83,0:08:08.13,Default,,0000,0000,0000,,Ich werde dir die nötige Kraft geben!
+Dialogue: 0,0:08:08.13,0:08:09.71,Default,,0000,0000,0000,,Die Kraft …
+Dialogue: 0,0:08:11.09,0:08:15.76,Default,,0000,0000,0000,,Nein. Ich darf mich nicht von\Nihm einlullen lassen. Diese Kraft ist …
+Dialogue: 0,0:08:15.76,0:08:17.89,Default,,0000,0000,0000,,Sie schmeckt süß, oder?
+Dialogue: 0,0:08:19.89,0:08:22.18,Default,,0000,0000,0000,,Mit der Kraft der Flammen\Nund des Fluches
+Dialogue: 0,0:08:22.18,0:08:26.90,Default,,0000,0000,0000,,könntest du alle deine Feinde in die\NKnie zwingen und sie in den Staub drücken.
+Dialogue: 0,0:08:27.31,0:08:31.90,Default,,0000,0000,0000,,Ein gutes Gefühl, oder nicht?\NEin erfüllendes Gefühl, oder nicht?
+Dialogue: 0,0:08:32.82,0:08:34.11,Default,,0000,0000,0000,,Das ist …
+Dialogue: 0,0:08:35.36,0:08:38.33,Default,,0000,0000,0000,,Zeige deinen Zorn!\NVerlange nach mehr Kraft!
+Dialogue: 0,0:08:38.33,0:08:41.83,Default,,0000,0000,0000,,Und dann lege alles\Nin Schutt und Asche!
+Dialogue: 0,0:08:42.58,0:08:44.04,Default,,0000,0000,0000,,Alles …
+Dialogue: 0,0:08:45.75,0:08:47.46,Default,,0000,0000,0000,,in Schutt und Asche legen?!
+Dialogue: 0,0:08:49.13,0:08:52.38,Default,,0000,0000,0000,,Gut so! Gut so, Menschlein!
+Dialogue: 0,0:08:52.38,0:08:56.55,Default,,0000,0000,0000,,Dein Zorn stellst selbst\Nden meinen in den Schatten.
+Dialogue: 0,0:09:06.14,0:09:08.61,Default,,0000,0000,0000,,Hey, Naofumi?!
+Dialogue: 0,0:09:08.61,0:09:12.19,Default,,0000,0000,0000,,Der ist doch jetzt nicht wirklich\Nzum Teufel des Schilds geworden, oder?
+Dialogue: 0,0:09:14.65,0:09:15.90,Default,,0000,0000,0000,,Meister Naofumi!
+Dialogue: 0,0:09:23.66,0:09:24.96,Default,,0000,0000,0000,,Ich werde alles niederbrennen.
+Dialogue: 0,0:09:26.62,0:09:29.13,Default,,0000,0000,0000,,Wenn ich alles niederbrenne, ist es vorbei.
+Dialogue: 0,0:09:29.13,0:09:30.34,Default,,0000,0000,0000,,Meister Naofumi!
+Dialogue: 0,0:09:30.71,0:09:35.13,Default,,0000,0000,0000,,Ich kann meinem Zorn freien Lauf lassen\Nund einfach alles zerstören.
+Dialogue: 0,0:09:35.13,0:09:36.80,Default,,0000,0000,0000,,Meister!
+Dialogue: 0,0:09:36.80,0:09:41.68,Default,,0000,0000,0000,,Ich habe nun diese Kraft.\NIch werde sie benutzen, um …
+Dialogue: 0,0:09:41.68,0:09:43.18,Default,,0000,0000,0000,,Naofumi!
+Dialogue: 0,0:09:50.44,0:09:54.36,Default,,0000,0000,0000,,Ihr nervt! Kommt mir nicht in die Quere!
+Dialogue: 0,0:09:54.36,0:09:57.65,Default,,0000,0000,0000,,Hasst du wirklich alles, Meister?
+Dialogue: 0,0:09:59.11,0:10:01.53,Default,,0000,0000,0000,,Woher kommt diese Stimme?
+Dialogue: 0,0:10:02.08,0:10:05.83,Default,,0000,0000,0000,,War unsere Reise etwa sinnlos?
+Dialogue: 0,0:10:05.83,0:10:07.12,Default,,0000,0000,0000,,Reise?
+Dialogue: 0,0:10:09.04,0:10:11.67,Default,,0000,0000,0000,,Am Anfang hatte ich wirklich Angst.
+Dialogue: 0,0:10:11.67,0:10:15.13,Default,,0000,0000,0000,,Ich dachte, dass du mich auch\Nnur wie ein Ding behandeln würdest.
+Dialogue: 0,0:10:15.92,0:10:19.26,Default,,0000,0000,0000,,Aber du warst nett zu mir\Nund hast dich um mich gekümmert.
+Dialogue: 0,0:10:19.76,0:10:22.26,Default,,0000,0000,0000,,Du hast mich in allen\NLagen beschützt.
+Dialogue: 0,0:10:22.26,0:10:25.14,Default,,0000,0000,0000,,Deswegen habe ich geschworen,\Nbei dir zu bleiben.
+Dialogue: 0,0:10:25.14,0:10:30.60,Default,,0000,0000,0000,,Du hast mich von Geburt\Nan aufgezogen, Meister.
+Dialogue: 0,0:10:31.15,0:10:35.86,Default,,0000,0000,0000,,Du hast mir den Wagen und all die anderen\Nschönen Sachen in meinem Leben gegeben.
+Dialogue: 0,0:10:35.86,0:10:39.61,Default,,0000,0000,0000,,Du hast mir alles gegeben, was ich liebe.
+Dialogue: 0,0:10:42.12,0:10:46.20,Default,,0000,0000,0000,,Du bist stur, hörst nicht auf mich\Nund machst dich dauernd über mich lustig.
+Dialogue: 0,0:10:46.20,0:10:49.62,Default,,0000,0000,0000,,Aber du hast mich\Nwie versprochen beschützt
+Dialogue: 0,0:10:49.62,0:10:54.46,Default,,0000,0000,0000,,und behandelst mich als Menschen\Nund nicht nur als Prinzessin.
+Dialogue: 0,0:10:54.46,0:10:55.75,Default,,0000,0000,0000,,Das hat mich sehr erfreut.
+Dialogue: 0,0:11:01.22,0:11:04.43,Default,,0000,0000,0000,,Stimmt. Ich war auf Reisen.
+Dialogue: 0,0:11:05.26,0:11:09.89,Default,,0000,0000,0000,,Mit meinen Kameraden, die mir wichtig sind\Nund denen ich Schutz versprochen habe.
+Dialogue: 0,0:11:11.40,0:11:16.44,Default,,0000,0000,0000,,Du bist immer so mürrisch\Nund man weiß nicht, was du gerade denkst.
+Dialogue: 0,0:11:16.44,0:11:21.28,Default,,0000,0000,0000,,Aber wir merken ganz genau,\Ndass wir dir wichtig sind.
+Dialogue: 0,0:11:21.95,0:11:24.45,Default,,0000,0000,0000,,Ich liebe dich, Meister.
+Dialogue: 0,0:11:24.45,0:11:28.95,Default,,0000,0000,0000,,Also werde ich all deine\Nschlechten Gefühle auffressen.
+Dialogue: 0,0:11:30.33,0:11:33.92,Default,,0000,0000,0000,,Ich werde meinen Teil deines\NSchmerzes auf mich nehmen.
+Dialogue: 0,0:11:34.71,0:11:38.59,Default,,0000,0000,0000,,Ich werde deinen Kummer\Nvon dir abschlagen.
+Dialogue: 0,0:11:38.59,0:11:41.13,Default,,0000,0000,0000,,Denn ich bin dein Schwert!
+Dialogue: 0,0:11:51.06,0:11:53.02,Default,,0000,0000,0000,,Meister Naofumi!
+Dialogue: 0,0:11:55.98,0:11:57.27,Default,,0000,0000,0000,,Mädels …
+Dialogue: 0,0:11:58.07,0:12:01.45,Default,,0000,0000,0000,,So ein Glück.\NDu bist wieder zurück.
+Dialogue: 0,0:12:01.45,0:12:03.41,Default,,0000,0000,0000,,Meister …
+Dialogue: 0,0:12:03.41,0:12:06.87,Default,,0000,0000,0000,,Bereite uns bitte nicht noch mehr Kummer.
+Dialogue: 0,0:12:07.37,0:12:09.91,Default,,0000,0000,0000,,Entschuldigt.\NIch habe euch schon wieder …
+Dialogue: 0,0:12:09.91,0:12:11.33,Default,,0000,0000,0000,,Du hast die richtige Wahl getroffen.
+Dialogue: 0,0:12:12.96,0:12:15.25,Default,,0000,0000,0000,,Der Weg, den du gewählt hast,
+Dialogue: 0,0:12:15.25,0:12:18.80,Default,,0000,0000,0000,,unsere Reise, war kein Fehler.
+Dialogue: 0,0:12:22.84,0:12:24.59,Default,,0000,0000,0000,,Raphtalia …
+Dialogue: 0,0:12:24.59,0:12:29.43,Default,,0000,0000,0000,,Also werde ich all deine schlechten\NGefühle auffressen. Egal welche.
+Dialogue: 0,0:12:29.93,0:12:31.02,Default,,0000,0000,0000,,Filo …
+Dialogue: 0,0:12:31.02,0:12:34.14,Default,,0000,0000,0000,,Da das geklärt ist,\Nsag uns jetzt, was zu tun ist.
+Dialogue: 0,0:12:34.14,0:12:36.56,Default,,0000,0000,0000,,Wir sind immer noch mitten im Kampf.
+Dialogue: 0,0:12:36.56,0:12:38.57,Default,,0000,0000,0000,,Ich weiß, Melty.
+Dialogue: 0,0:12:38.57,0:12:39.65,Default,,0000,0000,0000,,Ist alles in Ordnung?
+Dialogue: 0,0:12:40.86,0:12:43.95,Default,,0000,0000,0000,,Es scheint nicht der Berserkerzustand
+Dialogue: 0,0:12:43.95,0:12:46.41,Default,,0000,0000,0000,,wie während der letzten Welle zu sein.
+Dialogue: 0,0:12:46.41,0:12:48.12,Default,,0000,0000,0000,,Ich brauche eure Unterstützung.
+Dialogue: 0,0:12:48.12,0:12:49.66,Default,,0000,0000,0000,,Unterstützung?
+Dialogue: 0,0:12:49.66,0:12:50.74,Default,,0000,0000,0000,,Ich bitte darum.
+Dialogue: 0,0:12:52.08,0:12:56.00,Default,,0000,0000,0000,,Ich bin überrascht, dass solche Worte\Nüber deine Lippen kommen.
+Dialogue: 0,0:12:56.71,0:12:58.00,Default,,0000,0000,0000,,Können wir ihn schlagen?
+Dialogue: 0,0:12:58.00,0:13:01.00,Default,,0000,0000,0000,,Weiß ich nicht.\NAber den Versuch ist es wert.
+Dialogue: 0,0:13:02.34,0:13:05.97,Default,,0000,0000,0000,,Ich habe ja schon immer gesagt,\Ndass wir zusammenarbeiten sollten.
+Dialogue: 0,0:13:05.97,0:13:07.14,Default,,0000,0000,0000,,Motoyasu …
+Dialogue: 0,0:13:07.14,0:13:08.93,Default,,0000,0000,0000,,I-Ich …
+Dialogue: 0,0:13:11.10,0:13:13.64,Default,,0000,0000,0000,,Ist ja schon gut. Ich mach mit.
+Dialogue: 0,0:13:13.64,0:13:17.60,Default,,0000,0000,0000,,Wir müssen beweisen, dass Freundschaft\Nund starke Bande immer gewinnen werden.
+Dialogue: 0,0:13:23.03,0:13:27.99,Default,,0000,0000,0000,,Ihr scheint etwas auszuhecken, aber meine\NVorbereitungen sind abgeschlossen.
+Dialogue: 0,0:13:28.37,0:13:31.45,Default,,0000,0000,0000,,Es wird Zeit, Lebewohl zu sagen,\NTeufel des Schilds.
+Dialogue: 0,0:13:39.33,0:13:41.88,Default,,0000,0000,0000,,Obwohl du der Teufel des Schilds bist,
+Dialogue: 0,0:13:41.88,0:13:45.76,Default,,0000,0000,0000,,bin ich überrascht, dass du einen Angriff mit\Nvoller Kraft der Kathedrale abwehren konntest.
+Dialogue: 0,0:13:45.76,0:13:48.39,Default,,0000,0000,0000,,Für jede starke Kraft\Nmuss man einen Preis zahlen.
+Dialogue: 0,0:13:49.68,0:13:54.39,Default,,0000,0000,0000,,Wenn der Preis für die Kraft\Neures Gottes eure Gläubigen sind,
+Dialogue: 0,0:13:54.39,0:13:57.35,Default,,0000,0000,0000,,wird dein Leben nicht genug sein,\Num dafür zu zahlen!
+Dialogue: 0,0:13:59.40,0:14:01.23,Default,,0000,0000,0000,,Dieser Schild ist …
+Dialogue: 0,0:14:01.86,0:14:02.73,Default,,0000,0000,0000,,Los geht’s!
+Dialogue: 0,0:14:02.73,0:14:04.07,Default,,0000,0000,0000,,Jawohl!
+Dialogue: 0,0:14:04.07,0:14:05.28,Default,,0000,0000,0000,,Ja!
+Dialogue: 0,0:14:06.07,0:14:07.57,Default,,0000,0000,0000,,Thunder Shoot!
+Dialogue: 0,0:14:12.83,0:14:15.54,Default,,0000,0000,0000,,Weiter geht’s! Wind Arrow!
+Dialogue: 0,0:14:18.12,0:14:19.88,Default,,0000,0000,0000,,Zweit Aqua Shot!
+Dialogue: 0,0:14:19.88,0:14:22.09,Default,,0000,0000,0000,,Zweit Air Shot!
+Dialogue: 0,0:14:22.09,0:14:23.67,Default,,0000,0000,0000,,Gebt ihm keine Chance,\Nsich zu erholen!
+Dialogue: 0,0:14:26.21,0:14:27.97,Default,,0000,0000,0000,,High Quick!
+Dialogue: 0,0:14:31.01,0:14:32.43,Default,,0000,0000,0000,,Das wird nicht wieder funktionieren!
+Dialogue: 0,0:14:33.14,0:14:34.72,Default,,0000,0000,0000,,Wir sind die Ablenkung!
+Dialogue: 0,0:14:36.89,0:14:38.44,Default,,0000,0000,0000,,Meteorklinge!
+Dialogue: 0,0:14:42.61,0:14:45.86,Default,,0000,0000,0000,,Ren und Raphtalia, ihr schränkt\Nim Nahkampf sein Sichtfeld ein.
+Dialogue: 0,0:14:45.86,0:14:47.53,Default,,0000,0000,0000,,Währenddessen …
+Dialogue: 0,0:14:47.53,0:14:49.32,Default,,0000,0000,0000,,Zweit Power!
+Dialogue: 0,0:14:51.41,0:14:55.04,Default,,0000,0000,0000,,Ich muss mich von Naofumi\Nherumkommandieren lassen. Verdammt!
+Dialogue: 0,0:14:55.99,0:14:58.62,Default,,0000,0000,0000,,Friss meinen Zorn!
+Dialogue: 0,0:14:58.62,0:15:00.33,Default,,0000,0000,0000,,Erst Javelin!
+Dialogue: 0,0:15:08.34,0:15:11.76,Default,,0000,0000,0000,,Freundschaft und starke Bande\Ngewinnen immer, was?
+Dialogue: 0,0:15:11.76,0:15:15.35,Default,,0000,0000,0000,,Sei still! Jetzt mach ihn endlich platt!
+Dialogue: 0,0:15:16.81,0:15:20.69,Default,,0000,0000,0000,,Die heilige Flamme wird\Neuch restlos exorzieren!
+Dialogue: 0,0:15:20.69,0:15:22.69,Default,,0000,0000,0000,,Phoenix Blade!
+Dialogue: 0,0:15:29.57,0:15:33.07,Default,,0000,0000,0000,,Wir, Filo und der Held des Schilds,\Nals Quelle deiner Kraft, befehlen dir:
+Dialogue: 0,0:15:33.07,0:15:37.54,Default,,0000,0000,0000,,Entschlüssle die Naturgesetze,\Nfriss die Flammen und gib mir die Macht!
+Dialogue: 0,0:15:38.20,0:15:41.12,Default,,0000,0000,0000,,Wrath Fire!
+Dialogue: 0,0:15:53.55,0:15:54.93,Default,,0000,0000,0000,,Das war’s!
+Dialogue: 0,0:15:54.93,0:15:56.30,Default,,0000,0000,0000,,Alle gemeinsam!
+Dialogue: 0,0:15:56.30,0:15:57.06,Default,,0000,0000,0000,,Ja!
+Dialogue: 0,0:16:00.31,0:16:02.98,Default,,0000,0000,0000,,Hey, Moment! Da ist irgendwas!
+Dialogue: 0,0:16:02.98,0:16:04.69,Default,,0000,0000,0000,,Chaosspeer!
+Dialogue: 0,0:16:04.69,0:16:07.32,Default,,0000,0000,0000,,Zustand der Leere.
+Dialogue: 0,0:16:08.65,0:16:09.90,Default,,0000,0000,0000,,Wie bitte?!
+Dialogue: 0,0:16:14.45,0:16:15.53,Default,,0000,0000,0000,,Motoyasu!
+Dialogue: 0,0:16:21.45,0:16:25.67,Default,,0000,0000,0000,,D-Das ist einer der fortgeschrittenen\NSpeer-Skills. Ein Konter.
+Dialogue: 0,0:16:26.71,0:16:31.17,Default,,0000,0000,0000,,Mit dieser Waffe kann man auch\Ndie fortgeschrittenen Skills verwenden?
+Dialogue: 0,0:16:31.76,0:16:37.14,Default,,0000,0000,0000,,Für die Sünde, sich gegen Gott aufzulehnen,\Nist ein Exorzismus nicht Strafe genug!
+Dialogue: 0,0:16:52.99,0:16:54.24,Default,,0000,0000,0000,,Was ist das?
+Dialogue: 0,0:17:11.80,0:17:13.76,Default,,0000,0000,0000,,Bleibt weg!
+Dialogue: 0,0:17:17.97,0:17:21.43,Default,,0000,0000,0000,,Nein. Hör auf! Hör auf!
+Dialogue: 0,0:17:22.89,0:17:25.85,Default,,0000,0000,0000,,Scheiße! Was passiert hier?!
+Dialogue: 0,0:17:26.27,0:17:27.35,Default,,0000,0000,0000,,Das ist …
+Dialogue: 0,0:17:27.35,0:17:28.31,Default,,0000,0000,0000,,… eine Illusion!
+Dialogue: 0,0:17:28.86,0:17:31.86,Default,,0000,0000,0000,,Er hat einen Skill verwendet,\Num uns etwas vorzugaukeln!
+Dialogue: 0,0:17:33.74,0:17:36.11,Default,,0000,0000,0000,,Ihr habt eure Chance auf\Ndie Gnade Gottes verspielt.
+Dialogue: 0,0:17:36.11,0:17:37.78,Default,,0000,0000,0000,,Euch erwartet nur noch Verzweiflung.
+Dialogue: 0,0:17:37.78,0:17:40.74,Default,,0000,0000,0000,,Die schwere Last soll\Neuren Geist zerstören!
+Dialogue: 0,0:17:41.03,0:17:41.95,Default,,0000,0000,0000,,Leute!
+Dialogue: 0,0:17:43.37,0:17:44.29,Default,,0000,0000,0000,,Meister Naofumi!
+Dialogue: 0,0:17:45.75,0:17:46.71,Default,,0000,0000,0000,,Raphtalia!
+Dialogue: 0,0:17:54.26,0:17:57.97,Default,,0000,0000,0000,,Von euch wird nicht mal mehr\Nein Quäntchen Asche verbleiben!
+Dialogue: 0,0:17:57.97,0:18:01.22,Default,,0000,0000,0000,,Nichts wird verbleiben, das beweisen kann,\Ndass ihr je existiert habt!
+Dialogue: 0,0:18:06.89,0:18:10.19,Default,,0000,0000,0000,,Die Königin, die Quelle\Ndeiner Macht, befiehlt dir:
+Dialogue: 0,0:18:10.19,0:18:12.52,Default,,0000,0000,0000,,Entschlüssle die Naturgesetze
+Dialogue: 0,0:18:12.52,0:18:15.99,Default,,0000,0000,0000,,umgebe mein Ziel in einem Käfig\Naus Eis und nimm es gefangen.
+Dialogue: 0,0:18:15.99,0:18:19.45,Default,,0000,0000,0000,,All Dreifa: Icicle Prison!
+Dialogue: 0,0:18:30.04,0:18:31.08,Default,,0000,0000,0000,,Unmöglich!
+Dialogue: 0,0:18:34.34,0:18:38.38,Default,,0000,0000,0000,,Ihre magische Kraft kann\Nselbst die Kathedrale durchdringen?
+Dialogue: 0,0:18:38.38,0:18:40.09,Default,,0000,0000,0000,,Beeilt euch!
+Dialogue: 0,0:18:46.47,0:18:49.31,Default,,0000,0000,0000,,Jämmerlicher Sünder, ich verurteile dich dazu, gen Himmel zu schreien.
+Dialogue: 0,0:18:49.31,0:18:51.94,Default,,0000,0000,0000,,Jaule vor Schmerzen,
+Dialogue: 0,0:18:51.94,0:18:56.57,Default,,0000,0000,0000,,während du den Göttern geopfert wirst\Nin den Fängen des Drachen,
+Dialogue: 0,0:18:56.57,0:18:59.90,Default,,0000,0000,0000,,der aus meinem\NFleisch geboren wurde!
+Dialogue: 0,0:18:59.90,0:19:03.41,Default,,0000,0000,0000,,Blood Sacrifice!
+Dialogue: 0,0:19:17.84,0:19:20.18,Default,,0000,0000,0000,,Wa…rum …
+Dialogue: 0,0:19:20.18,0:19:22.26,Default,,0000,0000,0000,,Wie zu erwarten von einem Teufel.
+Dialogue: 0,0:19:22.26,0:19:26.06,Default,,0000,0000,0000,,Schlussendlich hat dich\Ndeine eigene Kraft aufgefressen.
+Dialogue: 0,0:19:32.06,0:19:39.03,Default,,0000,0000,0000,,Danke Gott für seine Gnade, dich zu exorzieren,\Nobwohl du ein liederlicher Teufel bist.
+Dialogue: 0,0:19:49.75,0:19:54.54,Default,,0000,0000,0000,,Warum? Warum passiert mir das?\NIch bin der Stellvertreter Gottes auf Erden!
+Dialogue: 0,0:19:54.54,0:19:56.54,Default,,0000,0000,0000,,Ich bin der Papst!
+Dialogue: 0,0:19:57.17,0:20:00.17,Default,,0000,0000,0000,,Das kann nicht sein!
+Dialogue: 0,0:20:23.66,0:20:26.57,Default,,0000,0000,0000,,Haben wir gewonnen?!
+Dialogue: 0,0:20:39.59,0:20:44.05,Default,,0000,0000,0000,,Oh nein … Die Kathedrale\Nund der Papst wurden …
+Dialogue: 0,0:20:47.26,0:20:51.72,Default,,0000,0000,0000,,Der Sieger steht fest.\NStellt jegliche Gegenwehr ein und ergebt euch.
+Dialogue: 0,0:20:52.18,0:20:54.64,Default,,0000,0000,0000,,Das ist die Strafexpedition\Nder Königin, oder?
+Dialogue: 0,0:20:54.64,0:20:55.98,Default,,0000,0000,0000,,Ja.
+Dialogue: 0,0:20:55.98,0:20:57.69,Default,,0000,0000,0000,,Meister Naofumi!
+Dialogue: 0,0:20:58.23,0:20:59.90,Default,,0000,0000,0000,,Reiß dich zusammen!
+Dialogue: 0,0:21:01.03,0:21:02.86,Default,,0000,0000,0000,,Meister!
+Dialogue: 0,0:21:03.99,0:21:07.32,Default,,0000,0000,0000,,Er hat so viel Blut verloren …\NUnd dann auch noch dieser Skill …
+Dialogue: 0,0:21:07.95,0:21:11.79,Default,,0000,0000,0000,,Anscheinend hat er sein\NLeben als Preis eingesetzt, um …
+Dialogue: 0,0:21:12.58,0:21:15.00,Default,,0000,0000,0000,,Oh nein. Meister Naofumi!
+Dialogue: 0,0:21:16.29,0:21:18.13,Default,,0000,0000,0000,,Meister Naofumi!
+Dialogue: 0,0:21:18.13,0:21:21.09,Default,,0000,0000,0000,,Meister! Sag doch was!
+Dialogue: 0,0:21:21.09,0:21:23.67,Default,,0000,0000,0000,,Reiß dich zusammen, Naofumi!
+Dialogue: 0,0:21:23.67,0:21:27.09,Default,,0000,0000,0000,,Ich werde nicht zulassen,\Ndass der Held des Schilds stirbt.
+Dialogue: 0,0:21:37.06,0:21:38.31,Default,,0000,0000,0000,,Mutter?!
+Dialogue: 0,0:21:43.23,0:21:46.11,Default,,0000,0000,0000,,Entschuldigt, dass wir euch\Nerst so spät erreicht haben.
+Dialogue: 0,0:21:46.11,0:21:49.24,Default,,0000,0000,0000,,Held des Schilds,\NHerr Naofumi Iwatani,
+Dialogue: 0,0:21:51.20,0:21:53.70,Default,,0000,0000,0000,,Du bist …
+Dialogue: 0,0:21:54.20,0:22:01.17,Default,,0000,0000,0000,,Ich bin die Königin von Melromarc,\NMirelia Q. Melromarc.
+Dialogue: 0,0:23:36.22,0:23:40.23,Next,,0000,0000,0000,,{\fad(125,0)}Naofumis triumphale Heimkehr
+

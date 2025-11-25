@@ -1,0 +1,309 @@
+[Script Info]
+Title: Español (España)
+Original Script: crunchyroll_es  [http://www.crunchyroll.com/user/crunchyroll_es]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Gen_Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Gen_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Gen_Main_Up,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00090909,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Gen_Italics_top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Cart_A_Tre,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_C_Tre,Trebuchet MS,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_A_Tim,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_C_Tim,Times New Roman,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_A_Verd,Verdana,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,110,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_EpiTitle,Times New Roman,20,&H00FFFFFF,&H000000FF,&H32494949,&H00494949,0,0,0,0,100,100,0,0,1,0,0,6,0020,0020,0020,1
+Style: Cart_Serieslogo,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,10,0,1,0,0,8,0005,0005,0000,1
+Style: Cart_C_Verd,Verdana,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_EndCards,Times New Roman,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,8,0020,0020,0020,1
+Style: Cart_NextTitle,Times New Roman,20,&H00000000,&H000000FF,&H32494949,&H00494949,0,0,0,0,100,100,0,0,1,0,0,5,0020,0020,0020,1
+Style: Cart_Opening,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00494949,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_Ending,Times New Roman,20,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:20.08,0:00:22.58,Gen_Main,SERIE,0000,0000,0000,,Cuánto tiempo, Flamme.
+Dialogue: 0,0:01:07.58,0:01:12.63,Cart_Serieslogo,CARTEL,0000,0000,0000,,{\fsp1\fs25\fad(800,0)\fsp4\c&HFFFFFF&\pos(320,273.8)\iclip(523.733,177.6,550.933,345.067)\t(4017,5117,\iclip(123.733,177.6,550.933,345.067))}{\1c&HCEFF61&}T{\1c&HD8FF60&}r{\1c&HDFFF5F&}a{\1c&HE5FF5E&}s {\1c&HECFF5D&}{\1c&HF2FF5D&}f{\1c&HF8FF5C&}i{\1c&HFFFF5B&}n{\1c&HCEFF61&}a{\1c&HD5FF60&}l{\1c&HDBFF5F&}i{\1c&HE1FF5F&}{\1c&HE6FF5E&}z{\1c&HECFF5D&}a{\1c&HF3FF5D&}r {\1c&HFAFF5C&}e{\1c&HFFFF5B&}l {\1c&HCEFF61&}v{\1c&HD5FF60&}i{\1c&HDBFF5F&}a{\1c&HE0FF5F&}je
+Dialogue: 0,0:02:13.98,0:02:16.99,Cart_A_Tim,CARTEL,0000,0000,0000,,{\an3\pos(562,285)\b0\fad(0,0)}Episodio 21\NEl mundo de la magia
+Dialogue: 0,0:02:21.49,0:02:22.96,Gen_Main,RICHTER,0000,0000,0000,,Bargland.
+Dialogue: 0,0:02:43.39,0:02:46.50,Gen_Main,DENKEN,0000,0000,0000,,La juventud\Nse deja llevar por la pasión.
+Dialogue: 0,0:02:48.02,0:02:50.13,Gen_Main,DENKEN,0000,0000,0000,,A mí ese privilegio me la refanfinfla.
+Dialogue: 0,0:02:51.40,0:02:53.88,Gen_Main,FRIEREN,0000,0000,0000,,¿Y eso a qué se debe?
+Dialogue: 0,0:02:54.44,0:02:56.93,Gen_Main,DENKEN,0000,0000,0000,,¿De verdad hace falta preguntarlo?
+Dialogue: 0,0:02:57.74,0:03:03.03,Gen_Main,DENKEN,0000,0000,0000,,La mayor satisfacción de la magia\Nes la que se obtiene al buscarla.
+Dialogue: 0,0:03:03.99,0:03:05.55,Gen_Main,DENKEN,0000,0000,0000,,No tiene más vuelta de hoja.
+Dialogue: 0,0:03:06.04,0:03:07.06,Gen_Main,FRIEREN,0000,0000,0000,,Ya.
+Dialogue: 0,0:03:09.58,0:03:12.71,Gen_Main,SERIE,0000,0000,0000,,Hay que ver cómo pasa el tiempo, ¿eh?
+Dialogue: 0,0:03:13.50,0:03:17.79,Gen_Main,SERIE,0000,0000,0000,,La aprendiz a la que acogí por capricho\Nme ha traído a su propia alumna.
+Dialogue: 0,0:03:18.42,0:03:19.67,Gen_Main,FLAMME,0000,0000,0000,,Se llama Frieren.
+Dialogue: 0,0:03:20.84,0:03:21.91,Gen_Main,SERIE,0000,0000,0000,,Y es una elfa.
+Dialogue: 0,0:03:22.89,0:03:25.43,Gen_Main,SERIE,0000,0000,0000,,Es fuerte. Me gusta.
+Dialogue: 0,0:03:27.47,0:03:29.81,Gen_Main,SERIE,0000,0000,0000,,¿Qué magia deseas tener?
+Dialogue: 0,0:03:29.98,0:03:31.63,Gen_Main,SERIE,0000,0000,0000,,Te concederé una.
+Dialogue: 0,0:03:33.06,0:03:34.57,Gen_Main,FRIEREN,0000,0000,0000,,¿Que qué magia deseo?
+Dialogue: 0,0:03:35.15,0:03:40.50,Gen_Main,SERIE,0000,0000,0000,,Poseo conocimientos de casi todos\Nlos grimorios escritos en la historia.
+Dialogue: 0,0:03:41.72,0:03:47.71,Gen_Main,SERIE,0000,0000,0000,,Los magos dedican su vida\Na buscar el hechizo que más anhelan.
+Dialogue: 0,0:03:48.33,0:03:51.34,Gen_Main,SERIE,0000,0000,0000,,Dime cuál es el tuyo\Ny te lo concederé.
+Dialogue: 0,0:03:52.37,0:03:53.39,Gen_Main,FRIEREN,0000,0000,0000,,No lo quiero.
+Dialogue: 0,0:03:55.79,0:03:59.70,Gen_Main,FRIEREN,0000,0000,0000,,La mayor satisfacción de la magia\Nes la que se obtiene al buscarla.
+Dialogue: 0,0:04:01.30,0:04:05.05,Gen_Main,SERIE,0000,0000,0000,,Flamme, esta niña\Nno va a llegar a ninguna parte.
+Dialogue: 0,0:04:05.47,0:04:09.12,Gen_Main,SERIE,0000,0000,0000,,Le falta ambición\Ny carece de un ardiente deseo.
+Dialogue: 0,0:04:09.81,0:04:14.58,Gen_Main,FLAMME,0000,0000,0000,,Maestra, algún día,\Nesta niña derrotará al Rey Demonio.
+Dialogue: 0,0:04:16.19,0:04:20.54,Gen_Main,FLAMME,0000,0000,0000,,Será una maga que nos traiga\Nuna nueva era de paz.
+Dialogue: 0,0:04:21.28,0:04:23.53,Gen_Main,SERIE,0000,0000,0000,,¿Aunque ni siquiera yo sea capaz?
+Dialogue: 0,0:04:23.70,0:04:27.53,Gen_Main,FLAMME,0000,0000,0000,,Usted no puede matar al Rey Demonio\Nporque es demasiado afín a la guerra.
+Dialogue: 0,0:04:28.20,0:04:30.23,Gen_Main,FLAMME,0000,0000,0000,,Ni usted ni yo.
+Dialogue: 0,0:04:31.94,0:04:37.89,Gen_Main,FLAMME,0000,0000,0000,,Porque tampoco es capaz de imaginarse\Nviviendo en una era sin conflictos, ¿no?
+Dialogue: 0,0:04:41.13,0:04:44.42,Gen_Main,FLAMME,0000,0000,0000,,Frieren es una maga nacida\Npara los tiempos de paz.
+Dialogue: 0,0:04:51.22,0:04:52.22,Gen_Main,FRIEREN,0000,0000,0000,,Cierto.
+Dialogue: 0,0:04:53.10,0:04:55.47,Gen_Main,FRIEREN,0000,0000,0000,,Así deberían ser los magos.
+Dialogue: 0,0:05:09.20,0:05:15.19,Gen_Italics,LAWINE,0000,0000,0000,,Mierda, es imposible congelarlo.\NLa diferencia de poder mágico es enorme.
+Dialogue: 0,0:05:15.83,0:05:16.96,Gen_Main,LAWINE,0000,0000,0000,,Nephtear.
+Dialogue: 0,0:05:25.05,0:05:26.61,Gen_Main,RICHTER,0000,0000,0000,,Demasiado endeble.
+Dialogue: 0,0:05:30.30,0:05:32.14,Gen_Main,LAWINE/KANNE,0000,0000,0000,,-¡Kanne, defiende!\N-¡A eso voy!
+Dialogue: 0,0:05:35.52,0:05:37.92,Gen_Main,RICHTER,0000,0000,0000,,Es lo que tiene\Nque seáis tan escandalosas.
+Dialogue: 0,0:05:38.35,0:05:41.26,Gen_Main,RICHTER,0000,0000,0000,,Me he hecho una idea\Nde lo que os guardáis en la manga,
+Dialogue: 0,0:05:44.90,0:05:48.16,Gen_Main,RICHTER,0000,0000,0000,,pero poco haréis\Ncon una magia de hielo no letal
+Dialogue: 0,0:05:48.57,0:05:51.19,Gen_Main,RICHTER,0000,0000,0000,,y una maga que no puede luchar\Nsin tener agua.
+Dialogue: 0,0:05:53.70,0:05:55.91,Gen_Main,RICHTER,0000,0000,0000,,¿Qué estoy haciendo aquí?
+Dialogue: 0,0:05:56.50,0:05:58.91,Gen_Main,RICHTER,0000,0000,0000,,Parece que esté haciendo de canguro.
+Dialogue: 0,0:06:05.42,0:06:07.17,Gen_Main,LAWINE,0000,0000,0000,,Vas de digno por la vida,
+Dialogue: 0,0:06:07.51,0:06:12.59,Gen_Main,LAWINE,0000,0000,0000,,pero estás desperdiciando\Nmucho poder mágico con esos hechizos.
+Dialogue: 0,0:06:13.51,0:06:16.22,Gen_Main,RICHTER,0000,0000,0000,,Habéis estudiado\Nen una escuela de magia, ¿correcto?
+Dialogue: 0,0:06:16.68,0:06:22.67,Gen_Main,RICHTER,0000,0000,0000,,¿Los viejales siguen enseñando a luchar\Na la defensiva por medio del desgaste?
+Dialogue: 0,0:06:23.07,0:06:24.32,Gen_Main,KANNE,0000,0000,0000,,¿Qué quieres decir?
+Dialogue: 0,0:06:24.94,0:06:27.90,Gen_Main,RICHTER,0000,0000,0000,,Voy a daros\Nuna lección de historia de la magia.
+Dialogue: 0,0:06:29.61,0:06:36.59,Gen_Main,RICHTER,0000,0000,0000,,La magia defensiva desarrollada contra\Nel Zoltraak resiste los ataques mágicos,
+Dialogue: 0,0:06:37.08,0:06:41.92,Gen_Main,RICHTER,0000,0000,0000,,pero su eficacia contra ataques físicos\Nno ha avanzado en mucho tiempo.
+Dialogue: 0,0:06:42.46,0:06:45.32,Gen_Main,RICHTER,0000,0000,0000,,Y, claro, esto tiene su explicación.
+Dialogue: 0,0:06:46.55,0:06:52.17,Gen_Main,RICHTER,0000,0000,0000,,Era suficiente para defenderse\Nde los ataques de monstruos y guerreros.
+Dialogue: 0,0:06:52.85,0:06:56.14,Gen_Main,RICHTER,0000,0000,0000,,La magia defensiva\Nno se debía reforzar en exceso.
+Dialogue: 0,0:06:56.72,0:06:59.81,Gen_Main,RICHTER,0000,0000,0000,,Cuanto más perfecta sea,\Nmás complicada se vuelve,
+Dialogue: 0,0:07:00.27,0:07:03.19,Gen_Main,RICHTER,0000,0000,0000,,lo que afectaría gravemente\Na la velocidad de ejecución.
+Dialogue: 0,0:07:03.86,0:07:07.31,Gen_Main,RICHTER,0000,0000,0000,,La historia de la magia\Nes la del ataque y la defensa.
+Dialogue: 0,0:07:07.48,0:07:09.86,Gen_Main,RICHTER,0000,0000,0000,,Por eso está de moda\Nla magia ofensiva moderna
+Dialogue: 0,0:07:10.03,0:07:12.19,Gen_Main,RICHTER,0000,0000,0000,,que controla la materia física.
+Dialogue: 0,0:07:14.20,0:07:16.16,Gen_Main,RICHTER,0000,0000,0000,,¿Entendéis lo que quiero decir?
+Dialogue: 0,0:07:19.54,0:07:20.55,Gen_Main,LAWINE,0000,0000,0000,,¡No, Kanne, aparta!
+Dialogue: 0,0:07:27.46,0:07:32.38,Gen_Main,RICHTER,0000,0000,0000,,Mis hechizos abruman a mis oponentes\Nmediante ataques masivos demoledores.
+Dialogue: 0,0:07:33.89,0:07:35.59,Gen_Main,RICHTER,0000,0000,0000,,Y ahora quedaos quietecitas.
+Dialogue: 0,0:07:39.14,0:07:41.14,Gen_Main,RICHTER,0000,0000,0000,,Hay que fastidiarse…
+Dialogue: 0,0:07:41.31,0:07:42.94,Gen_Main,RICHTER,0000,0000,0000,,No quiero hacerte daño.
+Dialogue: 0,0:07:43.60,0:07:46.82,Gen_Main,RICHTER,0000,0000,0000,,¿O acaso estás buscando que te mate?
+Dialogue: 0,0:07:47.65,0:07:50.81,Gen_Main,LAWINE,0000,0000,0000,,Yo que tú no me acercaría a ella\Ntan despreocupadamente.
+Dialogue: 0,0:07:51.24,0:07:54.57,Gen_Main,LAWINE,0000,0000,0000,,El cuerpo humano\Nestá compuesto por agua en un 60 %.
+Dialogue: 0,0:07:55.07,0:07:56.57,Gen_Main,RICHTER,0000,0000,0000,,¿Y qué pasa?
+Dialogue: 0,0:07:57.45,0:08:00.07,Gen_Main,RICHTER,0000,0000,0000,,La magia es un mundo de visualización.
+Dialogue: 0,0:08:00.58,0:08:04.60,Gen_Main,RICHTER,0000,0000,0000,,¿Puedes hacerte una imagen mental\Nde la distribución del agua en un cuerpo
+Dialogue: 0,0:08:05.17,0:08:07.62,Gen_Main,RICHTER,0000,0000,0000,,y verte a ti misma sacándola\Ny manipulándola?
+Dialogue: 0,0:08:08.09,0:08:12.78,Gen_Main,RICHTER,0000,0000,0000,,¿Cómo le harías eso a un mago\Nprotegido por tanto poder mágico?
+Dialogue: 0,0:08:14.13,0:08:17.34,Gen_Main,RICHTER,0000,0000,0000,,La magia no produce efectos\Nque no se pueden visualizar.
+Dialogue: 0,0:08:17.51,0:08:23.35,Gen_Main,RICHTER,0000,0000,0000,,Y, aunque hubiera agua, una niña\Ncomo tú no me supone una amenaza.
+Dialogue: 0,0:08:24.06,0:08:28.06,Gen_Main,LAWINE,0000,0000,0000,,Veo que no ha colado el farol.\NQué rabia me dan los adultos como tú.
+Dialogue: 0,0:08:29.32,0:08:31.73,Gen_Main,LAWINE,0000,0000,0000,,Pero hay algo que me ha quedado claro.
+Dialogue: 0,0:08:32.11,0:08:34.75,Gen_Main,LAWINE,0000,0000,0000,,Que eres un mentiroso, capullo.
+Dialogue: 0,0:08:35.60,0:08:38.56,Gen_Main,LAWINE,0000,0000,0000,,Con el sermón que nos has dado,\Nsi tanto te gusta pelear,
+Dialogue: 0,0:08:38.74,0:08:41.88,Gen_Main,LAWINE,0000,0000,0000,,haberte enfrentado a nosotras\Nen un lugar con agua.
+Dialogue: 0,0:08:42.54,0:08:44.57,Gen_Main,LAWINE,0000,0000,0000,,¿A qué le tienes tanto miedo?
+Dialogue: 0,0:08:48.42,0:08:50.14,Gen_Main,RICHTER,0000,0000,0000,,No me hables en ese tono.
+Dialogue: 0,0:08:51.46,0:08:54.63,Gen_Main,RICHTER,0000,0000,0000,,Mi deber se limita\Na poneros a dormir a las dos.
+Dialogue: 0,0:08:55.30,0:08:57.50,Gen_Main,RICHTER,0000,0000,0000,,Siempre y cuando Denken no pierda.
+Dialogue: 0,0:09:10.98,0:09:14.54,Gen_Italics,DENKEN,0000,0000,0000,,A este paso,\Nme va a dejar sin poder mágico.
+Dialogue: 0,0:09:16.18,0:09:18.87,Gen_Main,DENKEN,0000,0000,0000,,Esto es demasiado intenso\Npara un carcamal como yo.
+Dialogue: 0,0:09:19.24,0:09:23.35,Gen_Main,DENKEN,0000,0000,0000,,Lo lamento, Frieren,\Npero debo ponerle fin a esto de una vez.
+Dialogue: 0,0:09:25.79,0:09:27.38,Gen_Main,DENKEN,0000,0000,0000,,Waldgose.
+Dialogue: 0,0:09:29.46,0:09:30.88,Gen_Main,DENKEN,0000,0000,0000,,Daosdorg.
+Dialogue: 0,0:09:37.47,0:09:41.13,Gen_Main,RICHTER,0000,0000,0000,,Vaya con el viejo chocho.\N¿Qué forma de luchar es esa?
+Dialogue: 0,0:09:42.10,0:09:45.14,Gen_Main,GENAU,0000,0000,0000,,Sí que se está empleando\Na fondo ese vejete.
+Dialogue: 0,0:09:45.31,0:09:47.35,Gen_Main,SENSE,0000,0000,0000,,¿Crees que la barrera aguantará?
+Dialogue: 0,0:09:47.52,0:09:52.89,Gen_Main,GENAU,0000,0000,0000,,La duda ofende. La barrera\Nla ha erigido la gran maga Serie.
+Dialogue: 0,0:09:53.36,0:09:56.35,Gen_Main,GENAU,0000,0000,0000,,No puede destruirse\Na base de fuerza bruta.
+Dialogue: 0,0:09:56.53,0:09:58.94,Gen_Main,SENSE,0000,0000,0000,,De acuerdo. Entonces no hay problema.
+Dialogue: 0,0:09:59.57,0:10:02.03,Gen_Main,SENSE,0000,0000,0000,,Por cierto, desde ayer por la noche,
+Dialogue: 0,0:10:02.20,0:10:04.89,Gen_Main,SENSE,0000,0000,0000,,alguien se ha dedicado\Na analizar la barrera.
+Dialogue: 0,0:10:05.70,0:10:07.12,Gen_Main,GENAU,0000,0000,0000,,¿Y eso por qué?
+Dialogue: 0,0:10:07.29,0:10:08.32,Gen_Main,SENSE,0000,0000,0000,,No lo sé.
+Dialogue: 0,0:10:09.00,0:10:11.49,Gen_Main,GENAU,0000,0000,0000,,Sea lo que sea,\Nestá perdiendo el tiempo.
+Dialogue: 0,0:10:12.21,0:10:15.79,Gen_Main,GENAU,0000,0000,0000,,Es impensable que exista un mago\Nque sea más poderoso que Serie.
+Dialogue: 0,0:10:24.72,0:10:26.65,Gen_Main,DENKEN,0000,0000,0000,,Catastravia.
+Dialogue: 0,0:10:35.44,0:10:37.82,Gen_Italics,DENKEN,0000,0000,0000,,No puede ser. ¿Un contraataque?
+Dialogue: 0,0:10:37.99,0:10:40.28,Gen_Italics,DENKEN,0000,0000,0000,,Le he lanzado\Nuna lluvia de flechas de luz.
+Dialogue: 0,0:10:40.45,0:10:41.90,Gen_Italics,DENKEN,0000,0000,0000,,¿Cómo ha podido…?
+Dialogue: 0,0:10:59.13,0:11:03.05,Gen_Italics,DENKEN,0000,0000,0000,,Me he quedado sin poder mágico.\NHasta aquí he llegado.
+Dialogue: 0,0:11:03.51,0:11:05.05,Gen_Italics,DENKEN,0000,0000,0000,,No me lo puedo creer.
+Dialogue: 0,0:11:05.22,0:11:09.80,Gen_Italics,DENKEN,0000,0000,0000,,Solo ha usado magia básica\Nde combate de principio a fin.
+Dialogue: 0,0:11:10.52,0:11:15.89,Gen_Italics,DENKEN,0000,0000,0000,,Para ella habrá sido como un combate\Nde práctica contra un aprendiz.
+Dialogue: 0,0:11:16.78,0:11:18.16,Gen_Main,DENKEN,0000,0000,0000,,Me has sorprendido.
+Dialogue: 0,0:11:18.78,0:11:22.56,Gen_Main,DENKEN,0000,0000,0000,,Pese a mi alto nivel,\Nhe conocido a alguien que me supera.
+Dialogue: 0,0:11:22.74,0:11:24.63,Gen_Main,FRIEREN,0000,0000,0000,,Dime dónde está Laufen.
+Dialogue: 0,0:11:25.12,0:11:26.80,Gen_Main,FRIEREN,0000,0000,0000,,Seguro que tú lo sabes.
+Dialogue: 0,0:11:27.24,0:11:29.13,Gen_Main,FRIEREN,0000,0000,0000,,Vais a devolvernos nuestro stille.
+Dialogue: 0,0:11:30.16,0:11:33.99,Gen_Main,DENKEN,0000,0000,0000,,¿Tú lo revelarías\Nsi estuvieras en mi lugar?
+Dialogue: 0,0:11:34.92,0:11:36.07,Gen_Main,FRIEREN,0000,0000,0000,,Es verdad.
+Dialogue: 0,0:11:46.43,0:11:49.84,Gen_Main,FRIEREN,0000,0000,0000,,Laufen, estás escondida\Npor ahí cerca, ¿verdad?
+Dialogue: 0,0:11:50.18,0:11:52.36,Gen_Main,FRIEREN,0000,0000,0000,,Sal y tráeme el stille.
+Dialogue: 0,0:11:53.52,0:11:56.45,Gen_Main,FRIEREN,0000,0000,0000,,Si no, mataré a Denken.
+Dialogue: 0,0:11:57.15,0:12:00.85,Gen_Main,DENKEN,0000,0000,0000,,No lo hagas, Laufen.\NNo tiene intención de matarme.
+Dialogue: 0,0:12:01.36,0:12:02.57,Gen_Main,DENKEN,0000,0000,0000,,Seguro que lo notas.
+Dialogue: 0,0:12:02.74,0:12:04.44,Gen_Italics,LAUREN,0000,0000,0000,,Ha vencido al abuelo.
+Dialogue: 0,0:12:04.61,0:12:09.86,Gen_Italics,LAUREN,0000,0000,0000,,Es muchísimo mejor que yo\Ny que incluso Richter.
+Dialogue: 0,0:12:10.50,0:12:12.24,Gen_Italics,LAUREN,0000,0000,0000,,Pero ha bajado la guardia.
+Dialogue: 0,0:12:12.41,0:12:14.41,Gen_Italics,LAUREN,0000,0000,0000,,No está en contacto con el abuelo.
+Dialogue: 0,0:12:14.75,0:12:19.17,Gen_Main,DENKEN,0000,0000,0000,,No uses la magia Jilwer.\NQuédate escondida.
+Dialogue: 0,0:12:19.34,0:12:22.80,Gen_Main,DENEKN,0000,0000,0000,,Si liberas el más mínimo poder mágico,\Nte encontrará.
+Dialogue: 0,0:12:22.97,0:12:26.38,Gen_Italics,LAUREN,0000,0000,0000,,Desde aquí, podría cogerlo y huir.
+Dialogue: 0,0:12:26.55,0:12:28.39,Gen_Main,DENKEN,0000,0000,0000,,No lo hagas. Es una trampa.
+Dialogue: 0,0:12:28.56,0:12:30.17,Gen_Main,FRIEREN,0000,0000,0000,,No me queda más remedio.
+Dialogue: 0,0:12:30.35,0:12:32.98,Gen_Main,FRIEREN,0000,0000,0000,,Habría preferido evitarlo, pero…
+Dialogue: 0,0:12:35.27,0:12:36.43,Gen_Main,FRIEREN,0000,0000,0000,,Te pillé.
+Dialogue: 0,0:12:38.82,0:12:40.31,Gen_Main,DENKEN,0000,0000,0000,,Serás mendruga.
+Dialogue: 0,0:12:43.61,0:12:45.44,Gen_Main,DENKEN,0000,0000,0000,,Te falta mucho por aprender.
+Dialogue: 0,0:12:45.61,0:12:48.95,Gen_Main,DENKEN,0000,0000,0000,,Era evidente que no pretendía matarme.
+Dialogue: 0,0:12:49.12,0:12:54.00,Gen_Main,LAUFEN,0000,0000,0000,,Pero te habría torturado\Nsin llegar a matarte.
+Dialogue: 0,0:12:54.41,0:12:57.59,Gen_Main,DENKEN,0000,0000,0000,,Aun así, habríamos ganado nosotros.
+Dialogue: 0,0:12:59.00,0:13:03.33,Gen_Main,LAUFEN,0000,0000,0000,,Abuelo, ¿por qué tienes tantas ganas\Nde ser un mago de primer nivel?
+Dialogue: 0,0:13:03.51,0:13:07.47,Gen_Main,LAUFEN,0000,0000,0000,,Tienes riquezas, poder\Ny todo lo que podrías desear.
+Dialogue: 0,0:13:12.77,0:13:16.68,Gen_Main,DENKEN,0000,0000,0000,,Me crie en una aldea del interior\Nde la meseta norte.
+Dialogue: 0,0:13:17.31,0:13:22.86,Gen_Italics,DENKEN,0000,0000,0000,,A raíz de los tumultos de los demonios,\Nsolo los de primer nivel pueden acceder.
+Dialogue: 0,0:13:23.78,0:13:27.11,Gen_Main,DENKEN,0000,0000,0000,,Quería visitar la tumba de mi familia\Ndespués de tanto tiempo.
+Dialogue: 0,0:13:27.28,0:13:28.65,Gen_Main,DENKEN,0000,0000,0000,,Eso es todo.
+Dialogue: 0,0:13:30.08,0:13:33.38,Gen_Main,DENKEN,0000,0000,0000,,¿No deberías ir\Na echar una mano a las chiquillas?
+Dialogue: 0,0:13:34.41,0:13:37.75,Gen_Main,DENKEN,0000,0000,0000,,Aunque tal vez ya sea demasiado tarde.
+Dialogue: 0,0:13:37.92,0:13:42.46,Gen_Main,DENKEN,0000,0000,0000,,Richter acabará con ellas\Nantes de enfrentarse a ti.
+Dialogue: 0,0:13:42.96,0:13:46.76,Gen_Main,DENKEN,0000,0000,0000,,Es un hombre de lo más pragmático.
+Dialogue: 0,0:13:46.93,0:13:50.35,Gen_Main,FRIEREN,0000,0000,0000,,Por eso no tienes que preocuparte.\NKanne y Lawine van a vencerle.
+Dialogue: 0,0:13:52.56,0:13:55.37,Gen_Main,FRIEREN,0000,0000,0000,,Ya he terminado de analizar la barrera.
+Dialogue: 0,0:13:57.77,0:14:00.28,Gen_Main,RICHTER,0000,0000,0000,,No esperaba que Denken perdiera.
+Dialogue: 0,0:14:01.27,0:14:02.36,Gen_Main,RICHTER,0000,0000,0000,,Pero bueno,
+Dialogue: 0,0:14:03.07,0:14:06.14,Gen_Main,RICHTER,0000,0000,0000,,se acabó lo de hacer de canguro.
+Dialogue: 0,0:14:31.72,0:14:34.31,Gen_Main,LAWINE,0000,0000,0000,,Este tío está intentando matarnos.
+Dialogue: 0,0:14:34.72,0:14:36.83,Gen_Main,LAWINE,0000,0000,0000,,No aguantaremos ni un minuto.
+Dialogue: 0,0:14:38.02,0:14:40.05,Gen_Main,LAUFEN,0000,0000,0000,,¿La barrera? ¿La has analizado?
+Dialogue: 0,0:14:40.48,0:14:41.90,Gen_Main,LAUFEN,0000,0000,0000,,¿Qué quieres decir?
+Dialogue: 0,0:14:45.07,0:14:48.83,Gen_Main,DENKEN,0000,0000,0000,,Frieren, no me digas que tú…
+Dialogue: 0,0:14:58.20,0:14:59.23,Gen_Main,SENSE,0000,0000,0000,,Genau.
+Dialogue: 0,0:15:00.00,0:15:02.95,Gen_Main,GENAU,0000,0000,0000,,No pasa nada. No lo va a lograr.
+Dialogue: 0,0:15:03.63,0:15:05.77,Gen_Main,GENAU,0000,0000,0000,,Ni aunque el mundo se pusiera del revés…
+Dialogue: 0,0:15:13.22,0:15:14.25,Gen_Main,SENSE,0000,0000,0000,,Se resquebraja.
+Dialogue: 0,0:15:21.39,0:15:25.98,Gen_Main,GENAU,0000,0000,0000,,Sense, ¿quién es esa maga elfa?
+Dialogue: 0,0:15:26.73,0:15:30.49,Gen_Italics,SENSE,0000,0000,0000,,Está inscrita en la lista de aspirantes\Ncon el nombre de Frieren.
+Dialogue: 0,0:15:30.86,0:15:33.74,Gen_Main,GENAU,0000,0000,0000,,Así se llamaba la maga\Ndel grupo de héroes.
+Dialogue: 0,0:15:34.41,0:15:37.80,Gen_Main,SENSE,0000,0000,0000,,Y también poseía\Nun emblema del báculo sagrado.
+Dialogue: 0,0:15:38.41,0:15:41.17,Gen_Main,GENAU,0000,0000,0000,,Así que ella es la última gran maga.
+Dialogue: 0,0:15:42.00,0:15:43.96,Gen_Main,SERIE,0000,0000,0000,,Te has lucido pero bien, Frieren.
+Dialogue: 0,0:15:44.50,0:15:48.40,Gen_Main,SERIE,0000,0000,0000,,Anda que vaya forma de saludar\Ndespués de mil años.
+Dialogue: 0,0:15:49.67,0:15:52.49,Gen_Main,SERIE,0000,0000,0000,,Es uno de los encantos de ser maga.
+Dialogue: 0,0:15:53.05,0:15:57.35,Gen_Main,SERIE,0000,0000,0000,,En el mundo de la magia,\Nhasta el mundo puede ponerse del revés.
+Dialogue: 0,0:15:58.47,0:16:01.89,Gen_Main,DENKEN,0000,0000,0000,,No me puedo creer\Nque hayas destruido la barrera.
+Dialogue: 0,0:16:02.31,0:16:04.27,Gen_Main,LAUFEN,0000,0000,0000,,Pero ¿por qué lo has hecho?
+Dialogue: 0,0:16:04.44,0:16:06.66,Gen_Main,FRIEREN,0000,0000,0000,,Porque me daba pena Kanne.
+Dialogue: 0,0:16:07.15,0:16:09.40,Gen_Main,FRIEREN,0000,0000,0000,,La magia no debería tener restricciones.
+Dialogue: 0,0:16:09.90,0:16:12.92,Gen_Main,DENKEN,0000,0000,0000,,Es una maga que controla el agua, ¿no?
+Dialogue: 0,0:16:13.53,0:16:15.61,Gen_Main,FRIEREN,0000,0000,0000,,La magia es un mundo de visualización.
+Dialogue: 0,0:16:16.32,0:16:20.61,Gen_Main,FRIEREN,0000,0000,0000,,¿Te imaginas venciendo bajo la lluvia\Na un mago que controla el agua?
+Dialogue: 0,0:16:21.50,0:16:23.61,Gen_Main,FRIEREN,0000,0000,0000,,Para mí sería imposible, desde luego.
+Dialogue: 0,0:16:24.62,0:16:27.00,Gen_Main,FRIEREN,0000,0000,0000,,Y para ese tal Richter, más de lo mismo.
+Dialogue: 0,0:16:27.50,0:16:28.76,Gen_Main,RICHTER,0000,0000,0000,,La barrera…
+Dialogue: 0,0:16:29.71,0:16:32.25,Gen_Main,RICHTER/KANNE,0000,0000,0000,,-¿Qué ha pasado?\N-Llueve.
+Dialogue: 0,0:16:33.05,0:16:35.57,Gen_Main,RICHTER,0000,0000,0000,,No, ya pensaré luego en lo ocurrido.
+Dialogue: 0,0:16:36.22,0:16:37.50,Gen_Main,RICHTER,0000,0000,0000,,He de acabar con ellas…
+Dialogue: 0,0:16:38.30,0:16:40.40,Gen_Main,LAWINE,0000,0000,0000,,Por fin muestras un punto débil.
+Dialogue: 0,0:16:40.89,0:16:43.01,Gen_Main,LAWINE,0000,0000,0000,,Tus nervios alteran tu poder mágico.
+Dialogue: 0,0:16:43.18,0:16:45.10,Gen_Main,RICHTER,0000,0000,0000,,Así solo ganarás algo de tiempo.
+Dialogue: 0,0:16:47.98,0:16:53.78,Gen_Main,LAWINE,0000,0000,0000,,Ahora entiendo que le tengas miedo\Na la magia que controla el agua.
+Dialogue: 0,0:16:54.74,0:17:00.53,Gen_Main,LAWINE,0000,0000,0000,,Este es el ejemplo perfecto\Nde un ataque masivo demoledor.
+Dialogue: 0,0:17:00.95,0:17:04.28,Gen_Main,KANNE,0000,0000,0000,,Lawine, no lo dejes escapar.
+Dialogue: 0,0:17:04.83,0:17:06.42,Gen_Main,KANNE,0000,0000,0000,,Reamstroha.
+Dialogue: 0,0:17:09.38,0:17:11.92,Gen_Main,RICHTER,0000,0000,0000,,Tampoco tengo adónde huir.
+Dialogue: 0,0:17:14.76,0:17:17.09,Gen_Main,RICHTER,0000,0000,0000,,Por eso odio el agua.
+Dialogue: 0,0:17:31.36,0:17:32.91,Gen_Main,FRIEREN,0000,0000,0000,,Veo que lo habéis derrotado.
+Dialogue: 0,0:17:33.44,0:17:35.20,Gen_Main,FRIEREN,0000,0000,0000,,Venga, larguémonos de aquí.
+Dialogue: 0,0:17:35.65,0:17:37.69,Gen_Main,FRIEREN,0000,0000,0000,,El sol se pondrá dentro de dos horas.
+Dialogue: 0,0:17:37.86,0:17:42.45,Gen_Main,FRIEREN,0000,0000,0000,,-Así que ocultad vuestro poder mágico.\N-No hace falta, se nos ha agotado.
+Dialogue: 0,0:17:42.91,0:17:45.03,Gen_Main,FRIEREN,0000,0000,0000,,Entiendo. Lo habéis hecho muy bien.
+Dialogue: 0,0:17:46.08,0:17:47.27,Gen_Main,LAWINE,0000,0000,0000,,No me toques el pelo.
+Dialogue: 0,0:17:51.20,0:17:52.22,Gen_Main,RICHTER,0000,0000,0000,,Lo siento.
+Dialogue: 0,0:17:53.46,0:17:55.13,Gen_Main,DENKEN,0000,0000,0000,,Es lo que hay.
+Dialogue: 0,0:18:00.39,0:18:03.03,Gen_Main,RICHTER,0000,0000,0000,,Denken y yo nos hemos quedado\Nsin poder mágico.
+Dialogue: 0,0:18:05.35,0:18:07.34,Gen_Main,RICHTER,0000,0000,0000,,Solo quedan dos horas.
+Dialogue: 0,0:18:07.52,0:18:09.09,Gen_Main,RICHTER,0000,0000,0000,,Ya no podemos hacer nada.
+Dialogue: 0,0:18:12.36,0:18:15.02,Gen_Main,DENKEN,0000,0000,0000,,Laufen, ¿puedes deshacer la atadura?
+Dialogue: 0,0:18:15.19,0:18:18.90,Gen_Main,LAUFEN,0000,0000,0000,,¿Estás de broma? Es un hechizo\Nde constricción superfuerte.
+Dialogue: 0,0:18:19.78,0:18:22.78,Gen_Main,DENKEN,0000,0000,0000,,Entonces corta el árbol y ya está.
+Dialogue: 0,0:18:31.29,0:18:33.39,Gen_Main,RICHTER,0000,0000,0000,,Denken, será mejor que nos rindamos.
+Dialogue: 0,0:18:34.05,0:18:38.29,Gen_Main,LAUFEN,0000,0000,0000,,A mí ya no me queda poder mágico\Npara volver a usar la Jilwer.
+Dialogue: 0,0:18:39.09,0:18:45.56,Gen_Main,DENKEN,0000,0000,0000,,Richter, Laufen, ¿qué creéis que hace\Nun mago de la corte en esta situación?
+Dialogue: 0,0:18:46.68,0:18:49.55,Gen_Main,DENKEN,0000,0000,0000,,Seguir dando guerra hasta el final.
+Dialogue: 0,0:18:51.23,0:18:55.56,Gen_Main,DENKEN,0000,0000,0000,,Buscaremos el rastro de batallas\Nentre otros equipos y lo seguiremos.
+Dialogue: 0,0:18:57.19,0:18:58.81,Gen_Main,ÜBEL,0000,0000,0000,,Oye, Fern,
+Dialogue: 0,0:18:59.32,0:19:01.87,Gen_Main,ÜBEL,0000,0000,0000,,que sepas que me pareces\Nun auténtico muermo.
+Dialogue: 0,0:19:03.95,0:19:07.08,Gen_Main,ÜBEL,0000,0000,0000,,¿Qué rollo te traes\Ncon lo de usar solo magia básica?
+Dialogue: 0,0:19:07.25,0:19:09.76,Gen_Main,FERN,0000,0000,0000,,Eso debería preguntárselo\Na la señorita Frieren.
+Dialogue: 0,0:19:11.00,0:19:14.62,Gen_Main,ÜBEL,0000,0000,0000,,Es verdad,\Nque esa elfa es tu maestra, ¿no?
+Dialogue: 0,0:19:17.34,0:19:20.51,Gen_Main,ÜBEL,0000,0000,0000,,Por su culpa nos hemos empapado.
+Dialogue: 0,0:19:20.68,0:19:22.62,Gen_Main,ÜBEL,0000,0000,0000,,Espero que le eches la bronca.
+Dialogue: 0,0:19:23.47,0:19:24.97,Gen_Main,FERN,0000,0000,0000,,Es lo que pensaba hacer.
+Dialogue: 0,0:19:26.06,0:19:29.82,Gen_Main,FERN,0000,0000,0000,,Pero puedo usar los hechizos\Nque quiera fuera de combate.
+Dialogue: 0,0:19:30.52,0:19:34.12,Gen_Main,ÜBEL,0000,0000,0000,,Ah, claro, antes utilizaste uno\Npara capturar al pájaro.
+Dialogue: 0,0:19:34.73,0:19:36.82,Gen_Main,ÜBEL,0000,0000,0000,,¿Qué otros hechizos sabes usar?
+Dialogue: 0,0:19:37.44,0:19:38.91,Gen_Main,FERN,0000,0000,0000,,A ver que piense…
+Dialogue: 0,0:19:39.40,0:19:41.93,Gen_Main,FERN,0000,0000,0000,,Me sé uno para ver\Na través de la ropa.
+Dialogue: 0,0:19:43.32,0:19:44.65,Gen_Main,FERN,0000,0000,0000,,No pensaba usarlo.
+Dialogue: 0,0:19:45.49,0:19:49.27,Gen_Main,LAND,0000,0000,0000,,Oíd, siento interrumpir\Nvuestra charla de amiguitas,
+Dialogue: 0,0:19:49.63,0:19:52.48,Gen_Main,LAND,0000,0000,0000,,pero no deberíais hablar mucho\Nde vuestras habilidades.
+Dialogue: 0,0:19:52.83,0:19:56.75,Gen_Main,LAND,0000,0000,0000,,Porque a partir de la segunda prueba\Nseremos rivales.
+Dialogue: 0,0:19:57.50,0:20:00.09,Gen_Main,ÜBEL,0000,0000,0000,,Ya, tienes razón.
+Dialogue: 0,0:20:00.26,0:20:01.60,Gen_Main,ÜBEL,0000,0000,0000,,Lo siento.
+Dialogue: 0,0:20:02.47,0:20:06.59,Gen_Main,ÜBEL,0000,0000,0000,,Pero ya podrías haberte abierto\Nun poco más con nosotras, gafotas.
+Dialogue: 0,0:20:11.43,0:20:12.77,Gen_Main,DENKEN,0000,0000,0000,,Ahí están.
+Dialogue: 0,0:20:12.94,0:20:14.68,Gen_Main,DENKEN,0000,0000,0000,,Uno de los equipos retirados.
+Dialogue: 0,0:20:15.27,0:20:18.77,Gen_Main,DENKEN,0000,0000,0000,,He visto cerca\Nel cuerpo de uno de sus compañeros.
+Dialogue: 0,0:20:18.94,0:20:24.53,Gen_Main,DENKEN,0000,0000,0000,,Siguen aferrados a su stille,\Ny eso que ya no pueden aprobar.
+Dialogue: 0,0:20:28.62,0:20:31.24,Gen_Main,RICHTER,0000,0000,0000,,¿Vamos a negociar con ellos, Denken?
+Dialogue: 0,0:20:31.41,0:20:32.95,Gen_Main,DENKEN,0000,0000,0000,,Dudo que cedan.
+Dialogue: 0,0:20:33.12,0:20:37.67,Gen_Main,DENKEN,0000,0000,0000,,Yo en su lugar me negaría a entregarlo\Naunque me ofrecieran dinero.
+Dialogue: 0,0:20:38.08,0:20:39.08,Gen_Main,LAUFEN,0000,0000,0000,,¿Por qué?
+Dialogue: 0,0:20:39.55,0:20:42.04,Gen_Main,DENKEN,0000,0000,0000,,Porque me dejaría un mal sabor de boca.
+Dialogue: 0,0:20:42.22,0:20:44.22,Gen_Main,DENKEN,0000,0000,0000,,No es algo que responda a la lógica.
+Dialogue: 0,0:20:45.72,0:20:50.18,Gen_Main,DENKEN,0000,0000,0000,,Laufen, espera aquí. Si se te presenta\Nla oportunidad, quítales el stille.
+Dialogue: 0,0:20:50.35,0:20:52.14,Gen_Main,DENKEN,0000,0000,0000,,Richter, tú acompáñame.
+Dialogue: 0,0:20:53.22,0:20:54.67,Gen_Main,RICHTER,0000,0000,0000,,¿Qué te traes entre manos?
+Dialogue: 0,0:21:05.61,0:21:07.86,Gen_Main,RICHTER,0000,0000,0000,,¿Piensas ir de frente o qué?
+Dialogue: 0,0:21:08.03,0:21:10.24,Gen_Main,RICHTER,0000,0000,0000,,Que no nos queda poder mágico.
+Dialogue: 0,0:21:11.62,0:21:13.45,Gen_Main,DENKEN,0000,0000,0000,,Ya lo sé, ¿qué te crees?
+Dialogue: 0,0:21:14.87,0:21:17.95,Gen_Main,DENKEN,0000,0000,0000,,Pero ellos están en las mismas.
+Dialogue: 0,0:21:26.09,0:21:27.75,Gen_Main,DENKEN,0000,0000,0000,,Ve preparándote.
+Dialogue: 0,0:21:32.02,0:21:33.89,Gen_Main,DENKEN,0000,0000,0000,,Demuestra que eres un hombre.
+Dialogue: 0,0:21:35.39,0:21:36.97,Gen_Main,RICHTER,0000,0000,0000,,Espera, ¿me tomas el pelo?
+Dialogue: 0,0:21:39.77,0:21:43.87,Gen_Main,DENKEN,0000,0000,0000,,¡Vamos a pelear con los puños!
+Dialogue: 0,0:22:10.47,0:22:11.82,Gen_Main,GENAU,0000,0000,0000,,Se ha acabado el tiempo.
+Dialogue: 0,0:22:13.51,0:22:17.40,Gen_Main,GENAU,0000,0000,0000,,La primera prueba del examen\Nha finalizado.
+Dialogue: 0,0:22:18.19,0:22:22.27,Gen_Main,GENAU,0000,0000,0000,,La han superado seis equipos,\Nun total de 18 aspirantes.
+Dialogue: 0,0:22:22.77,0:22:27.85,Gen_Main,GENAU,0000,0000,0000,,La segunda prueba será dentro de 3 días.\NSe os darán los detalles más adelante.
+Dialogue: 0,0:22:28.91,0:22:31.05,Gen_Main,GENAU,0000,0000,0000,,Eso es todo. Podéis retiraros.
+Dialogue: 0,0:22:34.12,0:22:37.53,Gen_Main,STARK,0000,0000,0000,,Ya han pasado dos días\Ndesde que empezaron el examen.
+Dialogue: 0,0:22:38.25,0:22:42.53,Gen_Main,STARK,0000,0000,0000,,Puedo quedarme despierto hasta tarde\Nsin que Fern me eche la bronca.
+Dialogue: 0,0:22:42.71,0:22:44.88,Gen_Main,STARK,0000,0000,0000,,Estoy tan a gusto que da hasta miedo.
+Dialogue: 0,0:22:46.55,0:22:48.81,Gen_Main,BARTENDER,0000,0000,0000,,Las has tenido\Nque pasar canutas, chaval.
+Dialogue: 0,0:24:16.89,0:24:20.02,Cart_C_Tim,CARTEL,0000,0000,0000,,{\b0\fad(800,0)\bord1\blur0.6\fs18\pos(320,251)}Traducción: Iván Fraile Ramos\NEdición: Álvaro Jimeno\NControl de calidad: Nicolás Sepúlveda{\b1}
+Dialogue: 0,0:24:20.14,0:24:22.98,Gen_Main,LAUFEN,0000,0000,0000,,-No comparto.\N-Tranquila, señorita Frieren.
+Dialogue: 0,0:24:21.18,0:24:26.02,Gen_Main_Up,FRIEREN,0000,0000,0000,,-No quiero hablar de ello.\N-Estás más consentida que yo.
+Dialogue: 0,0:24:23.14,0:24:26.04,Gen_Main,FERN,0000,0000,0000,,No es mi cumpleaños.\NNo puedo permitírmelo.
+Dialogue: 0,0:24:23.94,0:24:26.04,Gen_Main,DENKEN,0000,0000,0000,,{\an6}Cómete también la verdura.
+Dialogue: 0,0:24:26.19,0:24:27.94,Gen_Main,STARK,0000,0000,0000,,Qué peñazo de tío.
+Dialogue: 0,0:24:26.44,0:24:27.95,Gen_Main_Up,RICHTER,0000,0000,0000,,Ya no somos compañeros.
+Dialogue: 0,0:24:27.57,0:24:30.02,Cart_A_Tim,CARTEL,0000,0000,0000,,{\fsp1\b0\fad(500,0)\pos(320,80)\bord0\c&H201B1C&\blur5\t(0,271,\blur0)\t(312,1188,\c&HFFFFFF&)\t(\fsp0)}Episodio 22\N{\fs30}Seremos rivales
+Dialogue: 0,0:24:28.11,0:24:30.09,Gen_Main,LAWINE,0000,0000,0000,,La próxima vez seremos rivales.

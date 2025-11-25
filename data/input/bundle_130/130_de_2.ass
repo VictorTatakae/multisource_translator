@@ -1,0 +1,91 @@
+[Script Info]
+Title: Deutsch
+Original Script: cr_de  [http://www.crunchyroll.com/user/cr_de]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Internal,Arial,23,&H00FFFFFF,&H000000FF,&H001E0200,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Overlap,Arial,23,&H00F3EDE3,&H000000FF,&H00362B17,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Flashback,Arial,23,&H00F7ECEB,&H000000FF,&H004D0701,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: TypePlaceholder,Verdana,19,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,8,0010,0010,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:05.73,TypePlaceholder,Type,0000,0000,0000,,{\fs15\an9\c&HFFFFFF&\pos(490,41)}29 Jahre nach dem Tod\Nvom Helden Himmel.\NDie Region Rat\Nin den Nördlichen Ländern.
+Dialogue: 0,0:00:44.57,0:00:47.07,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}Wie bei einem Märchen\Nist dies ein Zeichen,
+Dialogue: 0,0:00:47.07,0:00:49.49,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}dass die Geschichte\Nsich dem Ende nähert.
+Dialogue: 0,0:00:49.49,0:00:52.41,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}Wie ein einzelner Abschnitt,\Nder von einer viel zu langen Reise
+Dialogue: 0,0:00:52.41,0:00:54.03,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}herausgenommen wurde.
+Dialogue: 0,0:00:54.03,0:00:56.37,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}Das sind die Erinnerungen\Neiner kurzen Reise,
+Dialogue: 0,0:00:56.37,0:00:58.71,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}in der das Böse,\Ndas einst seinen Schatten
+Dialogue: 0,0:00:58.71,0:01:01.04,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}über dieses Land warf,
+Dialogue: 0,0:01:01.04,0:01:03.50,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}von dem Helden bezwungen wurde.
+Dialogue: 0,0:01:04.29,0:01:13.51,TypePlaceholder,SIGN,0000,0000,0000,,{\fnGeorgia\fsp1\fad(0,550)\pos(320,245)\c&HFFFFFF&\t(1000,4450,\c&HEEC36B&)\t(6300,7500,\c&HEAD347&)}Nach dem Ende der Reise
+Dialogue: 0,0:01:13.51,0:01:15.81,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}Die Geschichte ist zu Ende
+Dialogue: 0,0:01:15.81,0:01:18.31,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}und der Held fällt\Nin einen tiefen Schlaf.
+Dialogue: 0,0:01:18.31,0:01:22.81,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}Er hinterlässt dieses Land\Nmit Tagen voller Frieden und Ruhe.
+Dialogue: 0,0:01:22.81,0:01:27.35,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&\pos(440,340)}Der Lauf der Zeit lässt die Menschen\Nauf herzlose Weise vergessen.
+Dialogue: 0,0:01:27.35,0:01:30.28,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}Selbst die Spuren,\Ndie er hinterlassen hat,
+Dialogue: 0,0:01:30.28,0:01:32.07,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}fangen an zu rosten.
+Dialogue: 0,0:01:32.07,0:01:33.91,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}Aber dennoch leben
+Dialogue: 0,0:01:33.91,0:01:36.20,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}deine Worte, deine Wünsche und dein Mut
+Dialogue: 0,0:01:36.20,0:01:39.54,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}definitiv auch jetzt noch\Nin meinem Inneren
+Dialogue: 0,0:01:39.54,0:01:41.41,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}weiter und weiter.
+Dialogue: 0,0:01:42.21,0:01:43.96,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}Wir haben denselben Weg gewählt.
+Dialogue: 0,0:01:43.96,0:01:46.09,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}Das hätte eigentlich alles sein sollen.
+Dialogue: 0,0:01:46.09,0:01:47.63,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}Doch warum wollte ich
+Dialogue: 0,0:01:47.63,0:01:53.26,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}eines Tages mehr über den Grund für\Ndie Tränen auf meinen Wangen erfahren?
+Dialogue: 0,0:01:53.26,0:01:56.72,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}Wenn ich jetzt noch den Weg zurückverfolge,\Nden wir gemeinsam gegangen sind,
+Dialogue: 0,0:01:56.72,0:02:00.27,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}werde ich ihn dort bestimmt finden,
+Dialogue: 0,0:02:00.27,0:02:01.94,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}auch wenn du nicht mehr da bist.
+Dialogue: 0,0:02:13.98,0:02:16.99,TypePlaceholder,Type,0000,0000,0000,,{\fnGeorgia\an3\c&HFFFFFF&\pos(560,280)}Episode 14   Das Vorrecht der Jugend
+Dialogue: 0,0:11:34.96,0:11:40.47,TypePlaceholder,Type,0000,0000,0000,,{\fs15\an9\c&HFFFFFF&\pos(490,41)}29 Jahre nach dem Tod\Nvom Helden Himmel.\NDie Wälder Bande\Nin den Nördlichen Ländern.
+Dialogue: 0,0:22:49.97,0:22:53.02,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}And you alright?
+Dialogue: 0,0:22:51.14,0:22:56.68,TypePlaceholder,SIGN,0000,0000,0000,,{\fad(750,575)\an4\fnGeorgia\fs10\an1\pos(380,180)}Übersetzung:\N{\fs12}Sascha Berkel\N\N{\fs10}Spotting, Revision & Typesetting:\N{\fs12}Jörg Bauer\N\N{\fs10}Qualitätskontrolle:\N{\fs12}Christina Rinnerthaler\N\N{\fs10}Projektleitung:\N{\fs12}Tobias Philippi
+Dialogue: 0,0:22:53.02,0:22:55.19,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Can you hear me?
+Dialogue: 0,0:22:55.81,0:23:01.90,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Ich laufe entlang verlassener Bahngleise.
+Dialogue: 0,0:23:01.90,0:23:04.82,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Ich weine übertrieben
+Dialogue: 0,0:23:04.82,0:23:07.61,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}und wünsche mir, dass du lächelst.
+Dialogue: 0,0:23:07.61,0:23:13.45,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Ich umarme die Erinnerungen,\Ndie ich nicht vergessen will.
+Dialogue: 0,0:23:13.45,0:23:17.17,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Ich will dir etwas mitteilen,
+Dialogue: 0,0:23:17.17,0:23:19.92,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}mit Worten die bedeutender sind\Nals ein Lebewohl,
+Dialogue: 0,0:23:19.92,0:23:25.59,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}gewöhnlich und dennoch besonders.
+Dialogue: 0,0:23:25.59,0:23:29.14,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Schau, wenn diese Augen nicht wären,
+Dialogue: 0,0:23:29.14,0:23:32.18,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}könnte ich diese Dinge nicht sehen.
+Dialogue: 0,0:23:32.18,0:23:36.94,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Warum nur?\NSie beginnen überzuquellen.
+Dialogue: 0,0:23:36.94,0:23:43.08,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Wenn ich also noch einmal\Nwiedergeboren würde,
+Dialogue: 0,0:23:43.08,0:23:48.86,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}dann würde ich mir diesen Ort\Nbestimmt noch einmal aussuchen.
+Dialogue: 0,0:23:48.86,0:23:54.87,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Deswegen, wenn ich dir\Nnoch einmal begegnen sollte,
+Dialogue: 0,0:23:54.87,0:24:00.63,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}dann würde ich dich nicht mehr loslassen\Nund die Gegenwart wählen.
+Dialogue: 0,0:24:00.63,0:24:03.59,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Auch wenn wir uns\Nnichts versprochen hätten
+Dialogue: 0,0:24:03.59,0:24:06.30,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}und ich mich in Tagen\Nvoller Einsamkeit verlöre,
+Dialogue: 0,0:24:06.30,0:24:12.68,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}so wären diese Tränen in Ordnung,\Ndenn der Morgen wird garantiert anbrechen.
+Dialogue: 0,0:24:12.68,0:24:19.29,Default,ED,0000,0000,0000,,{\fnTimes New Roman\an8\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}I’m whispering our lullaby\Nfor you to come back home.
+Dialogue: 0,0:24:20.27,0:24:22.56,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(599.333,135.467,577.333,140.467)}Jeden-\Nfalls
+Dialogue: 0,0:24:20.77,0:24:22.98,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(574.4,196.8,554.4,196.8)}verfüge\Nauch ich
+Dialogue: 0,0:24:20.77,0:24:23.06,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs19\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(270,180,273,180)}Ich\Nspüre ein\NKribbeln.
+Dialogue: 0,0:24:21.43,0:24:23.69,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(552.2,259.2,532.2,255.2)}über\NZauber fürs\NKämpfen.
+Dialogue: 0,0:24:22.06,0:24:24.31,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs21\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(185,121.067,195,141.067)}Er ist\Nnicht so\Ntalentiert\Nwie sein\NBruder.
+Dialogue: 0,0:24:22.56,0:24:24.85,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs25\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(331.733,28.8,325.733,45.8)}Jawohl,
+Dialogue: 0,0:24:22.94,0:24:25.23,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs25\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(274.133,60.8,278.133,75.8)}Vater.
+Dialogue: 0,0:24:23.06,0:24:25.27,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs19\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(359.467,208,355.467,210)}Allmählich
+Dialogue: 0,0:24:23.44,0:24:25.65,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs19\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(452.267,239.467,442.267,239.467)}wird es
+Dialogue: 0,0:24:23.85,0:24:26.11,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs19\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(555.2,277.867,535.2,275.867)}wirklich ernst.
+Dialogue: 0,0:24:24.15,0:24:26.44,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(138.667,13.333,158.667,43.333)}Jedenfalls
+Dialogue: 0,0:24:24.65,0:24:26.86,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(105.067,56.533,125.067,81.533)}sollte ich\Nmich wohl
+Dialogue: 0,0:24:25.15,0:24:27.40,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs30\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(375.467,91.2,365.467,111.2)}Es\Nist die\NHölle.
+Dialogue: 0,0:24:25.23,0:24:27.36,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(86.4,104,106.4,124)}besser\Nbeeilen.
+Dialogue: 0,0:24:26.98,0:24:30.03,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,0)\fnGeorgia\fsp1.5\fsp2\t(0.3,\fsp0)\blur10\t(10,300,\blur0)\pos(320,182)\t(250,750,\c&HE2E2E2&)}Episode 15\N\N\N\N\N\N\N\N\N{\fs+3}Der Geruch von Ärger

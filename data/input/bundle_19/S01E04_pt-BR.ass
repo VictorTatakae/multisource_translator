@@ -1,0 +1,352 @@
+[Script Info]
+Title: [Erai-raws] Português (Brasil)
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: main,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0040,0040,0015,1
+Style: italics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: flashback,Trebuchet MS,22,&H00FBFBFE,&H000000FF,&H005C0718,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,0
+Style: sign_81788_789_Walking_Over_Cor,Times New Roman,20,&H00F3F4F2,&H000000FF,&H000A0A09,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0200,1
+Style: sign_25674_228_The_Village_of_L,Trebuchet MS,16,&H00E6EEF4,&H000000FF,&H0030343C,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0075,1
+Style: sign_16244_165_When_two_more_wi,Trebuchet MS,16,&H00EEF0FD,&H000000FF,&H00120F26,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0030,0030,0020,1
+Style: sign_33122_363_Legendary_Weapon,Trebuchet MS,16,&H00EEF0FD,&H000000FF,&H00091116,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0030,0030,0075,1
+Style: sign_22916_178_Slave_pact_with_,Trebuchet MS,16,&H00E4E1DC,&H000000FF,&H0024231E,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0240,0030,0182,1
+Style: sign_24196_186_Curse_Series_Req,Trebuchet MS,12,&H00D6D9E8,&H000000FF,&H0000000D,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0055,1
+Style: sign_5367_37_Can____o_de_Nina,Times New Roman,19,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0037,0306,0066,1
+Style: EpTitle,Times New Roman,22,&H00E3F5F2,&H000000FF,&H0022312F,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0035,0010,0057,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:15.11,0:00:18.62,main,Aul,0000,0000,0000,,Muito bem, bravos heróis.
+Dialogue: 0,0:00:18.62,0:00:20.20,main,Aul,0000,0000,0000,,Esta noite iremos celebrar!
+Dialogue: 0,0:00:20.66,0:00:22.79,main,Aul,0000,0000,0000,,Aproveitem bem!
+Dialogue: 0,0:00:22.79,0:00:24.71,main,All,0000,0000,0000,,É!
+Dialogue: 0,0:00:25.46,0:00:27.92,main,Nob1,0000,0000,0000,,Não esperava menos dos heróis.
+Dialogue: 0,0:00:27.92,0:00:29.96,main,Nob2,0000,0000,0000,,Nosso país não precisa\Nse preocupar com nada.
+Dialogue: 0,0:00:30.88,0:00:32.72,italics,N,0000,0000,0000,,Pra que essa festa?
+Dialogue: 0,0:00:32.72,0:00:35.97,italics,N,0000,0000,0000,,Eu nunca teria vindo aqui se\Nnão fosse pela recompensa.
+Dialogue: 0,0:00:36.47,0:00:39.93,main,Nob3,0000,0000,0000,,Ouvi que as baixas desta\Nvez têm apenas um dígito.
+Dialogue: 0,0:00:40.31,0:00:43.10,main,Nob4,0000,0000,0000,,Viva aos nossos heróis.
+Dialogue: 0,0:00:43.10,0:00:46.65,main,Cap,0000,0000,0000,,Eu fiquei na minha formação\Nperante um monstro gigante
+Dialogue: 0,0:00:46.65,0:00:49.32,main,Cap,0000,0000,0000,,e lutei com orgulho,\Ncomo um bom cavaleiro real...
+Dialogue: 0,0:00:48.73,0:00:49.86,top,N,0000,0000,0000,,O quê?
+Dialogue: 0,0:00:49.86,0:00:53.53,main,Nob5,0000,0000,0000,,Estou muito honrada em\Nconhecê-lo, Herói de Lança.
+Dialogue: 0,0:00:53.53,0:00:55.82,main,Nob6,0000,0000,0000,,Você tem uma acompanhante?
+Dialogue: 0,0:00:57.45,0:01:00.12,main,Myne,0000,0000,0000,,Motoyasu-sama ainda está exausto.
+Dialogue: 0,0:01:03.00,0:01:04.33,main,Mot,0000,0000,0000,,Você aí.
+Dialogue: 0,0:01:05.12,0:01:06.12,main,Myne,0000,0000,0000,,Motoyasu-sama...
+Dialogue: 0,0:01:12.30,0:01:13.80,main,R,0000,0000,0000,,Naofumi-sama...
+Dialogue: 0,0:01:15.34,0:01:17.72,main,R,0000,0000,0000,,Não está com fome?
+Dialogue: 0,0:01:17.72,0:01:19.26,main,R,0000,0000,0000,,Tem muita comida aqui!
+Dialogue: 0,0:01:20.89,0:01:22.51,main,N,0000,0000,0000,,Se quiser comer, pode ir.
+Dialogue: 0,0:01:23.06,0:01:24.73,main,R,0000,0000,0000,,Você deveria vir comigo.
+Dialogue: 0,0:01:24.73,0:01:25.60,main,N,0000,0000,0000,,Eu não quero.
+Dialogue: 0,0:01:32.61,0:01:34.53,sign_16244_165_When_two_more_wi,Sign,0000,0000,0000,,{\fad(362,1516)}Pessoas ou objetos podem ser\Nregistrados para terem autorização para\Nserem teletransportados pela ampulheta.
+Dialogue: 0,0:01:34.65,0:01:36.70,italics,N,0000,0000,0000,,Teleportar pessoas comigo, é?
+Dialogue: 0,0:01:38.07,0:01:42.83,sign_16244_165_When_two_more_wi,Sign,0000,0000,0000,,{\fad(1399,223)}Pessoas ou objetos podem ser\Nregistrados para terem autorização para\Nserem teletransportados pela ampulheta.
+Dialogue: 0,0:01:38.28,0:01:40.74,italics,N,0000,0000,0000,,Se eu ao menos tivesse percebido antes...
+Dialogue: 0,0:01:42.16,0:01:43.37,main,R,0000,0000,0000,,Vamos comer juntos.
+Dialogue: 0,0:01:45.79,0:01:47.75,main,R,0000,0000,0000,,Coma um pouco também.
+Dialogue: 0,0:01:47.75,0:01:49.25,main,N,0000,0000,0000,,Não, eu...
+Dialogue: 0,0:01:49.25,0:01:50.88,main,N,0000,0000,0000,,Tá bem gostoso, sabia?
+Dialogue: 0,0:01:53.09,0:01:53.96,main,N,0000,0000,0000,,Viu?
+Dialogue: 0,0:01:58.43,0:01:59.51,main,Mot,0000,0000,0000,,Naofumi...
+Dialogue: 0,0:02:05.85,0:02:07.31,main,Mot,0000,0000,0000,,Duele comigo.
+Dialogue: 0,0:03:43.82,0:03:48.58,EpTitle,,0000,0000,0000,,{\fad(438,596)}Canção de Ninar da Madrugada
+Dialogue: 0,0:03:45.87,0:03:50.54,main,Mot,0000,0000,0000,,Ouvi dizer que a\NRaphtalia-chan é sua escrava.
+Dialogue: 0,0:03:52.16,0:03:53.37,main,N,0000,0000,0000,,E se for?
+Dialogue: 0,0:03:53.37,0:03:54.58,main,Mot,0000,0000,0000,,Você...
+Dialogue: 0,0:03:55.00,0:03:57.00,main,N,0000,0000,0000,,Raphtalia é minha escrava.
+Dialogue: 0,0:03:57.00,0:03:58.38,main,N,0000,0000,0000,,E daí?
+Dialogue: 0,0:03:58.38,0:04:02.26,main,Mot,0000,0000,0000,,Ouça! Não é certo escravizar pessoas!
+Dialogue: 0,0:04:02.26,0:04:03.83,main,N,0000,0000,0000,,Olhe só pra você.
+Dialogue: 0,0:04:03.83,0:04:07.97,main,N,0000,0000,0000,,Neste país, a escravidão não foi abolida.
+Dialogue: 0,0:04:07.97,0:04:09.85,main,Mot,0000,0000,0000,,Mas somos heróis!
+Dialogue: 0,0:04:09.85,0:04:11.98,main,Mot,0000,0000,0000,,Não podemos usar escravos!
+Dialogue: 0,0:04:11.98,0:04:14.10,main,N,0000,0000,0000,,Essa é a sua opinião.
+Dialogue: 0,0:04:14.10,0:04:15.31,main,N,0000,0000,0000,,Eu discordo.
+Dialogue: 0,0:04:16.90,0:04:18.02,main,Mot,0000,0000,0000,,Lute comigo!
+Dialogue: 0,0:04:18.73,0:04:21.44,main,Mot,0000,0000,0000,,Se eu ganhar, liberte a Raphtalia-chan.
+Dialogue: 0,0:04:22.57,0:04:24.78,main,N,0000,0000,0000,,E se eu ganhar, o que você fará?
+Dialogue: 0,0:04:24.78,0:04:29.70,main,Mot,0000,0000,0000,,Nesse caso... Pode fazer o que quiser.
+Dialogue: 0,0:04:29.70,0:04:31.33,main,N,0000,0000,0000,,Isso não vai dar em nada.
+Dialogue: 0,0:04:31.33,0:04:32.25,main,R,0000,0000,0000,,Naofumi-sama?
+Dialogue: 0,0:04:32.87,0:04:35.29,main,Its,0000,0000,0000,,Ele tem uma escrava no seu grupo?
+Dialogue: 0,0:04:35.29,0:04:37.71,main,Ren,0000,0000,0000,,Eu achei que ele não\Ntinha como ser mais ralé.
+Dialogue: 0,0:04:40.88,0:04:42.67,main,Aul,0000,0000,0000,,Eu ouvi a conversa.
+Dialogue: 0,0:04:43.88,0:04:48.18,main,Aul,0000,0000,0000,,Um herói usando um\Ndemi-humano como escravo?
+Dialogue: 0,0:04:48.18,0:04:52.14,main,Aul,0000,0000,0000,,Parece que o Herói de\NEscudo é um pecador mesmo.
+Dialogue: 0,0:04:54.31,0:04:57.06,main,Aul,0000,0000,0000,,Eu ordeno que aceite o desafio!
+Dialogue: 0,0:04:59.82,0:05:01.65,main,R,0000,0000,0000,,Isso não é necessário!
+Dialogue: 0,0:05:01.65,0:05:04.40,main,R,0000,0000,0000,,Eu estou com Naofumi-sama\Nporque eu quero.
+Dialogue: 0,0:05:04.40,0:05:05.85,main,N,0000,0000,0000,,O que pretende?!
+Dialogue: 0,0:05:05.85,0:05:07.82,main,Aul,0000,0000,0000,,Pobre garota.
+Dialogue: 0,0:05:07.82,0:05:11.33,main,Aul,0000,0000,0000,,Você está com uma maldição que\Nte obriga a defender seu mestre.
+Dialogue: 0,0:05:13.58,0:05:14.71,main,Aul,0000,0000,0000,,Não se preocupe.
+Dialogue: 0,0:05:14.71,0:05:18.33,main,Aul,0000,0000,0000,,Assim que Motoyasu-dono ganhar,\Nvocê estará livre dessa maldição.
+Dialogue: 0,0:05:18.33,0:05:19.79,main,N,0000,0000,0000,,Ei! Pare com isso!
+Dialogue: 0,0:05:19.79,0:05:21.13,main,Kni,0000,0000,0000,,Desembainhar espadas!
+Dialogue: 0,0:05:24.84,0:05:28.64,main,Aul,0000,0000,0000,,Se não ouvir minha ordem,\Nirei confiscar sua escrava.
+Dialogue: 0,0:05:28.64,0:05:31.47,main,Mot,0000,0000,0000,,Espero que não esteja pensando em fugir.
+Dialogue: 0,0:05:31.47,0:05:33.18,main,N,0000,0000,0000,,Seu maldito!
+Dialogue: 0,0:05:34.02,0:05:37.27,main,N,0000,0000,0000,,Se eu ganhar, vocês vão\Nme devolver a Raphtalia!
+Dialogue: 0,0:05:39.23,0:05:42.52,main,Myne,0000,0000,0000,,E como você vai ganhar,\Nsenhor Herói do {\i1}Escudo{\i0}?
+Dialogue: 0,0:05:50.70,0:05:55.37,main,Min,0000,0000,0000,,O duelo entre o Herói de Lança e o\NHerói de Escudo irá começar agora!
+Dialogue: 0,0:05:55.37,0:06:02.25,main,Min,0000,0000,0000,,O duelo termina quando um deles\Nficar encurralado ou admitir derrota.
+Dialogue: 0,0:06:03.38,0:06:05.05,sign_33122_363_Legendary_Weapon,Sign,0000,0000,0000,,{\fad(500,1)}Violação de Regra de Arma Lendária:\NSegurar arma não-designada.
+Dialogue: 0,0:06:18.48,0:06:22.90,main,Min,0000,0000,0000,,Esse duelo acontecerá na presença\Ndo Rei Melromarc e do Papa,
+Dialogue: 0,0:06:22.90,0:06:26.28,main,Min,0000,0000,0000,,e portanto, é oficial e legítimo.
+Dialogue: 0,0:06:28.15,0:06:29.91,main,Myne,0000,0000,0000,,Motoyasu-sama!
+Dialogue: 0,0:06:29.91,0:06:31.45,main,Myne,0000,0000,0000,,Boa sorte!
+Dialogue: 0,0:06:36.41,0:06:41.79,main,Mot,0000,0000,0000,,Lembra-se da história da disputa\Nentre a poderosa lança e escudo?
+Dialogue: 0,0:06:43.92,0:06:47.30,main,Mot,0000,0000,0000,,Naofumi, seja homem\Ne admita sua derrota.
+Dialogue: 0,0:06:54.68,0:06:55.14,main,Min,0000,0000,0000,,Preparar...
+Dialogue: 0,0:06:57.02,0:06:58.14,main,Min,0000,0000,0000,,Começar!
+Dialogue: 0,0:07:03.52,0:07:04.65,main,Mot,0000,0000,0000,,Você segurou?
+Dialogue: 0,0:07:04.65,0:07:07.57,main,Mot,0000,0000,0000,,Acho que você não é o\NHerói de Escudo a toa.
+Dialogue: 0,0:07:07.57,0:07:09.24,main,N,0000,0000,0000,,Você perdeu.
+Dialogue: 0,0:07:10.24,0:07:13.37,main,N,0000,0000,0000,,Se essa for a batalha entre\Na poderosa lança e escudo,
+Dialogue: 0,0:07:13.37,0:07:16.95,main,N,0000,0000,0000,,você perdeu na hora que não\Npôde perfurar meu escudo!
+Dialogue: 0,0:07:26.46,0:07:28.13,main,Mot,0000,0000,0000,,Lança do Caos!
+Dialogue: 0,0:07:40.18,0:07:40.98,main,Mot,0000,0000,0000,,Droga!
+Dialogue: 0,0:07:44.69,0:07:47.48,main,Myne,0000,0000,0000,,Um ataque com o escudo? Claro que não...
+Dialogue: 0,0:07:48.11,0:07:49.36,main,Mot,0000,0000,0000,,Ai!
+Dialogue: 0,0:07:49.36,0:07:50.53,main,Mot,0000,0000,0000,,P-Por quê?
+Dialogue: 0,0:07:51.07,0:07:53.70,main,Myne,0000,0000,0000,,Um balão? Por que tem um aqui?
+Dialogue: 0,0:07:58.54,0:08:01.29,main,Mot,0000,0000,0000,,O que acha que está fazendo?
+Dialogue: 0,0:08:01.29,0:08:05.46,main,N,0000,0000,0000,,Se não posso ganhar, então\Nposso te provocar um pouco.
+Dialogue: 0,0:08:05.46,0:08:06.42,main,Mot,0000,0000,0000,,Maldito!
+Dialogue: 0,0:08:07.63,0:08:10.67,main,Mot,0000,0000,0000,,Lute comigo de forma justa!
+Dialogue: 0,0:08:12.34,0:08:13.80,sign_25674_228_The_Village_of_L,Sign,0000,0000,0000,,{\fad(447,1)}Escudo de Cachorro de Duas Cabeças\NHabilidade Exclusiva: Mordida de Cachorro
+Dialogue: 0,0:08:15.39,0:08:16.64,main,Mot,0000,0000,0000,,Me solta!
+Dialogue: 0,0:08:16.64,0:08:18.18,main,N,0000,0000,0000,,Escudo de Ataque Aéreo!
+Dialogue: 0,0:08:22.39,0:08:24.23,main,N,0000,0000,0000,,Prisão de Escudo!
+Dialogue: 0,0:08:29.69,0:08:31.61,main,Mot,0000,0000,0000,,Ei! Pare com isso!
+Dialogue: 0,0:08:31.61,0:08:32.65,main,Mot,0000,0000,0000,,Merda!
+Dialogue: 0,0:08:32.65,0:08:36.24,top,Mot,0000,0000,0000,,Isso dói! Pare com isso,\Nseu covarde, trapaceiro!
+Dialogue: 0,0:08:33.11,0:08:34.15,main,W,0000,0000,0000,,Não pode ser.
+Dialogue: 0,0:08:34.15,0:08:36.24,main,G,0000,0000,0000,,Se continuar assim,\No de Escudo pode ganhar.
+Dialogue: 0,0:08:36.57,0:08:38.58,main,Its,0000,0000,0000,,Naofumi-san está na vantagem.
+Dialogue: 0,0:08:39.28,0:08:40.20,main,Ren,0000,0000,0000,,É.
+Dialogue: 0,0:08:43.29,0:08:47.13,main,W,0000,0000,0000,,Ele usa só um escudo, o que pensa que\Nestá fazendo com o Herói de Lança?
+Dialogue: 0,0:08:47.13,0:08:50.00,main,G,0000,0000,0000,,Você não respeita nem o duelo sagrado?!
+Dialogue: 0,0:08:54.63,0:08:56.80,main,N,0000,0000,0000,,Admita logo sua derrota.
+Dialogue: 0,0:08:56.80,0:08:59.72,main,N,0000,0000,0000,,Quer passar mais vergonha, garanhão?
+Dialogue: 0,0:09:01.43,0:09:03.93,main,Mot,0000,0000,0000,,A-Até parece que eu me renderia.
+Dialogue: 0,0:09:05.39,0:09:06.65,main,N,0000,0000,0000,,Entendi.
+Dialogue: 0,0:09:07.44,0:09:08.27,main,N,0000,0000,0000,,Então...
+Dialogue: 0,0:09:08.27,0:09:12.32,main,N,0000,0000,0000,,Então posso me focar em\Natacar seu rosto e virilha?
+Dialogue: 0,0:09:13.19,0:09:15.40,main,N,0000,0000,0000,,Afinal, sou um trapaceiro!
+Dialogue: 0,0:09:15.40,0:09:17.45,main,Mot,0000,0000,0000,,Pare!
+Dialogue: 0,0:09:26.96,0:09:28.46,italics,N,0000,0000,0000,,Magia?
+Dialogue: 0,0:09:28.46,0:09:30.38,italics,N,0000,0000,0000,,Aquela mulher!
+Dialogue: 0,0:09:30.38,0:09:32.09,main,N,0000,0000,0000,,Sua vadia!
+Dialogue: 0,0:09:44.10,0:09:47.39,main,Mot,0000,0000,0000,,Lança de Eletricidade!
+Dialogue: 0,0:10:02.74,0:10:05.50,main,Mot,0000,0000,0000,,A vitória é minha!
+Dialogue: 0,0:10:20.26,0:10:21.47,main,N,0000,0000,0000,,Espere.
+Dialogue: 0,0:10:23.22,0:10:26.27,main,N,0000,0000,0000,,Alguém interferiu no\Nduelo de um contra um.
+Dialogue: 0,0:10:26.27,0:10:28.02,main,N,0000,0000,0000,,Isso não conta.
+Dialogue: 0,0:10:28.02,0:10:29.19,main,Mot,0000,0000,0000,,Hã?
+Dialogue: 0,0:10:29.19,0:10:32.11,main,N,0000,0000,0000,,Sua companheira interferiu no duelo!
+Dialogue: 0,0:10:33.15,0:10:34.78,main,Mot,0000,0000,0000,,É desculpa de perdedor?
+Dialogue: 0,0:10:34.98,0:10:35.86,main,N,0000,0000,0000,,Não!
+Dialogue: 0,0:10:36.36,0:10:38.28,main,N,0000,0000,0000,,Todos aqui devem ter visto!
+Dialogue: 0,0:10:38.99,0:10:42.07,main,N,0000,0000,0000,,Vocês viram aquela mulher,\Na Myne, usar magia, não é?
+Dialogue: 0,0:10:42.45,0:10:44.28,main,N,0000,0000,0000,,Eu sei que viram!
+Dialogue: 0,0:10:44.28,0:10:47.04,main,N,0000,0000,0000,,Ela usou sua magia para ajudá-lo...
+Dialogue: 0,0:10:50.12,0:10:52.75,main,N,0000,0000,0000,,Não... Eles devem ter visto sim.
+Dialogue: 0,0:10:52.75,0:10:56.26,main,Aul,0000,0000,0000,,Não há porque acreditar nas\Npalavras de um criminoso.
+Dialogue: 0,0:10:56.26,0:10:57.46,main,Aul,0000,0000,0000,,Herói de Lança,
+Dialogue: 0,0:10:57.46,0:10:59.68,main,Aul,0000,0000,0000,,você é o vencedor!
+Dialogue: 0,0:11:00.93,0:11:02.26,main,Myne,0000,0000,0000,,Eu sabia que você conseguiria,
+Dialogue: 0,0:11:03.43,0:11:05.26,main,Myne,0000,0000,0000,,Motoyasu-sama.
+Dialogue: 0,0:11:05.26,0:11:06.10,main,Mot,0000,0000,0000,,Own...
+Dialogue: 0,0:11:13.77,0:11:17.53,main,Myne,0000,0000,0000,,Herói de Escudo, imagino como se sente.
+Dialogue: 0,0:11:17.53,0:11:22.24,main,Myne,0000,0000,0000,,É muito triste mesmo ter\Nque lutar sozinho de novo.
+Dialogue: 0,0:11:28.45,0:11:31.04,main,Aul,0000,0000,0000,,Você foi brilhante, Motoyasu-dono.
+Dialogue: 0,0:11:32.12,0:11:35.67,main,Aul,0000,0000,0000,,Minha filha, Malty, escolheu bem.
+Dialogue: 0,0:11:36.75,0:11:38.09,main,Malt,0000,0000,0000,,Claro, papai.
+Dialogue: 0,0:11:39.01,0:11:43.26,main,Mot,0000,0000,0000,,Fiquei muito surpreso quando\Nsoube que a Myne é uma princesa.
+Dialogue: 0,0:11:43.26,0:11:44.22,main,Malt,0000,0000,0000,,Sim.
+Dialogue: 0,0:11:44.22,0:11:47.22,main,Malt,0000,0000,0000,,Eu luto para colaborar com a paz mundial.
+Dialogue: 0,0:11:48.81,0:11:52.73,italics,N,0000,0000,0000,,Então eles planejaram tudo...
+Dialogue: 0,0:11:53.94,0:11:58.69,italics,N,0000,0000,0000,,A filha tramou contra mim pra cair\Nnas graças de seu herói preferido.
+Dialogue: 0,0:11:59.07,0:12:03.74,italics,N,0000,0000,0000,,E o pai distorceu os fatos\Npelo bem de sua filha.
+Dialogue: 0,0:12:04.20,0:12:07.70,italics,N,0000,0000,0000,,O duelo foi planejado desde o começo!
+Dialogue: 0,0:12:07.70,0:12:11.21,flashback,Malt,0000,0000,0000,,O Herói de Escudo forçou\Naquela garota a ser sua escrava.
+Dialogue: 0,0:12:11.75,0:12:13.83,flashback,Malt,0000,0000,0000,,Por favor, salve-a.
+Dialogue: 0,0:12:16.92,0:12:21.97,italics,N,0000,0000,0000,,Eles querem me ver sofrer tanto assim?
+Dialogue: 0,0:12:24.26,0:12:27.05,italics,N,0000,0000,0000,,Eu não vim a esse mundo porque eu quis.
+Dialogue: 0,0:12:27.85,0:12:29.89,italics,N,0000,0000,0000,,Vocês que me chamaram!
+Dialogue: 0,0:12:29.89,0:12:30.81,italics,N,0000,0000,0000,,Mesmo assim...
+Dialogue: 0,0:12:31.81,0:12:34.35,italics,N,0000,0000,0000,,Por que só eu preciso passar por isso?
+Dialogue: 0,0:12:34.77,0:12:40.78,main,Min,0000,0000,0000,,A garota escravizada pelo Herói de\NEscudo foi libertada pelo Herói de Lança!
+Dialogue: 0,0:12:41.74,0:12:45.95,main,W,0000,0000,0000,,Nós não deveríamos ter\Ninvocado o Herói de Escudo.
+Dialogue: 0,0:12:45.95,0:12:48.87,main,G,0000,0000,0000,,Os outros três são mais do que suficientes!
+Dialogue: 0,0:12:48.87,0:12:51.41,main,W,0000,0000,0000,,A gente deveria se livrar\Ndesse criminoso de merda.
+Dialogue: 0,0:12:51.41,0:12:53.29,main,G,0000,0000,0000,,Nosso país não precisa do Escudo!
+Dialogue: 0,0:12:53.66,0:12:56.08,main,G,0000,0000,0000,,Executem o Herói de Escudo!
+Dialogue: 0,0:12:56.46,0:12:57.79,main,N,0000,0000,0000,,De novo reclamando do Escudo?
+Dialogue: 0,0:12:58.84,0:13:02.01,main,N,0000,0000,0000,,É só porque sou o Herói de Escudo?
+Dialogue: 0,0:13:02.88,0:13:04.34,main,N,0000,0000,0000,,Droga...
+Dialogue: 0,0:13:04.34,0:13:07.64,main,N,0000,0000,0000,,Mas que droga!
+Dialogue: 0,0:13:09.51,0:13:11.18,main,N,0000,0000,0000,,Que droga...
+Dialogue: 0,0:13:16.56,0:13:19.73,main,Malt,0000,0000,0000,,Bom, vamos livrar a garota da maldição.
+Dialogue: 0,0:13:24.61,0:13:25.95,main,N,0000,0000,0000,,Raphtalia?
+Dialogue: 0,0:13:27.70,0:13:29.16,main,Aul,0000,0000,0000,,Comecem.
+Dialogue: 0,0:13:35.79,0:13:36.62,main,N,0000,0000,0000,,Ei!
+Dialogue: 0,0:13:40.75,0:13:42.09,sign_22916_178_Slave_pact_with_,Sign,0000,0000,0000,,Pacto de escravo com Raphtalia encerrado
+Dialogue: 0,0:13:42.10,0:13:44.34,main,Malt,0000,0000,0000,,Agora você é livre.
+Dialogue: 0,0:13:44.34,0:13:47.34,main,Malt,0000,0000,0000,,Seja grata pela caridade que\No Motoyasu-sama lhe mostrou.
+Dialogue: 0,0:13:53.89,0:13:54.98,main,N,0000,0000,0000,,Raphtalia...
+Dialogue: 0,0:14:11.66,0:14:13.74,main,N,0000,0000,0000,,Chega... Chega disso!
+Dialogue: 0,0:14:22.88,0:14:24.80,main,N,0000,0000,0000,,Isso é um inferno.
+Dialogue: 0,0:14:26.13,0:14:28.26,main,N,0000,0000,0000,,Um mundo assim...
+Dialogue: 0,0:14:31.22,0:14:33.22,main,N,0000,0000,0000,,Deveria ser destruído!
+Dialogue: 0,0:14:34.14,0:14:37.73,sign_24196_186_Curse_Series_Req,Sign,0000,0000,0000,,{\fad(1000,1)}Requerimentos para Série de Maldições Desbloqueadas
+Dialogue: 0,0:14:40.69,0:14:42.02,main,R,0000,0000,0000,,Seu trapaceiro!
+Dialogue: 0,0:14:42.82,0:14:45.73,main,Malt,0000,0000,0000,,Como ousa fazer isso com Motoyasu-sama?
+Dialogue: 0,0:14:45.73,0:14:49.45,main,R,0000,0000,0000,,Quando eu pedi pra ser libertada?!
+Dialogue: 0,0:14:49.45,0:14:53.62,main,Mot,0000,0000,0000,,M-Mas ele estava abusando de você, não?
+Dialogue: 0,0:14:53.62,0:14:56.54,main,R,0000,0000,0000,,O que você sabe do Naofumi-sama?!
+Dialogue: 0,0:14:57.50,0:15:01.88,main,R,0000,0000,0000,,Ele nunca me obrigou a fazer\Nnada que não conseguisse!
+Dialogue: 0,0:15:02.25,0:15:06.55,main,R,0000,0000,0000,,Ele só usou a maldição quando eu\Nestava com medo demais para lutar!
+Dialogue: 0,0:15:07.21,0:15:08.38,main,Mot,0000,0000,0000,,Esse é o problema!
+Dialogue: 0,0:15:09.13,0:15:11.26,main,Mot,0000,0000,0000,,Ninguém deve ser forçado a lutar!
+Dialogue: 0,0:15:11.26,0:15:13.85,main,R,0000,0000,0000,,O Naofumi-sama não consegue\Nusar nenhuma arma!
+Dialogue: 0,0:15:13.85,0:15:16.72,main,R,0000,0000,0000,,Alguém precisa lutar por ele!
+Dialogue: 0,0:15:16.72,0:15:18.39,main,Mot,0000,0000,0000,,Mas não precisa ser você.
+Dialogue: 0,0:15:18.39,0:15:20.60,main,Mot,0000,0000,0000,,Ele vai te usar até você\Nnão conseguir lutar mais.
+Dialogue: 0,0:15:21.40,0:15:24.23,main,R,0000,0000,0000,,O Naofumi-sama me defende!
+Dialogue: 0,0:15:24.23,0:15:26.36,main,R,0000,0000,0000,,Ele me deixa descansar\Nquando estou cansada!
+Dialogue: 0,0:15:26.36,0:15:29.36,main,Mot,0000,0000,0000,,Não, ele não é esse tipo de pessoa.
+Dialogue: 0,0:15:29.36,0:15:35.74,main,R,0000,0000,0000,,Você é capaz de estender a mão para\Num escravo doente quase morto?
+Dialogue: 0,0:15:36.24,0:15:41.00,main,R,0000,0000,0000,,Naofumi-sama me deu\Ntudo o que eu queria comer!
+Dialogue: 0,0:15:41.00,0:15:45.75,main,R,0000,0000,0000,,Ele me deu remédios caros\Npra tratar minha doença!
+Dialogue: 0,0:15:45.75,0:15:47.46,main,R,0000,0000,0000,,Você é capaz disso?!
+Dialogue: 0,0:15:48.46,0:15:50.38,main,Mot,0000,0000,0000,,C-Claro que eu...
+Dialogue: 0,0:15:50.38,0:15:54.93,main,R,0000,0000,0000,,Se isso fosse verdade, você teria\Num escravo ao seu lado também!
+Dialogue: 0,0:15:56.56,0:15:57.47,main,Mot,0000,0000,0000,,É...
+Dialogue: 0,0:15:56.89,0:15:58.43,top,Malt,0000,0000,0000,,Chega disso!
+Dialogue: 0,0:15:58.43,0:16:01.31,main,Malt,0000,0000,0000,,Como ousa, maldita demi-humana?
+Dialogue: 0,0:16:01.31,0:16:02.31,main,Nob,0000,0000,0000,,Olhe aqui!
+Dialogue: 0,0:16:02.85,0:16:04.48,main,Nob,0000,0000,0000,,O que tá acontecendo?
+Dialogue: 0,0:16:04.48,0:16:05.65,main,Nob,0000,0000,0000,,Uma briga?
+Dialogue: 0,0:16:06.44,0:16:11.36,main,Its,0000,0000,0000,,Myne-san, gostaria de falar com você\Nsobre sua interferência ilegal no duelo.
+Dialogue: 0,0:16:11.78,0:16:13.28,main,Malt,0000,0000,0000,,Do que está falando?
+Dialogue: 0,0:16:13.28,0:16:14.57,main,Mot,0000,0000,0000,,Interferência ilegal?
+Dialogue: 0,0:16:14.57,0:16:18.33,main,Ren,0000,0000,0000,,Você perdeu o duelo, Motoyasu.
+Dialogue: 0,0:16:18.99,0:16:22.54,main,Ren,0000,0000,0000,,{\i1}Alguém{\i0} acertou uma magia no Naofumi.
+Dialogue: 0,0:16:22.54,0:16:25.71,main,Ren,0000,0000,0000,,Foi difícil de ver porque era vento mágico.
+Dialogue: 0,0:16:25.71,0:16:26.75,main,Mot,0000,0000,0000,,Myne?
+Dialogue: 0,0:16:26.75,0:16:29.00,main,Myne,0000,0000,0000,,Você está imaginado coisas.
+Dialogue: 0,0:16:29.00,0:16:30.55,main,Myne,0000,0000,0000,,O público não viu nada.
+Dialogue: 0,0:16:30.55,0:16:32.63,main,Its,0000,0000,0000,,O rei mandou ficarem quietos.
+Dialogue: 0,0:16:33.13,0:16:35.30,main,Its,0000,0000,0000,,Uma olhada nos nobres deixou isso claro.
+Dialogue: 0,0:16:35.59,0:16:39.52,main,Ren,0000,0000,0000,,Não acredito que alguém da realeza\Ncorrompeu um duelo sagrado.
+Dialogue: 0,0:16:51.40,0:16:52.90,main,R,0000,0000,0000,,Naofumi-sama...
+Dialogue: 0,0:16:53.99,0:16:55.86,main,N,0000,0000,0000,,Por que você voltou?
+Dialogue: 0,0:16:56.62,0:16:58.16,main,N,0000,0000,0000,,Pra rir de mim?
+Dialogue: 0,0:16:59.12,0:16:59.83,main,R,0000,0000,0000,,Eu...
+Dialogue: 0,0:16:59.83,0:17:01.29,main,N,0000,0000,0000,,Eu não preciso de uma traidora.
+Dialogue: 0,0:17:01.83,0:17:03.25,main,N,0000,0000,0000,,Saia daqui.
+Dialogue: 0,0:17:04.79,0:17:06.42,main,R,0000,0000,0000,,Eu ouvi rumores.
+Dialogue: 0,0:17:06.88,0:17:11.38,main,R,0000,0000,0000,,Eles disseram que você era um herói horrível\Nque abusou de um membro do seu grupo.
+Dialogue: 0,0:17:13.47,0:17:16.51,main,R,0000,0000,0000,,Mas eu não acho que você faria isso...
+Dialogue: 0,0:17:16.51,0:17:17.89,main,N,0000,0000,0000,,Eu não fiz!
+Dialogue: 0,0:17:19.26,0:17:20.18,main,R,0000,0000,0000,,Naofumi-sama...
+Dialogue: 0,0:17:20.18,0:17:21.06,main,N,0000,0000,0000,,Saia daqui!
+Dialogue: 0,0:17:22.35,0:17:24.18,main,R,0000,0000,0000,,Por favor, ouça-me.
+Dialogue: 0,0:17:27.27,0:17:28.19,main,N,0000,0000,0000,,Não me toque!
+Dialogue: 0,0:17:30.40,0:17:33.82,main,N,0000,0000,0000,,Graças ao super caridoso\NMotoyasu, você tá livre agora.
+Dialogue: 0,0:17:33.82,0:17:35.65,main,N,0000,0000,0000,,Pode ficar longe de mim!
+Dialogue: 0,0:17:37.45,0:17:41.83,main,N,0000,0000,0000,,Ou ele te mandou vir ver a\Ncara do grande perdedor?
+Dialogue: 0,0:17:42.87,0:17:44.83,main,N,0000,0000,0000,,Por favor, me deixe sozinho.
+Dialogue: 0,0:17:53.09,0:17:56.18,main,R,0000,0000,0000,,Eu acredito em você, Naofumi-sama.
+Dialogue: 0,0:17:56.97,0:17:59.89,main,R,0000,0000,0000,,O que posso fazer para\Nque acredite em mim?
+Dialogue: 0,0:18:00.51,0:18:01.76,main,N,0000,0000,0000,,"Acreditar em você"?
+Dialogue: 0,0:18:02.43,0:18:04.48,main,N,0000,0000,0000,,Depois de me trair?
+Dialogue: 0,0:18:05.23,0:18:08.65,main,R,0000,0000,0000,,Eu sempre estarei do seu lado,\Nnão importa o que aconteça!
+Dialogue: 0,0:18:08.65,0:18:09.65,main,N,0000,0000,0000,,Mentira!
+Dialogue: 0,0:18:10.06,0:18:12.44,main,N,0000,0000,0000,,Só está falando pra me enganar de novo!
+Dialogue: 0,0:18:12.86,0:18:13.61,main,R,0000,0000,0000,,Eu...
+Dialogue: 0,0:18:13.61,0:18:14.44,main,N,0000,0000,0000,,Cale a boca!
+Dialogue: 0,0:18:14.90,0:18:17.74,main,N,0000,0000,0000,,O que mais vocês irão tramar pra mim?
+Dialogue: 0,0:18:18.45,0:18:20.99,main,N,0000,0000,0000,,Eu tive azar assim que cheguei.
+Dialogue: 0,0:18:21.87,0:18:24.29,main,N,0000,0000,0000,,Por mais que eu tente,\Nninguém irá me aceitar.
+Dialogue: 0,0:18:24.95,0:18:26.87,main,N,0000,0000,0000,,Ninguém acredita em mim.
+Dialogue: 0,0:18:27.79,0:18:29.88,main,N,0000,0000,0000,,Por causa dessa merda, eu...
+Dialogue: 0,0:18:32.21,0:18:33.34,main,N,0000,0000,0000,,Droga!
+Dialogue: 0,0:18:34.80,0:18:39.01,main,R,0000,0000,0000,,Este escudo salvou\Nminha vida muitas vezes.
+Dialogue: 0,0:18:41.05,0:18:42.68,main,R,0000,0000,0000,,E durante a Onda...
+Dialogue: 0,0:18:43.35,0:18:45.60,main,R,0000,0000,0000,,Mesmo não conseguindo lutar,
+Dialogue: 0,0:18:45.60,0:18:48.73,main,R,0000,0000,0000,,você defendeu o povo\Ndo vilarejo usando isso.
+Dialogue: 0,0:18:49.60,0:18:53.48,main,N,0000,0000,0000,,Eu não fiz isso por eles.
+Dialogue: 0,0:18:53.48,0:18:57.53,main,R,0000,0000,0000,,Mesmo assim, você salvou muitas vidas.
+Dialogue: 0,0:18:57.95,0:18:59.70,main,N,0000,0000,0000,,Eu não sou um cara tão bom.
+Dialogue: 0,0:18:59.70,0:19:03.49,main,N,0000,0000,0000,,Eu só te vi como uma\Nferramenta no começo.
+Dialogue: 0,0:19:03.49,0:19:06.70,main,R,0000,0000,0000,,Mas você me salvou.
+Dialogue: 0,0:19:06.70,0:19:07.96,main,N,0000,0000,0000,,Não!
+Dialogue: 0,0:19:07.96,0:19:11.08,main,N,0000,0000,0000,,Eu só tava pensando em mim...
+Dialogue: 0,0:19:21.01,0:19:25.81,main,R,0000,0000,0000,,Eu sei que você é melhor\Nque todos neste mundo.
+Dialogue: 0,0:19:26.68,0:19:29.10,main,R,0000,0000,0000,,Eu sei o quão gentil você é.
+Dialogue: 0,0:19:30.39,0:19:34.52,main,R,0000,0000,0000,,Então mesmo que o mundo\Ntodo fale mal de você,
+Dialogue: 0,0:19:34.52,0:19:36.53,main,R,0000,0000,0000,,eu direi a eles que estão errados.
+Dialogue: 0,0:19:36.53,0:19:39.78,main,R,0000,0000,0000,,E direi várias vezes o quão incrível você é.
+Dialogue: 0,0:19:40.53,0:19:43.74,main,R,0000,0000,0000,,Você me salvou, me deu uma espada,
+Dialogue: 0,0:19:43.74,0:19:46.99,main,R,0000,0000,0000,,e me deu um propósito de vida.
+Dialogue: 0,0:19:51.29,0:19:52.96,main,R,0000,0000,0000,,Eu sou sua espada.
+Dialogue: 0,0:19:53.79,0:19:58.05,main,R,0000,0000,0000,,Eu irei te seguir, não\Nimporta os obstáculos.
+Dialogue: 0,0:19:58.96,0:20:02.93,italics,N,0000,0000,0000,,Essas são as palavras que\Neu sempre desejei ouvir.
+Dialogue: 0,0:20:04.76,0:20:07.51,italics,N,0000,0000,0000,,Não, eu só não a ouvi antes...
+Dialogue: 0,0:20:08.18,0:20:10.18,flashback,R,0000,0000,0000,,Eu sou sua espada!
+Dialogue: 0,0:20:11.73,0:20:14.69,flashback,R,0000,0000,0000,,Aonde quer que você vá, eu irei junto.
+Dialogue: 0,0:20:19.82,0:20:24.37,main,R,0000,0000,0000,,Mesmo que não consiga confiar\Nem ninguém, eu confio em você.
+Dialogue: 0,0:20:24.37,0:20:26.95,main,R,0000,0000,0000,,Eu confio em você, pois é\No homem que me salvou.
+Dialogue: 0,0:20:26.95,0:20:28.49,main,R,0000,0000,0000,,Não, eu confio...
+Dialogue: 0,0:20:33.67,0:20:35.50,main,R,0000,0000,0000,,No grande Herói de Escudo.
+Dialogue: 0,0:20:41.55,0:20:43.30,main,N,0000,0000,0000,,Q-Quem é você?
+Dialogue: 0,0:20:43.76,0:20:45.51,main,R,0000,0000,0000,,O que está falando?
+Dialogue: 0,0:20:45.51,0:20:47.81,main,R,0000,0000,0000,,Sou eu, Raphtalia.
+Dialogue: 0,0:20:47.81,0:20:51.06,main,N,0000,0000,0000,,Mas... A Raphtalia é uma criança.
+Dialogue: 0,0:20:51.06,0:20:52.56,main,R,0000,0000,0000,,Que coisa...
+Dialogue: 0,0:20:52.56,0:20:55.48,main,R,0000,0000,0000,,Quando vai parar de me\Ntratar como criança?
+Dialogue: 0,0:20:55.94,0:21:00.90,main,R,0000,0000,0000,,Digo, ainda sou uma criança irresponsável\Nque chora por qualquer coisa.
+Dialogue: 0,0:21:01.61,0:21:03.82,main,R,0000,0000,0000,,Talvez eu até seja um peso.
+Dialogue: 0,0:21:03.82,0:21:07.45,main,R,0000,0000,0000,,Mas, por favor, deixe-me ficar ao seu lado.
+Dialogue: 0,0:21:08.66,0:21:11.79,main,R,0000,0000,0000,,Preciso de você, Naofumi-sama.
+Dialogue: 0,0:21:31.90,0:21:33.68,main,Mot,0000,0000,0000,,Eu não fiz nada de errado!
+Dialogue: 0,0:21:34.15,0:21:37.05,main,Mot,0000,0000,0000,,O errado é um herói ter um escravo!
+Dialogue: 0,0:21:37.05,0:21:41.11,main,Mot,0000,0000,0000,,A Raphtalia-chan pode estar fazendo\Nisso porque sofreu lavagem cerebral.
+Dialogue: 0,0:21:41.11,0:21:42.69,main,Ren,0000,0000,0000,,Eu não sei.
+Dialogue: 0,0:21:43.41,0:21:48.11,main,Its,0000,0000,0000,,Acho incrível você dizer\Nisso depois do que viu.
+Dialogue: 0,0:21:53.73,0:21:55.32,main,R,0000,0000,0000,,Deve ter sido doloroso.
+Dialogue: 0,0:21:55.71,0:21:59.33,main,R,0000,0000,0000,,De agora em diante,\Ndivida sua dor comigo.
+Dialogue: 0,0:22:16.91,0:22:19.61,main,R,0000,0000,0000,,Bom dia, Naofumi-sama.
+Dialogue: 0,0:22:24.50,0:22:27.61,main,N,0000,0000,0000,,Você que fez isso?
+Dialogue: 0,0:22:27.61,0:22:28.85,main,R,0000,0000,0000,,Sim!
+Dialogue: 0,0:22:28.85,0:22:33.14,main,R,0000,0000,0000,,São os restos que peguei da cozinha\Ndo castelo e coloquei no pão.
+Dialogue: 0,0:22:35.37,0:22:37.79,main,N,0000,0000,0000,,Você {\i1}é{\i0} a Raphtalia, certo?
+Dialogue: 0,0:22:38.75,0:22:40.94,main,N,0000,0000,0000,,Ainda não me acostumei.
+Dialogue: 0,0:22:42.45,0:22:45.61,main,R,0000,0000,0000,,Quando demi-humanos sobem\Nde nível enquanto criança,
+Dialogue: 0,0:22:45.61,0:22:48.27,main,R,0000,0000,0000,,seus corpos acompanham e\Ncrescem rapidamente também.
+Dialogue: 0,0:22:49.89,0:22:55.33,main,R,0000,0000,0000,,É por isso que demi-humanos são vistos\Ncomo bestas inumanas e são discriminadas.
+Dialogue: 0,0:22:55.98,0:22:56.97,main,N,0000,0000,0000,,Entendi.
+Dialogue: 0,0:22:58.15,0:23:00.49,main,R,0000,0000,0000,,Isso tá muito bom pra ser apenas restos!
+Dialogue: 0,0:23:09.57,0:23:10.99,main,R,0000,0000,0000,,Naofumi-sama?
+Dialogue: 0,0:23:11.32,0:23:13.78,main,N,0000,0000,0000,,Posso sentir o gosto, é bom!
+Dialogue: 0,0:23:16.80,0:23:20.63,main,R,0000,0000,0000,,A partir de amanhã, vamos\Ncomer muitas coisas gostosas.
+Dialogue: 0,0:23:24.47,0:23:26.03,main,R,0000,0000,0000,,Naofumi-sama...
+Dialogue: 0,0:23:26.03,0:23:26.81,main,N,0000,0000,0000,,Sim?
+Dialogue: 0,0:23:27.36,0:23:28.85,main,R,0000,0000,0000,,Vamos dar nosso melhor.
+Dialogue: 0,0:23:36.22,0:23:39.97,sign_81788_789_Walking_Over_Cor,,0000,0000,0000,,Filo
+

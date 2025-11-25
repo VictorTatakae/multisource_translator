@@ -1,0 +1,357 @@
+[Script Info]
+Title: [Erai-raws] Deutsch
+ScaledBorderAndShadow: yes
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Internal,Arial,23,&H00FFFFFF,&H000000FF,&H001E0200,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Overlap,Arial,23,&H00F3EDE3,&H000000FF,&H00362B17,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: TypePlaceholder,Arial,19,&H00200960,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,4,1,8,0010,0010,0020,1
+Style: Top,Arial,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0000,0000,0020,1
+Style: ep_title(fad500;700/blur2),Georgia Bold,23,&H00FFFFFF,&H000000FF,&H00000000,&H00FFFFFF,0,0,0,0,90,100,0,0,1,1,0,9,0000,0040,0020,1
+Style: EpNext(fad375;0),Georgia,20,&H00FFFFFF,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,115,115,1,0,1,0,0,8,0000,0000,0212,1
+Style: Credits,Georgia,15,&H00A1C18A,&H000000FF,&H00000000,&H00FFFFFF,0,0,0,0,115,115,0,0,1,1,0,7,0040,0040,0020,1
+Style: Flashback,Arial,23,&H00F7ECEB,&H000000FF,&H004D0701,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:10.95,0:00:12.49,Flashback,Itsuki,0000,0000,0000,,Rishia.
+Dialogue: 0,0:00:13.33,0:00:16.20,Flashback,Itsuki,0000,0000,0000,,Hast du mein Armband kaputt gemacht?
+Dialogue: 0,0:00:18.62,0:00:20.67,Flashback,Mald,0000,0000,0000,,Du brauchst nicht\Ndie Unwissende zu spielen.
+Dialogue: 0,0:00:21.38,0:00:24.13,Flashback,Mald,0000,0000,0000,,Wir haben gesehen,\Nwie du es zerbrochen hast.
+Dialogue: 0,0:00:26.46,0:00:28.09,Flashback,Rishia,0000,0000,0000,,N-Nein, das stimmt nicht!
+Dialogue: 0,0:00:28.51,0:00:30.47,Flashback,Mald,0000,0000,0000,,Es gibt Zeugen.
+Dialogue: 0,0:00:30.47,0:00:32.18,Flashback,Rishia,0000,0000,0000,,Ich weiß wirklich von nichts!
+Dialogue: 0,0:00:33.14,0:00:35.56,Flashback,Itsuki,0000,0000,0000,,Keine Gewissensbisse?
+Dialogue: 0,0:00:35.56,0:00:39.35,Flashback,Itsuki,0000,0000,0000,,Dann … bist du für heute raus aus der Party.
+Dialogue: 0,0:00:39.77,0:00:43.98,Flashback,Rishia,0000,0000,0000,,M-Meister Itsuki! Bitte glaub mir …
+Dialogue: 0,0:00:43.23,0:00:43.98,Overlap,Itsuki,0000,0000,0000,,Rishia.
+Dialogue: 0,0:00:45.19,0:00:49.40,Flashback,Itsuki,0000,0000,0000,,Du bist so oder so schwach\Nund uns daher eine Last.
+Dialogue: 0,0:00:54.53,0:00:55.91,Default,Rishia,0000,0000,0000,,Meister Itsuki …
+Dialogue: 0,0:00:57.58,0:01:00.66,Default,Rishia,0000,0000,0000,,Ich … werde stark.
+Dialogue: 0,0:01:02.83,0:01:04.46,Default,Rishia,0000,0000,0000,,Ich beweise dir meine Stärke!
+Dialogue: 0,0:01:11.88,0:01:14.39,Default,Omi,0000,0000,0000,,Du bist abgelenkt.
+Dialogue: 0,0:01:16.10,0:01:17.77,Default,Omi,0000,0000,0000,,Meine Schülerin Rishia …
+Dialogue: 0,0:01:18.22,0:01:19.43,Default,Rishia,0000,0000,0000,,Meisterin!
+Dialogue: 0,0:01:20.06,0:01:22.14,Default,Omi,0000,0000,0000,,Ich werde dir Gesellschaft leisten.
+Dialogue: 0,0:01:24.06,0:01:26.19,Default,Rishia,0000,0000,0000,,Ja, mit Vergnüschen!
+Dialogue: 0,0:01:34.87,0:01:44.25,TypePlaceholder,TITEL,0000,0000,0000,,{\fad(125,0)\fnGeorgia Bold\blur5\bord1\shad2\c&HFFFFFF&\t(250,700,\shad1\c&H653DE8&\bord0.5\blur1\3a&HFF&\4c&H000000&)\4a&H50&\fsp2\t(\fscx90\fscy90)\pos(320,40)}\h    T{\fs16}HE {\fs}R{\fs16}ISING OF THE\N{\fs30}\h                    S{\fs27}HIELD\N\h                        {\fs30}H{\fs27}ERO
+Dialogue: 0,0:02:58.82,0:03:03.45,ep_title(fad500;700/blur2),,0000,0000,0000,,{\blur2\fad(500,0)}Folge 10: Perfect Hide Justice
+Dialogue: 0,0:03:02.62,0:03:05.66,Default,Naofumi,0000,0000,0000,,So, wie reparieren wir das?
+Dialogue: 0,0:03:05.66,0:03:07.33,Default,Melty,0000,0000,0000,,Das geht ins Geld.
+Dialogue: 0,0:03:07.33,0:03:08.50,Default,Raphtalia,0000,0000,0000,,Allerdings …
+Dialogue: 0,0:03:11.80,0:03:14.34,Default,Filo,0000,0000,0000,,Den Meister trage ich!
+Dialogue: 0,0:03:15.42,0:03:17.01,Default,Filo,0000,0000,0000,,Ich! Nicht du!
+Dialogue: 0,0:03:18.18,0:03:21.06,Default,Naofumi,0000,0000,0000,,Hey, macht wegen dem Quatsch\Nnicht so ein Theater!
+Dialogue: 0,0:03:21.06,0:03:22.64,Default,Filo,0000,0000,0000,,Das ist kein Quatsch!
+Dialogue: 0,0:03:24.89,0:03:28.10,Default,Naofumi,0000,0000,0000,,Gaelion, du hast jedenfalls\Nerst mal Hausarrest.
+Dialogue: 0,0:03:30.81,0:03:33.82,Default,Wyndia,0000,0000,0000,,Hausarrest? Schikaniere Gaelion nicht!
+Dialogue: 0,0:03:34.19,0:03:36.28,Default,Naofumi,0000,0000,0000,,Ich schikaniere ihn nicht,\Nich bestrafe ihn.
+Dialogue: 0,0:03:36.28,0:03:39.20,Default,Raphtalia,0000,0000,0000,,Das war auch ein ziemlich\Nernster Vorfall …
+Dialogue: 0,0:03:41.41,0:03:44.25,Default,Naofumi,0000,0000,0000,,Und du, Filo, musst dich hochleveln.
+Dialogue: 0,0:03:44.25,0:03:44.87,Default,Filo,0000,0000,0000,,Was?
+Dialogue: 0,0:03:45.37,0:03:48.50,Default,Naofumi,0000,0000,0000,,Weil du wohl Glück hattest\Nund der Fluch aufgehoben wurde.
+Dialogue: 0,0:03:49.54,0:03:50.96,Default,Filo,0000,0000,0000,,Alles klar!
+Dialogue: 0,0:03:51.59,0:03:55.51,Default,Filo,0000,0000,0000,,Ich werde mich mit Mel hochleveln!
+Dialogue: 0,0:03:55.51,0:03:56.26,Default,Melty,0000,0000,0000,,Hä?
+Dialogue: 0,0:03:56.26,0:03:59.89,Default,Filo,0000,0000,0000,,Dann werde ich stärker und\Nder Meister wird mit mir spielen!
+Dialogue: 0,0:03:59.89,0:04:01.01,Default,Melty,0000,0000,0000,,Warte, Filo!
+Dialogue: 0,0:04:01.35,0:04:04.35,Default,Melty,0000,0000,0000,,Hochleveln?\NDafür habe ich keine Zeit.
+Dialogue: 0,0:04:04.35,0:04:06.73,Default,Melty,0000,0000,0000,,Ich habe eine Menge\NArbeit zu erledigen …
+Dialogue: 0,0:04:06.73,0:04:11.06,Default,Filo,0000,0000,0000,,Was? Aber, Mel, du hast gesagt,\Ndass du hochleveln willst!
+Dialogue: 0,0:04:11.06,0:04:12.77,Default,Melty,0000,0000,0000,,Ja, aber das geht nicht jetzt sofort!
+Dialogue: 0,0:04:12.77,0:04:13.69,Default,Filo,0000,0000,0000,,Was?!
+Dialogue: 0,0:04:13.69,0:04:15.19,Default,Filo,0000,0000,0000,,Aber, Mel,
+Dialogue: 0,0:04:15.19,0:04:19.41,Default,Filo,0000,0000,0000,,auf die hohen Tiere warst du doch selber sauer,\Nweil sie Dinge aufschieben wollten!
+Dialogue: 0,0:04:19.41,0:04:20.16,Default,Melty,0000,0000,0000,,Also …
+Dialogue: 0,0:04:20.16,0:04:23.45,Top,Filo,0000,0000,0000,,Wenn du nicht tust, was du tun willst,\Nkommst du nicht weiter!
+Dialogue: 0,0:04:21.37,0:04:25.79,Default,Raphtalia,0000,0000,0000,,Sie wird wohl nicht aufhören,\Nbis Melty aufgibt.
+Dialogue: 0,0:04:23.45,0:04:24.37,Top,Melty,0000,0000,0000,,Aber …
+Dialogue: 0,0:04:24.37,0:04:25.83,Top,Filo,0000,0000,0000,,Aber du hast es selbst gesagt!
+Dialogue: 0,0:04:25.79,0:04:26.95,Default,Naofumi,0000,0000,0000,,Das stimmt …
+Dialogue: 0,0:04:25.83,0:04:29.08,Top,Melty,0000,0000,0000,,Was nicht geht, geht nicht!
+Dialogue: 0,0:04:29.08,0:04:30.54,Top,Filo,0000,0000,0000,,Warum?!
+Dialogue: 0,0:04:32.79,0:04:35.00,Default,Naofumi,0000,0000,0000,,Sind alle versammelt?
+Dialogue: 0,0:04:36.13,0:04:40.09,Default,Naofumi,0000,0000,0000,,Ihre Majestät, die nächste Königin Melty,\Nbegibt sich mit ihrem Lieblingsvogel
+Dialogue: 0,0:04:40.09,0:04:42.72,Default,Naofumi,0000,0000,0000,,auf eine Reise der Selbstverbesserung!
+Dialogue: 0,0:04:46.22,0:04:48.31,Default,Filo,0000,0000,0000,,Hurra!
+Dialogue: 0,0:04:48.64,0:04:51.81,Default,Melty,0000,0000,0000,,Was redest du da plötzlich\Nvon einer Reise?
+Dialogue: 0,0:04:51.81,0:04:53.69,Default,Naofumi,0000,0000,0000,,Das sagen wir den Leuten.
+Dialogue: 0,0:04:53.69,0:04:56.32,Default,Naofumi,0000,0000,0000,,Eclair, richte das so auch\Nder Stadt aus.
+Dialogue: 0,0:04:56.65,0:04:57.99,Default,Eclair,0000,0000,0000,,V-Verstanden …
+Dialogue: 0,0:04:57.99,0:05:01.16,Default,Melty,0000,0000,0000,,Warte, Naofumi, das kannst\Ndu nicht einfach entscheiden.
+Dialogue: 0,0:05:01.16,0:05:02.78,Default,Naofumi,0000,0000,0000,,Ich habe die Erlaubnis von den Schatten.
+Dialogue: 0,0:05:03.24,0:05:05.95,Default,Naofumi,0000,0000,0000,,Sie halten es für eine\Ntolle Idee, wie es scheint.
+Dialogue: 0,0:05:05.95,0:05:06.95,Default,Melty,0000,0000,0000,,Was?
+Dialogue: 0,0:05:06.95,0:05:10.04,Default,Naofumi,0000,0000,0000,,Du hast eine Menge magisches Potenzial,
+Dialogue: 0,0:05:10.04,0:05:13.13,Default,Naofumi,0000,0000,0000,,aber sie sagen, dass sie sich schon\Nseit einiger Zeit Sorgen machen,
+Dialogue: 0,0:05:13.13,0:05:15.46,Default,Naofumi,0000,0000,0000,,dass dein Level für eine\NRegentin zu niedrig ist.
+Dialogue: 0,0:05:15.46,0:05:16.71,Default,Schatten,0000,0000,0000,,So ist es.
+Dialogue: 0,0:05:16.71,0:05:19.05,Default,Melty,0000,0000,0000,,Aber das kommt so plötzlich!
+Dialogue: 0,0:05:19.05,0:05:22.68,Default,Naofumi,0000,0000,0000,,Also, Filo, geh mit Melty leveln.
+Dialogue: 0,0:05:22.68,0:05:23.93,Overlap,Melty,0000,0000,0000,,Halt!
+Dialogue: 0,0:05:22.68,0:05:24.51,Default,Filo,0000,0000,0000,,Hurra!
+Dialogue: 0,0:05:24.51,0:05:26.01,Default,Filo,0000,0000,0000,,Los geht’s!
+Dialogue: 0,0:05:29.18,0:05:32.19,Default,Melty,0000,0000,0000,,Warte, Filo, ich habe noch nicht zugestimmt …
+Dialogue: 0,0:05:31.35,0:05:33.31,Overlap,Filo,0000,0000,0000,,Und auf geht’s!
+Dialogue: 0,0:05:34.19,0:05:36.15,Default,Melty,0000,0000,0000,,Naofumi!
+Dialogue: 0,0:05:36.69,0:05:40.82,Default,Melty,0000,0000,0000,,Das wirst du noch bereuen!
+Dialogue: 0,0:05:42.28,0:05:44.24,Default,Sadeena,0000,0000,0000,,Hochleveln also …
+Dialogue: 0,0:05:44.24,0:05:45.45,Default,Naofumi,0000,0000,0000,,Was denn?
+Dialogue: 0,0:05:45.45,0:05:49.79,Default,Sadeena,0000,0000,0000,,Auch ein viel beschäftigtes Mädchen\Nwie Melty braucht Zeit zum Spielen, was?
+Dialogue: 0,0:05:49.79,0:05:54.67,Default,Raphtalia,0000,0000,0000,,Mit Filo und Raph-chan an ihrer Seite\Nist sie sicher. Ich hoffe, sie hat Spaß.
+Dialogue: 0,0:05:54.67,0:05:57.04,Default,Naofumi,0000,0000,0000,,Wie ihr meint.
+Dialogue: 0,0:05:57.04,0:05:59.42,Default,Naofumi,0000,0000,0000,,Setzt eure Arbeit fort!
+Dialogue: 0,0:06:02.47,0:06:03.55,Default,Naofumi,0000,0000,0000,,Eclair …
+Dialogue: 0,0:06:04.55,0:06:09.64,Default,Naofumi,0000,0000,0000,,Während Melty weg ist, erledigst du als\NVerwalterin die alltäglichen Aufgaben.
+Dialogue: 0,0:06:09.64,0:06:11.27,Default,Eclair,0000,0000,0000,,M-Meister Iwatani …
+Dialogue: 0,0:06:11.27,0:06:13.39,Default,Naofumi,0000,0000,0000,,Das ist doch sowieso deine Aufgabe.
+Dialogue: 0,0:06:13.64,0:06:16.81,Default,Naofumi,0000,0000,0000,,Wer ist denn eingesprungen,\Nals du deine Pflicht vernachlässigt hast?
+Dialogue: 0,0:06:17.98,0:06:20.65,Default,Naofumi,0000,0000,0000,,Du hast dich zu sehr\Nauf Melty verlassen.
+Dialogue: 0,0:06:23.20,0:06:25.57,Default,Ren,0000,0000,0000,,Wenn es etwas gibt,\Nwas ich tun kann …
+Dialogue: 0,0:06:26.07,0:06:28.16,Default,Ren,0000,0000,0000,,Ich darf doch helfen, oder?
+Dialogue: 0,0:06:29.41,0:06:31.62,Default,Naofumi,0000,0000,0000,,Wenn du das willst, dann gerne.
+Dialogue: 0,0:06:40.75,0:06:41.80,Default,Naofumi,0000,0000,0000,,Was ist los?
+Dialogue: 0,0:06:42.30,0:06:43.80,Default,Raphtalia,0000,0000,0000,,Sadeena?
+Dialogue: 0,0:06:44.88,0:06:47.01,Default,Sadeena,0000,0000,0000,,Nein, es ist nichts.
+Dialogue: 0,0:06:50.10,0:06:51.81,Default,S'yne,0000,0000,0000,,Ist etwas?
+Dialogue: 0,0:06:51.81,0:06:54.06,Default,Naofumi,0000,0000,0000,,Du kannst doch nicht einfach\Nso auftauchen!
+Dialogue: 0,0:06:55.85,0:06:57.35,Default,Naofumi,0000,0000,0000,,Ach, erst mal was essen.
+Dialogue: 0,0:07:01.48,0:07:02.90,Default,S'yne,0000,0000,0000,,Danke für das Essen.
+Dialogue: 0,0:07:03.36,0:07:04.90,Default,Stofftier,0000,0000,0000,,Das war lecker!
+Dialogue: 0,0:07:04.90,0:07:09.87,Default,Naofumi,0000,0000,0000,,Wo warst du denn?\NIn deiner Abwesenheit war die Hölle los.
+Dialogue: 0,0:07:09.87,0:07:14.12,Default,Sadeena,0000,0000,0000,,S’yne hat im Untergrund gearbeitet.
+Dialogue: 0,0:07:14.12,0:07:14.91,Default,S'yne,0000,0000,0000,,Ja.
+Dialogue: 0,0:07:15.21,0:07:16.37,Default,Fohl,0000,0000,0000,,Im Untergrund?
+Dialogue: 0,0:07:16.37,0:07:18.67,Default,Raphtalia,0000,0000,0000,,Im Untergrund-Kolosseum.
+Dialogue: 0,0:07:18.67,0:07:22.63,Default,Stofftier,0000,0000,0000,,Natürlich gebe ich dir die Hälfte von dem,\Nwas ich verdient habe, Naofumi.
+Dialogue: 0,0:07:25.13,0:07:27.38,Default,Naofumi,0000,0000,0000,,Gut, immer her mit dem Geld!
+Dialogue: 0,0:07:27.38,0:07:29.39,Default,Raphtalia,0000,0000,0000,,Meister Naofumi, das ist nicht sehr nett.
+Dialogue: 0,0:07:29.39,0:07:31.64,Default,Atla,0000,0000,0000,,Genau das habe ich\Nvon Meister Naofumi erwartet!
+Dialogue: 0,0:07:31.64,0:07:33.18,Default,Raphtalia,0000,0000,0000,,Was hast du für Erwartungen?
+Dialogue: 0,0:07:33.47,0:07:38.19,Default,Sadeena,0000,0000,0000,,Ich bin beeindruckt, dass du es geschafft hast,\Nin so kurzer Zeit so viel zu verdienen!
+Dialogue: 0,0:07:38.19,0:07:40.40,Default,S'yne,0000,0000,0000,,Jemand hat noch mehr {\i1}verdient{\i0}.
+Dialogue: 0,0:07:40.40,0:07:44.15,Default,Stofftier,0000,0000,0000,,Es gibt ein Gerücht\Nüber einen Bogenschützen,
+Dialogue: 0,0:07:44.15,0:07:46.03,Default,Stofftier,0000,0000,0000,,der jeden Tag in\Nein anderes Kolosseum geht.
+Dialogue: 0,0:07:46.70,0:07:48.78,Default,Rishia,0000,0000,0000,,Ein Bogenschütze?
+Dialogue: 0,0:07:50.32,0:07:51.53,Default,S'yne,0000,0000,0000,,Sein Name ist …
+Dialogue: 0,0:07:51.91,0:07:54.24,Default,S'yne,0000,0000,0000,,Perfect Hide Justice.
+Dialogue: 0,0:07:55.87,0:07:57.79,Default,Naofumi,0000,0000,0000,,Nein, das kann doch nicht sein …
+Dialogue: 0,0:07:57.79,0:08:02.09,Default,Ren,0000,0000,0000,,Aber wer könnte es sonst\Nbei diesem lächerlichen Namen sein?
+Dialogue: 0,0:08:04.05,0:08:07.05,Default,Rishia,0000,0000,0000,,Ist das Meister Itsuki?
+Dialogue: 0,0:08:07.63,0:08:12.18,Default,Naofumi,0000,0000,0000,,Wie auch immer, wir haben keine anderen\NHinweise. Es lohnt sich, nachzusehen.
+Dialogue: 0,0:08:12.47,0:08:15.77,Default,Keel,0000,0000,0000,,Du gehst ins Kolosseum?\NDann will ich auch hin!
+Dialogue: 0,0:08:15.77,0:08:17.27,Default,Naofumi,0000,0000,0000,,Das ist kein Spiel!
+Dialogue: 0,0:08:17.27,0:08:18.14,Default,Keel,0000,0000,0000,,Ich weiß!
+Dialogue: 0,0:08:18.48,0:08:21.10,Default,Keel,0000,0000,0000,,Ich will stärker werden!
+Dialogue: 0,0:08:22.40,0:08:24.44,Default,Omi,0000,0000,0000,,Nimm Keel bitte mit.
+Dialogue: 0,0:08:24.98,0:08:27.07,Default,Omi,0000,0000,0000,,Nicht nur gegen bekannte Gegner, …
+Dialogue: 0,0:08:27.44,0:08:30.78,Default,Omi,0000,0000,0000,,sondern auch Söldner zu kämpfen,\Nkönnte ein gutes Training sein.
+Dialogue: 0,0:08:33.70,0:08:37.70,Default,Omi,0000,0000,0000,,Keel ist jetzt stark genug,\Num dort zu kämpfen.
+Dialogue: 0,0:08:48.59,0:08:50.72,Default,Keel,0000,0000,0000,,Wow!
+Dialogue: 0,0:08:51.26,0:08:53.64,Default,Keel,0000,0000,0000,,Hier dürfen wir also kämpfen?!
+Dialogue: 0,0:08:53.64,0:08:56.43,Default,Naofumi,0000,0000,0000,,Ja. Mach nur keine Dummheiten.
+Dialogue: 0,0:08:56.43,0:08:57.68,Default,Keel,0000,0000,0000,,Für wie blöd hältst du mich?
+Dialogue: 0,0:08:58.39,0:09:00.98,Default,Raphtalia,0000,0000,0000,,Fohl ist ja gar nicht mitgekommen.
+Dialogue: 0,0:09:00.98,0:09:05.57,Default,Naofumi,0000,0000,0000,,Er hat gemerkt, wie schwach er ist,\Nund will sich von der Omi trainieren lassen.
+Dialogue: 0,0:09:06.32,0:09:08.57,Default,Naofumi,0000,0000,0000,,Die beiden waren sehr aufgeregt.
+Dialogue: 0,0:09:09.03,0:09:11.99,Default,Naofumi,0000,0000,0000,,Das wird kein leichtes Training für ihn.
+Dialogue: 0,0:09:16.29,0:09:19.41,Default,Sklavenhändler,0000,0000,0000,,Willkommen!\NSchön, dass ihr hier seid!
+Dialogue: 0,0:09:20.96,0:09:24.46,Default,Sklavenhändler,0000,0000,0000,,Das sind die heutigen\NTeilnehmer, nehme ich an.
+Dialogue: 0,0:09:24.46,0:09:28.46,Default,Sklavenhändler,0000,0000,0000,,Aha. Sie sind genau so, wie ich mir\NSklaven des Helden des Schildes vorstelle.
+Dialogue: 0,0:09:28.46,0:09:31.80,Default,Sklavenhändler,0000,0000,0000,,Sie haben alle diesen besonderen Blick!
+Dialogue: 0,0:09:33.72,0:09:34.89,Default,Sklavenhändler,0000,0000,0000,,Oje.
+Dialogue: 0,0:09:34.89,0:09:39.18,Default,Sklavenhändler,0000,0000,0000,,Das heutige Turnier ist mehr\Nein Sportturnier als alles andere.
+Dialogue: 0,0:09:39.18,0:09:41.31,Default,Sklavenhändler,0000,0000,0000,,Mach dir keine Sorgen. Ja.
+Dialogue: 0,0:09:41.73,0:09:43.81,Default,Naofumi,0000,0000,0000,,Sadeena, du kümmerst dich um den Rest.
+Dialogue: 0,0:09:43.81,0:09:47.02,Default,Sadeena,0000,0000,0000,,Klar doch. Überlass das mir.
+Dialogue: 0,0:09:47.02,0:09:50.40,Default,Naofumi,0000,0000,0000,,Passt alle auf, wenn ihr kämpft.
+Dialogue: 0,0:09:50.40,0:09:51.61,Default,Alle,0000,0000,0000,,Ja!
+Dialogue: 0,0:09:51.99,0:09:54.62,Default,Sadeena,0000,0000,0000,,Auf geht’s, Leute!
+Dialogue: 0,0:09:54.62,0:09:55.78,Default,Kinder,0000,0000,0000,,Super!
+Dialogue: 0,0:09:58.33,0:10:02.04,Default,Sklavenhändler,0000,0000,0000,,Und? Ich habe gehört,\Ndu hast eine Frage an mich.
+Dialogue: 0,0:10:02.04,0:10:07.54,Default,Naofumi,0000,0000,0000,,Ja. Ist einer der Teilnehmer ein Bogenschütze\Nnamens Perfect Hide Justice?
+Dialogue: 0,0:10:14.09,0:10:15.51,Default,Rishia,0000,0000,0000,,Meister Itsuki!
+Dialogue: 0,0:10:15.80,0:10:16.93,Default,Naofumi,0000,0000,0000,,Hey, Rishia!
+Dialogue: 0,0:10:16.93,0:10:17.72,Default,Raphtalia,0000,0000,0000,,Rishia?!
+Dialogue: 0,0:10:21.35,0:10:22.89,Internal,Rishia,0000,0000,0000,,Meister Itsuki …
+Dialogue: 0,0:10:29.07,0:10:37.28,TypePlaceholder,TITEL,0000,0000,0000,,{\pos(563.455,245.818)\fnGeorgia Bold\bord1\shad0\c&H210D8E&\3a&H30&\fad(562,0)\fs-4}T{\fs-3}HE {\fs+4}R{\fs-3}ISING OF THE\N{\fs+10}\hS{\fs-3}HIELD\h{\fs+5}H{\fs-3}ERO
+Dialogue: 0,0:10:30.23,0:10:33.07,Default,Rishia,0000,0000,0000,,Meister Itsuki!
+Dialogue: 0,0:10:39.66,0:10:41.04,Default,Naofumi,0000,0000,0000,,Was ist denn los, Rishia?
+Dialogue: 0,0:10:41.66,0:10:42.95,Default,Rishia,0000,0000,0000,,Meister Itsuki …
+Dialogue: 0,0:10:43.46,0:10:44.96,Default,Ren,0000,0000,0000,,Hey, ist das nicht …
+Dialogue: 0,0:10:46.58,0:10:47.92,Default,Ren,0000,0000,0000,,Itsuki?
+Dialogue: 0,0:10:52.96,0:10:54.13,Default,Rishia,0000,0000,0000,,Meister Itsuki!
+Dialogue: 0,0:10:54.63,0:10:59.76,Default,Sklavenhändler,0000,0000,0000,,Oje. Ihr seid alle losgerannt und\Nich habe mich gefragt, wo ihr geblieben seid.
+Dialogue: 0,0:10:59.76,0:11:02.60,Default,Sklavenhändler,0000,0000,0000,,Ist das der Mann, den ihr sucht?
+Dialogue: 0,0:11:02.60,0:11:05.27,Default,Naofumi,0000,0000,0000,,Der Kampf hat noch nicht begonnen,\Naber können wir mit ihm reden?
+Dialogue: 0,0:11:05.27,0:11:09.44,Default,Sklavenhändler,0000,0000,0000,,Ja. Ich erlaube es, auf meine\Neigene Verantwortung.
+Dialogue: 0,0:11:09.44,0:11:10.36,Default,Sklavenhändler,0000,0000,0000,,Bitte sehr.
+Dialogue: 0,0:11:21.16,0:11:22.62,Default,Rishia,0000,0000,0000,,Meister Itsuki.
+Dialogue: 0,0:11:24.37,0:11:26.96,Default,Rishia,0000,0000,0000,,Ähm … Es ist schon lange her.
+Dialogue: 0,0:11:26.96,0:11:28.50,Default,Itsuki,0000,0000,0000,,Es ist alles in Ordnung.
+Dialogue: 0,0:11:26.96,0:11:28.50,Overlap,Rishia,0000,0000,0000,,Es ist gut …
+Dialogue: 0,0:11:28.83,0:11:32.21,Default,Itsuki,0000,0000,0000,,Ich … ja … alle sind …
+Dialogue: 0,0:11:32.84,0:11:34.09,Default,Rishia,0000,0000,0000,,Meister Itsuki?
+Dialogue: 0,0:11:35.09,0:11:35.80,Default,Itsuki,0000,0000,0000,,Ja …
+Dialogue: 0,0:11:36.84,0:11:39.09,Default,Itsuki,0000,0000,0000,,Alle brauchen mich …
+Dialogue: 0,0:11:39.85,0:11:42.47,Default,Itsuki,0000,0000,0000,,Das Preisgeld, das ich heute\Ngewinne, wird Leben retten.
+Dialogue: 0,0:11:43.35,0:11:45.43,Default,Rishia,0000,0000,0000,,Ähm, Meister Itsuki!
+Dialogue: 0,0:11:45.43,0:11:48.98,Default,Itsuki,0000,0000,0000,,Ich bin … nicht minderwertig.
+Dialogue: 0,0:11:49.56,0:11:50.65,Default,Itsuki,0000,0000,0000,,Ich …
+Dialogue: 0,0:11:50.98,0:11:52.61,Default,Itsuki,0000,0000,0000,,Ich bin ein Freund der Gerechtigkeit!
+Dialogue: 0,0:11:57.74,0:11:58.78,Default,Naofumi,0000,0000,0000,,Rishia!
+Dialogue: 0,0:11:57.74,0:11:58.78,Overlap,Raphtalia,0000,0000,0000,,Rishia!
+Dialogue: 0,0:11:59.61,0:12:00.62,Default,Raphtalia,0000,0000,0000,,Geht es dir gut?
+Dialogue: 0,0:12:02.45,0:12:03.83,Default,Naofumi,0000,0000,0000,,Hey, Itsuki.
+Dialogue: 0,0:12:07.31,0:12:08.83,Default,Itsuki,0000,0000,0000,,Naofumi.
+Dialogue: 0,0:12:09.96,0:12:11.21,Default,Itsuki,0000,0000,0000,,Ich habe gehört …
+Dialogue: 0,0:12:12.67,0:12:16.63,Default,Itsuki,0000,0000,0000,,Ich habe von Prinzessin Malty gehört,\Nwas für böse Dinge du getan hast!
+Dialogue: 0,0:12:17.97,0:12:20.84,Default,Itsuki,0000,0000,0000,,Warum sprichst du den Namen\Nder Schlampe aus?
+Dialogue: 0,0:12:21.22,0:12:24.60,Default,Ren,0000,0000,0000,,Sag mir nicht,\Ndass die Schlampe bei dir ist!
+Dialogue: 0,0:12:24.89,0:12:26.89,Default,Itsuki,0000,0000,0000,,Und wenn sie es ist?
+Dialogue: 0,0:12:26.89,0:12:29.14,Default,Itsuki,0000,0000,0000,,Das geht euch nichts an.
+Dialogue: 0,0:12:29.14,0:12:32.19,Default,Naofumi,0000,0000,0000,,Hör zu, Itsuki. Du musst\Ndie Schlampe loswerden, sofort.
+Dialogue: 0,0:12:32.19,0:12:37.36,Default,Ren,0000,0000,0000,,Tu, was er sagt.\NNichts, was diese Frau sagt, ist wahr.
+Dialogue: 0,0:12:37.36,0:12:40.66,Default,Itsuki,0000,0000,0000,,Wie kannst du das sagen,\Nwenn du nicht weißt, was sie gesagt hat?
+Dialogue: 0,0:12:40.66,0:12:41.99,Default,Ren,0000,0000,0000,,Weil ich es weiß!
+Dialogue: 0,0:12:42.87,0:12:44.41,Default,Ren,0000,0000,0000,,Ich kenne diese Frau.
+Dialogue: 0,0:12:44.41,0:12:48.50,Default,Ren,0000,0000,0000,,„Was immer du tust, ist richtig.\NIch bin die Einzige, die dir glaubt!“
+Dialogue: 0,0:12:48.50,0:12:50.96,Default,Ren,0000,0000,0000,,Sie sagt genau das,\Nwas du hören willst, oder?
+Dialogue: 0,0:12:51.46,0:12:55.71,Default,Ren,0000,0000,0000,,Das sind alles Lügen,\Num dich auszutricksen!
+Dialogue: 0,0:12:59.09,0:13:01.05,Default,Itsuki,0000,0000,0000,,Das ist Zeitverschwendung.
+Dialogue: 0,0:13:01.80,0:13:03.76,Default,Itsuki,0000,0000,0000,,Mein Kampf geht gleich los.
+Dialogue: 0,0:13:04.55,0:13:05.72,Default,Naofumi,0000,0000,0000,,Hey, warte!
+Dialogue: 0,0:13:06.06,0:13:07.10,Default,Naofumi,0000,0000,0000,,Itsuki!
+Dialogue: 0,0:13:12.98,0:13:15.44,Default,Sklavenhändler,0000,0000,0000,,Teilnehmer Nummer 982.
+Dialogue: 0,0:13:15.44,0:13:19.15,Default,Sklavenhändler,0000,0000,0000,,Das ist doch Perfect Hide Justice, oder?
+Dialogue: 0,0:13:19.53,0:13:24.12,Default,Sklavenhändler,0000,0000,0000,,Ich glaube, es war kurz,\Nnachdem du gegangen bist …
+Dialogue: 0,0:13:24.12,0:13:27.70,Default,Sklavenhändler,0000,0000,0000,,Ich sehe ihn auch oft\Nin meinem eigenen Kolosseum.
+Dialogue: 0,0:13:28.50,0:13:31.12,Default,Naofumi,0000,0000,0000,,Entspricht genau den Gerüchten,\Ndie S’yne gehört hat.
+Dialogue: 0,0:13:31.12,0:13:32.12,Default,S'yne,0000,0000,0000,,Ja.
+Dialogue: 0,0:13:32.12,0:13:35.46,Default,Ren,0000,0000,0000,,Naofumi, ich bin froh, dass wir\Nihn gefunden haben, aber was jetzt?
+Dialogue: 0,0:13:35.46,0:13:37.13,Default,Raphtalia,0000,0000,0000,,So wie es aussieht …
+Dialogue: 0,0:13:37.13,0:13:40.84,Default,Naofumi,0000,0000,0000,,Ja. Wir werden kein richtiges\NGespräch führen können.
+Dialogue: 0,0:13:43.26,0:13:47.51,Default,Atla,0000,0000,0000,,Der neue Plan ist also, ihn bewusstlos\Nzu schlagen und zu fangen, nicht wahr?
+Dialogue: 0,0:13:47.51,0:13:48.47,Default,Raphtalia,0000,0000,0000,,Was?!
+Dialogue: 0,0:13:48.47,0:13:51.35,Default,Atla,0000,0000,0000,,Oder wir lassen unsere Fäuste sprechen.
+Dialogue: 0,0:13:51.35,0:13:53.94,Default,Raphtalia,0000,0000,0000,,Warum willst du alles mit Gewalt lösen?!
+Dialogue: 0,0:13:54.23,0:13:55.36,Default,Raphtalia,0000,0000,0000,,Also echt …
+Dialogue: 0,0:13:55.36,0:13:58.15,Default,Naofumi,0000,0000,0000,,Ich würde die Sache\Nlieber friedlich regeln.
+Dialogue: 0,0:13:58.15,0:14:01.03,Default,Ren,0000,0000,0000,,Wenn die Schlampe im Spiel ist,\Ndrängt die Zeit.
+Dialogue: 0,0:14:01.03,0:14:05.74,Default,Naofumi,0000,0000,0000,,Ja. Und dann sind da noch diese Feinde,\Nvon denen S’yne gesprochen hat.
+Dialogue: 0,0:14:05.74,0:14:06.95,Default,Naofumi,0000,0000,0000,,Was sollen wir tun?
+Dialogue: 0,0:14:12.83,0:14:16.71,Internal,Itsuki,0000,0000,0000,,Nein. Ich lasse mich nicht täuschen.
+Dialogue: 0,0:14:18.30,0:14:19.75,Internal,Itsuki,0000,0000,0000,,Ich irre mich nicht.
+Dialogue: 0,0:14:21.84,0:14:25.97,Internal,Itsuki,0000,0000,0000,,All die angewiderten Blicke,\Ndie ich seit jenem Tag geerntet habe …
+Dialogue: 0,0:14:27.58,0:14:29.26,Internal,Itsuki,0000,0000,0000,,All die Schmähungen …
+Dialogue: 0,0:14:30.14,0:14:34.23,Internal,Itsuki,0000,0000,0000,,Sie alle liegen falsch. Nicht ich!
+Dialogue: 0,0:14:35.23,0:14:38.94,Internal,Itsuki,0000,0000,0000,,Das hat Prinzessin Malty auch gesagt.
+Dialogue: 0,0:14:39.86,0:14:44.91,Internal,Itsuki,0000,0000,0000,,Und obwohl sich unsere Wege einmal trennten,\Nkamen Mald und die anderen zu mir zurück.
+Dialogue: 0,0:14:47.16,0:14:52.29,Internal,Itsuki,0000,0000,0000,,Ja. Alle wollen mich. Deshalb kämpfe ich.
+Dialogue: 0,0:14:53.12,0:14:56.75,Internal,Itsuki,0000,0000,0000,,Für Prinzessin Malty und meine Kameraden,\Ndie an mich glauben, …
+Dialogue: 0,0:14:57.67,0:14:59.59,Internal,Itsuki,0000,0000,0000,,kämpfe ich weiter!
+Dialogue: 0,0:15:16.35,0:15:20.73,Internal,Naofumi,0000,0000,0000,,Ich wusste es. Er konnte seine\NHeilige Waffe nicht verstärken.
+Dialogue: 0,0:15:21.07,0:15:23.07,Internal,Naofumi,0000,0000,0000,,Und dieser Bogen …
+Dialogue: 0,0:15:23.61,0:15:25.53,Internal,Naofumi,0000,0000,0000,,Ich habe da ein ganz übles Gefühl.
+Dialogue: 0,0:15:28.32,0:15:31.41,Default,Raphtalia,0000,0000,0000,,Rishia, geht es dir gut?
+Dialogue: 0,0:15:31.41,0:15:34.04,Default,Rishia,0000,0000,0000,,J-Ja, ich …
+Dialogue: 0,0:16:05.28,0:16:06.90,Default,Rishia,0000,0000,0000,,Ä-Ähm …
+Dialogue: 0,0:16:07.70,0:16:11.32,Default,Rishia,0000,0000,0000,,Lass mich bitte gegen\NMeister Itsuki kämpfen!
+Dialogue: 0,0:16:12.03,0:16:13.12,Default,Rishia,0000,0000,0000,,Darf ich?
+Dialogue: 0,0:16:13.45,0:16:15.12,Default,Naofumi,0000,0000,0000,,Gegen ihn kämpfen?
+Dialogue: 0,0:16:15.12,0:16:17.58,Default,Rishia,0000,0000,0000,,Ich will mit ihm reden.
+Dialogue: 0,0:16:18.08,0:16:23.38,Default,Rishia,0000,0000,0000,,Ich wollte mich schon immer dafür\Nrevanchieren, dass er mein Leben gerettet hat.
+Dialogue: 0,0:16:25.38,0:16:29.30,Default,Rishia,0000,0000,0000,,Als wir in der gleichen Party waren,\Nwar ich völlig nutzlos.
+Dialogue: 0,0:16:30.34,0:16:34.51,Default,Rishia,0000,0000,0000,,Ich durfte nicht kämpfen\Nund habe bloß niedere Arbeiten erledigt.
+Dialogue: 0,0:16:35.18,0:16:39.48,Default,Rishia,0000,0000,0000,,Ich war schwach und damit\Nnichts weiter als eine Last für ihn.
+Dialogue: 0,0:16:39.89,0:16:41.44,Default,Raphtalia,0000,0000,0000,,Rishia …
+Dialogue: 0,0:16:41.44,0:16:44.82,Default,Rishia,0000,0000,0000,,Meine Statuswerte\Nwaren wirklich sehr niedrig.
+Dialogue: 0,0:16:45.78,0:16:48.32,Default,Rishia,0000,0000,0000,,Aber in meiner Zeit mit euch
+Dialogue: 0,0:16:48.32,0:16:51.41,Default,Rishia,0000,0000,0000,,habe ich gesehen, wie ihr euch immer\Nwieder gegenseitig gerettet habt.
+Dialogue: 0,0:16:52.78,0:16:54.41,Default,Rishia,0000,0000,0000,,Und jetzt traue ich mir zu, …
+Dialogue: 0,0:16:56.20,0:17:01.37,Default,Rishia,0000,0000,0000,,ihm vielleicht irgendwie helfen\Nzu können, wenn er so leidet.
+Dialogue: 0,0:17:02.21,0:17:04.29,Default,Naofumi,0000,0000,0000,,Ich verstehe, wie du dich fühlst.
+Dialogue: 0,0:17:04.29,0:17:06.42,Default,Naofumi,0000,0000,0000,,Aber mit ihm kann man jetzt nicht reden.
+Dialogue: 0,0:17:06.42,0:17:08.34,Default,Rishia,0000,0000,0000,,Deshalb will ich gegen ihn kämpfen!
+Dialogue: 0,0:17:08.76,0:17:11.93,Default,Rishia,0000,0000,0000,,Bei einem Duell wird er bestimmt …
+Dialogue: 0,0:17:14.76,0:17:16.35,Default,Sklavenhändler,0000,0000,0000,,Held des Schildes,
+Dialogue: 0,0:17:16.35,0:17:20.56,Default,Sklavenhändler,0000,0000,0000,,ich glaube, ich habe\Ngenau das Richtige. Ja.
+Dialogue: 0,0:17:26.36,0:17:28.23,Default,Itsuki,0000,0000,0000,,Hier ist mein heutiger Verdienst.
+Dialogue: 0,0:17:28.61,0:17:31.24,Default,Mald,0000,0000,0000,,Gut gemacht, Meister Itsuki.
+Dialogue: 0,0:17:31.24,0:17:32.99,Default,Speerfrau,0000,0000,0000,,Ja, ich bin sehr beeindruckt!
+Dialogue: 0,0:17:32.99,0:17:35.16,Default,Myne,0000,0000,0000,,Ich danke dir.
+Dialogue: 0,0:17:36.74,0:17:39.20,Default,Itsuki,0000,0000,0000,,Oh? Was ist denn los?
+Dialogue: 0,0:17:39.20,0:17:44.58,Default,Myne,0000,0000,0000,,Ach … Es ist immer noch nicht genug,\Num alle Sklaven zu retten.
+Dialogue: 0,0:17:44.58,0:17:46.88,Default,Myne,0000,0000,0000,,Wenn ich an die Kinder denke,\Ndie wir nicht retten können …
+Dialogue: 0,0:17:46.88,0:17:50.26,Default,Itsuki,0000,0000,0000,,Macht Euch keine Sorgen.\NÜberlast einfach alles mir.
+Dialogue: 0,0:17:51.47,0:17:56.35,Default,Itsuki,0000,0000,0000,,Mit diesem Bogen, den Ihr mir gegeben habt,\NPrinzessin Malty, werde ich bestimmt …
+Dialogue: 0,0:17:57.26,0:17:59.93,Default,Itsuki,0000,0000,0000,,Nein, ich werde sie auf jeden Fall retten.
+Dialogue: 0,0:18:00.35,0:18:01.94,Default,Myne,0000,0000,0000,,Meister Itsuki …
+Dialogue: 0,0:18:01.94,0:18:05.31,Default,Itsuki,0000,0000,0000,,Oh, ich habe Naofumi getroffen.
+Dialogue: 0,0:18:06.19,0:18:10.57,Default,Itsuki,0000,0000,0000,,Genau wie Ihr gesagt habt.\NEr hat Sklaven bei sich.
+Dialogue: 0,0:18:10.57,0:18:14.20,Default,Itsuki,0000,0000,0000,,Und er behauptete,\Ndass ich betrogen werde.
+Dialogue: 0,0:18:15.28,0:18:18.03,Default,Mald,0000,0000,0000,,V-Verdächtigst du uns etwa?
+Dialogue: 0,0:18:18.03,0:18:20.41,Default,Itsuki,0000,0000,0000,,Wie kommst du denn darauf?
+Dialogue: 0,0:18:20.87,0:18:24.33,Default,Itsuki,0000,0000,0000,,Ich werde es Naofumi\Nverständlich machen.
+Dialogue: 0,0:18:24.33,0:18:27.38,Default,Itsuki,0000,0000,0000,,Ich werde das Preisgeld\Nverdienen, die Sklaven retten …
+Dialogue: 0,0:18:27.84,0:18:30.34,Default,Itsuki,0000,0000,0000,,und ihm beweisen,\Ndass wir im Recht sind.
+Dialogue: 0,0:18:31.01,0:18:32.17,Default,Myne,0000,0000,0000,,Ja.
+Dialogue: 0,0:18:34.76,0:18:36.51,Default,Vermummter Mann,0000,0000,0000,,Der Held des Schildes?
+Dialogue: 0,0:18:36.93,0:18:41.27,Default,Myne,0000,0000,0000,,Tut mir leid, aber wir können den Jungen\Ndoch nicht in die Sklaverei verkaufen.
+Dialogue: 0,0:18:41.27,0:18:46.23,Default,Vermummter Mann,0000,0000,0000,,Ja. Um seinen jungen Körper tut es mir leid,\Naber er hat uns schon viel Geld eingebracht.
+Dialogue: 0,0:18:46.81,0:18:47.31,Default,Vermummter Mann,0000,0000,0000,,Es ist genu…
+Dialogue: 0,0:18:47.31,0:18:49.07,Default,Myne,0000,0000,0000,,Nein, noch nicht.
+Dialogue: 0,0:18:49.07,0:18:52.15,Default,Myne,0000,0000,0000,,Ich habe bei seinem kindischen\NGerechtigkeitsgetue mitgespielt.
+Dialogue: 0,0:18:52.15,0:18:55.20,Default,Myne,0000,0000,0000,,Wer wäre ich, wenn ich nicht jeden\NTropfen aus ihm rausholen würde?
+Dialogue: 0,0:18:55.70,0:18:59.95,Default,Myne,0000,0000,0000,,Als Erwachsene muss ich ihm beibringen,\Nwie die Welt funktioniert.
+Dialogue: 0,0:19:16.09,0:19:18.72,Default,Mann,0000,0000,0000,,Hier ist dein Preisgeld\Nfür den heutigen Tag. Und außerdem …
+Dialogue: 0,0:19:20.35,0:19:21.56,Default,Itsuki,0000,0000,0000,,Was ist das?
+Dialogue: 0,0:19:22.56,0:19:27.02,Default,Sklavenhändler,0000,0000,0000,,Ich werde einen meiner Männer eine Einladung\Nan den Helden des Bogens schicken lassen.
+Dialogue: 0,0:19:27.73,0:19:31.32,Default,Sklavenhändler,0000,0000,0000,,Heute Abend werde ich ihn in eine\Ngeheime unterirdische Arena locken,
+Dialogue: 0,0:19:31.32,0:19:33.74,Default,Sklavenhändler,0000,0000,0000,,wo die rituelle Magie\N„Heilige Stätte“ gewirkt wurde,
+Dialogue: 0,0:19:33.74,0:19:36.74,Default,Sklavenhändler,0000,0000,0000,,und er nicht mit einem\NPortal fliehen kann.
+Dialogue: 0,0:19:37.03,0:19:40.95,Default,Sklavenhändler,0000,0000,0000,,Dann nehmen wir den Helden\Ndes Bogens gefangen. Ja!
+Dialogue: 0,0:19:42.16,0:19:45.00,Default,Sklavenhändler,0000,0000,0000,,Oh? Gibt es ein Problem?
+Dialogue: 0,0:19:45.00,0:19:47.46,Default,Naofumi,0000,0000,0000,,Ich bin neugierig,\Nwarum du das alles tust.
+Dialogue: 0,0:19:47.83,0:19:50.59,Default,Naofumi,0000,0000,0000,,Ich gehe davon aus,\Ndass die Königin von Melromarc
+Dialogue: 0,0:19:50.59,0:19:54.17,Default,Naofumi,0000,0000,0000,,dich belohnen wird, wenn du ihr hilfst,\Nden Helden des Bogens zu fangen.
+Dialogue: 0,0:19:54.17,0:19:56.63,Default,Sklavenhändler,0000,0000,0000,,Du bist wirklich ein Genie,\NHeld des Schildes!
+Dialogue: 0,0:19:56.63,0:20:01.68,Default,Sklavenhändler,0000,0000,0000,,Ich bin beeindruckt von deiner Fähigkeit,\Nmeine wahren Absichten zu erkennen!
+Dialogue: 0,0:20:01.68,0:20:03.47,Default,Naofumi,0000,0000,0000,,Das war doch offensichtlich.
+Dialogue: 0,0:20:03.87,0:20:07.14,Default,Naofumi,0000,0000,0000,,Du willst doch nicht etwa diesen Kampf\Nzu einem Spektakel aufbauschen, oder?
+Dialogue: 0,0:20:07.14,0:20:10.73,Default,Sklavenhändler,0000,0000,0000,,Natürlich nicht. Ich habe\Nkein Publikum eingeladen.
+Dialogue: 0,0:20:13.69,0:20:16.99,Default,Sklavenhändler,0000,0000,0000,,Wie ich höre, ist der Held\Ndes Bogens schon da.
+Dialogue: 0,0:20:18.15,0:20:22.99,Default,Naofumi,0000,0000,0000,,Er ist nicht so stark, wie er sein könnte,\Naber er könnte von einem Curse betroffen sein.
+Dialogue: 0,0:20:24.58,0:20:27.83,Default,Raphtalia,0000,0000,0000,,Mach dir keine Sorgen.\NWir sind bei dir.
+Dialogue: 0,0:20:27.83,0:20:30.67,Default,Naofumi,0000,0000,0000,,Wenn etwas schiefgeht,\Nsind wir sofort bei dir.
+Dialogue: 0,0:20:34.88,0:20:36.42,Default,Rishia,0000,0000,0000,,Danke …
+Dialogue: 0,0:20:36.76,0:20:40.09,Default,Naofumi,0000,0000,0000,,Geh und zeige Itsuki,\Nwas aus dir geworden ist!
+Dialogue: 0,0:20:40.09,0:20:42.55,Default,Naofumi,0000,0000,0000,,Zeig ihm, dass du jetzt stark genug bist!
+Dialogue: 0,0:20:44.89,0:20:46.98,Default,Rishia,0000,0000,0000,,Ja! Ich werde mein Beschtes geben!
+Dialogue: 0,0:21:01.53,0:21:06.79,Default,Raphtalia,0000,0000,0000,,Rishia liegt der Held des Bogens\Nwirklich sehr am Herzen, oder?
+Dialogue: 0,0:21:08.66,0:21:13.42,Default,Moderator,0000,0000,0000,,Wir beginnen jetzt mit dem Kampf\Nzwischen Rishia Ivyred …
+Dialogue: 0,0:21:15.42,0:21:18.46,Default,Moderator,0000,0000,0000,,und Perfect Hide Justice!
+Dialogue: 0,0:21:19.38,0:21:22.51,Default,Moderator,0000,0000,0000,,Der Kampf kann beginnen!
+Dialogue: 0,0:21:25.47,0:21:28.89,Default,Kinder,0000,0000,0000,,Du kannst es schaffen, Rishia!
+Dialogue: 0,0:21:29.23,0:21:31.14,Default,Itsuki,0000,0000,0000,,Ich habe nichts getan …
+Dialogue: 0,0:21:29.89,0:21:31.14,Overlap,Rishia,0000,0000,0000,,Meister Itsuki!
+Dialogue: 0,0:21:35.06,0:21:38.78,Default,Itsuki,0000,0000,0000,,Oh. Bist du meine Gegnerin, Rishia?
+Dialogue: 0,0:21:39.15,0:21:41.36,Default,Itsuki,0000,0000,0000,,Das wird ein Kinderspiel.
+Dialogue: 0,0:21:41.36,0:21:44.95,Default,Rishia,0000,0000,0000,,Du hast mich aus der\NVerzweiflung gerettet.
+Dialogue: 0,0:21:46.03,0:21:48.75,Default,Itsuki,0000,0000,0000,,Ausgerechnet damit\Nkommst du jetzt an?
+Dialogue: 0,0:21:49.25,0:21:50.46,Default,Rishia,0000,0000,0000,,Also bin ich dieses Mal …
+Dialogue: 0,0:21:52.96,0:21:55.59,Default,Rishia,0000,0000,0000,,an der Reihe, dich zu retten!
+Dialogue: 0,0:22:05.05,0:22:12.27,Credits,CREDITS,0000,0000,0000,,{\blur2\fad(450,450)}Übersetzung: Michael Ebersberger\NSpotting: Michael Gohl
+Dialogue: 0,0:22:12.56,0:22:19.78,Credits,CREDITS,0000,0000,0000,,{\blur2\fad(450,450)}Revision & Typeset: Mia Herkt\NQualitätskontrolle: Jacqueline Philippi
+Dialogue: 0,0:22:20.07,0:22:23.53,Credits,CREDITS,0000,0000,0000,,{\blur2\fad(450,450)}Projektleitung: Tobias Philippi
+Dialogue: 0,0:23:36.31,0:23:40.23,EpNext(fad375;0),,0000,0000,0000,,{\fad(375,0)}Gerechtigkeit vs. Gerechtigkeit
+

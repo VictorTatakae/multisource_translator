@@ -1,0 +1,333 @@
+[Script Info]
+Title: [Erai-raws] Português (Brasil)
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: main,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0040,0040,0015,1
+Style: italics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: flashback,Trebuchet MS,22,&H00FBFBFE,&H000000FF,&H005C0718,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,0
+Style: sign_81788_789_Walking_Over_Cor,Times New Roman,20,&H00F3F4F2,&H000000FF,&H000A0A09,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0200,1
+Style: sign_7873_50_Detecting_transf,Trebuchet MS,12,&H05EFF2EF,&H000000FF,&H1992919B,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0030,0030,0175,1
+Style: sign_32007_288_Barbarian_Armor_,Trebuchet MS,16,&H05EFF2EF,&H000000FF,&H1992919B,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,1,0195,0030,0270,1
+Style: sign_3866_17_A_Promessa_Feita,Times New Roman,19,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0090,0389,0055,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:09.40,0:00:11.48,flashback,Fit,0000,0000,0000,,Se os Heróis lutarem entre si
+Dialogue: 0,0:00:11.82,0:00:14.49,flashback,Fit,0000,0000,0000,,em vez de lutarem nas\NOndas de Catástrofe,
+Dialogue: 0,0:00:15.49,0:00:17.24,flashback,Fit,0000,0000,0000,,então, pelo bem do mundo,
+Dialogue: 0,0:00:17.91,0:00:19.62,flashback,Fit,0000,0000,0000,,eu devo matar os Quatro Heróis Cardinais.
+Dialogue: 0,0:00:20.83,0:00:23.79,main,N,0000,0000,0000,,"Matar os Quatro Heróis Cardinais", é?
+Dialogue: 0,0:00:24.58,0:00:25.79,main,R,0000,0000,0000,,Naofumi-sama?
+Dialogue: 0,0:00:26.04,0:00:27.46,main,F,0000,0000,0000,,Ainda não!
+Dialogue: 0,0:00:28.63,0:00:30.96,main,N,0000,0000,0000,,Não é nada.
+Dialogue: 0,0:00:34.80,0:00:37.18,main,R,0000,0000,0000,,Eles se acostumaram conosco.
+Dialogue: 0,0:00:37.18,0:00:38.76,main,Mel,0000,0000,0000,,É verdade.
+Dialogue: 0,0:00:45.64,0:00:48.56,main,Fit,0000,0000,0000,,Liberação: Prisão de Vento.
+Dialogue: 0,0:00:53.24,0:00:54.36,main,N,0000,0000,0000,,Melty!
+Dialogue: 0,0:00:56.53,0:00:58.20,main,Mel,0000,0000,0000,,O que é isso?
+Dialogue: 0,0:01:02.20,0:01:04.20,main,F,0000,0000,0000,,O que tá fazendo com a Mel-chan?!
+Dialogue: 0,0:01:05.04,0:01:06.00,main,Fit,0000,0000,0000,,Mel-tan,
+Dialogue: 0,0:01:06.00,0:01:08.79,main,Fit,0000,0000,0000,,preciso que seja minha refém.
+Dialogue: 0,0:02:41.09,0:02:42.51,main,N,0000,0000,0000,,Refém?
+Dialogue: 0,0:02:41.22,0:02:46.93,sign_3866_17_A_Promessa_Feita,Title,0000,0000,0000,,{\fad(486,768)}A Promessa Feita
+Dialogue: 0,0:02:42.51,0:02:44.10,main,N,0000,0000,0000,,O que significa isso?
+Dialogue: 0,0:02:44.10,0:02:46.93,main,Fit,0000,0000,0000,,Herói de Escudo, prometa...
+Dialogue: 0,0:02:47.43,0:02:50.23,main,Fit,0000,0000,0000,,Prometa que irá fazer as\Npazes com os demais Heróis.
+Dialogue: 0,0:02:50.23,0:02:52.48,main,F,0000,0000,0000,,Tire a Mel-chan daí!
+Dialogue: 0,0:02:52.86,0:02:54.19,main,N,0000,0000,0000,,Se eu não prometer,
+Dialogue: 0,0:02:54.19,0:02:56.40,main,N,0000,0000,0000,,você está ameaçando\Nfazer o que com a Melty?
+Dialogue: 0,0:02:58.65,0:03:00.74,main,N,0000,0000,0000,,Eu disse que não posso fazer isso!
+Dialogue: 0,0:03:00.74,0:03:04.33,main,Fit,0000,0000,0000,,Mesmo assim, preciso pedir isso a você.
+Dialogue: 0,0:03:04.83,0:03:07.49,main,N,0000,0000,0000,,Por que está tão obcecada\Ncom os quatro Heróis juntos?
+Dialogue: 0,0:03:07.83,0:03:12.29,main,Fit,0000,0000,0000,,Porque eu fiz uma promessa\Ncom o Herói que me criou.
+Dialogue: 0,0:03:12.29,0:03:15.63,main,Fit,0000,0000,0000,,E também porque os\NHeróis precisam cooperar
+Dialogue: 0,0:03:15.63,0:03:19.26,main,Fit,0000,0000,0000,,entre si para salvar o mundo das Ondas.
+Dialogue: 0,0:03:19.59,0:03:20.72,main,Fit,0000,0000,0000,,Por favor.
+Dialogue: 0,0:03:21.13,0:03:22.76,main,N,0000,0000,0000,,Não importa quantas vezes peça,
+Dialogue: 0,0:03:23.34,0:03:25.72,main,N,0000,0000,0000,,não tenho intenção de\Nme reconciliar com eles.
+Dialogue: 0,0:03:26.06,0:03:30.77,main,Fit,0000,0000,0000,,Nesse caso, para invocar novos heróis,
+Dialogue: 0,0:03:30.77,0:03:34.94,main,Fit,0000,0000,0000,,eu irei matar todos os atuais.
+Dialogue: 0,0:03:37.02,0:03:39.53,main,N,0000,0000,0000,,É isso que você quis dizer ontem à noite?
+Dialogue: 0,0:03:39.94,0:03:42.32,main,Fit,0000,0000,0000,,Isso irá salvar o mundo.
+Dialogue: 0,0:03:43.24,0:03:46.87,italics,N,0000,0000,0000,,É, com a força dela,\Nisso deve ser possível.
+Dialogue: 0,0:03:47.74,0:03:50.50,main,Fit,0000,0000,0000,,Por favor, faça as pazes\Ncom os outros Heróis.
+Dialogue: 0,0:03:52.67,0:03:54.08,main,N,0000,0000,0000,,Mesmo assim,
+Dialogue: 0,0:03:55.00,0:03:56.63,main,N,0000,0000,0000,,eu não posso.
+Dialogue: 0,0:03:57.04,0:04:00.09,main,N,0000,0000,0000,,Você não precisa pegar a Melty de refém.
+Dialogue: 0,0:04:00.55,0:04:02.88,main,N,0000,0000,0000,,Se quer me matar, é só matar.
+Dialogue: 0,0:04:03.80,0:04:04.72,main,N,0000,0000,0000,,Mas...
+Dialogue: 0,0:04:04.72,0:04:05.81,main,Mel,0000,0000,0000,,Naofumi!
+Dialogue: 0,0:04:04.72,0:04:06.31,top,R,0000,0000,0000,,Naofumi-sama!
+Dialogue: 0,0:04:06.76,0:04:09.77,main,N,0000,0000,0000,,Não tenho intenção de\Nmorrer tão facilmente!
+Dialogue: 0,0:04:11.73,0:04:12.64,main,Fit,0000,0000,0000,,Não.
+Dialogue: 0,0:04:15.35,0:04:16.69,sign_7873_50_Detecting_transf,Sign,0000,0000,0000,,{\fad(318,1)}Detectando Interferência na Transformação
+Dialogue: 0,0:04:17.31,0:04:18.48,main,N,0000,0000,0000,,De novo não!
+Dialogue: 0,0:04:18.48,0:04:21.19,main,Fit,0000,0000,0000,,Eu entendi o que sente, Herói de Escudo.
+Dialogue: 0,0:04:21.19,0:04:22.15,main,N,0000,0000,0000,,O quê?
+Dialogue: 0,0:04:22.99,0:04:31.12,main,Fit,0000,0000,0000,,Se é assim, então prove que seu\Ngrupo pode lutar sozinho nas Ondas.
+Dialogue: 0,0:04:31.12,0:04:32.71,main,R,0000,0000,0000,,Provar a você?
+Dialogue: 0,0:04:32.71,0:04:34.21,main,N,0000,0000,0000,,O que devemos fazer?
+Dialogue: 0,0:04:34.67,0:04:36.63,main,N,0000,0000,0000,,Lutar com você agora?
+Dialogue: 0,0:04:37.08,0:04:40.71,main,Fit,0000,0000,0000,,Eu entendi mais ou menos qual\Na sua força, Herói de Escudo.
+Dialogue: 0,0:04:42.84,0:04:45.13,main,Fit,0000,0000,0000,,Eu quero uma luta contra a Filo.
+Dialogue: 0,0:04:45.97,0:04:47.18,main,F,0000,0000,0000,,Eu?
+Dialogue: 0,0:04:47.47,0:04:51.68,main,Fit,0000,0000,0000,,Se me provar que você é\Nforte, eu irei soltar a Mel-tan.
+Dialogue: 0,0:04:52.47,0:04:55.94,main,Fit,0000,0000,0000,,E também desistirei da ideia de\Nmatar os Heróis, por enquanto.
+Dialogue: 0,0:04:55.94,0:04:57.44,main,Fit,0000,0000,0000,,Eu darei tempo a você.
+Dialogue: 0,0:04:59.32,0:05:03.69,main,F,0000,0000,0000,,Eu não entendi muito bem, mas se eu\Nganhar, meu Mestre não será morto,
+Dialogue: 0,0:05:03.69,0:05:05.95,main,F,0000,0000,0000,,e a Mel-chan será libertada, não é?
+Dialogue: 0,0:05:05.95,0:05:06.41,main,N,0000,0000,0000,,Espere.
+Dialogue: 0,0:05:06.41,0:05:07.45,main,N,0000,0000,0000,,Calma aí, Filo—
+Dialogue: 0,0:05:07.45,0:05:08.99,main,F,0000,0000,0000,,Então eu vou lutar.
+Dialogue: 0,0:05:09.41,0:05:11.99,main,Fit,0000,0000,0000,,Eu lutarei nesta forma,
+Dialogue: 0,0:05:11.99,0:05:15.00,main,Fit,0000,0000,0000,,então você precisa lutar em\Nsua forma humana, Filo.
+Dialogue: 0,0:05:16.37,0:05:17.50,main,F,0000,0000,0000,,Entendi.
+Dialogue: 0,0:05:17.50,0:05:19.21,main,N,0000,0000,0000,,Eu disse pra esperar!
+Dialogue: 0,0:05:21.00,0:05:22.13,main,Fit,0000,0000,0000,,Por aqui.
+Dialogue: 0,0:05:34.06,0:05:35.73,main,F,0000,0000,0000,,Lá vou eu.
+Dialogue: 0,0:05:35.73,0:05:36.98,main,Fit,0000,0000,0000,,Quando quiser.
+Dialogue: 0,0:05:45.69,0:05:46.49,main,F,0000,0000,0000,,Você é devagar.
+Dialogue: 0,0:05:52.70,0:05:53.74,main,F,0000,0000,0000,,Hã?
+Dialogue: 0,0:05:54.20,0:05:55.66,main,R,0000,0000,0000,,Filo! Em cima!
+Dialogue: 0,0:06:00.83,0:06:02.00,main,Mel,0000,0000,0000,,Filo-chan!
+Dialogue: 0,0:06:05.09,0:06:06.26,main,F,0000,0000,0000,,Ai...
+Dialogue: 0,0:06:08.30,0:06:13.10,italics,N,0000,0000,0000,,Por que a Fitoria escolheu lutar\Ncom a Filo e não a Raphtalia?
+Dialogue: 0,0:06:13.68,0:06:16.43,italics,N,0000,0000,0000,,E por que estão lutando\Nna forma humana?
+Dialogue: 0,0:06:17.60,0:06:18.94,main,N,0000,0000,0000,,Droga.
+Dialogue: 0,0:06:18.94,0:06:19.98,main,N,0000,0000,0000,,Filo!
+Dialogue: 0,0:06:19.98,0:06:21.86,main,N,0000,0000,0000,,Não invista cegamente!
+Dialogue: 0,0:06:22.23,0:06:23.82,main,N,0000,0000,0000,,Use sua cabeça!
+Dialogue: 0,0:06:24.57,0:06:26.19,main,F,0000,0000,0000,,Mestre...
+Dialogue: 0,0:06:26.82,0:06:29.03,main,N,0000,0000,0000,,E regenere suas roupas\Nquando tiver tempo!
+Dialogue: 0,0:06:29.41,0:06:32.41,main,N,0000,0000,0000,,Use sua mana para aumentar\Npelo menos um pouco sua defesa!
+Dialogue: 0,0:06:35.45,0:06:36.75,main,F,0000,0000,0000,,Entendi!
+Dialogue: 0,0:06:37.58,0:06:40.50,main,F,0000,0000,0000,,Como fonte de seus\Npoderes, eu, Filo, ordeno.
+Dialogue: 0,0:06:40.50,0:06:42.29,main,F,0000,0000,0000,,Decifre as leis da natureza
+Dialogue: 0,0:06:42.29,0:06:46.01,main,F,0000,0000,0000,,e sopre meu alvo para longe\Ncom uma rajada de vento feroz.
+Dialogue: 0,0:06:46.92,0:06:49.51,main,F,0000,0000,0000,,Tornado Duplo!
+Dialogue: 0,0:06:50.88,0:06:53.76,main,Fit,0000,0000,0000,,Anule a rajada de vento.
+Dialogue: 0,0:06:54.30,0:06:56.35,main,Fit,0000,0000,0000,,Anti-Tornado Duplo!
+Dialogue: 0,0:06:59.69,0:07:01.77,main,Mel,0000,0000,0000,,Cuidado, é magia de interferência!
+Dialogue: 0,0:07:03.73,0:07:04.90,main,Fit,0000,0000,0000,,Você é muito vulnerável.
+Dialogue: 0,0:07:12.49,0:07:15.45,main,R,0000,0000,0000,,Desse jeito, ela não tem\Ntempo para regenerar a roupa.
+Dialogue: 0,0:07:20.50,0:07:21.46,main,N,0000,0000,0000,,Melty.
+Dialogue: 0,0:07:22.50,0:07:24.42,main,N,0000,0000,0000,,Desse jeito, a Filo corre perigo.
+Dialogue: 0,0:07:25.25,0:07:27.92,main,N,0000,0000,0000,,Eu vou tentar te livrar dessa\Nprisão com meu escudo.
+Dialogue: 0,0:07:35.35,0:07:36.18,main,Mel,0000,0000,0000,,Naofumi!
+Dialogue: 0,0:07:36.18,0:07:37.31,main,R,0000,0000,0000,,Naofumi-sama!
+Dialogue: 0,0:07:40.23,0:07:42.56,italics,N,0000,0000,0000,,Ela quebrou a defesa do\Nescudo com facilidade!
+Dialogue: 0,0:07:42.56,0:07:44.02,main,F,0000,0000,0000,,Mestre!
+Dialogue: 0,0:07:44.02,0:07:45.73,main,Fit,0000,0000,0000,,Não olhe pros lados.
+Dialogue: 0,0:07:48.03,0:07:52.74,main,Fit,0000,0000,0000,,Ele recebeu o que merecia ao\Ntentar trapacear salvando a Mel-tan.
+Dialogue: 0,0:07:53.91,0:07:56.33,main,Fit,0000,0000,0000,,Mas você sabe por que ele fez isso?
+Dialogue: 0,0:07:56.33,0:07:57.87,main,Fit,0000,0000,0000,,Porque você é fraca.
+Dialogue: 0,0:08:00.41,0:08:03.42,main,Fit,0000,0000,0000,,Pelo que você luta?
+Dialogue: 0,0:08:03.42,0:08:05.92,main,F,0000,0000,0000,,Isso é óbvio.
+Dialogue: 0,0:08:05.92,0:08:08.84,main,F,0000,0000,0000,,Pelo mestre!
+Dialogue: 0,0:08:08.84,0:08:12.59,main,Fit,0000,0000,0000,,Você não pode acabar com o\Ndragão, e agora nem comigo,
+Dialogue: 0,0:08:12.59,0:08:15.68,main,Fit,0000,0000,0000,,e você espera ser útil ao Herói de Escudo?
+Dialogue: 0,0:08:15.68,0:08:17.64,main,F,0000,0000,0000,,Eu não vou perder!
+Dialogue: 0,0:08:17.64,0:08:20.56,main,F,0000,0000,0000,,Eu vou ficar forte pelo mestre!
+Dialogue: 0,0:08:20.89,0:08:23.31,main,Fit,0000,0000,0000,,Com esse sentimento\Nsuperficial, impossível!
+Dialogue: 0,0:08:32.03,0:08:34.41,main,R,0000,0000,0000,,Você está bem, Naofumi-sama?
+Dialogue: 0,0:08:34.41,0:08:36.37,main,N,0000,0000,0000,,Acho que sim.
+Dialogue: 0,0:08:36.37,0:08:39.58,main,F,0000,0000,0000,,Não vou mais deixar o\Nmestre se machucar.
+Dialogue: 0,0:08:39.99,0:08:41.25,main,F,0000,0000,0000,,Eu vou... Eu vou ficar forte!
+Dialogue: 0,0:08:42.00,0:08:45.17,main,F,0000,0000,0000,,Eu vou ficar mais e mais forte!
+Dialogue: 0,0:08:45.67,0:08:46.67,main,Fit,0000,0000,0000,,Mesmo?
+Dialogue: 0,0:08:54.09,0:08:55.30,main,R,0000,0000,0000,,O que...
+Dialogue: 0,0:08:55.71,0:08:58.60,main,Mel,0000,0000,0000,,Ela está absorvendo mana\Ndas partículas de ar?
+Dialogue: 0,0:08:59.30,0:09:01.72,main,Mel,0000,0000,0000,,Isso é possível?
+Dialogue: 0,0:09:03.56,0:09:04.48,main,N,0000,0000,0000,,Filo!
+Dialogue: 0,0:09:05.48,0:09:07.10,main,F,0000,0000,0000,,Mestre...
+Dialogue: 0,0:09:07.52,0:09:08.86,main,N,0000,0000,0000,,Eu estou bem.
+Dialogue: 0,0:09:09.44,0:09:12.82,main,N,0000,0000,0000,,Fique calma e preste\Natenção nos golpes dela.
+Dialogue: 0,0:09:13.15,0:09:15.24,main,N,0000,0000,0000,,Eu sei que você consegue!
+Dialogue: 0,0:09:17.49,0:09:19.24,flashback,SH,0000,0000,0000,,Eu sei que você consegue.
+Dialogue: 0,0:09:21.08,0:09:22.08,main,F,0000,0000,0000,,Sim!
+Dialogue: 0,0:09:27.88,0:09:29.00,main,Fit,0000,0000,0000,,Devagar.
+Dialogue: 0,0:09:29.67,0:09:32.17,main,F,0000,0000,0000,,Sim, mas não vou perder!
+Dialogue: 0,0:09:35.47,0:09:37.63,main,F,0000,0000,0000,,Colisão...
+Dialogue: 0,0:09:37.63,0:09:41.56,main,F,0000,0000,0000,,Espiral!
+Dialogue: 0,0:09:45.73,0:09:49.15,main,F,0000,0000,0000,,Vamos!
+Dialogue: 0,0:09:49.15,0:09:50.19,main,R,0000,0000,0000,,Filo!
+Dialogue: 0,0:10:06.37,0:10:07.71,main,R,0000,0000,0000,,Naofumi-sama!
+Dialogue: 0,0:10:08.12,0:10:10.54,main,R,0000,0000,0000,,Você viu o ataque mágico da Filo?
+Dialogue: 0,0:10:10.54,0:10:11.42,main,N,0000,0000,0000,,Sim.
+Dialogue: 0,0:10:15.59,0:10:16.80,main,F,0000,0000,0000,,Eu...
+Dialogue: 0,0:10:20.30,0:10:21.85,main,F,0000,0000,0000,,Eu não vou perder.
+Dialogue: 0,0:10:24.85,0:10:29.44,main,F,0000,0000,0000,,Mestre, eu vou ficar mais forte.
+Dialogue: 0,0:10:30.15,0:10:33.61,main,F,0000,0000,0000,,Forte o suficiente para\Nproteger você, a Mel-chan,
+Dialogue: 0,0:10:33.61,0:10:35.78,main,F,0000,0000,0000,,e a Raphtalia-oneechan.
+Dialogue: 0,0:10:36.44,0:10:40.41,main,F,0000,0000,0000,,Forte o suficiente pra\Nproteger todo mundo.
+Dialogue: 0,0:10:42.24,0:10:43.16,main,Fit,0000,0000,0000,,Sim.
+Dialogue: 0,0:10:44.28,0:10:45.37,main,F,0000,0000,0000,,Por isso...
+Dialogue: 0,0:10:46.37,0:10:49.29,main,F,0000,0000,0000,,Eu nunca vou perder.
+Dialogue: 0,0:10:51.04,0:10:53.25,main,Fit,0000,0000,0000,,É o suficiente, Filo.
+Dialogue: 0,0:10:53.88,0:10:55.55,main,Fit,0000,0000,0000,,Você ganhou.
+Dialogue: 0,0:10:57.80,0:10:59.80,main,Fit,0000,0000,0000,,Eu vou libertar a Mel-tan.
+Dialogue: 0,0:11:00.38,0:11:01.93,main,Fit,0000,0000,0000,,Você foi muito bem.
+Dialogue: 0,0:11:02.76,0:11:04.10,main,Mel,0000,0000,0000,,Filo-chan!
+Dialogue: 0,0:11:11.10,0:11:12.35,main,F,0000,0000,0000,,Mel-chan...
+Dialogue: 0,0:11:14.32,0:11:15.86,main,F,0000,0000,0000,,Mestre...
+Dialogue: 0,0:11:16.57,0:11:18.49,main,F,0000,0000,0000,,Eu ganhei.
+Dialogue: 0,0:11:19.03,0:11:19.86,main,N,0000,0000,0000,,Sim.
+Dialogue: 0,0:11:20.57,0:11:22.11,main,N,0000,0000,0000,,Você é incrível, Filo.
+Dialogue: 0,0:11:32.88,0:11:35.21,main,Fit,0000,0000,0000,,Você conseguiu passar pelo teste.
+Dialogue: 0,0:11:36.17,0:11:39.34,main,N,0000,0000,0000,,Filo, você estava sendo testada.
+Dialogue: 0,0:11:40.84,0:11:41.59,main,Fit,0000,0000,0000,,Isso.
+Dialogue: 0,0:11:41.97,0:11:45.64,main,Fit,0000,0000,0000,,Se não tivesse passado,\Nvocê teria morrido.
+Dialogue: 0,0:11:45.64,0:11:47.93,main,Fit,0000,0000,0000,,E o Herói de Escudo também.
+Dialogue: 0,0:11:52.10,0:11:53.81,main,F,0000,0000,0000,,O que é isso?
+Dialogue: 0,0:11:53.81,0:11:57.57,main,Fit,0000,0000,0000,,O símbolo de que você\Npassou pelo meu teste.
+Dialogue: 0,0:11:58.03,0:11:59.57,main,Fit,0000,0000,0000,,Abaixe a cabeça.
+Dialogue: 0,0:12:05.53,0:12:10.04,main,Fit,0000,0000,0000,,Filo, eu a nomeio como minha sucessora.
+Dialogue: 0,0:12:10.41,0:12:11.91,main,F,0000,0000,0000,,Sucessora?
+Dialogue: 0,0:12:13.54,0:12:17.38,main,N,0000,0000,0000,,Você quer dizer que ela será a\Npróxima Rainha dos Filolials?
+Dialogue: 0,0:12:17.38,0:12:19.30,main,Mel,0000,0000,0000,,Que incrível, Filo-chan!
+Dialogue: 0,0:12:25.51,0:12:28.47,main,R,0000,0000,0000,,Isso simboliza que ela é\Na próxima da linhagem?
+Dialogue: 0,0:12:28.47,0:12:30.43,italics,N,0000,0000,0000,,É só um fio rebelde!
+Dialogue: 0,0:12:30.43,0:12:32.18,main,Mel,0000,0000,0000,,Q-Que fofo!
+Dialogue: 0,0:12:32.94,0:12:35.06,main,F,0000,0000,0000,,Cresceu um negócio estranho!
+Dialogue: 0,0:12:35.06,0:12:36.52,main,F,0000,0000,0000,,Tire isso!
+Dialogue: 0,0:12:40.69,0:12:42.24,main,Mel,0000,0000,0000,,Nasceu de novo!
+Dialogue: 0,0:12:42.95,0:12:46.16,main,Fit,0000,0000,0000,,Vai continuar crescendo,\Nmesmo que arranque. Desista.
+Dialogue: 0,0:12:46.16,0:12:49.49,main,Fit,0000,0000,0000,,E enquanto você for\Ncrescendo, vai nascer mais.
+Dialogue: 0,0:12:49.49,0:12:51.70,main,F,0000,0000,0000,,Eu vou ficar que nem você?
+Dialogue: 0,0:12:54.25,0:12:56.38,italics,N,0000,0000,0000,,Seu status aumentou.
+Dialogue: 0,0:12:56.38,0:12:59.67,italics,N,0000,0000,0000,,Esse cabelinho rebelde\Naumenta a base do status?
+Dialogue: 0,0:13:00.09,0:13:03.84,italics,N,0000,0000,0000,,Já que a Filo não tava\Nsubindo de nível, foi até bom.
+Dialogue: 0,0:13:04.22,0:13:06.34,main,Fit,0000,0000,0000,,Eu também tenho algo para\Nvocê, Herói de Escudo.
+Dialogue: 0,0:13:06.34,0:13:07.22,main,N,0000,0000,0000,,Pra mim?
+Dialogue: 0,0:13:07.22,0:13:08.97,main,N,0000,0000,0000,,Eu não quero cabelo rebelde!
+Dialogue: 0,0:13:08.97,0:13:10.01,main,R,0000,0000,0000,,Rebelde?
+Dialogue: 0,0:13:10.01,0:13:11.89,main,Fit,0000,0000,0000,,É algo melhor.
+Dialogue: 0,0:13:12.31,0:13:13.77,main,Fit,0000,0000,0000,,Vou curar suas feridas também.
+Dialogue: 0,0:13:19.69,0:13:21.65,main,Fit,0000,0000,0000,,Agora, mostre-me o escudo.
+Dialogue: 0,0:13:22.19,0:13:23.28,main,N,0000,0000,0000,,Assim?
+Dialogue: 0,0:13:29.91,0:13:32.41,sign_7873_50_Detecting_transf,Sign,0000,0000,0000,,{\fad(313,101)}Escudos foram Desbloqueados
+Dialogue: 0,0:13:30.58,0:13:32.33,main,N,0000,0000,0000,,Desbloqueio forçado?
+Dialogue: 0,0:13:33.16,0:13:36.00,italics,N,0000,0000,0000,,Tem muitos escudos que não posso\Nusar por causa do meu nível,
+Dialogue: 0,0:13:36.42,0:13:39.63,italics,N,0000,0000,0000,,mas parece que todos os escudos\Nda série Filolial foram liberados.
+Dialogue: 0,0:13:39.92,0:13:42.34,italics,N,0000,0000,0000,,Parece que só preciso\Natender aos requisitos.
+Dialogue: 0,0:13:42.88,0:13:44.63,main,N,0000,0000,0000,,Bom, muito obrigado.
+Dialogue: 0,0:13:44.63,0:13:46.22,main,Fit,0000,0000,0000,,De nada.
+Dialogue: 0,0:13:46.22,0:13:50.26,main,Fit,0000,0000,0000,,Mas ainda tem algo que\Npreciso dizer somente a você.
+Dialogue: 0,0:13:50.26,0:13:51.89,main,N,0000,0000,0000,,Ainda tem algo a falar?
+Dialogue: 0,0:13:51.89,0:13:53.56,main,Mel,0000,0000,0000,,Ah...
+Dialogue: 0,0:13:54.02,0:14:01.52,main,Mel,0000,0000,0000,,Você não nos usou apenas\Npara testar a Filo-chan, não é?
+Dialogue: 0,0:14:01.52,0:14:04.94,main,Fit,0000,0000,0000,,Usei. Sinto muito pelo que fiz a você.
+Dialogue: 0,0:14:05.36,0:14:07.28,main,Fit,0000,0000,0000,,Tem algo que deseja?
+Dialogue: 0,0:14:07.28,0:14:08.28,main,Mel,0000,0000,0000,,Hã?
+Dialogue: 0,0:14:08.28,0:14:11.49,main,Mel,0000,0000,0000,,B-Bom, então...
+Dialogue: 0,0:14:11.49,0:14:12.95,main,Mel,0000,0000,0000,,Sabe...
+Dialogue: 0,0:14:23.25,0:14:26.76,main,Mel,0000,0000,0000,,Nossa, que incrível! Que alto!
+Dialogue: 0,0:14:27.22,0:14:30.72,main,Mel,0000,0000,0000,,Ah, parece um sonho!
+Dialogue: 0,0:14:30.72,0:14:33.14,main,N,0000,0000,0000,,Ela queria isso?
+Dialogue: 0,0:14:34.18,0:14:36.68,main,F,0000,0000,0000,,Eu também quero ficar grande logo!
+Dialogue: 0,0:14:37.89,0:14:41.15,main,N,0000,0000,0000,,Quantos fios rebeldes você terá até lá?
+Dialogue: 0,0:14:41.15,0:14:43.69,main,F,0000,0000,0000,,Não!
+Dialogue: 0,0:14:48.32,0:14:50.49,main,Mel,0000,0000,0000,,Foi tão divertido!
+Dialogue: 0,0:14:50.49,0:14:53.33,main,Fit,0000,0000,0000,,O dia só começou.
+Dialogue: 0,0:14:53.33,0:14:55.79,main,Fit,0000,0000,0000,,Descansem mais antes de partir.
+Dialogue: 0,0:14:57.33,0:14:58.54,main,Mel,0000,0000,0000,,Mas...
+Dialogue: 0,0:14:59.71,0:15:03.34,main,N,0000,0000,0000,,Bom, se a Fitoria está\Ndizendo, por que não?
+Dialogue: 0,0:15:03.34,0:15:04.55,main,Mel,0000,0000,0000,,Sério?
+Dialogue: 0,0:15:04.55,0:15:06.42,main,Fit,0000,0000,0000,,É uma celebração, afinal.
+Dialogue: 0,0:15:06.42,0:15:09.00,main,Fit,0000,0000,0000,,Precisamos tratá-los melhor ainda.
+Dialogue: 0,0:15:12.64,0:15:15.47,main,F,0000,0000,0000,,Uma festa para celebrar a\Nnomeação da nova rainha?
+Dialogue: 0,0:15:15.47,0:15:16.89,main,F,0000,0000,0000,,Fala de mim?
+Dialogue: 0,0:15:16.89,0:15:18.98,main,F,0000,0000,0000,,Não decida por mim!
+Dialogue: 0,0:15:18.98,0:15:20.98,main,Mel,0000,0000,0000,,Parabéns, Filo-chan.
+Dialogue: 0,0:15:26.19,0:15:28.11,main,R,0000,0000,0000,,Eu também?
+Dialogue: 0,0:16:21.16,0:16:23.25,main,N,0000,0000,0000,,É a continuação da\Nconversa de hoje à tarde?
+Dialogue: 0,0:16:23.92,0:16:26.50,main,Fit,0000,0000,0000,,Você realmente tentou\Nser amigável a eles?
+Dialogue: 0,0:16:26.50,0:16:27.84,main,N,0000,0000,0000,,De novo não.
+Dialogue: 0,0:16:28.55,0:16:31.05,main,Fit,0000,0000,0000,,Tentou limpar o seu nome?
+Dialogue: 0,0:16:32.80,0:16:34.26,main,N,0000,0000,0000,,Bom...
+Dialogue: 0,0:16:45.85,0:16:50.86,main,N,0000,0000,0000,,De fato, eu desisti porque imaginei\Nque não acreditariam em mim.
+Dialogue: 0,0:16:52.82,0:16:57.16,main,Fit,0000,0000,0000,,Se você não explicar que estão errados,\Né a mesma coisa que assumir o problema.
+Dialogue: 0,0:16:57.16,0:16:58.58,main,N,0000,0000,0000,,Talvez.
+Dialogue: 0,0:16:59.03,0:17:02.41,main,Fit,0000,0000,0000,,Vou deixá-los bem próximos
+Dialogue: 0,0:17:02.41,0:17:05.67,main,Fit,0000,0000,0000,,a outro Herói quando tirá-los daqui.
+Dialogue: 0,0:17:05.67,0:17:07.17,main,N,0000,0000,0000,,Você vem conosco?
+Dialogue: 0,0:17:07.58,0:17:10.05,main,Fit,0000,0000,0000,,Não vou me envolver mais.
+Dialogue: 0,0:17:10.63,0:17:13.88,main,Fit,0000,0000,0000,,Mostrem que valeu a\Npena meu envolvimento.
+Dialogue: 0,0:17:14.51,0:17:18.14,main,N,0000,0000,0000,,Você quer que eu fale direito\Ncom ele, certo? Entendi.
+Dialogue: 0,0:17:19.10,0:17:21.22,main,N,0000,0000,0000,,Eu vou tentar.
+Dialogue: 0,0:17:22.02,0:17:23.43,main,N,0000,0000,0000,,É só isso?
+Dialogue: 0,0:17:23.89,0:17:24.98,main,Fit,0000,0000,0000,,Não, tem mais.
+Dialogue: 0,0:17:25.31,0:17:28.56,main,Fit,0000,0000,0000,,Se mesmo um Herói estiver\Nfaltando quando a Onda chegar,
+Dialogue: 0,0:17:28.56,0:17:31.03,main,Fit,0000,0000,0000,,a batalha ficará muito mais difícil...
+Dialogue: 0,0:17:31.57,0:17:36.86,main,Fit,0000,0000,0000,,Se este for o caso, é melhor para o\Nmundo matá-los e invocar novos Heróis.
+Dialogue: 0,0:17:37.24,0:17:41.20,main,N,0000,0000,0000,,Então, se os quatro não se entenderem,
+Dialogue: 0,0:17:41.20,0:17:43.91,main,N,0000,0000,0000,,você vai nos matar de qualquer jeito, é?
+Dialogue: 0,0:17:50.84,0:17:54.05,main,Fit,0000,0000,0000,,Não sei depois de quantas Ondas seria,
+Dialogue: 0,0:17:54.05,0:17:57.76,main,Fit,0000,0000,0000,,mas terá um momento que o mundo pedirá\Npor sacrifícios de toda vida existente.
+Dialogue: 0,0:17:57.76,0:18:00.35,main,N,0000,0000,0000,,O mundo pedirá por sacrifícios\Nde toda vida existente?
+Dialogue: 0,0:18:00.72,0:18:05.27,main,Fit,0000,0000,0000,,Os heróis serão forçados a\Nescolher pelo que lutam.
+Dialogue: 0,0:18:05.93,0:18:08.15,main,Fit,0000,0000,0000,,Estou esperando por este momento.
+Dialogue: 0,0:18:08.44,0:18:09.98,main,N,0000,0000,0000,,Escolher?
+Dialogue: 0,0:18:10.27,0:18:13.86,main,Fit,0000,0000,0000,,Você lutará pelo mundo ou pelas pessoas?
+Dialogue: 0,0:18:14.57,0:18:18.66,main,Fit,0000,0000,0000,,Se escolher o mundo, muitas\Npessoas serão perdidas.
+Dialogue: 0,0:18:19.78,0:18:23.12,main,Fit,0000,0000,0000,,Mas conseguirá cumprir sua missão.
+Dialogue: 0,0:18:23.79,0:18:26.46,main,N,0000,0000,0000,,E se eu escolher as\Npessoas, o que acontece?
+Dialogue: 0,0:18:27.54,0:18:29.33,main,Fit,0000,0000,0000,,Será um caminho cheio de espinhos.
+Dialogue: 0,0:18:31.13,0:18:33.21,main,N,0000,0000,0000,,O quanto você sabe?
+Dialogue: 0,0:18:33.96,0:18:36.92,main,Fit,0000,0000,0000,,Eu já esqueci de muita coisa,
+Dialogue: 0,0:18:36.92,0:18:39.64,main,Fit,0000,0000,0000,,mas de uma coisa eu me lembro.
+Dialogue: 0,0:18:39.64,0:18:43.22,main,Fit,0000,0000,0000,,Salvar o mundo e as pessoas\Nsão coisas diferentes.
+Dialogue: 0,0:18:43.60,0:18:48.48,main,Fit,0000,0000,0000,,Heróis do passado queriam que seus\Nsucessores escolhessem as pessoas.
+Dialogue: 0,0:18:48.48,0:18:53.07,main,N,0000,0000,0000,,Não entendi direito, mas acho que\Ncomo Herói essa seria a escolha certa.
+Dialogue: 0,0:18:53.07,0:18:54.90,main,Fit,0000,0000,0000,,Não tem como fazer isso agora.
+Dialogue: 0,0:18:55.19,0:18:59.07,main,Fit,0000,0000,0000,,Você não conseguirá superar tudo sozinho.
+Dialogue: 0,0:19:01.45,0:19:03.62,main,N,0000,0000,0000,,Por que tá me falando isso?
+Dialogue: 0,0:19:04.91,0:19:07.83,main,N,0000,0000,0000,,Não seria mais fácil\Nconvencer outro Herói?
+Dialogue: 0,0:19:11.96,0:19:16.55,main,Fit,0000,0000,0000,,Você está melhor no meu\Nconceito do que os demais.
+Dialogue: 0,0:19:16.55,0:19:17.38,main,N,0000,0000,0000,,Por quê?
+Dialogue: 0,0:19:17.80,0:19:21.51,main,Fit,0000,0000,0000,,Você criou a Filo, a nova rainha.
+Dialogue: 0,0:19:21.51,0:19:23.10,main,Fit,0000,0000,0000,,Você não tem como ser uma pessoa ruim.
+Dialogue: 0,0:19:24.05,0:19:25.89,main,N,0000,0000,0000,,Eu sou ruim.
+Dialogue: 0,0:19:25.89,0:19:28.06,main,Fit,0000,0000,0000,,Se você diz...
+Dialogue: 0,0:19:28.56,0:19:35.15,main,Fit,0000,0000,0000,,Eu acredito que você tem o que precisa\Npara conversar com os demais Heróis.
+Dialogue: 0,0:19:35.65,0:19:38.82,main,Fit,0000,0000,0000,,Além disso, vocês quatro são muito fracos.
+Dialogue: 0,0:19:39.19,0:19:43.78,main,Fit,0000,0000,0000,,Desse jeito, mesmo que eu não\Nfaça nada, logo vocês morrerão.
+Dialogue: 0,0:19:44.24,0:19:47.29,main,N,0000,0000,0000,,As próximas batalhas\Nsão tão difíceis assim?
+Dialogue: 0,0:19:47.87,0:19:51.71,main,N,0000,0000,0000,,Então eu precisarei mais\Nainda do Escudo da Fúria.
+Dialogue: 0,0:19:52.29,0:19:55.84,main,Fit,0000,0000,0000,,Se você realmente precisa\Nusar esse escudo...
+Dialogue: 0,0:20:00.55,0:20:01.76,main,N,0000,0000,0000,,O que é isso?
+Dialogue: 0,0:20:01.93,0:20:05.72,sign_32007_288_Barbarian_Armor_,Sign,0000,0000,0000,,{\fad(112,1)}Armadura Bárbara +1
+Dialogue: 0,0:20:05.72,0:20:08.43,main,Fit,0000,0000,0000,,Isso vai atrasar a corrosão\Ndo Escudo Amaldiçoado.
+Dialogue: 0,0:20:09.02,0:20:12.31,main,Fit,0000,0000,0000,,Mas não irá pará-lo completamente,
+Dialogue: 0,0:20:12.31,0:20:14.23,main,Fit,0000,0000,0000,,então tente evitar seu uso.
+Dialogue: 0,0:20:14.61,0:20:17.40,main,N,0000,0000,0000,,Depois de falar que vai me matar?
+Dialogue: 0,0:20:17.40,0:20:20.06,main,N,0000,0000,0000,,Você tem seu lado gentil, Fitoria.
+Dialogue: 0,0:20:22.45,0:20:23.95,flashback,SH,0000,0000,0000,,Você é gentil,
+Dialogue: 0,0:20:23.95,0:20:25.37,flashback,SH,0000,0000,0000,,Fitoria.
+Dialogue: 0,0:20:30.91,0:20:34.92,main,N,0000,0000,0000,,Bom, depois de tudo que\Nvocê fez, eu vou me esforçar.
+Dialogue: 0,0:20:34.92,0:20:36.63,main,N,0000,0000,0000,,Mas não fique muito esperançosa.
+Dialogue: 0,0:20:39.09,0:20:40.51,main,N,0000,0000,0000,,Tá pesado, sabia?
+Dialogue: 0,0:20:42.38,0:20:45.43,main,Fit,0000,0000,0000,,Por favor, Herói de Escudo.
+Dialogue: 0,0:20:47.30,0:20:51.68,main,N,0000,0000,0000,,Ei, quem te criou era Escudeiro?
+Dialogue: 0,0:20:51.98,0:20:53.56,main,Fit,0000,0000,0000,,Eu esqueci.
+Dialogue: 0,0:20:53.56,0:20:55.77,main,Fit,0000,0000,0000,,Filolials têm memória ruim.
+Dialogue: 0,0:20:58.82,0:20:59.90,main,N,0000,0000,0000,,Entendi.
+Dialogue: 0,0:21:04.86,0:21:07.74,italics,Fit,0000,0000,0000,,Mas disso eu lembro.
+Dialogue: 0,0:22:51.40,0:22:52.73,main,Its,0000,0000,0000,,É aqui.
+Dialogue: 0,0:22:58.62,0:23:00.88,main,Ren,0000,0000,0000,,É aqui que as Quatro Armas Cardinais...
+Dialogue: 0,0:23:00.88,0:23:03.44,main,Its,0000,0000,0000,,Sim, sem dúvidas.
+Dialogue: 0,0:23:11.83,0:23:13.49,main,Ren,0000,0000,0000,,Ei, o que isso significa?
+Dialogue: 0,0:23:13.96,0:23:15.49,main,Ren,0000,0000,0000,,Está vazio!
+Dialogue: 0,0:23:18.51,0:23:19.69,main,Its,0000,0000,0000,,Não pode ser.
+Dialogue: 0,0:23:19.69,0:23:21.09,main,Its,0000,0000,0000,,Todos, corram!
+Dialogue: 0,0:23:36.22,0:23:39.97,sign_81788_789_Walking_Over_Cor,Title,0000,0000,0000,,{\fad(356,1)}Uma Conspiração Interligada
+

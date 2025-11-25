@@ -1,0 +1,314 @@
+[Script Info]
+Title: [Erai-raws] Español (España)
+ScaledBorderAndShadow: yes
+
+ScriptType: v4.00+
+
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Gen_Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Gen_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Gen_Main_Up,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00090909,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Gen_Italics_top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Cart_TitleEp,Times New Roman,22,&H00000000,&H000000FF,&H9B434343,&H00B48140,-1,0,0,0,100,100,0,0,1,1,0,8,0020,0040,0020,1
+Style: Cart_A_Tre,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_C_Tre,Trebuchet MS,24,&H00323232,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_A_Tim,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00303030,&H00303030,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0020,1
+Style: Cart_C_Tim,Times New Roman,24,&H00323232,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0020,1
+Style: Cart_A_Ari,Arial,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0020,1
+Style: Cart_C_Ari,Arial,24,&H00323232,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_Tre_NoShad,Trebuchet MS,20,&H00000000,&H000000FF,&H00FFFFFF,&H00D9D9D9,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_SeriesTitle,Courier New,25,&H006C1EDF,&H000000FF,&H00FBFCFA,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0030,0030,0020,1
+Style: Cart_Avance,Trebuchet MS,16,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0018,1
+Style: Cart_Nota,Arial,24,&H001B3140,&H000000FF,&H00F9F9F9,&H008D365A,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_Next,Times New Roman,20,&H00F8FFFF,&H000000FF,&H6F434343,&H005B5D5F,0,0,0,0,100,100,0,0,1,1,0,9,0020,0020,0130,1
+Style: Cart_TitleSeries,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00494949,&H00797979,0,0,0,0,100,110,0,0,1,1,0,5,0020,0040,0020,1
+Style: Cart_A_Sign,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0020,0020,0020,1
+Style: Cart_Basic,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Cart_Dub_A,Trebuchet MS,20,&H14FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,0370,0013,0201,1
+Style: Cart_Dub_B,Trebuchet MS,17,&H00FFFFFF,&H000000FF,&H50141414,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,5,0442,0084,0000,1
+Style: Cart_Script,Times New Roman,18,&H004D5452,&H000000FF,&H00F2F9F8,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,0010,0010,0018,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.27,0:00:03.10,Cart_A_Tre,CARTEL,0000,0000,0000,,{\bord0\fad(1200,0)\shad0\an9\fs15\blur0.5\pos(382,85)\c&HFFFFFF&\1a&H4D&}14 / 02 (mié.)\NTurno (   )
+Dialogue: 0,0:00:03.82,0:00:04.85,Gen_Main,Tohka,0000,0000,0000,,¡Shido!
+Dialogue: 0,0:00:05.31,0:00:07.25,Gen_Main,Tohka,0000,0000,0000,,¡Feliz día de San Valentín!
+Dialogue: 0,0:00:07.90,0:00:10.62,Gen_Main,Tohka,0000,0000,0000,,Oh, gracias, Tohka.
+Dialogue: 0,0:00:10.82,0:00:12.82,Gen_Main,Tohka,0000,0000,0000,,Mira, me quedaron muy bien.
+Dialogue: 0,0:00:13.02,0:00:15.86,Gen_Main,Shido / Tohka,0000,0000,0000,,-¿Puedo abrirlo?\N-Desde luego.
+Dialogue: 0,0:00:17.75,0:00:19.60,Gen_Main,Shido,0000,0000,0000,,¿Tienen harina de soja?
+Dialogue: 0,0:00:19.80,0:00:21.98,Gen_Main,Tohka,0000,0000,0000,,Sí, me alegra que te des cuenta.
+Dialogue: 0,0:00:22.18,0:00:24.13,Gen_Main,Tohka,0000,0000,0000,,Los hice con todo mi amor.
+Dialogue: 0,0:00:26.93,0:00:30.47,Gen_Main,Kaguya,0000,0000,0000,,Mis alas doradas ahora alzarán el vuelo.
+Dialogue: 0,0:00:30.67,0:00:34.76,Gen_Main,Yuzuru,0000,0000,0000,,Regalo. Te esperaba.\NAcéptalo, por favor.
+Dialogue: 0,0:00:36.17,0:00:40.78,Gen_Main,Shido,0000,0000,0000,,No teníais por qué hacerlo.\NGracias por venir a dármelos.
+Dialogue: 0,0:00:45.32,0:00:46.61,Gen_Main,Shido,0000,0000,0000,,Origami…
+Dialogue: 0,0:00:46.99,0:00:50.26,Gen_Main,Origami / Shido,0000,0000,0000,,-¿Qué?\N-Eh, cómo decirlo…
+Dialogue: 0,0:00:50.46,0:00:52.92,Gen_Main,Shido,0000,0000,0000,,Es impresionante. Gracias.
+Dialogue: 0,0:00:54.88,0:00:56.03,Gen_Main,Origami,0000,0000,0000,,Qué alegría.
+Dialogue: 0,0:00:57.15,0:00:59.74,Gen_Main,Tohka,0000,0000,0000,,Por mucho que la vea,\Nsigue siendo impresionante.
+Dialogue: 0,0:00:59.94,0:01:06.04,Gen_Main,Chico 1 / Chico 2,0000,0000,0000,,-Maldito, maldito, maldito…\N-Muérete, muérete, muérete, muérete…
+Dialogue: 0,0:01:10.44,0:01:15.05,Gen_Main,Tonomachi,0000,0000,0000,,¡Gente, ahora empezaremos el ritual!
+Dialogue: 0,0:01:11.30,0:01:15.05,Cart_A_Tre,CARTEL,0000,0000,0000,,{\c&HE5A0CB&\bord0\shad0\frz320.3\pos(253,182)}Itsuka
+Dialogue: 0,0:01:20.77,0:01:24.32,Gen_Main,Tonomachi,0000,0000,0000,,¡Ahora recibirás toda nuestra ira!
+Dialogue: 0,0:01:32.14,0:01:36.08,Gen_Main,Tonomachi,0000,0000,0000,,¡Eso, comed! ¡Comed, mis pequeños!
+Dialogue: 0,0:01:36.76,0:01:39.58,Gen_Main,Ai,0000,0000,0000,,Ay, qué remedio.
+Dialogue: 0,0:01:39.78,0:01:41.53,Gen_Main,Mai,0000,0000,0000,,A ver, venid aquí.
+Dialogue: 0,0:01:41.73,0:01:43.53,Gen_Main,Mii,0000,0000,0000,,Qué sosos.
+Dialogue: 0,0:01:43.73,0:01:45.50,Gen_Main,Ai / Mai / Mii,0000,0000,0000,,Tomad.
+Dialogue: 0,0:01:53.95,0:01:56.53,Gen_Main,Chico 1,0000,0000,0000,,¡Gracias, muchas gracias…!
+Dialogue: 0,0:01:57.08,0:02:01.56,Gen_Main,Tonomachi,0000,0000,0000,,Conque así de dulce es el chocolate\Nque regalan las chicas.
+Dialogue: 0,0:02:03.26,0:02:09.02,Cart_A_Tre,CARTEL,0000,0000,0000,,{\c&HCAFDFC&\3c&H40658C&\bord1\fs18\fscx80\blur0.6\pos(296,29)}Por obligación
+Dialogue: 0,0:02:04.15,0:02:08.61,Gen_Main,Todos,0000,0000,0000,,¡Oh, nuestras bodhisattva,\Nnuestras diosas!
+Dialogue: 0,0:02:10.53,0:02:12.16,Gen_Main,Kurumi,0000,0000,0000,,Vaya, vaya.
+Dialogue: 0,0:02:13.01,0:02:15.65,Gen_Main,Kurumi,0000,0000,0000,,Cuánto jaleo desde tan temprano.
+Dialogue: 0,0:02:18.38,0:02:21.18,Gen_Main,Kurumi,0000,0000,0000,,Buenos días, Shido.
+Dialogue: 0,0:02:22.91,0:02:24.29,Gen_Main,Shido,0000,0000,0000,,Kurumi.
+Dialogue: 0,0:02:29.79,0:02:32.29,Gen_Main,Kurumi,0000,0000,0000,,No te impacientes.
+Dialogue: 0,0:02:33.27,0:02:36.55,Gen_Main,Kurumi,0000,0000,0000,,Dejaremos lo mejor para luego.
+Dialogue: 0,0:02:36.75,0:02:38.85,Gen_Main,Shido,0000,0000,0000,,Sí, tengo muchas ganas.
+Dialogue: 0,0:02:39.29,0:02:43.80,Gen_Main,Shido,0000,0000,0000,,Ya tengo listo tu cuarto\Nen la mansión de los Espíritus.
+Dialogue: 0,0:02:44.12,0:02:45.92,Gen_Main,Kurumi,0000,0000,0000,,Vaya, vaya.
+Dialogue: 0,0:04:19.71,0:04:22.24,Gen_Main,Kurumi / Shido,0000,0000,0000,,-Kurumi.\N-Oh.
+Dialogue: 0,0:04:23.10,0:04:25.90,Gen_Main,Kurumi,0000,0000,0000,,¿Qué pasa, Shido?
+Dialogue: 0,0:04:26.10,0:04:29.88,Gen_Main,Shido,0000,0000,0000,,No, nada, solo que me gustaría\Ninvitarte a una cita.
+Dialogue: 0,0:04:30.75,0:04:35.29,Gen_Main,Kurumi,0000,0000,0000,,Vaya, vaya. Por mí, perfecto.
+Dialogue: 0,0:04:37.25,0:04:39.35,Gen_Main,Kurumi / Shido,0000,0000,0000,,-Pues vamos.\N-Claro.
+Dialogue: 0,0:04:43.48,0:04:45.98,Gen_Main,Tohka,0000,0000,0000,,Shido, buena suerte.
+Dialogue: 0,0:04:48.39,0:04:53.39,Cart_A_Tre,CARTEL,0000,0000,0000,,{\bord0\shad0\an9\fs16\fscx90\blur0.5\pos(427,126)}Tu casa\N\N\N\N\NKaraoke\N\N\N\N\NCiber Café
+Dialogue: 0,0:04:48.71,0:04:50.87,Gen_Main,Kotori,0000,0000,0000,,Shido, ya tenemos las opciones.
+Dialogue: 0,0:04:51.07,0:04:53.39,Gen_Main,Kotori,0000,0000,0000,,Decidamos adónde iréis.
+Dialogue: 0,0:04:54.76,0:04:57.15,Gen_Main,Shido / Kotori,0000,0000,0000,,-Espera, Kotori.\N-¿Eh?
+Dialogue: 0,0:04:57.78,0:04:59.90,Gen_Main,Shido,0000,0000,0000,,Ya tengo decidido
+Dialogue: 0,0:05:00.27,0:05:01.78,Gen_Main,Shido,0000,0000,0000,,adónde iremos.
+Dialogue: 0,0:05:02.83,0:05:07.49,Gen_Italics,Maria,0000,0000,0000,,¿Estás diciendo que no puedes\Nconfiar en mis habilidades?
+Dialogue: 0,0:05:07.69,0:05:10.45,Gen_Italics,Shido,0000,0000,0000,,No, no es eso, MARIA.
+Dialogue: 0,0:05:10.65,0:05:14.46,Gen_Italics,Maria,0000,0000,0000,,Era broma. Solo somos un medio de apoyo.
+Dialogue: 0,0:05:14.66,0:05:19.02,Gen_Italics,Maria,0000,0000,0000,,Si tiene una idea clara, un verdadero\Nhombre se asegura de hacerla realidad.
+Dialogue: 0,0:05:19.55,0:05:21.52,Gen_Italics,Maria,0000,0000,0000,,¿Qué opina, comandante?
+Dialogue: 0,0:05:21.72,0:05:22.72,Gen_Main,Kotori,0000,0000,0000,,Está bien.
+Dialogue: 0,0:05:22.92,0:05:27.77,Gen_Main,Kotori,0000,0000,0000,,Después de todo, Shido es el mejor\Nespecialista del mundo en Espíritus.
+Dialogue: 0,0:05:27.97,0:05:29.73,Gen_Main,Kotori,0000,0000,0000,,Haz lo que quieras.
+Dialogue: 0,0:05:29.93,0:05:33.22,Gen_Italics,Shido,0000,0000,0000,,Gracias, Kotori, MARIA.
+Dialogue: 0,0:05:35.42,0:05:36.56,Gen_Main,Shido,0000,0000,0000,,Lo siento.
+Dialogue: 0,0:05:36.98,0:05:39.25,Gen_Main,Shido / Kurumi,0000,0000,0000,,-¿Esperaste mucho?\N-No.
+Dialogue: 0,0:05:39.45,0:05:45.02,Gen_Main,Kurumi,0000,0000,0000,,Por cierto, Shido,\Nhay un lugar al que quiero ir.
+Dialogue: 0,0:05:45.22,0:05:47.91,Gen_Main,Shido,0000,0000,0000,,A decir verdad, yo también.
+Dialogue: 0,0:05:48.11,0:05:50.34,Gen_Main,Shido,0000,0000,0000,,Creo que al mismo que tú.
+Dialogue: 0,0:05:50.84,0:05:52.24,Gen_Main,Kurumi,0000,0000,0000,,Vaya, vaya.
+Dialogue: 0,0:05:52.44,0:05:55.21,Gen_Main,Kurumi,0000,0000,0000,,En ese caso, comprobemos si es cierto.
+Dialogue: 0,0:05:55.41,0:05:57.87,Gen_Main,Kurumi,0000,0000,0000,,Por favor, llévame
+Dialogue: 0,0:05:58.19,0:06:00.60,Gen_Main,Kurumi,0000,0000,0000,,al lugar que tienes en mente.
+Dialogue: 0,0:06:08.62,0:06:12.45,Gen_Main,Kurumi,0000,0000,0000,,¿Este es el lugar al que querías venir?
+Dialogue: 0,0:06:12.62,0:06:13.64,Gen_Main,Shido,0000,0000,0000,,Así es.
+Dialogue: 0,0:06:14.33,0:06:18.80,Gen_Main,Kurumi,0000,0000,0000,,¿Tantas ganas tienes\Nde verme en ropa interior?
+Dialogue: 0,0:06:19.00,0:06:21.42,Gen_Main,Shido,0000,0000,0000,,¡No, no es eso!
+Dialogue: 0,0:06:21.62,0:06:25.17,Gen_Main,Shido,0000,0000,0000,,Digo, no es que no quiera,\Npero no es por eso, cómo explicarlo…
+Dialogue: 0,0:06:25.37,0:06:26.90,Gen_Main,Kurumi,0000,0000,0000,,Has acertado.
+Dialogue: 0,0:06:28.10,0:06:31.02,Gen_Main,Kurumi,0000,0000,0000,,Yo también quería venir aquí.
+Dialogue: 0,0:06:31.45,0:06:37.05,Gen_Main,Kurumi,0000,0000,0000,,Veo que recordaste esa vez que viniste\Na esta tienda con mi clon.
+Dialogue: 0,0:06:37.90,0:06:40.43,Gen_Main,Kurumi,0000,0000,0000,,Desde aquel día\Nsiempre me he preguntado
+Dialogue: 0,0:06:40.63,0:06:46.77,Gen_Main,Kurumi,0000,0000,0000,,qué sentiría mi yo que vino contigo.
+Dialogue: 0,0:06:47.30,0:06:53.18,Gen_Main,Kurumi,0000,0000,0000,,¿Qué pensaría mi yo\Ncuyo corazón lograste robar?
+Dialogue: 0,0:06:53.48,0:06:57.56,Gen_Main,Kurumi,0000,0000,0000,,Eran muy inmaduras,\Npero también eran yo.
+Dialogue: 0,0:06:59.95,0:07:03.17,Gen_Main,Shido,0000,0000,0000,,Está bien que hagamos el mismo\Nrecorrido que aquella vez, ¿no?
+Dialogue: 0,0:07:03.34,0:07:04.06,Gen_Main,Kurumi,0000,0000,0000,,¿Eh?
+Dialogue: 0,0:07:04.37,0:07:09.12,Gen_Main,Shido,0000,0000,0000,,Aunque era un clon, soy el hombre\Nque logró conquistar a Kurumi Tokisaki.
+Dialogue: 0,0:07:09.63,0:07:13.02,Gen_Main,Shido,0000,0000,0000,,Sigamos el mismo recorrido y ya verás.
+Dialogue: 0,0:07:13.22,0:07:18.82,Gen_Main,Shido,0000,0000,0000,,Seguro que, cuando el día acabe,\Nsolo podrás pensar en mí.
+Dialogue: 0,0:07:19.39,0:07:24.21,Gen_Main,Kurumi,0000,0000,0000,,¿De verdad crees\Nque podrás conquistarme, Shido?
+Dialogue: 0,0:07:24.50,0:07:25.91,Gen_Main,Shido,0000,0000,0000,,Por supuesto.
+Dialogue: 0,0:07:44.25,0:07:48.23,Gen_Main,Kurumi,0000,0000,0000,,Shido, ¿recuerdas este sitio?
+Dialogue: 0,0:07:48.43,0:07:49.94,Gen_Main,Shido,0000,0000,0000,,Claro que sí.
+Dialogue: 0,0:07:50.14,0:07:53.57,Gen_Main,Shido,0000,0000,0000,,Después de todo,\Naquí te vi pelear con Mana.
+Dialogue: 0,0:07:55.08,0:07:58.12,Gen_Main,Kurumi,0000,0000,0000,,Oh, casi lo olvido.
+Dialogue: 0,0:07:59.43,0:08:01.12,Gen_Main,Kurumi,0000,0000,0000,,Feliz día de San Valentín.
+Dialogue: 0,0:08:01.99,0:08:05.63,Gen_Main,Shido,0000,0000,0000,,¡Gracias!\NPero ¿cómo que casi se te olvida?
+Dialogue: 0,0:08:05.83,0:08:09.87,Gen_Main,Kurumi,0000,0000,0000,,Sí, es que me lo he pasado muy bien.
+Dialogue: 0,0:08:10.07,0:08:15.64,Gen_Main,Kurumi,0000,0000,0000,,Son pocas las veces\Nque recuerdo haberme sentido así.
+Dialogue: 0,0:08:16.98,0:08:18.74,Gen_Main,Shido,0000,0000,0000,,Entonces, ahora es mi turno.
+Dialogue: 0,0:08:22.03,0:08:24.15,Gen_Main,Shido,0000,0000,0000,,Feliz día de San Valentín, Kurumi.
+Dialogue: 0,0:08:24.35,0:08:25.90,Gen_Main,Kurumi,0000,0000,0000,,¡Vaya!
+Dialogue: 0,0:08:26.45,0:08:30.17,Gen_Main,Shido,0000,0000,0000,,No hay ninguna regla que diga\Nque el chico no puede regalar algo, ¿no?
+Dialogue: 0,0:08:32.21,0:08:34.85,Gen_Main,Shido / Kurumi,0000,0000,0000,,-Ábrelo.\N-De acuerdo.
+Dialogue: 0,0:08:35.05,0:08:37.34,Gen_Main,Kurumi / Shido,0000,0000,0000,,-Tú también, Shido.\N-Sí.
+Dialogue: 0,0:08:44.67,0:08:47.61,Gen_Main,Kurumi,0000,0000,0000,,Tiene cáscara de naranja\Ncon miel, ¿verdad?
+Dialogue: 0,0:08:47.81,0:08:49.42,Gen_Main,Kurumi,0000,0000,0000,,Está delicioso.
+Dialogue: 0,0:08:50.02,0:08:51.78,Gen_Main,Shido,0000,0000,0000,,Los tuyos también, Kurumi.
+Dialogue: 0,0:08:51.98,0:08:54.77,Gen_Main,Shido,0000,0000,0000,,Este sabor son avellanas, ¿no?
+Dialogue: 0,0:08:55.88,0:08:58.72,Gen_Main,Kotori,0000,0000,0000,,Nada mal, nada mal.
+Dialogue: 0,0:08:59.18,0:09:05.94,Cart_A_Tre,CARTEL,0000,0000,0000,,{\bord0\shad0\an7\fs14\fscx90\blur0.5\pos(193,103)}Afecto
+Dialogue: 0,0:08:59.18,0:09:05.94,Cart_A_Tre,CARTEL,0000,0000,0000,,{\bord0\shad0\an7\fs14\fscx90\blur0.5\pos(195,163)}Buen humor
+Dialogue: 0,0:08:59.18,0:09:05.94,Cart_A_Tre,CARTEL,0000,0000,0000,,{\bord0\shad0\an7\fs14\fscx90\blur0.5\pos(209,220)}Estado emocional
+Dialogue: 0,0:08:59.51,0:09:01.70,Gen_Main,Reine,0000,0000,0000,,Kurumi no está mintiendo.
+Dialogue: 0,0:09:02.15,0:09:05.52,Gen_Main,Reine,0000,0000,0000,,Por lo visto, de verdad\Ndisfrutó la cita de hoy.
+Dialogue: 0,0:09:06.20,0:09:09.20,Gen_Main,Reine,0000,0000,0000,,No es que no haya bajado\Nla guardia con Shin.
+Dialogue: 0,0:09:09.40,0:09:12.14,Gen_Main,Reine,0000,0000,0000,,De hecho, podemos decir que lo quiere.
+Dialogue: 0,0:09:12.69,0:09:17.20,Gen_Main,Reine,0000,0000,0000,,Sin embargo, hay un gran muro\Nalrededor de su corazón.
+Dialogue: 0,0:09:17.63,0:09:21.08,Gen_Main,Reine,0000,0000,0000,,Es decisión,\Ndeterminación o algo similar.
+Dialogue: 0,0:09:21.48,0:09:24.73,Gen_Main,Reine,0000,0000,0000,,Mientras no sepamos\Nqué es y lo eliminemos,
+Dialogue: 0,0:09:24.93,0:09:28.09,Gen_Main,Reine,0000,0000,0000,,será imposible sellar su poder.
+Dialogue: 0,0:09:28.93,0:09:31.21,Gen_Main,Kotori,0000,0000,0000,,Decisión, determinación…
+Dialogue: 0,0:09:32.98,0:09:34.42,Gen_Main,Shido,0000,0000,0000,,Oye, Kurumi.
+Dialogue: 0,0:09:34.62,0:09:36.40,Gen_Main,Kurumi,0000,0000,0000,,Dime, Shido.
+Dialogue: 0,0:09:37.41,0:09:43.22,Gen_Main,Shido,0000,0000,0000,,¿Podrías decirme por qué estás tratando\Nde matar al Espíritu del Origen?
+Dialogue: 0,0:09:44.50,0:09:46.99,Gen_Main,Kurumi,0000,0000,0000,,¿Nia te lo contó?
+Dialogue: 0,0:09:47.19,0:09:49.67,Gen_Main,Kurumi,0000,0000,0000,,Qué chica tan habladora, ¿eh?
+Dialogue: 0,0:09:50.89,0:09:55.11,Gen_Main,Kurumi,0000,0000,0000,,Shido, ¿crees estar\Npreparado para saber…
+Dialogue: 0,0:09:57.69,0:10:00.36,Gen_Main,Kurumi,0000,0000,0000,,todo sobre mí?
+Dialogue: 0,0:10:01.96,0:10:03.02,Gen_Main,Shido,0000,0000,0000,,Sí.
+Dialogue: 0,0:10:17.21,0:10:19.87,Gen_Main,Kannazuki,0000,0000,0000,,Las cámaras y el auricular\Nfueron destruidos.
+Dialogue: 0,0:10:20.07,0:10:22.73,Gen_Main,Kannazuki,0000,0000,0000,,Perdimos todo contacto con Shido.
+Dialogue: 0,0:10:22.93,0:10:24.77,Gen_Main,Kotori,0000,0000,0000,,¡Enviad repuestos enseguida!
+Dialogue: 0,0:10:25.34,0:10:26.56,Gen_Main,Kotori,0000,0000,0000,,Shido…
+Dialogue: 0,0:10:28.43,0:10:30.78,Gen_Main,Kurumi,0000,0000,0000,,¿Aun así?
+Dialogue: 0,0:10:32.71,0:10:34.39,Gen_Main,Shido,0000,0000,0000,,Aun así.
+Dialogue: 0,0:10:43.24,0:10:46.73,Gen_Main,Shido / Kurumi,0000,0000,0000,,-¿Dónde estamos?\N-Un edificio que pronto será demolido.
+Dialogue: 0,0:10:46.93,0:10:49.40,Gen_Main,Kurumi,0000,0000,0000,,Es una de mis bases.
+Dialogue: 0,0:10:50.14,0:10:56.23,Gen_Main,Kurumi,0000,0000,0000,,Dijiste que estás preparado\Npara saber todo sobre mí, ¿no?
+Dialogue: 0,0:10:56.43,0:10:57.67,Gen_Main,Kurumi,0000,0000,0000,,En ese caso…
+Dialogue: 0,0:10:58.67,0:11:00.80,Gen_Main,Kurumi,0000,0000,0000,,por favor, sostenme.
+Dialogue: 0,0:11:02.39,0:11:04.30,Gen_Main,Kurumi,0000,0000,0000,,Zaphkiel: Yod.
+Dialogue: 0,0:11:09.01,0:11:10.52,Gen_Main,Sawa,0000,0000,0000,,Kurumi.
+Dialogue: 0,0:11:11.16,0:11:12.52,Gen_Main,Sawa,0000,0000,0000,,Kurumi.
+Dialogue: 0,0:11:22.03,0:11:24.28,Gen_Main,Kurumi,0000,0000,0000,,Vamos, ven aquí.
+Dialogue: 0,0:11:36.82,0:11:39.17,Gen_Main,Sawa / Niña,0000,0000,0000,,-¡Kurumi!\N-¿Estás bien?
+Dialogue: 0,0:11:40.28,0:11:41.53,Gen_Main,Kurumi,0000,0000,0000,,Sí.
+Dialogue: 0,0:11:42.41,0:11:45.49,Gen_Main,Kurumi,0000,0000,0000,,¿Lo ves? Todo va bien.
+Dialogue: 0,0:11:48.79,0:11:50.43,Gen_Main,Niña,0000,0000,0000,,Muchas gracias.
+Dialogue: 0,0:11:51.30,0:11:54.65,Gen_Main,Niña,0000,0000,0000,,Ay, sabes que no debes\Ntrepar a los árboles.
+Dialogue: 0,0:12:00.46,0:12:02.97,Gen_Main,Sawa,0000,0000,0000,,Kurumi, has estado genial.
+Dialogue: 0,0:12:06.27,0:12:08.78,Gen_Main,Kurumi,0000,0000,0000,,Muchas gracias, Sawa.
+Dialogue: 0,0:12:09.70,0:12:11.71,Cart_A_Ari,CARTEL,0000,0000,0000,,{\c&H8BD5F1&\bord1\shad1\fax0.01\fs15\fscx80\3c&H6494A8&\4c&H6494A8&\pos(413,66)\frz357.5}Distrito comercial\Navenida central Higashimachi
+Dialogue: 0,0:12:12.07,0:12:15.19,Gen_Main,Sawa,0000,0000,0000,,A veces pareces toda una heroína.
+Dialogue: 0,0:12:15.39,0:12:18.20,Gen_Main,Sawa,0000,0000,0000,,El otro día ayudaste\Na ese anciano con sus bolsas
+Dialogue: 0,0:12:18.36,0:12:21.26,Gen_Main,Sawa,0000,0000,0000,,y llevaste a ese niño perdido\Na la policía, ¿no?
+Dialogue: 0,0:12:21.40,0:12:22.45,Gen_Main,Kurumi,0000,0000,0000,,No es para tanto.
+Dialogue: 0,0:12:22.65,0:12:24.62,Gen_Italics,Noticiero,0000,0000,0000,,La guerra civil destruyó la ciudad
+Dialogue: 0,0:12:24.81,0:12:28.82,Gen_Italics,Noticiero,0000,0000,0000,,y 20 000 personas han debido\Ntrasladarse a campos de refugiados.
+Dialogue: 0,0:12:29.22,0:12:33.98,Cart_A_Tre,CARTEL,0000,0000,0000,,{\an1\fs14\pos(138,258)\3c&H6B68CE&}Aumenta la confusión en la frontera. "Parecía el infierno…"\N{\fs22\c&H595959&\3c&HE0E0E0&\b0}Ascienden a 20 000 los refugiados por la guerra civil
+Dialogue: 0,0:12:29.41,0:12:33.98,Gen_Italics_top,Noticiero,0000,0000,0000,,La higiene en los campamentos es mala\Ny se teme el brote de enfermedades.
+Dialogue: 0,0:12:35.48,0:12:39.04,Gen_Main,Sawa,0000,0000,0000,,Kurumi, ¿te gustaría\Nvenir ahora a mi casa?
+Dialogue: 0,0:12:39.24,0:12:40.23,Gen_Main,Kurumi,0000,0000,0000,,¿Qué?
+Dialogue: 0,0:12:40.52,0:12:44.86,Gen_Main,Sawa,0000,0000,0000,,Creo que Marron tiene ganas de verte.
+Dialogue: 0,0:12:45.06,0:12:49.49,Gen_Main,Sawa,0000,0000,0000,,Es el americano de pelo corto con\Nquien te llevaste tan bien el otro día.
+Dialogue: 0,0:12:50.42,0:12:53.75,Gen_Main,Kurumi,0000,0000,0000,,¿De verdad puedo visitarte\Nasí de improviso?
+Dialogue: 0,0:12:53.95,0:12:56.74,Gen_Main,Sawa,0000,0000,0000,,Por supuesto. Marron se alegrará.
+Dialogue: 0,0:13:06.51,0:13:08.76,Gen_Main,Kurumi,0000,0000,0000,,Qué mono es.
+Dialogue: 0,0:13:22.69,0:13:24.53,Gen_Main,Kurumi,0000,0000,0000,,¡No…!
+Dialogue: 0,0:13:29.15,0:13:30.28,Gen_Main,Kurumi,0000,0000,0000,,¿Eh?
+Dialogue: 0,0:13:36.43,0:13:38.04,Gen_Main,Mio,0000,0000,0000,,¿Estás bien?
+Dialogue: 0,0:13:40.34,0:13:43.42,Gen_Main,Kurumi,0000,0000,0000,,Muchas… gracias…
+Dialogue: 0,0:13:44.60,0:13:46.30,Gen_Main,Kurumi,0000,0000,0000,,Me salvaste.
+Dialogue: 0,0:13:46.57,0:13:48.43,Gen_Main,Kurumi,0000,0000,0000,,¿Qué era eso?
+Dialogue: 0,0:13:48.63,0:13:53.07,Gen_Main,Mio,0000,0000,0000,,Un Espíritu. Son monstruos\Nque quieren destruir el mundo.
+Dialogue: 0,0:13:53.27,0:13:54.81,Gen_Main,Kurumi,0000,0000,0000,,¿Espíritu?
+Dialogue: 0,0:13:55.24,0:13:58.81,Gen_Main,Mio,0000,0000,0000,,¿Quién eres tú? ¿Por qué estás aquí?
+Dialogue: 0,0:13:59.01,0:14:02.00,Gen_Main,Kurumi,0000,0000,0000,,Oh, me llamo Kurumi Tokisaki.
+Dialogue: 0,0:14:02.20,0:14:04.19,Gen_Main,Kurumi,0000,0000,0000,,Solo volvía a mi casa…
+Dialogue: 0,0:14:04.39,0:14:06.81,Gen_Main,Mio,0000,0000,0000,,¿Entraste sin querer?
+Dialogue: 0,0:14:07.37,0:14:08.41,Gen_Main,Mio,0000,0000,0000,,Bien.
+Dialogue: 0,0:14:08.61,0:14:12.17,Gen_Main,Mio,0000,0000,0000,,Puede que tengas aptitudes para esto.
+Dialogue: 0,0:14:12.37,0:14:16.20,Gen_Main,Kurumi,0000,0000,0000,,¿Aptitudes? ¿Quién eres?
+Dialogue: 0,0:14:17.71,0:14:19.90,Gen_Main,Mio,0000,0000,0000,,Soy Mio Takamiya.
+Dialogue: 0,0:14:20.10,0:14:22.80,Gen_Main,Mio,0000,0000,0000,,Y soy una aliada de la justicia.
+Dialogue: 0,0:14:28.60,0:14:30.80,Gen_Main,Mio,0000,0000,0000,,Mis enemigos son los Espíritus.
+Dialogue: 0,0:14:31.34,0:14:34.06,Gen_Main,Mio,0000,0000,0000,,Del mismo tipo que el que te atacó.
+Dialogue: 0,0:14:34.26,0:14:36.76,Gen_Main,Mio,0000,0000,0000,,Monstruos que dañan el mundo.
+Dialogue: 0,0:14:38.11,0:14:41.27,Gen_Main,Mio,0000,0000,0000,,Kurumi, ¿no te gustaría tener poder?
+Dialogue: 0,0:14:41.47,0:14:42.59,Gen_Main,Kurumi,0000,0000,0000,,¿Poder?
+Dialogue: 0,0:14:42.79,0:14:46.36,Gen_Main,Mio,0000,0000,0000,,Estoy segura de que serás\Ncompatible con las Sephirah.
+Dialogue: 0,0:14:46.63,0:14:49.80,Gen_Main,Mio,0000,0000,0000,,Quiero que salves el mundo conmigo.
+Dialogue: 0,0:14:51.09,0:14:53.87,Gen_Main,Kurumi,0000,0000,0000,,¿Salvar el mundo?
+Dialogue: 0,0:15:07.70,0:15:10.88,Gen_Main,Mio,0000,0000,0000,,Lo sabía, no me equivocaba.
+Dialogue: 0,0:15:15.14,0:15:17.61,Gen_Main,Mio,0000,0000,0000,,Ponte tu armadura de Espíritu.
+Dialogue: 0,0:15:17.81,0:15:18.89,Gen_Main,Kurumi,0000,0000,0000,,¿Qué?
+Dialogue: 0,0:15:19.09,0:15:22.37,Gen_Main,Mio,0000,0000,0000,,Ya deberías saber cuál es tu habilidad
+Dialogue: 0,0:15:22.57,0:15:25.65,Gen_Main,Mio,0000,0000,0000,,y cómo puedes utilizarla.
+Dialogue: 0,0:15:26.21,0:15:29.69,Gen_Main,Kurumi,0000,0000,0000,,Desplegar armadura…
+Dialogue: 0,0:15:41.99,0:15:44.81,Gen_Main,Kurumi,0000,0000,0000,,¿Esta soy yo…?
+Dialogue: 0,0:15:45.96,0:15:51.42,Gen_Main,Mio,0000,0000,0000,,Siempre estuve buscando a una compañera\Nque pudiera luchar a mi lado.
+Dialogue: 0,0:15:52.47,0:15:56.02,Gen_Main,Mio,0000,0000,0000,,Kurumi Tokisaki, sé que puedes hacerlo.
+Dialogue: 0,0:15:56.51,0:16:01.12,Gen_Main,Mio,0000,0000,0000,,Derrota Espíritus conmigo\Ny salva al mundo.
+Dialogue: 0,0:16:37.57,0:16:39.50,Gen_Main,Kurumi,0000,0000,0000,,Zaphkiel: Het.
+Dialogue: 0,0:16:57.01,0:17:00.04,Gen_Main,Kurumi,0000,0000,0000,,Sí, creo que destaca demasiado.
+Dialogue: 0,0:17:01.80,0:17:03.09,Gen_Main,Sawa,0000,0000,0000,,¿Kurumi?
+Dialogue: 0,0:17:03.29,0:17:05.54,Gen_Main,Sawa / Kurumi,0000,0000,0000,,-¿Te pasa algo?\N-¡Sawa!
+Dialogue: 0,0:17:05.91,0:17:08.54,Gen_Main,Kurumi,0000,0000,0000,,No, no es nada.
+Dialogue: 0,0:17:08.74,0:17:11.55,Gen_Main,Sawa,0000,0000,0000,,¿Todavía no mejora tu ojo izquierdo?
+Dialogue: 0,0:17:11.79,0:17:15.80,Gen_Main,Kurumi,0000,0000,0000,,Así es, parece\Nque tengo algo complicado.
+Dialogue: 0,0:17:16.18,0:17:19.04,Gen_Main,Sawa,0000,0000,0000,,Parece engorroso.\NOjalá te pongas mejor pronto.
+Dialogue: 0,0:17:19.63,0:17:21.62,Gen_Main,Kurumi,0000,0000,0000,,Muchas gracias.
+Dialogue: 0,0:17:22.74,0:17:25.75,Gen_Main,Sawa,0000,0000,0000,,¿Quieres venir a mi casa\Ndespués de clase?
+Dialogue: 0,0:17:25.95,0:17:29.17,Gen_Main,Sawa,0000,0000,0000,,Mi tía traerá a un hermanito\Nde Marron para jugar.
+Dialogue: 0,0:17:29.28,0:17:30.33,Gen_Main,Kurumi,0000,0000,0000,,¿Qué?
+Dialogue: 0,0:17:32.15,0:17:34.94,Gen_Main,Kurumi,0000,0000,0000,,Lo siento mucho, pero…
+Dialogue: 0,0:17:35.14,0:17:38.32,Gen_Main,Kurumi,0000,0000,0000,,hoy tengo un compromiso\Nque no me puedo saltar.
+Dialogue: 0,0:17:38.52,0:17:40.83,Gen_Main,Sawa,0000,0000,0000,,Ya veo. Qué pena.
+Dialogue: 0,0:17:41.03,0:17:43.83,Gen_Main,Sawa,0000,0000,0000,,Últimamente estás muy ocupada, ¿no?
+Dialogue: 0,0:17:44.07,0:17:48.34,Gen_Main,Kurumi,0000,0000,0000,,Lo siento. Por favor,\Ninvítame de nuevo otro día, ¿vale?
+Dialogue: 0,0:17:48.54,0:17:50.34,Gen_Main,Sawa,0000,0000,0000,,Sí, por supuesto.
+Dialogue: 0,0:17:52.50,0:17:54.84,Gen_Main,Kurumi,0000,0000,0000,,¡No lo olvides! ¡Sin falta!
+Dialogue: 0,0:17:55.04,0:17:57.02,Gen_Main,Sawa,0000,0000,0000,,Claro…
+Dialogue: 0,0:17:58.91,0:18:02.18,Gen_Main,Mio,0000,0000,0000,,Kurumi, cuento contigo hoy también.
+Dialogue: 0,0:18:02.38,0:18:05.73,Gen_Main,Kurumi,0000,0000,0000,,Claro. Puedes confiar en mí, Mio.
+Dialogue: 0,0:18:09.83,0:18:12.49,Gen_Main,Kurumi,0000,0000,0000,,Desplegar armadura. Elohim.
+Dialogue: 0,0:18:17.03,0:18:18.47,Gen_Main,Kurumi,0000,0000,0000,,Zaphkiel.
+Dialogue: 0,0:18:22.13,0:18:24.02,Gen_Main,Kurumi,0000,0000,0000,,Se acabó.
+Dialogue: 0,0:18:31.95,0:18:33.86,Gen_Main,Kurumi,0000,0000,0000,,Qué pesado.
+Dialogue: 0,0:18:39.74,0:18:41.22,Gen_Main,Mio,0000,0000,0000,,Buen trabajo.
+Dialogue: 0,0:18:41.42,0:18:45.30,Gen_Main,Mio,0000,0000,0000,,Como siempre,\Nyo me ocuparé de los restos.
+Dialogue: 0,0:18:45.50,0:18:49.38,Gen_Main,Kurumi,0000,0000,0000,,Sí, gracias. Pasa buena tarde.
+Dialogue: 0,0:18:52.64,0:18:56.36,Gen_Main,Kurumi,0000,0000,0000,,Si me doy prisa, tal vez pueda ir\Na la casa de Sawa.
+Dialogue: 0,0:18:58.26,0:19:02.35,Gen_Main,Kurumi,0000,0000,0000,,Claro, quizás debería estar con Mio.
+Dialogue: 0,0:19:02.55,0:19:06.30,Gen_Main,Kurumi,0000,0000,0000,,Además, aún no he podido\Nhablar mucho con ella.
+Dialogue: 0,0:19:11.19,0:19:12.68,Gen_Main,Kurumi,0000,0000,0000,,¡Mio!
+Dialogue: 0,0:19:14.22,0:19:15.49,Gen_Main,Kurumi,0000,0000,0000,,¡¿Sawa?!
+Dialogue: 0,0:19:17.38,0:19:19.65,Gen_Main,Mio,0000,0000,0000,,¿Acaso la conocías?
+Dialogue: 0,0:19:19.85,0:19:22.47,Gen_Main,Mio,0000,0000,0000,,En ese caso, lo siento.
+Dialogue: 0,0:19:25.70,0:19:27.27,Gen_Main,Mio,0000,0000,0000,,Lástima.
+Dialogue: 0,0:19:27.47,0:19:31.35,Gen_Main,Mio,0000,0000,0000,,Me habría gustado que fuéramos\Ncompañeras más tiempo.
+Dialogue: 0,0:19:34.59,0:19:39.09,Gen_Main,Mio,0000,0000,0000,,Los Espíritus son humanos\Nque han recibido una Sephirah.
+Dialogue: 0,0:19:39.29,0:19:44.74,Gen_Main,Mio,0000,0000,0000,,No, sería más correcto decir\Nque les di de mi poder.
+Dialogue: 0,0:19:50.95,0:19:53.81,Gen_Main,Kurumi,0000,0000,0000,,¡Zaphkiel: Daletto!
+Dialogue: 0,0:19:58.38,0:20:00.13,Gen_Main,Mio,0000,0000,0000,,Qué sorpresa.
+Dialogue: 0,0:20:00.46,0:20:03.81,Gen_Main,Mio,0000,0000,0000,,Saliste del estado de inversión tú sola.
+Dialogue: 0,0:20:04.43,0:20:06.69,Gen_Main,Mio,0000,0000,0000,,Pero me has ahorrado trabajo.
+Dialogue: 0,0:20:06.89,0:20:11.98,Gen_Main,Mio,0000,0000,0000,,Es un grave problema que una Sephirah\Npurificada vuelva a ser como antes.
+Dialogue: 0,0:20:12.18,0:20:15.02,Gen_Main,Kurumi,0000,0000,0000,,¿Inversión? ¿Purificada?
+Dialogue: 0,0:20:15.27,0:20:19.10,Gen_Main,Mio,0000,0000,0000,,En realidad, las Sephirah\Nson incompatibles con los humanos.
+Dialogue: 0,0:20:19.30,0:20:25.03,Gen_Main,Mio,0000,0000,0000,,Si alguien recibe una, no podrá\Ncontrolar ese poder y enloquecerá.
+Dialogue: 0,0:20:25.53,0:20:29.16,Gen_Main,Mio,0000,0000,0000,,Tal como esta niña a la que mataste.
+Dialogue: 0,0:20:29.98,0:20:35.30,Gen_Main,Mio,0000,0000,0000,,Por eso, para que las Sephirah sean\Ncompatibles, deben ser purificadas.
+Dialogue: 0,0:20:35.83,0:20:40.20,Gen_Main,Mio,0000,0000,0000,,Se las doy a los humanos y repito\Nel proceso una y otra vez.
+Dialogue: 0,0:20:40.92,0:20:44.00,Gen_Main,Mio,0000,0000,0000,,Esas personas pierden el control,\Ndesde luego,
+Dialogue: 0,0:20:44.20,0:20:47.62,Gen_Main,Mio,0000,0000,0000,,pero al final, las Sephirah se vuelven\Ncompatibles con los humanos.
+Dialogue: 0,0:20:48.36,0:20:51.46,Gen_Main,Mio,0000,0000,0000,,Y si un humano con aptitudes recibe una,
+Dialogue: 0,0:20:51.64,0:20:54.98,Gen_Main,Mio,0000,0000,0000,,puede convertirse en Espíritu\Nmanteniendo la cordura.
+Dialogue: 0,0:20:55.75,0:20:57.44,Gen_Main,Mio,0000,0000,0000,,Como tú.
+Dialogue: 0,0:20:58.17,0:21:01.91,Gen_Main,Mio,0000,0000,0000,,Sin embargo,\Nrecolectar las Sephirah es todo un lío.
+Dialogue: 0,0:21:02.29,0:21:04.82,Gen_Main,Mio,0000,0000,0000,,En eso, has sido de gran ayuda.
+Dialogue: 0,0:21:05.03,0:21:07.32,Gen_Main,Kurumi,0000,0000,0000,,¿Por qué haces esto?
+Dialogue: 0,0:21:08.23,0:21:11.29,Gen_Main,Mio,0000,0000,0000,,No es que os odie.
+Dialogue: 0,0:21:11.49,0:21:17.00,Gen_Main,Mio,0000,0000,0000,,No obstante, hasta lograr mi objetivo,\Nno puedo dejarlo.
+Dialogue: 0,0:21:17.88,0:21:20.57,Gen_Main,Mio,0000,0000,0000,,Hasta entonces, dulces sueños, Kurumi.
+Dialogue: 0,0:21:31.61,0:21:33.22,Gen_Main,Shido,0000,0000,0000,,Kurumi.
+Dialogue: 0,0:21:33.70,0:21:37.50,Gen_Main,Kurumi,0000,0000,0000,,Así es como los Espíritus\Npierden la memoria.
+Dialogue: 0,0:21:37.87,0:21:43.25,Gen_Main,Kurumi,0000,0000,0000,,Lo recordé todo gracias a Zaphkiel.
+Dialogue: 0,0:21:45.14,0:21:49.16,Gen_Main,Kurumi,0000,0000,0000,,Mataré al Espíritu del Origen\Ncueste lo que cueste.
+Dialogue: 0,0:21:49.49,0:21:55.00,Cart_TitleEp,CARTEL,0000,0000,0000,,{\blur4\b1}Episodio 11\NPecados recientes
+Dialogue: 0,0:21:49.78,0:21:51.84,Gen_Main,Kurumi,0000,0000,0000,,No importa lo que tenga que hacer.
+Dialogue: 0,0:23:25.71,0:23:30.45,Gen_Main,Narradora,0000,0000,0000,,Kurumi Tokisaki, el Espíritu\Nmás dulce y cruel de todos.
+Dialogue: 0,0:23:30.65,0:23:34.56,Gen_Main,Narradora,0000,0000,0000,,¿A qué decisión llegó?\N¿En qué consiste su determinación?
+Dialogue: 0,0:23:34.76,0:23:36.65,Gen_Main_Up,Narradora,0000,0000,0000,,Próximo: "Transmigración salvadora".
+Dialogue: 0,0:23:35.85,0:23:40.02,Cart_Next,CARTEL,0000,0000,0000,,{\fad(400,0)\blur2\pos(601,296)}Episodio 12 "Transmigración salvadora"
+Dialogue: 0,0:23:36.77,0:23:39.77,Gen_Main_Up,Narradora,0000,0000,0000,,Verás la devoción\Ndel Espíritu más malvado.
+

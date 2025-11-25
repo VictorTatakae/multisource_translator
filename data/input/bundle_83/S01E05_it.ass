@@ -1,0 +1,476 @@
+[Script Info]
+Title: [Erai-raws] Italiano
+ScaledBorderAndShadow: yes
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0015,0
+Style: Default - italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0020,0020,0015,0
+Style: Default - flashback,Trebuchet MS,24,&H00E4D5D4,&H000000FF,&H0067482E,&H0067482E,0,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0015,0
+Style: Default - margin,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0015,0
+Style: Default - upper,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0015,0
+Style: Default - italics - overlap,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H007A7776,&H007A7776,0,-1,0,0,100,100,0,0,1,2,1,2,0020,0020,0015,0
+Style: sign_1219_5_Miso_Natto_,Times New Roman,24,&H00374259,&H000000FF,&H0070746A,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0404,0100,0300,0
+Style: sign_7096_50_Contacts,Trebuchet MS,16,&H00709382,&H000000FF,&H00A9F1DA,&H00000000,0,0,0,0,100,100,0,0,1,3,0,8,0286,0286,0015,0
+Style: sign_7096_51_City_Hall__Dad__,Trebuchet MS,14,&H009FA09C,&H000000FF,&H00F9FAF6,&H00000000,0,0,0,0,100,100,0,0,1,3,0,7,0289,0285,0045,0
+Style: sign_7096_50__Phone_Menu_,Trebuchet MS,16,&H0071736D,&H000000FF,&H00A9F1DA,&H00000000,0,0,0,0,100,100,0,0,1,3,0,8,0267,0267,0015,0
+Style: sign_7096_51__1_Contacts__2_G,Trebuchet MS,15,&H0071736D,&H000000FF,&H00F5F7F0,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,7,0010,0010,0045,0
+Style: sign_7174_55_Out_of_Range,Trebuchet MS,23,&H00798B4D,&H000000FF,&H00F4F4E6,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0010,0010,0015,0
+Style: Default - overlap,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H007A7776,&H007A7776,0,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0015,0
+Style: Episode Title,Times New Roman,28,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0010,0010,0020,0
+Style: SignA,Arial,24,&H00696ECC,&H000000FF,&H00060200,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0040,0040,0020,0
+Style: Italics - flashback,Trebuchet MS,24,&H00E4D5D4,&H000000FF,&H0067482E,&H0067482E,0,-1,0,0,100,100,0,0,1,2,1,2,0020,0020,0015,0
+Style: Default-flashbackoverlap,Trebuchet MS,24,&H00A0A0A0,&H000000FF,&H004D0701,&H004D0701,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+Style: finale,Arial,32,&H00B1AAA9,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,0,0,2,0010,0010,0110,1
+Style: Default - flashback - upper,Trebuchet MS,24,&H00E4D5D4,&H000000FF,&H0067482E,&H0067482E,0,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0015,0
+Style: sign_36406_423_Missing,Arial,26,&H00F8F8F8,&H000000FF,&H00414141,&H000A0A0A,-1,0,0,0,100,100,0,0,1,4,0,7,0020,0350,0020,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:03.19,0:00:06.72,Default,Subaru,0000,0000,0000,,C'è una cosa che ci terrei a dire, tanto per cominciare.
+Dialogue: 0,0:00:09.12,0:00:11.37,Default,Subaru,0000,0000,0000,,Quell'uniforme ti sta molto bene.
+Dialogue: 0,0:01:20.35,0:01:20.85,sign_36406_423_Missing,Text,0000,0000,0000,,{\blur4}Per salvarti
+Dialogue: 0,0:01:22.39,0:01:22.89,sign_36406_423_Missing,Text,0000,0000,0000,,{\blur4}sono disposto
+Dialogue: 0,0:01:23.68,0:01:24.10,sign_36406_423_Missing,Text,0000,0000,0000,,{\blur4}ogni volta
+Dialogue: 0,0:01:25.10,0:01:25.60,sign_36406_423_Missing,Text,0000,0000,0000,,{\blur4}che sarà necessario
+Dialogue: 0,0:01:27.48,0:01:28.27,sign_36406_423_Missing,Text,0000,0000,0000,,{\blur4\c&H1300C5&\3c&H070045&}a {\alpha&FF&\t(441,442,\alpha&00&)}morire
+Dialogue: 0,0:01:46.23,0:01:47.99,Default,Echidna,0000,0000,0000,,Grazie del complimento!
+Dialogue: 0,0:01:47.99,0:01:53.25,Default,Echidna,0000,0000,0000,,Sentirtelo dire mi fa pensare che\Nsia valsa la pena ricrearla basandomi sui tuoi ricordi.
+Dialogue: 0,0:01:53.25,0:01:55.40,Default,Subaru,0000,0000,0000,,Dove ci troviamo?
+Dialogue: 0,0:01:55.40,0:01:58.34,Default,Echidna,0000,0000,0000,,Sei entrato nel cimitero in quanto persona qualificata.
+Dialogue: 0,0:01:58.34,0:02:00.29,Default,Echidna,0000,0000,0000,,E così è iniziata la prova.
+Dialogue: 0,0:02:00.29,0:02:01.95,Default,Echidna,0000,0000,0000,,Questo è tutto.
+Dialogue: 0,0:02:01.95,0:02:05.02,Default,Echidna,0000,0000,0000,,Non mi hai sentita quando ho detto \N"Per prima cosa, dovrai affrontare il tuo passato"?
+Dialogue: 0,0:02:05.76,0:02:08.38,Default,Subaru,0000,0000,0000,,Poco a poco sto iniziando a ricordare.
+Dialogue: 0,0:02:08.38,0:02:10.28,Default,Subaru,0000,0000,0000,,Cosa mi hai fatto?
+Dialogue: 0,0:02:10.28,0:02:12.56,Default,Subaru,0000,0000,0000,,Ti avevo completamente dimenticata.
+Dialogue: 0,0:02:13.01,0:02:15.42,Default,Echidna,0000,0000,0000,,Serve molto meno tempo per modificare i tuoi ricordi
+Dialogue: 0,0:02:15.42,0:02:18.98,Default,Echidna,0000,0000,0000,,che per avere la certezza che tu sia \Nin grado di tenere un segreto.
+Dialogue: 0,0:02:18.98,0:02:21.99,Default,Subaru,0000,0000,0000,,E quindi? Ho superato la prova?
+Dialogue: 0,0:02:23.00,0:02:26.06,Default,Echidna,0000,0000,0000,,Ho visto ogni istante della prova,
+Dialogue: 0,0:02:26.06,0:02:28.71,Default,Echidna,0000,0000,0000,,e credo che il risultato che hai ottenuto \Nsia più che adeguato.
+Dialogue: 0,0:02:28.94,0:02:31.46,Default,Subaru,0000,0000,0000,,Ogni istante? Un attimo—
+Dialogue: 0,0:02:31.97,0:02:34.55,Default,Echidna,0000,0000,0000,,"Mi dispiace così tanto!"
+Dialogue: 0,0:02:34.55,0:02:37.65,Default,Echidna,0000,0000,0000,,Quando l'hai detto,\Nperfino io mi sono un po' commossa.
+Dialogue: 0,0:02:37.65,0:02:40.34,Default,Subaru,0000,0000,0000,,Piantala! Non provare a raccontarlo\Nin giro, morirei d'imbarazzo!
+Dialogue: 0,0:02:40.64,0:02:43.37,Default,Subaru,0000,0000,0000,,Quindi, questo mondo in realtà è...
+Dialogue: 0,0:02:43.37,0:02:45.10,Default,Echidna,0000,0000,0000,,Esattamente.
+Dialogue: 0,0:02:45.10,0:02:47.25,Default,Echidna,0000,0000,0000,,Un mondo artificiale
+Dialogue: 0,0:02:47.25,0:02:50.64,Default,Echidna,0000,0000,0000,,che ho ricostruito con assoluta precisione\N basandomi sui tuoi ricordi.
+Dialogue: 0,0:02:50.89,0:02:54.86,Default,Echidna,0000,0000,0000,,Completo di ogni dettaglio, \Ncompresi i tuoi genitori. Chiaro?
+Dialogue: 0,0:02:55.34,0:02:57.64,Default,Subaru,0000,0000,0000,,Hai creato tutto questo? Sul serio?
+Dialogue: 0,0:02:57.64,0:02:59.90,Default,Subaru,0000,0000,0000,,Però aspetta, c'erano cose che nemmeno io sapevo.
+Dialogue: 0,0:02:59.90,0:03:03.12,Default,Echidna,0000,0000,0000,,Sei proprio sicuro che fosse così?
+Dialogue: 0,0:03:03.12,0:03:06.45,Default,Echidna,0000,0000,0000,,Davvero non hai mai pensato,\N nemmeno una volta, che tuo padre
+Dialogue: 0,0:03:06.45,0:03:10.00,Default,Echidna,0000,0000,0000,,potesse essere diverso in qualche modo\Nda come lo immaginavi?
+Dialogue: 0,0:03:11.39,0:03:14.42,Default,Echidna,0000,0000,0000,,Credevi davvero di poter nascondere\Nle parti del tuo cuore
+Dialogue: 0,0:03:14.42,0:03:17.09,Default,Echidna,0000,0000,0000,,che pensavi nessuno conoscesse?
+Dialogue: 0,0:03:17.31,0:03:19.82,Default,Echidna,0000,0000,0000,,Il desiderio di farglielo sapere,\Nper alleggerire il tuo fardello...
+Dialogue: 0,0:03:19.82,0:03:22.80,Default,Echidna,0000,0000,0000,,Il desiderio egoista che potessero \Ncomunque amarti, anche sapendolo...
+Dialogue: 0,0:03:23.06,0:03:27.26,Default,Echidna,0000,0000,0000,,Puoi dire con certezza\Ndi non aver cercato nulla di tutto questo
+Dialogue: 0,0:03:27.88,0:03:29.48,Default,Echidna,0000,0000,0000,,dai tuoi genitori immaginari?
+Dialogue: 0,0:03:29.97,0:03:33.81,Default,Echidna,0000,0000,0000,,Sarebbe fin troppo idealistico, per non dire comodo.
+Dialogue: 0,0:03:33.81,0:03:35.75,Default,Echidna,0000,0000,0000,,Non sei d'accordo?
+Dialogue: 0,0:03:37.56,0:03:40.28,Default,Subaru,0000,0000,0000,,Non prendere in giro i miei genitori, Echidna.
+Dialogue: 0,0:03:41.00,0:03:42.02,Default,Echidna,0000,0000,0000,,Come?
+Dialogue: 0,0:03:42.02,0:03:44.56,Default,Subaru,0000,0000,0000,,Ho dato tutte le mie risposte,
+Dialogue: 0,0:03:44.56,0:03:47.31,Default,Subaru,0000,0000,0000,,e sia mia madre che mio padre le hanno accettate.
+Dialogue: 0,0:03:47.78,0:03:53.00,Default,Subaru,0000,0000,0000,,Mi hanno detto di mettercela tutta \Ne di stare attento.
+Dialogue: 0,0:03:53.44,0:03:56.12,Default,Subaru,0000,0000,0000,,Le loro voci, i loro sorrisi e tutto il resto,
+Dialogue: 0,0:03:56.12,0:03:58.35,Default,Subaru,0000,0000,0000,,hanno distrutto ciò che avevo immaginato.
+Dialogue: 0,0:03:58.84,0:04:03.13,Default,Subaru,0000,0000,0000,,I miei genitori sono troppo grandi\Nper stare nella mia misera immaginazione!
+Dialogue: 0,0:04:03.60,0:04:04.72,Default,Subaru,0000,0000,0000,,Non sottovalutarli!
+Dialogue: 0,0:04:06.12,0:04:08.77,Default,Subaru,0000,0000,0000,,Ho detto loro tutto ciò che volevo dire.
+Dialogue: 0,0:04:08.77,0:04:11.85,Default,Subaru,0000,0000,0000,,Non mi lascerò distrarre \Nda nulla che tu possa dire.
+Dialogue: 0,0:04:15.16,0:04:18.48,Default,Echidna,0000,0000,0000,,Questa prova è finita, nel vero senso della parola.
+Dialogue: 0,0:04:18.48,0:04:21.05,Default,Echidna,0000,0000,0000,,Sono curiosa di vedere\Ncome affronterai la prossima domanda.
+Dialogue: 0,0:04:21.05,0:04:22.85,Default,Subaru,0000,0000,0000,,Aspetta, quale prossima domanda?
+Dialogue: 0,0:04:22.85,0:04:24.95,Default,Subaru,0000,0000,0000,,Che significa? C'è più di una prova?!
+Dialogue: 0,0:04:25.16,0:04:27.47,Default,Echidna,0000,0000,0000,,Ci sono tre prove, in tutto.
+Dialogue: 0,0:04:27.47,0:04:30.72,Default,Echidna,0000,0000,0000,,Dovrai superarle tutte,\Nper rendere libero il Santuario.
+Dialogue: 0,0:04:30.72,0:04:33.91,Default,Echidna,0000,0000,0000,,Sono così felice di potertelo finalmente dire!
+Dialogue: 0,0:04:34.32,0:04:37.56,Default,Echidna,0000,0000,0000,,La tua espressione sorpresa\N mi fa sobbalzare il cuore.
+Dialogue: 0,0:04:38.70,0:04:41.13,Default,Echidna,0000,0000,0000,,Sta già iniziando a sparire tutto.
+Dialogue: 0,0:04:41.13,0:04:42.53,Default,Echidna,0000,0000,0000,,Uscendo,
+Dialogue: 0,0:04:42.53,0:04:45.16,Default,,0000,0000,0000,,dovresti ritrovarti di nuovo nel cimitero.
+Dialogue: 0,0:04:45.80,0:04:47.36,Default,Subaru,0000,0000,0000,,Senti, Echidna...
+Dialogue: 0,0:04:47.36,0:04:50.10,Default,Echidna,0000,0000,0000,,Che c'è? Vuoi che ti permetta di colpirmi?
+Dialogue: 0,0:04:50.43,0:04:53.82,Default,Echidna,0000,0000,0000,,Ne hai il diritto, questo è vero.
+Dialogue: 0,0:04:53.82,0:04:55.90,Default,Echidna,0000,0000,0000,,Ma io sono una donna, il mio viso—
+Dialogue: 0,0:04:55.90,0:04:57.05,Default,Subaru,0000,0000,0000,,Grazie.
+Dialogue: 0,0:04:58.60,0:05:01.27,Default,Subaru,0000,0000,0000,,Anche se non erano reali...
+Dialogue: 0,0:05:01.27,0:05:04.32,Default,Subaru,0000,0000,0000,,Anche se non ho potuto dirlo ai miei veri genitori...
+Dialogue: 0,0:05:04.32,0:05:07.45,Default,Subaru,0000,0000,0000,,È merito tuo se ho potuto dire ciò che volevo.
+Dialogue: 0,0:05:07.45,0:05:08.03,Default,Subaru,0000,0000,0000,,Perciò...
+Dialogue: 0,0:05:09.18,0:05:10.39,Default,Subaru,0000,0000,0000,,Grazie.
+Dialogue: 0,0:05:12.03,0:05:14.75,Default,Echidna,0000,0000,0000,,Sei un umano molto interessante.
+Dialogue: 0,0:05:14.75,0:05:16.72,Default,,0000,0000,0000,,Non riesco davvero a capirti.
+Dialogue: 0,0:05:16.72,0:05:18.00,Default,Echidna,0000,0000,0000,,La cosa mi spaventa.
+Dialogue: 0,0:05:18.32,0:05:20.84,Default,Subaru,0000,0000,0000,,È un onore sapere di poter spaventare una strega.
+Dialogue: 0,0:05:27.19,0:05:27.89,Default,Subaru,0000,0000,0000,,Ah, giusto.
+Dialogue: 0,0:05:28.34,0:05:33.76,Default,Subaru,0000,0000,0000,,Sembrava ci tenessi molto\Na farmi superare la prossima prova,
+Dialogue: 0,0:05:33.76,0:05:35.60,Default,Subaru,0000,0000,0000,,ma non posso soddisfare le tue aspettative.
+Dialogue: 0,0:05:36.58,0:05:37.56,Default,Echidna,0000,0000,0000,,Prego?
+Dialogue: 0,0:05:38.37,0:05:43.16,Default,Subaru,0000,0000,0000,,Non sarò io a superare le prove \Ne liberare il Santuario.
+Dialogue: 0,0:05:43.16,0:05:45.76,Default,Subaru,0000,0000,0000,,Sarà un'altra persona a farlo.
+Dialogue: 0,0:05:48.05,0:05:50.74,Default,Echidna,0000,0000,0000,,Ah sì? Chissà se sarà davvero così.
+Dialogue: 0,0:06:01.32,0:06:02.92,Default,Subaru,0000,0000,0000,,Dove...
+Dialogue: 0,0:06:03.50,0:06:06.66,Default,Subaru,0000,0000,0000,,Ah, giusto, ho superato la prova...
+Dialogue: 0,0:06:10.36,0:06:11.60,Default,Subaru,0000,0000,0000,,Emilia!
+Dialogue: 0,0:06:18.27,0:06:21.13,Default,Subaru,0000,0000,0000,,Emilia?! Dai, tirati su!
+Dialogue: 0,0:06:21.13,0:06:23.35,Default,Subaru,0000,0000,0000,,Emilia! Emilia!
+Dialogue: 0,0:06:24.38,0:06:25.63,Default,Emilia,0000,0000,0000,,Subaru?
+Dialogue: 0,0:06:26.58,0:06:32.28,Default,Emilia,0000,0000,0000,,Ricordo... che mi stavo sottoponendo alla prova... e poi...
+Dialogue: 0,0:06:37.80,0:06:38.96,Default,Subaru,0000,0000,0000,,Emilia?
+Dialogue: 0,0:06:39.50,0:06:42.87,Default,Emilia,0000,0000,0000,,N-Non... non ero io!
+Dialogue: 0,0:06:42.87,0:06:43.50,Default,Subaru,0000,0000,0000,,Eh?
+Dialogue: 0,0:06:43.92,0:06:46.16,Default,Emilia,0000,0000,0000,,Non ero io! Eppure ...
+Dialogue: 0,0:06:46.16,0:06:48.13,Default,Emilia,0000,0000,0000,,Continuo a ripeterti che non ero io, eppure...
+Dialogue: 0,0:06:48.44,0:06:50.09,Default,Subaru,0000,0000,0000,,Aspetta, ora calmati!
+Dialogue: 0,0:06:50.09,0:06:51.75,Default,Subaru,0000,0000,0000,,Guardami, Emilia!
+Dialogue: 0,0:06:52.28,0:06:54.98,Default,Emilia,0000,0000,0000,,No! Non guardarmi così!
+Dialogue: 0,0:06:54.98,0:06:56.22,Default,Emilia,0000,0000,0000,,No! No!
+Dialogue: 0,0:06:56.22,0:06:57.58,Default - upper,Emilia,0000,0000,0000,,Non ero io!
+Dialogue: 0,0:06:56.22,0:06:58.52,Default,Subaru,0000,0000,0000,,Va tutto bene, va tutto bene!
+Dialogue: 0,0:06:58.52,0:06:59.48,Default - upper,Emilia,0000,0000,0000,,...non guardarmi...
+Dialogue: 0,0:06:58.52,0:07:00.64,Default,Subaru,0000,0000,0000,,Sono qui con te! Sono qui!
+Dialogue: 0,0:07:00.64,0:07:02.24,Default,Subaru,0000,0000,0000,,Non ti abbandonerò!
+Dialogue: 0,0:07:02.24,0:07:03.35,Default,Subaru,0000,0000,0000,,Va tutto bene!
+Dialogue: 0,0:07:04.73,0:07:06.05,Default,Emilia,0000,0000,0000,,Padre...
+Dialogue: 0,0:07:06.70,0:07:08.04,Default,Emilia,0000,0000,0000,,Aiutami...
+Dialogue: 0,0:07:08.04,0:07:09.14,Default,Emilia,0000,0000,0000,,Puck...
+Dialogue: 0,0:07:09.66,0:07:11.03,Default,Emilia,0000,0000,0000,,Puck!
+Dialogue: 0,0:07:15.14,0:07:19.07,Default,Ram,0000,0000,0000,,Finalmente si è calmata, ora sta riposando.
+Dialogue: 0,0:07:19.64,0:07:22.92,Default,Ram,0000,0000,0000,,L'ipnosi aromatica eviterà che abbia incubi.
+Dialogue: 0,0:07:23.30,0:07:25.67,Default,Subaru,0000,0000,0000,,Mi dispiace di averti dato tutti questi problemi.
+Dialogue: 0,0:07:25.67,0:07:27.35,Default,Ram,0000,0000,0000,,Non l'ho fatto per te.
+Dialogue: 0,0:07:27.35,0:07:30.68,Default,Ram,0000,0000,0000,,Rimane il fatto che ora la liberazione \Ndel Santuario è ancora più lontana.
+Dialogue: 0,0:07:31.48,0:07:33.62,Default,Otto,0000,0000,0000,,Posso dire una cosa?
+Dialogue: 0,0:07:34.45,0:07:35.30,Default,Subaru,0000,0000,0000,,Che c'è, Otto?
+Dialogue: 0,0:07:35.74,0:07:38.62,Default,Otto,0000,0000,0000,,Potrebbe essere possibile\N liberare la gente del Santuario
+Dialogue: 0,0:07:38.62,0:07:41.03,Default,Otto,0000,0000,0000,,portandola fuori dalla barriera \Nsenza superare la prova.
+Dialogue: 0,0:07:41.03,0:07:42.92,Default,Garfiel,0000,0000,0000,,Eh? Di che stai parlando?
+Dialogue: 0,0:07:42.92,0:07:44.37,Default,Garfiel,0000,0000,0000,,Manco per l'anima.
+Dialogue: 0,0:07:44.37,0:07:46.02,Default,Otto,0000,0000,0000,,No, statemi a sentire un attimo.
+Dialogue: 0,0:07:46.02,0:07:49.78,Default,Otto,0000,0000,0000,,Le persone di sangue misto che toccano la barriera \Nperdono conoscenza, questo lo sappiamo.
+Dialogue: 0,0:07:50.22,0:07:52.01,Default,Otto,0000,0000,0000,,L'ho visto coi miei occhi.
+Dialogue: 0,0:07:52.89,0:07:53.86,Default,Otto,0000,0000,0000,,Perciò...
+Dialogue: 0,0:07:55.10,0:07:57.32,Default,Otto,0000,0000,0000,,Quelli fra noi che non ne subiscono gli effetti
+Dialogue: 0,0:07:57.32,0:08:00.32,Default,Otto,0000,0000,0000,,potrebbero trasportare il resto delle persone\N fuori dalla barriera
+Dialogue: 0,0:08:00.32,0:08:02.35,Default,Otto,0000,0000,0000,,mentre sono svenute, no?
+Dialogue: 0,0:08:03.40,0:08:06.40,Default,Subaru,0000,0000,0000,,Ma certo! Così tutti potrebbero—
+Dialogue: 0,0:08:06.40,0:08:10.18,Default,Lewes,0000,0000,0000,,Un'idea molto interessante, ma vi suggerirei \Ndi non tentare di metterla in pratica.
+Dialogue: 0,0:08:10.71,0:08:15.59,Default,Lewes,0000,0000,0000,,Io... non ci tengo a diventare un guscio senz'anima.
+Dialogue: 0,0:08:20.38,0:08:22.32,Default,Subaru,0000,0000,0000,,Sei la ragazza che—
+Dialogue: 0,0:08:22.32,0:08:23.51,Default,Subaru,0000,0000,0000,,Ahiahiahi!
+Dialogue: 0,0:08:23.51,0:08:24.71,Default,Ram,0000,0000,0000,,Barusu, il tuo tè.
+Dialogue: 0,0:08:24.71,0:08:27.56,Default,Subaru,0000,0000,0000,,Tè un corno! Mi hai quasi carbonizzato una guancia!
+Dialogue: 0,0:08:27.56,0:08:28.87,Default,Subaru,0000,0000,0000,,Mi hai colto alla sprovvista!
+Dialogue: 0,0:08:28.87,0:08:31.32,Default,Ram,0000,0000,0000,,Quanti drammi. Patetico surrogato di uomo.
+Dialogue: 0,0:08:32.19,0:08:34.36,Default,Ram,0000,0000,0000,,Evita di dire più del necessario, per favore.
+Dialogue: 0,0:08:35.10,0:08:37.68,Default,Garfiel,0000,0000,0000,,Ram, porta del tè anche a me.
+Dialogue: 0,0:08:37.68,0:08:39.10,Default,Ram,0000,0000,0000,,È tè piuttosto grezzo.
+Dialogue: 0,0:08:39.10,0:08:41.54,Default,Garfiel,0000,0000,0000,,Non si dovrebbe disprezzare così\N il tè che si serve, no?
+Dialogue: 0,0:08:41.95,0:08:43.90,Default,Ram,0000,0000,0000,,Ho solo messo in infusione \Ndelle foglie che ho raccolto.
+Dialogue: 0,0:08:43.90,0:08:46.92,Default,Ram,0000,0000,0000,,Dovrai mostrarmi la tua riconoscenza\Nbevendolo tutto quanto.
+Dialogue: 0,0:08:48.85,0:08:53.39,Default,Lewes,0000,0000,0000,,Ho saputo che hai portato qui \Naltra gente dall'esterno, giovane Gar.
+Dialogue: 0,0:08:53.39,0:08:55.38,Default,Lewes,0000,0000,0000,,Che tipo chiassoso.
+Dialogue: 0,0:08:55.73,0:08:58.73,Default,Otto,0000,0000,0000,,Scusa, ma...  tu chi saresti?
+Dialogue: 0,0:08:58.73,0:09:00.80,Default,Ryuzu,0000,0000,0000,,Il mio nome è Ryuzu Bilma.
+Dialogue: 0,0:09:00.80,0:09:04.39,Default,Ryuzu,0000,0000,0000,,Si può dire che rappresentare questa comunità \Nsia mio compito e dovere,
+Dialogue: 0,0:09:04.69,0:09:06.90,Default,Ryuzu,0000,0000,0000,,sebbene io sia vecchia e gracile, come potete vedere.
+Dialogue: 0,0:09:07.41,0:09:08.82,Default,Subaru,0000,0000,0000,,Vedere dove?
+Dialogue: 0,0:09:09.28,0:09:11.20,Default,,0000,0000,0000,,Quindi sei una vecchia loli?
+Dialogue: 0,0:09:11.20,0:09:14.31,Default,Subaru,0000,0000,0000,,Sapevo che prima o poi ne avrei incontrata una,\Nma tu incarni lo stereotipo alla perfezione.
+Dialogue: 0,0:09:14.31,0:09:16.86,Default,Ryuzu,0000,0000,0000,,Ci siamo appena conosciuti,\Ncome ti permetti di darmi della vecchia?
+Dialogue: 0,0:09:17.70,0:09:18.99,Default,Ryuzu,0000,0000,0000,,Beh, non importa.
+Dialogue: 0,0:09:19.39,0:09:23.20,Default,Ryuzu,0000,0000,0000,,Tu sei Barusu... quindi ti chiamerò "giovane Su".
+Dialogue: 0,0:09:23.48,0:09:24.82,Default,Subaru,0000,0000,0000,,Giovane Su?
+Dialogue: 0,0:09:24.82,0:09:29.26,Default,Otto,0000,0000,0000,,Ryuzu, cosa ti fa pensare che\Nla mia idea non possa funzionare?
+Dialogue: 0,0:09:29.26,0:09:30.79,Default,Otto,0000,0000,0000,,"Guscio senz'anima", hai detto?
+Dialogue: 0,0:09:31.18,0:09:32.99,Default,Ryuzu,0000,0000,0000,,Non lo sapete?
+Dialogue: 0,0:09:33.60,0:09:35.72,Default,Ryuzu,0000,0000,0000,,Quando una persona di sangue misto\N tocca la barriera,
+Dialogue: 0,0:09:35.72,0:09:36.95,Default,,0000,0000,0000,,essa le porta via la coscienza.
+Dialogue: 0,0:09:36.95,0:09:39.97,Default,Ryuzu,0000,0000,0000,,Per essere precisi, la separa dalla sua anima.
+Dialogue: 0,0:09:40.26,0:09:43.60,Default,Otto,0000,0000,0000,,La separa dalla sua anima? Ma...
+Dialogue: 0,0:09:43.60,0:09:47.97,Default,Subaru,0000,0000,0000,,Quindi, quando un sangue misto cerca\Ndi sfondare la barriera per uscire da qui,
+Dialogue: 0,0:09:47.97,0:09:49.98,Default,Subaru,0000,0000,0000,,la sua anima viene separata dal corpo,
+Dialogue: 0,0:09:49.98,0:09:55.82,Default,Subaru,0000,0000,0000,,e rimane bloccata all'interno della barriera, \Nlasciandosi dietro solo un guscio vuoto, giusto?
+Dialogue: 0,0:09:56.07,0:09:58.97,Default,Ryuzu,0000,0000,0000,,Bene, vedo che sei svelto a capire.
+Dialogue: 0,0:09:59.40,0:10:01.52,Default,Ryuzu,0000,0000,0000,,Il succo della questione è questo, sì.
+Dialogue: 0,0:10:01.52,0:10:05.83,Default,Ryuzu,0000,0000,0000,,Quando un corpo privo di anima\Nesce dalla barriera,
+Dialogue: 0,0:10:05.83,0:10:08.00,Default,Ryuzu,0000,0000,0000,,esso è a tutti gli effetti morto.
+Dialogue: 0,0:10:08.24,0:10:09.32,Default,Otto,0000,0000,0000,,Morto?
+Dialogue: 0,0:10:11.29,0:10:13.34,Default,Garfiel,0000,0000,0000,,Ma questo tè fa schifo!
+Dialogue: 0,0:10:13.34,0:10:14.74,Default,Garfiel,0000,0000,0000,,Sa di erba!
+Dialogue: 0,0:10:15.16,0:10:17.34,Default,Subaru,0000,0000,0000,,L'hai veramente fatto con l'erba?
+Dialogue: 0,0:10:18.79,0:10:23.02,Default,Subaru,0000,0000,0000,,Però, se l'unico requisito per sostenere\Nla prova è essere di sangue misto,
+Dialogue: 0,0:10:23.02,0:10:27.23,Default,Subaru,0000,0000,0000,,non significa che \Npotreste tentare sia tu che Garfiel?
+Dialogue: 0,0:10:27.60,0:10:30.96,Default,Ryuzu,0000,0000,0000,,La logica vuole che sì, tanto io quanto lui \Npotremmo fare un tentativo.
+Dialogue: 0,0:10:30.96,0:10:33.73,Default,Ryuzu,0000,0000,0000,,Non possiamo, tuttavia, liberare il Santuario.
+Dialogue: 0,0:10:34.05,0:10:36.76,Default,Ryuzu,0000,0000,0000,,Così è scritto nel contratto che\Nè passato di mano in mano
+Dialogue: 0,0:10:36.76,0:10:39.99,Default,Ryuzu,0000,0000,0000,,fra noi residenti del Santuario per generazioni.
+Dialogue: 0,0:10:48.28,0:10:49.27,Default,Emilia,0000,0000,0000,,Subaru?
+Dialogue: 0,0:10:50.09,0:10:51.73,Default,Subaru,0000,0000,0000,,Buongiorno, Emiliuccia.
+Dialogue: 0,0:10:52.15,0:10:53.13,Default,,0000,0000,0000,,Dormito bene?
+Dialogue: 0,0:10:53.79,0:10:55.06,Default,Emilia,0000,0000,0000,,Buongiorno...
+Dialogue: 0,0:10:55.62,0:10:57.63,Default,Emilia,0000,0000,0000,,Sei stato qui con me tutta la notte?
+Dialogue: 0,0:10:57.99,0:11:00.75,Default,Subaru,0000,0000,0000,,Tanto in camera mia non sarei\Ncomunque riuscito a dormire.
+Dialogue: 0,0:11:00.75,0:11:03.14,Default,Subaru,0000,0000,0000,,Otto parla nel sonno, figurati.
+Dialogue: 0,0:11:04.28,0:11:06.04,Default,Emilia,0000,0000,0000,,Mi dispiace per ieri.
+Dialogue: 0,0:11:06.53,0:11:09.60,Default,Emilia,0000,0000,0000,,Nel cimitero ho davvero perso la ragione.
+Dialogue: 0,0:11:10.73,0:11:12.52,Default,Subaru,0000,0000,0000,,Ma no, non preoccuparti.
+Dialogue: 0,0:11:12.93,0:11:13.81,Default,Subaru,0000,0000,0000,,Piuttosto...
+Dialogue: 0,0:11:20.17,0:11:21.70,Default,Emilia,0000,0000,0000,,N-No, aspetta!
+Dialogue: 0,0:11:22.11,0:11:25.19,Default,Emilia,0000,0000,0000,,Eh? È strano... Perché ti ho...
+Dialogue: 0,0:11:25.19,0:11:28.93,Default,Subaru,0000,0000,0000,,Non dirmi che sei diventata \Nabbastanza sicura di te da cercarmi inconsciamente!
+Dialogue: 0,0:11:28.24,0:11:30.28,Default - upper,Emilia,0000,0000,0000,,No, no, niente affatto, davvero!
+Dialogue: 0,0:11:30.28,0:11:31.71,Default,Emilia,0000,0000,0000,,L'ho fatto senza pensare...
+Dialogue: 0,0:11:31.71,0:11:34.04,Default,Subaru,0000,0000,0000,,Hai negato alla velocità della luce!\NE poi sul serio non stavi pensando?!
+Dialogue: 0,0:11:34.32,0:11:35.49,Default,Emilia,0000,0000,0000,,Beh...
+Dialogue: 0,0:11:37.12,0:11:39.14,Default,Subaru,0000,0000,0000,,Se riesci a sorridere, allora va tutto bene.
+Dialogue: 0,0:11:39.53,0:11:42.97,Default,Subaru,0000,0000,0000,,Stasera potrai ritentare la prova.
+Dialogue: 0,0:11:45.87,0:11:48.12,Default,Emilia,0000,0000,0000,,Stasera... dovrò ritentare...
+Dialogue: 0,0:11:52.27,0:11:53.98,Default,Ram,0000,0000,0000,,C'è una cosa che devo dirti, Barusu.
+Dialogue: 0,0:11:55.56,0:12:00.86,Default,Ram,0000,0000,0000,,Non tutti gli abitanti sono d'accordo\Nsul voler liberare il Santuario.
+Dialogue: 0,0:12:00.86,0:12:02.32,Default,Subaru,0000,0000,0000,,In che senso?
+Dialogue: 0,0:12:02.73,0:12:08.58,Default,Ram,0000,0000,0000,,Solo le persone più dure e dirette come Garf, guidate \Ndalla signora Ryuzu, insistono per la libertà.
+Dialogue: 0,0:12:09.07,0:12:13.19,Default,Ram,0000,0000,0000,,C'è una fazione più conservatrice che\Nnon vuole che il Santuario venga liberato.
+Dialogue: 0,0:12:13.19,0:12:15.79,Default,Subaru,0000,0000,0000,,Ci sono persone che non vogliono essere liberate?
+Dialogue: 0,0:12:16.08,0:12:20.92,Default,Ram,0000,0000,0000,,La loro convinzione è che l'ideale sia avere \Nmeno contatti possibile con la gente di fuori.
+Dialogue: 0,0:12:21.36,0:12:25.80,Default,Ram,0000,0000,0000,,Sono dell'opinione che cambiare questa situazione \Nnon farà che causare problemi.
+Dialogue: 0,0:12:26.48,0:12:29.68,Default,Subaru,0000,0000,0000,,Posso capire che non si fidino di Garfiel,\Nma nemmeno di Ryuzu?
+Dialogue: 0,0:12:30.09,0:12:31.64,Default,Ram,0000,0000,0000,,Né di Frederica.
+Dialogue: 0,0:12:37.66,0:12:40.99,Default,Ram,0000,0000,0000,,È stata Frederica a dare\Na damigella Emilia il cristallo luminoso.
+Dialogue: 0,0:12:40.99,0:12:44.20,Default,Subaru,0000,0000,0000,,Quindi secondo te \Nè stata Frederica a dare il via a tutto?
+Dialogue: 0,0:12:44.68,0:12:49.37,Default,Ram,0000,0000,0000,,Ci sono prove indirette che suggeriscono\Nche Frederica stia tramando qualcosa.
+Dialogue: 0,0:12:50.15,0:12:54.46,Default,Ram,0000,0000,0000,,I fatto sono questi. Damigella Emilia \Nha evitato un disastro per il rotto della cuffia,
+Dialogue: 0,0:12:54.46,0:12:55.79,Default,Ram,0000,0000,0000,,grazie al tuo nobile...
+Dialogue: 0,0:12:56.15,0:12:58.04,Default,,0000,0000,0000,,al tuo {\i1\b1}relativamente{\i0\b0} nobile sacrificio.
+Dialogue: 0,0:12:58.04,0:12:59.64,Default,Subaru,0000,0000,0000,,Non c'era bisogno di correggerti, davvero.
+Dialogue: 0,0:12:59.64,0:13:02.84,Default,Subaru,0000,0000,0000,,Cioè, non mi sono esattamente sacrificato, \Nquindi forse in effetti sì...
+Dialogue: 0,0:13:03.40,0:13:05.28,Default,Ram,0000,0000,0000,,Sta' attento, Barusu.
+Dialogue: 0,0:13:05.28,0:13:08.35,Default,Ram,0000,0000,0000,,Per coloro che sono contrari a liberare il Santuario,
+Dialogue: 0,0:13:08.35,0:13:12.85,Default,Ram,0000,0000,0000,,il modo migliore per essere certi di ottenere ciò \Nche vogliono è fare del male a damigella Emilia.
+Dialogue: 0,0:13:13.11,0:13:14.85,Default,Ram,0000,0000,0000,,Non si può mai sapere chi siano i propri nemici.
+Dialogue: 0,0:13:15.63,0:13:17.24,Default,Ram,0000,0000,0000,,Non abbassare mai la guardia.
+Dialogue: 0,0:13:35.78,0:13:37.54,Default,Garfiel,0000,0000,0000,,E dai, Ram, unisciti a noi.
+Dialogue: 0,0:13:38.36,0:13:40.29,Default,Garfiel,0000,0000,0000,,Beh? Uffa, che palle che sei.
+Dialogue: 0,0:13:40.76,0:13:43.30,Default,Subaru,0000,0000,0000,,Per caso ti piace Ram?
+Dialogue: 0,0:13:43.30,0:13:45.86,Default,Garfiel,0000,0000,0000,,Beh, è una bella ragazza, no?
+Dialogue: 0,0:13:45.86,0:13:50.18,Default,Garfiel,0000,0000,0000,,È normale essere attratti da una ragazza forte e in gamba.
+Dialogue: 0,0:13:50.88,0:13:53.20,Default,Garfiel,0000,0000,0000,,Spero che stavolta vada meglio.
+Dialogue: 0,0:13:53.20,0:13:57.46,Default,Garfiel,0000,0000,0000,,Meglio evitare che il pisolino di un morolok\Ndiventi una giornata intera di sonno.
+Dialogue: 0,0:13:58.40,0:14:01.94,Default,Subaru,0000,0000,0000,,C'è qualcosa di preciso che vuoi fare,\Nuna volta uscito dalla barriera?
+Dialogue: 0,0:14:02.72,0:14:05.08,Default,Garfiel,0000,0000,0000,,Domanda a bruciapelo.
+Dialogue: 0,0:14:05.08,0:14:07.54,Default,Garfiel,0000,0000,0000,,Che voglio fare quando sarò fuori?
+Dialogue: 0,0:14:07.54,0:14:09.85,Default,Garfiel,0000,0000,0000,,Uno come te, che può andare e venire come vuole,
+Dialogue: 0,0:14:09.85,0:14:12.45,Default,,0000,0000,0000,,non può sapere come ci sentiamo io e la vecchia.
+Dialogue: 0,0:14:13.98,0:14:15.75,Default,Subaru,0000,0000,0000,,Che mi dici di Frederica?
+Dialogue: 0,0:14:16.21,0:14:17.12,Default,Garfiel,0000,0000,0000,,Eh?
+Dialogue: 0,0:14:17.12,0:14:20.32,Default,Subaru,0000,0000,0000,,Cosa pensa Frederica del Santuario?
+Dialogue: 0,0:14:20.32,0:14:23.52,Default,Garfiel,0000,0000,0000,,Non t'ha detto un bel niente?
+Dialogue: 0,0:14:23.52,0:14:26.99,Default,Subaru,0000,0000,0000,,Ha detto solo di non poter scendere nei dettagli.
+Dialogue: 0,0:14:26.99,0:14:29.59,Default,Subaru,0000,0000,0000,,Mi ha semplicemente dato il tuo nome,
+Dialogue: 0,0:14:29.59,0:14:31.03,Default,,0000,0000,0000,,e ha menzionato un giuramento.
+Dialogue: 0,0:14:31.03,0:14:33.18,Default,Garfiel,0000,0000,0000,,Giuramento 'sto gran cazzo.
+Dialogue: 0,0:14:33.18,0:14:35.77,Default,Garfiel,0000,0000,0000,,Bah, comoda come scusa, poco ma sicuro.
+Dialogue: 0,0:14:35.77,0:14:37.35,Default,Garfiel,0000,0000,0000,,Parla proprio come il suo padrone.
+Dialogue: 0,0:14:37.84,0:14:40.96,Default,Subaru,0000,0000,0000,,Quindi tu e Frederica \Nnon avete un rapporto molto stretto?
+Dialogue: 0,0:14:40.96,0:14:43.20,Default,Garfiel,0000,0000,0000,,Se vuoi sapere se andiamo d'accordo o meno,
+Dialogue: 0,0:14:43.20,0:14:44.78,Default,Garfiel,0000,0000,0000,,la risposta è no.
+Dialogue: 0,0:14:44.78,0:14:48.02,Default,Garfiel,0000,0000,0000,,Piuttosto, ieri quando eri nel cimitero, sbaglio o—
+Dialogue: 0,0:14:54.35,0:14:55.41,Default,Subaru,0000,0000,0000,,Emilia!
+Dialogue: 0,0:14:58.36,0:15:01.81,Default,Emilia,0000,0000,0000,,Mi dispiace! Io...Io...
+Dialogue: 0,0:15:01.81,0:15:02.65,Default,Emilia,0000,0000,0000,,...di nuovo...
+Dialogue: 0,0:15:04.15,0:15:07.26,Default,Roswaal,0000,0000,0000,,Capisco. Un vero peccato.
+Dialogue: 0,0:15:07.63,0:15:13.05,Default,Roswaal,0000,0000,0000,,Però abbiamo scoperto che non si può perdere \Nil diritto di accedere alla prova, è già qualcosa.
+Dialogue: 0,0:15:13.54,0:15:17.90,Default,Subaru,0000,0000,0000,,Allora? Perché mi hai fatto venire qui \Nsenza Emilia? Di che volevi parlare?
+Dialogue: 0,0:15:17.90,0:15:20.10,Default,Roswaal,0000,0000,0000,,Di cospirazioni e congiure.
+Dialogue: 0,0:15:20.48,0:15:26.64,Default,Roswaal,0000,0000,0000,,Non sono una persona tanto generosa da invitare \Nal mio cospetto qualcuno di cui non mi posso fidare.
+Dialogue: 0,0:15:26.64,0:15:29.50,Default,Subaru,0000,0000,0000,,Qualcuno di cui non puoi fidarti? Ma parli di Emilia?
+Dialogue: 0,0:15:29.50,0:15:30.57,Default,Subaru,0000,0000,0000,,Che cavolo—
+Dialogue: 0,0:15:30.57,0:15:33.07,Default,Roswaal,0000,0000,0000,,Calmati, Subaru.
+Dialogue: 0,0:15:33.40,0:15:37.66,Default,Roswaal,0000,0000,0000,,Vorrei che continuassi ad aiutare\Ne sostenere damigella Emilia come hai sempre fatto.
+Dialogue: 0,0:15:37.92,0:15:40.44,Default,Subaru,0000,0000,0000,,Non c'è bisogno di chiedermi di farlo.
+Dialogue: 0,0:15:40.44,0:15:42.46,Default,Subaru,0000,0000,0000,,Tu, piuttosto, cosa farai?
+Dialogue: 0,0:15:42.46,0:15:44.29,Default,Roswaal,0000,0000,0000,,Lo stesso, naturalmente.
+Dialogue: 0,0:15:44.29,0:15:48.00,Default,Roswaal,0000,0000,0000,,Mi impegnerò al massimo per aiutare damigella Emilia \Na vincere la selezione reale.
+Dialogue: 0,0:15:48.00,0:15:51.13,Default,Roswaal,0000,0000,0000,,In altre parole, siamo complici.
+Dialogue: 0,0:15:51.47,0:15:53.99,Default,Subaru,0000,0000,0000,,Non dovresti dire "alleati"?
+Dialogue: 0,0:15:53.99,0:15:55.89,Default,Subaru,0000,0000,0000,,Continui a contraddirti.
+Dialogue: 0,0:15:56.22,0:15:58.90,Default,Roswaal,0000,0000,0000,,Prego? E cosa dovrebbe—
+Dialogue: 0,0:15:59.28,0:16:00.80,Default,Subaru,0000,0000,0000,,Piantala di fare il finto tonto!
+Dialogue: 0,0:16:00.80,0:16:03.10,Default,Subaru,0000,0000,0000,,Lo sapevano tutti che il Culto della Strega\N avrebbe causato problemi
+Dialogue: 0,0:16:03.10,0:16:06.07,Default,Subaru,0000,0000,0000,,quando la partecipazione di Emilia\Nè stata resa pubblica!
+Dialogue: 0,0:16:06.07,0:16:07.73,Default,Subaru,0000,0000,0000,,E tu che hai fatto?!
+Dialogue: 0,0:16:08.14,0:16:11.65,Default,Subaru,0000,0000,0000,,Hai tenuto nascoste a Emilia\Ninformazioni sul Culto della Strega, vero?!
+Dialogue: 0,0:16:11.96,0:16:13.96,Default,Subaru,0000,0000,0000,,Emilia non sapeva niente!
+Dialogue: 0,0:16:13.96,0:16:16.46,Default,Subaru,0000,0000,0000,,Se avesse saputo, sarebbe stato tutto diverso!
+Dialogue: 0,0:16:16.87,0:16:17.78,Default,Subaru,0000,0000,0000,,Se fosse stato diverso...
+Dialogue: 0,0:16:19.11,0:16:20.45,Default,Subaru,0000,0000,0000,,tutto questo non...
+Dialogue: 0,0:16:22.87,0:16:24.75,Default,Subaru,0000,0000,0000,,Saresti dovuto essere lì.
+Dialogue: 0,0:16:25.13,0:16:28.36,Default,Subaru,0000,0000,0000,,Se ci fossi stato,\Nnulla di tutto questo sarebbe successo.
+Dialogue: 0,0:16:28.83,0:16:30.63,Default,Subaru,0000,0000,0000,,Se avessi protetto tutti quanti...
+Dialogue: 0,0:16:30.86,0:16:35.38,Default,Roswaal,0000,0000,0000,,Eppure, in mia assenza, tu hai ricoperto quel ruolo.
+Dialogue: 0,0:16:35.38,0:16:37.85,Default,Roswaal,0000,0000,0000,,Ti sei comportato in modo eccellente, da cavaliere.
+Dialogue: 0,0:16:37.85,0:16:39.26,Default,Subaru,0000,0000,0000,,Ma chi se ne—
+Dialogue: 0,0:16:39.82,0:16:41.24,Default,Ram,0000,0000,0000,,Calmati, Barusu.
+Dialogue: 0,0:16:41.24,0:16:43.27,Default,Subaru,0000,0000,0000,,A te tutto questo sta bene, Ram?!
+Dialogue: 0,0:16:43.27,0:16:47.01,Default,Subaru,0000,0000,0000,,Sei stata abbandonata alla tenuta\Ncome una pedina da sacrificare!
+Dialogue: 0,0:16:47.01,0:16:50.07,Default,Ram,0000,0000,0000,,Approvo tutto ciò che fa il nobile Roswaal.
+Dialogue: 0,0:16:50.50,0:16:55.18,Default,Ram,0000,0000,0000,,Non importa se sia stata abbandonata,\Ncomunque venga trattata, questo non cambierà.
+Dialogue: 0,0:16:56.42,0:17:01.66,Default,Subaru,0000,0000,0000,,Quindi ti sta bene che Rem\Nsia stata sacrificata per un motivo così stupido?!
+Dialogue: 0,0:17:05.45,0:17:08.21,Default,Ram,0000,0000,0000,,Non so di chi tu stia parlando,
+Dialogue: 0,0:17:08.21,0:17:11.07,Default,Ram,0000,0000,0000,,e sappi che il nome di una sconosciuta\Nnon significa niente per me.
+Dialogue: 0,0:17:14.60,0:17:19.82,Default,Roswaal,0000,0000,0000,,Perché ho tenuto nascoste delle informazioni\Nche avrei dovuto rivelare a damigella Emilia?
+Dialogue: 0,0:17:19.82,0:17:23.21,Default,Roswaal,0000,0000,0000,,Per quale motivo non ero presente alla tenuta
+Dialogue: 0,0:17:23.21,0:17:25.56,Default,,0000,0000,0000,,mentre il Culto della Strega si preparava ad attaccare?
+Dialogue: 0,0:17:26.12,0:17:28.52,Default,Roswaal,0000,0000,0000,,La risposta a queste domande è sempre la stessa.
+Dialogue: 0,0:17:28.92,0:17:33.05,Default,Roswaal,0000,0000,0000,,Per essere certo di non spazzare via\Npersonalmente il Culto della Strega,
+Dialogue: 0,0:17:33.67,0:17:35.49,Default,Roswaal,0000,0000,0000,,ho fatto in modo...
+Dialogue: 0,0:17:36.00,0:17:37.99,Default,Roswaal,0000,0000,0000,,che tutti questi eventi si verificassero.
+Dialogue: 0,0:17:40.73,0:17:43.04,Default,Roswaal,0000,0000,0000,,Dopotutto, se avessi risolto io stesso il problema,
+Dialogue: 0,0:17:43.04,0:17:48.88,Default,Roswaal,0000,0000,0000,,né damigella Emilia né tu avreste potuto \Nprendervi il merito del vostro intervento.
+Dialogue: 0,0:17:49.10,0:17:52.01,Default,Roswaal,0000,0000,0000,,La cosa ha avuto un effetto notevole, no?
+Dialogue: 0,0:17:52.01,0:17:54.46,Default,Roswaal,0000,0000,0000,,L'atteggiamento degli abitanti di Arlam\Nverso damigella Emilia
+Dialogue: 0,0:17:54.46,0:17:58.89,Default,Roswaal,0000,0000,0000,,è molto diverso rispetto a prima\Ndell'attacco del Culto della Strega.
+Dialogue: 0,0:17:59.14,0:18:01.44,Default,Roswaal,0000,0000,0000,,Ora non la vedono più come\Nun'incomprensibile parente della strega,
+Dialogue: 0,0:18:01.44,0:18:05.31,Default,Roswaal,0000,0000,0000,,ma come una persona che\Nha contribuito a salvare le loro vite.
+Dialogue: 0,0:18:05.92,0:18:10.24,Default,Subaru,0000,0000,0000,,Ti... Ti rendi conto di cosa stai dicendo?!
+Dialogue: 0,0:18:10.24,0:18:12.52,Default,Subaru,0000,0000,0000,,Questo è solo col senno di poi!
+Dialogue: 0,0:18:12.52,0:18:15.28,Default,Subaru,0000,0000,0000,,Hai una vaga idea di quante persone \Nsono morte perché tu non c'eri
+Dialogue: 0,0:18:15.28,0:18:16.85,Default,,0000,0000,0000,,e non hai detto niente a nessuno?!
+Dialogue: 0,0:18:16.85,0:18:20.83,Default,Roswaal,0000,0000,0000,,Ai nostri alleati caduti\Nvanno le mie più sentite condoglianze.
+Dialogue: 0,0:18:20.83,0:18:24.08,Default,Roswaal,0000,0000,0000,,Preferisci forse che faccia le mie scuse?
+Dialogue: 0,0:18:23.22,0:18:25.90,Default - upper,Subaru,0000,0000,0000,,No! No! No! No! Non hai capito!
+Dialogue: 0,0:18:25.90,0:18:27.04,Default,Subaru,0000,0000,0000,,Non è questo che voglio!
+Dialogue: 0,0:18:27.44,0:18:29.52,Default,Subaru,0000,0000,0000,,Se io fossi stato ancora\N un inutile mentecatto incapace,
+Dialogue: 0,0:18:29.52,0:18:31.16,Default,Subaru,0000,0000,0000,,che avresti fatto?!
+Dialogue: 0,0:18:31.16,0:18:34.98,Default,Subaru,0000,0000,0000,,Se né Emilia né nessuno degli abitanti\Ndel villaggio si fossero salvati—
+Dialogue: 0,0:18:34.38,0:18:36.34,Default - upper,Roswaal,0000,0000,0000,,Avevo fiducia...
+Dialogue: 0,0:18:36.58,0:18:37.91,Default,Roswaal,0000,0000,0000,,in te.
+Dialogue: 0,0:18:38.93,0:18:41.52,Default,Roswaal,0000,0000,0000,,Confidavo che avresti fatto\Ntutto il possibile per damigella Emilia,
+Dialogue: 0,0:18:41.52,0:18:44.47,Default,Roswaal,0000,0000,0000,,che ti saresti impegnato \Nper forgiare un'alleanza con la nobile Crusch,
+Dialogue: 0,0:18:44.47,0:18:47.51,Default,Roswaal,0000,0000,0000,,che avresti rischiato la vita\Nper fermare l'attacco del Culto della Strega
+Dialogue: 0,0:18:47.51,0:18:49.90,Default,Roswaal,0000,0000,0000,,e che saresti riuscito\Nin tutte queste cose senza problemi.
+Dialogue: 0,0:18:49.90,0:18:52.16,Default,Subaru,0000,0000,0000,,Che ne sai tu di me?!
+Dialogue: 0,0:18:52.16,0:18:55.33,Default,Subaru,0000,0000,0000,,L'ultima volta che ci siamo visti \Nero un povero smidollato!
+Dialogue: 0,0:18:55.33,0:18:59.12,Default,Subaru,0000,0000,0000,,È stato tutto ciò che è successo in seguito \Na rendermi un filo meno inutile!
+Dialogue: 0,0:18:59.12,0:19:02.55,Default,Subaru,0000,0000,0000,,E nessuno ha la minima idea\N di cosa sia successo dopo!
+Dialogue: 0,0:19:02.55,0:19:04.94,Default,Subaru,0000,0000,0000,,Perché avevi fiducia in me?!
+Dialogue: 0,0:19:03.09,0:19:07.12,Default - upper,Roswaal,0000,0000,0000,,A quanto pare la conversazione\Nè giunta al termine, per stasera.
+Dialogue: 0,0:19:07.87,0:19:10.71,Default,Roswaal,0000,0000,0000,,A proposito, se dovessi dire a damigella Emilia \Nciò di cui abbiamo parlato...
+Dialogue: 0,0:19:11.33,0:19:13.16,Default,Subaru,0000,0000,0000,,E secondo te potrei farlo?!
+Dialogue: 0,0:19:13.73,0:19:16.56,Default,Roswaal,0000,0000,0000,,Anche sopraffatto dall'indignazione,
+Dialogue: 0,0:19:16.56,0:19:19.81,Default,Roswaal,0000,0000,0000,,in cuor tuo sai che ogni cosa è come dovrebbe essere.
+Dialogue: 0,0:19:19.81,0:19:21.89,Default,Roswaal,0000,0000,0000,,Che in nome delle sue chance\Ndi superare la selezione reale,
+Dialogue: 0,0:19:21.89,0:19:25.76,Default,Roswaal,0000,0000,0000,,sarebbe sconveniente creare attriti fra di lei \Ne il sottoscritto, o gli abitanti del villaggio.
+Dialogue: 0,0:19:27.62,0:19:31.78,Default,Roswaal,0000,0000,0000,,Sapevo che saresti stato un ottimo complice.
+Dialogue: 0,0:19:34.51,0:19:37.30,Default,Emilia,0000,0000,0000,,Mi dispiace, ho fallito un'altra volta.
+Dialogue: 0,0:19:37.90,0:19:40.17,Default,Subaru,0000,0000,0000,,Non dovresti essere così dura con te stessa.
+Dialogue: 0,0:19:40.17,0:19:42.83,Default,Subaru,0000,0000,0000,,A quanto pare non puoi perdere \Nil diritto di sottoporti alla prova,
+Dialogue: 0,0:19:42.83,0:19:45.61,Default,Subaru,0000,0000,0000,,perciò adesso dipende tutto da come ti senti.
+Dialogue: 0,0:19:46.34,0:19:48.41,Default,Emilia,0000,0000,0000,,Come mi sento...
+Dialogue: 0,0:19:49.09,0:19:51.60,Default,Subaru,0000,0000,0000,,Questa cosa ti ha provata, si vede.
+Dialogue: 0,0:19:51.60,0:19:56.07,Default,Subaru,0000,0000,0000,,Però non ha senso liberare\Nil Santuario se non sei tu a farlo...
+Dialogue: 0,0:19:56.07,0:19:57.02,Default,Subaru,0000,0000,0000,,Secondo me, almeno.
+Dialogue: 0,0:19:58.67,0:20:00.88,Default,Subaru,0000,0000,0000,,Credi, per caso... di poter ritentare?
+Dialogue: 0,0:20:07.16,0:20:08.66,Default,Emilia,0000,0000,0000,,Sei proprio uno scemo, Subaru.
+Dialogue: 0,0:20:08.66,0:20:10.45,Default,Subaru,0000,0000,0000,,Cosa sono questi insulti gratuiti?!
+Dialogue: 0,0:20:10.97,0:20:13.79,Default,Emilia,0000,0000,0000,,Se me lo chiedi con quello sguardo e quelle parole gentili,
+Dialogue: 0,0:20:13.79,0:20:16.16,Default,Emilia,0000,0000,0000,,come faccio a dirti di no?
+Dialogue: 0,0:20:16.16,0:20:19.28,Default,Emilia,0000,0000,0000,,Non sono molto intelligente,
+Dialogue: 0,0:20:19.28,0:20:21.98,Default,Emilia,0000,0000,0000,,ma so che questo è il mio dovere.
+Dialogue: 0,0:20:22.91,0:20:25.54,Default,Emilia,0000,0000,0000,,Non devi viziarmi, basta che tu creda in me.
+Dialogue: 0,0:20:25.98,0:20:29.45,Default,Emilia,0000,0000,0000,,Certo, so di non essere molto convincente, \Nora come ora...
+Dialogue: 0,0:20:29.65,0:20:32.50,Default,subaru,0000,0000,0000,,Non è vero! Io ti aspetterò\N e continuerò a credere in te!
+Dialogue: 0,0:20:34.82,0:20:36.46,Default,Emilia,0000,0000,0000,,Grazie.
+Dialogue: 0,0:20:37.09,0:20:40.82,Default,Emilia,0000,0000,0000,,Però so che creerò \Ngrossi problemi agli abitanti di Arlam.
+Dialogue: 0,0:20:41.24,0:20:43.38,Default,Emilia,0000,0000,0000,,Questo è il mio unico rimpianto.
+Dialogue: 0,0:20:43.38,0:20:45.42,Default,Subaru,0000,0000,0000,,Ah, giusto, a proposito...
+Dialogue: 0,0:20:45.42,0:20:47.49,Default,Subaru,0000,0000,0000,,Che ne dici se di questo me ne occupo io?
+Dialogue: 0,0:20:48.66,0:20:51.40,Default,Emilia,0000,0000,0000,,D'accordo. Mi fido di te.
+Dialogue: 0,0:20:52.36,0:20:54.77,Default,Emilia,0000,0000,0000,,Dopo tutto questo, non potrei \Nmai iniziare a dubitare di te adesso.
+Dialogue: 0,0:20:55.46,0:20:56.45,Default,Emilia,0000,0000,0000,,Mi fido.
+Dialogue: 0,0:20:59.72,0:21:03.46,Default,Otto,0000,0000,0000,,Devo dire che mi ha stupito che\Ntu sia riuscito a convincere Garfiel.
+Dialogue: 0,0:21:03.46,0:21:06.00,Default,Subaru,0000,0000,0000,,Però ci sono voluti due giorni.
+Dialogue: 0,0:21:06.00,0:21:08.76,Default,Subaru,0000,0000,0000,,Ha capito che, dato che Emilia \Nè già all'interno della barriera,
+Dialogue: 0,0:21:08.76,0:21:12.62,Default,Subaru,0000,0000,0000,,liberare gli abitanti di Arlam \Nnon creerà alcun tipo di problema.
+Dialogue: 0,0:21:13.01,0:21:19.60,Default,Otto,0000,0000,0000,,Ero assolutamente certo che non fosse\Nil tipo da mettersi ad ascoltare le nostre argomentazioni.
+Dialogue: 0,0:21:19.60,0:21:22.76,Default,Subaru,0000,0000,0000,,Per essere un mercante,\Nsei veramente pessimo a leggere le persone.
+Dialogue: 0,0:21:27.27,0:21:29.72,Default,Ram,0000,0000,0000,,Un portafortuna molto vecchio stile.
+Dialogue: 0,0:21:29.72,0:21:32.03,Default,Subaru,0000,0000,0000,,Me l'ha dato Petra prima che partissimo.
+Dialogue: 0,0:21:32.45,0:21:34.89,Default,Subaru,0000,0000,0000,,Subito dopo che Frederica\Nl'ha assunta come nuova domestica.
+Dialogue: 0,0:21:35.60,0:21:39.16,Default,Ram,0000,0000,0000,,Frederica non è certo tipo\Nda trattare male una novellina.
+Dialogue: 0,0:21:39.16,0:21:41.72,Default,Ram,0000,0000,0000,,Non sarebbe mai così crudele.
+Dialogue: 0,0:21:41.72,0:21:43.80,Default,Ram,0000,0000,0000,,Puoi stare tranquillo per lei.
+Dialogue: 0,0:21:44.25,0:21:48.41,Default,Subaru,0000,0000,0000,,Sai che non riesco a capire \Nse ti fidi o no di Frederica?.
+Dialogue: 0,0:21:48.88,0:21:50.38,Default,Ram,0000,0000,0000,,Non so cosa abbia in mente,
+Dialogue: 0,0:21:50.38,0:21:54.54,Default,Ram,0000,0000,0000,,ma Frederica rimane pur sempre Frederica. \NQuesto è fuor di dubbio.
+Dialogue: 0,0:21:54.96,0:21:57.71,Default,Ram,0000,0000,0000,,Ho anche un messaggio\N da parte del nobile Roswaal.
+Dialogue: 0,0:21:59.44,0:22:02.29,Default,Ram,0000,0000,0000,,Se dover affrontare Frederica ti preoccupa,
+Dialogue: 0,0:22:02.29,0:22:04.45,Default,Ram,0000,0000,0000,,parla con damigella Beatrice.
+Dialogue: 0,0:22:04.45,0:22:05.80,Default,Ram,0000,0000,0000,,Dille queste parole,
+Dialogue: 0,0:22:06.40,0:22:09.58,Default,Ram,0000,0000,0000,,"Roswaal ha detto di fare quella domanda."
+Dialogue: 0,0:22:09.58,0:22:10.56,Default,Subaru,0000,0000,0000,,Quella domanda?
+Dialogue: 0,0:22:10.56,0:22:12.31,Default,Ram,0000,0000,0000,,Non so nulla di più.
+Dialogue: 0,0:22:12.31,0:22:15.68,Default,Ram,0000,0000,0000,,Ma quando damigella Beatrice \Nsentirà quelle parole,
+Dialogue: 0,0:22:15.68,0:22:17.11,Default,,0000,0000,0000,,tutto cambierà.
+Dialogue: 0,0:22:17.11,0:22:19.02,Default,Ram,0000,0000,0000,,Così ha detto il nobile Roswaal.
+Dialogue: 0,0:22:21.00,0:22:21.94,Default,Emilia,0000,0000,0000,,Subaru!
+Dialogue: 0,0:22:22.81,0:22:23.53,Default,Subaru,0000,0000,0000,,Ehi.
+Dialogue: 0,0:22:24.00,0:22:26.86,Default,Emilia,0000,0000,0000,,Ho... per caso interrotto\N la tua conversazione con Ram?
+Dialogue: 0,0:22:27.24,0:22:29.42,Default,Subaru,0000,0000,0000,,Ma no, nessun problema.
+Dialogue: 0,0:22:29.42,0:22:32.19,Default,Subaru,0000,0000,0000,,Non stavamo discutendo di niente di importante,
+Dialogue: 0,0:22:32.19,0:22:33.62,Default,Subaru,0000,0000,0000,,e poi tu hai sempre la priorità!
+Dialogue: 0,0:22:34.04,0:22:36.44,Default,Emilia,0000,0000,0000,,Mi fa molto piacere sentirlo,
+Dialogue: 0,0:22:36.44,0:22:39.25,Default,Emilia,0000,0000,0000,,ma in questo momento la tua priorità\N dovrebbe essere la gente del villaggio.
+Dialogue: 0,0:22:39.61,0:22:40.32,Default,Subaru,0000,0000,0000,,Giusto.
+Dialogue: 0,0:22:43.36,0:22:46.70,Default,Emilia,0000,0000,0000,,Che la benedizione degli spiriti sia con te.
+Dialogue: 0,0:22:50.96,0:22:54.88,Default,Subaru,0000,0000,0000,,Grazie di esserti offerto\Ndi accompagnarci fino alla barriera.
+Dialogue: 0,0:22:54.88,0:22:56.50,Default,Garfiel,0000,0000,0000,,Ma va', di niente.
+Dialogue: 0,0:22:57.05,0:22:58.47,Default,Garfiel,0000,0000,0000,,Piuttosto, sfigatello...
+Dialogue: 0,0:22:59.33,0:23:02.61,Default,Garfiel,0000,0000,0000,,Hai superato una delle prove, nel cimitero, giusto?
+Dialogue: 0,0:23:04.89,0:23:06.70,Default,Garfiel,0000,0000,0000,,Non c'è bisogno di nasconderlo.
+Dialogue: 0,0:23:06.70,0:23:07.82,Default,Garfiel,0000,0000,0000,,Lo so.
+Dialogue: 0,0:23:08.56,0:23:10.61,Default,Subaru,0000,0000,0000,,Perché me lo chiedi?
+Dialogue: 0,0:23:11.20,0:23:12.89,Default,Garfiel,0000,0000,0000,,Facile.
+Dialogue: 0,0:23:12.89,0:23:16.35,Default,Garfiel,0000,0000,0000,,Perché puoi superare la prova\Nal posto della nobile Emilia.
+Dialogue: 0,0:23:16.35,0:23:18.87,Default,Subaru,0000,0000,0000,,No che non posso! Se lo facessi io, lei non—
+Dialogue: 0,0:23:18.87,0:23:23.00,Default,Garfiel,0000,0000,0000,,È davvero così indispensabile\Nsuperare il proprio passato?
+Dialogue: 0,0:23:24.04,0:23:27.64,Default,Garfiel,0000,0000,0000,,Ho visto la nobile Emilia affrontare la prova.
+Dialogue: 0,0:23:27.64,0:23:28.63,Default,Garfiel,0000,0000,0000,,L'ha ridotta in pezzi.
+Dialogue: 0,0:23:29.39,0:23:32.22,Default,Garfiel,0000,0000,0000,,E ogni volta ne esce completamente sconvolta.
+Dialogue: 0,0:23:32.22,0:23:33.47,Default,Garfiel,0000,0000,0000,,Non riesco a guardarla.
+Dialogue: 0,0:23:34.36,0:23:38.89,Default,Subaru,0000,0000,0000,,Io mi fido di Emilia, \Nso che riuscirà a superare la prova.
+Dialogue: 0,0:23:38.89,0:23:39.73,Default,Subaru,0000,0000,0000,,Per questo io—
+Dialogue: 0,0:23:39.99,0:23:41.96,Default,Garfiel,0000,0000,0000,,Puoi fidarti quanto ti pare.
+Dialogue: 0,0:23:41.96,0:23:45.83,Default,Garfiel,0000,0000,0000,,Ma è proprio necessario che\Naffronti e superi il suo passato?
+Dialogue: 0,0:23:45.83,0:23:48.69,Default,Garfiel,0000,0000,0000,,Non è sincera, quando piange e urla per la paura?
+Dialogue: 0,0:23:49.28,0:23:51.78,Default,Subaru,0000,0000,0000,,Emilia... prova questo?
+Dialogue: 0,0:23:55.37,0:23:57.46,Default,Subaru,0000,0000,0000,,Davvero Emilia...
+Dialogue: 0,0:23:58.10,0:23:59.60,Default,Garfiel,0000,0000,0000,,Siamo quasi alla barriera.
+Dialogue: 0,0:24:00.38,0:24:03.35,Default,Garfiel,0000,0000,0000,,Posso portarvi fin qui, non oltre.
+Dialogue: 0,0:24:04.93,0:24:05.92,Default,Garfiel,0000,0000,0000,,Prendi.
+Dialogue: 0,0:24:07.42,0:24:08.71,Default,Subaru,0000,0000,0000,,Ma è...
+Dialogue: 0,0:24:09.14,0:24:12.00,Default,Garfiel,0000,0000,0000,,Non aspettarti che ti dica perché lo faccio.
+Dialogue: 0,0:24:12.00,0:24:14.73,Default,Garfiel,0000,0000,0000,,Ma se non dovessi tornare,
+Dialogue: 0,0:24:14.73,0:24:16.92,Default,,0000,0000,0000,,sappi che saremo noi a soffrirne.
+Dialogue: 0,0:24:16.92,0:24:19.24,Default,Garfiel,0000,0000,0000,,Se le cose dovessero andare male, \Nmostralo a Frederica.
+Dialogue: 0,0:24:33.01,0:24:34.24,Default,Subaru,0000,0000,0000,,Tranquillo.
+Dialogue: 0,0:24:41.06,0:24:42.62,Default,Subaru,0000,0000,0000,,Non c'è nessuno?
+Dialogue: 0,0:24:54.26,0:24:55.90,Default,Subaru,0000,0000,0000,,Ma che succede?
+Dialogue: 0,0:25:02.44,0:25:04.64,Default,Subaru,0000,0000,0000,,Rem... Dov'è Rem?
+Dialogue: 0,0:25:15.16,0:25:15.86,Default,Subaru,0000,0000,0000,,Rem!
+Dialogue: 0,0:25:50.99,0:25:52.90,Default,Elsa,0000,0000,0000,,Avevi fatto una promessa o sbaglio?
+Dialogue: 0,0:25:53.83,0:25:58.42,Default,Elsa,0000,0000,0000,,Avevi promesso di prenderti cura del tuo ventre \Nfino al nostro prossimo incontro.
+Dialogue: 0,0:26:06.96,0:26:09.83,Episode Title,Title,0000,0000,0000,,{\fs30\t(1,5010,\fs25)}Un Passo {\c&H514E51&}Avanti
+

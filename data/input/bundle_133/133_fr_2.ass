@@ -1,0 +1,33 @@
+[Script Info]
+Title: Français (France)
+Original Script: cr_fr  [http://www.crunchyroll.com/user/cr_fr]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,1,2,0002,0002,0025,1
+Style: Italique,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1,1,2,0002,0002,0025,1
+Style: Sign,Arial,18,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,8,0002,0002,0025,1
+Style: TiretsDefault,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,1,1,0020,0002,0025,1
+Style: TiretsItalique,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1,1,1,0020,0002,0025,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:02:38.01,0:02:41.01,Sign,sign,0000,0000,0000,,{\fnTimes New Roman\bord0.2\blur2\an9\fs14\fad(0,0)\3c&HFFFFFF&\3a&HD7&\pos(582.144,316.754)}ÉPISODE 17 : FAITES BON VOYAGE
+Dialogue: 0,0:12:54.00,0:13:03.01,Sign,sign,0000,0000,0000,,{\fnVerdana\bord0\blur0.4\fs11\b1\fad(0,0)\an9\pos(504.311,41.493)\c&H393939&}29 ANS APRÈS LA MORT\NDE HIMMEL LE BRAVE\N\NCONTRÉES DU NORD,\NLES OFFENS
+Dialogue: 0,0:24:12.97,0:24:16.52,Default,Crédits,0000,0000,0000,,{\fad(500,500)}Traduction, adaptation :\NKevin Stocker
+Dialogue: 0,0:24:16.52,0:24:20.02,Default,Crédits,0000,0000,0000,,{\fad(500,0)}Repérage : Elouan Tapounie\NRelecture : Ninon Masella
+Dialogue: 1,0:24:27.58,0:24:29.96,Sign,sign,0000,0000,0000,,{\fnTimes New Roman\bord0\an2\fad(316,0)\blur4\c&H0A0A0A&\t(0,316,\blur0.5)\t(316,391,\c&H616462&)\t(399,735,\c&HE6E9E6&)\fsp1\t(\fsp0.5)\t(\fs17.5)\pos(320.569,142.158)}ÉPISODE 18
+Dialogue: 0,0:24:27.58,0:24:29.96,Sign,sign,0000,0000,0000,,{\fnTimes New Roman\bord0\an2\fad(316,0)\blur4\c&H0A0A0A&\1a&HFC&\t(0,316,\blur0.5)\t(390,391,\c&H3B403D&)\t(399,735,\c&HEDEEED&)\fsp1\t(\fsp0.5)\t(1233,1233,\bord0.5\blur2\3c&HE6E9E6&\3a&HDF&)\t(\fs17.5)\pos(320.569,142.158)}ÉPISODE 18
+Dialogue: 1,0:24:27.58,0:24:29.96,Sign,sign,0000,0000,0000,,{\fnTimes New Roman\bord0\an8\fad(316,0)\blur4\c&H0A0A0A&\t(0,316,\blur0.5)\t(316,391,\c&H616462&)\t(399,735,\c&HE6E9E6&)\fsp1\t(\fsp0.5)\fs26\t(\fs25.5)\pos(320.569,220.642)}L’EXAMEN DE MAGE DE PREMIÈRE CLASSE

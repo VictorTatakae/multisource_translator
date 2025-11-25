@@ -1,0 +1,360 @@
+[Script Info]
+Title: [Erai-raws] Français (France)
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0002,0002,0025,1
+Style: Italique,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0002,0002,0025,1
+Style: TiretsDefault,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,1,0020,0002,0025,1
+Style: Titre,Times New Roman,16,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0085,0002,0060,1
+Style: TitreN,Times New Roman,19,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0002,0002,0110,1
+Style: SignNote,Arial,18,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0002,0002,0025,1
+Style: SignNoteS,Lucida Console,15,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0002,0002,0045,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:06.64,0:00:10.15,Default,Lark,0000,0000,0000,,Moi, c’est Larkberg.\NAppelez-moi Lark.
+Dialogue: 0,0:00:10.47,0:00:12.72,Default,Lark,0000,0000,0000,,Et elle, c’est Tellis.
+Dialogue: 0,0:00:13.34,0:00:15.45,Default,Tellis,0000,0000,0000,,Je m’appelle Tellis Alexandright.
+Dialogue: 0,0:00:15.77,0:00:17.26,Default,Naofumi,0000,0000,0000,,Enchanté.
+Dialogue: 0,0:00:17.41,0:00:20.94,Default,Raphtalia,0000,0000,0000,,Est-ce que cette femme\Nvient d’un pays étranger ?
+Dialogue: 0,0:00:21.96,0:00:23.83,Default,Raphtalia,0000,0000,0000,,Je ne comprends pas ce qu’elle dit.
+Dialogue: 0,0:00:25.27,0:00:26.05,Default,Lark,0000,0000,0000,,Tellis.
+Dialogue: 0,0:00:32.18,0:00:34.80,Default,Tellis,0000,0000,0000,,Veuillez m’excuser.\NC’est mieux comme ça ?
+Dialogue: 0,0:00:35.11,0:00:35.88,Default,Raphtalia,0000,0000,0000,,Oui !
+Dialogue: 0,0:00:36.02,0:00:39.57,Italique,Naofumi,0000,0000,0000,,Ah, d’accord,\Nmon bouclier traduit automatiquement.
+Dialogue: 0,0:00:40.36,0:00:43.80,Default,Tellis,0000,0000,0000,,Je me présente à nouveau.\NJe suis Tellis Alexandright.
+Dialogue: 0,0:00:44.03,0:00:45.53,Default,Raphtalia,0000,0000,0000,,Je m’appelle Raphtalia.
+Dialogue: 0,0:00:45.66,0:00:48.12,Default,Filo,0000,0000,0000,,Mon nom à moi, c’est Filo !
+Dialogue: 0,0:00:48.26,0:00:49.35,Default,Lark,0000,0000,0000,,Enchanté !
+Dialogue: 0,0:00:49.61,0:00:50.36,Default,Lark,0000,0000,0000,,Et toi ?
+Dialogue: 0,0:00:51.73,0:00:54.70,Default,Naofumi,0000,0000,0000,,C’est Naofumi. Naofumi Iwatani.
+Dialogue: 0,0:00:55.58,0:00:56.80,Default,Lark,0000,0000,0000,,Naofumi ?
+Dialogue: 0,0:01:00.28,0:01:04.70,Default,Lark,0000,0000,0000,,Si tu veux prendre un faux nom,\Nne prends pas celui du bouclier !
+Dialogue: 0,0:02:37.84,0:02:42.46,Titre,sign,0000,0000,0000,,{\fad(500,700)}LES ÎLES CARMILA
+Dialogue: 0,0:02:38.09,0:02:40.48,Default,Naofumi,0000,0000,0000,,Non,\Nje suis le héros au bouclier.
+Dialogue: 0,0:02:42.36,0:02:44.13,Default,Lark,0000,0000,0000,,Toi, le héros au bouclier ?
+Dialogue: 0,0:02:44.26,0:02:46.30,Default,Tellis,0000,0000,0000,,Lark, tu rigoles trop.
+Dialogue: 0,0:02:46.61,0:02:50.57,Default,Tellis,0000,0000,0000,,Mais je suis d’accord,\Ntu devrais choisir un autre nom.
+Dialogue: 0,0:02:50.91,0:02:51.73,Default,Raphtalia,0000,0000,0000,,Euh…
+Dialogue: 0,0:02:52.01,0:02:55.61,Default,Lark,0000,0000,0000,,Ce héros est un scélérat\Nde la pire espèce.
+Dialogue: 0,0:02:56.38,0:02:58.56,Default,Lark,0000,0000,0000,,Il escroque, fait chanter,\Nkidnappe,
+Dialogue: 0,0:02:58.83,0:03:02.33,Default,Lark,0000,0000,0000,,et il fait exécuter ceux\Nqu’il n’aime pas par les puissants.
+Dialogue: 0,0:03:02.48,0:03:04.09,Default,Lark,0000,0000,0000,,C’est un démon vivant.
+Dialogue: 0,0:03:05.37,0:03:07.78,Default,Naofumi,0000,0000,0000,,C’est pas complètement faux.
+Dialogue: 0,0:03:07.92,0:03:09.25,Default,Raphtalia,0000,0000,0000,,Naofumi…
+Dialogue: 0,0:03:09.61,0:03:11.60,Default,Lark,0000,0000,0000,,On vient de se rencontrer,
+Dialogue: 0,0:03:12.00,0:03:14.96,Default,Lark,0000,0000,0000,,mais je sais que t’as rien à voir\Navec cette ordure.
+Dialogue: 0,0:03:18.14,0:03:20.57,Default,Lark,0000,0000,0000,,T’es pas obligé\Nde donner ton nom !
+Dialogue: 0,0:03:21.08,0:03:23.43,Default,Lark,0000,0000,0000,,Enchanté, gamin au bouclier.
+Dialogue: 0,0:03:23.62,0:03:27.27,Default,Tellis,0000,0000,0000,,Vous allez aussi à Carmila\Npour augmenter vos niveaux ?
+Dialogue: 0,0:03:27.42,0:03:28.19,Default,Raphtalia,0000,0000,0000,,Oui.
+Dialogue: 0,0:03:28.34,0:03:29.70,Default,Filo,0000,0000,0000,,Eh oui !
+Dialogue: 0,0:03:30.56,0:03:34.69,Default,Lark,0000,0000,0000,,Ça vous dit de le faire ensemble ?\NCe sera plus efficace.
+Dialogue: 0,0:03:34.94,0:03:36.23,Default,Naofumi,0000,0000,0000,,Avec vous ?
+Dialogue: 0,0:03:38.09,0:03:39.16,Default,Homme,0000,0000,0000,,Veuillez m’excuser !
+Dialogue: 0,0:03:40.72,0:03:42.72,Default,Naofumi,0000,0000,0000,,On doit les saluer tous les quatre ?
+Dialogue: 0,0:03:43.11,0:03:47.69,Default,Homme,0000,0000,0000,,Oui, l’équipage sera gonflé à bloc\Nsi les quatre saints ancestraux
+Dialogue: 0,0:03:47.97,0:03:50.45,Default,Homme,0000,0000,0000,,viennent lui adresser la parole.
+Dialogue: 0,0:03:50.71,0:03:51.75,Default,Naofumi,0000,0000,0000,,Ça me va.
+Dialogue: 0,0:03:52.25,0:03:55.36,Italique,Naofumi,0000,0000,0000,,Je vais leur dire\Nqu’ils peuvent utiliser
+Dialogue: 0,0:03:55.50,0:03:58.31,Italique,Naofumi,0000,0000,0000,,les systèmes des autres,\Ns’ils y croient.
+Dialogue: 0,0:04:02.84,0:04:06.44,Default,Itsuki,0000,0000,0000,,Pourquoi tu es le seul\Nà ne pas te sentir mal ?
+Dialogue: 0,0:04:07.05,0:04:09.14,Default,Ren,0000,0000,0000,,C’est grâce à ton bouclier cheaté ?
+Dialogue: 0,0:04:10.46,0:04:13.32,Default,Naofumi,0000,0000,0000,,C’est votre punition\Npour occuper toutes les cabines.
+Dialogue: 0,0:04:13.77,0:04:15.18,Default,Naofumi,0000,0000,0000,,Bref, écoutez-moi.
+Dialogue: 0,0:04:15.46,0:04:19.40,Default,Naofumi,0000,0000,0000,,Concernant les améliorations\Net les autres trucs dont vous parliez…
+Dialogue: 0,0:04:19.55,0:04:21.00,Default,Motoyasu,0000,0000,0000,,Arrête, s’il te plaît.
+Dialogue: 0,0:04:21.78,0:04:24.49,Default,Motoyasu,0000,0000,0000,,Je veux rien entendre\Nde compliqué.
+Dialogue: 0,0:04:24.64,0:04:26.02,Default,Naofumi,0000,0000,0000,,C’est important !
+Dialogue: 0,0:04:26.15,0:04:28.46,Default,Naofumi,0000,0000,0000,,Si vous croyez\Nque ces systèmes existent…
+Dialogue: 0,0:04:28.60,0:04:32.75,Default,Itsuki,0000,0000,0000,,Ne parle pas trop fort,\Nje me sens mal…
+Dialogue: 0,0:04:32.94,0:04:34.75,Default,Naofumi,0000,0000,0000,,Si vous croyez à ces systèmes…
+Dialogue: 0,0:04:49.98,0:04:54.44,Default,Filo,0000,0000,0000,,Mon maître, au menu du jour,\Nce sera du poisson grillé !
+Dialogue: 0,0:04:54.64,0:04:56.68,Default,Naofumi,0000,0000,0000,,Elle sait nager ?
+Dialogue: 0,0:04:56.83,0:04:59.60,Default,Itsuki,0000,0000,0000,,Plus rien ne m’étonne, avec elle.
+Dialogue: 0,0:04:59.74,0:05:01.14,Default,Ren,0000,0000,0000,,Ça pue le poiscaille.
+Dialogue: 0,0:05:02.69,0:05:04.68,Default,Lark,0000,0000,0000,,Salut, gamin au bouclier !
+Dialogue: 0,0:05:05.46,0:05:06.72,Default,Lark,0000,0000,0000,,Qu’est-ce qu’ils ont ?
+Dialogue: 0,0:05:06.87,0:05:08.03,Default,Naofumi,0000,0000,0000,,Tu me veux quoi ?
+Dialogue: 0,0:05:08.48,0:05:10.54,Default,Lark,0000,0000,0000,,Moi, rien. C’est Tellis.
+Dialogue: 0,0:05:10.82,0:05:15.39,Default,Tellis,0000,0000,0000,,Raphtalia m’a dit\Nque tu étais doué en joaillerie.
+Dialogue: 0,0:05:15.63,0:05:17.79,Default,Tellis,0000,0000,0000,,Pourrais-tu me fabriquer un bijou ?
+Dialogue: 0,0:05:17.96,0:05:19.37,Default,Naofumi,0000,0000,0000,,Voilà qui est inattendu.
+Dialogue: 0,0:05:19.48,0:05:21.55,Default,Naofumi,0000,0000,0000,,Ouais, mais j’ai pas de matériaux.
+Dialogue: 0,0:05:21.92,0:05:24.80,Default,Tellis,0000,0000,0000,,Tu peux utiliser celui que tu veux.
+Dialogue: 0,0:05:24.96,0:05:27.21,Default,Tellis,0000,0000,0000,,Et je te paierai, bien entendu.
+Dialogue: 0,0:05:30.26,0:05:32.04,Italique,Naofumi,0000,0000,0000,,C’est de très bonne qualité.
+Dialogue: 0,0:05:32.64,0:05:33.72,Italique,Naofumi,0000,0000,0000,,Ça devrait le faire…
+Dialogue: 0,0:05:33.89,0:05:34.86,Default,Tellis,0000,0000,0000,,Alors ?
+Dialogue: 0,0:05:35.04,0:05:38.24,Default,Naofumi,0000,0000,0000,,Je ferai ça pendant mes pauses,\Nça prendra du temps.
+Dialogue: 0,0:05:38.40,0:05:39.48,Default,Naofumi,0000,0000,0000,,Ça te va ?
+Dialogue: 0,0:05:39.82,0:05:41.15,Default,Tellis,0000,0000,0000,,Oui, merci !
+Dialogue: 0,0:05:41.41,0:05:43.07,Default,Lark,0000,0000,0000,,Tu dois être contente.
+Dialogue: 0,0:05:43.22,0:05:43.98,Default,Tellis,0000,0000,0000,,Très !
+Dialogue: 0,0:05:45.52,0:05:47.85,Default,Lark,0000,0000,0000,,Je compte sur toi,\Ngamin au bouclier !
+Dialogue: 0,0:05:50.04,0:05:52.74,Default,Lark,0000,0000,0000,,La mer s’agite.\NUne tempête se prépare.
+Dialogue: 0,0:05:53.42,0:05:54.52,Default,Naofumi,0000,0000,0000,,Ah bon ?
+Dialogue: 0,0:05:54.70,0:05:58.46,Default,Lark,0000,0000,0000,,Ouais, l’équipage a dit\Nque ça allait secouer, cette nuit.
+Dialogue: 0,0:06:07.42,0:06:09.66,Default,Raphtalia,0000,0000,0000,,Voici donc les îles Carmila ?
+Dialogue: 0,0:06:09.80,0:06:12.84,Default,Filo,0000,0000,0000,,Il fait chaud !\NLe soleil brille de mille feux !
+Dialogue: 0,0:06:12.98,0:06:15.47,Default,Raphtalia,0000,0000,0000,,La tempête d’hier est déjà loin !
+Dialogue: 0,0:06:15.61,0:06:19.94,Italique,Naofumi,0000,0000,0000,,Elle a le mal des transports,\Nmais pas le mal de mer ?
+Dialogue: 0,0:06:21.64,0:06:24.02,Default,Motoyasu,0000,0000,0000,,C’est pas ce que tu crois, Filo…
+Dialogue: 0,0:06:24.22,0:06:26.21,Italique,Naofumi,0000,0000,0000,,Ils ont l’air d’en baver.
+Dialogue: 0,0:06:26.54,0:06:28.63,Default,Habenburg,0000,0000,0000,,Soyez les bienvenus.
+Dialogue: 0,0:06:29.36,0:06:32.77,Default,Habenburg,0000,0000,0000,,L’archipel Carmila\Nest sous ma responsabilité.
+Dialogue: 0,0:06:32.91,0:06:34.62,Default,Habenburg,0000,0000,0000,,Mon nom est Habenburg.
+Dialogue: 0,0:06:34.76,0:06:37.64,Default,Habenburg,0000,0000,0000,,Nobles héros, je vais\Nvous accompagner à l’auberge…
+Dialogue: 0,0:06:39.29,0:06:41.28,Default,Habenburg,0000,0000,0000,,C’est ce que je comptais faire,
+Dialogue: 0,0:06:41.43,0:06:45.80,Default,Habenburg,0000,0000,0000,,mais allons plutôt visiter les lieux,\Nhéros au bouclier.
+Dialogue: 0,0:06:46.96,0:06:50.59,Italique,Naofumi,0000,0000,0000,,L’archipel Carmila est composé\Nde plusieurs petites îles.
+Dialogue: 0,0:06:50.98,0:06:52.93,Italique,Naofumi,0000,0000,0000,,Il est populaire auprès des touristes
+Dialogue: 0,0:06:53.06,0:06:57.39,Italique,Naofumi,0000,0000,0000,,parce que les héros\Ns’y sont entraînés autrefois.
+Dialogue: 0,0:06:58.03,0:06:59.94,Italique,Naofumi,0000,0000,0000,,Ça m’a tout l’air d’un mensonge.
+Dialogue: 0,0:07:00.88,0:07:04.60,Italique,Naofumi,0000,0000,0000,,Les îles en phase d’activation\Nattirent les aventuriers,
+Dialogue: 0,0:07:04.80,0:07:07.04,Italique,Naofumi,0000,0000,0000,,des règles ont donc\Nété mises en place.
+Dialogue: 0,0:07:07.80,0:07:10.70,Default,Naofumi,0000,0000,0000,,« Vous pouvez relier\Nles îles en bateau,
+Dialogue: 0,0:07:10.98,0:07:13.06,Default,Naofumi,0000,0000,0000,,tuer tous les monstres\Nque vous voulez,
+Dialogue: 0,0:07:13.41,0:07:15.83,Default,Naofumi,0000,0000,0000,,mais ne vous immiscez pas\Ndans un combat
+Dialogue: 0,0:07:15.96,0:07:18.22,Default,Naofumi,0000,0000,0000,,pour voler la proie d’un autre. »
+Dialogue: 0,0:07:18.74,0:07:20.60,Default,Naofumi,0000,0000,0000,,On se croirait dans un MMO.
+Dialogue: 0,0:07:20.80,0:07:21.83,Default,Filo,0000,0000,0000,,Un MMO ?
+Dialogue: 0,0:07:21.97,0:07:24.21,Default,Naofumi,0000,0000,0000,,Rien. N’empêche…
+Dialogue: 0,0:07:25.13,0:07:28.76,Default,Naofumi,0000,0000,0000,,c’est une statue\Ndes autochtones de ces îles ?
+Dialogue: 0,0:07:28.95,0:07:32.46,Default,Raphtalia,0000,0000,0000,,Il y a aussi une épigraphe\Nlaissée par les quatre héros.
+Dialogue: 0,0:07:32.60,0:07:33.66,Default,Filo,0000,0000,0000,,C’est ça ?
+Dialogue: 0,0:07:34.42,0:07:35.82,Default,Naofumi,0000,0000,0000,,Une formule magique ?
+Dialogue: 0,0:07:36.71,0:07:39.68,Default,Naofumi,0000,0000,0000,,Source du pouvoir, moi,\Nle héros au bouclier, je t’ordonne
+Dialogue: 0,0:07:39.83,0:07:43.92,Default,Naofumi,0000,0000,0000,,de déchiffrer le passé et d’augmenter\Nles capacités de ma cible.
+Dialogue: 0,0:07:44.70,0:07:45.99,Default,Naofumi,0000,0000,0000,,Zweit Aura !
+Dialogue: 0,0:07:48.08,0:07:49.94,Default,Filo,0000,0000,0000,,Je me sens plus forte.
+Dialogue: 0,0:07:57.45,0:07:58.47,Default,Filo,0000,0000,0000,,J’ai géré !
+Dialogue: 0,0:07:58.62,0:08:01.00,Default,Naofumi,0000,0000,0000,,Cette épigraphe\Nvient des anciens héros ?
+Dialogue: 0,0:08:01.52,0:08:03.57,Default,Naofumi,0000,0000,0000,,La légende disait donc vrai ?
+Dialogue: 0,0:08:03.89,0:08:06.17,Default,Lark,0000,0000,0000,,Hé ! Gamin au bouclier !
+Dialogue: 0,0:08:06.72,0:08:10.98,Default,Lark,0000,0000,0000,,La petite Filo saute sacrément haut !\NOn a pu vous retrouver grâce à elle.
+Dialogue: 0,0:08:12.52,0:08:16.43,Default,Lark,0000,0000,0000,,Pourquoi t’es parti sans un au revoir ?\NCe que tu peux être froid !
+Dialogue: 0,0:08:16.60,0:08:18.68,Default,Naofumi,0000,0000,0000,,Parce que c’était pas nécessaire.
+Dialogue: 0,0:08:18.96,0:08:20.99,Default,Lark,0000,0000,0000,,Un ami rend la route moins longue.
+Dialogue: 0,0:08:21.13,0:08:24.62,Default,Lark,0000,0000,0000,,Et tu m’as toujours pas dit\Nsi tu voulais faire équipe avec nous.
+Dialogue: 0,0:08:24.76,0:08:26.98,Default,Tellis,0000,0000,0000,,On vient tout juste d’arriver ici,
+Dialogue: 0,0:08:27.28,0:08:31.40,Default,Tellis,0000,0000,0000,,donc on pourrait faire équipe\Naprès avoir chacun pris nos marques.
+Dialogue: 0,0:08:31.58,0:08:35.08,Italique,Naofumi,0000,0000,0000,,Ils ont l’air de savoir se battre,\Nça pourrait être sympa.
+Dialogue: 0,0:08:35.59,0:08:39.12,Default,Naofumi,0000,0000,0000,,D’accord, mais ne nous gênez pas,\Nsinon on vous laissera.
+Dialogue: 0,0:08:40.62,0:08:42.46,Default,Lark,0000,0000,0000,,J’allais dire la même chose.
+Dialogue: 0,0:08:42.75,0:08:45.58,Default,Lark,0000,0000,0000,,Grimpez bien vos niveaux\Navant qu’on se retrouve !
+Dialogue: 0,0:08:46.89,0:08:48.40,Default,Raphtalia,0000,0000,0000,,Je suis assez surprise.
+Dialogue: 0,0:08:49.13,0:08:52.70,Default,Raphtalia,0000,0000,0000,,Je pensais que\Ntu ne serais pas à l’aise avec Lark.
+Dialogue: 0,0:08:52.83,0:08:56.33,Default,Naofumi,0000,0000,0000,,Pas vraiment, mais il fait les choses\Nun peu trop à son rythme.
+Dialogue: 0,0:08:58.10,0:08:59.17,Default,Naofumi,0000,0000,0000,,C’est l’après-midi.
+Dialogue: 0,0:08:59.36,0:09:01.90,Default,Naofumi,0000,0000,0000,,On a pas beaucoup de temps,\Nalors au boulot.
+Dialogue: 0,0:09:02.06,0:09:03.31,Default,Raph/Filo,0000,0000,0000,,D’accord !
+Dialogue: 0,0:09:12.37,0:09:15.60,Default,Naofumi,0000,0000,0000,,Ils rapportent beaucoup de points\Nalors qu’un coup les abat.
+Dialogue: 0,0:09:16.14,0:09:18.59,Default,Naofumi,0000,0000,0000,,En plus, y en a la masse.
+Dialogue: 0,0:09:27.11,0:09:30.02,Default,Raphtalia,0000,0000,0000,,Ils sont si faibles que c’est dur\Nde rester motivée.
+Dialogue: 0,0:09:31.29,0:09:32.34,Default,Raphtalia,0000,0000,0000,,Un problème ?
+Dialogue: 0,0:09:33.01,0:09:34.98,Default,Naofumi,0000,0000,0000,,Ça rapporte plus aucun point.
+Dialogue: 0,0:09:37.47,0:09:39.10,Default,Itsuki,0000,0000,0000,,C’était vous ?
+Dialogue: 0,0:09:41.62,0:09:42.76,Default,Naofumi,0000,0000,0000,,Itsuki !
+Dialogue: 0,0:09:42.96,0:09:44.60,Default,Motoyasu,0000,0000,0000,,Y a plus de points…
+Dialogue: 0,0:09:46.41,0:09:48.60,Default,Ren,0000,0000,0000,,Qu’est-ce que vous faites ici ?
+Dialogue: 0,0:09:48.96,0:09:51.36,Default,Ren,0000,0000,0000,,Mes points n’augmentent plus\Nà cause de vous.
+Dialogue: 0,0:09:51.72,0:09:53.18,Default,Ren,0000,0000,0000,,Allez ailleurs.
+Dialogue: 0,0:09:53.32,0:09:55.30,Default,Motoyasu,0000,0000,0000,,Pardon ? Toi, t’as qu’à bouger !
+Dialogue: 0,0:09:55.44,0:09:57.57,Default,Itsuki,0000,0000,0000,,Ça vaut pour toi aussi, Motoyasu.
+Dialogue: 0,0:09:57.76,0:10:00.05,Default,Itsuki,0000,0000,0000,,J’étais le premier arrivé !
+Dialogue: 0,0:10:00.18,0:10:02.03,TiretsDefault,Motoyasu / Itsuki,0233,0000,0000,,– Non, c’était moi !\N– Faux !
+Dialogue: 0,0:10:02.19,0:10:03.17,Default,Motoyasu,0000,0000,0000,,C’était moi !
+Dialogue: 0,0:10:03.31,0:10:05.97,Default,Naofumi,0000,0000,0000,,Ils m’insupportent. Partons.
+Dialogue: 0,0:10:18.84,0:10:21.22,Default,Filo,0000,0000,0000,,Le coup de grâce !
+Dialogue: 0,0:10:26.96,0:10:29.69,Default,Naofumi,0000,0000,0000,,Un boss peut donner\Nautant de points ?
+Dialogue: 0,0:10:29.96,0:10:34.04,Default,Filo,0000,0000,0000,,J’adore me battre,\Ndonc je préfère cette île !
+Dialogue: 0,0:10:34.20,0:10:35.44,Default,Raphtalia,0000,0000,0000,,Naofumi…
+Dialogue: 0,0:10:36.12,0:10:38.56,Default,Raphtalia,0000,0000,0000,,Je pense qu’elle ne va plus\Ntenir longtemps.
+Dialogue: 0,0:10:38.72,0:10:40.05,Default,Naofumi,0000,0000,0000,,C’est arrivé quand ?
+Dialogue: 0,0:10:40.76,0:10:44.03,Default,Raphtalia,0000,0000,0000,,Je crois qu’elle n’arrive pas\Nà suivre ma progression.
+Dialogue: 0,0:10:44.34,0:10:45.92,Default,Naofumi,0000,0000,0000,,C’est pareil pour Filo ?
+Dialogue: 0,0:10:47.48,0:10:51.50,Default,Naofumi,0000,0000,0000,,Faudra acheter de nouvelles armes\Nau patron avant la prochaine vague.
+Dialogue: 0,0:10:51.95,0:10:52.86,Default,Raphtalia,0000,0000,0000,,La vague…
+Dialogue: 0,0:10:53.48,0:10:55.92,Default,Naofumi,0000,0000,0000,,On a encore le temps.
+Dialogue: 0,0:10:56.19,0:10:59.05,Default,Naofumi,0000,0000,0000,,Bon, est-ce qu’il a laissé\Ndes objets ?
+Dialogue: 0,0:11:00.48,0:11:01.42,SignNoteS,sign,0000,0000,0000,,MONSTRE
+Dialogue: 0,0:11:01.64,0:11:03.18,SignNoteS,sign,0000,0000,0000,,CALMADOG
+Dialogue: 0,0:11:11.28,0:11:14.27,Default,Naofumi,0000,0000,0000,,Ça devrait le faire pour l’instant.
+Dialogue: 0,0:11:14.85,0:11:16.16,Default,Raphtalia,0000,0000,0000,,Merci beaucoup.
+Dialogue: 0,0:11:16.29,0:11:18.53,Default,Filo,0000,0000,0000,,Merci, mon maître !
+Dialogue: 0,0:11:18.90,0:11:20.68,Default,Raphtalia,0000,0000,0000,,Le soleil se couche.
+Dialogue: 0,0:11:21.17,0:11:22.68,Default,Raphtalia,0000,0000,0000,,On rentre ?
+Dialogue: 0,0:11:22.86,0:11:24.96,Default,Naofumi,0000,0000,0000,,Non, continuons encore un peu.
+Dialogue: 0,0:11:29.44,0:11:33.17,Default,Naofumi,0000,0000,0000,,Les monstres laissent\Nde meilleurs objets la nuit,
+Dialogue: 0,0:11:33.56,0:11:35.43,Default,Naofumi,0000,0000,0000,,même s’ils sont plus puissants.
+Dialogue: 0,0:11:35.93,0:11:39.83,Default,Raphtalia,0000,0000,0000,,On est habitués à se battre la nuit,\Ndonc ça ira, à ce niveau.
+Dialogue: 0,0:11:40.14,0:11:41.50,Default,Raphtalia,0000,0000,0000,,Ce qui m’inquiète…
+Dialogue: 0,0:11:42.98,0:11:46.95,Default,Raphtalia,0000,0000,0000,,Naofumi, tu es fatigué,\Nn’est-ce pas ?
+Dialogue: 0,0:11:47.72,0:11:49.13,Default,Naofumi,0000,0000,0000,,Tu es très observatrice.
+Dialogue: 0,0:11:49.29,0:11:53.06,Default,Naofumi,0000,0000,0000,,La malédiction du Sacrifice de sang\Nm’affecte encore un peu.
+Dialogue: 0,0:11:55.06,0:11:56.59,Default,Naofumi,0000,0000,0000,,Ne tire pas cette tête.
+Dialogue: 0,0:11:56.88,0:12:00.21,Default,Naofumi,0000,0000,0000,,Je me force pas,\Net les ennemis sont pas très puissants.
+Dialogue: 0,0:12:10.98,0:12:13.36,Default,Lark,0000,0000,0000,,Tu étais là, gamin ?
+Dialogue: 0,0:12:13.95,0:12:16.27,Default,Raphtalia,0000,0000,0000,,Que faites-vous ici, vous deux ?
+Dialogue: 0,0:12:16.41,0:12:20.39,Default,Tellis,0000,0000,0000,,Le batelier se faisait un sang d’encre\Ncar vous ne reveniez pas.
+Dialogue: 0,0:12:20.52,0:12:22.82,Default,Naofumi,0000,0000,0000,,Vous êtes venus nous chercher ?
+Dialogue: 0,0:12:22.99,0:12:25.97,Default,Naofumi,0000,0000,0000,,C’est pas rare\Nque des aventuriers meurent.
+Dialogue: 0,0:12:26.38,0:12:28.17,Default,Lark,0000,0000,0000,,Comment on pourrait te laisser ?
+Dialogue: 0,0:12:28.32,0:12:31.42,Default,Lark,0000,0000,0000,,Je pourrais pas pioncer\Nsi un copain meurt !
+Dialogue: 0,0:12:31.83,0:12:33.10,Default,Naofumi,0000,0000,0000,,Un copain ?
+Dialogue: 0,0:12:33.30,0:12:34.10,Default,Lark,0000,0000,0000,,Bah oui.
+Dialogue: 0,0:12:34.43,0:12:37.42,Default,Lark,0000,0000,0000,,Tu vas pas me dire\Nle contraire, si ?
+Dialogue: 0,0:12:37.56,0:12:38.54,Default,Naofumi,0000,0000,0000,,Non…
+Dialogue: 0,0:12:38.77,0:12:41.06,Default,Tellis,0000,0000,0000,,On est ici que depuis un jour.
+Dialogue: 0,0:12:41.22,0:12:45.24,Default,Tellis,0000,0000,0000,,Je comprends ton empressement,\Nmais ça suffit pour ce soir, non ?
+Dialogue: 0,0:12:45.64,0:12:48.14,Default,Raphtalia,0000,0000,0000,,Je suis du même avis que Tellis.
+Dialogue: 0,0:12:48.28,0:12:49.44,Default,Naofumi,0000,0000,0000,,Raphtalia…
+Dialogue: 0,0:12:50.29,0:12:52.10,Default,Naofumi,0000,0000,0000,,D’accord, rentrons.
+Dialogue: 0,0:12:52.25,0:12:53.36,Default,Lark,0000,0000,0000,,C’est décidé.
+Dialogue: 0,0:12:53.87,0:12:54.82,Default,Lark,0000,0000,0000,,Tu sais quoi ?
+Dialogue: 0,0:12:55.56,0:12:57.04,Default,Lark,0000,0000,0000,,On va boire un verre !
+Dialogue: 0,0:13:04.24,0:13:07.54,Default,Lark,0000,0000,0000,,Trinquons à votre retour sans bobo !\NSanté !
+Dialogue: 0,0:13:11.82,0:13:13.39,Default,Lark,0000,0000,0000,,Patron, remettez-en une !
+Dialogue: 0,0:13:13.52,0:13:14.27,Default,Homme,0000,0000,0000,,Ça arrive !
+Dialogue: 0,0:14:13.48,0:14:15.21,Default,Myne,0000,0000,0000,,Motoyasu !
+Dialogue: 0,0:14:16.67,0:14:18.96,Default,Naofumi,0000,0000,0000,,On fait de l’alcool avec ça ?
+Dialogue: 0,0:14:19.17,0:14:21.91,Default,Lark,0000,0000,0000,,Il faut en diluer un\Ndans un tonneau d’eau
+Dialogue: 0,0:14:22.05,0:14:23.59,Default,Lark,0000,0000,0000,,pour que ce soit buvable.
+Dialogue: 0,0:14:23.73,0:14:25.59,Default,Naofumi,0000,0000,0000,,C’est bon à manger comme ça.
+Dialogue: 0,0:14:25.72,0:14:28.10,Default,Lark,0000,0000,0000,,On peut dire\Nque tu tiens bien l’alcool.
+Dialogue: 0,0:14:35.27,0:14:39.03,Italique,Naofumi,0000,0000,0000,,Je pensais pas pouvoir boire\Net m’amuser comme ça un jour.
+Dialogue: 0,0:14:41.07,0:14:42.52,Default,Tellis,0000,0000,0000,,Je compte sur vous.
+Dialogue: 0,0:14:42.75,0:14:43.85,Default,Raphtalia,0000,0000,0000,,Nous aussi.
+Dialogue: 0,0:14:44.01,0:14:44.89,Default,Naofumi,0000,0000,0000,,Tellis,
+Dialogue: 0,0:14:45.36,0:14:47.13,Default,Naofumi,0000,0000,0000,,j’ai ce que tu m’as demandé.
+Dialogue: 0,0:14:48.70,0:14:50.11,Default,Tellis,0000,0000,0000,,Merci !
+Dialogue: 0,0:14:50.34,0:14:53.87,Default,Naofumi,0000,0000,0000,,C’est rare, les étoiles de feu.\NJe suis surpris que tu en aies.
+Dialogue: 0,0:14:54.32,0:14:58.60,Default,Naofumi,0000,0000,0000,,J’ai aussi utilisé de l’orichalque\Nque j’ai récupéré d’un monstre…
+Dialogue: 0,0:15:03.68,0:15:04.94,Default,Tellis,0000,0000,0000,,Le joyau…
+Dialogue: 0,0:15:05.84,0:15:08.26,Default,Tellis,0000,0000,0000,,La pierre est remplie de joie.
+Dialogue: 0,0:15:08.54,0:15:10.97,Default,Tellis,0000,0000,0000,,Je ne savais pas\Nque tu travaillais si bien.
+Dialogue: 0,0:15:12.33,0:15:13.72,Default,Lark,0000,0000,0000,,Y a pas de quoi pleurer.
+Dialogue: 0,0:15:13.86,0:15:15.56,Default,Tellis,0000,0000,0000,,Tu ne comprends rien !
+Dialogue: 0,0:15:15.70,0:15:19.08,Default,Tellis,0000,0000,0000,,C’est comme si elle allait\Nme faire découvrir un nouveau monde !
+Dialogue: 0,0:15:19.48,0:15:20.27,Default,Lark,0000,0000,0000,,D’accord…
+Dialogue: 0,0:15:20.78,0:15:23.59,Default,Naofumi,0000,0000,0000,,Je suis ravi que ça te plaise.
+Dialogue: 0,0:15:24.18,0:15:26.52,Default,Naofumi,0000,0000,0000,,Concernant le paiement…
+Dialogue: 0,0:15:29.24,0:15:31.03,Default,Naofumi,0000,0000,0000,,Hé, mais c’est…
+Dialogue: 0,0:15:31.35,0:15:35.01,Default,Tellis,0000,0000,0000,,C’est loin d’être assez,\Noui, je sais !
+Dialogue: 0,0:15:35.14,0:15:37.91,Default,Tellis,0000,0000,0000,,Lark, sors tout ton argent !
+Dialogue: 0,0:15:38.90,0:15:40.98,Default,Tellis,0000,0000,0000,,Ne discute pas, sors-le vite !
+Dialogue: 0,0:15:41.93,0:15:45.44,Default,Naofumi,0000,0000,0000,,Tu me paieras en plusieurs fois.\NAllons monter nos niveaux.
+Dialogue: 0,0:15:47.26,0:15:49.88,Default,Lark,0000,0000,0000,,Vos niveaux sont assez hauts.
+Dialogue: 0,0:15:50.35,0:15:53.89,Default,Lark,0000,0000,0000,,Tellis est niveau 52, et moi, 56.
+Dialogue: 0,0:15:54.05,0:15:55.60,Italique,Naofumi,0000,0000,0000,,Ils ont monté en classe.
+Dialogue: 0,0:15:56.00,0:15:58.35,Italique,Naofumi,0000,0000,0000,,Ce sont pas de simples aventuriers.
+Dialogue: 0,0:16:02.07,0:16:04.16,Default,Naofumi,0000,0000,0000,,J’aimerais parler stratégie…
+Dialogue: 0,0:16:08.05,0:16:10.32,Default,Lark,0000,0000,0000,,On peut le faire en combattant !
+Dialogue: 0,0:16:13.18,0:16:14.58,Default,Lark,0000,0000,0000,,C’est ça, ton arme ?
+Dialogue: 0,0:16:14.84,0:16:16.72,Default,Lark,0000,0000,0000,,Tu es à fond dans ton rôle !
+Dialogue: 0,0:16:16.87,0:16:17.85,Default,Naofumi,0000,0000,0000,,C’est ça, ouais.
+Dialogue: 0,0:16:18.00,0:16:19.59,Default,Naofumi,0000,0000,0000,,Raphtalia ! Filo !
+Dialogue: 0,0:16:26.39,0:16:28.88,Default,Tellis,0000,0000,0000,,Lark s’amuse comme un fou.
+Dialogue: 0,0:16:30.00,0:16:32.04,Default,Tellis,0000,0000,0000,,Pouvoir de la pierre précieuse.
+Dialogue: 0,0:16:32.39,0:16:34.59,Default,Tellis,0000,0000,0000,,Écoute ma supplique\Net manifeste-toi.
+Dialogue: 0,0:16:35.22,0:16:37.60,Default,Tellis,0000,0000,0000,,Je me nomme Tellis Alexandright.
+Dialogue: 0,0:16:37.98,0:16:39.13,Default,Tellis,0000,0000,0000,,Hardis camarades,
+Dialogue: 0,0:16:39.27,0:16:41.89,Default,Tellis,0000,0000,0000,,frappez cette créature\Net anéantissez-la !
+Dialogue: 0,0:16:42.18,0:16:44.39,Default,Tellis,0000,0000,0000,,Flammes écarlates\Ndu joyau étincelant !
+Dialogue: 0,0:16:50.52,0:16:52.43,Default,Raphtalia,0000,0000,0000,,Cette incantation m’était inconnue.
+Dialogue: 0,0:16:53.12,0:16:54.11,Default,Naofumi,0000,0000,0000,,Raphtalia !
+Dialogue: 0,0:16:54.72,0:16:55.67,Default,Raphtalia,0000,0000,0000,,Oui !
+Dialogue: 0,0:16:58.15,0:17:00.53,Default,Tellis,0000,0000,0000,,Je ne m’attendais pas\Nà tant de puissance.
+Dialogue: 0,0:17:09.42,0:17:13.16,Default,Naofumi,0000,0000,0000,,C’est plus dur de prendre\Ndes niveaux au-delà de 70.
+Dialogue: 0,0:17:13.31,0:17:15.93,Default,Lark,0000,0000,0000,,Cherchons des gros poissons, alors.
+Dialogue: 0,0:17:18.70,0:17:22.52,Default,Lark,0000,0000,0000,,Le boss passe encore,\Nmais y a trop de petits autour de lui.
+Dialogue: 0,0:17:22.73,0:17:25.88,Default,Naofumi,0000,0000,0000,,Laisse-moi m’en charger.\NJe vais les rassembler.
+Dialogue: 0,0:17:26.93,0:17:28.76,Default,Tellis,0000,0000,0000,,Je m’occuperai du reste.
+Dialogue: 0,0:17:28.92,0:17:31.50,Default,Tellis,0000,0000,0000,,Lark, Raphtalia,\Nvous attaquerez le boss.
+Dialogue: 0,0:17:31.66,0:17:32.80,Default,Raphtalia,0000,0000,0000,,Compris.
+Dialogue: 0,0:17:33.10,0:17:35.41,Default,Naofumi,0000,0000,0000,,Bon, c’est parti !
+Dialogue: 0,0:17:37.61,0:17:39.12,Default,Naofumi,0000,0000,0000,,Que votre haine soit attisée !
+Dialogue: 0,0:17:45.23,0:17:46.13,Default,Naofumi,0000,0000,0000,,Tellis !
+Dialogue: 0,0:17:47.06,0:17:49.04,Default,Tellis,0000,0000,0000,,Pouvoir de la pierre précieuse.
+Dialogue: 0,0:17:49.23,0:17:51.60,Default,Tellis,0000,0000,0000,,Écoute ma supplique\Net manifeste-toi.
+Dialogue: 0,0:17:52.31,0:17:54.50,Default,Tellis,0000,0000,0000,,Flammes écarlates\Ndu joyau étincelant !
+Dialogue: 0,0:18:02.37,0:18:03.79,Default,Filo,0000,0000,0000,,Mon maître !
+Dialogue: 0,0:18:04.06,0:18:05.27,Default,Lark,0000,0000,0000,,Te fais pas de bile.
+Dialogue: 0,0:18:09.36,0:18:12.20,Italique,Naofumi,0000,0000,0000,,Je suis dans le feu,\Nmais j’ai pas chaud…
+Dialogue: 0,0:18:17.63,0:18:21.87,Italique,Naofumi,0000,0000,0000,,Non seulement je suis pas blessé,\Nmais ça soigne ma malédiction !
+Dialogue: 0,0:18:23.48,0:18:24.99,Default,Naofumi,0000,0000,0000,,Il reste plus que lui !
+Dialogue: 0,0:18:25.19,0:18:25.90,Default,Raphtalia,0000,0000,0000,,Oui !
+Dialogue: 0,0:18:26.04,0:18:27.08,Default,Lark,0000,0000,0000,,On s’en charge !
+Dialogue: 0,0:18:30.28,0:18:32.21,Default,Filo,0000,0000,0000,,Mon maître, tu vas bien ?
+Dialogue: 0,0:18:32.40,0:18:35.00,Default,Naofumi,0000,0000,0000,,Ouais.\NCe sort était vraiment étrange,
+Dialogue: 0,0:18:35.44,0:18:37.14,Default,Naofumi,0000,0000,0000,,j’ai aucune brûlure nulle part.
+Dialogue: 0,0:18:37.37,0:18:40.34,Default,Raphtalia,0000,0000,0000,,Je n’avais jamais entendu\Ncette incantation.
+Dialogue: 0,0:18:40.64,0:18:43.35,Default,Naofumi,0000,0000,0000,,Il y a plein\Nde sorts différents, ici.
+Dialogue: 0,0:18:44.54,0:18:47.20,Default,Naofumi,0000,0000,0000,,Hé ! Partageons-nous les objets !
+Dialogue: 0,0:18:47.33,0:18:48.18,Default,Lark,0000,0000,0000,,Ça marche !
+Dialogue: 0,0:18:48.53,0:18:49.81,Default,Lark,0000,0000,0000,,Qu’est-ce qu’on a ?
+Dialogue: 0,0:18:50.00,0:18:51.98,Default,Naofumi,0000,0000,0000,,Des trucs un peu bizarres.
+Dialogue: 0,0:18:52.35,0:18:53.18,Default,Lark,0000,0000,0000,,Ah bon ?
+Dialogue: 0,0:18:53.32,0:18:54.53,Default,Naofumi,0000,0000,0000,,Regarde.
+Dialogue: 0,0:18:55.34,0:18:56.48,Default,Lark,0000,0000,0000,,C’est quoi, ça ?
+Dialogue: 0,0:18:58.86,0:19:01.88,Default,Raphtalia,0000,0000,0000,,On a pris plein de niveaux\Ngrâce à vous.
+Dialogue: 0,0:19:02.02,0:19:03.20,Default,Filo,0000,0000,0000,,C’était amusant !
+Dialogue: 0,0:19:03.56,0:19:05.41,Default,Tellis,0000,0000,0000,,C’est pareil pour nous.
+Dialogue: 0,0:19:05.58,0:19:07.61,Default,Naofumi,0000,0000,0000,,On recommence demain ?
+Dialogue: 0,0:19:09.14,0:19:10.92,Default,Lark,0000,0000,0000,,On fera le reste à notre rythme.
+Dialogue: 0,0:19:11.72,0:19:12.61,Default,Naofumi,0000,0000,0000,,OK…
+Dialogue: 0,0:19:12.75,0:19:14.52,Default,Lark,0000,0000,0000,,À plus, gamin au bouclier !
+Dialogue: 0,0:19:14.66,0:19:16.03,Default,Tellis,0000,0000,0000,,Merci pour aujourd’hui !
+Dialogue: 0,0:19:16.17,0:19:18.45,Default,Raphtalia,0000,0000,0000,,Merci à vous aussi !
+Dialogue: 0,0:19:18.58,0:19:19.63,Default,Filo,0000,0000,0000,,À bientôt !
+Dialogue: 0,0:19:20.64,0:19:23.82,Default,Raphtalia,0000,0000,0000,,Je ne pensais pas\Nque tu les inviterais.
+Dialogue: 0,0:19:23.96,0:19:25.30,Default,Naofumi,0000,0000,0000,,Je me suis pris un vent.
+Dialogue: 0,0:19:26.02,0:19:30.22,Italique,Naofumi,0000,0000,0000,,Je leur demanderai peut-être\Nde rejoindre mon groupe à la fin.
+Dialogue: 0,0:19:30.76,0:19:33.02,Default,Naofumi,0000,0000,0000,,On a bien bossé. Demain, repos !
+Dialogue: 0,0:19:33.17,0:19:34.36,Default,Filo,0000,0000,0000,,Youpi !
+Dialogue: 0,0:19:34.50,0:19:36.74,Default,Raphtalia,0000,0000,0000,,Personnellement, peu m’importe,
+Dialogue: 0,0:19:37.24,0:19:40.05,Default,Raphtalia,0000,0000,0000,,mais tu as besoin\Nde faire une pause.
+Dialogue: 0,0:19:44.48,0:19:45.88,Default,Filo,0000,0000,0000,,Mon maître !
+Dialogue: 0,0:19:46.92,0:19:48.39,Default,Filo,0000,0000,0000,,J’ai trouvé une île !
+Dialogue: 0,0:19:48.66,0:19:50.62,Default,Naofumi,0000,0000,0000,,Y en a partout, dans le coin.
+Dialogue: 0,0:19:50.76,0:19:52.00,Default,Filo,0000,0000,0000,,Non, pas celles-là.
+Dialogue: 0,0:19:52.15,0:19:55.81,Default,Filo,0000,0000,0000,,J’ai trouvé une île\Navec une lumière rouge sous la mer.
+Dialogue: 0,0:19:55.97,0:19:57.69,Default,Naofumi,0000,0000,0000,,Une île sous la mer ?
+Dialogue: 0,0:19:57.85,0:20:01.17,Default,Filo,0000,0000,0000,,Il y a même\Nun grand bâtiment en pierre !
+Dialogue: 0,0:20:01.44,0:20:03.98,Default,Naofumi,0000,0000,0000,,On commence\Nà ne plus monter de niveaux,
+Dialogue: 0,0:20:04.17,0:20:06.15,Default,Naofumi,0000,0000,0000,,ça pourrait nous changer les idées.
+Dialogue: 0,0:20:09.86,0:20:11.90,Default,Raphtalia,0000,0000,0000,,Euh, Naofumi…
+Dialogue: 0,0:20:15.60,0:20:17.39,Default,Raphtalia,0000,0000,0000,,Est-ce que ça me va ?
+Dialogue: 0,0:20:17.77,0:20:21.38,Italique,Naofumi,0000,0000,0000,,Ça ira, même si de l’eau\Nentre dans la combinaison.
+Dialogue: 0,0:20:22.40,0:20:23.53,Default,Naofumi,0000,0000,0000,,C’est parfait !
+Dialogue: 0,0:20:25.03,0:20:26.62,Default,Naofumi,0000,0000,0000,,Allons-y, Raphtalia !
+Dialogue: 0,0:20:26.94,0:20:27.86,Default,Raphtalia,0000,0000,0000,,D’accord !
+Dialogue: 0,0:20:39.50,0:20:43.84,Italique,Naofumi,0000,0000,0000,,C’est dingue, j’arrive encore à respirer\Nalors que ça fait 10 minutes.
+Dialogue: 0,0:20:45.83,0:20:47.82,Italique,Naofumi,0000,0000,0000,,C’est en très bon état,
+Dialogue: 0,0:20:48.14,0:20:50.50,Italique,Naofumi,0000,0000,0000,,mais je vois pas comment y entrer.
+Dialogue: 0,0:20:53.52,0:20:56.60,Italique,Naofumi,0000,0000,0000,,Impossible d’ouvrir\Ncette porte sous l’eau…
+Dialogue: 0,0:21:03.08,0:21:04.66,Italique,Naofumi,0000,0000,0000,,Y a de l’air à l’intérieur !
+Dialogue: 0,0:21:13.40,0:21:15.71,Default,Filo,0000,0000,0000,,J’y vois rien, il fait trop noir !
+Dialogue: 0,0:21:16.06,0:21:17.01,Default,Naofumi,0000,0000,0000,,Raphtalia.
+Dialogue: 0,0:21:17.16,0:21:17.79,Default,Raphtalia,0000,0000,0000,,Oui.
+Dialogue: 0,0:21:18.96,0:21:20.11,Default,Raphtalia,0000,0000,0000,,Fast Light.
+Dialogue: 0,0:21:29.56,0:21:32.46,Default,Naofumi,0000,0000,0000,,Un sablier du dragon ici ?
+Dialogue: 0,0:21:32.68,0:21:36.97,Default,Raphtalia,0000,0000,0000,,Il ressemble bien à celui\Nqui est à la cathédrale de la capitale.
+Dialogue: 0,0:21:37.45,0:21:38.63,Default,Filo,0000,0000,0000,,Mon maître ?
+Dialogue: 0,0:21:38.77,0:21:41.34,Default,Naofumi,0000,0000,0000,,Des vagues se produisent\Nlà où il y en a.
+Dialogue: 0,0:21:42.23,0:21:45.10,Default,Raphtalia,0000,0000,0000,,Si une vague arrive ici,\Nles gens des îles vont…
+Dialogue: 0,0:21:45.27,0:21:48.48,Default,Naofumi,0000,0000,0000,,Calme-toi, on sait pas encore\Ns’il va y en avoir une.
+Dialogue: 0,0:21:48.60,0:21:49.34,Default,Raphtalia,0000,0000,0000,,C’est vrai…
+Dialogue: 0,0:21:58.02,0:21:59.90,Default,Naofumi,0000,0000,0000,,Deux jours seulement…
+Dialogue: 0,0:22:00.88,0:22:02.64,Default,Naofumi,0000,0000,0000,,avant la prochaine vague ?
+Dialogue: 0,0:23:36.30,0:23:40.10,TitreN,sign,0000,0000,0000,,{\fad(200,0)}LES GARDIENS D’UN AUTRE MONDE
+

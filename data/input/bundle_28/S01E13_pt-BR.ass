@@ -1,0 +1,291 @@
+[Script Info]
+Title: [Erai-raws] Português (Brasil)
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: main,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0040,0040,0015,1
+Style: flashback,Trebuchet MS,22,&H00FBFBFE,&H000000FF,&H005C0718,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,0
+Style: sign_81788_789_Walking_Over_Cor,Times New Roman,20,&H00F3F4F2,&H000000FF,&H000A0A09,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0200,1
+Style: sign_7295_24_Soul_Soothing_Po,Trebuchet MS,12,&H00E4E7E7,&H000000FF,&H00898989,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0030,0030,0175,1
+Style: sign_3947_14_O_Diabo_de_Escud,Times New Roman,19,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0071,0393,0060,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:05.98,0:00:07.23,main,Melt,0000,0000,0000,,Então volte para a capital—
+Dialogue: 0,0:00:11.18,0:00:13.03,main,N,0000,0000,0000,,Mas que diabos está fazendo?!
+Dialogue: 0,0:00:13.03,0:00:16.37,main,SoldierA,0000,0000,0000,,Maldito! Como ousa pegar a\Nprincesa Melty de refém?!
+Dialogue: 0,0:00:16.70,0:00:18.12,main,N,0000,0000,0000,,Refém?
+Dialogue: 0,0:00:18.12,0:00:21.29,main,SoldierA,0000,0000,0000,,Companheiros! A justiça\Nestá do nosso lado!
+Dialogue: 0,0:00:21.29,0:00:23.76,main,SoldierA,0000,0000,0000,,Acabem com o Diabo de Escudo!
+Dialogue: 0,0:00:24.95,0:00:27.33,main,N,0000,0000,0000,,Resolveram me tratar como diabo agora?
+Dialogue: 0,0:00:27.90,0:00:29.33,main,N,0000,0000,0000,,Raphtalia! Filo!
+Dialogue: 0,0:00:58.71,0:01:00.04,main,Cap,0000,0000,0000,,R-Recuar!
+Dialogue: 0,0:01:01.56,0:01:06.25,main,All,0000,0000,0000,,Oh, não! Fujam!
+Dialogue: 0,0:01:05.11,0:01:06.25,top,F,0000,0000,0000,,Devemos segui-los?
+Dialogue: 0,0:01:06.25,0:01:07.08,main,N,0000,0000,0000,,Não.
+Dialogue: 0,0:01:08.59,0:01:10.96,main,R,0000,0000,0000,,Você tá bem, Mel-san?
+Dialogue: 0,0:02:44.60,0:02:48.81,sign_3947_14_O_Diabo_de_Escud,,0000,0000,0000,,{\fad(486,768)}O Diabo de Escudo
+Dialogue: 0,0:04:04.08,0:04:05.46,main,F,0000,0000,0000,,Mel-chan...
+Dialogue: 0,0:04:07.63,0:04:09.00,main,R,0000,0000,0000,,Naofumi-sama...
+Dialogue: 0,0:04:09.50,0:04:11.05,main,N,0000,0000,0000,,Como foi?
+Dialogue: 0,0:04:11.42,0:04:15.27,main,R,0000,0000,0000,,A versão errada das imagens\Nespalhou-se pelas cidades e vilarejos.
+Dialogue: 0,0:04:15.76,0:04:18.25,main,R,0000,0000,0000,,Entrar nelas seria muito arriscado.
+Dialogue: 0,0:04:18.25,0:04:19.40,main,N,0000,0000,0000,,Entendi.
+Dialogue: 0,0:04:20.81,0:04:22.11,main,R,0000,0000,0000,,Isso é...
+Dialogue: 0,0:04:24.60,0:04:28.34,flashback,N,0000,0000,0000,,Por que você tentou matar a\Nsegunda princesa na nossa frente?
+Dialogue: 0,0:04:31.95,0:04:32.99,flashback,N,0000,0000,0000,,Responda!
+Dialogue: 0,0:04:33.29,0:04:35.96,flashback,SolA,0000,0000,0000,,Não tenho nada a dizer para o diabo!
+Dialogue: 0,0:04:41.42,0:04:43.92,flashback,R,0000,0000,0000,,Este é o rosário da Igreja dos Três Heróis.
+Dialogue: 0,0:04:43.92,0:04:45.30,flashback,N,0000,0000,0000,,A Igreja dos Três Heróis?
+Dialogue: 0,0:04:45.63,0:04:50.01,flashback,R,0000,0000,0000,,A religião de Melromarc, que venera\Nos Heróis de Espada, Lança e Arco.
+Dialogue: 0,0:04:50.01,0:04:52.90,flashback,N,0000,0000,0000,,De fato... Eu vi isso na\Nigreja da capital também.
+Dialogue: 0,0:04:53.35,0:04:55.77,flashback,N,0000,0000,0000,,Os três heróis, tirando o de Escudo, né?
+Dialogue: 0,0:04:56.31,0:05:01.15,flashback,SolA,0000,0000,0000,,Você verá a gravidade do pecado de\Nperturbar a ordem de nosso país!
+Dialogue: 0,0:05:02.86,0:05:04.94,main,R,0000,0000,0000,,Do que será que ele falava?
+Dialogue: 0,0:05:04.94,0:05:08.82,main,N,0000,0000,0000,,Não sei, deve ser mais\Num esquema daquele rei.
+Dialogue: 0,0:05:09.11,0:05:12.95,main,N,0000,0000,0000,,Graças ao pai estúpido dela, estamos\Nempacados aqui sem ter pra onde ir.
+Dialogue: 0,0:05:14.29,0:05:16.29,main,Melt,0000,0000,0000,,Meu pai não deve estar por trás disso.
+Dialogue: 0,0:05:16.79,0:05:18.79,main,N,0000,0000,0000,,E quem mais teria ordenado isso?
+Dialogue: 0,0:05:20.08,0:05:22.25,main,Melt,0000,0000,0000,,Minha irmã, provavelmente.
+Dialogue: 0,0:05:22.25,0:05:27.01,main,N,0000,0000,0000,,Então ela quer matar você e tomar\Nseu lugar como princesa sucessora?
+Dialogue: 0,0:05:28.80,0:05:33.18,main,N,0000,0000,0000,,Mas os cavaleiros que te atacaram\Nestão sob comando direto do rei, não?
+Dialogue: 0,0:05:33.64,0:05:36.57,main,N,0000,0000,0000,,Seria natural considerar\Nque ele tem dedo aí.
+Dialogue: 0,0:05:38.27,0:05:40.15,main,N,0000,0000,0000,,Conhecendo eles,
+Dialogue: 0,0:05:40.15,0:05:44.81,main,N,0000,0000,0000,,eles querem jogar toda a culpa no\N"Diabo de Escudo" com toda essa história.
+Dialogue: 0,0:05:44.81,0:05:47.40,main,Melt,0000,0000,0000,,Meu pai jamais faria isso!
+Dialogue: 0,0:05:47.65,0:05:49.36,main,N,0000,0000,0000,,O que te dá tanta certeza?
+Dialogue: 0,0:05:50.24,0:05:52.82,main,Melt,0000,0000,0000,,Meu pai é...
+Dialogue: 0,0:05:53.99,0:05:57.54,main,N,0000,0000,0000,,Por que defende um idiota como aquele?
+Dialogue: 0,0:05:58.83,0:06:00.46,main,Melt,0000,0000,0000,,Você tá errado.
+Dialogue: 0,0:06:00.46,0:06:01.67,main,F,0000,0000,0000,,Mel-chan...
+Dialogue: 0,0:06:02.04,0:06:03.54,main,Melt,0000,0000,0000,,Você tá errado!
+Dialogue: 0,0:06:04.09,0:06:06.17,main,Melt,0000,0000,0000,,Por que vocês não entendem?
+Dialogue: 0,0:06:06.17,0:06:10.71,main,Melt,0000,0000,0000,,Não é hora de brigarmos entre nós!
+Dialogue: 0,0:06:11.26,0:06:14.35,main,Melt,0000,0000,0000,,Fale com meu pai mais uma vez!
+Dialogue: 0,0:06:15.10,0:06:16.64,main,R,0000,0000,0000,,Naofumi-sama...
+Dialogue: 0,0:06:19.35,0:06:24.94,main,Melt,0000,0000,0000,,Eu... Eu não posso\Nencarar minha mãe assim!
+Dialogue: 0,0:06:25.48,0:06:27.36,main,F,0000,0000,0000,,Não chore, Mel-chan.
+Dialogue: 0,0:06:27.36,0:06:29.03,main,F,0000,0000,0000,,Estou aqui pra te ajudar.
+Dialogue: 0,0:06:41.16,0:06:42.46,main,N,0000,0000,0000,,Eu me decidi.
+Dialogue: 0,0:06:45.00,0:06:47.00,main,F,0000,0000,0000,,Oh, mestre.
+Dialogue: 0,0:06:47.00,0:06:48.46,main,F,0000,0000,0000,,Bem-vindo de volta.
+Dialogue: 0,0:06:51.30,0:06:52.21,main,N,0000,0000,0000,,Ouçam.
+Dialogue: 0,0:06:52.88,0:06:55.10,main,N,0000,0000,0000,,Vamos sair do país.
+Dialogue: 0,0:06:55.72,0:06:57.18,main,N,0000,0000,0000,,O que você vai fazer?
+Dialogue: 0,0:06:57.85,0:07:01.18,main,Melt,0000,0000,0000,,Eu vou voltar pra capital\Ne falar com meu pai—
+Dialogue: 0,0:07:01.18,0:07:02.77,main,N,0000,0000,0000,,Péssima ideia.
+Dialogue: 0,0:07:02.77,0:07:05.31,main,N,0000,0000,0000,,Se voltar agora, você só vai morrer.
+Dialogue: 0,0:07:05.98,0:07:09.53,main,N,0000,0000,0000,,Mas se decidir ir conosco,\Nposso mantê-la segura.
+Dialogue: 0,0:07:10.94,0:07:12.82,main,N,0000,0000,0000,,Eu posso te prometer isso, nada mais.
+Dialogue: 0,0:07:15.16,0:07:17.37,main,F,0000,0000,0000,,Venha conosco, Mel-chan.
+Dialogue: 0,0:07:17.37,0:07:18.29,main,Melt,0000,0000,0000,,Certo.
+Dialogue: 0,0:07:19.12,0:07:21.09,main,N,0000,0000,0000,,Vamos partir antes do amanhecer.
+Dialogue: 0,0:07:21.09,0:07:22.77,main,N,0000,0000,0000,,Estejam prontas.
+Dialogue: 0,0:07:22.77,0:07:25.54,main,R,0000,0000,0000,,Para onde vamos, Naofumi-sama?
+Dialogue: 0,0:07:26.92,0:07:28.67,main,N,0000,0000,0000,,Eu já tenho um lugar em mente.
+Dialogue: 0,0:07:43.14,0:07:45.35,main,F,0000,0000,0000,,Mestre!
+Dialogue: 0,0:07:45.35,0:07:47.11,main,N,0000,0000,0000,,Não tem jeito.
+Dialogue: 0,0:07:47.11,0:07:49.52,main,N,0000,0000,0000,,Não podemos atravessar as\Nmontanhas com carruagem.
+Dialogue: 0,0:07:49.52,0:07:52.74,main,N,0000,0000,0000,,Vamos voltar pra pegar assim\Nque tudo estiver resolvido.
+Dialogue: 0,0:07:53.07,0:07:56.03,main,F,0000,0000,0000,,Promete voltar pra pegar?
+Dialogue: 0,0:07:56.03,0:07:56.82,main,N,0000,0000,0000,,Prometo.
+Dialogue: 0,0:08:30.82,0:08:33.07,main,N,0000,0000,0000,,Vamos descansar aqui.
+Dialogue: 0,0:08:33.07,0:08:34.03,main,F,0000,0000,0000,,Tá!
+Dialogue: 0,0:08:35.49,0:08:37.66,main,N,0000,0000,0000,,Você está bem, segunda princesa?
+Dialogue: 0,0:08:37.66,0:08:38.49,main,Melt,0000,0000,0000,,Sim.
+Dialogue: 0,0:08:41.08,0:08:43.08,main,R,0000,0000,0000,,Ela deve estar cansada.
+Dialogue: 0,0:08:43.91,0:08:49.08,main,R,0000,0000,0000,,Naofumi-sama, por que escolheu Siltvelt?
+Dialogue: 0,0:08:49.79,0:08:51.50,main,N,0000,0000,0000,,A segurança extra.
+Dialogue: 0,0:08:51.50,0:08:56.59,main,N,0000,0000,0000,,Deve ter um motivo para\Nnão nos quererem por lá.
+Dialogue: 0,0:08:57.09,0:08:59.39,main,N,0000,0000,0000,,Deve ser o melhor lugar\Npra se refugiar também.
+Dialogue: 0,0:08:59.39,0:09:00.01,main,R,0000,0000,0000,,Ah!
+Dialogue: 0,0:09:00.72,0:09:01.64,main,R,0000,0000,0000,,Certo!
+Dialogue: 0,0:09:12.71,0:09:14.01,main,Melt,0000,0000,0000,,Pai...
+Dialogue: 0,0:09:15.74,0:09:18.24,main,Melt,0000,0000,0000,,Diga-me uma coisa.
+Dialogue: 0,0:09:18.78,0:09:20.74,main,Melt,0000,0000,0000,,O que aconteceu entre você e meu pai?
+Dialogue: 0,0:09:25.00,0:09:26.37,main,Melt,0000,0000,0000,,O quê?
+Dialogue: 0,0:09:26.37,0:09:32.16,main,Melt,0000,0000,0000,,Mas minha mãe disse pra\Ntratar bem o Herói de Escudo.
+Dialogue: 0,0:09:32.79,0:09:37.01,main,N,0000,0000,0000,,Aliás, nunca ouvi falarem de sua mãe.
+Dialogue: 0,0:09:37.47,0:09:40.47,main,Melt,0000,0000,0000,,Ela é a rainha deste país.
+Dialogue: 0,0:09:40.47,0:09:41.59,main,N,0000,0000,0000,,A rainha?
+Dialogue: 0,0:09:41.59,0:09:44.47,main,Melt,0000,0000,0000,,O que significa que ela tem\Numa hierarquia mais alta.
+Dialogue: 0,0:09:44.83,0:09:47.09,main,N,0000,0000,0000,,A rainha tem mais poder?
+Dialogue: 0,0:09:47.56,0:09:50.86,main,Melt,0000,0000,0000,,Melromarc é uma monarquia matriarcal.
+Dialogue: 0,0:09:52.52,0:09:55.45,main,N,0000,0000,0000,,Quer dizer que o rei casou-se\Ne entrou pra família real?
+Dialogue: 0,0:09:55.45,0:09:56.98,main,Melt,0000,0000,0000,,Qual é a graça?
+Dialogue: 0,0:09:56.98,0:09:59.87,main,N,0000,0000,0000,,Ele age como se fosse dono do mundo.
+Dialogue: 0,0:09:59.87,0:10:01.57,main,Melt,0000,0000,0000,,E qual o problema de entrar pra família?!
+Dialogue: 0,0:10:01.57,0:10:03.16,main,N,0000,0000,0000,,Ele entrou mesmo pra realeza?
+Dialogue: 0,0:10:06.17,0:10:07.31,main,N,0000,0000,0000,,Vamos.
+Dialogue: 0,0:10:24.80,0:10:26.15,main,Kni,0000,0000,0000,,Eles não estão aqui.
+Dialogue: 0,0:10:26.71,0:10:28.75,main,Kni,0000,0000,0000,,Não devem ter ido longe.
+Dialogue: 0,0:10:28.75,0:10:29.89,main,Kni,0000,0000,0000,,Procurem direito!
+Dialogue: 0,0:10:44.86,0:10:46.42,main,Kni,0000,0000,0000,,Busquem!
+Dialogue: 0,0:10:46.99,0:10:48.11,main,Kni,0000,0000,0000,,Onde estão?
+Dialogue: 0,0:10:48.45,0:10:50.12,main,N,0000,0000,0000,,Eles bloquearam essa rota também?
+Dialogue: 0,0:10:50.54,0:10:51.84,main,N,0000,0000,0000,,Vamos voltar um pouco.
+Dialogue: 0,0:11:04.34,0:11:05.38,main,Kni,0000,0000,0000,,Ali estão!
+Dialogue: 0,0:11:05.38,0:11:06.56,main,Kni,0000,0000,0000,,Ali!
+Dialogue: 0,0:11:07.31,0:11:08.84,main,N,0000,0000,0000,,Eles nos acharam?
+Dialogue: 0,0:11:08.84,0:11:09.97,main,N,0000,0000,0000,,Consegue correr?
+Dialogue: 0,0:11:10.30,0:11:11.18,main,Melt,0000,0000,0000,,Sim.
+Dialogue: 0,0:11:11.77,0:11:14.23,main,N,0000,0000,0000,,Vamos fazer uma parada\Natrás daquela grande rocha!
+Dialogue: 0,0:11:32.12,0:11:34.17,main,Its,0000,0000,0000,,Vocês não têm aonde ir.
+Dialogue: 0,0:11:34.58,0:11:37.79,main,Its,0000,0000,0000,,Estão cercados.
+Dialogue: 0,0:11:37.79,0:11:41.68,main,Its,0000,0000,0000,,Pare de resistir e liberte a princesa Melty.
+Dialogue: 0,0:11:41.96,0:11:45.14,main,N,0000,0000,0000,,"Libertar"? Como se eu tivesse a amarrado.
+Dialogue: 0,0:11:45.14,0:11:48.60,main,Mot,0000,0000,0000,,Pare de mentir. Temos\Ntodas as provas necessárias.
+Dialogue: 0,0:11:48.60,0:11:52.09,main,Melt,0000,0000,0000,,Heróis, estou perfeitamente bem,\Ncomo podem ver.
+Dialogue: 0,0:11:52.55,0:11:55.93,main,Melt,0000,0000,0000,,O Herói de Escudo me manteve segura.
+Dialogue: 0,0:11:56.32,0:12:00.81,main,Ren,0000,0000,0000,,Calma aí. O Naofumi não te sequestrou?
+Dialogue: 0,0:12:01.15,0:12:05.48,main,Melt,0000,0000,0000,,Um plano malicioso estava por trás disso.
+Dialogue: 0,0:12:05.48,0:12:09.80,main,Melt,0000,0000,0000,,Eu pedi a ele que protegesse minha vida.
+Dialogue: 0,0:12:09.80,0:12:11.54,main,Ren,0000,0000,0000,,"Proteger"?
+Dialogue: 0,0:12:11.81,0:12:16.50,main,Melt,0000,0000,0000,,O que o Herói de Escudo\Nganharia ao me sequestrar?
+Dialogue: 0,0:12:16.88,0:12:19.31,main,Melt,0000,0000,0000,,A rainha me disse...
+Dialogue: 0,0:12:19.31,0:12:25.46,main,Melt,0000,0000,0000,,Agora é hora de trabalharmos juntos\Npara enfrentar as catástrofes.
+Dialogue: 0,0:12:26.18,0:12:30.81,main,Melt,0000,0000,0000,,Nosso mundo não pode suportar\Nmais nenhum conflito inútil!
+Dialogue: 0,0:12:31.42,0:12:33.63,main,Melt,0000,0000,0000,,Por favor, abaixem suas armas.
+Dialogue: 0,0:12:34.27,0:12:37.58,main,N,0000,0000,0000,,Como ela disse, isso foi armado.
+Dialogue: 0,0:12:37.95,0:12:40.63,main,N,0000,0000,0000,,Direi tudo o que sei.
+Dialogue: 0,0:12:40.98,0:12:41.60,main,N,0000,0000,0000,,Então—
+Dialogue: 0,0:12:41.60,0:12:43.74,main,Myne,0000,0000,0000,,Não ouçam ele!
+Dialogue: 0,0:12:44.44,0:12:47.49,main,Myne,0000,0000,0000,,Aquele diabo possui um\Nescudo de lavagem cerebral.
+Dialogue: 0,0:12:47.49,0:12:53.22,main,Myne,0000,0000,0000,,Esse escudo amaldiçoado o\Npermite dominar quem ouvi-lo.
+Dialogue: 0,0:12:53.48,0:12:56.71,main,R,0000,0000,0000,,Q-Quem acreditaria nessa mentira?
+Dialogue: 0,0:12:56.71,0:13:00.63,main,Myne,0000,0000,0000,,A Igreja dos Três Heróis descobriu que
+Dialogue: 0,0:13:00.63,0:13:04.47,main,Myne,0000,0000,0000,,hereges que adoram o Escudo\Ncomeçaram a aparecer no último mês.
+Dialogue: 0,0:13:04.92,0:13:06.71,main,N,0000,0000,0000,,De novo essa Igreja dos Três Heróis?
+Dialogue: 0,0:13:07.17,0:13:10.57,main,Myne,0000,0000,0000,,O Diabo de Escudo disse que é "O\NSalvador do Deus Pássaro"
+Dialogue: 0,0:13:10.57,0:13:12.98,main,Myne,0000,0000,0000,,e saiu fazendo lavagem\Ncerebral em pessoas inocentes!
+Dialogue: 0,0:13:13.33,0:13:14.88,main,Melt,0000,0000,0000,,Irmã?
+Dialogue: 0,0:13:14.88,0:13:18.08,main,Myne,0000,0000,0000,,Melty, pobrezinha!
+Dialogue: 0,0:13:18.08,0:13:21.65,main,Myne,0000,0000,0000,,Vejo que o Diabo de Escudo\Njá manipulou seu cérebro.
+Dialogue: 0,0:13:22.15,0:13:23.61,main,Mot,0000,0000,0000,,Entendi!
+Dialogue: 0,0:13:23.61,0:13:26.99,main,Mot,0000,0000,0000,,Então a Raphtalia-chan e a Filo-chan\Ntambém passaram por isso.
+Dialogue: 0,0:13:26.99,0:13:28.28,main,R,0000,0000,0000,,Não é isso!
+Dialogue: 0,0:13:28.28,0:13:30.96,main,R,0000,0000,0000,,Não sofremos lavagem cerebral!
+Dialogue: 0,0:13:30.96,0:13:34.15,main,N,0000,0000,0000,,Se meu escudo tivesse essa habilidade,
+Dialogue: 0,0:13:34.15,0:13:35.95,main,N,0000,0000,0000,,não estaríamos nessa\Nsituação, só pra começar!
+Dialogue: 0,0:13:36.36,0:13:38.70,main,Ren,0000,0000,0000,,Mas não há garantias de que não tem.
+Dialogue: 0,0:13:38.70,0:13:41.45,main,Ren,0000,0000,0000,,Tem alguma prova pra nos convencer?
+Dialogue: 0,0:13:43.52,0:13:47.55,main,Ren,0000,0000,0000,,Naofumi, entregue a segunda princesa.
+Dialogue: 0,0:13:48.30,0:13:51.17,main,Ren,0000,0000,0000,,Prometo que ela não será\Nferida, de forma alguma.
+Dialogue: 0,0:13:53.75,0:13:57.23,main,N,0000,0000,0000,,Se podemos evitar a luta,
+Dialogue: 0,0:13:57.68,0:13:59.69,main,N,0000,0000,0000,,então é a melhor escolha.
+Dialogue: 0,0:14:01.66,0:14:04.65,main,Myne,0000,0000,0000,,Você está certo, Ren-sama!
+Dialogue: 0,0:14:04.65,0:14:08.32,main,Myne,0000,0000,0000,,A segurança de Melty é prioridade!
+Dialogue: 0,0:14:14.69,0:14:16.02,main,Myne,0000,0000,0000,,Vamos, venha aqui.
+Dialogue: 0,0:14:16.54,0:14:18.56,main,Myne,0000,0000,0000,,Vamos pra casa juntas.
+Dialogue: 0,0:14:19.39,0:14:20.36,main,Melt,0000,0000,0000,,Não...
+Dialogue: 0,0:14:20.89,0:14:23.19,main,Melt,0000,0000,0000,,Se eu voltar, serei morta!
+Dialogue: 0,0:14:30.82,0:14:33.42,main,Myne,0000,0000,0000,,Venha pra mim, agora.
+Dialogue: 0,0:14:34.96,0:14:36.26,main,Melt,0000,0000,0000,,Por favor!
+Dialogue: 0,0:14:37.14,0:14:38.32,main,Melt,0000,0000,0000,,Me ajudem!
+Dialogue: 0,0:14:45.12,0:14:48.10,main,N,0000,0000,0000,,Ren, eu aprecio sua oferta,
+Dialogue: 0,0:14:48.55,0:14:51.45,main,N,0000,0000,0000,,mas não confio em deixar\Nessa mulher com a princesa.
+Dialogue: 0,0:14:52.91,0:14:54.32,main,Ren,0000,0000,0000,,O que quer dizer?
+Dialogue: 0,0:14:57.72,0:15:00.03,main,Myne,0000,0000,0000,,Do que está falando?
+Dialogue: 0,0:15:00.03,0:15:02.80,main,Myne,0000,0000,0000,,Melty é minha querida irmãzinha.
+Dialogue: 0,0:15:02.80,0:15:03.49,main,Myne,0000,0000,0000,,Eu—
+Dialogue: 0,0:15:03.49,0:15:08.67,main,N,0000,0000,0000,,Você quer tanto ser a sucessora\Na ponto de matar sua irmã?
+Dialogue: 0,0:15:09.30,0:15:13.75,main,N,0000,0000,0000,,Você dirá que está desfazendo a "lavagem" e\Nirá matá-la quando ninguém tiver olhando.
+Dialogue: 0,0:15:13.75,0:15:16.06,main,N,0000,0000,0000,,Aposto que é esse o plano!
+Dialogue: 0,0:15:18.15,0:15:20.40,main,N,0000,0000,0000,,Eu prometi que a manteria a salvo.
+Dialogue: 0,0:15:21.84,0:15:22.98,main,N,0000,0000,0000,,Filo!
+Dialogue: 0,0:15:22.98,0:15:24.57,main,F,0000,0000,0000,,Tá!
+Dialogue: 0,0:15:29.66,0:15:31.07,main,N,0000,0000,0000,,Vai!
+Dialogue: 0,0:15:33.82,0:15:35.34,main,N,0000,0000,0000,,Escudo de Ataque Aéreo!
+Dialogue: 0,0:15:47.50,0:15:49.34,main,Mot,0000,0000,0000,,Alto lá!
+Dialogue: 0,0:16:21.37,0:16:25.09,main,Myne,0000,0000,0000,,Eu chamei reforços. Não\Nhá escapatória pra você.
+Dialogue: 0,0:16:28.13,0:16:29.80,main,F,0000,0000,0000,,Não consigo me soltar.
+Dialogue: 0,0:16:30.50,0:16:33.02,main,Mot,0000,0000,0000,,Filo-chan!
+Dialogue: 0,0:16:33.02,0:16:35.06,main,F,0000,0000,0000,,S-Sai daqui!
+Dialogue: 0,0:16:35.06,0:16:37.93,main,F,0000,0000,0000,,Hã? E-Eu estou sem força!
+Dialogue: 0,0:16:37.06,0:16:43.02,top,Mot,0000,0000,0000,,Eu pedi pros alquimistas reais fazerem isso para\Nque você ficasse como um anjo pra sempre.
+Dialogue: 0,0:16:43.02,0:16:45.61,main,Melt,0000,0000,0000,,Como minha fonte de\Npoder, eu lhe ordeno.
+Dialogue: 0,0:16:45.61,0:16:51.08,main,Melt,0000,0000,0000,,Decifre as leis da natureza e retalhe\Nmeu alvo com uma espada d'água.
+Dialogue: 0,0:16:51.08,0:16:52.87,main,Melt,0000,0000,0000,,Lâmina Dupla d'Água!
+Dialogue: 0,0:16:56.33,0:16:57.83,main,Melt,0000,0000,0000,,Não vou errar na próxima.
+Dialogue: 0,0:16:57.83,0:16:59.58,main,Melt,0000,0000,0000,,Solte a Filo-chan!
+Dialogue: 0,0:17:06.13,0:17:07.38,main,Its,0000,0000,0000,,Myne-san?
+Dialogue: 0,0:17:07.76,0:17:09.62,main,Its,0000,0000,0000,,Você está tentando\Nmatar a princesa Melty?!
+Dialogue: 0,0:17:09.62,0:17:12.82,main,Myne,0000,0000,0000,,Ela que atacou primeiro.
+Dialogue: 0,0:17:12.82,0:17:14.68,main,Myne,0000,0000,0000,,Fogo Infernal!
+Dialogue: 0,0:17:14.68,0:17:16.43,main,Myne,0000,0000,0000,,Flechas Duplas de Fogo!
+Dialogue: 0,0:17:17.59,0:17:19.55,main,Ren,0000,0000,0000,,Qual é o seu problema? Pare!
+Dialogue: 0,0:17:21.81,0:17:24.80,main,Ren,0000,0000,0000,,Se não podemos reverter a lavagem\Ncerebral, ela terá que morrer!
+Dialogue: 0,0:17:28.78,0:17:29.95,main,R,0000,0000,0000,,Naofumi-sama...
+Dialogue: 0,0:17:30.36,0:17:33.20,main,R,0000,0000,0000,,Posso deixar a Mel-san com você?
+Dialogue: 0,0:17:33.20,0:17:34.03,main,N,0000,0000,0000,,Claro.
+Dialogue: 0,0:17:34.99,0:17:36.49,main,N,0000,0000,0000,,Vá um pouco para trás.
+Dialogue: 0,0:17:37.77,0:17:40.49,main,N,0000,0000,0000,,Venha, Escudo da Fúria!
+Dialogue: 0,0:17:41.96,0:17:44.50,main,Mot,0000,0000,0000,,Filo-chan...
+Dialogue: 0,0:17:50.92,0:17:52.51,main,Ren,0000,0000,0000,,Esse escudo!
+Dialogue: 0,0:17:54.80,0:17:58.47,main,Myne,0000,0000,0000,,Que a justiça caia sobre\No Diabo de Escudo!
+Dialogue: 0,0:17:59.60,0:18:00.68,main,Cap,0000,0000,0000,,Fogo!
+Dialogue: 0,0:18:13.36,0:18:14.70,main,R,0000,0000,0000,,Não permitirei.
+Dialogue: 0,0:18:20.11,0:18:22.46,main,F,0000,0000,0000,,É a minha vez!
+Dialogue: 0,0:18:25.79,0:18:29.59,main,Cap,0000,0000,0000,,Aniquilem o Diabo de Escudo e seu grupo!
+Dialogue: 0,0:18:32.17,0:18:34.01,main,Ren,0000,0000,0000,,Espere, não!
+Dialogue: 0,0:18:42.81,0:18:44.23,main,Ren,0000,0000,0000,,Que luz é aquela?
+Dialogue: 0,0:18:53.53,0:18:55.32,main,Ren,0000,0000,0000,,O que tá acontecendo?
+Dialogue: 0,0:18:56.41,0:18:57.37,main,N,0000,0000,0000,,Ren...
+Dialogue: 0,0:18:58.33,0:19:03.29,main,N,0000,0000,0000,,Eu sei que você consegue perceber o\Nque realmente está acontecendo aqui.
+Dialogue: 0,0:19:04.08,0:19:05.54,main,Ren,0000,0000,0000,,Espere, Naofumi!
+Dialogue: 0,0:19:22.39,0:19:24.31,sign_7295_24_Soul_Soothing_Po,Sign,0000,0000,0000,,{\fad(401,1)}Desarme feito com sucesso
+Dialogue: 0,0:19:22.64,0:19:24.31,main,F,0000,0000,0000,,Eba!
+Dialogue: 0,0:19:29.69,0:19:30.69,main,Melt,0000,0000,0000,,Espere!
+Dialogue: 0,0:19:30.69,0:19:32.73,main,Melt,0000,0000,0000,,Ela está do nosso lado.
+Dialogue: 0,0:19:33.69,0:19:38.15,main,Melt,0000,0000,0000,,Há as Sombras, uma equipe de espionagem\Nque está sob controle direto da rainha.
+Dialogue: 0,0:19:38.62,0:19:40.24,main,Shad,0000,0000,0000,,Herói de Escudo...
+Dialogue: 0,0:19:40.24,0:19:43.73,main,Shad,0000,0000,0000,,Diria que esta é a primeira\Nvez que te vejo nesta forma.
+Dialogue: 0,0:19:43.73,0:19:45.62,main,N,0000,0000,0000,,Essa forma de falar...
+Dialogue: 0,0:19:47.75,0:19:50.71,main,Shad,0000,0000,0000,,Deixe-me ser direta.
+Dialogue: 0,0:19:51.25,0:19:55.79,main,Shad,0000,0000,0000,,Herói de Escudo, gostaria que encontrasse\Ndiretamente sua Majestade, eu diria.
+Dialogue: 0,0:19:56.22,0:19:57.75,main,N,0000,0000,0000,,Com a rainha?
+Dialogue: 0,0:19:58.05,0:20:00.60,main,Shad,0000,0000,0000,,Esta comoção tem uma causa\Nmuito profunda, eu diria.
+Dialogue: 0,0:20:01.05,0:20:03.98,main,Shad,0000,0000,0000,,Gostaríamos de ter sua ajuda, eu diria.
+Dialogue: 0,0:20:04.25,0:20:10.36,main,Shad,0000,0000,0000,,Esse sequestro foi armado por aqueles\Nque julgam suas conquistas alarmantes.
+Dialogue: 0,0:20:10.36,0:20:13.14,main,N,0000,0000,0000,,Ah, que ótimo. Mais problemas pra aturar.
+Dialogue: 0,0:20:13.50,0:20:16.86,main,N,0000,0000,0000,,E então? O que eu ganho\Nencontrando com ela?
+Dialogue: 0,0:20:16.86,0:20:21.37,main,Shad,0000,0000,0000,,Você vai descobrir ao\Nencontrá-la, eu diria.
+Dialogue: 0,0:20:26.91,0:20:31.28,main,N,0000,0000,0000,,Ela tá na direção oposta à Siltvelt.
+Dialogue: 0,0:20:31.74,0:20:34.78,main,N,0000,0000,0000,,Ei, segunda princesa,\Nvocê conhece esse país?
+Dialogue: 0,0:20:36.67,0:20:38.68,main,N,0000,0000,0000,,Ah é, segunda princesa,
+Dialogue: 0,0:20:38.68,0:20:40.50,main,N,0000,0000,0000,,você consegue usar magia, né?
+Dialogue: 0,0:20:42.05,0:20:43.51,main,Melt,0000,0000,0000,,Esse jeito...
+Dialogue: 0,0:20:43.51,0:20:45.21,main,N,0000,0000,0000,,Como é, segunda princesa?
+Dialogue: 0,0:20:45.21,0:20:46.76,main,Melt,0000,0000,0000,,Esse jeito de me chamar!
+Dialogue: 0,0:20:47.37,0:20:49.15,main,N,0000,0000,0000,,O que foi?
+Dialogue: 0,0:20:52.23,0:20:55.02,main,Melt,0000,0000,0000,,Eu tenho um nome! É Melty!
+Dialogue: 0,0:20:55.38,0:20:59.15,main,Melt,0000,0000,0000,,Por que fica me chamando de\Nsegunda princesa, Herói de Escudo?
+Dialogue: 0,0:20:59.57,0:21:01.78,main,Melt,0000,0000,0000,,Não me trate como uma desconhecida!
+Dialogue: 0,0:21:02.66,0:21:06.04,main,N,0000,0000,0000,,Ei, mas você me chama\Nde "Herói de Escudo".
+Dialogue: 0,0:21:06.04,0:21:08.72,main,Melt,0000,0000,0000,,Se não gosta, eu te chamarei de Naofumi.
+Dialogue: 0,0:21:08.72,0:21:11.79,main,Melt,0000,0000,0000,,Então me chame de Melty.
+Dialogue: 0,0:21:12.64,0:21:14.90,main,Melt,0000,0000,0000,,Vamos, Naofumi!
+Dialogue: 0,0:21:15.30,0:21:16.69,main,R,0000,0000,0000,,Mas pelo primeiro nome, de cara?
+Dialogue: 0,0:21:16.69,0:21:19.05,main,N,0000,0000,0000,,Entendi, prince—
+Dialogue: 0,0:21:19.05,0:21:20.10,main,Melt,0000,0000,0000,,Ei!
+Dialogue: 0,0:21:20.10,0:21:20.93,main,N,0000,0000,0000,,Melty.
+Dialogue: 0,0:21:21.78,0:21:23.19,main,N,0000,0000,0000,,Feliz agora?
+Dialogue: 0,0:21:23.71,0:21:25.22,main,Melt,0000,0000,0000,,De novo.
+Dialogue: 0,0:21:25.22,0:21:26.64,main,N,0000,0000,0000,,Hã?
+Dialogue: 0,0:21:26.64,0:21:28.98,main,Melt,0000,0000,0000,,Diga meu nome de novo.
+Dialogue: 0,0:21:29.49,0:21:31.04,main,N,0000,0000,0000,,Melty.
+Dialogue: 0,0:21:31.45,0:21:33.71,main,Melt,0000,0000,0000,,Não esqueça.
+Dialogue: 0,0:21:34.10,0:21:36.69,main,Melt,0000,0000,0000,,E obrigada.
+Dialogue: 0,0:21:38.03,0:21:38.93,main,N,0000,0000,0000,,O que foi?
+Dialogue: 0,0:21:40.11,0:21:42.81,main,R,0000,0000,0000,,Nada!
+Dialogue: 0,0:21:46.19,0:21:47.66,main,R,0000,0000,0000,,Que cheiro é esse?
+Dialogue: 0,0:23:36.27,0:23:40.01,sign_81788_789_Walking_Over_Cor,Title,0000,0000,0000,,{\fad(356,1)}Memória Perpétua
+

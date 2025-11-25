@@ -1,0 +1,48 @@
+[Script Info]
+Title: Português (Brasil)
+Original Script: cr_pt  [http://www.crunchyroll.com/user/cr_pt]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: DefaultItalics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+Style: DefaultTop,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,0
+Style: DefaultOverlap,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00666666,&H00666666,-1,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Flashback,Trebuchet MS,22,&H00FBFBFE,&H000000FF,&H005C0718,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,0
+Style: Signs,Arial,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0030,0030,0010,0
+Style: Signs_WText,Times New Roman,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,9,0030,0030,0010,0
+Style: Signs_EpTitle,Times New Roman,16,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0030,0030,0010,0
+Style: Signs_NextEp,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,8,0030,0030,0010,0
+Style: Jikai,Times New Roman,20,&H001F221F,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0000,0000,0080,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:23.58,0:00:28.63,Signs,SIGN,0000,0000,0000,,{\fad(857,1)\blur0.25\fs30\fnGeorgia\fsp3.9\c&HFFFE65&\pos(328,254)\clip(109,253,547,294)\t(3943,4986,\clip(109,253,110,294))}e a Jornada para o Além
+Dialogue: 0,0:01:29.98,0:01:32.98,Signs_EpTitle,EPTITLE,0000,0000,0000,,{\blur0.2\c&HFAFFF7&\pos(303,269)}Episódio 18: Exame do primeiro nível de magos
+Dialogue: 0,0:01:38.11,0:01:45.37,Signs_WText,SIGN,0000,0000,0000,,{\blur0.2\pos(589.5,127.5)}29 anos se passaram desde a morte do Herói Himmel.\NEstamos na Região de Kühl, nas Terras do Norte.
+Dialogue: 0,0:04:31.75,0:04:37.75,Signs_WText,SIGN,0000,0000,0000,,{\blur0.2\pos(588.5,16)}Na fronteira do domínio dos Granat,\N localizada nas Terras do Norte
+Dialogue: 0,0:06:36.95,0:06:39.96,Signs_WText,SIGN,0000,0000,0000,,{\blur0.2\pos(588.5,16)}Associação Mágica do Continente,\NDivisão do Norte
+Dialogue: 0,0:11:09.98,0:11:13.98,Signs_WText,SIGN,0000,0000,0000,,{\an8\fs18\blur0.2\pos(320,245)}Inspetor do Primeiro Teste
+Dialogue: 0,0:11:09.98,0:11:13.98,Signs_WText,SIGN,0000,0000,0000,,{\an8\fs22\blur0.2\pos(320,265)}Genau  Mago Nível Um
+Dialogue: 0,0:13:28.99,0:13:31.99,Signs_WText,SIGN,0000,0000,0000,,{\blur0.2\pos(588.5,16)}Local do primeiro teste, localizado na Bacia de Grobe,\Nnas Terras do Norte.
+Dialogue: 0,0:24:20.70,0:24:22.50,Jikai,SIGN,0000,0000,0000,,{\fad(300,300)\pos(130.429,182.571)}Que\Nestranho.
+Dialogue: 0,0:24:21.25,0:24:23.12,Jikai,SIGN,0000,0000,0000,,{\fs20\fad(300,300)\pos(427,255)}Vamos lá,\Nentão.
+Dialogue: 0,0:24:21.96,0:24:24.25,Jikai,SIGN,0000,0000,0000,,{\fscx80\fs17\fad(300,300)\pos(254.857,256.857)}Por que\Nestá tão\Ndespreocupada?
+Dialogue: 0,0:24:22.96,0:24:24.62,Jikai,SIGN,0000,0000,0000,,{\fscvx\fs18\fad(300,300)\pos(561.429,295)}Eles\Nsão\Ninexperientes.
+Dialogue: 0,0:24:23.10,0:24:24.88,Jikai,SIGN,0000,0000,0000,,{\fs18\fad(300,300)\pos(430.429,151)}Alguém sentiu\Na nossa presença.
+Dialogue: 0,0:24:24.21,0:24:26.75,Jikai,SIGN,0000,0000,0000,,{\fscx87\fs30\fad(300,300)\pos(93.286,150.143)} É hora de\Nlutar contra\Noutros magos.
+Dialogue: 0,0:24:24.74,0:24:26.29,Jikai,SIGN,0000,0000,0000,,{\fs30\fad(300,300)\pos(591.286,224.143)}Cala\Na boca.
+Dialogue: 0,0:24:25.20,0:24:27.75,Jikai,SIGN,0000,0000,0000,,{\fs20\fad(300,300)\pos(446,236)}Então\Nnão há\Nmais\Nnada a\Ndizer.
+Dialogue: 0,0:24:27.57,0:24:29.98,Signs_NextEp,SIGN,0000,0000,0000,,{\fad(229,1)\blur3\t(20,312,\blur0.2)\pos(320,113.5)\c&H000000&\t(312,646,\c&HF6F6F6&)\fsp1.6\t(\fsp1)}Episódio 19\N\N\N\N\N\N\N\NPlano elaborado

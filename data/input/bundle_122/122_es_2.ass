@@ -1,0 +1,383 @@
+[Script Info]
+ScaledBorderAndShadow: yes
+Title: Español (España)
+Original Script: crunchyroll_es  [http://www.crunchyroll.com/user/crunchyroll_es]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Gen_Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Gen_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Gen_Main_Up,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00090909,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Gen_Italics_top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Cart_A_Tre,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_C_Tre,Trebuchet MS,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_A_Tim,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_C_Tim,Times New Roman,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_A_Verd,Verdana,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,110,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_EpiTitle,Times New Roman,20,&H00FFFFFF,&H000000FF,&H32494949,&H00494949,0,0,0,0,100,100,0,0,1,0,0,6,0020,0020,0020,1
+Style: Cart_Serieslogo,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,10,0,1,0,0,8,0005,0005,0000,1
+Style: Cart_C_Verd,Verdana,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_EndCards,Times New Roman,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,8,0020,0020,0020,1
+Style: Cart_NextTitle,Times New Roman,20,&H00000000,&H000000FF,&H32494949,&H00494949,0,0,0,0,100,100,0,0,1,0,0,5,0020,0020,0020,1
+Style: Cart_Opening,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00494949,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_Ending,Times New Roman,20,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:06.57,0:00:09.82,Gen_Main,FERN,0000,0000,0000,,Esto lo ha hecho usted\Nentrenando, ¿verdad?
+Dialogue: 0,0:00:13.53,0:00:16.03,Cart_Opening,OPENING,0000,0000,0000,,{\blur2}Un cuento de hadas parece,
+Dialogue: 0,0:00:16.03,0:00:18.45,Cart_Opening,OPENING,0000,0000,0000,,{\blur2}mas la historia ha llegado a su desenlace.
+Dialogue: 0,0:00:18.45,0:00:21.37,Cart_Opening,OPENING,0000,0000,0000,,{\blur2}Un solo camino es el que tomo
+Dialogue: 0,0:00:21.37,0:00:23.00,Cart_Opening,OPENING,0000,0000,0000,,{\blur2}de un viaje tan prolongado.
+Dialogue: 0,0:00:23.00,0:00:25.33,Cart_Opening,OPENING,0000,0000,0000,,{\blur2}Sobre esta aldea el mal proyectó
+Dialogue: 0,0:00:25.33,0:00:27.67,Cart_Opening,OPENING,0000,0000,0000,,{\blur2}una sombra que nos aterrorizó.
+Dialogue: 0,0:00:27.67,0:00:30.00,Cart_Opening,OPENING,0000,0000,0000,,{\blur2}Los recuerdos\Nde tan breve viaje atesoro
+Dialogue: 0,0:00:30.00,0:00:32.46,Cart_Opening,OPENING,0000,0000,0000,,{\blur2}junto al héroe que a ese mal derrotó.
+Dialogue: 0,0:00:33.26,0:00:42.22,Cart_Serieslogo,CARTEL,0000,0000,0000,,{\fsp1\fad(0,550)\fsp4\pos(320,235)\c&HFFFFFF&\t(1000,4450,\c&HEEC36B&)\t(6300,7500,\c&HEAD347&)}Tras finalizar el viaje
+Dialogue: 0,0:00:42.47,0:00:44.59,Cart_Opening,OPENING,0000,0000,0000,,{\blur2}La historia, pues, concluyó,
+Dialogue: 0,0:00:44.77,0:00:47.10,Cart_Opening,OPENING,0000,0000,0000,,{\blur2}y el héroe así se durmió.
+Dialogue: 0,0:00:47.27,0:00:49.94,Cart_Opening,OPENING,0000,0000,0000,,{\blur2}Esta tierra abandonó
+Dialogue: 0,0:00:50.10,0:00:51.59,Cart_Opening,OPENING,0000,0000,0000,,{\blur2}y paz y sosiego en ella dejó.
+Dialogue: 0,0:00:51.77,0:00:54.10,Cart_Opening,OPENING,0000,0000,0000,,{\blur2}Cuán cruel es ver el tiempo marchar,
+Dialogue: 0,0:00:54.28,0:00:56.15,Cart_Opening,OPENING,0000,0000,0000,,{\blur2}pues a las personas hace olvidar.
+Dialogue: 0,0:00:56.32,0:00:59.06,Cart_Opening,OPENING,0000,0000,0000,,{\blur2}Hasta las huellas\Nque a su paso fue dejando
+Dialogue: 0,0:00:59.24,0:01:00.85,Cart_Opening,OPENING,0000,0000,0000,,{\blur2}se van oxidando.
+Dialogue: 0,0:01:01.03,0:01:02.69,Cart_Opening,OPENING,0000,0000,0000,,{\blur2}Pero en mí prevalecerán,
+Dialogue: 0,0:01:02.87,0:01:04.98,Cart_Opening,OPENING,0000,0000,0000,,{\blur2}pues tus palabras, deseos y valor
+Dialogue: 0,0:01:05.16,0:01:08.32,Cart_Opening,OPENING,0000,0000,0000,,{\blur2}siguen viviendo en mi interior
+Dialogue: 0,0:01:08.50,0:01:10.22,Cart_Opening,OPENING,0000,0000,0000,,{\blur2}y no morirán.
+Dialogue: 0,0:01:11.17,0:01:14.89,Cart_Opening,OPENING,0000,0000,0000,,{\blur2}El mismo camino decidimos recorrer,\Ny es que así debía ser.
+Dialogue: 0,0:01:15.05,0:01:16.42,Cart_Opening,OPENING,0000,0000,0000,,{\blur2}El momento llegó.
+Dialogue: 0,0:01:16.59,0:01:22.05,Cart_Opening,OPENING,0000,0000,0000,,{\blur2}Quise comprender\Nel motivo por el que aquella vez lloré.
+Dialogue: 0,0:01:22.22,0:01:23.13,Cart_Opening,OPENING,0000,0000,0000,,{\blur2}En el presente,
+Dialogue: 0,0:01:23.30,0:01:25.60,Cart_Opening,OPENING,0000,0000,0000,,{\blur2}si el viaje que hicimos\Nvuelvo a recorrer,
+Dialogue: 0,0:01:25.77,0:01:29.06,Cart_Opening,OPENING,0000,0000,0000,,{\blur2}aunque a mi lado no estés,
+Dialogue: 0,0:01:29.23,0:01:30.74,Cart_Opening,OPENING,0000,0000,0000,,{\blur2}encontrarlo sé que podré.
+Dialogue: 1,0:01:42.99,0:01:46.00,Cart_C_Tre,EPTITLE,0000,0000,0000,,{\p1\bord0\shad0}m 0 0 l 640 0 640 480 0 480{\p0}
+Dialogue: 2,0:01:42.99,0:01:46.00,Cart_EpiTitle,EPTITLE,0000,0000,0000,,{\blur0.2\c&HFAFFF7&\pos(560,299)}Episodio 6: El héroe de la aldea
+Dialogue: 0,0:01:53.88,0:01:56.39,Gen_Main,FERN,0000,0000,0000,,Si no tenía intención\Nde enfrentarse al dragón,
+Dialogue: 0,0:01:57.14,0:01:59.60,Gen_Main,FERN,0000,0000,0000,,¿por qué sigue entrenando?
+Dialogue: 0,0:02:01.06,0:02:03.14,Gen_Main,STARK,0000,0000,0000,,Cuando llegué a la aldea,
+Dialogue: 0,0:02:03.31,0:02:07.57,Gen_Main,STARK,0000,0000,0000,,sus habitantes parecían inquietos\Ny vivían aterrorizados por el dragón.
+Dialogue: 0,0:02:08.52,0:02:13.20,Gen_Main,STARK,0000,0000,0000,,Y ahora toda esa gente\Nvive con una sonrisa en la cara.
+Dialogue: 0,0:02:13.90,0:02:17.30,Gen_Main,STARK,0000,0000,0000,,Creen que están a salvo\Nporque me tienen a mí,
+Dialogue: 0,0:02:18.20,0:02:20.32,Gen_Main,STARK,0000,0000,0000,,pero en realidad yo no hice nada.
+Dialogue: 0,0:02:21.29,0:02:25.68,Gen_Main,STARK,0000,0000,0000,,Si el dragón no ha vuelto a atacar,\Nes porque no le apetece, sin más.
+Dialogue: 0,0:02:31.30,0:02:35.80,Gen_Main,FERN,0000,0000,0000,,Y si ataca la aldea, ¿lucharás?
+Dialogue: 0,0:02:36.18,0:02:37.79,Gen_Main,STARK,0000,0000,0000,,No quiero morir.
+Dialogue: 0,0:02:38.22,0:02:43.71,Gen_Main,STARK,0000,0000,0000,,Pero, para los aldeanos,\Nyo soy un héroe.
+Dialogue: 0,0:02:44.77,0:02:47.15,Gen_Main,STARK,0000,0000,0000,,Soy Stark, el héroe de la aldea.
+Dialogue: 0,0:02:47.86,0:02:49.89,Gen_Main,STARK,0000,0000,0000,,Mi deber es protegerlos.
+Dialogue: 0,0:02:52.28,0:02:56.72,Gen_Main,STARK,0000,0000,0000,,O eso me gustaría decir,\Nporque seguro que salgo por patas.
+Dialogue: 0,0:03:00.24,0:03:06.56,Gen_Main,STARK,0000,0000,0000,,Esta cicatriz me la hizo mi maestro,\Nno un monstruo.
+Dialogue: 0,0:03:11.42,0:03:14.24,Gen_Main,STARK,0000,0000,0000,,Fue la primera vez que me pegó.
+Dialogue: 0,0:03:16.30,0:03:18.34,Gen_Main,STARK,0000,0000,0000,,Se sentiría muy decepcionado conmigo.
+Dialogue: 0,0:03:19.64,0:03:24.47,Gen_Main,STARK,0000,0000,0000,,No llegué a recibir\Nni un solo halago por su parte.
+Dialogue: 0,0:03:32.44,0:03:33.48,Gen_Main,STARK,0000,0000,0000,,¿Qué pasa?
+Dialogue: 0,0:03:35.07,0:03:38.83,Gen_Main,FERN,0000,0000,0000,,Dudo que vaya a huir, señor Stark.
+Dialogue: 0,0:03:41.37,0:03:43.06,Gen_Main,STARK,0000,0000,0000,,¿Qué vas a saber tú de mí?
+Dialogue: 0,0:03:43.24,0:03:47.96,Gen_Main,FERN,0000,0000,0000,,No sé nada de usted, pero he recordado\Nel terror que sentí una vez.
+Dialogue: 0,0:03:48.12,0:03:49.58,Gen_Main,STARK,0000,0000,0000,,¿Qué terror?
+Dialogue: 0,0:03:51.25,0:03:53.70,Gen_Main,FERN,0000,0000,0000,,El de mi primera batalla\Ncontra un monstruo.
+Dialogue: 0,0:03:55.42,0:03:57.14,Gen_Main,FERN,0000,0000,0000,,Había entrenado muchísimo,
+Dialogue: 0,0:03:57.30,0:04:02.24,Gen_Main,FERN,0000,0000,0000,,pero el terror me invadió,\Nsacó mi lado más débil
+Dialogue: 0,0:04:03.81,0:04:05.47,Gen_Main,FERN,0000,0000,0000,,y opté por huir.
+Dialogue: 0,0:04:07.35,0:04:09.37,Gen_Main,FERN,0000,0000,0000,,El monstruo no dejaba de perseguirme.
+Dialogue: 0,0:04:09.85,0:04:12.44,Gen_Main,FERN,0000,0000,0000,,Y, no sé por qué,\Nla señorita Frieren no me ayudó.
+Dialogue: 0,0:04:12.61,0:04:15.55,Gen_Main,STARK,0000,0000,0000,,Vaya, mi maestro también hacía lo mismo.
+Dialogue: 0,0:04:15.73,0:04:19.76,Gen_Main,FERN,0000,0000,0000,,Cuando me acorraló,\Nme armé de valor
+Dialogue: 0,0:04:20.78,0:04:22.07,Gen_Main,FERN,0000,0000,0000,,y mi cuerpo se movió.
+Dialogue: 0,0:04:26.83,0:04:30.01,Gen_Main,FERN,0000,0000,0000,,Tan solo necesitaba voluntad.
+Dialogue: 0,0:04:30.71,0:04:34.36,Gen_Main,FERN,0000,0000,0000,,Nuestros esfuerzos\Njamás nos traicionarán.
+Dialogue: 0,0:04:35.46,0:04:38.36,Gen_Main,FERN,0000,0000,0000,,Aunque usted sea un cobarde sin remedio,
+Dialogue: 0,0:04:38.80,0:04:44.14,Gen_Main,FERN,0000,0000,0000,,considero que su voluntad\Nde proteger la aldea es auténtica.
+Dialogue: 0,0:04:52.77,0:04:55.18,Gen_Main,STARK,0000,0000,0000,,Conque mi voluntad, ¿eh?
+Dialogue: 0,0:05:02.28,0:05:03.38,Gen_Main,FRIEREN,0000,0000,0000,,¿Cómo te ha ido?
+Dialogue: 0,0:05:05.33,0:05:06.52,Gen_Main,FERN,0000,0000,0000,,No lo sé.
+Dialogue: 0,0:05:07.54,0:05:08.98,Gen_Main,FERN,0000,0000,0000,,No lo sé, pero…
+Dialogue: 0,0:05:11.12,0:05:13.38,Gen_Main,FERN,0000,0000,0000,,creo que todo irá bien.
+Dialogue: 0,0:05:23.43,0:05:24.66,Gen_Main,FERN,0000,0000,0000,,Pues no está.
+Dialogue: 0,0:05:24.85,0:05:25.96,Gen_Main,FRIEREN,0000,0000,0000,,Habrá huido.
+Dialogue: 0,0:05:26.35,0:05:28.22,Gen_Main,FRIEREN,0000,0000,0000,,Lástima, confiaba en él.
+Dialogue: 0,0:05:28.60,0:05:29.77,Gen_Main,FRIEREN,0000,0000,0000,,Qué le vamos a hacer.
+Dialogue: 0,0:05:29.93,0:05:32.55,Gen_Main,FRIEREN,0000,0000,0000,,Fern, nos tocará jugar\Nal pillapilla con el dragón.
+Dialogue: 0,0:05:36.82,0:05:37.90,Gen_Main,STARK,0000,0000,0000,,Frieren.
+Dialogue: 0,0:05:40.28,0:05:42.60,Gen_Main,STARK,0000,0000,0000,,Necesitas que lo entretenga\N30 segundos, ¿no?
+Dialogue: 0,0:05:43.91,0:05:45.49,Gen_Main,FRIEREN,0000,0000,0000,,Llegas tarde.
+Dialogue: 0,0:05:46.33,0:05:48.61,Gen_Main,STARK,0000,0000,0000,,¿Puedes prometerme una cosa?
+Dialogue: 0,0:05:48.79,0:05:53.00,Gen_Main,STARK,0000,0000,0000,,Si muero durante la batalla,\Nquiero que mates a ese dragón.
+Dialogue: 0,0:05:53.75,0:05:56.23,Gen_Main,FRIEREN,0000,0000,0000,,De acuerdo. Te lo prometo.
+Dialogue: 0,0:05:56.88,0:06:00.86,Gen_Main,FRIEREN,0000,0000,0000,,Pero ¿por qué quieres llegar\Na tal extremo por los aldeanos?
+Dialogue: 0,0:06:03.63,0:06:04.63,Gen_Main,FRIEREN,0000,0000,0000,,¿Qué?
+Dialogue: 0,0:06:04.80,0:06:07.73,Gen_Main,STARK,0000,0000,0000,,Nada, es que me ha parecido\Nuna pregunta extraña.
+Dialogue: 0,0:06:08.56,0:06:11.25,Gen_Main,STARK,0000,0000,0000,,Llevo tres años viviendo en esta aldea.
+Dialogue: 0,0:06:13.98,0:06:15.07,Gen_Main,FRIEREN,0000,0000,0000,,Eso no es nada.
+Dialogue: 0,0:06:15.23,0:06:16.33,Gen_Main,STARK,0000,0000,0000,,Sí que lo es.
+Dialogue: 0,0:06:20.36,0:06:23.20,Gen_Main,STARK,0000,0000,0000,,Bueno, pues manos a la obra.
+Dialogue: 0,0:06:23.74,0:06:25.53,Gen_Main,FERN,0000,0000,0000,,Le tiemblan las manos.
+Dialogue: 0,0:06:25.70,0:06:27.78,Gen_Main,STARK,0000,0000,0000,,Claro, porque tengo miedo.
+Dialogue: 0,0:06:29.62,0:06:31.51,Gen_Main,STARK,0000,0000,0000,,No es motivo de risa.
+Dialogue: 0,0:06:32.12,0:06:33.89,Gen_Main,FRIEREN,0000,0000,0000,,Eres igualito que Eisen.
+Dialogue: 0,0:06:34.54,0:06:35.87,Gen_Main,STARK,0000,0000,0000,,¿Mi maestro?
+Dialogue: 0,0:06:37.08,0:06:39.24,Gen_Main,HIMMEL,0000,0000,0000,,Es un enemigo formidable.
+Dialogue: 0,0:06:39.96,0:06:43.39,Gen_Main,FRIEREN,0000,0000,0000,,Eisen, te tiemblan las manos.\N¿Tienes miedo?
+Dialogue: 0,0:06:44.38,0:06:45.38,Gen_Main,EISEN,0000,0000,0000,,Sí.
+Dialogue: 0,0:06:45.93,0:06:47.86,Gen_Main,FRIEREN,0000,0000,0000,,¿Y lo reconoces así sin más?
+Dialogue: 0,0:06:48.64,0:06:51.68,Gen_Main,EISEN,0000,0000,0000,,El miedo no es nada malo.
+Dialogue: 0,0:06:52.56,0:06:57.52,Gen_Main,EISEN,0000,0000,0000,,Este mismo miedo\Nes el que me ha traído hasta aquí.
+Dialogue: 0,0:07:00.69,0:07:02.88,Gen_Main,FRIEREN,0000,0000,0000,,Tembláis de la misma forma.
+Dialogue: 0,0:07:08.53,0:07:09.62,Gen_Italics,STARK,0000,0000,0000,,Entiendo.
+Dialogue: 0,0:07:14.16,0:07:18.34,Gen_Italics,STARK,0000,0000,0000,,Así que mi maestro\Ntambién sentía miedo.
+Dialogue: 0,0:07:19.38,0:07:23.17,Gen_Italics,STARK,0000,0000,0000,,Solo me hace falta tener voluntad.
+Dialogue: 0,0:07:27.18,0:07:28.97,Gen_Main,FRIEREN,0000,0000,0000,,Ya está al alcance del dragón.
+Dialogue: 0,0:07:30.14,0:07:31.89,Gen_Main,FERN,0000,0000,0000,,No parece que vaya a atacarlo.
+Dialogue: 0,0:07:33.02,0:07:34.64,Gen_Main,FRIEREN,0000,0000,0000,,Se mantiene alerta.
+Dialogue: 0,0:07:35.81,0:07:37.26,Gen_Main,FRIEREN,0000,0000,0000,,Ya me parecía a mí.
+Dialogue: 0,0:07:45.57,0:07:48.42,Gen_Main,FRIEREN,0000,0000,0000,,Normal que dejase de atacar la aldea.
+Dialogue: 0,0:07:49.28,0:07:51.27,Gen_Main,FRIEREN,0000,0000,0000,,Los dragones son muy inteligentes.
+Dialogue: 0,0:07:51.91,0:07:55.67,Gen_Main,FRIEREN,0000,0000,0000,,Sabe que es una insensatez luchar\Ncontra un oponente más fuerte.
+Dialogue: 0,0:07:57.66,0:08:00.13,Gen_Main,FRIEREN,0000,0000,0000,,Eisen no atizó a Stark\Nporque este fuera débil,
+Dialogue: 0,0:08:01.00,0:08:05.60,Gen_Main,FRIEREN,0000,0000,0000,,ni tampoco porque lo decepcionara.
+Dialogue: 0,0:08:10.84,0:08:13.57,Gen_Main,EISEN,0000,0000,0000,,Nos peleamos y nos separamos.
+Dialogue: 0,0:08:14.31,0:08:15.51,Gen_Main,FRIEREN,0000,0000,0000,,¿Le pegaste?
+Dialogue: 0,0:08:18.44,0:08:22.30,Gen_Main,EISEN,0000,0000,0000,,Me dejé llevar. Fue un acto reflejo.
+Dialogue: 0,0:08:22.90,0:08:25.49,Gen_Main,EISEN,0000,0000,0000,,Lo que hice fue lamentable.
+Dialogue: 0,0:08:27.32,0:08:28.67,Gen_Main,EISEN,0000,0000,0000,,Tenía miedo.
+Dialogue: 0,0:08:29.91,0:08:33.28,Gen_Main,EISEN,0000,0000,0000,,Le tenía miedo a él, Frieren.
+Dialogue: 0,0:08:34.74,0:08:37.18,Gen_Main,EISEN,0000,0000,0000,,No daba crédito a lo que veía.
+Dialogue: 0,0:08:38.04,0:08:43.63,Gen_Main,EISEN,0000,0000,0000,,Mi discípulo se convertirá\Nen un guerrero excepcional.
+Dialogue: 0,0:09:17.37,0:09:19.45,Gen_Main,STARK,0000,0000,0000,,¡Ahora! ¡Acribilladlo!
+Dialogue: 0,0:09:23.29,0:09:25.60,Gen_Main,STARK,0000,0000,0000,,¡Eh! ¿Por qué no disparáis?
+Dialogue: 0,0:09:25.75,0:09:27.59,Gen_Main,STARK,0000,0000,0000,,¡He hecho lo que me habías pedido!
+Dialogue: 0,0:09:28.01,0:09:29.76,Gen_Main,STARK,0000,0000,0000,,¿Pretendes que luche yo solo?
+Dialogue: 0,0:09:29.92,0:09:31.86,Gen_Main,STARK,0000,0000,0000,,¡No me toques la moral, vejestorio!
+Dialogue: 0,0:09:32.22,0:09:34.64,Gen_Main,STARK,0000,0000,0000,,-¡Eres como mi maestro!\N-Ya está muerto.
+Dialogue: 0,0:09:37.47,0:09:39.03,Gen_Main,FRIEREN,0000,0000,0000,,Y va y me llama vejestorio.
+Dialogue: 0,0:09:40.02,0:09:41.89,Gen_Italics,FERN,0000,0000,0000,,Miedo me da lo que vaya a hacerle.
+Dialogue: 0,0:09:45.40,0:09:48.90,Gen_Italics,STARK,0000,0000,0000,,¿Cómo? ¿Me lo he cargado?
+Dialogue: 0,0:09:50.28,0:09:54.58,Gen_Italics,STARK,0000,0000,0000,,¿He vencido yo solo al dragón?
+Dialogue: 0,0:09:56.45,0:09:57.58,Gen_Main,FRIEREN,0000,0000,0000,,Stark.
+Dialogue: 0,0:09:58.79,0:10:00.08,Gen_Main,FRIEREN,0000,0000,0000,,Buen trabajo.
+Dialogue: 0,0:10:00.45,0:10:03.43,Gen_Main,FRIEREN,0000,0000,0000,,Has superado mis expectativas.\NTe felicito.
+Dialogue: 0,0:10:06.13,0:10:09.09,Gen_Main,FRIEREN,0000,0000,0000,,Mirad cuántos tesoros, ¡qué bien!
+Dialogue: 0,0:10:09.25,0:10:11.30,Gen_Main,FERN,0000,0000,0000,,No podemos llevárnoslo todo.
+Dialogue: 0,0:10:16.51,0:10:18.25,Gen_Main,FERN,0000,0000,0000,,Tres cosas como mucho, ¿vale?
+Dialogue: 0,0:10:22.27,0:10:24.33,Gen_Main,STARK,0000,0000,0000,,Anda que menuda tontería.
+Dialogue: 0,0:10:24.73,0:10:26.92,Gen_Main,STARK,0000,0000,0000,,¿Qué tiene esto de interesante?
+Dialogue: 0,0:10:27.11,0:10:28.44,Gen_Main,FRIEREN,0000,0000,0000,,Es una montaña de tesoros.
+Dialogue: 0,0:10:29.19,0:10:35.18,Gen_Main,STARK,0000,0000,0000,,Mi maestro me dijo que,\Npor tu culpa, vuestro viaje fue absurdo.
+Dialogue: 0,0:10:35.49,0:10:36.59,Gen_Main,FRIEREN,0000,0000,0000,,¿Ah, sí?
+Dialogue: 0,0:10:36.95,0:10:41.26,Gen_Main,STARK,0000,0000,0000,,Dijo que fue absurdo,\Npero también muy divertido.
+Dialogue: 0,0:10:45.42,0:10:48.89,Gen_Main,HEITER,0000,0000,0000,,¡Increíble, ha salido hielo picado!
+Dialogue: 0,0:10:49.63,0:10:51.79,Gen_Main,FRIEREN,0000,0000,0000,,¿Ves?\NHa valido la pena explorar la zona.
+Dialogue: 0,0:10:51.96,0:10:54.78,Gen_Main,HEITER,0000,0000,0000,,¡Pero fíjate, está esponjosito, no duro!
+Dialogue: 0,0:10:55.02,0:10:56.05,Gen_Main,FRIEREN,0000,0000,0000,,Es verdad.
+Dialogue: 0,0:10:56.22,0:11:00.02,Gen_Main,EISEN,0000,0000,0000,,Esto es absurdo.\N¿Podemos permitirnos perder el tiempo?
+Dialogue: 0,0:11:00.18,0:11:04.45,Gen_Main,HIMMEL,0000,0000,0000,,¿Qué más da?\NEl viaje no ha hecho más que empezar.
+Dialogue: 0,0:11:05.14,0:11:08.70,Gen_Main,EISEN,0000,0000,0000,,Los héroes del sur, de quienes\Nse decía que eran los más fuertes,
+Dialogue: 0,0:11:08.86,0:11:11.44,Gen_Main,EISEN,0000,0000,0000,,cayeron ante los Siete Sabios\Nde la Destrucción.
+Dialogue: 0,0:11:12.57,0:11:17.30,Gen_Main,EISEN,0000,0000,0000,,No sabemos\Nsi saldremos con vida de esta.
+Dialogue: 0,0:11:18.12,0:11:21.68,Gen_Main,HIMMEL,0000,0000,0000,,Eisen, ¿preferirías que el viaje\Nestuviera lleno de sufrimiento?
+Dialogue: 0,0:11:24.96,0:11:30.49,Gen_Main,HIMMEL,0000,0000,0000,,Personalmente, prefiero que el viaje\Nsea absurdo y divertido
+Dialogue: 0,0:11:30.89,0:11:32.92,Gen_Main,HIMMEL,0000,0000,0000,,y podamos reírnos al acabarlo.
+Dialogue: 0,0:11:35.97,0:11:39.54,Gen_Main,HEITER,0000,0000,0000,,Fíjate, se derrite en cuanto lo tocas.
+Dialogue: 0,0:11:39.72,0:11:42.31,Gen_Main,FRIEREN/EISEN,0000,0000,0000,,-No lo toques. Nos lo comeremos.\N-Qué tontería.
+Dialogue: 0,0:11:42.47,0:11:45.20,Gen_Main,HEITER,0000,0000,0000,,Por cierto, Frieren, ¿y el sirope?
+Dialogue: 0,0:11:45.35,0:11:48.23,Gen_Main,FREIREN/HIMMEL,0000,0000,0000,,-No tengo ningún hechizo para eso.\N-¿No?
+Dialogue: 0,0:11:48.40,0:11:50.28,Gen_Main,EISEN,0000,0000,0000,,En serio, qué situación más absurda.
+Dialogue: 0,0:12:05.08,0:12:07.71,Gen_Main,FREIREN,0000,0000,0000,,¿Y bien? ¿Ves a través de la ropa?
+Dialogue: 0,0:12:07.87,0:12:12.07,Gen_Main,FERN,0000,0000,0000,,Sí, pero no le veo\Nmucho interés a este hechizo.
+Dialogue: 0,0:12:12.25,0:12:15.06,Gen_Main,FRIEREN,0000,0000,0000,,Vaya, siento que mi cuerpo\Nno te parezca interesante.
+Dialogue: 0,0:12:17.88,0:12:18.89,Gen_Main,STARK,0000,0000,0000,,¿Qué?
+Dialogue: 0,0:12:19.84,0:12:22.48,Gen_Main,FERN/STARK,0000,0000,0000,,-Qué pequeña.\N-¡No es pequeña!
+Dialogue: 0,0:12:22.97,0:12:26.71,Gen_Main,FRIEREN,0000,0000,0000,,Bueno, ¿qué piensas hacer ahora, Stark?
+Dialogue: 0,0:12:26.89,0:12:29.48,Gen_Main,FRIEREN,0000,0000,0000,,Puedes volver con Eisen si quieres.
+Dialogue: 0,0:12:30.23,0:12:33.00,Gen_Main,STARK,0000,0000,0000,,Mi maestro dijo\Nque me llevaseis con vosotras, ¿no?
+Dialogue: 0,0:12:33.73,0:12:34.87,Gen_Main,STARK,0000,0000,0000,,Además…
+Dialogue: 0,0:12:35.78,0:12:39.74,Gen_Main,STARK,0000,0000,0000,,me han entrado ganas\Nde emprender un viaje absurdo.
+Dialogue: 0,0:12:44.57,0:12:49.99,Cart_A_Tre,CARTEL,0000,0000,0000,,{\an7\bord0\fs14\shad1\4c&H000000&\fad(900,0)\4a&HBC&\pos(40,41)}28 años después de la muerte del héroe Himmel,\Nen la ciudad fortificada de Waal,\Ncerca de la garganta de Riegel,\Nen las tierras del centro
+Dialogue: 0,0:12:50.75,0:12:54.50,Gen_Main,GUARD CAPTAIN,0000,0000,0000,,Los monstruos están\Nmuy activos en las tierras del norte.
+Dialogue: 0,0:12:55.05,0:12:58.59,Gen_Main,GUARD CAPTAIN,0000,0000,0000,,Ahora mismo no está permitido\Nel tránsito a través de la frontera.
+Dialogue: 0,0:12:59.22,0:13:02.86,Gen_Main,FERN,0000,0000,0000,,¿Y cuándo volverá a abrirse la frontera?
+Dialogue: 0,0:13:03.01,0:13:04.41,Gen_Main,GUARD CAPTAIN,0000,0000,0000,,No lo sé.
+Dialogue: 0,0:13:04.60,0:13:07.36,Gen_Main,GUARD CAPTAIN,0000,0000,0000,,Lo que sí puedo decir es que,\Ndesde que trabajo aquí,
+Dialogue: 0,0:13:07.52,0:13:11.04,Gen_Main,GUARD CAPTAIN,0000,0000,0000,,ni una persona o monstruo ha cruzado.
+Dialogue: 0,0:13:12.27,0:13:13.62,Gen_Main,GUARD,0000,0000,0000,,Capitán de la guardia.
+Dialogue: 0,0:13:14.40,0:13:17.00,Gen_Main,GUARD,0000,0000,0000,,Disculpe, pero le reclama el chambelán.
+Dialogue: 0,0:13:17.15,0:13:18.23,Gen_Main,GUARD CAPTAIN,0000,0000,0000,,Enseguida voy.
+Dialogue: 0,0:13:19.32,0:13:21.24,Gen_Main,GUARD CAPTAIN,0000,0000,0000,,Escuchad, aventuras y aventurero.
+Dialogue: 0,0:13:21.86,0:13:25.34,Gen_Main,GUARD CAPTAIN,0000,0000,0000,,No causéis ningún problema en la ciudad.
+Dialogue: 0,0:13:30.37,0:13:32.83,Gen_Main,FERN,0000,0000,0000,,Qué bienvenida más poco cordial.
+Dialogue: 0,0:13:33.21,0:13:36.88,Gen_Main,FRIEREN,0000,0000,0000,,Desde luego.\NPero como guardia es excelente.
+Dialogue: 0,0:13:37.05,0:13:38.71,Gen_Main,FRIEREN,0000,0000,0000,,Es estricto con los forasteros,
+Dialogue: 0,0:13:39.09,0:13:42.10,Gen_Main,FRIEREN,0000,0000,0000,,y todos los guardias deberían ser así.
+Dialogue: 0,0:13:45.60,0:13:50.10,Gen_Main,FRIEREN,0000,0000,0000,,Pero bueno, parece que estamos\Nen una ciudad segura,
+Dialogue: 0,0:13:50.27,0:13:52.31,Gen_Main,FRIEREN,0000,0000,0000,,así que nos quedaremos un tiempo.
+Dialogue: 0,0:13:53.48,0:13:56.70,Gen_Main,FRIEREN,0000,0000,0000,,Podremos aprovechar\Npara retomar los estudios de magia.
+Dialogue: 0,0:13:56.86,0:14:00.07,Gen_Main,FRIEREN,0000,0000,0000,,En cuanto dejemos el equipaje\Nen la posada, salimos de compras.
+Dialogue: 0,0:14:03.66,0:14:07.86,Gen_Main,FRIEREN,0000,0000,0000,,¿Qué ocurre? La frontera está cerrada.\NNo nos queda otra.
+Dialogue: 0,0:14:08.66,0:14:10.65,Gen_Main,FRIEREN,0000,0000,0000,,Adelante, podéis marcharos.
+Dialogue: 0,0:14:10.83,0:14:12.71,Gen_Main,FRIEREN,0000,0000,0000,,Voy a reservar una habitación.
+Dialogue: 0,0:14:15.13,0:14:16.92,Gen_Main,STARK,0000,0000,0000,,¿Te apetece comer algo?
+Dialogue: 0,0:14:18.71,0:14:20.44,Gen_Main,STARK,0000,0000,0000,,Captado. Iré yo solo.
+Dialogue: 0,0:14:21.72,0:14:22.93,Gen_Main,STARK,0000,0000,0000,,Qué canguelo.
+Dialogue: 0,0:14:27.72,0:14:30.99,Gen_Main,VILLAGER A,0000,0000,0000,,Dicen que también\Nhan cerrado la ruta marítima.
+Dialogue: 0,0:14:31.64,0:14:35.03,Gen_Main,VILLAGER B,0000,0000,0000,,El ejército de las tierras del norte\Npretende subyugarlos,
+Dialogue: 0,0:14:35.19,0:14:38.50,Gen_Main,VILLAGER B,0000,0000,0000,,pero no creo que abran\Nla frontera hasta dentro de dos años.
+Dialogue: 0,0:14:39.44,0:14:41.36,Gen_Main,VILLAGER B,0000,0000,0000,,Menuda ruina para los comercios.
+Dialogue: 0,0:14:44.45,0:14:48.77,Gen_Main,STARK,0000,0000,0000,,Cuánto tiempo sin tomarme\Nel superespecial de frutas del bosque.
+Dialogue: 0,0:14:49.45,0:14:53.08,Gen_Main,STARK,0000,0000,0000,,No pasaba por aquí desde crío,\Ny como no podía comérmelo entero,
+Dialogue: 0,0:14:53.25,0:14:55.16,Gen_Main,STARK,0000,0000,0000,,lo compartía con mi maestro.
+Dialogue: 0,0:14:56.63,0:14:59.35,Gen_Main,STARK,0000,0000,0000,,Pero juraría que antes era más grande.
+Dialogue: 0,0:14:59.71,0:15:03.97,Gen_Main,BARKEEP,0000,0000,0000,,Eso es porque ya te has hecho mayor.
+Dialogue: 0,0:15:04.97,0:15:08.97,Gen_Main,STARK,0000,0000,0000,,Claro. Sí, supongo que he crecido.
+Dialogue: 0,0:15:09.89,0:15:12.82,Gen_Main,STARK,0000,0000,0000,,Cuando era pequeño,\Ntodo me parecía enorme.
+Dialogue: 0,0:15:13.43,0:15:18.98,Gen_Main,STARK,0000,0000,0000,,Hasta los anchos hombros de mi maestro\Npasaron a resultarme pequeñitos.
+Dialogue: 0,0:15:20.23,0:15:22.95,Gen_Main,BARKEEP,0000,0000,0000,,El señor Eisen ya tiene una edad.
+Dialogue: 0,0:15:23.11,0:15:25.42,Gen_Main,BARKEEP,0000,0000,0000,,Espero que lo estés honrando\Ncomo es debido.
+Dialogue: 0,0:15:27.36,0:15:29.11,Gen_Main,STARK,0000,0000,0000,,Estoy en ello, sí.
+Dialogue: 0,0:15:30.16,0:15:32.38,Gen_Main,STARK,0000,0000,0000,,Pero, ahora en serio, ¿tan pequeño era?
+Dialogue: 0,0:15:32.54,0:15:35.79,Gen_Main,MASTER,0000,0000,0000,,El paso del tiempo\Nes muy cruel, ¿verdad?
+Dialogue: 0,0:15:41.09,0:15:42.75,Gen_Main,STARK,0000,0000,0000,,¿Qué pasa? ¿Algún problema?
+Dialogue: 0,0:15:42.92,0:15:44.56,Gen_Main,STARK,0000,0000,0000,,Lo he pagado con mi dinero.
+Dialogue: 0,0:15:45.26,0:15:47.64,Gen_Main,FERN,0000,0000,0000,,Hola. Un vaso de leche, por favor.
+Dialogue: 0,0:15:47.80,0:15:48.85,Gen_Main,BARKEEP,0000,0000,0000,,Marchando.
+Dialogue: 0,0:15:50.72,0:15:54.07,Gen_Main,STARK,0000,0000,0000,,¿Eh? ¿Qué te pasa?\N¿Por qué estás enfadada?
+Dialogue: 0,0:15:55.14,0:15:56.30,Gen_Main,FERN,0000,0000,0000,,Señor Stark.
+Dialogue: 0,0:15:56.48,0:15:58.52,Gen_Main,STARK,0000,0000,0000,,Muy bien, te doy la mitad.
+Dialogue: 0,0:15:58.69,0:16:00.19,Gen_Main,FERN,0000,0000,0000,,No iba a pedirle eso.
+Dialogue: 0,0:16:00.98,0:16:05.85,Gen_Main,FERN,0000,0000,0000,,¿Qué me diría si tuviéramos\Nque quedarnos aquí más de dos años?
+Dialogue: 0,0:16:06.03,0:16:07.33,Gen_Main,STARK,0000,0000,0000,,¿Eh? Pues que no quiero.
+Dialogue: 0,0:16:07.49,0:16:09.83,Gen_Main,FERN,0000,0000,0000,,Claro, no le haría\Nninguna gracia, ¿a que no?
+Dialogue: 0,0:16:09.99,0:16:11.00,Gen_Main,STARK,0000,0000,0000,,Ni pizca.
+Dialogue: 0,0:16:11.16,0:16:12.20,Gen_Italics,STARK,0000,0000,0000,,¿Qué le pasa a esta?
+Dialogue: 0,0:16:12.58,0:16:16.77,Gen_Main,FERN,0000,0000,0000,,Es un alivio. Veo que usted es normal.
+Dialogue: 0,0:16:16.96,0:16:19.71,Gen_Main,STARK,0000,0000,0000,,Oye, ¿he hecho algo\Nque te haya ofendido?
+Dialogue: 0,0:16:21.54,0:16:24.34,Gen_Main,STARK,0000,0000,0000,,Una forma de cruzar la frontera…
+Dialogue: 0,0:16:24.80,0:16:27.53,Gen_Main,STARK,0000,0000,0000,,Por supuesto. Te ayudaré a investigar.
+Dialogue: 0,0:16:27.72,0:16:29.34,Gen_Main,FERN,0000,0000,0000,,Muchas gracias.
+Dialogue: 0,0:16:29.93,0:16:33.35,Gen_Main,STARK,0000,0000,0000,,¿No se podría pasar volando por encima?
+Dialogue: 0,0:16:34.18,0:16:36.53,Gen_Main,FERN,0000,0000,0000,,La frontera con las tierras del norte
+Dialogue: 0,0:16:36.68,0:16:39.63,Gen_Main,FERN,0000,0000,0000,,la protege una barrera\Nque llega hasta muy arriba.
+Dialogue: 0,0:16:39.81,0:16:41.59,Gen_Main,FERN,0000,0000,0000,,No se puede cruzar así.
+Dialogue: 0,0:16:41.77,0:16:45.80,Gen_Main,STARK,0000,0000,0000,,Es natural. Si no,\Npodrían pasar monstruos voladores.
+Dialogue: 0,0:16:46.94,0:16:50.34,Gen_Main,STARK,0000,0000,0000,,Pues qué remedio.\NNos tocará ir al gremio de comerciantes.
+Dialogue: 0,0:16:50.49,0:16:52.51,Gen_Main,STARK,0000,0000,0000,,Quizá tengan negocios con el exterior.
+Dialogue: 0,0:17:04.46,0:17:06.65,Gen_Main,FERN,0000,0000,0000,,El comercio está totalmente bloqueado.
+Dialogue: 0,0:17:07.21,0:17:09.91,Gen_Main,FERN,0000,0000,0000,,No pueden pasar\Nni los convoyes con escolta.
+Dialogue: 0,0:17:10.09,0:17:12.76,Gen_Main,FERN,0000,0000,0000,,Las tierras del norte\Ndeben de ser muy peligrosas.
+Dialogue: 0,0:17:13.89,0:17:16.77,Gen_Main,FERN,0000,0000,0000,,Habrá que esperar\Nhasta que se calme la cosa.
+Dialogue: 0,0:17:17.93,0:17:22.40,Gen_Main,STARK,0000,0000,0000,,No, hablaremos con el mercado negro\Ny el gremio de ladrones.
+Dialogue: 0,0:17:23.15,0:17:25.67,Gen_Main,FERN,0000,0000,0000,,Eso podría ser peligroso, ¿no?
+Dialogue: 0,0:17:25.86,0:17:30.99,Gen_Main,STARK,0000,0000,0000,,No pasará nada. Tengo pinta de ser duro\Ny se me da bien tirarme faroles.
+Dialogue: 0,0:17:32.20,0:17:33.89,Gen_Main,FERN,0000,0000,0000,,Y tiene cara de maleante.
+Dialogue: 0,0:17:34.07,0:17:35.07,Gen_Main,STARK,0000,0000,0000,,A callar.
+Dialogue: 0,0:17:53.30,0:17:54.75,Gen_Main,STARK,0000,0000,0000,,No ha habido suerte.
+Dialogue: 0,0:17:55.60,0:17:59.99,Gen_Main,STARK,0000,0000,0000,,Pero no me sorprende.\NSe enfrentan a una especie de asedio.
+Dialogue: 0,0:18:00.14,0:18:02.33,Gen_Main,STARK,0000,0000,0000,,Si no abren, poco podemos hacer.
+Dialogue: 0,0:18:02.64,0:18:06.86,Gen_Main,STARK,0000,0000,0000,,Bueno, ya que estamos,\N¿visitamos el cuartel de la guardia?
+Dialogue: 0,0:18:09.73,0:18:10.83,Gen_Main,STARK,0000,0000,0000,,¿Qué sucede?
+Dialogue: 0,0:18:10.99,0:18:15.51,Gen_Main,FERN,0000,0000,0000,,Nada, es que está siendo\Nespecialmente cooperativo, señor.
+Dialogue: 0,0:18:15.66,0:18:17.91,Gen_Main,STARK,0000,0000,0000,,La idea ha sido tuya, ¿no?
+Dialogue: 0,0:18:18.08,0:18:20.08,Gen_Main,STARK,0000,0000,0000,,Tú tampoco quieres esperar, ¿verdad?
+Dialogue: 0,0:18:20.54,0:18:23.08,Gen_Main,FERN,0000,0000,0000,,Usted parece más desesperado que yo.
+Dialogue: 0,0:18:25.67,0:18:28.97,Gen_Main,STARK,0000,0000,0000,,Ya, es que no tengo\Nmucho tiempo que digamos.
+Dialogue: 0,0:18:29.59,0:18:31.01,Gen_Main,FERN,0000,0000,0000,,¿Qué quiere decir?
+Dialogue: 0,0:18:33.13,0:18:35.95,Gen_Main,STARK,0000,0000,0000,,Las vistas de aquí son preciosas, ¿eh?
+Dialogue: 0,0:18:36.14,0:18:37.86,Gen_Main,STARK,0000,0000,0000,,El norte se ve muy bien.
+Dialogue: 0,0:18:38.72,0:18:42.25,Gen_Main,STARK,0000,0000,0000,,Cuando era pequeño,\Nmi maestro me trajo aquí.
+Dialogue: 0,0:18:45.40,0:18:50.06,Gen_Main,EISEN,0000,0000,0000,,Desde esta ciudad\Npartí hacia las tierras del norte.
+Dialogue: 0,0:18:50.53,0:18:52.65,Gen_Main,YOUNG STARK,0000,0000,0000,,¿Y cómo fue ese viaje, maestro?
+Dialogue: 0,0:18:53.36,0:18:57.97,Gen_Main,EISEN,0000,0000,0000,,¿Quieres que te lo cuente?\NPues resulta que aquel viaje…
+Dialogue: 0,0:18:58.12,0:19:01.14,Gen_Main,STARK,0000,0000,0000,,Casi nunca hablaba sobre sí mismo, pero…
+Dialogue: 0,0:19:01.79,0:19:04.95,Gen_Main,STARK,0000,0000,0000,,me contó ilusionado el viaje\Nque hizo con su grupo de héroes.
+Dialogue: 0,0:19:06.04,0:19:08.49,Gen_Main,STARK,0000,0000,0000,,De la larga vida que ha tenido,
+Dialogue: 0,0:19:08.67,0:19:13.01,Gen_Main,STARK,0000,0000,0000,,no hubo nada que atesorase más\Nque aquellos diez años de aventuras.
+Dialogue: 0,0:19:14.34,0:19:16.77,Gen_Main,STARK,0000,0000,0000,,Seguro que a Frieren le pasa igual.
+Dialogue: 0,0:19:18.34,0:19:19.58,Gen_Main,FERN,0000,0000,0000,,Quién sabe.
+Dialogue: 0,0:19:20.97,0:19:24.43,Gen_Main,STARK,0000,0000,0000,,Pero mi maestro\Nya está muy mayor para viajar.
+Dialogue: 0,0:19:25.69,0:19:29.19,Gen_Main,STARK,0000,0000,0000,,Y por eso os pidió\Nque me llevaseis con vosotras.
+Dialogue: 0,0:19:30.40,0:19:32.07,Gen_Main,STARK,0000,0000,0000,,Así que me corresponde
+Dialogue: 0,0:19:32.38,0:19:37.81,Gen_Main,STARK,0000,0000,0000,,experimentar un viaje absurdo\Ny divertido en su lugar
+Dialogue: 0,0:19:37.99,0:19:40.97,Gen_Main,STARK,0000,0000,0000,,para, cuando vuelva,\Npoder contárselo en detalle.
+Dialogue: 0,0:19:42.29,0:19:45.17,Gen_Main,STARK,0000,0000,0000,,Es lo único que puedo hacer\Npara pagarle lo que le debo.
+Dialogue: 0,0:19:46.58,0:19:50.31,Gen_Main,STARK,0000,0000,0000,,Pero, si tardo demasiado,\Nmi maestro acabará muriendo.
+Dialogue: 0,0:19:53.55,0:19:57.44,Gen_Main,FERN,0000,0000,0000,,Entonces no podemos pararnos\Naquí mucho tiempo.
+Dialogue: 0,0:19:57.97,0:20:02.09,Gen_Main,STARK,0000,0000,0000,,Bueno, supongo que todavía\Nle quedan bastantes años de vida.
+Dialogue: 0,0:20:15.11,0:20:19.69,Gen_Main,FERN,0000,0000,0000,,Señorita Frieren, ¿qué hace usted aquí?
+Dialogue: 0,0:20:19.86,0:20:21.62,Gen_Main,FRIEREN,0000,0000,0000,,Guarda silencio.
+Dialogue: 0,0:20:22.20,0:20:23.67,Gen_Main,FRIEREN,0000,0000,0000,,Me están siguiendo.
+Dialogue: 0,0:20:31.96,0:20:34.45,Gen_Main,STARK,0000,0000,0000,,Pero ¿qué narices has hecho?
+Dialogue: 0,0:20:34.63,0:20:35.81,Gen_Main,FRIEREN,0000,0000,0000,,No tengo ni idea.
+Dialogue: 0,0:20:35.96,0:20:38.65,Gen_Main,FRIEREN,0000,0000,0000,,Solo estaba curioseando\Nen tiendas de magia.
+Dialogue: 0,0:20:42.72,0:20:45.87,Gen_Main,GUARD CAPTAIN,0000,0000,0000,,Lo lamento muchísimo, señorita Frieren.
+Dialogue: 0,0:20:46.06,0:20:47.32,Gen_Main,GUARD CAPTAIN,0000,0000,0000,,Le ruego que me perdone.
+Dialogue: 0,0:20:48.35,0:20:52.63,Gen_Main,FRIEREN,0000,0000,0000,,Espera. Esto me da mala espina.
+Dialogue: 0,0:20:53.82,0:20:57.67,Gen_Main,CASTELLAN,0000,0000,0000,,El capitán de la guardia\Nha sido harto descortés con usted.
+Dialogue: 0,0:20:58.19,0:21:01.93,Gen_Main,CASTELLAN,0000,0000,0000,,Como chambelán de la ciudad,\Nle ofrezco mis más sinceras disculpas.
+Dialogue: 0,0:21:02.78,0:21:07.40,Gen_Main,FRIEREN,0000,0000,0000,,No pasa nada.\NÉl solo ha cumplido con su deber.
+Dialogue: 0,0:21:07.58,0:21:10.60,Gen_Main,FRIEREN,0000,0000,0000,,Tampoco es que tenga mucha prisa,\Nquería tomármelo con…
+Dialogue: 0,0:21:10.75,0:21:14.00,Gen_Main,CASTELLAN,0000,0000,0000,,Tiene pensado aventurarse\Na las tierras del norte, ¿correcto?
+Dialogue: 0,0:21:15.17,0:21:18.93,Gen_Main,CASTELLAN,0000,0000,0000,,Tengo entendido que el norte\Nestá inmerso en un conflicto
+Dialogue: 0,0:21:19.09,0:21:21.06,Gen_Main,CASTELLAN,0000,0000,0000,,por culpa del ejército del Rey Demonio.
+Dialogue: 0,0:21:21.47,0:21:24.18,Gen_Main,CASTELLAN,0000,0000,0000,,Ha de estar consternada\Npor la situación actual.
+Dialogue: 0,0:21:24.35,0:21:27.93,Gen_Main,CASTELLAN,0000,0000,0000,,Sin duda, lo que pretende hacer\Nes algo heroico.
+Dialogue: 0,0:21:28.52,0:21:32.02,Gen_Main,CASTELLAN,0000,0000,0000,,Los habitantes de las tierras del norte\Nla recibirán con gusto.
+Dialogue: 0,0:21:32.19,0:21:35.44,Gen_Main,CASTELLAN,0000,0000,0000,,Puede usted cruzar\Nla frontera con total libertad.
+Dialogue: 0,0:21:48.66,0:21:51.20,Gen_Main,FERN,0000,0000,0000,,Pues sí que ha sido fácil cruzarla.
+Dialogue: 0,0:21:51.37,0:21:55.31,Gen_Main,FERN,0000,0000,0000,,Tenía que haberse presentado\Ndesde el principio, señorita Frieren.
+Dialogue: 0,0:21:56.09,0:21:58.63,Gen_Main,FRIEREN,0000,0000,0000,,No pensé que fuera a servir de nada.
+Dialogue: 0,0:21:59.30,0:22:01.23,Gen_Main,FRIEREN,0000,0000,0000,,Y bueno, quería tomármelo con calma.
+Dialogue: 0,0:22:01.67,0:22:05.33,Gen_Main,FRIEREN,0000,0000,0000,,No me gustan mucho estas cosas.
+Dialogue: 0,0:22:06.05,0:22:08.52,Gen_Main,FRIEREN,0000,0000,0000,,Así es imposible relajarse.
+Dialogue: 0,0:22:09.35,0:22:12.10,Gen_Main,STARK,0000,0000,0000,,A mí me alegra poder presenciarlo.
+Dialogue: 0,0:22:20.11,0:22:23.63,Gen_Main,STARK,0000,0000,0000,,Seguro que mi maestro vivió\Nalgo parecido al partir hacia el norte.
+Dialogue: 0,0:22:36.46,0:22:37.53,Gen_Main,FRIEREN,0000,0000,0000,,Así es.
+Dialogue: 0,0:22:39.00,0:22:43.34,Gen_Main,FRIEREN,0000,0000,0000,,Es una lástima. Con las ganas\Nque tenía de centrarme en mis estudios.
+Dialogue: 0,0:22:43.51,0:22:44.66,Gen_Main,FERN,0000,0000,0000,,¿Aún sigue con eso?
+Dialogue: 0,0:22:44.84,0:22:48.11,Gen_Main,STARK,0000,0000,0000,,Si supieras lo mucho\Nque nos hemos esforzado… ¿Verdad?
+Dialogue: 0,0:22:48.38,0:22:49.44,Gen_Main,FERN,0000,0000,0000,,Sí.
+Dialogue: 0,0:22:49.96,0:22:52.35,Cart_Ending,ENDING,0000,0000,0000,,{\blur2}¿Va todo bien?
+Dialogue: 0,0:22:52.88,0:22:54.87,Cart_Ending,ENDING,0000,0000,0000,,{\blur2}¿Puedes oírme?
+Dialogue: 0,0:22:55.67,0:23:01.74,Cart_Ending,ENDING,0000,0000,0000,,{\blur2}Las vías solitarias del tren recorro
+Dialogue: 0,0:23:01.89,0:23:04.10,Cart_Ending,ENDING,0000,0000,0000,,{\blur2}mientras en exceso lloro.
+Dialogue: 0,0:23:04.68,0:23:07.24,Cart_Ending,ENDING,0000,0000,0000,,{\blur2}Tu sonrisa deseo ver.
+Dialogue: 0,0:23:07.39,0:23:13.28,Cart_Ending,ENDING,0000,0000,0000,,{\blur2}Me aferro a los recuerdos\Nque vivos anhelo mantener.
+Dialogue: 0,0:23:13.44,0:23:16.97,Cart_Ending,ENDING,0000,0000,0000,,{\blur2}Palabras más valiosas que una despedida
+Dialogue: 0,0:23:17.15,0:23:19.82,Cart_Ending,ENDING,0000,0000,0000,,{\blur2}son las que quisiera expresarte.
+Dialogue: 0,0:23:19.99,0:23:25.43,Cart_Ending,ENDING,0000,0000,0000,,{\blur2}Normales y corrientes, pero especiales.
+Dialogue: 0,0:23:25.58,0:23:28.95,Cart_Ending,ENDING,0000,0000,0000,,{\blur2}Existen cosas\Nque no habría podido presenciar
+Dialogue: 0,0:23:29.12,0:23:32.00,Cart_Ending,ENDING,0000,0000,0000,,{\blur2}si con esta vista\Nno hubiese podido contar.
+Dialogue: 0,0:23:32.17,0:23:36.76,Cart_Ending,ENDING,0000,0000,0000,,{\blur2}Ignoro por qué estas imágenes\Nempezaron a rebosar.
+Dialogue: 0,0:23:36.92,0:23:42.86,Cart_Ending,ENDING,0000,0000,0000,,{\blur2}Lo tengo claro,\Nque si volviera a nacer,
+Dialogue: 0,0:23:43.01,0:23:48.68,Cart_Ending,ENDING,0000,0000,0000,,{\blur2}este mismo lugar volvería a escoger.
+Dialogue: 0,0:23:48.85,0:23:54.69,Cart_Ending,ENDING,0000,0000,0000,,{\blur2}E igual de claro tengo\Nque, si nos volviéramos a encontrar,
+Dialogue: 0,0:23:54.86,0:24:00.45,Cart_Ending,ENDING,0000,0000,0000,,{\blur2}de la mano jamás te iba a soltar\Ny en el presente querría habitar.
+Dialogue: 0,0:24:00.61,0:24:03.40,Cart_Ending,ENDING,0000,0000,0000,,{\blur2}Aunque a mi palabra faltase,
+Dialogue: 0,0:24:03.57,0:24:06.32,Cart_Ending,ENDING,0000,0000,0000,,{\blur2}aunque en días de soledad me perdiese,
+Dialogue: 0,0:24:06.49,0:24:12.52,Cart_Ending,ENDING,0000,0000,0000,,{\blur2}mis lágrimas de alegría serán,\Npues un nuevo amanecer llegará.
+Dialogue: 0,0:24:12.67,0:24:15.16,Cart_Ending,ENDING,0000,0000,0000,,{\blur2}Al oído esta nana te canto
+Dialogue: 0,0:24:15.34,0:24:19.11,Cart_Ending,ENDING,0000,0000,0000,,{\blur2}para que a casa vuelvas sano y salvo.
+Dialogue: 0,0:24:15.60,0:24:19.94,Cart_C_Tim,CARTEL,0000,0000,0000,,{\b0\fad(800,0)\bord1\blur0.6\fs14\pos(320,249)}Traducción: Iván Fraile Ramos\NEdición: Sergio Vaca\NControl de calidad: M.R.G.{\b1}
+Dialogue: 0,0:24:20.40,0:24:22.53,Gen_Main,DEMON CHILD/FRIEREN,0000,0000,0000,,-Qué daño.\N-Les encanta liarla.
+Dialogue: 0,0:24:20.81,0:24:23.52,Gen_Main_Up,GRANAT,0000,0000,0000,,Murió en combate\Ncontra Aura hace diez años.
+Dialogue: 0,0:24:21.81,0:24:23.00,Gen_Main,DEMON CHILD,0000,0000,0000,,{\an4}Mamá…
+Dialogue: 0,0:24:22.69,0:24:25.65,Gen_Main,TRAVELER,0000,0000,0000,,{\an6}Hoy es el Festival de la Liberación.
+Dialogue: 0,0:24:24.36,0:24:26.32,Gen_Main,VILLAGER,0000,0000,0000,,Seríamos iguales a los demonios.
+Dialogue: 0,0:24:24.61,0:24:25.94,Gen_Main_Up,STARK,0000,0000,0000,,Son capaces de hablar.
+Dialogue: 0,0:24:25.82,0:24:27.74,Gen_Main,LUGNER,0000,0000,0000,,{\an4}Me llama la atención.
+Dialogue: 0,0:24:26.24,0:24:27.74,Gen_Main_Up,FERN,0000,0000,0000,,Qué incordio.
+Dialogue: 0,0:24:27.49,0:24:29.93,Cart_NextTitle,CARTEL,0000,0000,0000,,{\an5\fad(200,0)\blur5\t(0,271,\blur0)\fsp1\t(0.3,\fsp0)\blur10\t(10,300,\blur0)\pos(320,182)\t(307,600,\c&HFFFFFF&)}Episodio 7\N\N\N\N\N\N\N\N\N{\fs26}Un cuento de hadas
+Dialogue: 0,0:24:27.95,0:24:29.91,Gen_Main,EISEN,0000,0000,0000,,Parece un cuento de hadas.

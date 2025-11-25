@@ -1,0 +1,522 @@
+[Script Info]
+Title: [Erai-raws] Deutsch
+ScriptType: v4.00+
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial Bold,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Internal,Arial Bold,23,&H00FFFFFF,&H000000FF,&H001E0200,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Top,Arial Bold,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0000,0000,0020,1
+Style: Top Internal,Arial Bold,23,&H00FFFFFF,&H000000FF,&H001E0200,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,8,0000,0000,0020,1
+Style: Overlap,Arial Bold,23,&H00F3EDE3,&H000000FF,&H00362B17,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Overlap Top,Arial Bold,23,&H00F3EDE3,&H000000FF,&H00362B17,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0000,0000,0020,0
+Style: Flashback,Arial Bold,23,&H00F7ECEB,&H000000FF,&H004D0701,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Narrator,Arial Bold,23,&H00F2F2F9,&H000000FF,&H00000050,&H00000050,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: TypePlaceholder,Arial Bold,19,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,2,0,8,0010,0010,0020,1
+Style: TypePlaceholder_Box,Arial Bold,19,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,3,2,0,8,0010,0010,0020,1
+Style: Narrator Top,Arial Bold,23,&H00F2F2F9,&H000000FF,&H00000050,&H00000050,-1,-1,0,0,100,100,0,0,1,2,0,8,0000,0000,0020,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.48,TypePlaceholder,Type,0000,0000,0000,,{\pos(484,277.5)\fsp1\fnVerdana Bold\bord2.5\c&H313131&\3c&HF0EEF3&}Alleyne-Säulenruinen
+Dialogue: 0,0:00:01.50,0:00:04.73,Top,Tino,0000,0000,0000,,Meister! Hierher! Hier ist es!
+Dialogue: 0,0:00:05.00,0:00:05.99,Default,Killiam,0000,0000,0000,,Kill, kill …
+Dialogue: 0,0:00:05.99,0:00:07.74,Default,Krai,0000,0000,0000,,Verstehe. Das ist es also.
+Dialogue: 0,0:00:08.63,0:00:11.24,Default,Krai,0000,0000,0000,,Stimmt. Früher gab es\Ndieses Loch noch nicht.
+Dialogue: 0,0:00:11.51,0:00:16.62,Default,Tino,0000,0000,0000,,Genau. Seitdem du mich auf Reliktsuche\Ngeschickt hast, wollte ich hier mal nachsehen.
+Dialogue: 0,0:00:16.62,0:00:20.52,Default,Tino,0000,0000,0000,,Was sagst du? Werden wir\Nwieder auf ein Relikt stoßen?
+Dialogue: 0,0:00:20.52,0:00:25.63,Default,Krai,0000,0000,0000,,Hm, aufgrund der Anomalie in der Schatzkammer\Ndachte ich, dass hier irgendwas wäre, …
+Dialogue: 0,0:00:26.08,0:00:28.63,Default,Krai,0000,0000,0000,,aber dieser Anblick\Nerweckt nicht den Anschein.
+Dialogue: 0,0:00:28.63,0:00:31.53,Default,Sitri,0000,0000,0000,,Das Manamaterial weist\Nkeine Abnormalitäten auf.
+Dialogue: 0,0:00:31.53,0:00:33.61,Default,Krai,0000,0000,0000,,Der Fußmarsch war wohl umsonst.
+Dialogue: 0,0:00:33.61,0:00:35.87,Default,Krai,0000,0000,0000,,Sorry, dass ich dich\Nmitgeschleift habe.
+Dialogue: 0,0:00:35.87,0:00:36.89,Default,Sitri,0000,0000,0000,,Ach, schon gut.
+Dialogue: 0,0:00:36.89,0:00:41.58,Default,Sitri,0000,0000,0000,,Eine Eskorte ist notwendig, da man auch\NSand Rabbits nicht unterschätzen sollte.
+Dialogue: 0,0:00:41.58,0:00:42.65,Default,Killiam,0000,0000,0000,,Kill, kill.
+Dialogue: 0,0:00:43.96,0:00:46.65,Internal,Krai,0000,0000,0000,,Sogar ich würde einen Kampf\NMann gegen Hase gewinnen!
+Dialogue: 0,0:00:48.25,0:00:49.65,Default,Tino,0000,0000,0000,,Meister!
+Dialogue: 0,0:00:49.65,0:00:53.93,Default,Tino,0000,0000,0000,,Vielleicht stoßen wir auf etwas,\Nwenn wir dieses Loch untersuchen.
+Dialogue: 0,0:00:53.93,0:00:55.41,Default,Krai,0000,0000,0000,,Du musst das nicht tun.
+Dialogue: 0,0:00:55.41,0:00:56.75,Default,Tino,0000,0000,0000,,Ich will aber!
+Dialogue: 0,0:00:56.75,0:00:58.18,Default,Tino,0000,0000,0000,,Bin gleich zurück!
+Dialogue: 0,0:01:02.67,0:01:07.27,Internal,Krai,0000,0000,0000,,In der Regel findet man eigentlich\Nkeine in der Erde vergrabenen Relikte.
+Dialogue: 0,0:01:07.27,0:01:09.65,Internal,Krai,0000,0000,0000,,Na ja, soll sie nur,\Nwenn ihr der Sinn danach steht.
+Dialogue: 0,0:01:09.65,0:01:10.98,Default,Sitri,0000,0000,0000,,Krai.
+Dialogue: 0,0:01:11.73,0:01:16.24,Default,Sitri,0000,0000,0000,,{\pos(238,340)}Der Golem, der neulich abstürzte,\Nsoll dieses Loch geöffnet haben.
+Dialogue: 0,0:01:17.43,0:01:22.69,Default,Sitri,0000,0000,0000,,{\pos(400,340)}Hier unter der Erde liegt Noctus Cochlears\NStützpunkt. Dort wurde er erschaffen.
+Dialogue: 0,0:01:23.08,0:01:24.94,Default,Krai,0000,0000,0000,,Wow, was du nicht sagst.
+Dialogue: 0,0:01:25.31,0:01:28.44,Internal,Krai,0000,0000,0000,,Sitri weiß wie immer alles.
+Dialogue: 0,0:01:28.44,0:01:30.50,Default,Sitri,0000,0000,0000,,{\pos(401,340)}Übrigens ist\Nder Eingang so getarnt,
+Dialogue: 0,0:01:30.50,0:01:33.38,Default,Sitri,0000,0000,0000,,{\pos(401,340)}dass er aussieht wie\Nder Bau von Sand Rabbits.
+Dialogue: 0,0:01:33.38,0:01:35.95,Default,Sitri,0000,0000,0000,,{\pos(402.5,340)}Nutzen wir die Chance\Nund gehen nachsehen?
+Dialogue: 0,0:01:35.95,0:01:37.45,Default,Krai,0000,0000,0000,,Hä? Sand Ra…
+Dialogue: 0,0:01:37.45,0:01:39.10,Narrator,Ansem,0000,0000,0000,,Dieses Wort ist tabu.
+Dialogue: 0,0:01:39.10,0:01:42.10,Narrator,Ansem,0000,0000,0000,,Dabei handelt es sich um den\Nposthumen Namen von Verfluchten.
+Dialogue: 0,0:01:42.10,0:01:43.64,Narrator Top,Ansem,0000,0000,0000,,Das darf nicht vergessen werden.
+Dialogue: 0,0:01:43.64,0:01:47.23,Narrator Top,Ansem,0000,0000,0000,,Dies ist ein Indiz dafür, den Pfad des\Nallerschlimmsten Übels erklommen zu haben.
+Dialogue: 0,0:01:47.23,0:01:48.85,Narrator Top,Ansem,0000,0000,0000,,Grieving Souls.
+Dialogue: 0,0:01:48.85,0:01:54.11,Narrator Top,Ansem,0000,0000,0000,,Dies ist ein gänzlich gewöhnliches Heldenepos\Nvoller Liebe und Frieden von Krai Andrey,
+Dialogue: 0,0:01:54.11,0:01:56.22,Narrator Top,Ansem,0000,0000,0000,,dem Anführer einer\Nunbezwingbaren Gruppe,
+Dialogue: 0,0:01:56.22,0:01:58.97,Narrator Top,Ansem,0000,0000,0000,,der von Gott und Teufel\Nin Versuchung geführt wird.
+Dialogue: 0,0:01:58.97,0:02:02.64,Default,Sand Rabbit,0000,0000,0000,,Mümmel, mümmel, mümmel!\NMümmel, mümmel, mümmel!
+Dialogue: 0,0:01:59.28,0:02:04.02,Top,Killiam,0000,0000,0000,,Kill? Kill, kill! Kill, kill, kill!
+Dialogue: 0,0:02:03.14,0:02:05.48,Default,Sitri,0000,0000,0000,,Wir gehen langsam heim, Killiam!
+Dialogue: 0,0:02:04.02,0:02:06.46,Top,Killiam,0000,0000,0000,,Kill? Kill, kill!
+Dialogue: 0,0:02:05.48,0:02:09.48,TypePlaceholder,Type,0000,0000,0000,,{\pos(319.11,72.44)\fsp2\fnverdana bold\fs+0.75\bord2.8\c&H06B4E5&\3c&H00020B&}Folge 15\N\N\N\N\N\N\N\N\N\N\N\N\N{\fs+0.2\c&HD9DFDE&}Wenn das so ist, will ich irgendwohin verreisen
+Dialogue: 0,0:02:05.79,0:02:07.92,Overlap Top,Sand Rabbit,0000,0000,0000,,Mümmel, mümmel!
+Dialogue: 0,0:02:06.46,0:02:08.75,Default,Krai,0000,0000,0000,,„Wenn das so ist,\Nwill ich irgendwohin verreisen“.
+Dialogue: 0,0:02:29.13,0:02:35.02,TypePlaceholder,Type,0000,0000,0000,,{\an2\pos(329,100.5)\fad(575,0)\bord3.5\fntrebuchet ms bold\fs26\fsp2\c&H05C9FF&\3c&H000100&}Let This Grieving Soul Retire
+Dialogue: 0,0:02:46.29,0:02:47.54,Default,Sitri,0000,0000,0000,,Wir sind da.
+Dialogue: 0,0:02:47.54,0:02:48.98,Default,Krai,0000,0000,0000,,Hier?
+Dialogue: 0,0:02:49.00,0:02:51.96,Default,Krai,0000,0000,0000,,Für mich sieht das\Nnach einem Hasenbau aus.
+Dialogue: 0,0:02:49.00,0:02:51.96,Top,Killiam,0000,0000,0000,,Kill … Kill, kill …
+Dialogue: 0,0:02:51.96,0:02:53.74,Default,Sitri,0000,0000,0000,,Gehen wir mal rein?
+Dialogue: 0,0:02:54.00,0:02:57.42,Default,Sitri,0000,0000,0000,,Das Labor des Akasha-Turms\Nsollte noch da sein.
+Dialogue: 0,0:02:59.63,0:03:00.93,Default,Killiam,0000,0000,0000,,Kill?
+Dialogue: 0,0:03:04.47,0:03:05.75,Default,Alecco,0000,0000,0000,,Heureka …
+Dialogue: 0,0:03:04.47,0:03:05.75,Top,Killiam,0000,0000,0000,,Kill!
+Dialogue: 0,0:03:05.75,0:03:09.75,Default,Alecco,0000,0000,0000,,Heureka, Heureka … Heureka!
+Dialogue: 0,0:03:09.75,0:03:13.26,Default,Alecco,0000,0000,0000,,Ich habe eine Entdeckung gemacht,\Ndie in die Annalen eingehen wird!
+Dialogue: 0,0:03:09.75,0:03:13.26,Top,Killiam,0000,0000,0000,,Kill! Kill, kill! Kill, kill!
+Dialogue: 0,0:03:13.52,0:03:18.74,Default,Alecco,0000,0000,0000,,Diese gewaltige Entdeckung wirft jegliches\NWissen über Sand Rabbits über den Haufen!
+Dialogue: 0,0:03:13.52,0:03:18.74,Top,Sand Rabbit,0000,0000,0000,,Mümmel, mümmel!\NMümmel, mümmel, mümmel!
+Dialogue: 0,0:03:18.74,0:03:22.24,Top,Sand Rabbit,0000,0000,0000,,Mümmel, mümmel, mümmel!\NMümmel, mümmel, mümmel!
+Dialogue: 0,0:03:19.89,0:03:22.24,Default,Alecco,0000,0000,0000,,Und wer seid ihr,\Nwenn ich fragen darf?
+Dialogue: 0,0:03:22.24,0:03:25.14,Default,Krai,0000,0000,0000,,Ähm, das könnten wir dich auch fragen.
+Dialogue: 0,0:03:25.14,0:03:29.90,Default,Alecco,0000,0000,0000,,Hoppla, ich bitte um Verzeihung.\NIch bin …
+Dialogue: 0,0:03:25.74,0:03:29.90,Top,Sand Rabbit,0000,0000,0000,,Mümmel, mümmel, mümmel!\NMüm, müm, müm …
+Dialogue: 0,0:03:30.24,0:03:32.79,Default,Krai,0000,0000,0000,,Das Sand-Rabbit-Forschungslabor?
+Dialogue: 0,0:03:32.79,0:03:37.15,Default,Alecco,0000,0000,0000,,Ja! Oder auch Rabbit-Lab!\NMein Name ist Alecco!
+Dialogue: 0,0:03:37.15,0:03:38.76,Default,Krai,0000,0000,0000,,Rabbit-Lab?
+Dialogue: 0,0:03:40.91,0:03:45.58,Default,Alecco,0000,0000,0000,,Kein Wunder, dass ihr uns nicht kennt.\NWir sind ein Geheimbund.
+Dialogue: 0,0:03:45.58,0:03:46.91,Default,Krai,0000,0000,0000,,Ach so …
+Dialogue: 0,0:03:46.91,0:03:51.60,Default,Alecco,0000,0000,0000,,Ich bin heute hergekommen,\Num Feldforschung zu betreiben!
+Dialogue: 0,0:03:51.60,0:03:54.94,Default,Alecco,0000,0000,0000,,Dabei machte ich\Neine gewaltige Entdeckung!
+Dialogue: 0,0:03:54.94,0:03:58.01,Default,Alecco,0000,0000,0000,,Seid ihr neugierig? Sicher wollt\Nihr mehr darüber hören, oder?
+Dialogue: 0,0:03:58.01,0:03:58.93,Default,Krai,0000,0000,0000,,Voll aufdringlich!
+Dialogue: 0,0:03:58.93,0:04:00.65,Default,Alecco,0000,0000,0000,,Nicht wahr?
+Dialogue: 0,0:04:00.65,0:04:03.11,Default,Krai,0000,0000,0000,,Nun ja, eigentlich …
+Dialogue: 0,0:04:03.56,0:04:06.93,Default,Tino,0000,0000,0000,,Hurra, hurra!\NReliktfund, die Presse ist im Bund!
+Dialogue: 0,0:04:06.93,0:04:09.65,Default,Tino,0000,0000,0000,,Und des Meisters Mund\Nlächelt gesund!
+Dialogue: 0,0:04:09.65,0:04:13.82,Default,Tino,0000,0000,0000,,Alles für den Meister!\NAlles für den Meister!
+Dialogue: 0,0:04:15.04,0:04:20.07,Default,Alecco,0000,0000,0000,,Schaut euch nur diesen\Nperfekten Sand-Rabbit-Bau an!
+Dialogue: 0,0:04:20.07,0:04:21.07,Default,Krai,0000,0000,0000,,Ein Hasenbau?
+Dialogue: 0,0:04:21.07,0:04:22.84,Default,Alecco,0000,0000,0000,,Ja, das ist ein Hasenbau!
+Dialogue: 0,0:04:22.84,0:04:25.89,Default,Alecco,0000,0000,0000,,Solch eine Entdeckung\Ngab es in der Geschichte noch nie!
+Dialogue: 0,0:04:25.89,0:04:30.17,Default,Alecco,0000,0000,0000,,Wir waren bereits fest der Überzeugung,\Ndass Sand Rabbits hohe Intelligenz besitzen
+Dialogue: 0,0:04:30.17,0:04:33.75,Default,Alecco,0000,0000,0000,,und ihre eigene Zivilisation\Nunter der Erde aufgebaut haben.
+Dialogue: 0,0:04:33.75,0:04:36.01,Default,Alecco,0000,0000,0000,,Doch endlich …
+Dialogue: 0,0:04:36.01,0:04:38.72,Default,Alecco,0000,0000,0000,,wurde uns der Beweis\Ndafür geliefert!
+Dialogue: 0,0:04:39.73,0:04:42.72,Default,Alecco,0000,0000,0000,,Ferner kam dieses\Nriesige Ruinenloch
+Dialogue: 0,0:04:42.72,0:04:48.43,Default,Alecco,0000,0000,0000,,zum Vorschein, welches der Beweis für\Nden König der Sand Rabbits, Arena Rex, ist.
+Dialogue: 0,0:04:48.43,0:04:51.16,Default,Alecco,0000,0000,0000,,Wisst ihr, was das bedeutet?
+Dialogue: 0,0:04:51.16,0:04:52.75,Default,Krai,0000,0000,0000,,Nö, keinen Schimmer.
+Dialogue: 0,0:04:52.75,0:04:56.48,Default,Alecco,0000,0000,0000,,Es bedeutet, dass dieser Ort\Ndie Hauptstadt der Sand Rabbits ist!
+Dialogue: 0,0:04:56.48,0:05:00.09,Default,Alecco,0000,0000,0000,,Dies ist ihre heilige Stätte! Heureka!
+Dialogue: 0,0:05:01.84,0:05:03.55,Default,Alecco,0000,0000,0000,,Ach ja!
+Dialogue: 0,0:05:03.55,0:05:07.24,Default,Alecco,0000,0000,0000,,Zur Feier des Tages bereiten wir\Neinen Sand Rabbit in Butter-Sauté zu.
+Dialogue: 0,0:05:04.63,0:05:07.24,Top,Sand Rabbit,0000,0000,0000,,Mümmel …
+Dialogue: 0,0:05:07.24,0:05:08.62,Internal,Krai,0000,0000,0000,,Der will ihn essen.
+Dialogue: 0,0:05:09.62,0:05:11.50,Default,Sitri,0000,0000,0000,,Dieser Herr ist mir ein Witzbold,
+Dialogue: 0,0:05:11.50,0:05:15.23,Default,Sitri,0000,0000,0000,,aber ich glaube nicht, dass Sand Rabbits\Nihre eigene Zivilisation errichten können.
+Dialogue: 0,0:05:15.23,0:05:17.00,Default,Sitri,0000,0000,0000,,Sie sind keine Subterraner.
+Dialogue: 0,0:05:17.00,0:05:19.01,Default,Krai,0000,0000,0000,,Jop, jop. Du sagst es.
+Dialogue: 0,0:05:19.27,0:05:21.76,Internal,Krai,0000,0000,0000,,Subterraner? Was soll das sein?
+Dialogue: 0,0:05:26.03,0:05:31.33,Default,Alecco,0000,0000,0000,,Neben Butter-Sauté schmecken Sand Rabbits\Nim Eintopf oder mit gedämpften Aromakräutern.
+Dialogue: 0,0:05:31.33,0:05:34.27,Default,Alecco,0000,0000,0000,,Wir zeigen euch gerne\Ndie Früchte unserer Forschung!
+Dialogue: 0,0:05:34.27,0:05:37.29,Top,Sand Rabbit,0000,0000,0000,,Mümmel …
+Dialogue: 0,0:05:35.08,0:05:38.54,Default,Krai,0000,0000,0000,,Erforscht ihr etwa nur,\Nwie man sie verputzen kann?
+Dialogue: 0,0:05:39.78,0:05:41.78,Default,Killiam,0000,0000,0000,,Kill, kill, kill!
+Dialogue: 0,0:05:44.26,0:05:45.28,Default,Krai,0000,0000,0000,,Tino?!
+Dialogue: 0,0:05:45.28,0:05:50.10,Default,Tino,0000,0000,0000,,MEISTER! BITTE RETTE MICH!
+Dialogue: 0,0:05:51.04,0:05:54.67,Default,Alecco,0000,0000,0000,,Was sehen meine Augen da?! Heureka!
+Dialogue: 0,0:05:54.67,0:05:58.63,Default,Alecco,0000,0000,0000,,Das ist der einzig wahre König\Nder Sand Rabbits, Arena Rex!
+Dialogue: 0,0:05:56.98,0:05:58.63,Top,Killiam,0000,0000,0000,,Kill, kill, kill!
+Dialogue: 0,0:05:58.89,0:06:01.23,Default,Alecco,0000,0000,0000,,Einfach wundervoll!
+Dialogue: 0,0:06:01.23,0:06:04.05,Default,Alecco,0000,0000,0000,,Ein Glück, dass ich\Nfür das Rabbit-Lab forsche!
+Dialogue: 0,0:06:04.05,0:06:06.57,Default,Tino,0000,0000,0000,,Meister! Diese Prüfung ist voll fies!
+Dialogue: 0,0:06:06.57,0:06:10.12,Top,Tino,0000,0000,0000,,Ich wurde wieder hinters Licht geführt!
+Dialogue: 0,0:06:07.45,0:06:10.64,Default,Krai,0000,0000,0000,,Krass, dass Sand Rabbits\Nso groß werden können!
+Dialogue: 0,0:06:08.49,0:06:14.23,Overlap Top,Alecco,0000,0000,0000,,Halt! Heureka! Heureka!
+Dialogue: 0,0:06:10.64,0:06:12.99,Default,Sitri,0000,0000,0000,,Letztlich sind es auch nur Monster.
+Dialogue: 0,0:06:15.33,0:06:17.82,Default,Tino,0000,0000,0000,,Ich wurde reingelegt!
+Dialogue: 0,0:06:17.82,0:06:20.82,Default,Eva,0000,0000,0000,,Krai, ein Dankesschreiben\Nder Gradis-Familie ist angekommen.
+Dialogue: 0,0:06:21.09,0:06:24.21,Default,Eva,0000,0000,0000,,Wahrscheinlich wegen\Ndes Maskentumults neulich.
+Dialogue: 0,0:06:24.71,0:06:27.32,Default,Krai,0000,0000,0000,,Jop, jop. Leg ihn einfach\Ndort irgendwo hin.
+Dialogue: 0,0:06:27.32,0:06:29.72,Default,Eva,0000,0000,0000,,Mach ihn aber wirklich auf.
+Dialogue: 0,0:06:29.72,0:06:34.33,Default,Eva,0000,0000,0000,,Es hat sich ein Berg an Briefen,\Ndie an dich gerichtet sind, angehäuft.
+Dialogue: 0,0:06:34.33,0:06:37.84,Default,Krai,0000,0000,0000,,Dann mach ich die bei Gelegenheit auf\Nund antworte nach Lust und Laune.
+Dialogue: 0,0:06:38.10,0:06:41.59,Default,Krai,0000,0000,0000,,Aufträge und Einladungen\Nlehne ich grundsätzlich ab.
+Dialogue: 0,0:06:41.59,0:06:43.59,Default,Krai,0000,0000,0000,,Schließlich habe ich\Nviel um die Ohren.
+Dialogue: 0,0:06:44.11,0:06:47.09,Default,Eva,0000,0000,0000,,Eigentlich hast du\Nderzeit gar keine Pläne.
+Dialogue: 0,0:06:47.09,0:06:50.10,Default,Krai,0000,0000,0000,,Ich muss mich für\Nwichtige Sachen freihalten.
+Dialogue: 0,0:06:50.10,0:06:54.10,Default,Krai,0000,0000,0000,,Gut so, ich kann meine Vorstellungen\Nschon recht detailgetreu wiedergeben.
+Dialogue: 0,0:06:54.10,0:06:56.45,Default,Eva,0000,0000,0000,,Was ist das eigentlich?
+Dialogue: 0,0:06:56.45,0:06:58.71,Default,Eva,0000,0000,0000,,Hast du etwa\Nwieder ein neues Relikt …
+Dialogue: 0,0:06:58.71,0:07:03.74,Default,Krai,0000,0000,0000,,Nein, nein. Dieses hier hat\NTino damals für mich gefunden.
+Dialogue: 0,0:07:03.74,0:07:06.76,Default,Krai,0000,0000,0000,,Matthis ist endlich fertig\Nmit seiner Begutachtung.
+Dialogue: 0,0:07:06.76,0:07:09.22,Default,Krai,0000,0000,0000,,Es heißt „Mirage Form“!
+Dialogue: 0,0:07:07.49,0:07:09.74,TypePlaceholder,Type,0000,0000,0000,,{\pos(320,15)\fad(425,0)\bord2.1\fnImpact\fsp1.5\fs+4.5}Mirage Form \h{\blur3.\fnComic Sans MS Bold\c&H171816&\3c&HFFFFFF&\fs-0.2\3a&H4B&}(Tanzende Silhouette)
+Dialogue: 0,0:07:09.74,0:07:14.46,Default,Krai,0000,0000,0000,,In einem Radius von 240 Zentimetern\Nkann es Illusionen erzeugen,
+Dialogue: 0,0:07:14.46,0:07:16.60,Default,Krai,0000,0000,0000,,die man befehligen kann.
+Dialogue: 0,0:07:16.60,0:07:20.63,Default,Krai,0000,0000,0000,,Relikte in Form eines Armreifs, die\NIllusionen erschaffen, sind äußerst selten!
+Dialogue: 0,0:07:21.02,0:07:23.63,Default,Krai,0000,0000,0000,,Projektionen kann man\Nüberall erschaffen.
+Dialogue: 0,0:07:23.63,0:07:25.68,Default,Krai,0000,0000,0000,,Schau mal!
+Dialogue: 0,0:07:25.68,0:07:27.63,Default,Eva,0000,0000,0000,,Hey! Hör bitte auf damit!
+Dialogue: 0,0:07:27.63,0:07:29.36,Default,Krai,0000,0000,0000,,Oh, magst du sie nicht?
+Dialogue: 0,0:07:31.24,0:07:34.53,Default,Krai,0000,0000,0000,,Dafür muss ich mich gebührlich\Nbei Tino erkenntlich zeigen.
+Dialogue: 0,0:07:41.65,0:07:43.17,Default,Sitri,0000,0000,0000,,Wie ist die Lage?
+Dialogue: 0,0:07:43.17,0:07:44.28,Default,Liz,0000,0000,0000,,Keine Chance.
+Dialogue: 0,0:07:44.28,0:07:48.76,Default,Liz,0000,0000,0000,,Ich hab denen dein Farbwasser eingeflößt,\Naber ihren Auftraggeber verraten sie nicht.
+Dialogue: 0,0:07:48.76,0:07:50.59,Default,Liz,0000,0000,0000,,Die haben wohl echt keine Ahnung.
+Dialogue: 0,0:07:50.59,0:07:55.04,Default,Sitri,0000,0000,0000,,Sie müssen rüpelhafte Rotjäger sein,\Ndie Geld erhalten und Befehle ausführen.
+Dialogue: 0,0:07:55.04,0:07:58.29,Default,Liz,0000,0000,0000,,Die wollten fix Kohle abstauben …\NAbschaum!
+Dialogue: 0,0:07:58.29,0:08:02.10,Default,Sitri,0000,0000,0000,,Das Schatzkammer-Ermittlungsbüro\Nwird verdeckt in Aktion treten.
+Dialogue: 0,0:08:02.10,0:08:07.17,Default,Sitri,0000,0000,0000,,Wir brechen hier ab und machen später\Ndie Überbleibsel des Akasha-Turms ausfindig.
+Dialogue: 0,0:08:07.17,0:08:12.30,Default,Liz,0000,0000,0000,,Solange wir sie hier festhalten, werden sie\NGreg keinen Schaden mehr machen.
+Dialogue: 0,0:08:12.64,0:08:17.06,Default,Sitri,0000,0000,0000,,Seitdem hat er endlose Paranoia,\Ndass ihn jemand beschattet …
+Dialogue: 0,0:08:18.64,0:08:21.31,Default,Sitri,0000,0000,0000,,oder es Adlige\Nauf ihn abgesehen haben.
+Dialogue: 0,0:08:21.31,0:08:23.79,Default,Liz,0000,0000,0000,,Gut, was machen wir\Nmit den Clowns?
+Dialogue: 0,0:08:23.79,0:08:27.46,Default,Liz,0000,0000,0000,,Hast du nicht gemeint,\Ndass du neue Laborratten brauchst?
+Dialogue: 0,0:08:28.32,0:08:30.80,Default,Sitri,0000,0000,0000,,Als Nächstes wären mir Magier lieber.
+Dialogue: 0,0:08:30.80,0:08:32.51,Default,Liz,0000,0000,0000,,Dann schalten wir sie aus.
+Dialogue: 0,0:08:33.08,0:08:37.99,Default,Sitri,0000,0000,0000,,Aber vielleicht können wir sie gebrauchen,\Nwenn sie krumme Dinger gewohnt sind.
+Dialogue: 0,0:08:37.99,0:08:39.58,Default,Sitri,0000,0000,0000,,Hört mal, Jungs.
+Dialogue: 0,0:08:39.58,0:08:41.98,Default,Sitri,0000,0000,0000,,Möchtet ihr meine Helferlinge sein?
+Dialogue: 0,0:08:41.98,0:08:45.09,Default,Sitri,0000,0000,0000,,Doch nur, wenn euch\Ndanach der Sinn steht.
+Dialogue: 0,0:08:45.09,0:08:48.65,Default,Liz,0000,0000,0000,,Oje, ich würde ums Verrecken\Nnicht dein Helferling sein wollen!
+Dialogue: 0,0:08:48.65,0:08:52.78,Default,Liz,0000,0000,0000,,Ich sehe für euer Leben schwarz.\NDa wärt ihr tot besser dran.
+Dialogue: 0,0:08:52.78,0:08:54.28,Default,Liz,0000,0000,0000,,Meint ihr nicht?
+Dialogue: 0,0:08:55.28,0:08:57.10,Default,Liz,0000,0000,0000,,Macht’s Maul auf!
+Dialogue: 0,0:09:01.75,0:09:03.54,Default,Krai,0000,0000,0000,,Entschuldige, Tino.
+Dialogue: 0,0:09:03.54,0:09:07.67,Default,Krai,0000,0000,0000,,Hätte echt nicht gedacht, dass so ein\Nriesiger Sand Rabbit auftauchen würde.
+Dialogue: 0,0:09:07.67,0:09:10.13,Default,Tino,0000,0000,0000,,Das muss dir nicht leidtun, Meister.
+Dialogue: 0,0:09:10.13,0:09:13.76,Default,Tino,0000,0000,0000,,Ich bin schuld, weil ich nicht gemerkt hatte,\Ndass es sich um eine Prüfung handelte.
+Dialogue: 0,0:09:13.76,0:09:16.43,Default,Krai,0000,0000,0000,,Eigentlich war das keine …
+Dialogue: 0,0:09:17.12,0:09:21.75,Default,Krai,0000,0000,0000,,Oh! Das ist keine Wiedergutmachung,\Naber ich will dir ein Relikt schenken.
+Dialogue: 0,0:09:22.35,0:09:25.10,Default,Krai,0000,0000,0000,,Ich schulde dir\Nnoch etwas für den Armreif.
+Dialogue: 0,0:09:25.10,0:09:27.94,Default,Tino,0000,0000,0000,,Aber nicht doch.\NDas wäre zu viel des Guten.
+Dialogue: 0,0:09:27.94,0:09:29.26,Default,Liz,0000,0000,0000,,Krai-Baby!
+Dialogue: 0,0:09:29.26,0:09:32.26,Default,Liz,0000,0000,0000,,Gib ihr ein Relikt,\Ndas ihr Bärenkräfte verleiht.
+Dialogue: 0,0:09:32.26,0:09:33.59,Default,Tino,0000,0000,0000,,Herrin!
+Dialogue: 0,0:09:33.59,0:09:35.97,Default,Liz,0000,0000,0000,,Beim Training ist T nicht\Nbesser als ’ne Schmeißfliege!
+Dialogue: 0,0:09:35.97,0:09:38.03,Default,Liz,0000,0000,0000,,Gib ihr eins,\Ndamit sie etwas messen kann!
+Dialogue: 0,0:09:38.03,0:09:39.14,Default,Sitri,0000,0000,0000,,Gute Idee.
+Dialogue: 0,0:09:39.14,0:09:43.77,Default,Sitri,0000,0000,0000,,Ein Relikt, das ihr physisches Potenzial\Nsteigert, könnte ganz gut sein.
+Dialogue: 0,0:09:43.77,0:09:46.21,Default,Tino,0000,0000,0000,,A-Aber Herrin!
+Dialogue: 0,0:09:46.21,0:09:49.53,Default,Tino,0000,0000,0000,,Jäger, die sich auf Relikte verlassen,\Nwerden als Grünschnäbel verspottet!
+Dialogue: 0,0:09:51.04,0:09:55.37,Default,Liz,0000,0000,0000,,Du bist die Ultra-Schmeißfliege, die vor\N’nem läppischen Sand Rabbit davonrennt!
+Dialogue: 0,0:09:55.37,0:09:58.89,Default,Liz,0000,0000,0000,,Und du denkst, du wärst\Nkein Grünschnabel mehr?!
+Dialogue: 0,0:09:58.89,0:10:00.62,Default,Tino,0000,0000,0000,,Herrin Sitri!
+Dialogue: 0,0:10:00.62,0:10:02.79,Default,Sitri,0000,0000,0000,,Entschuldige,\Ndas ist mir rausgerutscht.
+Dialogue: 0,0:10:03.16,0:10:06.46,Default,Tino,0000,0000,0000,,Du hast mir versprochen,\Ndass du es für dich behältst!
+Dialogue: 0,0:10:06.46,0:10:11.05,Internal,Krai,0000,0000,0000,,Stimmt. Tino bräuchte momentan vielleicht\Nwirklich etwas, das ihr mehr Stärke verleiht.
+Dialogue: 0,0:10:11.39,0:10:13.34,Default,Krai,0000,0000,0000,,Lass uns mal ein paar\NSachen ausprobieren.
+Dialogue: 0,0:10:13.34,0:10:14.55,Default,Tino,0000,0000,0000,,Meister …
+Dialogue: 0,0:10:14.55,0:10:18.56,Default,Krai,0000,0000,0000,,Wie es der Zufall will, habe ich etwas,\Num das physische Potenzial zu stärken.
+Dialogue: 0,0:10:18.56,0:10:21.31,Default,Tino,0000,0000,0000,,W-Wie toll! Das möchte\Nich unbedingt testen!
+Dialogue: 0,0:10:23.20,0:10:24.65,Default,Sitri,0000,0000,0000,,Ach, davon war die Rede.
+Dialogue: 0,0:10:24.65,0:10:25.85,Default,Liz,0000,0000,0000,,Hast du ein Glück, T!
+Dialogue: 0,0:10:25.85,0:10:29.32,Default,Tino,0000,0000,0000,,Ähm, halt mal … Meister, soll ich …
+Dialogue: 0,0:10:29.32,0:10:31.92,Default,Krai,0000,0000,0000,,Anblick hin oder her,\Naber sie erfüllt ihren Zweck.
+Dialogue: 0,0:10:31.92,0:10:36.32,Default,Krai,0000,0000,0000,,Das Adelsfräulein wurde so stark, dass sogar\NArk und seine Leute Probleme bekamen.
+Dialogue: 0,0:10:36.32,0:10:39.41,Default,Tino,0000,0000,0000,,M-Meister …\NIch werde mich anstrengen.
+Dialogue: 0,0:10:39.41,0:10:43.10,Default,Tino,0000,0000,0000,,Ich schaffe das aus eigenen Kräften.\NDarum musst du mir diese Ekelmaske nicht …
+Dialogue: 0,0:10:43.10,0:10:45.67,Default,Tino,0000,0000,0000,,Halt! Bitte nicht, Herrin!
+Dialogue: 0,0:10:45.67,0:10:51.05,Default,Over Greed,0000,0000,0000,,Ist sie meine neue Nahrungsquelle?\NIhre eiserne Seele duftet verlockend.
+Dialogue: 0,0:10:45.77,0:10:51.05,Top,Tino,0000,0000,0000,,Stopp! Das glaub ich jetzt nicht!
+Dialogue: 0,0:10:51.05,0:10:54.94,Default,Over Greed,0000,0000,0000,,Möge die Leidenschaft ihre\Nschlummernden Kräfte freisetzen!
+Dialogue: 0,0:10:51.05,0:10:55.34,Top,Tino,0000,0000,0000,,Meister! Das Ding wird mich\Nganz bestimmt verfluchen!
+Dialogue: 0,0:10:55.34,0:11:00.03,Top,Tino,0000,0000,0000,,Hilfe! Lass mich doch bitte los, Herrin!
+Dialogue: 0,0:10:58.70,0:11:01.14,Default,Krai,0000,0000,0000,,Keine Sorge. Das wird nicht wehtun.
+Dialogue: 0,0:11:01.14,0:11:04.35,Default,Over Greed,0000,0000,0000,,Ich bin derjenige,\Nder Menschen Fortschritt bringt!
+Dialogue: 0,0:11:01.14,0:11:04.35,Top,Tino,0000,0000,0000,,Nein! Das Ding ist voll eklig!
+Dialogue: 0,0:11:04.35,0:11:05.67,Default,Sitri; Liz,0000,0000,0000,,Man sieht sich!
+Dialogue: 0,0:11:06.35,0:11:08.48,Internal,Tino,0000,0000,0000,,Kotz! Kotz! Kotz!
+Dialogue: 0,0:11:12.42,0:11:13.36,Default,Sitri,0000,0000,0000,,Oje.
+Dialogue: 0,0:11:13.70,0:11:15.80,Default,Krai,0000,0000,0000,,Wie fühlt es sich an, Tino?
+Dialogue: 0,0:11:23.55,0:11:26.12,Default,Tino (Maske),0000,0000,0000,,Das ging mir schon\Nfrüher durch den Kopf,
+Dialogue: 0,0:11:26.12,0:11:31.00,Default,Tino (Maske),0000,0000,0000,,aber findet ihr nicht, dass ihr „meinem“\NMeister zu sehr auf die Pelle rückt?!
+Dialogue: 0,0:11:31.29,0:11:34.27,Default,Tino (Maske),0000,0000,0000,,Ein popeliger Pimpf wie Herrin Liz
+Dialogue: 0,0:11:34.27,0:11:37.76,Default,Tino (Maske),0000,0000,0000,,und ein verkommenes Weib\Nin ihren besten Jahren wie Herrin Sitri
+Dialogue: 0,0:11:37.76,0:11:40.45,Default,Tino (Maske),0000,0000,0000,,sind meinem Meister nicht würdig!
+Dialogue: 0,0:11:40.45,0:11:41.53,Default,Tino (Maske),0000,0000,0000,,Verzieht euch!
+Dialogue: 0,0:11:41.53,0:11:43.85,Default,Liz,0000,0000,0000,,Oh, verstehe.
+Dialogue: 0,0:11:43.85,0:11:45.52,Default,Sitri,0000,0000,0000,,T, du bist aber ein Schlingel.
+Dialogue: 0,0:11:48.29,0:11:51.71,Default,Krai,0000,0000,0000,,Tino ist durchgeknallt!\NSie ist „Crazy Tino“!
+Dialogue: 0,0:11:54.71,0:11:56.65,Default,Gark,0000,0000,0000,,Reiß dich mal am Riemen, Krai!
+Dialogue: 0,0:11:56.92,0:11:59.42,Default,Gark,0000,0000,0000,,Diese Angelegenheit\Nist unheimlich wichtig!
+Dialogue: 0,0:11:59.42,0:12:01.75,Default,Krai,0000,0000,0000,,Sagen Sie das nicht immer?
+Dialogue: 0,0:12:01.75,0:12:03.91,Default,Krai,0000,0000,0000,,Übrigens habe ich\Necht viel um die Ohren.
+Dialogue: 0,0:12:03.91,0:12:05.97,Default,Krai,0000,0000,0000,,Das wissen Sie doch.
+Dialogue: 0,0:12:07.31,0:12:09.92,Default,Gark,0000,0000,0000,,Die Gladis-Familie\Nadressierte den Auftrag an dich.
+Dialogue: 0,0:12:10.64,0:12:14.59,Default,Gark,0000,0000,0000,,Er kommt direkt von Graf Gladis,\Nder für gewöhnlich Jäger verabscheut.
+Dialogue: 0,0:12:14.59,0:12:17.94,Default,Gark,0000,0000,0000,,Als Entdeckerverband wollen wir eine\NBrücke zwischen ihm und uns schlagen.
+Dialogue: 0,0:12:18.53,0:12:22.07,Default,Gark,0000,0000,0000,,Da der Auftrag nicht ganz ohne ist,\Ngibt es eine fürstliche Belohnung.
+Dialogue: 0,0:12:22.74,0:12:23.56,Default,Gark,0000,0000,0000,,Nimm ihn an!
+Dialogue: 0,0:12:23.56,0:12:26.06,Default,Krai,0000,0000,0000,,Ist es egal, wer ihn annimmt?
+Dialogue: 0,0:12:26.39,0:12:28.56,Default,Gark,0000,0000,0000,,Ich sagte, dass er\Nan dich adressiert ist!
+Dialogue: 0,0:12:28.56,0:12:32.31,Default,Krai,0000,0000,0000,,Also, ich finde,\NSie sollten lieber Ark darum bitten.
+Dialogue: 0,0:12:32.77,0:12:35.82,Default,Gark,0000,0000,0000,,Du hast in diesem Quartal noch\Nkeinen einzigen Auftrag angenommen.
+Dialogue: 0,0:12:35.82,0:12:38.29,Default,Gark,0000,0000,0000,,Jeder hat ein Pensum zu erfüllen.
+Dialogue: 0,0:12:39.42,0:12:43.97,Default,Kaina,0000,0000,0000,,Nimmt man drei Quartale in Folge keinen an,\Nwird man vom Verband ausgeschlossen.
+Dialogue: 0,0:12:43.97,0:12:45.08,Default,Krai,0000,0000,0000,,Ach so.
+Dialogue: 0,0:12:45.08,0:12:46.70,Default,Krai,0000,0000,0000,,Ähm, ich …
+Dialogue: 0,0:12:46.70,0:12:48.83,Default,Gark,0000,0000,0000,,Mensch! Du bist bereits\Nim dritten Quartal!
+Dialogue: 0,0:12:48.83,0:12:51.98,Default,Gark,0000,0000,0000,,Nach drei Monaten wirst du\Nausgeschlossen, du Volltrottel!
+Dialogue: 0,0:12:51.98,0:12:57.09,Default,Kaina,0000,0000,0000,,Wir alle wissen nur zu gut, dass du in der Zeit\Nnicht auf der faulen Haut herumgelegen hast.
+Dialogue: 0,0:12:57.09,0:13:00.40,Default,Gark,0000,0000,0000,,Abgesehen vom Vorfall\Nim Bau des Weißwolfes
+Dialogue: 0,0:13:00.40,0:13:02.59,Default,Gark,0000,0000,0000,,gibst du viel zu viele Lorbeeren ab!
+Dialogue: 0,0:13:02.86,0:13:07.44,Default,Gark,0000,0000,0000,,Noch nie gab es einen Jäger auf Stufe 8, der wegen\Nnicht erfülltem Pensum ausgeschlossen wurde!
+Dialogue: 0,0:13:07.44,0:13:11.85,Internal,Krai,0000,0000,0000,,Von wegen abgeben. Die Wahrheit ist,\Ndass ich rein gar nichts getan habe.
+Dialogue: 0,0:13:11.85,0:13:16.48,Default,Gark,0000,0000,0000,,Die Uhr tickt. Nimm das Auftragsschreiben mit\Nund begib dich zur Gladis-Grafschaft.
+Dialogue: 0,0:13:16.48,0:13:18.75,Default,Gark,0000,0000,0000,,Chloe wird dich dorthin begleiten.
+Dialogue: 0,0:13:19.34,0:13:21.74,Default,Krai,0000,0000,0000,,Die Entscheidung\Nsteht zwar noch nicht, …
+Dialogue: 0,0:13:22.26,0:13:24.99,Default,Krai,0000,0000,0000,,aber ich komm ihn holen,\Nwenn ich bereit bin.
+Dialogue: 0,0:13:25.80,0:13:30.18,Internal,Krai,0000,0000,0000,,Mensch, dieser an mich adressierte\NAuftrag wird hundertpro ’ne Qual.
+Dialogue: 0,0:13:30.18,0:13:32.75,Internal,Krai,0000,0000,0000,,Gibt es einen Weg,\Nwie ich ihn Ark zuschieben kann?
+Dialogue: 0,0:13:32.75,0:13:34.77,Default,Arty,0000,0000,0000,,Lange nicht gesehen, Krai.
+Dialogue: 0,0:13:35.25,0:13:38.26,Default,Krai,0000,0000,0000,,Ä-Ähm, ja. Ist ’ne Ewigkeit her …
+Dialogue: 0,0:13:39.77,0:13:40.98,Internal,Krai,0000,0000,0000,,Hä? Wer sind denn die?
+Dialogue: 0,0:13:40.98,0:13:43.11,Default,Arty,0000,0000,0000,,Wir müssen mit dir reden.
+Dialogue: 0,0:13:43.11,0:13:45.26,Default,Mary,0000,0000,0000,,Wir werden nicht viel Zeit\Nin Anspruch nehmen.
+Dialogue: 0,0:13:45.26,0:13:47.89,Internal,Krai,0000,0000,0000,,Ähm, das müssen dann wohl …
+Dialogue: 0,0:13:47.89,0:13:49.27,Internal,Krai,0000,0000,0000,,Wer sind die?
+Dialogue: 0,0:13:51.12,0:13:53.27,Default,Arty,0000,0000,0000,,Wir kommen gleich zum Punkt.
+Dialogue: 0,0:13:53.27,0:13:55.90,Default,Arty,0000,0000,0000,,Halte dich fortan bitte\Naus diesem Fall heraus.
+Dialogue: 0,0:13:55.90,0:14:00.67,Default,Arty,0000,0000,0000,,Durch die Gefangennahme von Noctus Cochlear\Nmagst du Stufe 9 nähergekommen sein.
+Dialogue: 0,0:14:00.67,0:14:01.90,Default,Arty,0000,0000,0000,,Allerdings
+Dialogue: 0,0:14:01.90,0:14:05.13,Default,Arty,0000,0000,0000,,war der Akasha-Turm\Nursprünglich unsere Beute.
+Dialogue: 0,0:14:05.13,0:14:08.79,Default,Arty,0000,0000,0000,,Es wäre unvernünftig, wenn ihr\Nauch noch die Überbleibsel vernichtet.
+Dialogue: 0,0:14:08.79,0:14:10.39,Default,Arty,0000,0000,0000,,Findest du nicht auch?
+Dialogue: 0,0:14:10.39,0:14:14.71,Internal,Krai,0000,0000,0000,,Hm, keinen blassen Schimmer,\Nworüber er da labert.
+Dialogue: 0,0:14:14.98,0:14:18.98,Internal,Krai,0000,0000,0000,,Und überhaupt …\NWer sind die beiden eigentlich?
+Dialogue: 0,0:14:16.98,0:14:20.19,Top,Mary,0000,0000,0000,,Jetzt brich doch\Nkeinen Streit vom Zaun, Arty.
+Dialogue: 0,0:14:20.19,0:14:26.19,Default,Arty,0000,0000,0000,,Mary, Tausend Tricks ist ein Ränkeschmied,\Nmit dem wir keinen Deal hinbekommen.
+Dialogue: 0,0:14:26.19,0:14:27.01,Default,Mary,0000,0000,0000,,Aber …
+Dialogue: 0,0:14:27.01,0:14:29.18,Internal,Krai,0000,0000,0000,,Der Kuchen ist voll lecker!
+Dialogue: 0,0:14:27.74,0:14:29.18,Overlap,Arty,0000,0000,0000,,Krai!
+Dialogue: 0,0:14:29.18,0:14:33.18,Default,Arty,0000,0000,0000,,Filialleiter Gark denkt womöglich\Nüber einen Generationswechsel nach.
+Dialogue: 0,0:14:33.18,0:14:36.00,Default,Arty,0000,0000,0000,,Der stetige Fortschritt\Nder Grievers ist uns bewusst,
+Dialogue: 0,0:14:36.00,0:14:39.77,Default,Arty,0000,0000,0000,,aber in puncto Erfahrung bist du\Nanderen Jägern der Stufe 8 unterlegen.
+Dialogue: 0,0:14:39.77,0:14:41.32,Internal,Krai,0000,0000,0000,,Der Schwarztee ist echt köstlich!
+Dialogue: 0,0:14:41.32,0:14:45.30,Default,Arty,0000,0000,0000,,Würdest du nun Stufe 9 erreichen,\Nwürde man auf uns herabsehen.
+Dialogue: 0,0:14:45.30,0:14:48.05,Default,Krai,0000,0000,0000,,Jop, jop. Wie recht du hast, Arty.
+Dialogue: 0,0:14:51.76,0:14:53.56,Default,Krai,0000,0000,0000,,In Ordnung. Ich halte mich raus.
+Dialogue: 0,0:14:53.56,0:14:54.96,Default,Mary,0000,0000,0000,,Wirklich?!
+Dialogue: 0,0:14:54.96,0:14:55.71,Default,Krai,0000,0000,0000,,Klar.
+Dialogue: 0,0:14:55.71,0:15:01.31,Default,Krai,0000,0000,0000,,Eigentlich habe ich auch gar kein Interesse\Nan diesen Überbleibseln oder Stufe 9.
+Dialogue: 0,0:15:01.31,0:15:03.97,Default,Krai,0000,0000,0000,,Mich fasziniert da\Neher dieser Kuchen hier.
+Dialogue: 0,0:15:03.97,0:15:08.30,Default,Mary,0000,0000,0000,,Ähm, mir kam zu Ohren, dass du\Neigentlich keine Süßspeisen magst …
+Dialogue: 0,0:15:03.97,0:15:08.30,Top,Kellnerin,0000,0000,0000,,Herzlich willkommen, die Herren!\NEin Tisch für wie viele Leute?
+Dialogue: 0,0:15:08.30,0:15:10.49,Default,Krai,0000,0000,0000,,Ist nicht gut, wählerisch zu sein.
+Dialogue: 0,0:15:08.30,0:15:10.49,Top,Jaster,0000,0000,0000,,Für sechs Leute!
+Dialogue: 0,0:15:10.49,0:15:15.02,Top,Kellnerin,0000,0000,0000,,Okay! Geben Sie bitte Ihre Waffen ab!\NEin Tisch für sechs Leute!
+Dialogue: 0,0:15:10.97,0:15:15.02,Internal,Krai,0000,0000,0000,,Na ja, Sitri und Liz wissen\Nvermutlich etwas mehr darüber.
+Dialogue: 0,0:15:15.02,0:15:17.23,Internal,Krai,0000,0000,0000,,Ich entschuldige mich\Nspäter bei ihnen.
+Dialogue: 0,0:15:17.23,0:15:19.62,Default,Arty,0000,0000,0000,,Vielen Dank, Krai.
+Dialogue: 0,0:15:19.62,0:15:22.08,Default,Arty,0000,0000,0000,,Bin ich froh, dass wir\Ndirekt zu dir gekommen sind.
+Dialogue: 0,0:15:22.79,0:15:23.74,Default,Arty,0000,0000,0000,,Was wollt ihr?
+Dialogue: 0,0:15:23.74,0:15:27.99,Default,Arnold,0000,0000,0000,,Mit euch habe ich nichts zu schaffen.\NMein Augenmerk liegt auf diesem Kerl.
+Dialogue: 0,0:15:28.27,0:15:30.55,Default,Arnold,0000,0000,0000,,So treffen wir uns wieder,\NTausend Tricks!
+Dialogue: 0,0:15:31.49,0:15:34.12,Default,Krai,0000,0000,0000,,Ähm, wer wart ihr noch gleich?
+Dialogue: 0,0:15:34.12,0:15:35.41,Default,Arnold,0000,0000,0000,,Elender Drecksack!
+Dialogue: 0,0:15:35.41,0:15:36.87,Default,Jaster,0000,0000,0000,,Nimm uns gefälligst für voll!
+Dialogue: 0,0:15:36.87,0:15:38.71,Default,Krai,0000,0000,0000,,War doch nur ein Scherz.
+Dialogue: 0,0:15:38.71,0:15:44.38,Default,Krai,0000,0000,0000,,Wir hatten ausgemacht, dass ihr zuerst\Ndie führenden Klangruppen besiegen müsst.
+Dialogue: 0,0:15:42.44,0:15:44.38,Top,Jaster,0000,0000,0000,,Die gehen uns am Arsch vorbei!
+Dialogue: 0,0:15:44.38,0:15:47.36,Default,Eigh,0000,0000,0000,,Du und auch deine Kameradenweiber
+Dialogue: 0,0:15:47.36,0:15:49.39,Default,Eigh,0000,0000,0000,,können sich frischmachen!
+Dialogue: 0,0:15:49.39,0:15:52.11,Default,Arnold,0000,0000,0000,,Wir fangen mit dir an, Tausend Tricks!
+Dialogue: 0,0:15:52.95,0:15:55.41,Default,Arty,0000,0000,0000,,Das lasst ihr bleiben, ihr Landeier.
+Dialogue: 0,0:15:55.41,0:15:57.66,Default,Arty,0000,0000,0000,,Ihr krümmt unserem Gast\Nnicht ein Haar.
+Dialogue: 0,0:15:58.14,0:16:00.33,Default,Eigh,0000,0000,0000,,Hä? Misch dich hier nicht ein.
+Dialogue: 0,0:16:00.33,0:16:03.90,Default,Arty,0000,0000,0000,,Krai, sieh dies als Wiedergutmachung\Nfür unser ungehobeltes Verhalten.
+Dialogue: 0,0:16:03.90,0:16:05.59,Default,Arty,0000,0000,0000,,Wir kümmern uns um sie.
+Dialogue: 0,0:16:05.59,0:16:07.53,Default,Krai,0000,0000,0000,,Okay … Hä?
+Dialogue: 0,0:16:07.53,0:16:11.28,Default,Arty,0000,0000,0000,,Prägt euch dies gut\Nin eure winzigen Gehirne ein!
+Dialogue: 0,0:16:11.28,0:16:16.18,Default,Arty,0000,0000,0000,,Mein Name lautet Artbaran Henning!\NIch gehöre zu Hidden Curse!
+Dialogue: 0,0:16:16.18,0:16:18.16,Default,Mary,0000,0000,0000,,Ebenfalls! Mein Name ist Mary Auden!
+Dialogue: 0,0:16:20.29,0:16:22.14,Default,Arnold,0000,0000,0000,,Hidden Curse …
+Dialogue: 0,0:16:22.14,0:16:24.34,Default,Eigh,0000,0000,0000,,„Abgrundinferno“ führt den Klan an.
+Dialogue: 0,0:16:24.34,0:16:26.94,Default,Eigh,0000,0000,0000,,Sie ist auf Stufe 8 und gilt\Nals stärkste Magierin der Stadt!
+Dialogue: 0,0:16:26.94,0:16:28.11,Default,Krai,0000,0000,0000,,Ach so!
+Dialogue: 0,0:16:29.03,0:16:30.01,Default,Krai,0000,0000,0000,,Arty?!
+Dialogue: 0,0:16:30.01,0:16:31.44,Default,Arty,0000,0000,0000,,Ähm …
+Dialogue: 0,0:16:32.28,0:16:34.91,Default,Krai,0000,0000,0000,,Dürfte ich kurz auf die Toilette?
+Dialogue: 0,0:16:38.44,0:16:41.45,Internal,Krai,0000,0000,0000,,Alles klar! Sie gehören zu Hidden Curse.
+Dialogue: 0,0:16:41.45,0:16:44.19,Internal,Krai,0000,0000,0000,,Dachte mir doch, sie irgendwo\Nmal getroffen zu haben.
+Dialogue: 0,0:16:44.48,0:16:46.33,Internal,Krai,0000,0000,0000,,Arnold und seine Bande\Nsind mir egal,
+Dialogue: 0,0:16:46.33,0:16:50.50,Internal,Krai,0000,0000,0000,,aber die Abgrundinferno-Oma\Nkönnte unseren Klan niederbrennen.
+Dialogue: 0,0:16:50.50,0:16:52.70,Internal,Krai,0000,0000,0000,,Ich muss es in einem Stück\Nnach Hause schaffen.
+Dialogue: 0,0:16:53.07,0:16:54.53,Default,Ena,0000,0000,0000,,Sagt mal, ist das nicht …
+Dialogue: 0,0:16:54.53,0:16:55.66,Default,Ina,0000,0000,0000,,Hä? Nie und nimmer.
+Dialogue: 0,0:16:55.66,0:17:00.79,Internal,Krai,0000,0000,0000,,Dieser Auftrag, das Pensum für den Verband,\NHidden Curse und Falling-Dingsbums …
+Dialogue: 0,0:16:59.81,0:17:00.79,Top,Chibiko,0000,0000,0000,,Mama!
+Dialogue: 0,0:17:00.79,0:17:01.71,Top,Maman,0000,0000,0000,,Guck da nicht hin!
+Dialogue: 0,0:17:01.71,0:17:04.71,Internal,Krai,0000,0000,0000,,Lasst mich alle in Ruhe!\NIch habe genug zu tun!
+Dialogue: 0,0:17:05.10,0:17:08.97,Internal,Krai,0000,0000,0000,,Schließlich will ich das Mirage Form\Ngut einsetzen können!
+Dialogue: 0,0:17:08.97,0:17:10.30,Default,Ena,0000,0000,0000,,Sah Ark schon immer so aus?
+Dialogue: 0,0:17:10.30,0:17:11.69,Default,Ina,0000,0000,0000,,Keine Ahnung.
+Dialogue: 0,0:17:11.69,0:17:13.97,Default,Yoina,0000,0000,0000,,Gefunkelt hat er jedenfalls.
+Dialogue: 0,0:17:13.97,0:17:15.82,Default,Alle,0000,0000,0000,,Dann muss das Ark gewesen sein.
+Dialogue: 0,0:17:15.82,0:17:17.37,Default,Krai,0000,0000,0000,,Bin wieder da!
+Dialogue: 0,0:17:17.97,0:17:20.23,Default,Eva,0000,0000,0000,,Du hast es geschafft, Krai!
+Dialogue: 0,0:17:20.23,0:17:21.66,Default,Krai,0000,0000,0000,,Hä? Was denn?
+Dialogue: 0,0:17:21.66,0:17:25.73,Default,Eva,0000,0000,0000,,Endlich ist eine Einladung zur Zusammenkunft\Nder Weißen Klinge angekommen!
+Dialogue: 0,0:17:25.73,0:17:27.94,Default,Eva,0000,0000,0000,,Dies ist eine historische Versammlung
+Dialogue: 0,0:17:27.94,0:17:32.24,Default,Eva,0000,0000,0000,,für Jäger, die in drei Wochen stattfindet\Nund vom Kaiser ausgerichtet wird.
+Dialogue: 0,0:17:32.80,0:17:34.24,Internal,Krai,0000,0000,0000,,Das ist ein schwarzer Tag!
+Dialogue: 0,0:17:34.24,0:17:39.75,Default,Eva,0000,0000,0000,,Nur hochrangige Jäger und Eliteritter\Nder Kaiserstadt werden dazu eingeladen.
+Dialogue: 0,0:17:40.31,0:17:43.00,Internal,Krai,0000,0000,0000,,Voll nervig. Darauf habe ich null Bock.
+Dialogue: 0,0:17:43.00,0:17:48.86,Default,Eva,0000,0000,0000,,Mir kam zu Ohren, dass die Grievers\Nkeinen guten Ruf hätten und gemieden werden …
+Dialogue: 0,0:17:48.86,0:17:51.51,Internal,Krai,0000,0000,0000,,Ich mach die Biege!\NAn einen weit entfernten Ort!
+Dialogue: 0,0:17:51.51,0:17:55.57,Default,Eva,0000,0000,0000,,Endlich hast auch du die\NAkzeptanz des Kaisers gewonnen, Krai!
+Dialogue: 0,0:17:56.01,0:17:58.24,Default,Krai,0000,0000,0000,,Ich werde einen Urlaub machen.
+Dialogue: 0,0:17:58.24,0:17:59.12,Default,Eva,0000,0000,0000,,Wie bitte?
+Dialogue: 0,0:17:59.12,0:18:00.77,Default,Krai,0000,0000,0000,,Wenn es sich einrichten lässt, …
+Dialogue: 0,0:18:01.02,0:18:03.52,Default,Krai,0000,0000,0000,,lass ich mich bei der\NZusammenkunft blicken.
+Dialogue: 0,0:18:05.75,0:18:06.79,Default,Eva,0000,0000,0000,,Wie bitte?
+Dialogue: 0,0:18:07.92,0:18:10.78,Default,Liz,0000,0000,0000,,Urlaub? Ich komme auf jeden Fall mit!
+Dialogue: 0,0:18:11.04,0:18:13.38,Default,Liz,0000,0000,0000,,Wann reisen wir ab?\NUnd was machen wir?
+Dialogue: 0,0:18:13.38,0:18:16.97,Default,Krai,0000,0000,0000,,Wir brechen im Laufe des Tages auf.\NWer gerade Zeit hat, kann gerne mitkommen.
+Dialogue: 0,0:18:16.97,0:18:18.80,Default,Krai,0000,0000,0000,,Außerdem wird dabei niemand getötet.
+Dialogue: 0,0:18:18.80,0:18:19.91,Default,Liz,0000,0000,0000,,Echt jetzt?
+Dialogue: 0,0:18:19.91,0:18:21.79,Default,Sitri,0000,0000,0000,,Wohin führt die Reise?
+Dialogue: 0,0:18:21.79,0:18:26.88,Default,Krai,0000,0000,0000,,Hm, ein Fleckchen, wo wir mindestens\Nfür drei Wochen ausharren können, wäre nett.
+Dialogue: 0,0:18:26.88,0:18:30.44,Default,Krai,0000,0000,0000,,Ach ja! Wir können unterwegs\Nauch Luke und die anderen aufgabeln!
+Dialogue: 0,0:18:30.44,0:18:32.30,Default,Krai,0000,0000,0000,,Wir fahren in Richtung Night Palace!
+Dialogue: 0,0:18:32.57,0:18:33.80,Default,Liz,0000,0000,0000,,Das gefällt mir!
+Dialogue: 0,0:18:33.80,0:18:36.80,Default,Sitri,0000,0000,0000,,Allerdings untersuchen wir noch\Ndie Sache mit dem Akasha-Turm.
+Dialogue: 0,0:18:36.80,0:18:38.81,Default,Krai,0000,0000,0000,,Aka… Oh ja!
+Dialogue: 0,0:18:38.81,0:18:40.56,Flashback,Arty,0000,0000,0000,,Wir regeln den Akasha-Turm.
+Dialogue: 0,0:18:40.56,0:18:43.81,Internal,Krai,0000,0000,0000,,Arty und Mary sprachen doch davon.
+Dialogue: 0,0:18:41.32,0:18:43.81,Flashback,Mary,0000,0000,0000,,Der Akasha-Turm …
+Dialogue: 0,0:18:44.14,0:18:47.31,Default,Krai,0000,0000,0000,,Was das angeht, so kümmert\Nsich Hidden Curse darum.
+Dialogue: 0,0:18:47.31,0:18:49.04,Default,Liz,0000,0000,0000,,Reife Leistung, Krai-Baby!
+Dialogue: 0,0:18:49.04,0:18:51.32,Default,Sitri,0000,0000,0000,,Entschuldige den Trubel bitte.
+Dialogue: 0,0:18:51.32,0:18:56.09,Default,Liz,0000,0000,0000,,Ist schon lange her, dass wir außerhalb\Nder Kaiserstadt auf einem Date waren!
+Dialogue: 0,0:18:56.09,0:18:57.78,Default,Liz,0000,0000,0000,,Darf ich auch T mitnehmen?
+Dialogue: 0,0:18:57.78,0:19:00.08,Default,Sitri,0000,0000,0000,,Wären Killiam und Drink\Nauch in Ordnung?
+Dialogue: 0,0:19:00.08,0:19:02.58,Default,Krai,0000,0000,0000,,Klar, stört mich nicht.
+Dialogue: 0,0:19:03.93,0:19:05.85,Default,Liz,0000,0000,0000,,Leute!
+Dialogue: 0,0:19:05.85,0:19:09.35,Default,Liz,0000,0000,0000,,Krai-Baby will Urlaub machen!
+Dialogue: 0,0:19:09.35,0:19:11.69,Default,Liz,0000,0000,0000,,Wer will mitkommen?!
+Dialogue: 0,0:19:14.73,0:19:15.84,Default,Resepu,0000,0000,0000,,Lyle!
+Dialogue: 0,0:19:16.23,0:19:19.35,Default,Lyle,0000,0000,0000,,Sorry, Krai! Ich habe ganz\Nplötzlich Bauchschmerzen!
+Dialogue: 0,0:19:19.35,0:19:22.35,Default,Ena; Ina; Yoina,0000,0000,0000,,Morgen findet die Hochzeit\Nmeiner kleinen Schwester statt!
+Dialogue: 0,0:19:22.35,0:19:24.31,Default,Sosai,0000,0000,0000,,Ich muss zur\NBeerdigung meiner Oma!
+Dialogue: 0,0:19:24.31,0:19:26.44,Default,Gowasu,0000,0000,0000,,Ich habe eine Reservierung\Nbeim Zahnarzt!
+Dialogue: 0,0:19:26.44,0:19:27.77,Default,Liz,0000,0000,0000,,Wie bitte?!
+Dialogue: 0,0:19:27.77,0:19:30.48,Default,Krai,0000,0000,0000,,Ganz ruhig. Wäre unschön,\Ndie Leute zu zwingen.
+Dialogue: 0,0:19:30.48,0:19:34.34,Internal,Krai,0000,0000,0000,,Eigentlich wäre es legitimer,\Nwenn der ganze Klan mitkommen würde.
+Dialogue: 0,0:19:34.34,0:19:37.42,Internal,Krai,0000,0000,0000,,Na ja, zu viele Köche\Nverderben bekanntlich den Brei.
+Dialogue: 0,0:19:41.49,0:19:43.62,Default,Liz,0000,0000,0000,,T! Raus aus den Federn!
+Dialogue: 0,0:19:43.62,0:19:47.08,Default,Tino,0000,0000,0000,,Herrin! Versteh das nicht falsch!\NDas neulich war nicht ich!
+Dialogue: 0,0:19:47.08,0:19:49.17,Default,Tino,0000,0000,0000,,Das alles hat diese Maske gesagt!
+Dialogue: 0,0:19:49.17,0:19:54.88,Top,Tino,0000,0000,0000,,Das war nicht so gemeint!\NVergiss das einfach! Bitte! Ich flehe dich an!
+Dialogue: 0,0:19:49.93,0:19:51.00,Default,Liz,0000,0000,0000,,Menschenskind!
+Dialogue: 0,0:19:51.94,0:19:54.88,Default,Liz,0000,0000,0000,,Das geht mir am Arsch vorbei!
+Dialogue: 0,0:19:58.40,0:20:00.15,Default,Liz,0000,0000,0000,,Los, mach dich fertig!
+Dialogue: 0,0:20:00.15,0:20:02.07,Default,Liz,0000,0000,0000,,Wir fahren mit Krai-Baby in den Urlaub!
+Dialogue: 0,0:20:02.07,0:20:05.14,Default,Tino,0000,0000,0000,,Urlaub? Mit dem Meister?!
+Dialogue: 0,0:20:05.14,0:20:08.29,Default,Tino,0000,0000,0000,,D-Das geht nicht!\NIch würde vor Scham sterben!
+Dialogue: 0,0:20:08.29,0:20:10.58,Default,Tino,0000,0000,0000,,Außerdem wird das kein Urlaub, sondern …
+Dialogue: 0,0:20:09.33,0:20:11.15,Overlap,Liz,0000,0000,0000,,Du hast fünf Minuten.
+Dialogue: 0,0:20:11.15,0:20:16.46,Default,Liz,0000,0000,0000,,Kommst du nicht aus dem Knick, zieh ich\Ndich mitsamt Zottelfrisur zu Krai-Baby!
+Dialogue: 0,0:20:18.63,0:20:22.28,Default,Sitri,0000,0000,0000,,Die drei Herren helfen uns,\Nwährend wir Urlaub machen.
+Dialogue: 0,0:20:22.28,0:20:24.79,Default,Sitri,0000,0000,0000,,Gut, dann stellt euch Krai mal vor.
+Dialogue: 0,0:20:29.04,0:20:30.04,Default,Sitri,0000,0000,0000,,Knautsch!
+Dialogue: 0,0:20:34.69,0:20:36.05,Default,Sitri,0000,0000,0000,,Stellt euch vor.
+Dialogue: 0,0:20:36.05,0:20:38.84,Default,Black,0000,0000,0000,,I-Ich bin Black! Ich kann gut anpacken!
+Dialogue: 0,0:20:38.84,0:20:41.14,Default,White,0000,0000,0000,,Ich bin White! Ich tue einfach alles!
+Dialogue: 0,0:20:41.14,0:20:43.57,Default,Gray,0000,0000,0000,,Ich bin Gray! Gesundheit ist das A und O!
+Dialogue: 0,0:20:43.57,0:20:45.78,Default,Alle,0000,0000,0000,,Ist uns ein Vergnügen!
+Dialogue: 0,0:20:44.53,0:20:47.53,Top,Killiam,0000,0000,0000,,Kill, kill, kill?
+Dialogue: 0,0:20:45.78,0:20:48.06,Default,Krai,0000,0000,0000,,Ähm, ist mir eine Freude.
+Dialogue: 0,0:20:48.36,0:20:49.56,Default,Krai,0000,0000,0000,,Sind das Freunde?
+Dialogue: 0,0:20:49.56,0:20:51.62,Default,Sitri,0000,0000,0000,,Nein, nur Helfer.
+Dialogue: 0,0:20:50.29,0:20:53.56,Overlap,Tino,0000,0000,0000,,Herrin! Das überstehe ich nie im Leben!
+Dialogue: 0,0:20:53.56,0:20:56.94,Default,Tino,0000,0000,0000,,Bei diesem Urlaub handelt es sich\Nauf jeden Fall um die Tausend-Prüfung!
+Dialogue: 0,0:20:56.94,0:20:58.68,Default,Liz,0000,0000,0000,,Benimm dich mal!
+Dialogue: 0,0:20:58.68,0:21:02.07,Default,Liz,0000,0000,0000,,Hallöchen, Krai-Baby!\NIch habe T dabei!
+Dialogue: 0,0:21:02.07,0:21:05.08,Default,Tino,0000,0000,0000,,Aber …
+Dialogue: 0,0:21:03.22,0:21:05.08,Top,Killiam,0000,0000,0000,,Kill?
+Dialogue: 0,0:21:05.64,0:21:08.41,Default,Sitri,0000,0000,0000,,Gut, meine Herren.\NBereitet alles für die Abreise vor.
+Dialogue: 0,0:21:08.41,0:21:09.39,Default,Alle,0000,0000,0000,,Jawohl!
+Dialogue: 0,0:21:08.41,0:21:11.03,Top,Tino,0000,0000,0000,,Ich flehe dich auf Knien an, Herrin!\NHab dieses eine Mal Gnade!
+Dialogue: 0,0:21:11.03,0:21:12.35,Top,Liz,0000,0000,0000,,Nerv nicht! Menschenskind!
+Dialogue: 0,0:21:12.35,0:21:13.38,Top,Sitri,0000,0000,0000,,Los, Beeilung!
+Dialogue: 0,0:21:13.38,0:21:14.81,Top,Alle,0000,0000,0000,,Jawohl!
+Dialogue: 0,0:21:13.38,0:21:16.34,Internal,Krai,0000,0000,0000,,Eigentlich wollen wir\Ndoch nur Urlaub machen.
+Dialogue: 0,0:21:19.22,0:21:22.09,Default,Eigh,0000,0000,0000,,Tausend Tricks hat\Ndie Kaiserstadt verlassen?!
+Dialogue: 0,0:21:22.09,0:21:24.64,Default,Jaster,0000,0000,0000,,Ja, er soll in den Urlaub gefahren sein.
+Dialogue: 0,0:21:24.64,0:21:27.10,Default,Jaster,0000,0000,0000,,Leute sahen, wie er durch\Ndas Nordtor gefahren ist.
+Dialogue: 0,0:21:27.10,0:21:28.60,Default,Arnold,0000,0000,0000,,Dieser Kerl!
+Dialogue: 0,0:21:28.60,0:21:31.85,Default,Arnold,0000,0000,0000,,Erst flieht er über die Toilette\Nund jetzt haut er aus der Stadt ab!
+Dialogue: 0,0:21:32.15,0:21:34.12,Default,Arnold,0000,0000,0000,,Bereitet eine Kutsche vor!\NWir verfolgen ihn!
+Dialogue: 0,0:21:34.12,0:21:35.48,Default,Eigh; Jaster,0000,0000,0000,,Geht klar!
+Dialogue: 0,0:21:35.48,0:21:37.98,Default,Gark,0000,0000,0000,,Er hat die Stadt bereits verlassen?!
+Dialogue: 0,0:21:37.98,0:21:39.34,Default,Kaina,0000,0000,0000,,Nun ja …
+Dialogue: 0,0:21:39.34,0:21:43.61,Default,Chloe,0000,0000,0000,,Wir erhielten keine Nachricht und er ist\Nwohl einfach über das Nordtor aufgebrochen.
+Dialogue: 0,0:21:43.61,0:21:45.87,Default,Chloe,0000,0000,0000,,Er soll in den Urlaub gefahren sein.
+Dialogue: 0,0:21:45.87,0:21:50.31,Default,Gark,0000,0000,0000,,Der Kerl hat Nerven, Urlaub zu machen,\Nwenn er doch einen Auftrag von Adligen hat.
+Dialogue: 0,0:21:50.31,0:21:52.96,Default,Gark,0000,0000,0000,,Moment! Was ist mit dem\NAuftragsschreiben von Graf Gladis?!
+Dialogue: 0,0:21:52.96,0:21:53.98,Default,Chloe,0000,0000,0000,,Ähm …
+Dialogue: 0,0:21:53.98,0:21:55.14,Default,Kaina,0000,0000,0000,,Oje …
+Dialogue: 0,0:21:55.14,0:21:58.00,Default,Gark,0000,0000,0000,,Chloe! Schnapp dir eine\NEskorte und fahr ihm nach!
+Dialogue: 0,0:21:58.00,0:22:00.57,Default,Gark,0000,0000,0000,,Unsere Glaubwürdigkeit\Nsteht auf dem Spiel! Beeilung!
+Dialogue: 0,0:22:00.57,0:22:02.15,Default,Chloe,0000,0000,0000,,J-Jawohl!
+Dialogue: 0,0:22:03.61,0:22:07.16,Default,Gilbert,0000,0000,0000,,Wir waren die Einzigen, die diesen\Nspontanen Auftrag annehmen konnten.
+Dialogue: 0,0:22:07.16,0:22:08.81,Default,Gilbert,0000,0000,0000,,Geht das klar?
+Dialogue: 0,0:22:08.81,0:22:10.64,Default,Rhuda,0000,0000,0000,,Und dazu noch\Nin diesem Regen …
+Dialogue: 0,0:22:10.64,0:22:15.65,Default,Chloe,0000,0000,0000,,Ist mir recht. Wir müssen so\Nschnell wie möglich Krai einholen.
+Dialogue: 0,0:22:11.18,0:22:15.15,TypePlaceholder,Credits,0000,0000,0000,,{\an9\pos(610,138)\fad(450,450)\c&HFFFFFF&\fs18.5\fnTimes New Roman Bold\3c&HBA4FB4&}Übersetzung und Spotting:\NPatrice Schindler
+Dialogue: 0,0:22:15.94,0:22:20.96,TypePlaceholder,Credits,0000,0000,0000,,{\an7\pos(40,20)\fad(450,450)\c&HFFFFFF&\fs18.5\fnTimes New Roman Bold\3c&HBA4FB4&}Revision und Typesetting:\NAnnika Lutz
+Dialogue: 0,0:22:16.33,0:22:21.67,Internal,Chloe,0000,0000,0000,,Trotzdem wäre es zu gefährlich, mit so\Nwenigen Leuten die Landstraße zu befahren.
+Dialogue: 0,0:22:21.44,0:22:25.41,TypePlaceholder,Credits,0000,0000,0000,,{\an7\pos(42,49.5)\fad(450,0)\c&HFFFFFF&\fs18.5\fnTimes New Roman Bold\3c&HBA4FB4&}Qualitätskontrolle:\NSteffi Petrik
+Dialogue: 0,0:22:21.67,0:22:23.80,Default,Chloe,0000,0000,0000,,Hätten wir doch nur Reisegefährten, …
+Dialogue: 0,0:22:23.80,0:22:25.41,Default,Arnold,0000,0000,0000,,Wüssten wir doch nur, wo er hinfährt, …
+Dialogue: 0,0:22:25.41,0:22:27.91,Default,Arnold,0000,0000,0000,,… dann könnten wir\NTausend Tricks verfolgen.
+Dialogue: 0,0:22:25.41,0:22:27.91,Top,Chloe,0000,0000,0000,,… dann könnten wir Krai verfolgen.
+Dialogue: 0,0:22:31.91,0:22:35.42,TypePlaceholder,Credits,0000,0000,0000,,{\an9\pos(620.,80)\fad(0,0)\c&HFFFFFF&\fs18.5\fnTimes New Roman Bold\3c&HBA4FB4&}Projektleitung: Tobias Philippi
+Dialogue: 0,0:22:31.91,0:22:35.91,Default,Lyle,0000,0000,0000,,Von wegen Urlaub!\NAuf den Trick fallen wir nicht rein!
+Dialogue: 0,0:22:35.91,0:22:38.25,Top,Lyle,0000,0000,0000,,Da wäre nur die Tausend-Prüfung\Nauf uns zugekommen.
+Dialogue: 0,0:22:38.25,0:22:42.15,Top,Dattla,0000,0000,0000,,Du sagst es! Uns kann er nichts\Nvormachen wie Liz und Sitri!
+Dialogue: 0,0:22:42.61,0:22:43.67,Top,Daynray,0000,0000,0000,,Gefahr im Verzug!
+Dialogue: 0,0:22:43.67,0:22:47.43,Top,Daynray,0000,0000,0000,,Hidden Curse will wohl einen Krieg gegen\Ndie Überbleibsel des Akasha-Turms beginnen!
+Dialogue: 0,0:22:47.43,0:22:49.43,Top,Daynray,0000,0000,0000,,Davon werden wir\Nauch was abbekommen!
+Dialogue: 0,0:22:49.43,0:22:52.62,Top,Dattla,0000,0000,0000,,Der Meister ist in den Urlaub gefahren?
+Dialogue: 0,0:22:52.62,0:22:55.27,Top,Lyle,0000,0000,0000,,Wir wurden schon wieder verarscht!
+Dialogue: 0,0:22:55.27,0:22:57.71,Narrator,Ansem,0000,0000,0000,,Unwissend über das Chaos\Nin der Kaiserstadt
+Dialogue: 0,0:22:57.71,0:23:01.44,Narrator,Ansem,0000,0000,0000,,begibt sich unser Krai Andrey\Nin Richtung Norden!
+Dialogue: 0,0:23:01.44,0:23:04.34,Narrator,Ansem,0000,0000,0000,,Urlaub! Urlaub!\NEin vergnüglicher Urlaub!
+Dialogue: 0,0:23:04.34,0:23:07.34,Narrator,Ansem,0000,0000,0000,,Was die Zukunft bringt, erfahren wir\Ndas nächste Mal! Seid gespannt!
+Dialogue: 0,0:23:07.34,0:23:10.43,Internal,Tino,0000,0000,0000,,Sie nennen es Urlaub, aber das\Nist auf jeden Fall eine Prüfung!
+Dialogue: 0,0:23:10.43,0:23:12.45,Internal,Tino,0000,0000,0000,,Ich werde schon bald\Nden Löffel abgeben.
+Dialogue: 0,0:23:12.45,0:23:17.46,Top Internal,Krai,0000,0000,0000,,Ich glaube, Gark erwähnte,\Ndass die Gladis-Grafschaft im Norden sei …
+Dialogue: 0,0:23:17.46,0:23:20.96,Top Internal,Krai,0000,0000,0000,,Na ja, solange wir uns\Nfernhalten, wird alles gut.
+Dialogue: 0,0:23:20.96,0:23:22.48,Top Internal,Krai,0000,0000,0000,,Jop, jop.
+Dialogue: 0,0:23:22.96,0:23:24.13,Default,Mary,0000,0000,0000,,{\pos(320,299)}Hör mal, Arty!
+Dialogue: 0,0:23:22.96,0:23:42.07,TypePlaceholder,Type,0000,0000,0000,,{\pos(149.5,63.2)\fntrebuchet ms bold\fs-0.25\fsp0.5\c&H03E0FB&\3c&H000100&}Let This Grieving Soul Retire
+Dialogue: 0,0:23:22.96,0:23:42.07,TypePlaceholder,Type,0000,0000,0000,,{\pos(556,54.2)\fnimpact\fs-0.5\fsp4.5\c&H03E0FB&\3c&H000100&}Vorschau
+Dialogue: 0,0:23:22.96,0:23:42.07,TypePlaceholder_Box,Type,0000,0000,0000,,{\an3\pos(620,343)\q2\fnverdana bold\fsp1.2\bord4\fs+0.5\fscx95\c&HFFFFFF&\3c&H000000&}Sprecher: Mary und Arty
+Dialogue: 0,0:23:24.13,0:23:28.09,Default,Mary,0000,0000,0000,,{\pos(320,299)}Tausend Tricks ist mitsamt Kameraden\Nüber das Nordtor abgereist!
+Dialogue: 0,0:23:28.09,0:23:29.51,Default,Mary,0000,0000,0000,,{\pos(320,299)}Da ist noch mehr, Arty!
+Dialogue: 0,0:23:29.51,0:23:33.43,Default,Mary,0000,0000,0000,,{\pos(320,299)}Die Kerle von heute und der Verband haben\Nzusammen die Verfolgung aufgenommen.
+Dialogue: 0,0:23:33.43,0:23:34.10,Default,Arty,0000,0000,0000,,{\pos(320,299)}Alles klar.
+Dialogue: 0,0:23:34.10,0:23:36.23,Default,Mary,0000,0000,0000,,{\pos(320,299)}Es kommt zu einer\Nwilden Verfolgungsjagd!
+Dialogue: 0,0:23:36.23,0:23:39.98,Default,Mary,0000,0000,0000,,{\pos(320,299)}Auf dieser mit Leichen gepflasterten\NFury Road treffen sich Wahnsinn und Zorn!
+Dialogue: 0,0:23:39.98,0:23:41.52,Default,Arty,0000,0000,0000,,{\pos(320,299)}Nächstes Mal bei\NLet This Grieving Soul …
+Dialogue: 0,0:23:41.52,0:23:42.53,Default,Mary,0000,0000,0000,,{\pos(320,299)}… Retire!
+Dialogue: 0,0:23:42.07,0:23:49.99,TypePlaceholder,Type,0000,0000,0000,,{\pos(320,72)\fsp2\fnverdana bold\fs+0.75\bord2.8\c&H06B4E5&\3c&H00020B&}Folge 16\N\N\N\N\N\N\N\N\N\N\N\N\N{\fs+0.2\c&HD9DFDE&}Ich will jemandem\Nden Stadtfrieden anvertrauen
+Dialogue: 0,0:23:42.53,0:23:44.94,Default,Krai,0000,0000,0000,,„Ich will jemandem\Nden Stadtfrieden anvertrauen“.
+Dialogue: 0,0:23:44.94,0:23:45.78,Default,Mary,0000,0000,0000,,Arty?
+Dialogue: 0,0:23:45.78,0:23:48.76,Default,Arty,0000,0000,0000,,Das ist also der raffinierte\NPlan von Tausend Tricks.
+

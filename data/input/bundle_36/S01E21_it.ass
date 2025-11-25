@@ -1,0 +1,467 @@
+[Script Info]
+Title: [Erai-raws] Italiano
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: main,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0015,0
+Style: top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,0010,0010,0015,0
+Style: italics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,0,2,0010,0010,0015,0
+Style: italicstop,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,0,8,0010,0010,0015,0
+Style: flashback,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: flashbackitalics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+Style: flashbacktop,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,0
+Style: flashbackitalicstop,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,0
+Style: doublespeak,Trebuchet MS,22,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,4,2,0010,0010,0015,0
+Style: flashdoublespeak,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,4,2,0010,0010,0018,0
+Style: overlap,Trebuchet MS,22,&H00109000,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+Style: Location,Trebuchet MS,14,&H00E6EEF4,&H000000FF,&H0030343C,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0010,0010,0065,1
+Style: NextEp,Times New Roman,20,&H00F3F4F2,&H000000FF,&H000A0A09,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0010,0010,0200,1
+Style: Logo Sigla,Verdana,34,&H002A0496,&H000000FF,&H000E075B,&H000E075B,-1,0,0,0,100,100,0,0,1,0,2,7,0372,0010,0017,1
+Style: TitoloEp,Times New Roman,16,&H00DCDFDE,&H000000FF,&H00BBBBBB,&H00000000,-1,0,0,0,100,100,0,0,1,0,1,7,0038,0010,0050,1
+Style: Messaggi,Arial,14,&H00EFF4FF,&H000000FF,&H00120F26,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,0010,0010,0229,1
+Style: Schermate,Trebuchet MS,16,&H00FFFFFD,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,1,0168,0010,0284,1
+Style: Eyecatch,Verdana,10,&H00290298,&H000000FF,&H00D9D5FE,&H000E075B,-1,0,0,0,100,100,0,0,1,1,0,1,0568,0000,0071,1
+Style: Cartelli,Trebuchet MS,16,&H00E1E9E5,&H000000FF,&H000C1410,&H00000000,-1,-1,0,0,100,100,0,0,1,1,0,2,0010,0010,0050,1
+Style: doppelganger,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+Style: sign_16006_140_DEsideri_il_pote,Arial,40,&H002400D8,&H000000FF,&H00120F26,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0010,0010,0229,1
+Style: flashbackdoublespeak,Trebuchet MS,22,&H00400000,&H000000FF,&H00FFFFFF,&H00400000,-1,0,0,0,100,100,0,0,1,2,4,2,0010,0010,0015,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:38.92,0:00:41.22,main,N,0000,0000,0000,,Si può sapere che state facendo?
+Dialogue: 0,0:00:43.00,0:00:44.46,main,R,0000,0000,0000,,Signor Naofumi!
+Dialogue: 0,0:00:44.46,0:00:46.48,main,F,0000,0000,0000,,Padroncino!
+Dialogue: 0,0:00:47.58,0:00:48.35,main,Mel,0000,0000,0000,,Accidenti a te...
+Dialogue: 0,0:00:48.35,0:00:50.61,main,Mel,0000,0000,0000,,Per quanto ancora volevi dormire?
+Dialogue: 0,0:00:52.40,0:00:54.03,italics,N,0000,0000,0000,,Ma che sta succedendo?
+Dialogue: 0,0:00:54.11,0:00:59.03,Logo Sigla,Title Card,0000,0000,0000,,{\fad(300,0)\shad0\c&H2E09BD&\t(320,1447,\c&H4712ED&)}The Rising\Nof the\NShield Hero
+Dialogue: 0,0:00:59.62,0:01:03.91,TitoloEp,,0000,0000,0000,,{\fad(450,500)\shad0\bord1\blur2\3c&H222A2D&\c&HF4FBF3&}2  1        {\fs20}Il ritorno trionfale di Naofumi
+Dialogue: 0,0:01:00.21,0:01:03.74,italics,N,0000,0000,0000,,Al termine della battaglia contro il Papa,\Nho perso conoscenza
+Dialogue: 0,0:01:03.74,0:01:07.58,italics,N,0000,0000,0000,,e sono stato portato in quest'ospedale\Nriservato alla famiglia reale,
+Dialogue: 0,0:01:07.58,0:01:09.79,italics,N,0000,0000,0000,,dove ho dormito per tre giorni interi.
+Dialogue: 0,0:01:10.80,0:01:12.40,italics,N,0000,0000,0000,,Stando a quanto dice Raphtalia,
+Dialogue: 0,0:01:12.40,0:01:15.88,italics,N,0000,0000,0000,,la regina è arrivata a spron battuto\Ne ha fatto tutto quanto in suo potere per salvarmi.
+Dialogue: 0,0:01:18.96,0:01:20.97,main,N,0000,0000,0000,,Ci vorrà un mese per guarire del tutto, eh?
+Dialogue: 0,0:01:21.47,0:01:24.60,main,N,0000,0000,0000,,E questo nonostante la magia curativa\Nabbia fatto sparire le ferite in un attimo.
+Dialogue: 0,0:01:25.58,0:01:27.23,main,N,0000,0000,0000,,Con maledizioni di questo livello
+Dialogue: 0,0:01:27.89,0:01:31.19,main,N,0000,0000,0000,,pare che il tempo sia l'unica cura possibile.
+Dialogue: 0,0:01:31.49,0:01:33.21,italics,N,0000,0000,0000,,Il Wrath Shield...
+Dialogue: 0,0:01:33.21,0:01:34.90,italics,N,0000,0000,0000,,e il Blood Sacrifice...
+Dialogue: 0,0:01:35.72,0:01:37.37,italics,N,0000,0000,0000,,Sebbene sia un'abilità potentissima,
+Dialogue: 0,0:01:37.37,0:01:40.78,italics,N,0000,0000,0000,,è anche un'arma a doppio taglio,\Npoiché colpisce sia me che il mio bersaglio.
+Dialogue: 0,0:01:42.28,0:01:46.33,italics,N,0000,0000,0000,,{\fad(0,575)}Se su loro tre l'effetto della maledizione \Nè stato minore, probabilmente è merito di Fitoria.
+Dialogue: 0,0:01:48.56,0:01:51.12,main,Shad,0000,0000,0000,,Dobbiamo cambiare le bende,\Nse ci è concesso l'ardire.
+Dialogue: 0,0:01:52.08,0:01:53.04,main,N,0000,0000,0000,,"L'ardire"?
+Dialogue: 0,0:01:53.42,0:01:55.88,main,R,0000,0000,0000,,Ma siete già passati a medicarlo.
+Dialogue: 0,0:01:57.01,0:01:59.10,main,N,0000,0000,0000,,Queste non sono delle guaritrici.
+Dialogue: 0,0:01:59.10,0:01:59.93,main,N,0000,0000,0000,,Siete Ombre, vero?
+Dialogue: 0,0:02:01.81,0:02:05.09,main,Mir,0000,0000,0000,,Sono accorsa qui\Nnon appena ricevuta notizia del vostro risveglio.
+Dialogue: 0,0:02:06.89,0:02:10.06,main,Mir,0000,0000,0000,,Sono veramente lieta che siate fuori pericolo.
+Dialogue: 0,0:02:10.06,0:02:11.23,main,Mel,0000,0000,0000,,Madre!
+Dialogue: 0,0:02:11.23,0:02:12.69,main,Mel,0000,0000,0000,,Volevo dire... Vostra Maestà.
+Dialogue: 0,0:02:13.76,0:02:15.65,main,Mir,0000,0000,0000,,Lasciate che mi presenti nuovamente.
+Dialogue: 0,0:02:16.00,0:02:18.51,main,Mir,0000,0000,0000,,Sono la sovrana di Melromarc,
+Dialogue: 0,0:02:18.51,0:02:20.61,main,Mir,0000,0000,0000,,Mirelia Q. Melromarc.
+Dialogue: 0,0:02:21.17,0:02:25.11,main,R,0000,0000,0000,,Vi ringrazio infinitamente\Nper aver salvato la vita del signor Naofumi.
+Dialogue: 0,0:02:25.48,0:02:28.61,main,Mir,0000,0000,0000,,Non c'è di che. Ho solo fatto la cosa più ovvia.
+Dialogue: 0,0:02:28.61,0:02:31.17,main,Mir,0000,0000,0000,,Messer Iwatani, voi siete uno dei Quattro Eroi Sacri,
+Dialogue: 0,0:02:31.17,0:02:34.66,main,Mir,0000,0000,0000,,coloro che difendono il mondo\Ndalle Ondate di Calamità.
+Dialogue: 0,0:02:34.66,0:02:39.09,main,N,0000,0000,0000,,Eppure, sembra che la gente di questo regno\Nmi disprezzi pesantemente.
+Dialogue: 0,0:02:39.75,0:02:42.39,main,N,0000,0000,0000,,Già da prima che mi accusassero ingiustamente.
+Dialogue: 0,0:02:42.88,0:02:44.22,main,R,0000,0000,0000,,Signor Naofumi...
+Dialogue: 0,0:02:44.86,0:02:47.18,main,Mir,0000,0000,0000,,Vi dirò tutto quanto.
+Dialogue: 0,0:02:49.02,0:02:52.94,main,Mir,0000,0000,0000,,Questa storia ha avuto inizio\Nmentre ero assente da Melromarc
+Dialogue: 0,0:02:52.94,0:02:54.98,main,Mir,0000,0000,0000,,per presenziare a un concilio mondiale
+Dialogue: 0,0:02:54.98,0:02:57.99,main,Mir,0000,0000,0000,,sulle misure da prendere\Nper contrastare le imminenti Ondate.
+Dialogue: 0,0:02:58.91,0:03:03.74,main,Mir,0000,0000,0000,,Al suo termine, era stato deciso che ogni nazione\Navrebbe evocato uno degli Eroi Sacri
+Dialogue: 0,0:03:04.04,0:03:07.66,main,Mir,0000,0000,0000,,e cooperato per affrontare le Ondate, tuttavia...
+Dialogue: 0,0:03:08.73,0:03:10.78,main,Mir,0000,0000,0000,,Nel momento in cui veniva presa questa decisione,
+Dialogue: 0,0:03:10.78,0:03:15.75,main,Mir,0000,0000,0000,,Melromarc aveva già evocato tutti e quattro gli Eroi.
+Dialogue: 0,0:03:16.95,0:03:18.96,main,Mir,0000,0000,0000,,Ciò ha fatto adirare gli altri Paesi
+Dialogue: 0,0:03:18.96,0:03:22.05,main,Mir,0000,0000,0000,,e ho dovuto girare in lungo e in largo\Nal fine di calmare le acque.
+Dialogue: 0,0:03:22.72,0:03:26.81,main,N,0000,0000,0000,,Quindi è successo tutto perché quella feccia di re e\N quella principessa stronza hanno agito di testa loro?
+Dialogue: 0,0:03:28.02,0:03:31.15,main,Mir,0000,0000,0000,,Ovviamente, per evitare che\Nsi comportassero in modo sconsiderato,
+Dialogue: 0,0:03:31.15,0:03:33.65,main,Mir,0000,0000,0000,,in mia assenza\Navevo affidato tutti gli affari di corte
+Dialogue: 0,0:03:33.65,0:03:37.16,main,Mir,0000,0000,0000,,a uno dei feudatari di cui ero certa\Ndi potermi fidare ciecamente.
+Dialogue: 0,0:03:37.16,0:03:38.02,main,Mir,0000,0000,0000,,Purtroppo, però...
+Dialogue: 0,0:03:38.58,0:03:43.37,main,Mel,0000,0000,0000,,È perito tragicamente nel corso della prima Ondata,\Nmentre Sua Maestà era via.
+Dialogue: 0,0:03:43.37,0:03:46.74,main,Mel,0000,0000,0000,,Mi riferisco al signore del feudo di Sayette.
+Dialogue: 0,0:03:48.49,0:03:49.79,main,N,0000,0000,0000,,Sayette?
+Dialogue: 0,0:03:51.03,0:03:52.58,main,N,0000,0000,0000,,Allora le cose stanno così.
+Dialogue: 0,0:03:53.91,0:03:55.17,main,N,0000,0000,0000,,Comunque sia, Melty.
+Dialogue: 0,0:03:56.37,0:03:58.84,main,N,0000,0000,0000,,Stai parlando in modo strano, lo sai?
+Dialogue: 0,0:03:59.34,0:04:02.59,main,Mel,0000,0000,0000,,C-Che posso farci?!\NSiamo in presenza di Sua Maestà!
+Dialogue: 0,0:04:04.11,0:04:08.26,main,Mir,0000,0000,0000,,Mi fa piacere poter ammirare un lato di te\Ndi cui non ero a conoscenza, Melty.
+Dialogue: 0,0:04:08.26,0:04:12.35,main,Mir,0000,0000,0000,,Continua a stare al fianco\Ndi messer Iwatani anche in futuro.
+Dialogue: 0,0:04:12.35,0:04:13.44,main,Mel,0000,0000,0000,,Madre!
+Dialogue: 0,0:04:14.14,0:04:15.10,main,N,0000,0000,0000,,E quindi?
+Dialogue: 0,0:04:15.96,0:04:19.35,main,N,0000,0000,0000,,Perché solo io che sono l'Eroe dello Scudo\Nho dovuto patire le pene dell'inferno?
+Dialogue: 0,0:04:22.46,0:04:26.78,main,Mir,0000,0000,0000,,Aultcray nutriva già dell'odio per l'Eroe dello Scudo,\Nper una ragione particolare.
+Dialogue: 0,0:04:27.28,0:04:30.88,main,Mir,0000,0000,0000,,Il Culto dei Tre Eroi\Nse ne è approfittato per sfruttarlo.
+Dialogue: 0,0:04:30.88,0:04:33.37,main,N,0000,0000,0000,,Quindi odiava il precedente Eroe dello Scudo?
+Dialogue: 0,0:04:33.77,0:04:36.63,main,N,0000,0000,0000,,Si può sapere cosa c'entro io in tutto questo?
+Dialogue: 0,0:04:37.00,0:04:41.26,main,Mir,0000,0000,0000,,Si è messa in mezzo anche Malty,\Nper farvi cadere in disgrazia.
+Dialogue: 0,0:04:41.67,0:04:45.97,main,N,0000,0000,0000,,In pratica, se fossi stato evocato in un altro Paese,\Nle cose sarebbero potute andare molto diversamente?
+Dialogue: 0,0:04:45.97,0:04:46.81,main,Mir,0000,0000,0000,,Esatto.
+Dialogue: 0,0:04:46.81,0:04:50.11,main,Mir,0000,0000,0000,,Prendiamo Siltvelt,\Nche è una nazione a supremazia semi-umana.
+Dialogue: 0,0:04:50.11,0:04:53.81,main,Mir,0000,0000,0000,,Lì, l'Eroe dello Scudo è venerato da tutti.
+Dialogue: 0,0:04:54.89,0:04:56.97,main,N,0000,0000,0000,,Forse mi converrebbe andare a Siltvelt.
+Dialogue: 0,0:04:57.39,0:05:01.07,main,Mir,0000,0000,0000,,Se decideste di farlo,\Nnon avrei alcun diritto di oppormi a questa scelta.
+Dialogue: 0,0:05:01.62,0:05:02.44,main,Mir,0000,0000,0000,,Tuttavia...
+Dialogue: 0,0:05:03.34,0:05:07.28,main,Mir,0000,0000,0000,,Messer Iwatani, vi prometto che farò tutto ciò\Nche è in mio potere per riabilitare il vostro nome
+Dialogue: 0,0:05:07.28,0:05:10.15,main,Mir,0000,0000,0000,,e mettere fine alle umiliazioni che avete subito.
+Dialogue: 0,0:05:10.80,0:05:13.26,main,Mir,0000,0000,0000,,Inoltre, per ringraziarvi\Ndel vostro aiuto durante le Ondate
+Dialogue: 0,0:05:13.26,0:05:15.97,main,Mir,0000,0000,0000,,e di aver sconfitto il Culto dei Tre Eroi,
+Dialogue: 0,0:05:15.97,0:05:19.00,main,Mir,0000,0000,0000,,sarete insignito \Ndella più alta onorificenza del regno
+Dialogue: 0,0:05:19.00,0:05:22.46,main,Mir,0000,0000,0000,,e riceverete una ricompensa di 500 monete d'oro.
+Dialogue: 0,0:05:23.38,0:05:24.62,main,R,0000,0000,0000,,Signor Naofumi!
+Dialogue: 0,0:05:25.39,0:05:28.39,main,F,0000,0000,0000,,Con tutti quei soldi\Npotrò mangiare un sacchissimo?
+Dialogue: 0,0:05:28.64,0:05:29.80,main,Mel,0000,0000,0000,,Ma certo!
+Dialogue: 0,0:05:29.80,0:05:31.22,main,F,0000,0000,0000,,Evviva!
+Dialogue: 0,0:05:31.91,0:05:33.39,top,F,0000,0000,0000,,Non vedo l'ora!
+Dialogue: 0,0:05:32.61,0:05:36.45,main,Mir,0000,0000,0000,,Infine, ci sarebbe una cosa\Ndi cui vorrei discutere con voi in privato.
+Dialogue: 0,0:05:37.68,0:05:39.64,main,Mel,0000,0000,0000,,Raphtalia, Filo.
+Dialogue: 0,0:05:39.64,0:05:41.31,main,Mel,0000,0000,0000,,Iniziamo a rientrare.
+Dialogue: 0,0:05:41.31,0:05:42.48,main,R,0000,0000,0000,,D-D'accordo.
+Dialogue: 0,0:05:42.48,0:05:44.91,main,F,0000,0000,0000,,Va bene! Mi brontola la pancia!
+Dialogue: 0,0:05:46.90,0:05:48.03,main,Mir,0000,0000,0000,,Non siete soddisfatto?
+Dialogue: 0,0:05:48.03,0:05:51.08,main,N,0000,0000,0000,,Immagino ci sia sotto qualcosa, dico bene?
+Dialogue: 0,0:05:52.10,0:05:57.38,main,Mir,0000,0000,0000,,Per sopravvivere, Melromarc non ha altra scelta\Nche fare affidamento sull'Eroe dello Scudo.
+Dialogue: 0,0:05:57.38,0:05:59.88,main,N,0000,0000,0000,,Non ho intenzione di restare in questo regno.
+Dialogue: 0,0:06:00.96,0:06:04.63,main,N,0000,0000,0000,,Andrò ad affrontare le Ondate\Novunque esse appariranno.
+Dialogue: 0,0:06:05.28,0:06:09.01,italics,N,0000,0000,0000,,È la scorciatoia più breve\Nper riuscire a tornare nel mio mondo.
+Dialogue: 0,0:06:10.23,0:06:11.34,main,Mir,0000,0000,0000,,Ho capito.
+Dialogue: 0,0:06:11.86,0:06:13.52,main,Mir,0000,0000,0000,,A proposito, messer Iwatani,
+Dialogue: 0,0:06:13.52,0:06:14.89,main,Mir,0000,0000,0000,,come vanno le vostre ferite?
+Dialogue: 0,0:06:16.37,0:06:18.56,main,N,0000,0000,0000,,Come puoi vedere, riesco perlomeno a camminare.
+Dialogue: 0,0:06:19.06,0:06:23.07,main,Mir,0000,0000,0000,,Allora posso chiedervi di recarvi al castello, domani?
+Dialogue: 0,0:06:23.07,0:06:24.23,main,N,0000,0000,0000,,Al castello?
+Dialogue: 0,0:06:24.23,0:06:27.95,main,Mir,0000,0000,0000,,Per riabilitare il vostro nome di fronte al popolo.
+Dialogue: 0,0:06:28.52,0:06:32.41,main,Mir,0000,0000,0000,,E per vedere puniti i peccati di Aultcray e di Malty.
+Dialogue: 0,0:06:35.89,0:06:39.59,main,Mir,0000,0000,0000,,Al momento,\Ndi questa cosa siamo al corrente solo noi due.
+Dialogue: 0,0:06:39.59,0:06:44.63,main,Mir,0000,0000,0000,,La porterò avanti in ogni caso,\Nche voi decidiate o meno di collaborare con il regno.
+Dialogue: 0,0:06:44.92,0:06:46.69,main,Mir,0000,0000,0000,,Questo è il modo di Melromarc...
+Dialogue: 0,0:06:46.69,0:06:49.51,main,Mir,0000,0000,0000,,No... il mio modo come regina di raddrizzare un torto.
+Dialogue: 0,0:06:50.66,0:06:53.43,main,N,0000,0000,0000,,Ne sei sicura? \NStiamo parlando di tuo marito e di tua figlia.
+Dialogue: 0,0:06:54.01,0:06:56.11,main,Mir,0000,0000,0000,,È un atto dovuto.
+Dialogue: 0,0:06:56.47,0:06:59.44,main,Mir,0000,0000,0000,,Le loro colpe sono estremamente grandi.
+Dialogue: 0,0:07:00.65,0:07:03.56,main,Mir,0000,0000,0000,,Ho già diramato l'ordine al popolo
+Dialogue: 0,0:07:03.56,0:07:08.28,main,Mir,0000,0000,0000,,di radunarsi al castello\Npoiché ho un importante annuncio da fare.
+Dialogue: 0,0:07:08.60,0:07:13.34,main,Mir,0000,0000,0000,,Vi sarei molto grata se domani\Npresenziaste anche voi, messer Iwatani.
+Dialogue: 0,0:07:13.34,0:07:17.91,main,Mir,0000,0000,0000,,Ovviamente, sono consapevole che\Nnon basterà a quietare la vostra ira, tuttavia...
+Dialogue: 0,0:07:18.32,0:07:19.41,main,Mir,0000,0000,0000,,vi chiedo questo favore.
+Dialogue: 0,0:07:22.88,0:07:23.92,main,F,0000,0000,0000,,Visto?
+Dialogue: 0,0:07:23.92,0:07:25.63,main,Mel,0000,0000,0000,,È divertente!
+Dialogue: 0,0:07:25.63,0:07:28.17,main,F,0000,0000,0000,,Me l'ha insegnato il padroncino!
+Dialogue: 0,0:07:28.59,0:07:31.65,main,R,0000,0000,0000,,Di cosa hai parlato con la regina?
+Dialogue: 0,0:07:31.65,0:07:33.26,main,N,0000,0000,0000,,Di nulla di importante.
+Dialogue: 0,0:07:33.78,0:07:37.10,main,N,0000,0000,0000,,Mi ha chiesto di andare al castello domani,\Nper riabilitare il mio nome.
+Dialogue: 0,0:07:37.84,0:07:39.43,main,R,0000,0000,0000,,Veramente?!
+Dialogue: 0,0:07:39.43,0:07:40.44,main,N,0000,0000,0000,,E-Ehi...
+Dialogue: 0,0:07:40.44,0:07:41.78,main,R,0000,0000,0000,,Che bello!
+Dialogue: 0,0:07:41.78,0:07:46.86,main,R,0000,0000,0000,,Finalmente tutti sapranno che \Nnon hai mai fatto nulla di male!
+Dialogue: 0,0:07:49.02,0:07:50.81,main,R,0000,0000,0000,,Sono davvero felice!
+Dialogue: 0,0:08:03.63,0:08:05.58,italics,N,0000,0000,0000,,Cosa sono quegli sguardi?
+Dialogue: 0,0:08:05.88,0:08:07.71,italics,N,0000,0000,0000,,State avendo ciò che vi spetta!
+Dialogue: 0,0:08:08.84,0:08:12.34,italics,N,0000,0000,0000,,Meritate di morire\Nper tutto quello che avete fatto!
+Dialogue: 0,0:08:20.09,0:08:21.35,main,R,0000,0000,0000,,Signor Naofumi?
+Dialogue: 0,0:08:23.55,0:08:25.19,main,R,0000,0000,0000,,Qualcosa non va?
+Dialogue: 0,0:08:25.54,0:08:27.44,main,N,0000,0000,0000,,No, non è nulla.
+Dialogue: 0,0:08:27.44,0:08:28.27,main,R,0000,0000,0000,,Però...
+Dialogue: 0,0:08:28.27,0:08:29.69,main,N,0000,0000,0000,,Domani dobbiamo alzarci presto.
+Dialogue: 0,0:08:30.13,0:08:31.40,main,N,0000,0000,0000,,Riposati come si deve.
+Dialogue: 0,0:08:34.14,0:08:37.53,italics,N,0000,0000,0000,,Chi se ne frega di ciò che accadrà a quei bastardi...
+Dialogue: 0,0:08:47.56,0:08:50.67,main,Mald,0000,0000,0000,,Perché non ci è concesso di entrare nel castello?
+Dialogue: 0,0:08:50.67,0:08:54.09,main,Mald,0000,0000,0000,,Perché solo il gruppo dell'Eroe dello Scudo\Nha avuto l'autorizzazione?
+Dialogue: 0,0:08:54.09,0:08:56.01,main,Lecia,0000,0000,0000,,S-Signor Mald, si calmi!
+Dialogue: 0,0:08:56.01,0:08:57.06,main,Mald,0000,0000,0000,,Chiudi la bocca!
+Dialogue: 0,0:08:59.99,0:09:02.31,main,R,0000,0000,0000,,C'era parecchia gente là fuori.
+Dialogue: 0,0:09:02.31,0:09:02.98,main,N,0000,0000,0000,,Già.
+Dialogue: 0,0:09:02.98,0:09:04.69,main,F,0000,0000,0000,,Dov'è Mel?
+Dialogue: 0,0:09:04.69,0:09:08.49,main,R,0000,0000,0000,,Quando siamo arrivati al castello,\Nè entrata prima di noi al seguito dei cavalieri.
+Dialogue: 0,0:09:08.49,0:09:11.03,main,N,0000,0000,0000,,Probabilmente è insieme alla regina.
+Dialogue: 0,0:09:12.39,0:09:14.03,main,Its,0000,0000,0000,,Mi fa piacere vederti in forma.
+Dialogue: 0,0:09:14.03,0:09:17.61,main,Ren,0000,0000,0000,,Fortunatamente stai bene \Nanche dopo aver usato quell'abilità da cheater.
+Dialogue: 0,0:09:17.61,0:09:20.37,main,N,0000,0000,0000,,Anche se mi vedete così,\Ninternamente sto uno schifo.
+Dialogue: 0,0:09:20.37,0:09:22.66,main,Mot,0000,0000,0000,,A proposito, sapete che fine ha fatto Myne?
+Dialogue: 0,0:09:22.66,0:09:25.20,main,Mot,0000,0000,0000,,È dal termine della battaglia che non la vedo.
+Dialogue: 0,0:09:25.20,0:09:27.68,main,Ren,0000,0000,0000,,Immagino sia presa dai suoi doveri da principessa.
+Dialogue: 0,0:09:28.07,0:09:31.84,main,Its,0000,0000,0000,,Magari ci sta preparando una sorpresa\Nper aver sconfitto il Papa!
+Dialogue: 0,0:09:31.84,0:09:34.29,main,Mot,0000,0000,0000,,Ah, giusto! Si tratterà sicuramente\Ndi una cosa simile!
+Dialogue: 0,0:09:35.34,0:09:36.87,main,Min,0000,0000,0000,,Nobili Eroi Sacri.
+Dialogue: 0,0:09:37.36,0:09:38.84,main,Min,0000,0000,0000,,Prego, accomodatevi.
+Dialogue: 0,0:09:44.14,0:09:48.27,main,Mir,0000,0000,0000,,Valorosi Eroi Sacri,\Nvi porgo il mio caloroso benvenuto.
+Dialogue: 0,0:09:48.99,0:09:50.31,main,Mot,0000,0000,0000,,Dov'è Myne?
+Dialogue: 0,0:09:50.31,0:09:51.90,main,Its,0000,0000,0000,,Non c'è nemmeno il re.
+Dialogue: 0,0:09:52.92,0:09:54.50,main,Mir,0000,0000,0000,,Portate quei due al mio cospetto.
+Dialogue: 0,0:09:57.57,0:09:58.19,main,Mot,0000,0000,0000,,Myne!
+Dialogue: 0,0:09:58.74,0:10:00.36,main,Myne,0000,0000,0000,,Nobile Motoyasu, aiutatemi!
+Dialogue: 0,0:10:00.36,0:10:02.33,main,Ren,0000,0000,0000,,Anche il re è in catene?
+Dialogue: 0,0:10:02.33,0:10:03.76,main,Ren,0000,0000,0000,,Che significa tutto questo?
+Dialogue: 0,0:10:03.76,0:10:06.62,main,Mir,0000,0000,0000,,Come potete vedere, costoro sono dei criminali.
+Dialogue: 0,0:10:08.30,0:10:10.16,main,Mir,0000,0000,0000,,Bene, direi di procedere.
+Dialogue: 0,0:10:10.51,0:10:14.55,main,Mir,0000,0000,0000,,Che il processo al mio sciocco consorte\Ne alla mia figlia primogenita abbia inizio.
+Dialogue: 0,0:10:14.96,0:10:19.93,Eyecatch,C,0000,0000,0000,,{\fad(500,550)\pos(91,289)}The Rising\Nof the\NShield Hero
+Dialogue: 0,0:10:18.94,0:10:20.06,main,C,0000,0000,0000,,Ha parlato di processo?
+Dialogue: 0,0:10:20.33,0:10:22.30,main,C,0000,0000,0000,,Al re e alla principessa?
+Dialogue: 0,0:10:22.30,0:10:25.52,main,Elh,0000,0000,0000,,Le cose si stanno facendo interessanti, ragazzo.
+Dialogue: 0,0:10:25.52,0:10:28.28,main,Myne,0000,0000,0000,,Mamma, sei crudele! Come puoi fare una cosa simile?!
+Dialogue: 0,0:10:28.28,0:10:31.90,main,Aul,0000,0000,0000,,Mia regina, cosa ti porta\Na compiere un atto così sconsiderato?
+Dialogue: 0,0:10:31.90,0:10:33.40,main,Aul,0000,0000,0000,,Non è da te!
+Dialogue: 0,0:10:33.97,0:10:36.57,main,Mir,0000,0000,0000,,In questa sede, di fronte ai Quattro Eroi Sacri,
+Dialogue: 0,0:10:36.57,0:10:39.67,main,Mir,0000,0000,0000,,saranno giudicate le persone\Ncolpevoli di aver scosso le fondamenta del regno,
+Dialogue: 0,0:10:39.67,0:10:43.24,main,Mir,0000,0000,0000,,ed io, in qualità di regina, presiederò al processo.
+Dialogue: 0,0:10:43.24,0:10:44.45,main,Aul,0000,0000,0000,,Cosa?
+Dialogue: 0,0:10:44.45,0:10:48.08,main,Aul,0000,0000,0000,,N-Non è possibile... Anche tu sei vittima\Ndel controllo mentale del Diavolo dello Scudo?!
+Dialogue: 0,0:10:49.79,0:10:52.83,main,Mir,0000,0000,0000,,Il nobile Eroe dello Scudo\Nnon possiede una tale abilità.
+Dialogue: 0,0:10:52.83,0:10:55.30,main,Mir,0000,0000,0000,,Se avessi usato un po' di più la testa,\Nl'avresti capito.
+Dialogue: 0,0:10:55.30,0:10:57.03,main,Myne,0000,0000,0000,,Q-Quelli a cosa servono?
+Dialogue: 0,0:10:57.03,0:10:58.99,main,Mir,0000,0000,0000,,Al fine di assicurare che\Nsi svolga un giusto processo,
+Dialogue: 0,0:10:58.99,0:11:01.34,main,Mir,0000,0000,0000,,ti verrà temporaneamente impresso\Nun sigillo di schiavitù.
+Dialogue: 0,0:11:01.34,0:11:02.51,main,Myne,0000,0000,0000,,Mamma?!
+Dialogue: 0,0:11:04.78,0:11:05.81,italics,N,0000,0000,0000,,Un sigillo di schiavitù?
+Dialogue: 0,0:11:07.56,0:11:10.06,main,Mot,0000,0000,0000,,Come potete farlo?! Lei è vostra figlia!
+Dialogue: 0,0:11:10.06,0:11:12.94,main,Mir,0000,0000,0000,,È una misura necessaria,\Npoiché Malty è una bugiarda patologica.
+Dialogue: 0,0:11:12.94,0:11:13.96,main,Myne,0000,0000,0000,,Non è vero!
+Dialogue: 0,0:11:13.96,0:11:16.73,main,Myne,0000,0000,0000,,Sono una ragazza sincera e obbediente, lo sai no?!
+Dialogue: 0,0:11:17.60,0:11:20.06,main,Myne,0000,0000,0000,,F-Fermali, mamma!
+Dialogue: 0,0:11:32.55,0:11:35.01,main,Mir,0000,0000,0000,,Ora possiamo ufficialmente dare inizio al processo.
+Dialogue: 0,0:11:35.01,0:11:35.63,main,Mir,0000,0000,0000,,Anche se...
+Dialogue: 0,0:11:35.63,0:11:40.01,main,Mir,0000,0000,0000,,i vostri crimini sono talmente palesi\Nda non darvi alcuna possibilità di discolpa.
+Dialogue: 0,0:11:40.34,0:11:43.07,main,Mot,0000,0000,0000,,Questo ancora non lo sappiamo!
+Dialogue: 0,0:11:43.07,0:11:46.01,main,Mot,0000,0000,0000,,E poi, di quali crimini si sarebbero macchiati?
+Dialogue: 0,0:11:46.71,0:11:48.10,italics,N,0000,0000,0000,,Bisogna spiegargli tutto da capo?
+Dialogue: 0,0:11:48.10,0:11:50.55,main,Mir,0000,0000,0000,,Iniziamo dagli ultimi avvenimenti.
+Dialogue: 0,0:11:50.55,0:11:52.69,main,Mir,0000,0000,0000,,Tramite l'utilizzo di una falsa arma sacra,
+Dialogue: 0,0:11:52.69,0:11:57.65,main,Mir,0000,0000,0000,,il pontefice del Culto dei Tre Eroi ha cercato di eliminare\N coloro che sono preposti a salvare il mondo,
+Dialogue: 0,0:11:57.65,0:11:59.49,main,Mir,0000,0000,0000,,ma è stato fermato e ucciso.
+Dialogue: 0,0:11:59.49,0:12:02.99,main,Mir,0000,0000,0000,,Stiamo attualmente provvedendo\Na far piazza pulita delle ultime frange del culto.
+Dialogue: 0,0:12:03.33,0:12:05.28,main,Mot,0000,0000,0000,,E questo cosa c'entra?
+Dialogue: 0,0:12:05.28,0:12:08.13,main,Mir,0000,0000,0000,,Per quanto possa essere abominevole,\Nsia il re che la principessa primogenita
+Dialogue: 0,0:12:08.13,0:12:10.20,main,Mir,0000,0000,0000,,erano collusi con il Culto dei Tre Eroi.
+Dialogue: 0,0:12:10.20,0:12:11.88,main,Mot,0000,0000,0000,,C-Cosa?
+Dialogue: 0,0:12:11.88,0:12:13.79,main,Mir,0000,0000,0000,,Avete qualche obiezione da fare a questa accusa?
+Dialogue: 0,0:12:13.79,0:12:16.13,main,Myne,0000,0000,0000,,Non sono mai entrata in combutta\Ncon il Culto dei Tre Eroi—
+Dialogue: 0,0:12:19.05,0:12:22.97,main,Mir,0000,0000,0000,,Che proprio la mia primogenita\Nabbia tentato di rovesciare il governo...
+Dialogue: 0,0:12:22.97,0:12:24.36,main,Myne,0000,0000,0000,,N-Non è così!
+Dialogue: 0,0:12:24.36,0:12:27.78,main,Myne,0000,0000,0000,,Quei criminali hanno cercato di uccidere anche\Ngli altri tre Eroi, non solo quello dello Scudo!
+Dialogue: 0,0:12:27.78,0:12:29.43,main,Myne,0000,0000,0000,,Volevano eliminare persino la famiglia reale!
+Dialogue: 0,0:12:29.43,0:12:33.31,main,Myne,0000,0000,0000,,Non mi sarei mai fatta coinvolgere\Nin un atto così deplorevole!
+Dialogue: 0,0:12:34.25,0:12:35.15,main,Mot,0000,0000,0000,,V-Visto?!
+Dialogue: 0,0:12:35.39,0:12:37.03,main,Mot,0000,0000,0000,,Lo sapevo, Myne è innocente!
+Dialogue: 0,0:12:36.44,0:12:37.02,overlap,Mir,0000,0000,0000,,E allora...
+Dialogue: 0,0:12:37.41,0:12:40.44,main,Mir,0000,0000,0000,,cosa mi dici di quando hai cercato di uccidere Melty\Nper diventare erede al trono,
+Dialogue: 0,0:12:40.44,0:12:43.65,main,Mir,0000,0000,0000,,scaricando la colpa sull'Eroe dello Scudo?
+Dialogue: 0,0:12:43.65,0:12:47.28,main,Myne,0000,0000,0000,,N-Non ho mai fatto nulla di tutto questo!
+Dialogue: 0,0:12:47.92,0:12:48.99,main,Mel,0000,0000,0000,,Sorella...
+Dialogue: 0,0:12:48.99,0:12:51.66,main,Aul,0000,0000,0000,,M-Malty! È la verità?
+Dialogue: 0,0:12:51.66,0:12:54.42,main,Myne,0000,0000,0000,,N-No! Non è affatto vero, papà!
+Dialogue: 0,0:12:54.42,0:12:55.04,main,Myne,0000,0000,0000,,Io...
+Dialogue: 0,0:12:56.79,0:12:59.00,main,Mir,0000,0000,0000,,Sei entrata in combutta con la Chiesa
+Dialogue: 0,0:12:59.00,0:13:03.50,main,Mir,0000,0000,0000,,e hai tentato di avanzare nella linea di successione\Nfacendo assassinare Melty.
+Dialogue: 0,0:13:03.50,0:13:07.14,main,Mir,0000,0000,0000,,Per raggiungere il tuo scopo\Nhai accusato l'Eroe dello Scudo di averla rapita
+Dialogue: 0,0:13:07.14,0:13:09.89,main,Mir,0000,0000,0000,,e dato fuoco alla montagna\Nsu cui tua sorella si era rifugiata.
+Dialogue: 0,0:13:09.89,0:13:11.06,main,Mir,0000,0000,0000,,Mi sbaglio, forse?
+Dialogue: 0,0:13:11.92,0:13:14.64,main,Myne,0000,0000,0000,,Melty è la mia carissima sorella minore!
+Dialogue: 0,0:13:14.64,0:13:17.19,main,Myne,0000,0000,0000,,C'è di sicuro un equivoco!
+Dialogue: 0,0:13:17.51,0:13:18.52,main,Ren,0000,0000,0000,,In effetti...
+Dialogue: 0,0:13:19.07,0:13:22.36,main,Ren,0000,0000,0000,,sembrava davvero intenzionata\Nad uccidere la principessa secondogenita.
+Dialogue: 0,0:13:22.36,0:13:24.53,main,Its,0000,0000,0000,,Già, l'abbiamo visto con i nostri stessi occhi.
+Dialogue: 0,0:13:24.53,0:13:25.40,main,Mot,0000,0000,0000,,Ma cosa dite?
+Dialogue: 0,0:13:25.40,0:13:28.12,top,Aul,0000,0000,0000,,M-Malty, come hai potuto?
+Dialogue: 0,0:13:27.43,0:13:30.11,main,Mir,0000,0000,0000,,Anche tu hai collaborato con il Culto dei Tre Eroi,
+Dialogue: 0,0:13:30.57,0:13:34.25,main,Mir,0000,0000,0000,,al fine di evocare tutti e quattro gli Eroi Sacri\Ndurante la mia assenza.
+Dialogue: 0,0:13:34.82,0:13:39.76,main,Aul,0000,0000,0000,,Per far fronte agli orrori delle Ondate,\Navevamo assoluto bisogno della loro forza!
+Dialogue: 0,0:13:39.76,0:13:43.80,main,Aul,0000,0000,0000,,Inoltre, l'Eroe dello Scudo si è macchiato\Ndel peggiore dei crimini sulla pelle di nostra figlia!
+Dialogue: 0,0:13:43.80,0:13:46.89,main,Mot,0000,0000,0000,,Giusto! Naofumi ha aggredito Myne!
+Dialogue: 0,0:13:47.81,0:13:49.60,main,Mir,0000,0000,0000,,Allora chiediamo alla diretta interessata.
+Dialogue: 0,0:13:49.60,0:13:52.72,main,Mir,0000,0000,0000,,Sei stata aggredita dall'Eroe dello Scudo?
+Dialogue: 0,0:13:52.72,0:13:54.23,main,Myne,0000,0000,0000,,P-Proprio così!
+Dialogue: 0,0:13:54.23,0:13:56.48,main,Myne,0000,0000,0000,,Stavo per essere violentata dal Diavolo dello Scudo!
+Dialogue: 0,0:14:04.47,0:14:07.24,italics,Mot,0000,0000,0000,,N-Non è possibile! Dev'esserci un errore!
+Dialogue: 0,0:14:07.24,0:14:11.49,italics,Mir,0000,0000,0000,,In tal caso, che ne dite di stipulare anche voi un contratto\Ndi schiavitù con Malty, nobile Eroe della Lancia?
+Dialogue: 0,0:14:11.49,0:14:15.45,italics,Mot,0000,0000,0000,,D-D'accordo! Dimostrerò la sua innocenza!
+Dialogue: 0,0:14:18.25,0:14:19.65,italics,Mot,0000,0000,0000,,Allora, Myne...
+Dialogue: 0,0:14:19.65,0:14:23.84,italics,Mot,0000,0000,0000,,Quella notte sei stata aggredita da Naofumi\Ne sei venuta da me in cerca di aiuto.
+Dialogue: 0,0:14:23.84,0:14:24.51,italics,Myne,0000,0000,0000,,È corretto?
+Dialogue: 0,0:14:24.51,0:14:25.80,italics,Myne,0000,0000,0000,,Proprio così!
+Dialogue: 0,0:14:25.80,0:14:28.68,italics,Myne,0000,0000,0000,,Ero così spaventata che\Nnon sapevo a chi altri rivolgermi...
+Dialogue: 0,0:14:30.74,0:14:32.22,main,C,0000,0000,0000,,Ma come? Era una menzogna?
+Dialogue: 0,0:14:32.22,0:14:34.18,main,C,0000,0000,0000,,Ripensandoci, non è poi così strano.
+Dialogue: 0,0:14:34.18,0:14:36.35,main,C,0000,0000,0000,,Si è spinta a tanto per incastrare l'Eroe dello Scudo?
+Dialogue: 0,0:14:36.35,0:14:39.19,italics,N,0000,0000,0000,,Dopodiché, quella farsa imbarazzante è andata avanti.
+Dialogue: 0,0:14:39.69,0:14:42.40,italics,N,0000,0000,0000,,Il mio nome è stato riabilitato di fronte al popolo.
+Dialogue: 0,0:14:42.40,0:14:43.55,italics,N,0000,0000,0000,,Tuttavia...
+Dialogue: 0,0:14:43.96,0:14:46.65,italics,N,0000,0000,0000,,il mio spirito non si è minimamente risollevato.
+Dialogue: 0,0:14:47.52,0:14:49.86,italics,N,0000,0000,0000,,Forse perché so già come andrà a finire?
+Dialogue: 0,0:14:49.86,0:14:52.83,italics,N,0000,0000,0000,,Sto forse attendendo con ansia che accada?
+Dialogue: 0,0:14:53.83,0:14:55.79,main,Mir,0000,0000,0000,,Immagino che ora sia tutto chiaro.
+Dialogue: 0,0:14:56.26,0:14:59.08,main,Mir,0000,0000,0000,,Nonostante siano membri della famiglia reale,
+Dialogue: 0,0:14:59.08,0:15:03.54,main,Mir,0000,0000,0000,,non hanno mai combinato nulla di buono,\Nsi sono sporcati le mani senza porsi il minimo scrupolo
+Dialogue: 0,0:15:03.54,0:15:05.54,main,Mir,0000,0000,0000,,e hanno cercato di eliminare chi si opponeva a loro,
+Dialogue: 0,0:15:05.54,0:15:08.67,main,Mir,0000,0000,0000,,al fine di ottenere potere\Nsolo per il proprio tornaconto.
+Dialogue: 0,0:15:08.67,0:15:10.84,main,Myne,0000,0000,0000,,N-Non è vero... Io...
+Dialogue: 0,0:15:13.13,0:15:16.68,main,Aul,0000,0000,0000,,È vero, forse le mie azioni sono indegne\Nper una persona di sangue reale.
+Dialogue: 0,0:15:17.60,0:15:21.77,main,Aul,0000,0000,0000,,Tuttavia, ho fatto tutto ciò\Nper il bene del mio regno e della mia famiglia!
+Dialogue: 0,0:15:22.51,0:15:25.36,main,Aul,0000,0000,0000,,È a questo scopo che ho cercato\Ndi sbarazzarmi dell'Eroe dello Scudo!
+Dialogue: 0,0:15:25.76,0:15:26.94,main,Aul,0000,0000,0000,,Quello è un demonio!
+Dialogue: 0,0:15:26.94,0:15:30.99,main,Aul,0000,0000,0000,,Porterà la sciagura sui miei cari\Ncome già accaduto in passato, ne sono certo!
+Dialogue: 0,0:15:30.99,0:15:33.38,main,Aul,0000,0000,0000,,Non lo permetterò mai!
+Dialogue: 0,0:15:33.38,0:15:34.70,main,Aul,0000,0000,0000,,Mai!
+Dialogue: 0,0:15:35.13,0:15:37.62,italics,N,0000,0000,0000,,Ha gettato alle ortiche la sua ultima chance.
+Dialogue: 0,0:15:38.14,0:15:40.66,italics,N,0000,0000,0000,,Odia davvero così tanto l'Eroe dello Scudo?
+Dialogue: 0,0:15:42.44,0:15:44.25,main,Mir,0000,0000,0000,,Pronuncerò ora la sentenza.
+Dialogue: 0,0:15:44.25,0:15:48.88,main,Mir,0000,0000,0000,,Ritengo gli imputati Aultcray Melromarc XXXII\Ne Malty Melromarc
+Dialogue: 0,0:15:48.88,0:15:51.78,main,Mir,0000,0000,0000,,colpevoli di alto tradimento\Ne di aver cospirato per rovesciare il governo,
+Dialogue: 0,0:15:51.78,0:15:53.47,main,Mir,0000,0000,0000,,pertanto li privo del loro rango.
+Dialogue: 0,0:15:53.47,0:15:54.76,main,Mir,0000,0000,0000,,Inoltre...
+Dialogue: 0,0:15:54.76,0:15:56.14,main,Mir,0000,0000,0000,,li condanno a morte!
+Dialogue: 0,0:15:59.56,0:16:02.01,main,Myne,0000,0000,0000,,N-No!
+Dialogue: 0,0:16:02.01,0:16:03.27,main,C,0000,0000,0000,,Ha detto a morte?
+Dialogue: 0,0:16:03.27,0:16:04.15,main,C,0000,0000,0000,,Veramente?
+Dialogue: 0,0:16:04.15,0:16:05.90,italics,Mel,0000,0000,0000,,Maestà, mi sembra eccessivo!
+Dialogue: 0,0:16:05.90,0:16:08.15,main,C,0000,0000,0000,,Giusto! Non c'è bisogno di giustiziarli!
+Dialogue: 0,0:16:08.15,0:16:09.70,main,C,0000,0000,0000,,Provo pena per la principessa!
+Dialogue: 0,0:16:09.70,0:16:14.66,italics,Mir,0000,0000,0000,,Questi due avrebbero dovuto proteggere il popolo,\Ninvece hanno sprecato tempo in una disputa per il potere
+Dialogue: 0,0:16:14.66,0:16:17.79,italics,Mir,0000,0000,0000,,e non hanno alzato un dito\Nper aiutare la gente nemmeno dopo l'Ondata.
+Dialogue: 0,0:16:18.26,0:16:22.57,italics,Mir,0000,0000,0000,,Quante persone sono morte\No rimaste ferite per causa loro?
+Dialogue: 0,0:16:22.90,0:16:24.63,italics,Mir,0000,0000,0000,,I loro atti sono imperdonabili.
+Dialogue: 0,0:16:25.01,0:16:28.54,main,Mir,0000,0000,0000,,Dovresti aver visto anche tu, con i tuoi occhi,
+Dialogue: 0,0:16:28.54,0:16:30.67,main,Mir,0000,0000,0000,,la sofferenza e la rabbia delle masse.
+Dialogue: 0,0:16:32.29,0:16:33.55,main,Mel,0000,0000,0000,,Ecco...
+Dialogue: 0,0:16:36.14,0:16:39.35,main,Mir,0000,0000,0000,,La loro condanna sarà eseguita immediatamente.
+Dialogue: 0,0:16:39.35,0:16:43.64,main,Mir,0000,0000,0000,,Che questi criminali esalino l'ultimo respiro\Ndi fronte agli occhi del nostro popolo!
+Dialogue: 0,0:16:48.26,0:16:49.53,main,F,0000,0000,0000,,È una festa?
+Dialogue: 0,0:16:51.03,0:16:52.95,italics,N,0000,0000,0000,,È tale e quale al mio sogno.
+Dialogue: 0,0:16:58.64,0:17:01.48,main,Mir,0000,0000,0000,,I criminali saranno ora decapitati!
+Dialogue: 0,0:17:01.48,0:17:05.32,main,Mir,0000,0000,0000,,A coloro che si fanno beffe del regno\Nspetta solo la morte!
+Dialogue: 0,0:17:05.32,0:17:08.43,main,Mir,0000,0000,0000,,Ancor di più se sono di sangue reale!
+Dialogue: 0,0:17:08.43,0:17:10.80,main,Mir,0000,0000,0000,,Ne daremo prova qui, in questo istante!
+Dialogue: 0,0:17:11.46,0:17:13.13,main,C,0000,0000,0000,,Sì! Ammazzateli!
+Dialogue: 0,0:17:13.13,0:17:15.22,main,C,0000,0000,0000,,Ho perso mia figlia per colpa vostra!
+Dialogue: 0,0:17:15.22,0:17:18.47,main,C,0000,0000,0000,,Ridatemi la mia casa!\NRiportate in vita la mia famiglia!
+Dialogue: 0,0:17:18.76,0:17:19.57,main,Myne,0000,0000,0000,,No!
+Dialogue: 0,0:17:19.57,0:17:21.46,main,Myne,0000,0000,0000,,No, no, noooo!
+Dialogue: 0,0:17:21.46,0:17:22.52,italics,N,0000,0000,0000,,È la cosa giusta da fare?
+Dialogue: 0,0:17:23.52,0:17:24.14,italics,N,0000,0000,0000,,È giusto così?
+Dialogue: 0,0:17:26.06,0:17:27.60,main,Myne,0000,0000,0000,,Salvatemi!
+Dialogue: 0,0:17:28.49,0:17:30.61,main,Myne,0000,0000,0000,,Aiutatemi, nobile Motoyasu!
+Dialogue: 0,0:17:30.61,0:17:32.94,main,Myne,0000,0000,0000,,Nobile Motoyasu!
+Dialogue: 0,0:17:43.45,0:17:45.08,main,Myne,0000,0000,0000,,...fumi...
+Dialogue: 0,0:17:46.54,0:17:48.04,main,Myne,0000,0000,0000,,Nobile Naofumi...
+Dialogue: 0,0:17:48.04,0:17:48.75,main,Myne,0000,0000,0000,,Per favore!
+Dialogue: 0,0:17:49.03,0:17:50.21,main,Myne,0000,0000,0000,,Salvatemi...
+Dialogue: 0,0:17:50.21,0:17:52.17,main,Myne,0000,0000,0000,,nobile Naofumi!
+Dialogue: 0,0:17:52.17,0:17:54.84,main,Myne,0000,0000,0000,,Nobile Naofumi!
+Dialogue: 0,0:18:00.43,0:18:01.39,main,N,0000,0000,0000,,Aspettate!
+Dialogue: 0,0:18:05.82,0:18:08.98,main,N,0000,0000,0000,,Giustiziarli è una pena troppo leggera\Nper questi infami!
+Dialogue: 0,0:18:08.98,0:18:10.61,main,N,0000,0000,0000,,Da morti smetterebbero subito di soffrire.
+Dialogue: 0,0:18:10.61,0:18:13.86,main,N,0000,0000,0000,,Volete davvero che questi bastardi\Nse la cavino così a buon mercato?
+Dialogue: 0,0:18:14.86,0:18:17.57,main,N,0000,0000,0000,,Il sigillo di schiavitù non ha reagito.
+Dialogue: 0,0:18:18.24,0:18:22.29,main,N,0000,0000,0000,,È talmente insensibile da chiedere alla persona\Nche ha provato a uccidere di salvarle la vita
+Dialogue: 0,0:18:22.29,0:18:24.57,main,N,0000,0000,0000,,e risultare sincera!
+Dialogue: 0,0:18:24.57,0:18:28.47,main,N,0000,0000,0000,,E una persona insensibile come lei\Npotrebbe non sentire nemmeno la ghigliottina!
+Dialogue: 0,0:18:30.62,0:18:32.13,main,R,0000,0000,0000,,Signor Naofumi!
+Dialogue: 0,0:18:34.33,0:18:36.87,main,N,0000,0000,0000,,Quindi ho una proposta!
+Dialogue: 0,0:18:36.87,0:18:41.30,main,N,0000,0000,0000,,Il re cambierà il proprio nome in "Feccia",\Nmentre la primogenita cambierà il suo in "Stronza"!
+Dialogue: 0,0:18:41.30,0:18:42.68,main,Aul,0000,0000,0000,,Feccia?!
+Dialogue: 0,0:18:42.68,0:18:44.69,main,Myne,0000,0000,0000,,S-Stronza?!
+Dialogue: 0,0:18:44.69,0:18:47.89,main,N,0000,0000,0000,,Trascorrerete il resto dei vostri giorni\Ncon questi nomi.
+Dialogue: 0,0:18:47.89,0:18:50.94,main,N,0000,0000,0000,,Se però questo non vi va giù,\Npotete tranquillamente morire!
+Dialogue: 0,0:18:50.94,0:18:55.90,main,Mir,0000,0000,0000,,Non dimenticatevi che Malty usa il nome "Myne",\Nquando si fa passare per avventuriera.
+Dialogue: 0,0:18:55.90,0:18:56.82,main,Mir,0000,0000,0000,,Cosa possiamo fare?
+Dialogue: 0,0:18:56.82,0:18:59.58,main,N,0000,0000,0000,,Vediamo, il nome da avventuriera di Stronza\Npotrebbe essere...
+Dialogue: 0,0:19:00.23,0:19:01.28,main,N,0000,0000,0000,,"Sgualdrina".
+Dialogue: 0,0:19:04.39,0:19:08.75,main,Mir,0000,0000,0000,,Il nobile Eroe dello Scudo, colui che più di tutti\Nsi è prodigato per porre rimedio a questa situazione,
+Dialogue: 0,0:19:08.75,0:19:11.29,main,Mir,0000,0000,0000,,ha dato prova della più alta forma di misericordia!
+Dialogue: 0,0:19:11.29,0:19:14.50,main,Mir,0000,0000,0000,,Pertanto, d'ora in poi re Aultcray sarà chiamato "Feccia",
+Dialogue: 0,0:19:14.98,0:19:16.74,main,Mir,0000,0000,0000,,mentre la principessa Malty si chiamerà "Stronza".
+Dialogue: 0,0:19:17.48,0:19:20.22,main,Mir,0000,0000,0000,,Il suo nome da avventuriera sarà invece "Sgualdrina".
+Dialogue: 0,0:19:20.22,0:19:25.56,main,Mir,0000,0000,0000,,Inoltre, dichiaro abolito il Culto dei Tre Eroi,\Nil principale responsabile di questa vicenda.
+Dialogue: 0,0:19:25.56,0:19:29.56,main,Mir,0000,0000,0000,,Melromarc adotterà come religione di Stato\Nil Culto dei Quattro Santi.
+Dialogue: 0,0:19:29.56,0:19:30.94,main,C,0000,0000,0000,,"Culto dei Quattro Santi"?
+Dialogue: 0,0:19:30.94,0:19:33.52,main,C,0000,0000,0000,,Una religione che venera in ugual misura\Ntutti e quattro gli Eroi Sacri!
+Dialogue: 0,0:19:33.52,0:19:34.77,main,C,0000,0000,0000,,Niente male!
+Dialogue: 0,0:19:38.57,0:19:42.36,main,N,0000,0000,0000,,Né il Culto dei Tre Eroi né il Culto dello Scudo\Navranno qualcosa da ridire.
+Dialogue: 0,0:19:42.36,0:19:43.53,main,N,0000,0000,0000,,Capisco...
+Dialogue: 0,0:19:43.53,0:19:46.49,main,N,0000,0000,0000,,Potrebbe essere lei la più scaltra della famiglia.
+Dialogue: 0,0:19:50.30,0:19:52.12,main,Mot,0000,0000,0000,,E-Ehi, Naofumi!
+Dialogue: 0,0:19:52.12,0:19:53.63,main,Ren,0000,0000,0000,,Dove stai andando?
+Dialogue: 0,0:19:53.63,0:19:55.63,main,Its,0000,0000,0000,,Proprio ora che siamo sul più bello.
+Dialogue: 0,0:19:56.22,0:20:00.60,main,Mir,0000,0000,0000,,Siete davvero intenzionato\Na non collaborare con il nostro regno?
+Dialogue: 0,0:20:01.12,0:20:03.64,main,Mir,0000,0000,0000,,Vorrei celebrare i vostri successi con una cerimonia
+Dialogue: 0,0:20:03.64,0:20:06.97,main,Mir,0000,0000,0000,,e conferire a tutti voi onorificenze e ricompense.
+Dialogue: 0,0:20:07.94,0:20:09.27,main,Mir,0000,0000,0000,,Accettate almeno questo, vi prego.
+Dialogue: 0,0:20:09.27,0:20:12.31,main,N,0000,0000,0000,,Da robe del genere non trarrei alcun giovamento.
+Dialogue: 0,0:20:12.83,0:20:14.86,main,N,0000,0000,0000,,Tuttavia, collaborerò con voi.
+Dialogue: 0,0:20:16.15,0:20:18.11,main,N,0000,0000,0000,,Non solo con Melromarc...
+Dialogue: 0,0:20:18.40,0:20:20.24,main,N,0000,0000,0000,,ma anche con tutte le altre nazioni.
+Dialogue: 0,0:20:20.78,0:20:24.82,main,N,0000,0000,0000,,Dopotutto, noi siamo i Quattro Eroi Sacri\Ne siamo qui per salvare questo mondo, no?
+Dialogue: 0,0:20:25.78,0:20:26.78,main,Mot,0000,0000,0000,,Naofumi...
+Dialogue: 0,0:20:29.41,0:20:30.98,main,Mir,0000,0000,0000,,Avete perfettamente ragione.
+Dialogue: 0,0:20:30.98,0:20:34.17,main,Mir,0000,0000,0000,,Tuttavia, lasciare le cose così come sono\Nnon mi sembra corretto.
+Dialogue: 0,0:20:34.17,0:20:37.75,main,Mir,0000,0000,0000,,Se desiderate qualcosa, qualunque cosa,\Nchiedete e sarete esaudito.
+Dialogue: 0,0:20:38.42,0:20:39.80,main,N,0000,0000,0000,,Ci penserò su.
+Dialogue: 0,0:20:40.32,0:20:43.51,main,Mot,0000,0000,0000,,Beh, allora alla cerimonia andremo solo noi.
+Dialogue: 0,0:20:43.51,0:20:44.39,main,Its,0000,0000,0000,,D'accordo.
+Dialogue: 0,0:20:43.51,0:20:44.39,overlap,Its,0000,0000,0000,,Ok.
+Dialogue: 0,0:20:51.91,0:20:53.27,main,Mel,0000,0000,0000,,Grazie per tutto ciò che hai fatto.
+Dialogue: 0,0:20:53.27,0:20:54.95,main,F,0000,0000,0000,,Mel, vieni anche tu con noi.
+Dialogue: 0,0:20:54.95,0:20:57.31,main,R,0000,0000,0000,,Filo, non essere così egoista.
+Dialogue: 0,0:20:58.47,0:21:00.74,main,Mel,0000,0000,0000,,Grazie anche a te, Raphtalia.
+Dialogue: 0,0:21:00.74,0:21:05.70,main,Mel,0000,0000,0000,,Farò in modo di rendere Melromarc un luogo in cui\Nanche i semi-umani possano vivere, te lo prometto.
+Dialogue: 0,0:21:05.70,0:21:06.28,main,R,0000,0000,0000,,Grazie.
+Dialogue: 0,0:21:06.28,0:21:09.12,main,R,0000,0000,0000,,Sono certa che ne sarai in grado, Melty.
+Dialogue: 0,0:21:10.19,0:21:13.08,main,N,0000,0000,0000,,Raphtalia, Filo! Datevi una mossa o vi lascio qui!
+Dialogue: 0,0:21:13.08,0:21:14.25,main,Bo,0000,0000,0000,,A-Arriviamo!
+Dialogue: 0,0:21:13.35,0:21:14.25,overlap,Bo,0000,0000,0000,,Eccomi!
+Dialogue: 0,0:21:14.25,0:21:14.96,main,R,0000,0000,0000,,Arrivederci.
+Dialogue: 0,0:21:14.96,0:21:16.75,main,F,0000,0000,0000,,Ci vediamo, Mel.
+Dialogue: 0,0:21:17.92,0:21:20.21,main,Mel,0000,0000,0000,,Uffa! Naofumi è uno stupido!
+Dialogue: 0,0:21:20.21,0:21:21.90,main,Mel,0000,0000,0000,,Perché è così burbero?!
+Dialogue: 0,0:21:21.90,0:21:24.89,main,Mel,0000,0000,0000,,Inoltre, che razza di maniere!\NCon mia madre dovrebbe mostrarsi più—
+Dialogue: 0,0:21:28.55,0:21:29.55,main,Mel,0000,0000,0000,,Madre?
+Dialogue: 0,0:21:29.86,0:21:33.50,main,Mir,0000,0000,0000,,Se messer Iwatani\Nnon avesse fermato l'esecuzione,
+Dialogue: 0,0:21:33.50,0:21:37.78,main,Mir,0000,0000,0000,,avevo intenzione di offrire la mia vita\Nin cambio delle loro.
+Dialogue: 0,0:21:39.14,0:21:43.36,main,Mir,0000,0000,0000,,Probabilmente ha visto\Nal di là della mia maschera.
+Dialogue: 0,0:21:44.33,0:21:45.40,main,Mel,0000,0000,0000,,Naofumi!
+Dialogue: 0,0:21:50.86,0:21:54.46,main,R,0000,0000,0000,,Melty non ti ha detto nulla, signor Naofumi.
+Dialogue: 0,0:21:54.90,0:21:56.41,main,N,0000,0000,0000,,Mah, è così che funziona.
+Dialogue: 0,0:21:56.77,0:22:00.12,main,R,0000,0000,0000,,Ti sbagli, è perché nemmeno tu\Nle hai rivolto la parola.
+Dialogue: 0,0:22:00.12,0:22:01.27,main,N,0000,0000,0000,,Chissene.
+Dialogue: 0,0:22:01.27,0:22:02.29,main,R,0000,0000,0000,,Ma tu guarda...
+Dialogue: 0,0:22:04.59,0:22:06.03,main,C,0000,0000,0000,,Venerabile Santo!
+Dialogue: 0,0:22:06.03,0:22:07.21,main,C,0000,0000,0000,,Nobile Eroe dello Scudo!
+Dialogue: 0,0:22:07.73,0:22:10.10,main,R,0000,0000,0000,,Naofumi, queste persone...
+Dialogue: 0,0:22:13.51,0:22:17.49,main,R,0000,0000,0000,,In alto le spade per il valoroso Eroe dello Scudo!
+Dialogue: 0,0:22:21.25,0:22:22.64,main,N,0000,0000,0000,,Ma guardali...
+Dialogue: 0,0:22:28.28,0:22:29.39,main,Mag,0000,0000,0000,,In bocca al lupo.
+Dialogue: 0,0:22:29.39,0:22:31.24,main,Elh,0000,0000,0000,,Ci vediamo al mio negozio!
+Dialogue: 0,0:22:30.00,0:22:31.24,overlap,C,0000,0000,0000,,Nobile Eroe!
+Dialogue: 0,0:22:32.44,0:22:33.94,main,Mel,0000,0000,0000,,Naofumi!
+Dialogue: 0,0:22:38.22,0:22:42.33,main,Mel,0000,0000,0000,,Naofumi, ti ringrazio\Nper avermi accompagnata sino a qui!
+Dialogue: 0,0:22:42.90,0:22:44.00,main,Mel,0000,0000,0000,,Grazie!
+Dialogue: 0,0:22:44.49,0:22:47.50,main,Mel,0000,0000,0000,,Grazie per aver salvato mio padre e mia sorella!
+Dialogue: 0,0:22:50.98,0:22:52.15,main,N,0000,0000,0000,,Di nulla.
+Dialogue: 0,0:22:52.15,0:22:52.98,main,N,0000,0000,0000,,Alla prossima.
+Dialogue: 0,0:22:54.97,0:22:55.88,main,Mel,0000,0000,0000,,D'accordo!
+Dialogue: 0,0:22:59.00,0:23:00.98,italics,N,0000,0000,0000,,La prima volta che ho lasciato questo posto,
+Dialogue: 0,0:23:00.98,0:23:04.46,italics,N,0000,0000,0000,,fiducia, soldi, onore e dignità da eroe\Nerano andati in fumo.
+Dialogue: 0,0:23:04.46,0:23:06.20,italics,N,0000,0000,0000,,Avevo perso tutto.
+Dialogue: 0,0:23:06.20,0:23:08.57,italics,N,0000,0000,0000,,E solo perché ero diventato l'Eroe dello Scudo.
+Dialogue: 0,0:23:09.02,0:23:13.79,italics,N,0000,0000,0000,,Tuttavia, anche se potessi riavere indietro tutto,\Nnon credo che la cosa mi interesserebbe.
+Dialogue: 0,0:23:14.18,0:23:18.95,italics,N,0000,0000,0000,,Come Eroe dello Scudo,\Nho guadagnato qualcosa di molto più prezioso.
+Dialogue: 0,0:23:21.79,0:23:23.16,italics,N,0000,0000,0000,,Ovunque appariranno le Ondate,
+Dialogue: 0,0:23:23.63,0:23:26.37,italics,N,0000,0000,0000,,io andrò ad affrontarle, insieme alle mie compagne.
+Dialogue: 0,0:23:27.46,0:23:29.35,italics,N,0000,0000,0000,,È questo il dovere di uno dei Quattro Eroi Sacri...
+Dialogue: 0,0:23:30.33,0:23:32.44,italics,N,0000,0000,0000,,Il dovere dell'Eroe dello Scudo.
+Dialogue: 0,0:23:36.31,0:23:40.05,NextEp,Title,0000,0000,0000,,{\fad(375,1)}Il concilio degli Eroi
+

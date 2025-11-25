@@ -1,0 +1,337 @@
+[Script Info]
+Title: [Erai-raws] Italiano
+ScaledBorderAndShadow: yes
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: main,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0015,0
+Style: top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,0010,0010,0015,0
+Style: italics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,0,2,0010,0010,0015,0
+Style: italicstop,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,0,8,0010,0010,0015,0
+Style: flashback,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: flashback italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashbacktop,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,0
+Style: flashbackitalicstop,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,0
+Style: overlap,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: overlaptop,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap italics,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: doublespeak,Trebuchet MS,22,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,4,2,0010,0010,0015,0
+Style: sign_81788_789_Walking_Over_Cor,Times New Roman,20,&H00F3F4F2,&H000000FF,&H000A0A09,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0200,1
+Style: sign_3005_15_The_Records_of_t,Times New Roman,16,&H007C87A3,&H000000FF,&H005E5682,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0030,0030,0020,1
+Style: sign_1787_24_Pekkul_Kigurumi,Trebuchet MS,16,&H05FFFFFF,&H000000FF,&H4BA1B8B6,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,1,0030,0030,0020,1
+Style: sign_5878_69_The_Rising_of_th,Times New Roman,30,&H00712B7A,&H000000FF,&H00D49CD8,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0030,0030,0020,1
+Style: sign_6006_70_Episode_1__A_New,Times New Roman,16,&H00F3F4F2,&H000000FF,&H960A0A09,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,1,0030,0030,0020,1
+Style: sign_22640_194_If_a_______summo,Times New Roman,15,&H00000000,&H000000FF,&H00232E31,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0030,0030,0020,1
+Style: sign_904_11_tl_dr___don_t_ca,Arial,15,&H05212918,&H000000FF,&H19A1B8B6,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,1,0030,0030,0020,1
+Style: sign_1870_10_Illustration__Su,Georgia,8,&H05FFFFFF,&H000000FF,&H19000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,1,0030,0030,0020,1
+Style: sign_34289_276_Thank_you__,Arial,25,&H05434643,&H000000FF,&H19A1B8B6,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,9,0030,0030,0020,1
+Style: flashbackitalics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:08.70,0:00:10.77,main,Schiavo A,0000,0000,0000,,L'ennesimo scontro truccato?
+Dialogue: 0,0:00:10.77,0:00:11.95,main,Schiavo A,0000,0000,0000,,Ottimo lavoro.
+Dialogue: 0,0:00:35.26,0:00:37.26,main,Fohl,0000,0000,0000,,Rieccomi qua, Atla.
+Dialogue: 0,0:00:40.08,0:00:42.72,main,Atla,0000,0000,0000,,Bentornato, fratello mio...
+Dialogue: 0,0:00:54.24,0:00:56.54,main,Fohl,0000,0000,0000,,Su, ceniamo.
+Dialogue: 0,0:01:23.44,0:01:25.76,main,Falsa schiava A,0000,0000,0000,,Devo per forza indossare questi abiti?
+Dialogue: 0,0:01:26.03,0:01:29.24,main,Falsa schiava B,0000,0000,0000,,Non vedo l'ora di essere comprata, \Ncosì potrò andarmene da qui.
+Dialogue: 0,0:01:30.66,0:01:33.67,main,Falsa schiava B,0000,0000,0000,,Speriamo che il nobile \NEroe dello Scudo giunga presto!
+Dialogue: 0,0:01:34.35,0:01:35.95,main,Fohl,0000,0000,0000,,L'Eroe dello Scudo?
+Dialogue: 0,0:01:47.87,0:01:57.26,sign_5878_69_The_Rising_of_th,sign,0000,0000,0000,,{\bord1\3c&HD49CD8&\3a&HC8&\shad1\4c&H000000&\4a&HC8&\c&HC1B0C9&\t(1,110,\c&HF6FFFB&)\t(235,611,\c&H643CE9&)}The Rising of the Shield Hero
+Dialogue: 0,0:03:11.96,0:03:17.71,sign_6006_70_Episode_1__A_New,sign,0000,0000,0000,,{\blur2\fad(550,596)\pos(402,315)\3c&H0A0A09&\fscx90\3a&H7D&}Episodio 3\h\h\h\h\h\h\h{\fscx90}I fratelli tigri bianche
+Dialogue: 0,0:03:22.17,0:03:24.10,main,Falsa schiava A,0000,0000,0000,,Da questa parte, nobile Eroe dello Scudo!
+Dialogue: 0,0:03:24.60,0:03:26.93,main,Falsa schiava B,0000,0000,0000,,Vi prego, nobile Eroe dello Scudo!
+Dialogue: 0,0:03:26.93,0:03:29.60,main,Falsa schiava A,0000,0000,0000,,Salvatemi, ve ne prego!
+Dialogue: 0,0:03:29.60,0:03:32.99,main,Falsa schiava B,0000,0000,0000,,Potrei morire in qualunque momento!
+Dialogue: 0,0:03:32.99,0:03:34.93,main,Naofumi,0000,0000,0000,,Guardate che così non fregate nessuno.
+Dialogue: 0,0:03:38.75,0:03:40.74,main,Mercante di schiavi,0000,0000,0000,,Degno di te, nobile Eroe dello Scudo!
+Dialogue: 0,0:03:40.74,0:03:43.81,main,Mercante di schiavi,0000,0000,0000,,Riesci a identificare a colpo d'occhio \Ngli schiavi fasulli!
+Dialogue: 0,0:03:43.81,0:03:45.94,main,Mercante di schiavi,0000,0000,0000,,Mi sono venuti i brividi!
+Dialogue: 0,0:03:46.26,0:03:47.77,main,Naofumi,0000,0000,0000,,Cosa c'è sotto?
+Dialogue: 0,0:03:47.77,0:03:54.18,main,Mercante di schiavi,0000,0000,0000,,A Siltvelt, tu sei venerato non come eroe, \Nma come un vero e proprio dio!
+Dialogue: 0,0:03:54.18,0:03:56.99,main,Mercante di schiavi,0000,0000,0000,,Ma ora passiamo alla parte più succosa.
+Dialogue: 0,0:03:56.99,0:03:59.76,main,Mercante di schiavi,0000,0000,0000,,Il piatto forte di cui ti ho parlato\N è da questa parte.
+Dialogue: 0,0:04:02.42,0:04:03.64,main,Falsa schiava A,0000,0000,0000,,Che significa?!
+Dialogue: 0,0:04:03.64,0:04:07.06,main,Falsa schiava A,0000,0000,0000,,Sono venuta in questo posto lurido \Nsolo perché me l'ha chiesto il mio papino!
+Dialogue: 0,0:04:07.96,0:04:09.70,main,Falsa schiava B,0000,0000,0000,,Che bell'uomo.
+Dialogue: 0,0:04:10.15,0:04:12.43,main,Fohl,0000,0000,0000,,Eroe dello Scudo! Ti prego...
+Dialogue: 0,0:04:12.75,0:04:15.41,main,Fohl,0000,0000,0000,,Comprami... Compraci, per favore!
+Dialogue: 0,0:04:18.37,0:04:19.32,main,Naofumi,0000,0000,0000,,Sei quel ragazzino...
+Dialogue: 0,0:04:21.31,0:04:23.41,main,Naofumi,0000,0000,0000,,Come ti chiami?
+Dialogue: 0,0:04:23.41,0:04:24.38,main,Fohl,0000,0000,0000,,Fohl.
+Dialogue: 0,0:04:26.36,0:04:30.60,main,Mercante di schiavi,0000,0000,0000,,Ciò che lo rende speciale è la sua abilità \Nin combattimento, non c'è nemmeno da dirlo.
+Dialogue: 0,0:04:30.60,0:04:33.17,main,Mercante di schiavi,0000,0000,0000,,Dai un occhio alle sue statistiche.
+Dialogue: 0,0:04:34.87,0:04:37.90,main,Naofumi,0000,0000,0000,,È di livello così alto \Nnonostante sia ancora giovane?
+Dialogue: 0,0:04:38.34,0:04:43.79,main,Mercante di schiavi,0000,0000,0000,,A differenza delle altre razze, \Nuna tigre bianca può fare il Class Up a livello 60.
+Dialogue: 0,0:04:43.79,0:04:47.25,main,Mercante di schiavi,0000,0000,0000,,Una volta effettuato, \Npuò raggiungere il livello 120.
+Dialogue: 0,0:04:47.25,0:04:50.57,main,Naofumi,0000,0000,0000,,Più alto è il cap di livello,\Nmigliori sono le statistiche.
+Dialogue: 0,0:04:50.57,0:04:53.13,main,Naofumi,0000,0000,0000,,Quindi diventerà ancora più forte\Nuna volta adulto?
+Dialogue: 0,0:04:53.13,0:04:53.91,main,Mercante di schiavi,0000,0000,0000,,Certo!
+Dialogue: 0,0:04:53.91,0:04:58.07,main,Mercante di schiavi,0000,0000,0000,,Tolti gli Eroi, la sua razza \Nè tra le cinque più potenti di questo mondo.
+Dialogue: 0,0:04:58.39,0:05:01.95,main,Mercante di schiavi,0000,0000,0000,,E può essere tuo per sole 120 monete d'oro!
+Dialogue: 0,0:05:03.65,0:05:04.87,main,Raphtalia,0000,0000,0000,,Signor Naofumi...
+Dialogue: 0,0:05:05.58,0:05:07.90,main,Naofumi,0000,0000,0000,,Comprendo bene il tuo valore in battaglia.
+Dialogue: 0,0:05:08.23,0:05:10.69,main,Naofumi,0000,0000,0000,,Prima però hai detto "compraci".
+Dialogue: 0,0:05:10.69,0:05:12.12,main,Fohl,0000,0000,0000,,Ho una sorella minore.
+Dialogue: 0,0:05:12.79,0:05:15.40,main,Fohl,0000,0000,0000,,Vorrei che mi comprassi assieme a lei.
+Dialogue: 0,0:05:15.40,0:05:17.18,main,Mercante di schiavi,0000,0000,0000,,Sono fratelli.
+Dialogue: 0,0:05:17.18,0:05:21.70,main,Mercante di schiavi,0000,0000,0000,,Tuttavia, la sorella è malata. \NÈ cieca e non riesce ad alzarsi dal letto.
+Dialogue: 0,0:05:21.70,0:05:25.00,main,Mercante di schiavi,0000,0000,0000,,Non vale nemmeno 30 monete d'argento.
+Dialogue: 0,0:05:25.42,0:05:26.51,main,Raphtalia,0000,0000,0000,,Che cosa tremenda...
+Dialogue: 0,0:05:26.51,0:05:31.22,main,Mercante di schiavi,0000,0000,0000,,Dato che la sorella non ha alcun valore, \Npartecipa agli scontri dell'arena clandestina
+Dialogue: 0,0:05:31.22,0:05:34.64,main,Mercante di schiavi,0000,0000,0000,,per guadagnare il denaro \Nnecessario a comprarle cibo e medicine.
+Dialogue: 0,0:05:34.64,0:05:36.68,main,Mercante di schiavi,0000,0000,0000,,Una storia strappalacrime, non credi?
+Dialogue: 0,0:05:37.02,0:05:39.07,main,Naofumi,0000,0000,0000,,Altro che piangere...
+Dialogue: 0,0:05:39.07,0:05:41.80,main,Naofumi,0000,0000,0000,,Scommetto che ti intaschi \Nuna fetta ingente dei suoi guadagni!
+Dialogue: 0,0:05:41.80,0:05:46.05,main,Mercante di schiavi,0000,0000,0000,,Accidenti, ne sai una più del diavolo, nobile Eroe!\NTanto di cappello!
+Dialogue: 0,0:05:46.05,0:05:46.94,main,Naofumi,0000,0000,0000,,Dannata feccia.
+Dialogue: 0,0:05:48.00,0:05:49.63,main,Naofumi,0000,0000,0000,,Come si chiama tua sorella?
+Dialogue: 0,0:05:50.25,0:05:51.26,main,Fohl,0000,0000,0000,,Atla.
+Dialogue: 0,0:05:52.31,0:05:53.37,main,Naofumi,0000,0000,0000,,Apri.
+Dialogue: 0,0:06:03.64,0:06:05.13,main,Atla,0000,0000,0000,,Chi siete?
+Dialogue: 0,0:06:06.07,0:06:09.17,main,Naofumi,0000,0000,0000,,Sono Naofumi Iwatani, l'Eroe dello Scudo.
+Dialogue: 0,0:06:09.58,0:06:12.00,main,Atla,0000,0000,0000,,Nobile Eroe dello Scudo...
+Dialogue: 0,0:06:12.00,0:06:13.68,main,Atla,0000,0000,0000,,Messer Naofumi...
+Dialogue: 0,0:06:13.68,0:06:16.36,main,Atla,0000,0000,0000,,Vi prego, prendetevi cura di mio fratello.
+Dialogue: 0,0:06:16.36,0:06:17.57,main,Atla,0000,0000,0000,,A me ormai non...
+Dialogue: 0,0:06:17.57,0:06:20.31,main,Naofumi,0000,0000,0000,,Mi spiace, ma non intendo\N assecondare le tue richieste.
+Dialogue: 0,0:06:20.31,0:06:23.52,sign_1787_24_Pekkul_Kigurumi,Naofumi,0000,0000,0000,,{\fs10\bord0\an2\pos(320,190)\blur.4\fsp.3}Curare questa malattia richiede una {\c&H0D68C6&}Pozione di Yggdrasil
+Dialogue: 0,0:06:27.70,0:06:28.95,main,Fohl,0000,0000,0000,,Ma quella...
+Dialogue: 0,0:06:29.41,0:06:30.67,main,Fohl,0000,0000,0000,,Non è possibile!
+Dialogue: 0,0:06:30.67,0:06:32.33,main,Naofumi,0000,0000,0000,,Una Pozione di Yggdrasil.
+Dialogue: 0,0:06:32.90,0:06:38.26,main,Naofumi,0000,0000,0000,,Sei pronto a lavorare tutta la vita\Nper ripagare questa medicina?
+Dialogue: 0,0:06:39.55,0:06:44.45,main,Fohl,0000,0000,0000,,Lavorerò non solo per Atla, \Nma per tre, anzi, quattro persone!
+Dialogue: 0,0:07:05.59,0:07:09.24,main,Atla,0000,0000,0000,,Sento calore... in tutto il corpo...
+Dialogue: 0,0:07:12.45,0:07:13.46,main,Fohl,0000,0000,0000,,Atla...
+Dialogue: 0,0:07:14.36,0:07:15.63,main,Fohl,0000,0000,0000,,Atla!
+Dialogue: 0,0:07:15.63,0:07:16.75,main,Fohl,0000,0000,0000,,Meno male!
+Dialogue: 0,0:07:17.02,0:07:21.61,main,Naofumi,0000,0000,0000,,Dovrai assumere questa medicina svariate volte, \Naffinché abbia completamente effetto.
+Dialogue: 0,0:07:21.61,0:07:23.22,main,Naofumi,0000,0000,0000,,Per ora cerca di riposare.
+Dialogue: 0,0:07:23.67,0:07:26.50,main,Atla,0000,0000,0000,,D'accordo... Vi ringrazio infinitamente...
+Dialogue: 0,0:07:29.88,0:07:32.68,main,Naofumi,0000,0000,0000,,Raphtalia, li portiamo con noi.
+Dialogue: 0,0:07:34.58,0:07:35.84,main,Raphtalia,0000,0000,0000,,Ricevuto!
+Dialogue: 0,0:07:37.94,0:07:40.77,italics,Naofumi,0000,0000,0000,,Dopo aver acquistato Fohl e Atla,
+Dialogue: 0,0:07:40.77,0:07:45.93,italics,Naofumi,0000,0000,0000,,ci siamo riuniti a Sadina e agli altri schiavi \Ndi Lurolona recuperati al colosseo.
+Dialogue: 0,0:07:45.93,0:07:48.31,italics,Naofumi,0000,0000,0000,,E abbiamo deciso di tornare al villaggio.
+Dialogue: 0,0:08:05.38,0:08:09.36,main,Giovane schiava,0000,0000,0000,,Signorina Sadina, d'ora in poi \Nstaremo insieme per sempre, vero?
+Dialogue: 0,0:08:09.36,0:08:10.88,main,Sadina,0000,0000,0000,,Sì, proprio così!
+Dialogue: 0,0:08:10.88,0:08:12.30,main,Sadina,0000,0000,0000,,E il motivo è che io...
+Dialogue: 0,0:08:12.30,0:08:16.13,main,Sadina,0000,0000,0000,,mi sono perdutamente innamorata di Naofumi!
+Dialogue: 0,0:08:16.13,0:08:19.37,main,Raphtalia,0000,0000,0000,,Signorina Sadina, \Nsi può sapere che ti salta in mente?!
+Dialogue: 0,0:08:19.37,0:08:22.38,main,Raphtalia,0000,0000,0000,,Signor Naofumi, non l'avrai mica sfidata \Na una gara di bevute, spero!
+Dialogue: 0,0:08:22.38,0:08:23.54,main,Naofumi,0000,0000,0000,,Assolutamente no!
+Dialogue: 0,0:08:23.54,0:08:25.32,main,Naofumi,0000,0000,0000,,Cioè, sì, ho bevuto un goccio con lei...
+Dialogue: 0,0:08:26.35,0:08:30.86,main,Sadina,0000,0000,0000,,Sei cresciuta così tanto, mia cara Raphtalia! \NMi viene da piangere!
+Dialogue: 0,0:08:38.76,0:08:41.29,italics,Naofumi,0000,0000,0000,,Anche se il villaggio si è riempito di abitanti,
+Dialogue: 0,0:08:41.29,0:08:43.45,italics,Naofumi,0000,0000,0000,,le nostre difese sono ancora un colabrodo.
+Dialogue: 0,0:08:43.95,0:08:48.12,italics,Naofumi,0000,0000,0000,,Se vogliamo proteggere questo posto,\Ndobbiamo rafforzarle il prima possibile.
+Dialogue: 0,0:08:53.39,0:08:57.90,italics,Naofumi,0000,0000,0000,,Atla ha continuato a migliorare \Nman mano che assumeva la medicina.
+Dialogue: 0,0:09:01.08,0:09:05.97,main,Melty,0000,0000,0000,,Dobbiamo metterci a vendere a pieno ritmo\NBio Plant e medicine.
+Dialogue: 0,0:09:05.97,0:09:09.94,main,Melty,0000,0000,0000,,Non abbiamo ancora abbastanza denaro \Nper costruire delle strutture adeguate.
+Dialogue: 0,0:09:10.46,0:09:12.02,main,Melty,0000,0000,0000,,Senti, Naofumi.
+Dialogue: 0,0:09:12.02,0:09:16.27,main,Melty,0000,0000,0000,,Non sarà un problema avere improvvisamente\N tutti questi schiavi bambini?
+Dialogue: 0,0:09:16.27,0:09:17.59,main,Naofumi,0000,0000,0000,,Chi può dirlo?
+Dialogue: 0,0:09:17.59,0:09:19.45,main,Naofumi,0000,0000,0000,,Almeno i soldi stanno iniziando a girare.
+Dialogue: 0,0:09:19.95,0:09:22.37,main,Melty,0000,0000,0000,,Non è solo questione di denaro.
+Dialogue: 0,0:09:22.37,0:09:25.21,main,Melty,0000,0000,0000,,Siamo praticamente diventati \Ni genitori di una famiglia gigante.
+Dialogue: 0,0:09:25.60,0:09:29.43,main,Melty,0000,0000,0000,,Ti svegli all'alba per preparare la colazione \Na tutti quanti, giusto?
+Dialogue: 0,0:09:30.64,0:09:32.50,main,Sadina,0000,0000,0000,,Proprio così!
+Dialogue: 0,0:09:33.75,0:09:37.61,main,Sadina,0000,0000,0000,,Le luci di questo posto\Nrestano accese tutta notte.
+Dialogue: 0,0:09:37.89,0:09:41.28,main,Sadina,0000,0000,0000,,Non è un male avere un sacco di nuovi compagni,
+Dialogue: 0,0:09:41.28,0:09:43.56,main,Sadina,0000,0000,0000,,ma non dovresti strafare!
+Dialogue: 0,0:09:44.58,0:09:45.81,main,Sadina,0000,0000,0000,,Inoltre...
+Dialogue: 0,0:09:47.05,0:09:48.26,main,Naofumi,0000,0000,0000,,Inoltre?
+Dialogue: 0,0:09:53.37,0:09:55.06,main,Raphtalia,0000,0000,0000,,Signorina Sadina!
+Dialogue: 0,0:09:55.51,0:09:58.23,main,Raphtalia,0000,0000,0000,,Il signor Naofumi sta ancora lavorando!
+Dialogue: 0,0:09:58.23,0:10:00.44,main,Raphtalia,0000,0000,0000,,È vietato portare liquori qua dentro!
+Dialogue: 0,0:10:00.79,0:10:03.34,main,Sadina,0000,0000,0000,,Suvvia, Raphtalia cara!
+Dialogue: 0,0:10:03.34,0:10:07.46,main,Sadina,0000,0000,0000,,Per me questa roba è acqua! \NSemplice acqua!
+Dialogue: 0,0:10:07.46,0:10:08.55,main,Raphtalia,0000,0000,0000,,Uffa...
+Dialogue: 0,0:10:08.55,0:10:10.75,main,Sadina,0000,0000,0000,,È l'acqua della vita!
+Dialogue: 0,0:10:40.76,0:10:45.30,main,Naofumi,0000,0000,0000,,È un bene aver potuto togliere quelle bende \Ncosì presto, non lo pensi anche tu?
+Dialogue: 0,0:10:45.93,0:10:49.59,main,Atla,0000,0000,0000,,Messer Naofumi, vi ringrazio infinitamente!
+Dialogue: 0,0:10:50.41,0:10:52.39,main,Naofumi,0000,0000,0000,,Ehi, va tutto bene?
+Dialogue: 0,0:10:52.39,0:10:53.67,main,Naofumi,0000,0000,0000,,Non sforzarti troppo!
+Dialogue: 0,0:10:56.13,0:11:00.92,main,Naofumi,0000,0000,0000,,Andrò al villaggio di Lute per discutere \Ndelle rotte commerciali e per parlare di affari.
+Dialogue: 0,0:11:01.57,0:11:04.58,main,Naofumi,0000,0000,0000,,Esci a fare una passeggiata, \Nper riprendere un po' l'uso delle gambe.
+Dialogue: 0,0:11:04.92,0:11:05.63,main,Atla,0000,0000,0000,,D'accordo.
+Dialogue: 0,0:11:07.82,0:11:09.51,main,Fohl,0000,0000,0000,,Andiamo, Atla.
+Dialogue: 0,0:11:09.51,0:11:11.33,main,Atla,0000,0000,0000,,Ok, fratello mio.
+Dialogue: 0,0:11:16.64,0:11:18.27,main,Atla,0000,0000,0000,,Che buon profumo.
+Dialogue: 0,0:11:18.63,0:11:19.58,main,Fohl,0000,0000,0000,,Già...
+Dialogue: 0,0:11:21.19,0:11:23.74,italics,Fohl,0000,0000,0000,,Ho già provato in passato questa sensazione.
+Dialogue: 0,0:11:26.40,0:11:27.77,main,Atla,0000,0000,0000,,Fratello mio...
+Dialogue: 0,0:11:29.74,0:11:31.58,main,Fohl,0000,0000,0000,,Ah, perdonami! Che succede?
+Dialogue: 0,0:11:31.58,0:11:34.19,main,Atla,0000,0000,0000,,Voglio provare anche oggi a stare un po' in piedi.
+Dialogue: 0,0:11:34.19,0:11:34.91,main,Fohl,0000,0000,0000,,Va bene.
+Dialogue: 0,0:11:39.12,0:11:40.27,main,Fohl,0000,0000,0000,,Bene...
+Dialogue: 0,0:11:40.27,0:11:42.40,main,Fohl,0000,0000,0000,,Atla, ti lascio andare le mani.
+Dialogue: 0,0:11:42.40,0:11:43.35,main,Atla,0000,0000,0000,,Ok...
+Dialogue: 0,0:11:50.25,0:11:52.12,main,Fohl,0000,0000,0000,,Direi che per oggi può bastare.
+Dialogue: 0,0:11:53.24,0:11:54.24,main,Atla,0000,0000,0000,,No...
+Dialogue: 0,0:11:55.02,0:11:57.94,main,Atla,0000,0000,0000,,Riproviamo un'altra volta, per favore.
+Dialogue: 0,0:12:22.36,0:12:23.68,main,Atla,0000,0000,0000,,Fratello mio!
+Dialogue: 0,0:12:26.84,0:12:29.51,main,Fohl,0000,0000,0000,,Ce l'hai fatta, Atla!
+Dialogue: 0,0:12:31.75,0:12:35.15,main,Fohl,0000,0000,0000,,Ce l'hai fatta! Atla! \NSei rimasta in piedi!
+Dialogue: 0,0:12:51.92,0:12:53.88,main,Ake,0000,0000,0000,,Sveglia subito i bambini!
+Dialogue: 0,0:12:53.88,0:12:55.08,main,Ake,0000,0000,0000,,Siamo sotto attacco!
+Dialogue: 0,0:13:02.38,0:13:05.49,main,Capo schiavista,0000,0000,0000,,I semi-umani di questo villaggio valgono parecchio.
+Dialogue: 0,0:13:05.49,0:13:09.13,main,Capo schiavista,0000,0000,0000,,Dovete prenderli vivi, banda di scalmanati!
+Dialogue: 0,0:13:13.73,0:13:15.97,main,Schiavista B,0000,0000,0000,,Arrendetevi senza fare storie!
+Dialogue: 0,0:13:15.97,0:13:18.95,main,Schiavista B,0000,0000,0000,,In caso contrario, non sarò responsabile\Ndi ciò che accadrà al moccioso!
+Dialogue: 0,0:13:18.95,0:13:20.94,main,Keel,0000,0000,0000,,Lascialo andare, dannato vigliacco!
+Dialogue: 0,0:13:21.30,0:13:24.27,main,Schiavista B,0000,0000,0000,,Prendere degli ostaggi \Nè una tattica come un'altra.
+Dialogue: 0,0:13:24.27,0:13:26.66,main,Schiavista B,0000,0000,0000,,Arrendetevi e gettate le armi!
+Dialogue: 0,0:13:28.22,0:13:29.53,main,Keel,0000,0000,0000,,Dannazione!
+Dialogue: 0,0:13:33.69,0:13:35.98,main,Schiavista F,0000,0000,0000,,Cercateli casa per casa!
+Dialogue: 0,0:13:35.98,0:13:36.77,main,Schiavista C,0000,0000,0000,,Ok!
+Dialogue: 0,0:13:54.97,0:13:59.40,main,Capo schiavista,0000,0000,0000,,Se li vendiamo, \Nnon dovremo mai più preoccuparci di fare soldi!
+Dialogue: 0,0:13:59.40,0:14:00.90,main,Bambino A,0000,0000,0000,,Le nostre case sono in fiamme!
+Dialogue: 0,0:14:00.90,0:14:02.85,main,Bambino B,0000,0000,0000,,Papà... Mamma...
+Dialogue: 0,0:14:03.10,0:14:04.36,main,Capo schiavista,0000,0000,0000,,Forza, fallo!
+Dialogue: 0,0:14:18.52,0:14:20.17,main,Keel,0000,0000,0000,,La nostra bandiera...
+Dialogue: 0,0:14:25.03,0:14:27.75,flashback,Naofumi,0000,0000,0000,,Nasconderò qui un razzo di segnalazione.
+Dialogue: 0,0:14:27.75,0:14:30.79,flashback,Naofumi,0000,0000,0000,,Usatelo, se dovesse accadere qualcosa.
+Dialogue: 0,0:14:45.25,0:14:46.74,main,Schiavista F,0000,0000,0000,,Ehi, tu!
+Dialogue: 0,0:14:46.74,0:14:48.44,main,Schiavista F,0000,0000,0000,,Che stai facendo?!
+Dialogue: 0,0:14:53.47,0:14:54.54,main,Fohl,0000,0000,0000,,Atla!
+Dialogue: 0,0:14:54.92,0:14:58.47,main,Capo schiavista,0000,0000,0000,,Anche se hai lanciato quel segnale, \Nnon servirà a nulla.
+Dialogue: 0,0:14:58.47,0:15:01.37,main,Capo schiavista,0000,0000,0000,,Anche facendo subito dietrofront,\Ni tuoi amici non arriveranno in tempo.
+Dialogue: 0,0:15:02.78,0:15:05.06,main,Capo schiavista,0000,0000,0000,,Una tigre bianca? Merce rara.
+Dialogue: 0,0:15:05.95,0:15:08.76,main,Fohl,0000,0000,0000,,Maledetto! \NTocca mia sorella e te ne pentirai!
+Dialogue: 0,0:15:09.75,0:15:12.46,main,Schiavista F,0000,0000,0000,,Bastardo! Smettila di dimenarti!
+Dialogue: 0,0:15:14.04,0:15:15.75,main,Schiavista F,0000,0000,0000,,Che cazzo credi di fare?!
+Dialogue: 0,0:15:18.48,0:15:20.09,main,Capo schiavista,0000,0000,0000,,Che sguardo di sfida.
+Dialogue: 0,0:15:20.56,0:15:25.56,main,Capo schiavista,0000,0000,0000,,Visto che abbiamo così tanti schiavi,\Ndirei che uno può servire da esempio.
+Dialogue: 0,0:15:31.82,0:15:33.00,main,Atla,0000,0000,0000,,Fratello mio!
+Dialogue: 0,0:15:35.10,0:15:36.71,main,Capo schiavista,0000,0000,0000,,Addio.
+Dialogue: 0,0:15:48.06,0:15:49.64,main,Capo schiavista,0000,0000,0000,,L'Eroe dello Scudo?!
+Dialogue: 0,0:15:51.06,0:15:52.64,main,Naofumi,0000,0000,0000,,Ben fatto, Fohl!
+Dialogue: 0,0:15:53.04,0:15:54.62,main,Naofumi,0000,0000,0000,,Shield Prison!
+Dialogue: 0,0:16:01.01,0:16:02.00,main,Capo schiavista,0000,0000,0000,,Merda!
+Dialogue: 0,0:16:02.00,0:16:03.72,main,Capo schiavista,0000,0000,0000,,Come hai fatto a tornare così presto?!
+Dialogue: 0,0:16:03.72,0:16:06.27,main,Naofumi,0000,0000,0000,,Avete sottovalutato \Nla nostra velocità di spostamento.
+Dialogue: 0,0:16:06.27,0:16:09.25,main,Naofumi,0000,0000,0000,,Vi pentirete di aver attaccato questo villaggio!
+Dialogue: 0,0:16:22.28,0:16:24.59,main,Naofumi,0000,0000,0000,,Che nessuno degli schiavisti fugga!
+Dialogue: 0,0:16:24.59,0:16:27.00,main,Naofumi,0000,0000,0000,,Le case che avete bruciato\N ci sono costate tempo e fatica.
+Dialogue: 0,0:16:27.00,0:16:29.39,main,Naofumi,0000,0000,0000,,Avete idea di quanto ci costerà ripararle?!
+Dialogue: 0,0:16:29.39,0:16:30.88,main,Capo schiavista,0000,0000,0000,,Ma chi se ne frega!
+Dialogue: 0,0:16:30.88,0:16:34.31,main,Capo schiavista,0000,0000,0000,,Maledetto Diavolo dello Scudo!\NTi passerò a fil di spada!
+Dialogue: 0,0:16:38.44,0:16:39.88,main,Naofumi,0000,0000,0000,,Shield Prison!
+Dialogue: 0,0:16:48.49,0:16:52.29,main,Capo schiavista,0000,0000,0000,,C-Che succede?! Fammi uscire da qui!
+Dialogue: 0,0:16:52.29,0:16:54.40,main,Naofumi,0000,0000,0000,,Come desideri.
+Dialogue: 0,0:16:54.40,0:16:55.46,main,Naofumi,0000,0000,0000,,Raphtalia!
+Dialogue: 0,0:16:59.24,0:17:01.09,main,Raphtalia,0000,0000,0000,,Croce di Nebbia!
+Dialogue: 0,0:17:13.51,0:17:17.14,main,Capo schiavista,0000,0000,0000,,M-Mi arrendo! Dichiaro la resa!
+Dialogue: 0,0:17:18.41,0:17:20.71,main,Raphtalia,0000,0000,0000,,Non scorderò mai la tua faccia.
+Dialogue: 0,0:17:20.71,0:17:23.47,main,Raphtalia,0000,0000,0000,,Sei la stessa persona che ci ha rapiti da piccoli!
+Dialogue: 0,0:17:23.47,0:17:27.44,main,Capo schiavista,0000,0000,0000,,Se mi uccidi, per questo villaggio sarà la fine.
+Dialogue: 0,0:17:27.44,0:17:28.65,main,Capo schiavista,0000,0000,0000,,Lo capisci?
+Dialogue: 0,0:17:28.65,0:17:29.63,main,Naofumi,0000,0000,0000,,Taci!
+Dialogue: 0,0:17:29.63,0:17:32.04,main,Naofumi,0000,0000,0000,,Ti giustizieremo seduta stante, \Nnon osare fiatare!
+Dialogue: 0,0:17:36.83,0:17:38.63,main,Eclair,0000,0000,0000,,Perdonate il ritardo.
+Dialogue: 0,0:17:38.63,0:17:40.87,main,Naofumi,0000,0000,0000,,Oh, arrivi proprio al momento giusto.
+Dialogue: 0,0:17:41.24,0:17:44.25,main,Naofumi,0000,0000,0000,,Stiamo per giustiziare questo topo di fogna.
+Dialogue: 0,0:17:44.25,0:17:45.37,main,Eclair,0000,0000,0000,,Capisco.
+Dialogue: 0,0:17:45.37,0:17:47.07,main,Eclair,0000,0000,0000,,A quanto pare non vi servivano rinforzi.
+Dialogue: 0,0:17:50.76,0:17:52.01,main,Eclair,0000,0000,0000,,Questo emblema...
+Dialogue: 0,0:17:52.51,0:17:53.47,main,Eclair,0000,0000,0000,,Tu...
+Dialogue: 0,0:17:55.26,0:17:56.38,main,Naofumi,0000,0000,0000,,Che c'è?
+Dialogue: 0,0:17:57.29,0:17:58.74,main,Eclair,0000,0000,0000,,Questo simbolo
+Dialogue: 0,0:17:58.74,0:18:02.69,main,Eclair,0000,0000,0000,,appartiene a una nobile casata di una regione \Nche era particolarmente devota al Culto dei Tre Eroi.
+Dialogue: 0,0:18:04.13,0:18:09.37,main,Naofumi,0000,0000,0000,,Stai dicendo che non possiamo giustiziarlo \Nperché altrimenti incorreremmo nell'ira della nobiltà?
+Dialogue: 0,0:18:09.37,0:18:10.74,main,Eclair,0000,0000,0000,,Mi spiace, ma è così.
+Dialogue: 0,0:18:15.48,0:18:18.38,main,Naofumi,0000,0000,0000,,L'importante è che resti in vita, giusto?
+Dialogue: 0,0:18:18.38,0:18:20.31,main,Eclair,0000,0000,0000,,Sì, però...
+Dialogue: 0,0:18:20.31,0:18:22.91,main,Naofumi,0000,0000,0000,,Sarete ridotti in schiavitù.
+Dialogue: 0,0:18:22.91,0:18:25.20,main,Capo schiavista,0000,0000,0000,,Vuoi vendermi come schiavo?!
+Dialogue: 0,0:18:25.20,0:18:26.70,main,Capo schiavista,0000,0000,0000,,È assolutamente impossibile.
+Dialogue: 0,0:18:26.70,0:18:29.62,main,Naofumi,0000,0000,0000,,Tranquillo, vi spedirò tutti a Siltvelt.
+Dialogue: 0,0:18:30.55,0:18:31.95,main,Capo schiavista,0000,0000,0000,,A Siltvelt?!
+Dialogue: 0,0:18:31.95,0:18:35.26,main,Capo schiavista,0000,0000,0000,,I-Il Paese che venera il Diavolo dello Scudo?!
+Dialogue: 0,0:18:35.53,0:18:40.14,main,Naofumi,0000,0000,0000,,Sarete donati come schiavi \Nnientepopodimeno che dal nobile Eroe dello Scudo.
+Dialogue: 0,0:18:40.14,0:18:42.65,main,Naofumi,0000,0000,0000,,Sono certo che vi adoreranno.
+Dialogue: 0,0:18:43.06,0:18:46.05,main,Naofumi,0000,0000,0000,,Scommetto che preferiresti essere morto.
+Dialogue: 0,0:18:46.05,0:18:48.20,main,Capo schiavista,0000,0000,0000,,No! Aspetta, ti prego!
+Dialogue: 0,0:18:48.20,0:18:50.03,main,Capo schiavista,0000,0000,0000,,Pagherò tutto ciò che vuoi!
+Dialogue: 0,0:18:50.03,0:18:51.56,main,Capo schiavista,0000,0000,0000,,Non farmi diventare uno schiavo!
+Dialogue: 0,0:18:51.56,0:18:52.79,main,Naofumi,0000,0000,0000,,Cosa vuoi che me ne freghi?!
+Dialogue: 0,0:18:52.79,0:18:55.82,main,Naofumi,0000,0000,0000,,Potrai continuare a pentirti delle tue azioni \Nfino alla fine dei tuoi giorni!
+Dialogue: 0,0:18:58.51,0:19:00.22,main,Capo schiavista,0000,0000,0000,,Risparmiami, ti prego!
+Dialogue: 0,0:19:00.22,0:19:02.94,main,Capo schiavista,0000,0000,0000,,Non voglio diventare un patetico schiavo!
+Dialogue: 0,0:19:02.94,0:19:04.57,main,Capo schiavista,0000,0000,0000,,Ti scongiuro!
+Dialogue: 0,0:19:04.57,0:19:07.12,main,Capo schiavista,0000,0000,0000,,No!
+Dialogue: 0,0:19:07.12,0:19:09.95,italics,Naofumi,0000,0000,0000,,Ho spiegato la situazione\N al mercante di schiavi di Zeltoble
+Dialogue: 0,0:19:09.95,0:19:12.71,italics,Naofumi,0000,0000,0000,,e gli ho fatto mettere all'asta \Nquegli uomini come schiavi.
+Dialogue: 0,0:19:13.97,0:19:15.91,italics,Naofumi,0000,0000,0000,,Non è stata un'impresa facile,
+Dialogue: 0,0:19:16.32,0:19:19.88,italics,Naofumi,0000,0000,0000,,ma alla fine ci ha fruttato \Nuna discreta somma di denaro.
+Dialogue: 0,0:19:20.12,0:19:22.82,main,Melty,0000,0000,0000,,Ne hai di fegato \Na fare una cosa simile a un nobile.
+Dialogue: 0,0:19:22.82,0:19:25.63,main,Melty,0000,0000,0000,,Ti conviene stare attento che \Nnessuno decida di vendicarsi.
+Dialogue: 0,0:19:25.90,0:19:29.23,main,Naofumi,0000,0000,0000,,Mi sono assicurato di far girare la voce,\Ndurante la vendita.
+Dialogue: 0,0:19:29.23,0:19:32.35,main,Naofumi,0000,0000,0000,,Nessun altro \Nproverà ad attaccare questo villaggio.
+Dialogue: 0,0:19:33.07,0:19:37.51,main,Naofumi,0000,0000,0000,,"Gli stolti che hanno attaccato il villaggio \Ndell'Eroe dello Scudo, difensore dei semi-umani."
+Dialogue: 0,0:19:37.51,0:19:39.03,main,Naofumi,0000,0000,0000,,L'abbiamo messa così.
+Dialogue: 0,0:19:39.38,0:19:43.44,main,Naofumi,0000,0000,0000,,Una volta sentite queste parole, \Ni nobili di Siltvelt sono stati entusiasti di pagare.
+Dialogue: 0,0:19:45.56,0:19:47.47,main,Atla,0000,0000,0000,,Non riesco a dormire.
+Dialogue: 0,0:19:47.47,0:19:50.93,main,Atla,0000,0000,0000,,Vi va di fare un po' di conversazione, \Nmesser Naofumi?
+Dialogue: 0,0:19:50.93,0:19:52.72,main,Naofumi,0000,0000,0000,,Ok, ma solo per poco.
+Dialogue: 0,0:19:53.12,0:19:58.18,main,Atla,0000,0000,0000,,Quando il villaggio è stato attaccato,\Nio non sono stata di alcuna utilità.
+Dialogue: 0,0:19:58.58,0:20:02.67,main,Atla,0000,0000,0000,,Finora sono sempre stata \Nun peso per mio fratello.
+Dialogue: 0,0:20:02.98,0:20:05.96,main,Atla,0000,0000,0000,,Non voglio continuare all'infinito \Na essere protetta da lui.
+Dialogue: 0,0:20:06.42,0:20:08.39,main,Atla,0000,0000,0000,,Voglio diventare forte anch'io.
+Dialogue: 0,0:20:08.66,0:20:10.50,main,Naofumi,0000,0000,0000,,Non preoccuparti.
+Dialogue: 0,0:20:10.50,0:20:14.60,main,Naofumi,0000,0000,0000,,Farò in modo che tutti voi \Npossiate proteggervi da soli.
+Dialogue: 0,0:20:14.95,0:20:17.20,main,Atla,0000,0000,0000,,Grazie, messer Naofumi.
+Dialogue: 0,0:20:17.72,0:20:22.79,main,Atla,0000,0000,0000,,Punterò a diventare lo scudo che vi protegge.
+Dialogue: 0,0:20:23.33,0:20:24.41,main,Naofumi,0000,0000,0000,,Capisco.
+Dialogue: 0,0:20:35.43,0:20:39.55,main,Naofumi,0000,0000,0000,,Controlla che non se ne vada\N di nuovo in giro da sola, ok?
+Dialogue: 0,0:20:39.55,0:20:40.64,main,Fohl,0000,0000,0000,,Io...
+Dialogue: 0,0:20:41.92,0:20:45.31,main,Fohl,0000,0000,0000,,Io devo diventare più forte.
+Dialogue: 0,0:20:45.31,0:20:47.01,main,Fohl,0000,0000,0000,,Così non posso proteggere Atla.
+Dialogue: 0,0:20:49.54,0:20:50.98,main,Naofumi,0000,0000,0000,,Siete due gocce d'acqua.
+Dialogue: 0,0:20:51.59,0:20:54.96,main,Naofumi,0000,0000,0000,,Domattina resetterò il livello di Sadina.
+Dialogue: 0,0:20:54.96,0:20:56.08,main,Naofumi,0000,0000,0000,,Vieni anche tu.
+Dialogue: 0,0:20:58.05,0:21:03.88,italics,Naofumi,0000,0000,0000,,Ho resettato i livelli di Sadina e di Fohl, così che \Npossano beneficiare dei miei potenziamenti da Eroe.
+Dialogue: 0,0:21:04.31,0:21:07.71,italics,Naofumi,0000,0000,0000,,Mi aspetto molto da loro due,\Nquando giungerà l'ora di combattere.
+Dialogue: 0,0:21:07.71,0:21:12.39,italics,Naofumi,0000,0000,0000,,Devo iniziare a preparare i combattenti, \Nin vista dello scontro con la Fenice.
+Dialogue: 0,0:21:22.38,0:21:23.52,main,Feccia,0000,0000,0000,,Lo Scudo!
+Dialogue: 0,0:21:34.34,0:21:35.43,main,Fohl,0000,0000,0000,,Ehi...
+Dialogue: 0,0:21:36.17,0:21:37.90,main,Atla,0000,0000,0000,,Fratello mio?
+Dialogue: 0,0:21:38.42,0:21:39.56,main,Feccia,0000,0000,0000,,I suoi occhi...
+Dialogue: 0,0:21:40.18,0:21:42.38,main,Fohl,0000,0000,0000,,Cosa vuoi da mia sorella?
+Dialogue: 0,0:21:43.46,0:21:44.67,main,Feccia,0000,0000,0000,,Nulla...
+Dialogue: 0,0:21:44.67,0:21:46.44,main,Feccia,0000,0000,0000,,Come vi chiamate?
+Dialogue: 0,0:21:46.83,0:21:48.15,main,Fohl,0000,0000,0000,,Fohl.
+Dialogue: 0,0:21:48.15,0:21:49.92,main,Atla,0000,0000,0000,,Io sono Atla.
+Dialogue: 0,0:21:50.72,0:21:52.03,main,Feccia,0000,0000,0000,,Capisco...
+Dialogue: 0,0:22:00.74,0:22:02.14,main,Fohl,0000,0000,0000,,Quell'uomo...
+Dialogue: 0,0:22:02.14,0:22:06.01,main,Fohl,0000,0000,0000,,La sua aura mi ha dato l'impressione\Nche fosse una tua copia, fratello mio.
+Dialogue: 0,0:22:14.99,0:22:16.10,main,Mirelia,0000,0000,0000,,Capisco...
+Dialogue: 0,0:22:16.71,0:22:17.95,main,Mirelia,0000,0000,0000,,Ha reagito così?
+Dialogue: 0,0:22:18.99,0:22:22.61,main,Mirelia,0000,0000,0000,,Atla, mi mostreresti \Npiù da vicino il tuo volto?
+Dialogue: 0,0:22:31.78,0:22:35.06,main,Mirelia,0000,0000,0000,,Conoscete le imprese \Ndell'Eroe del Bastone?
+Dialogue: 0,0:22:35.59,0:22:37.88,main,Naofumi,0000,0000,0000,,Ci sono storie su di lui?
+Dialogue: 0,0:22:38.41,0:22:41.71,main,Mirelia,0000,0000,0000,,Il suo nome era Lüge Lansarz Faubrey.
+Dialogue: 0,0:22:42.53,0:22:46.28,top,Mirelia,0000,0000,0000,,Per il bene di sua sorella minore,\Nrinunciò a esso e abbandonò il suo regno.
+Dialogue: 0,0:22:46.28,0:22:50.63,top,Mirelia,0000,0000,0000,,Si arruolò come soldato nell'esercito di Melromarc\Ne lì cominciò a crearsi una certa fama.
+Dialogue: 0,0:22:52.12,0:22:58.19,top,Mirelia,0000,0000,0000,,Dedicò il suo vasto intelletto e le sue capacità \Nstrategiche a proteggere la sorella.
+Dialogue: 0,0:22:58.65,0:23:01.58,main,Mirelia,0000,0000,0000,,Ma il mondo continuò \Na metterlo a dura prova.
+Dialogue: 0,0:23:02.90,0:23:07.35,main,Mirelia,0000,0000,0000,,Sua sorella venne rapita da Siltvelt.
+Dialogue: 0,0:23:07.72,0:23:12.00,top,Mirelia,0000,0000,0000,,In seguito a quella sparizione,\Nl'uomo fu accecato dalla sete di vendetta
+Dialogue: 0,0:23:12.00,0:23:16.09,top,Mirelia,0000,0000,0000,,e rovesciò il trono di quel regno\N e chi vi sedeva sopra, Tyran Ga Fayon.
+Dialogue: 0,0:23:19.70,0:23:21.99,top,Mirelia,0000,0000,0000,,Ma veniamo alle cose importanti.
+Dialogue: 0,0:23:22.43,0:23:23.63,main,Naofumi,0000,0000,0000,,Sì.
+Dialogue: 0,0:23:23.63,0:23:27.47,main,Naofumi,0000,0000,0000,,Ci hai convocato qui oggi perché \Nci sono stati dei progressi da riferire, giusto?
+Dialogue: 0,0:23:27.94,0:23:28.98,top,Mirelia,0000,0000,0000,,Esatto.
+Dialogue: 0,0:23:28.98,0:23:32.81,top,Mirelia,0000,0000,0000,,Abbiamo trovato messer Motoyasu, \Nl'Eroe della Lancia.
+Dialogue: 0,0:23:36.14,0:23:39.93,sign_81788_789_Walking_Over_Cor,sign,0000,0000,0000,,{\fad(356,1)\bord0}L'operazione di cattura dell'Eroe della Lancia
+

@@ -1,0 +1,354 @@
+[Script Info]
+ScaledBorderAndShadow: yes
+Title: Italiano
+Original Script: cr_it  [http://www.crunchyroll.com/user/cr_it]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Main_Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,1
+Style: Main_Overlap,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H006C6C6C,&H006C6C6C,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Italics_Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00730200,&H00730200,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Flashback_Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00730200,&H00730200,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,1
+Style: Flashback_Overlap,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00BC8200,&H00BC8200,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00730200,&H00730200,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Narrator,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H001C187B,&H001C187B,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Narrator_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H001C187B,&H001C187B,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Narrator_Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H001C187B,&H001C187B,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,1
+Style: sign,Arial,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,0010,0010,0012,1
+Style: TitoloFrieren,Georgia,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,0010,0010,0015,0
+Style: CartelliFrieren,Times New Roman,15,&H00FFFFFF,&H000000FF,&H00618FB2,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0010,0010,0012,1
+Style: EpisodioFrieren,Times New Roman,18,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,1,0010,0010,0012,1
+Style: ProxEpFrieren,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0010,0010,0012,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:20.24,0:00:24.21,TitoloFrieren,Cartello,0000,0000,0000,,{\fad(0,2731)\q2\pos(323,267)\fsp5}Oltre la fine del viaggio
+Dialogue: 0,0:00:21.45,0:00:27.17,TitoloFrieren,Cartello,0000,0000,0000,,{\fad(2950,394)\q2\pos(323,267)\fsp5\c&HE2CB80&}Oltre la fine del viaggio
+Dialogue: 0,0:00:26.75,0:00:29.21,TitoloFrieren,Cartello,0000,0000,0000,,{\fad(402,473)\q2\pos(323,267)\fsp5\c&HBF8B39&}O{\c&HC18E3A&}l{\c&HC3913C&}t{\c&HC5943D&}r{\c&HC7973F&}e{\c&HC99A40&} {\c&HCB9D42&}l{\c&HCCA043&}a{\c&HCEA344&} {\c&HD0A646&}f{\c&HD2A947&}i{\c&HD4AC49&}n{\c&HD6AF4A&}e{\c&HD8B14B&} {\c&HDAB44D&}d{\c&HDCB74E&}e{\c&HDEBA50&}l{\c&HE0BD51&} {\c&HE2C053&}v{\c&HE3C354&}i{\c&HE5C655&}a{\c&HE7C957&}g{\c&HE9CC58&}g{\c&HEBCF5A&}i{\c&HEDD25B&}o
+Dialogue: 0,0:01:29.98,0:01:35.99,CartelliFrieren,Cartello,0000,0000,0000,,Ventisette anni dalla morte dell'eroe Himmel\NProvince centrali\NCittà commerciale di Warm
+Dialogue: 0,0:01:48.62,0:01:52.00,Main,Frieren,0000,0000,0000,,Bene, ci divideremo\Ne compreremo le provviste per il viaggio.
+Dialogue: 0,0:01:52.46,0:01:54.05,Main,Fern,0000,0000,0000,,Sì, però...
+Dialogue: 0,0:01:54.05,0:01:56.38,Main,Fern,0000,0000,0000,,I beni di prima necessità\Ntoccano quasi tutti a me.
+Dialogue: 0,0:01:56.76,0:01:58.88,Main,Fern,0000,0000,0000,,Cibo, acqua, oggetti di uso quotidiano...
+Dialogue: 0,0:01:59.59,0:02:02.26,Main,Fern,0000,0000,0000,,Voi che cosa comprerete?
+Dialogue: 0,0:02:04.68,0:02:06.02,Main,Frieren,0000,0000,0000,,Erbe medicinali.
+Dialogue: 0,0:02:07.73,0:02:11.52,Italics,Fern,0000,0000,0000,,Quella è l'espressione che fa\Nquando mi nasconde qualcosa.
+Dialogue: 0,0:02:12.15,0:02:14.65,Italics,Fern,0000,0000,0000,,È da molto che viaggio con la somma Frieren.
+Dialogue: 0,0:02:14.94,0:02:17.03,Italics,Fern,0000,0000,0000,,In questi casi, non succede mai nulla di buono.
+Dialogue: 0,0:02:17.95,0:02:20.61,Italics,Fern,0000,0000,0000,,Compra sempre delle cose inutili.
+Dialogue: 0,0:02:21.95,0:02:23.33,Flashback,Frieren,0000,0000,0000,,Guarda cosa ho preso.
+Dialogue: 0,0:02:23.33,0:02:25.04,Flashback,Fern,0000,0000,0000,,A che cosa vi serve?
+Dialogue: 0,0:02:25.45,0:02:28.00,Flashback,Frieren,0000,0000,0000,,Questo medicamento scioglie solo i vestiti.
+Dialogue: 0,0:02:28.00,0:02:29.29,Flashback,Fern,0000,0000,0000,,Andate a restituirlo.
+Dialogue: 0,0:02:29.29,0:02:32.67,Flashback,Frieren,0000,0000,0000,,È un libro di storia della magia.\NAnche la teoria è importante.
+Dialogue: 0,0:02:34.63,0:02:35.88,Italics,Fern,0000,0000,0000,,Beh...
+Dialogue: 0,0:02:35.88,0:02:39.30,Italics,Fern,0000,0000,0000,,In effetti, quello non è inutile.
+Dialogue: 0,0:02:40.34,0:02:41.68,Main,Frieren,0000,0000,0000,,Allora,
+Dialogue: 0,0:02:41.68,0:02:43.22,Main,Frieren,0000,0000,0000,,ci vediamo dopo alla locanda.
+Dialogue: 0,0:02:53.23,0:02:56.19,Italics,Fern,0000,0000,0000,,Non possiamo sprecare i soldi per il viaggio,
+Dialogue: 0,0:02:57.99,0:03:00.45,Italics,Fern,0000,0000,0000,,quindi dovrò tenerla d'occhio.
+Dialogue: 0,0:03:04.37,0:03:06.45,Italics,Fern,0000,0000,0000,,Una bancarella di bigiotteria?
+Dialogue: 0,0:03:09.33,0:03:12.21,Flashback,Fern,0000,0000,0000,,Siete di nuovo andata a dormire\Nsenza asciugarvi i capelli.
+Dialogue: 0,0:03:12.21,0:03:13.58,Flashback,Fern,0000,0000,0000,,Ma insomma...
+Dialogue: 0,0:03:15.54,0:03:18.63,Italics,Fern,0000,0000,0000,,Da quando si preoccupa delle apparenze?
+Dialogue: 0,0:03:23.93,0:03:25.72,Italics,Fern,0000,0000,0000,,Non sa davvero che pesci pigliare.
+Dialogue: 0,0:03:27.39,0:03:29.89,Italics,Fern,0000,0000,0000,,Eh? E quella che espressione è?
+Dialogue: 0,0:03:29.89,0:03:34.61,Italics,Fern,0000,0000,0000,,Non le ho mai visto fare \Nuna faccia così angustiata.
+Dialogue: 0,0:03:55.54,0:03:57.92,Italics,Fern,0000,0000,0000,,Ci ha messo parecchio tempo.
+Dialogue: 0,0:04:02.97,0:04:05.09,Italics,Fern,0000,0000,0000,,Beh, un accessorio non è un problema.
+Dialogue: 0,0:04:05.47,0:04:07.72,Italics,Fern,0000,0000,0000,,Sempre meglio che strane ossa o medicamenti.
+Dialogue: 0,0:04:11.77,0:04:14.52,Italics,Fern,0000,0000,0000,,Direi che posso tornare alle mie compere.
+Dialogue: 0,0:04:14.73,0:04:18.02,Main,Frieren,0000,0000,0000,,Qui vicino ci sono locali\Nin cui mangiare buoni dolci?
+Dialogue: 0,0:04:18.32,0:04:21.15,Italics,Fern,0000,0000,0000,,No, questo è davvero troppo!
+Dialogue: 0,0:04:21.53,0:04:24.49,Main,Uomo,0000,0000,0000,,In quel sotterraneo c'è una taverna.
+Dialogue: 0,0:04:24.49,0:04:25.74,Main,Uomo,0000,0000,0000,,Puoi chiedere lì.
+Dialogue: 0,0:04:25.74,0:04:26.91,Main,Frieren,0000,0000,0000,,Grazie.
+Dialogue: 0,0:04:27.57,0:04:31.04,Italics,Fern,0000,0000,0000,,Anche io sono mesi\Nche non mangio qualcosa di dolce!
+Dialogue: 0,0:04:52.35,0:04:53.77,Main,Frieren,0000,0000,0000,,Il posto è questo...
+Dialogue: 0,0:04:54.27,0:04:57.44,Main,Frieren,0000,0000,0000,,Qui vicino ci sono locali\Nin cui mangiare buoni dolci?
+Dialogue: 0,0:04:57.44,0:05:01.28,Italics,Fern,0000,0000,0000,,No, questo non è proprio il luogo\Nin cui chiedere certe cose!
+Dialogue: 0,0:05:01.78,0:05:03.99,Main,Avventuriero A,0000,0000,0000,,Un locale in cui mangiare dolci?
+Dialogue: 0,0:05:03.99,0:05:05.65,Main,Avventuriero A,0000,0000,0000,,Per chi ci hai preso?
+Dialogue: 0,0:05:08.28,0:05:09.03,Italics,Fern,0000,0000,0000,,Glom.
+Dialogue: 0,0:05:09.53,0:05:13.70,Main,Avventuriero A,0000,0000,0000,,In questa città\Nci sono una montagna di dolci squisiti!
+Dialogue: 0,0:05:15.04,0:05:17.67,Main,Avventuriero B,0000,0000,0000,,Ti indicheremo tutti i locali che vuoi.
+Dialogue: 0,0:05:18.58,0:05:20.54,Italics,Fern,0000,0000,0000,,E invece è il luogo giusto.
+Dialogue: 0,0:05:21.21,0:05:23.71,Main,Frieren,0000,0000,0000,,Sembrate dei poco di buono,\Nma siete molto informati.
+Dialogue: 0,0:05:23.71,0:05:27.68,Main,Avventuriero A,0000,0000,0000,,I dolci sono la fonte di energia\Ndi noi avventurieri.
+Dialogue: 0,0:05:27.89,0:05:29.97,Italics,Fern,0000,0000,0000,,Ma dai, sono avventurieri?
+Dialogue: 0,0:05:27.89,0:05:33.18,Main_Top,Avventuriero A,0000,0000,0000,,Dopo una giornata di duro lavoro,\Nandare a gustarsi un buon dolce
+Dialogue: 0,0:05:29.97,0:05:32.68,Italics,Fern,0000,0000,0000,,Dall'aspetto sembrano ben più che poco di buono.
+Dialogue: 0,0:05:32.68,0:05:34.27,Italics,Fern,0000,0000,0000,,Fanno troppa paura!
+Dialogue: 0,0:05:33.18,0:05:34.81,Main_Top,Avventuriero A,0000,0000,0000,,è la ricompensa perfetta.
+Dialogue: 0,0:05:35.93,0:05:37.14,Main,Avventuriero A,0000,0000,0000,,Ci si vede!
+Dialogue: 0,0:05:41.32,0:05:43.61,Italics,Fern,0000,0000,0000,,Andrà al locale che le hanno consigliato?
+Dialogue: 0,0:05:47.28,0:05:48.24,Italics,Fern,0000,0000,0000,,Eh?
+Dialogue: 0,0:05:48.24,0:05:49.07,Italics,Fern,0000,0000,0000,,Ma di là...
+Dialogue: 0,0:05:49.70,0:05:51.24,Italics,Fern,0000,0000,0000,,c'è la locanda.
+Dialogue: 0,0:05:51.58,0:05:53.08,Italics,Fern,0000,0000,0000,,Forse sta rientrando.
+Dialogue: 0,0:05:55.00,0:05:57.16,Italics,Fern,0000,0000,0000,,Non ho ancora fatto le compere.
+Dialogue: 0,0:06:00.92,0:06:01.96,Main,Frieren,0000,0000,0000,,Sei stata lenta.
+Dialogue: 0,0:06:01.96,0:06:03.84,Main,Fern,0000,0000,0000,,Vi chiedo scusa.
+Dialogue: 0,0:06:04.13,0:06:05.46,Main,Frieren,0000,0000,0000,,Mah, non importa.
+Dialogue: 0,0:06:05.92,0:06:07.26,Main,Frieren,0000,0000,0000,,Metti pure giù la spesa.
+Dialogue: 0,0:06:15.31,0:06:18.60,Main,Frieren,0000,0000,0000,,Che ne dici di andare a mangiare\Nqualcosa di dolce?
+Dialogue: 0,0:06:33.87,0:06:35.70,Main,Frieren,0000,0000,0000,,Che bel panorama.
+Dialogue: 0,0:06:36.04,0:06:37.62,Main,Frieren,0000,0000,0000,,Mi hanno consigliata bene.
+Dialogue: 0,0:06:39.08,0:06:40.42,Main,Fern,0000,0000,0000,,Somma Frieren...
+Dialogue: 0,0:06:41.17,0:06:43.38,Main,Fern,0000,0000,0000,,Scusate se ho dubitato di voi.
+Dialogue: 0,0:06:43.75,0:06:44.88,Main,Frieren,0000,0000,0000,,Di cosa parli?
+Dialogue: 0,0:06:45.55,0:06:46.63,Main,Fern,0000,0000,0000,,No, nulla...
+Dialogue: 0,0:06:47.42,0:06:49.22,Main,Frieren,0000,0000,0000,,Prendi pure quello che preferisci.
+Dialogue: 0,0:06:49.97,0:06:52.18,Main,Fern,0000,0000,0000,,Ce lo possiamo permettere?
+Dialogue: 0,0:06:52.80,0:06:54.43,Main,Frieren,0000,0000,0000,,Ho il mio gruzzoletto segreto.
+Dialogue: 0,0:06:55.47,0:06:57.43,Italics,Fern,0000,0000,0000,,Allora qualcosa da parte ce l'ha.
+Dialogue: 0,0:07:02.65,0:07:05.15,Main,Fern,0000,0000,0000,,Voi che cosa prendete?
+Dialogue: 0,0:07:05.15,0:07:06.65,Main,Frieren,0000,0000,0000,,Mmm, vediamo...
+Dialogue: 0,0:07:06.65,0:07:08.28,Main,Frieren,0000,0000,0000,,Oggi ho voglia...
+Dialogue: 0,0:07:09.45,0:07:11.16,Main,Fern,0000,0000,0000,,Di {\i1}Merkur pudding{\i0}, vero?
+Dialogue: 0,0:07:14.24,0:07:16.91,Flashback,Himmel,0000,0000,0000,,Oggi hai voglia di {\i1}Merkur pudding{\i0}, vero?
+Dialogue: 0,0:07:17.41,0:07:18.66,Flashback,Frieren,0000,0000,0000,,Come fai a saperlo?
+Dialogue: 0,0:07:19.04,0:07:22.04,Flashback,Himmel,0000,0000,0000,,Viaggiamo insieme da molti anni.
+Dialogue: 0,0:07:22.37,0:07:23.88,Flashback,Himmel,0000,0000,0000,,Ormai ti conosco.
+Dialogue: 0,0:07:29.13,0:07:32.05,Flashback,Frieren,0000,0000,0000,,Invece io non so nulla di voi.
+Dialogue: 0,0:07:33.05,0:07:35.97,Flashback,Himmel,0000,0000,0000,,Allora cercheremo\Ndi raccontarti qualcosa di noi.
+Dialogue: 0,0:07:36.68,0:07:39.73,Flashback,Himmel,0000,0000,0000,,Per la cronaca,\Nil mio piatto preferito è l'omelette.
+Dialogue: 0,0:07:39.73,0:07:41.31,Flashback,Eisen,0000,0000,0000,,Io adoro l'uva.
+Dialogue: 0,0:07:41.31,0:07:42.81,Flashback,Eisen,0000,0000,0000,,Quella bella aspra.
+Dialogue: 0,0:07:42.81,0:07:43.81,Flashback,Heiter,0000,0000,0000,,A me piacciono...
+Dialogue: 0,0:07:43.81,0:07:44.77,Flashback,Frieren,0000,0000,0000,,Gli alcolici.
+Dialogue: 0,0:07:44.77,0:07:47.19,Flashback,Frieren,0000,0000,0000,,Lo so già, prete depravato.
+Dialogue: 0,0:07:48.03,0:07:49.94,Flashback,Eisen,0000,0000,0000,,È inutile che ti vergogni.
+Dialogue: 0,0:07:49.94,0:07:54.03,Flashback,Himmel,0000,0000,0000,,Un prete che lascia il segno\Nperché beve troppo è una cosa inaudita.
+Dialogue: 0,0:07:55.62,0:07:57.41,Main,Frieren,0000,0000,0000,,Scusa, Fern.
+Dialogue: 0,0:07:59.12,0:08:00.66,Main,Fern,0000,0000,0000,,Perché vi scusate?
+Dialogue: 0,0:08:02.08,0:08:04.96,Main,Frieren,0000,0000,0000,,Io non so nulla di te.
+Dialogue: 0,0:08:05.38,0:08:06.34,Main,Frieren,0000,0000,0000,,Quindi...
+Dialogue: 0,0:08:06.71,0:08:09.42,Main,Frieren,0000,0000,0000,,non ho idea di che cosa ti piaccia.
+Dialogue: 0,0:08:14.22,0:08:17.97,Main,Fern,0000,0000,0000,,Ah, giusto...\NOggi è il mio compleanno.
+Dialogue: 0,0:08:28.11,0:08:30.07,Main,Fern,0000,0000,0000,,Che bel fermaglio per capelli.
+Dialogue: 0,0:08:30.94,0:08:32.57,Main,Fern,0000,0000,0000,,Vi ringrazio.
+Dialogue: 0,0:08:32.86,0:08:34.61,Main,Fern,0000,0000,0000,,Ne sono davvero felice.
+Dialogue: 0,0:08:35.07,0:08:36.49,Main,Frieren,0000,0000,0000,,Davvero?
+Dialogue: 0,0:08:37.41,0:08:42.62,Main,Fern,0000,0000,0000,,Voi avete delle enormi difficoltà\Na capire certe cose, quindi sarò molto schietta.
+Dialogue: 0,0:08:43.87,0:08:46.71,Main,Fern,0000,0000,0000,,Il fatto che cerchiate di conoscermi meglio
+Dialogue: 0,0:08:47.08,0:08:48.92,Main,Fern,0000,0000,0000,,mi rende estremamente felice.
+Dialogue: 0,0:08:50.46,0:08:52.38,Main,Frieren,0000,0000,0000,,Anche se sono solo dei tentativi?
+Dialogue: 0,0:08:55.68,0:08:59.72,Main,Fern,0000,0000,0000,,Non comprendete per niente\Nle emozioni degli umani, vero?
+Dialogue: 0,0:09:10.02,0:09:11.48,Main,Frieren,0000,0000,0000,,Andiamo?
+Dialogue: 0,0:09:11.48,0:09:12.15,Main,Fern,0000,0000,0000,,Sì, arrivo.
+Dialogue: 0,0:09:26.29,0:09:27.92,Main,Fern,0000,0000,0000,,A proposito, somma Frieren...
+Dialogue: 0,0:09:28.54,0:09:31.46,Main,Fern,0000,0000,0000,,Questo viaggio ha uno scopo?
+Dialogue: 0,0:09:31.80,0:09:33.42,Main,Frieren,0000,0000,0000,,Nessuno in particolare.
+Dialogue: 0,0:09:33.42,0:09:36.17,Main,Frieren,0000,0000,0000,,Porto avanti il mio passatempo\Ndi collezionare magie.
+Dialogue: 0,0:09:37.68,0:09:38.68,Main,Frieren,0000,0000,0000,,Però...
+Dialogue: 0,0:09:39.05,0:09:40.51,Main,Frieren,0000,0000,0000,,Per quanto possibile,
+Dialogue: 0,0:09:40.51,0:09:44.18,Main,Frieren,0000,0000,0000,,vorrei calcare le orme dell'avventura\Nche ho vissuto con i miei vecchi compagni.
+Dialogue: 0,0:09:45.35,0:09:47.06,Main,Frieren,0000,0000,0000,,Prima che i ricordi svaniscano.
+Dialogue: 0,0:09:47.52,0:09:48.65,Main,Fern,0000,0000,0000,,Per voi
+Dialogue: 0,0:09:48.65,0:09:52.40,Main,Fern,0000,0000,0000,,è una cosa molto importante, vero?
+Dialogue: 0,0:09:53.53,0:09:54.57,Main,Frieren,0000,0000,0000,,Non lo so.
+Dialogue: 0,0:09:55.19,0:09:57.07,Main,Frieren,0000,0000,0000,,Ecco perché voglio scoprirlo.
+Dialogue: 0,0:10:02.99,0:10:06.54,Main,Frieren,0000,0000,0000,,A proposito, mi hai superata in altezza.
+Dialogue: 0,0:10:06.54,0:10:08.67,Main,Fern,0000,0000,0000,,Ormai ho 16 anni.
+Dialogue: 0,0:10:08.67,0:10:09.96,Main,Fern,0000,0000,0000,,Sono una ragazza grande.
+Dialogue: 0,0:10:10.75,0:10:11.96,Main,Frieren,0000,0000,0000,,Grande...
+Dialogue: 0,0:10:12.96,0:10:16.55,Main,Frieren,0000,0000,0000,,Eppure abbiamo mangiato le stesse cose.
+Dialogue: 0,0:10:17.30,0:10:18.55,Main,Frieren,0000,0000,0000,,Che strano.
+Dialogue: 0,0:10:20.97,0:10:23.97,EpisodioFrieren,Cartello,0000,0000,0000,,{\pos(404,288)}Episodio 3\NLa magia che uccide
+Dialogue: 0,0:10:23.97,0:10:29.98,CartelliFrieren,Cartello,0000,0000,0000,,{\bord1\blur1\3c&HDBC992&}Ventisette anni dalla morte dell'eroe Himmel\NProvince centrali\NForesta di Größe
+Dialogue: 0,0:10:50.37,0:10:52.71,Main,Frieren,0000,0000,0000,,Sei diventata brava con la magia di difesa.
+Dialogue: 0,0:10:55.21,0:10:57.63,Main,Frieren,0000,0000,0000,,Allora passiamo alla pratica vera e propria.
+Dialogue: 0,0:11:08.39,0:11:10.73,Main,Frieren,0000,0000,0000,,Ho approfittato del varco nella tua difesa.
+Dialogue: 0,0:11:10.73,0:11:13.02,Main,Frieren,0000,0000,0000,,In un vero combattimento saresti morta.
+Dialogue: 0,0:11:13.73,0:11:14.82,Main,Frieren,0000,0000,0000,,Bene...
+Dialogue: 0,0:11:16.07,0:11:17.40,Main,Frieren,0000,0000,0000,,Che contromisura adotterai?
+Dialogue: 0,0:11:19.61,0:11:20.65,Main,Fern,0000,0000,0000,,Questa.
+Dialogue: 0,0:11:20.65,0:11:21.74,Main,Frieren,0000,0000,0000,,Capisco.
+Dialogue: 0,0:11:22.86,0:11:24.41,Main,Frieren,0000,0000,0000,,Pensi di resistere?
+Dialogue: 0,0:11:33.54,0:11:35.29,Main,Frieren,0000,0000,0000,,Per oggi è sufficiente.
+Dialogue: 0,0:11:43.76,0:11:48.18,Main,Frieren,0000,0000,0000,,La magia di difesa è potente,\Nma consuma molto potere magico.
+Dialogue: 0,0:11:49.02,0:11:53.56,Main,Frieren,0000,0000,0000,,Se la tieni attiva e copri un'area troppo vasta,\Nlo esaurirai in poche decine di secondi.
+Dialogue: 0,0:11:55.27,0:12:00.40,Main,Fern,0000,0000,0000,,Quindi la cosa migliore è usarla nel momento\Ne nel punto in cui si verifica l'impatto.
+Dialogue: 0,0:12:00.40,0:12:01.61,Main,Frieren,0000,0000,0000,,Esatto.
+Dialogue: 0,0:12:17.79,0:12:20.63,Main,Fern,0000,0000,0000,,Mi allenate soltanto nella magia di difesa.
+Dialogue: 0,0:12:20.63,0:12:23.30,Main,Frieren,0000,0000,0000,,Perché garantisce\Nalte probabilità di sopravvivenza.
+Dialogue: 0,0:12:23.30,0:12:24.47,Main,Fern,0000,0000,0000,,In effetti...
+Dialogue: 0,0:12:24.47,0:12:28.47,Main,Fern,0000,0000,0000,,Una sola magia di difesa\Npuò bloccare quasi tutte quelle d'attacco.
+Dialogue: 0,0:12:28.93,0:12:30.85,Main,Fern,0000,0000,0000,,È curioso che sia così potente.
+Dialogue: 0,0:12:31.14,0:12:32.48,Main,Frieren,0000,0000,0000,,Fern.
+Dialogue: 0,0:12:32.48,0:12:35.27,Main,Frieren,0000,0000,0000,,Non hai letto\Nil libro di storia della magia che ti ho dato.
+Dialogue: 0,0:12:36.02,0:12:39.57,Main,Frieren,0000,0000,0000,,Per una maga, la pratica \Nnon è l'unica cosa che conta.
+Dialogue: 0,0:12:41.69,0:12:45.91,Main,Frieren,0000,0000,0000,,Mi sa proprio\Nche dovrò leggertelo prima di dormire.
+Dialogue: 0,0:12:45.91,0:12:47.03,Main,Fern,0000,0000,0000,,Lo leggo da sola.
+Dialogue: 0,0:12:47.57,0:12:49.28,Main,Fern,0000,0000,0000,,Non sono mica una bambina.
+Dialogue: 0,0:12:58.04,0:13:00.13,Main,Fern,0000,0000,0000,,È questo il villaggio volevate raggiungere?
+Dialogue: 0,0:13:00.88,0:13:03.05,Main,Fern,0000,0000,0000,,È per ottenere un'altra strana magia?
+Dialogue: 0,0:13:03.55,0:13:06.05,Main,Frieren,0000,0000,0000,,No, questa volta il motivo è un altro.
+Dialogue: 0,0:13:06.05,0:13:08.26,Main,Paesano B,0000,0000,0000,,Il resto dipenderà dal tempo.
+Dialogue: 0,0:13:08.26,0:13:10.01,Main,Paesano A,0000,0000,0000,,Già, hai ragione...
+Dialogue: 0,0:13:10.01,0:13:12.43,Main,Frieren,0000,0000,0000,,C'è una cosa che vorrei chiedervi.
+Dialogue: 0,0:13:12.93,0:13:14.02,Main,Paesano A,0000,0000,0000,,Un'elfa...
+Dialogue: 0,0:13:14.60,0:13:16.06,Main,Paesano B,0000,0000,0000,,Ha i capelli bianchi.
+Dialogue: 0,0:13:17.48,0:13:20.32,Main,Vecchio,0000,0000,0000,,Per caso sei la somma Frieren?
+Dialogue: 0,0:13:22.36,0:13:23.78,Main,Frieren,0000,0000,0000,,Come fai a conoscermi?
+Dialogue: 0,0:13:26.28,0:13:28.91,Main,Vecchio,0000,0000,0000,,Cerchi il luogo in cui è sigillato Qual, vero?
+Dialogue: 0,0:13:29.99,0:13:31.79,Main,Vecchio,0000,0000,0000,,Ti ci accompagno.
+Dialogue: 0,0:13:32.95,0:13:34.12,Main,Fern,0000,0000,0000,,Qual?
+Dialogue: 0,0:13:34.66,0:13:37.12,Main,Vecchio,0000,0000,0000,,Il vecchio saggio della corruzione, Qual.
+Dialogue: 0,0:13:38.29,0:13:40.54,Main,Vecchio,0000,0000,0000,,Un demone che 80 anni fa
+Dialogue: 0,0:13:40.54,0:13:43.84,Main,Vecchio,0000,0000,0000,,commise innumerevoli atrocità in queste terre.
+Dialogue: 0,0:13:43.84,0:13:48.93,Main,Vecchio,0000,0000,0000,,Fu la compagnia dell'eroe Himmel a sigillarlo.
+Dialogue: 0,0:13:50.18,0:13:54.68,Main,Frieren,0000,0000,0000,,Quel sigillo dovrebbe sciogliersi a breve,\Nquindi sono venuta a ucciderlo.
+Dialogue: 0,0:13:54.68,0:13:56.89,Main,Frieren,0000,0000,0000,,Però come fai a sapere queste cose?
+Dialogue: 0,0:13:57.23,0:13:59.52,Main,Frieren,0000,0000,0000,,Non abbiamo mai diffuso la notizia.
+Dialogue: 0,0:14:00.36,0:14:02.52,Main,Vecchio,0000,0000,0000,,Fino a 30 anni fa,
+Dialogue: 0,0:14:02.52,0:14:06.78,Main,Vecchio,0000,0000,0000,,il sommo Himmel veniva ogni anno al villaggio.
+Dialogue: 0,0:14:07.40,0:14:11.16,Main,Vecchio,0000,0000,0000,,A quanto diceva,\Nera per sincerarsi dello stato del sigillo.
+Dialogue: 0,0:14:11.16,0:14:13.03,Main,Frieren,0000,0000,0000,,Il solito tenerone.
+Dialogue: 0,0:14:13.70,0:14:16.91,Main,Vecchio,0000,0000,0000,,Mi parlava anche di te.
+Dialogue: 0,0:14:17.58,0:14:20.67,Main,Vecchio,0000,0000,0000,,Diceva che sei insensibile\Ne non saresti passata a controllare.
+Dialogue: 0,0:14:21.17,0:14:22.92,Flashback,Himmel anziano,0000,0000,0000,,È una ragazza fredda.
+Dialogue: 0,0:14:22.92,0:14:24.59,Flashback,Vecchio,0000,0000,0000,,Hai proprio ragione.
+Dialogue: 0,0:14:24.59,0:14:25.92,Main,Frieren,0000,0000,0000,,Scusate tanto.
+Dialogue: 0,0:14:26.38,0:14:27.38,Flashback,Himmel anziano,0000,0000,0000,,Però...
+Dialogue: 0,0:14:27.67,0:14:30.68,Flashback,Himmel anziano,0000,0000,0000,,Non è così crudele da abbandonare il villaggio.
+Dialogue: 0,0:14:31.89,0:14:34.85,Flashback,Himmel anziano,0000,0000,0000,,Verrà quando il sigillo starà per sciogliersi.
+Dialogue: 0,0:14:36.06,0:14:38.44,Main,Vecchio,0000,0000,0000,,... disse proprio così.
+Dialogue: 0,0:14:39.23,0:14:40.15,Main,Frieren,0000,0000,0000,,Capisco.
+Dialogue: 0,0:14:48.11,0:14:49.45,Main,Fern,0000,0000,0000,,Quello è...
+Dialogue: 0,0:15:03.50,0:15:05.84,Main,Frieren,0000,0000,0000,,È diventato molto instabile.
+Dialogue: 0,0:15:06.67,0:15:08.88,Main,Frieren,0000,0000,0000,,Domani scioglierò il sigillo
+Dialogue: 0,0:15:08.88,0:15:10.68,Main,Frieren,0000,0000,0000,,e mi occuperò di Qual.
+Dialogue: 0,0:15:17.68,0:15:21.23,Main,Fern,0000,0000,0000,,Siete state voi a sigillare Qual, vero?
+Dialogue: 0,0:15:22.06,0:15:24.86,Main,Fern,0000,0000,0000,,C'è una ragione particolare \Nper cui l'avete fatto?
+Dialogue: 0,0:15:26.11,0:15:28.82,Main,Frieren,0000,0000,0000,,Era semplicemente troppo forte per noi.
+Dialogue: 0,0:15:32.95,0:15:34.53,Main,Frieren,0000,0000,0000,,Non siamo riusciti a sconfiggerlo.
+Dialogue: 0,0:15:35.91,0:15:39.79,Main,Frieren,0000,0000,0000,,Qual è un mago di prim'ordine\Ndell'esercito del Re Demone.
+Dialogue: 0,0:15:40.21,0:15:41.71,Main,Frieren,0000,0000,0000,,{\i1}Zoltraak{\i0}.
+Dialogue: 0,0:15:42.33,0:15:45.75,Main,Frieren,0000,0000,0000,,Fu lui a sviluppare\Nla prima magia perforante della storia.
+Dialogue: 0,0:15:46.59,0:15:49.05,Main,Frieren,0000,0000,0000,,È in grado di penetrare\Nle magie di difesa degli umani
+Dialogue: 0,0:15:51.97,0:15:54.68,Main,Frieren,0000,0000,0000,,Distrugge completamente il corpo del bersaglio.
+Dialogue: 0,0:15:55.68,0:15:58.72,Main,Frieren,0000,0000,0000,,Si dice che il 40 percento degli avventurieri
+Dialogue: 0,0:15:58.72,0:16:01.43,Main,Frieren,0000,0000,0000,,e addirittura il 70 percento \Ndei maghi di queste terre
+Dialogue: 0,0:16:01.43,0:16:04.23,Main,Frieren,0000,0000,0000,,siano caduti vittime di {\i1}Zoltraak{\i0}.
+Dialogue: 0,0:16:07.61,0:16:09.86,Main,Fern,0000,0000,0000,,Ma allora è troppo potente!
+Dialogue: 0,0:16:10.57,0:16:13.03,Main,Frieren,0000,0000,0000,,Già, lo era.
+Dialogue: 0,0:16:13.03,0:16:14.53,Main,Frieren,0000,0000,0000,,Senza ombra di dubbio.
+Dialogue: 0,0:16:15.45,0:16:18.74,Main,Frieren,0000,0000,0000,,Ma proprio quella potenza divenne una debolezza.
+Dialogue: 0,0:16:19.58,0:16:21.16,Main,Fern,0000,0000,0000,,Che cosa significa?
+Dialogue: 0,0:16:25.79,0:16:28.25,Main,Frieren,0000,0000,0000,,Non hai mai neanche aperto\Nil libro di storia della magia.
+Dialogue: 0,0:16:28.96,0:16:30.92,Main,Frieren,0000,0000,0000,,Dovrò per forza leggertelo io.
+Dialogue: 0,0:16:31.34,0:16:32.80,Main,Fern,0000,0000,0000,,Lo comincio adesso.
+Dialogue: 0,0:16:33.34,0:16:35.01,Main,Frieren,0000,0000,0000,,No, lascia perdere.
+Dialogue: 0,0:16:35.72,0:16:38.51,Main,Frieren,0000,0000,0000,,È importante che riposi come si deve.
+Dialogue: 0,0:16:39.14,0:16:41.14,Main,Frieren,0000,0000,0000,,Tanto domani capirai tutto lo stesso.
+Dialogue: 0,0:16:47.23,0:16:48.69,Main,Frieren,0000,0000,0000,,Ora scioglierò il sigillo.
+Dialogue: 0,0:16:50.90,0:16:52.40,Main,Frieren,0000,0000,0000,,Non abbassare mai la guardia.
+Dialogue: 0,0:17:20.68,0:17:23.89,Main,Qual,0000,0000,0000,,Da quanto tempo, Frieren.
+Dialogue: 0,0:17:24.64,0:17:26.73,Main,Qual,0000,0000,0000,,Quanti anni sono passati?
+Dialogue: 0,0:17:27.06,0:17:28.31,Main,Frieren,0000,0000,0000,,Ottanta.
+Dialogue: 0,0:17:29.27,0:17:31.78,Main,Qual,0000,0000,0000,,Soltanto 80 anni?
+Dialogue: 0,0:17:32.11,0:17:34.03,Main,Frieren,0000,0000,0000,,Sono pochi solo per noi.
+Dialogue: 0,0:17:35.53,0:17:37.61,Main,Qual,0000,0000,0000,,Che ne è stato del Re Demone?
+Dialogue: 0,0:17:37.61,0:17:38.70,Main,Frieren,0000,0000,0000,,L'abbiamo ucciso.
+Dialogue: 0,0:17:39.24,0:17:40.87,Main,Qual,0000,0000,0000,,Capisco.
+Dialogue: 0,0:17:41.70,0:17:42.91,Main,Qual,0000,0000,0000,,Allora...
+Dialogue: 0,0:17:43.50,0:17:46.25,Main,Qual,0000,0000,0000,,mi sa che dovrò vendicarlo.
+Dialogue: 0,0:17:46.25,0:17:48.75,Main,Frieren,0000,0000,0000,,Fern, magia di difesa frontale.
+Dialogue: 0,0:17:49.88,0:17:51.80,Main,Qual,0000,0000,0000,,{\i1}Zoltraak{\i0}!
+Dialogue: 0,0:18:00.26,0:18:01.35,Main,Qual,0000,0000,0000,,Oh.
+Dialogue: 0,0:18:01.35,0:18:02.76,Main,Qual,0000,0000,0000,,Che sorpresa.
+Dialogue: 0,0:18:03.35,0:18:05.77,Main,Qual,0000,0000,0000,,Sei riuscita a bloccare {\i1}Zoltraak{\i0}.
+Dialogue: 0,0:18:06.81,0:18:11.15,Main,Qual,0000,0000,0000,,È una tecnica di difesa molto avanzata.
+Dialogue: 0,0:18:12.19,0:18:13.61,Main,Fern,0000,0000,0000,,Somma Frieren...
+Dialogue: 0,0:18:13.94,0:18:16.03,Main,Fern,0000,0000,0000,,Che cosa significa?
+Dialogue: 0,0:18:17.11,0:18:19.66,Main,Fern,0000,0000,0000,,Ha lanciato una semplice magia d'attacco.
+Dialogue: 0,0:18:20.37,0:18:22.20,Main,Frieren,0000,0000,0000,,Quella era {\i1}Zoltraak{\i0}.
+Dialogue: 0,0:18:22.83,0:18:25.04,Main,Frieren,0000,0000,0000,,La tecnica che lui stesso ha sviluppato,
+Dialogue: 0,0:18:25.66,0:18:27.83,Main,Frieren,0000,0000,0000,,altresì chiamata "la magia che uccide".
+Dialogue: 0,0:18:31.96,0:18:33.09,Main,Frieren,0000,0000,0000,,Qual.
+Dialogue: 0,0:18:33.46,0:18:35.88,Main,Frieren,0000,0000,0000,,La tua magia era troppo potente.
+Dialogue: 0,0:18:37.38,0:18:39.59,Main,Frieren,0000,0000,0000,,Mentre eri sigillato,
+Dialogue: 0,0:18:39.59,0:18:41.76,Main,Frieren,0000,0000,0000,,tutti i maghi del continente si sono riuniti
+Dialogue: 0,0:18:41.76,0:18:45.27,Main,Frieren,0000,0000,0000,,per studiare e analizzare {\i1}Zoltraak{\i0}.
+Dialogue: 0,0:18:46.31,0:18:47.85,Main,Frieren,0000,0000,0000,,In poche decine di anni,
+Dialogue: 0,0:18:47.85,0:18:51.65,Main,Frieren,0000,0000,0000,,fu incorporata nel sistema magico degli umani e,
+Dialogue: 0,0:18:51.65,0:18:54.11,Main,Frieren,0000,0000,0000,,a partire da una nuova tecnica difensiva,
+Dialogue: 0,0:18:54.11,0:18:56.90,Main,Frieren,0000,0000,0000,,svilupparono una potente magia di difesa.
+Dialogue: 0,0:18:58.90,0:19:02.62,Main,Frieren,0000,0000,0000,,Anche la resistenza magica\Ndegli equipaggiamenti è aumentata molto
+Dialogue: 0,0:19:02.95,0:19:06.49,Main,Frieren,0000,0000,0000,,e {\i1}Zoltraak{\i0} ha smesso\Ndi essere "la magia che uccide".
+Dialogue: 0,0:19:07.75,0:19:11.04,Main,Frieren,0000,0000,0000,,Adesso è considerata una semplice magia d'attacco.
+Dialogue: 0,0:19:11.83,0:19:13.38,Main,Qual,0000,0000,0000,,Mmm...
+Dialogue: 0,0:19:14.63,0:19:18.42,Main,Frieren,0000,0000,0000,,A quanto pare, 80 anni per gli umani\Nsono un lasso di tempo molto lungo.
+Dialogue: 0,0:19:18.76,0:19:20.13,Main,Frieren,0000,0000,0000,,Qual.
+Dialogue: 0,0:19:20.13,0:19:22.93,Main,Frieren,0000,0000,0000,,Non opporre resistenza\Ne ti ucciderò senza farti soffrire.
+Dialogue: 0,0:19:23.93,0:19:25.31,Main,Qual,0000,0000,0000,,Capisco.
+Dialogue: 0,0:19:26.06,0:19:28.18,Main,Qual,0000,0000,0000,,Adesso mi è chiaro.
+Dialogue: 0,0:19:28.39,0:19:31.19,Main,Qual,0000,0000,0000,,È strutturata per entrare in sintonia
+Dialogue: 0,0:19:31.19,0:19:34.65,Main,Qual,0000,0000,0000,,con la magia d'attacco e disperderne la potenza.
+Dialogue: 0,0:19:34.94,0:19:37.69,Main,Qual,0000,0000,0000,,Una tecnica molto complessa...
+Dialogue: 0,0:19:38.86,0:19:42.45,Main,Qual,0000,0000,0000,,che però consuma\Nuna grande quantità di potere magico.
+Dialogue: 0,0:19:42.70,0:19:45.07,Main,Frieren,0000,0000,0000,,Ha capito il punto debole della magia di difesa.
+Dialogue: 0,0:19:45.45,0:19:47.91,Main,Frieren,0000,0000,0000,,Fern, sai che contromisure adottare, vero?
+Dialogue: 0,0:19:48.66,0:19:49.83,Main,Fern,0000,0000,0000,,Sì.
+Dialogue: 0,0:19:49.83,0:19:51.79,Main,Fern,0000,0000,0000,,L'ho già visto durante l'addestramento.
+Dialogue: 0,0:19:52.33,0:19:55.08,Main,Frieren,0000,0000,0000,,Allora difendi anche me.
+Dialogue: 0,0:20:20.86,0:20:23.28,Main,Qual,0000,0000,0000,,Oh? Sei capace di volare?
+Dialogue: 0,0:20:23.28,0:20:24.61,Main,Qual,0000,0000,0000,,Intrigante!
+Dialogue: 0,0:20:25.41,0:20:26.87,Main,Frieren,0000,0000,0000,,{\i1}Zoltraak{\i0}.
+Dialogue: 0,0:20:36.29,0:20:39.00,Main,Qual,0000,0000,0000,,Frie... ren...
+Dialogue: 0,0:20:39.80,0:20:41.67,Main,Qual,0000,0000,0000,,La mia...
+Dialogue: 0,0:20:41.67,0:20:43.55,Main,Qual,0000,0000,0000,,magia...
+Dialogue: 0,0:20:55.27,0:20:57.06,Main,Paesano C,0000,0000,0000,,Oh, che sollievo!
+Dialogue: 0,0:20:57.06,0:20:59.98,Main,Paesano D,0000,0000,0000,,Grazie infinite!
+Dialogue: 0,0:20:59.98,0:21:03.40,Main,Vecchio,0000,0000,0000,,Adesso potremo vivere serenamente.
+Dialogue: 0,0:21:04.15,0:21:06.49,Main,Frieren,0000,0000,0000,,Senti, quel cappello...
+Dialogue: 0,0:21:06.91,0:21:08.28,Main,Vecchio,0000,0000,0000,,Questo?
+Dialogue: 0,0:21:09.74,0:21:13.91,Main,Vecchio,0000,0000,0000,,Nel nostro distretto,\Nin questa stagione il sole picchia molto,
+Dialogue: 0,0:21:13.91,0:21:16.00,Main,Vecchio,0000,0000,0000,,è il fido compagno di ogni agricoltore.
+Dialogue: 0,0:21:16.46,0:21:19.50,Main,Frieren,0000,0000,0000,,Mi ricorda qualcosa...
+Dialogue: 0,0:21:25.80,0:21:26.97,Main,Frieren,0000,0000,0000,,Tu...
+Dialogue: 0,0:21:26.97,0:21:29.72,Main,Frieren,0000,0000,0000,,sei il brutto moccioso\Nche mi ha sollevato la gonna.
+Dialogue: 0,0:21:33.52,0:21:36.27,Flashback,Himmel,0000,0000,0000,,Ma che fai, brutto moccioso?!
+Dialogue: 0,0:21:36.81,0:21:38.23,Flashback,Himmel,0000,0000,0000,,Ti ammazzo!
+Dialogue: 0,0:21:38.23,0:21:40.15,Flashback,Himmel,0000,0000,0000,,Volevo vederle anche io!
+Dialogue: 0,0:21:40.15,0:21:41.61,Flashback,Eisen,0000,0000,0000,,Uccidere è sbagliato.
+Dialogue: 0,0:21:41.61,0:21:43.86,Flashback,Heiter,0000,0000,0000,,Ti faccio vedere le mie.
+Dialogue: 0,0:21:49.37,0:21:51.03,Main,Frieren,0000,0000,0000,,Allora sei ancora vivo.
+Dialogue: 0,0:21:51.83,0:21:54.79,Main,Vecchio,0000,0000,0000,,E grazie a te potrò tirare avanti ancora a lungo.
+Dialogue: 0,0:21:55.62,0:22:00.08,Main,Vecchio,0000,0000,0000,,Ne è valsa la pena\Ndi fidarsi del sommo Himmel e aspettare.
+Dialogue: 0,0:22:10.14,0:22:11.76,Main,Fern,0000,0000,0000,,Somma Frieren,
+Dialogue: 0,0:22:11.76,0:22:13.51,Main,Fern,0000,0000,0000,,vi hanno ringraziata tutti.
+Dialogue: 0,0:22:13.89,0:22:15.93,Main,Frieren,0000,0000,0000,,Non è davvero a me che erano grati.
+Dialogue: 0,0:22:17.31,0:22:21.02,Main,Frieren,0000,0000,0000,,Gli abitanti del villaggio\Nsi sono fidati di Himmel.
+Dialogue: 0,0:22:22.52,0:22:24.36,Main,Fern,0000,0000,0000,,Non lo so per certo,
+Dialogue: 0,0:22:24.90,0:22:29.45,Main,Fern,0000,0000,0000,,ma credo che il sommo Himmel\Navesse fiducia in voi.
+Dialogue: 0,0:22:34.29,0:22:35.83,Main,Fern,0000,0000,0000,,Che cosa c'è?
+Dialogue: 0,0:22:36.16,0:22:37.29,Main,Frieren,0000,0000,0000,,Niente.
+Dialogue: 0,0:24:20.22,0:24:22.27,Main,Eisen,0000,0000,0000,,Perché mi dispiace.
+Dialogue: 0,0:24:20.64,0:24:23.56,Main_Overlap,Heiter,0000,0000,0000,,Perché sarebbe molto meglio così.
+Dialogue: 0,0:24:20.98,0:24:25.52,Main_Top,Frieren,0000,0000,0000,,Non era una persona molto seria.
+Dialogue: 0,0:24:22.98,0:24:25.52,Main,Fern,0000,0000,0000,,Magari l'alba dei tempi.
+Dialogue: 0,0:24:23.81,0:24:25.52,Main_Overlap,Heiter,0000,0000,0000,,Basta coi discorsi deprimenti!
+Dialogue: 0,0:24:25.52,0:24:27.11,Main_Top,Eisen,0000,0000,0000,,È successo tanto tempo fa.
+Dialogue: 0,0:24:26.15,0:24:27.86,Main,Flamme,0000,0000,0000,,La terra dove giacciono le anime,
+Dialogue: 0,0:24:27.48,0:24:29.94,ProxEpFrieren,Cartello,0000,0000,0000,,{\fad(736,0)\move(320,125,320,127)\fs19\t(\fs18)\c&H000000&\t(0,403,\c&HFFFFFF&)}Episodio 4
+Dialogue: 0,0:24:27.48,0:24:29.94,ProxEpFrieren,Cartello,0000,0000,0000,,{\fad(736,0)\move(320,235,320,233)\fs24\t(\fs23)\c&H000000&\t(0,403,\c&HFFFFFF&)}La terra dove giacciono le anime
+Dialogue: 0,0:24:27.86,0:24:29.82,Main,Flamme,0000,0000,0000,,Aureole.

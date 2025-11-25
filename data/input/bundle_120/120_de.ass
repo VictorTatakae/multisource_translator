@@ -1,0 +1,394 @@
+[Script Info]
+ScaledBorderAndShadow: yes
+Title: Deutsch
+Original Script: cr_de  [http://www.crunchyroll.com/user/cr_de]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Internal,Arial,23,&H00FFFFFF,&H000000FF,&H001E0200,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Overlap,Arial,23,&H00F3EDE3,&H000000FF,&H00362B17,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Flashback,Arial,23,&H00F7ECEB,&H000000FF,&H004D0701,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: TypePlaceholder,Arial,19,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,8,0010,0010,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:20.24,0:00:29.30,TypePlaceholder,SIGN,0000,0000,0000,,{\fnGeorgia\fsp1\fad(0,550)\pos(320,245)\c&HFFFFFF&\t(1000,4450,\c&HEEC36B&)\t(6300,7500,\c&HEAD347&)}Nach dem Ende der Reise
+Dialogue: 0,0:01:29.98,0:01:35.99,TypePlaceholder,Type,0000,0000,0000,,{\fs15\an9\c&HFFFFFF&\pos(490,41)}28 Jahre nach dem Tod\Nvom Helden Himmel.\NAn der Meeresenge Glanz\Nin den Zentralen Ländern.
+Dialogue: 0,0:01:37.32,0:01:41.78,Default,Dorfältester,0000,0000,0000,,Dies war schon immer ein\Ngefährlicher Ort für die Schifffahrt.
+Dialogue: 0,0:01:41.78,0:01:45.25,Default,Dorfältester,0000,0000,0000,,Darum wird hier alles Mögliche angespült.
+Dialogue: 0,0:01:46.00,0:01:49.96,Default,Dorfältester,0000,0000,0000,,Früher hat sich das ganze Dorf\Num das Aufräumen gekümmert, aber …
+Dialogue: 0,0:01:49.96,0:01:53.00,Default,Frieren,0000,0000,0000,,Sie haben nicht mehr genug Leute,\Nsodass der Strand verwahrlost ist.
+Dialogue: 0,0:01:53.92,0:01:56.17,Default,Dorfältester,0000,0000,0000,,Das Meer war hier einst so schön,
+Dialogue: 0,0:01:56.17,0:01:58.01,Default,Dorfältester,0000,0000,0000,,dass es geradezu durchsichtig war.
+Dialogue: 0,0:01:59.43,0:02:00.59,Default,Frieren,0000,0000,0000,,Ich weiß.
+Dialogue: 0,0:02:03.60,0:02:06.43,Default,Dorfältester,0000,0000,0000,,Was halten Sie hiervon als Belohnung?
+Dialogue: 0,0:02:09.44,0:02:12.48,Default,Frieren,0000,0000,0000,,Ein Buch von der\Ngroßen Magierin Flamme.
+Dialogue: 0,0:02:13.02,0:02:14.48,Default,Fern,0000,0000,0000,,Frieren …
+Dialogue: 0,0:02:15.23,0:02:17.57,Default,Frieren,0000,0000,0000,,Haben Sie nur dieses Magiebuch im Dorf?
+Dialogue: 0,0:02:17.82,0:02:18.78,Default,Dorfältester,0000,0000,0000,,Ja.
+Dialogue: 0,0:02:19.41,0:02:20.78,Default,Frieren,0000,0000,0000,,Ich verstehe.
+Dialogue: 0,0:02:20.78,0:02:23.24,Default,Frieren,0000,0000,0000,,Wir akzeptieren den Auftrag,\Nhier aufzuräumen.
+Dialogue: 0,0:02:27.54,0:02:30.54,Default,Fern,0000,0000,0000,,Dieses Buch ist doch\Neine Fälschung, oder?
+Dialogue: 0,0:02:30.92,0:02:33.46,Default,Frieren,0000,0000,0000,,Du hast also gelernt,\Nso wie ich es dir gesagt habe.
+Dialogue: 0,0:02:33.46,0:02:34.80,Default,Frieren,0000,0000,0000,,Das hast du gut gemacht, Fern.
+Dialogue: 0,0:02:35.55,0:02:38.47,Default,Frieren,0000,0000,0000,,Es gibt kein originales\NMagiebuch von Flamme.
+Dialogue: 0,0:02:38.47,0:02:41.14,Default,Frieren,0000,0000,0000,,Das hier ist auch nur\Neine schlechte Fälschung.
+Dialogue: 0,0:02:41.14,0:02:43.14,Default,Fern,0000,0000,0000,,Warum hast du\Nden Auftrag angenommen?
+Dialogue: 0,0:02:44.05,0:02:47.06,Default,Frieren,0000,0000,0000,,Weil diese Menschen\Noffensichtlich in Not sind.
+Dialogue: 0,0:02:47.06,0:02:49.48,Default,Fern,0000,0000,0000,,Das machst du doch nicht\Naus purer Herzensgüte.
+Dialogue: 0,0:02:50.94,0:02:52.44,Default,Frieren,0000,0000,0000,,Ja, da hast du recht.
+Dialogue: 0,0:02:52.44,0:02:54.27,Default,Frieren,0000,0000,0000,,Ich mache das für mich selbst.
+Dialogue: 0,0:02:56.94,0:02:59.99,Default,Fern,0000,0000,0000,,Das wird wohl wieder\Nein langer Aufenthalt.
+Dialogue: 0,0:03:15.00,0:03:17.80,Default,Ladeninhaber,0000,0000,0000,,Vielen Dank, dass du\Nimmer bei mir einkaufst.
+Dialogue: 0,0:03:17.80,0:03:20.17,Default,Ladeninhaber,0000,0000,0000,,Ich habe etwas als Bonus beigelegt.
+Dialogue: 0,0:03:20.17,0:03:21.88,Default,Fern,0000,0000,0000,,Vielen Dank.
+Dialogue: 0,0:03:21.88,0:03:24.22,Default,Ladeninhaber,0000,0000,0000,,Du bist schon drei Monate hier, oder?
+Dialogue: 0,0:03:24.22,0:03:26.22,Default,Ladeninhaber,0000,0000,0000,,Hast du dich im Dorf eingelebt?
+Dialogue: 0,0:03:26.22,0:03:26.97,Default,Fern,0000,0000,0000,,Ja.
+Dialogue: 0,0:03:26.97,0:03:32.02,Default,Alte Frau,0000,0000,0000,,Zu dieser Jahreszeit friert das Wasser\Nan der Küste ein. Sei also bitte vorsichtig.
+Dialogue: 0,0:03:36.23,0:03:37.90,Internal,Fern,0000,0000,0000,,Es ist bereits Winter.
+Dialogue: 0,0:03:43.20,0:03:44.62,Internal,Fern,0000,0000,0000,,Sie schläft ja noch.
+Dialogue: 0,0:03:45.87,0:03:47.62,Internal,Fern,0000,0000,0000,,Was für eine Unordnung.
+Dialogue: 0,0:03:48.16,0:03:50.70,Internal,Fern,0000,0000,0000,,Dabei habe ich gestern erst aufgeräumt.
+Dialogue: 0,0:03:52.58,0:03:55.25,Default,Fern,0000,0000,0000,,Frieren, es ist Morgen!
+Dialogue: 0,0:03:55.25,0:03:56.38,Default,Fern,0000,0000,0000,,Steh auf!
+Dialogue: 0,0:04:07.43,0:04:09.72,Default,Fern,0000,0000,0000,,Wir gehen jetzt die Küste aufräumen.
+Dialogue: 0,0:04:33.79,0:04:35.29,Default,Frieren,0000,0000,0000,,So kalt.
+Dialogue: 0,0:04:37.75,0:04:39.55,Default,Fern,0000,0000,0000,,Mir kam gerade ein Gedanke.
+Dialogue: 0,0:04:40.00,0:04:41.05,Default,Frieren,0000,0000,0000,,Was denn?
+Dialogue: 0,0:04:41.51,0:04:46.55,Default,Fern,0000,0000,0000,,Kann es sein, dass du …\Nextrem unselbstständig bist?
+Dialogue: 0,0:04:46.93,0:04:49.85,Default,Fern,0000,0000,0000,,Ich muss dich jeden morgen aufwecken,
+Dialogue: 0,0:04:49.85,0:04:52.18,Default,Fern,0000,0000,0000,,dir Essen machen und dich anziehen.
+Dialogue: 0,0:04:52.89,0:04:56.06,Default,Fern,0000,0000,0000,,Damit bin ich praktisch\Nwie deine Mutter.
+Dialogue: 0,0:04:56.06,0:04:58.61,Default,Frieren,0000,0000,0000,,Ich schaffe das auch alleine.
+Dialogue: 0,0:04:58.61,0:05:01.98,Default,Fern,0000,0000,0000,,Aber dann würdest du\Nbis zum Mittag schlafen, oder?
+Dialogue: 0,0:05:01.98,0:05:02.94,Default,Frieren,0000,0000,0000,,Ja.
+Dialogue: 0,0:05:02.94,0:05:06.53,Default,Fern,0000,0000,0000,,Ich habe bereits aufgegeben,\Ndass du dich noch änderst.
+Dialogue: 0,0:05:06.91,0:05:08.16,Default,Frieren,0000,0000,0000,,Tut mir ja leid.
+Dialogue: 0,0:05:08.82,0:05:12.37,Default,Fern,0000,0000,0000,,Wie lief das damals eigentlich bei\Ndeiner Reise in der Heldengruppe?
+Dialogue: 0,0:05:12.37,0:05:15.41,Default,Fern,0000,0000,0000,,Da gab es doch niemanden,\Nder sich um dich gekümmert hat, oder?
+Dialogue: 0,0:05:15.41,0:05:17.54,Default,Frieren,0000,0000,0000,,Ich habe ständig verschlafen.
+Dialogue: 0,0:05:18.13,0:05:20.79,Default,Fern,0000,0000,0000,,Haben die nie mit dir geschimpft?
+Dialogue: 0,0:05:20.79,0:05:23.63,Default,Frieren,0000,0000,0000,,Doch, haben sie.\NAber nur ein einziges Mal.
+Dialogue: 0,0:05:24.01,0:05:25.80,Default,Fern,0000,0000,0000,,Nur ein einziges Mal?
+Dialogue: 0,0:05:26.22,0:05:28.97,Default,Fern,0000,0000,0000,,Deine Gefährten waren\Nsehr nachsichtig, nicht wahr?
+Dialogue: 0,0:05:28.97,0:05:30.80,Default,Frieren,0000,0000,0000,,Sie waren echt anders gepolt.
+Dialogue: 0,0:05:31.35,0:05:34.48,Default,Frieren,0000,0000,0000,,Lediglich Heiter hat manchmal\Nmit der Zunge geschnalzt.
+Dialogue: 0,0:05:34.93,0:05:35.85,Flashback,Frieren,0000,0000,0000,,Tut mir leid.
+Dialogue: 0,0:05:36.48,0:05:37.31,Flashback,Eisen,0000,0000,0000,,Hey.
+Dialogue: 0,0:05:37.31,0:05:39.44,Flashback,Himmel,0000,0000,0000,,{\fad(0,325)}Ich verstehe, wie du dich fühlst, aber …
+Dialogue: 0,0:05:39.52,0:05:42.57,Default,Fern,0000,0000,0000,,Klingt so, als wären sie\Ndoch wütend gewesen.
+Dialogue: 0,0:05:55.29,0:05:57.71,Default,Dorfältester,0000,0000,0000,,Wie kommen Sie mit\Ndem Aufräumen voran?
+Dialogue: 0,0:05:58.71,0:06:01.21,Default,Frieren,0000,0000,0000,,Es fehlt nur noch ungefähr ein Drittel.
+Dialogue: 0,0:06:01.79,0:06:04.92,Default,Dorfältester,0000,0000,0000,,Glauben Sie, dass Sie es\Nbis zum Neujahrsfest schaffen?
+Dialogue: 0,0:06:04.92,0:06:06.34,Default,Frieren,0000,0000,0000,,Ja, so gerade eben.
+Dialogue: 0,0:06:06.72,0:06:09.05,Default,Dorfältester,0000,0000,0000,,Wenn das so ist,\Ndann würde ich mich sehr freuen,
+Dialogue: 0,0:06:09.05,0:06:13.35,Default,Dorfältester,0000,0000,0000,,wenn Sie dieses Mal beim Sonnenaufgang\Ndabei sein könnten, Frieren.
+Dialogue: 0,0:06:21.19,0:06:23.61,Default,Fern,0000,0000,0000,,Was hat unser Aufräumen der Küste …
+Dialogue: 0,0:06:24.07,0:06:27.07,Default,Fern,0000,0000,0000,,mit dem Neujahrsfest zu tun?
+Dialogue: 0,0:06:27.07,0:06:31.62,Default,Frieren,0000,0000,0000,,In diesem Dorf ist es Brauch, sich am Tag des\NNeujahrsfests den Sonnenaufgang anzusehen.
+Dialogue: 0,0:06:31.62,0:06:35.45,Default,Frieren,0000,0000,0000,,Die Reflexion des Sonnenlichts\Nim klaren Meerwasser
+Dialogue: 0,0:06:35.45,0:06:37.50,Default,Frieren,0000,0000,0000,,soll besonders schön sein.
+Dialogue: 0,0:06:38.25,0:06:40.50,Default,Fern,0000,0000,0000,,Hast du das etwa\Nnoch nie gesehen, Frieren?
+Dialogue: 0,0:06:41.17,0:06:43.13,Default,Frieren,0000,0000,0000,,Glaubst du, ich könnte\Nso früh aufstehen?
+Dialogue: 0,0:06:43.75,0:06:45.63,Default,Fern,0000,0000,0000,,Da ist was dran.
+Dialogue: 0,0:06:46.26,0:06:49.22,Default,Frieren,0000,0000,0000,,Beeilen wir uns.\NWir haben nicht mehr viel Zeit.
+Dialogue: 0,0:07:29.63,0:07:32.38,Default,Fern,0000,0000,0000,,Die Wasserqualität\Nist auch wieder besser.
+Dialogue: 0,0:07:32.38,0:07:35.51,Default,Frieren,0000,0000,0000,,Wir haben es noch so eben\Neinen Tag vorher geschafft.
+Dialogue: 0,0:07:35.51,0:07:37.85,Default,Fern,0000,0000,0000,,Die Küste ist nicht mehr wiederzuerkennen.
+Dialogue: 0,0:07:38.89,0:07:42.02,Default,Dorfältester,0000,0000,0000,,Sie waren uns eine große Hilfe, Frieren.
+Dialogue: 0,0:07:42.02,0:07:45.36,Default,Dorfältester,0000,0000,0000,,Sie nehmen doch bestimmt\Nauch am Neujahrsfest teil, oder?
+Dialogue: 0,0:07:45.36,0:07:46.15,Default,Frieren,0000,0000,0000,,Ja.
+Dialogue: 0,0:07:46.44,0:07:48.40,Default,Dorfältester,0000,0000,0000,,Ich freue mich schon darauf.
+Dialogue: 0,0:07:49.57,0:07:52.20,Default,Fern,0000,0000,0000,,Bist du noch bei Sinnen, Frieren?
+Dialogue: 0,0:07:52.20,0:07:54.66,Default,Fern,0000,0000,0000,,Du müsstest vor\NSonnenaufgang aufstehen.
+Dialogue: 0,0:07:54.66,0:07:56.33,Default,Fern,0000,0000,0000,,Das schaffst du nie.
+Dialogue: 0,0:07:56.78,0:07:59.04,Default,Frieren,0000,0000,0000,,Wenn ich die Nacht durchmache,\Nwird das schon.
+Dialogue: 0,0:07:59.50,0:08:01.91,Default,Fern,0000,0000,0000,,Willst du so dringend\Nden Sonnenaufgang sehen?
+Dialogue: 0,0:08:02.50,0:08:04.88,Default,Frieren,0000,0000,0000,,Ehrlich gesagt\Nhabe ich kein Interesse.
+Dialogue: 0,0:08:04.88,0:08:06.92,Default,Frieren,0000,0000,0000,,Darum möchte ich\Nmich vergewissern.
+Dialogue: 0,0:08:08.00,0:08:09.76,Default,Fern,0000,0000,0000,,Das verstehe ich nicht so recht.
+Dialogue: 0,0:08:10.26,0:08:11.42,Default,Frieren,0000,0000,0000,,Das dachte ich mir.
+Dialogue: 0,0:08:19.56,0:08:23.19,Flashback,Himmel,0000,0000,0000,,Warum bist du nicht zum\NNeujahrsfest gekommen, Frieren?
+Dialogue: 0,0:08:23.69,0:08:27.23,Flashback,Himmel,0000,0000,0000,,Heiter war sogar so schockiert,\Ndass er bettlägerig wurde.
+Dialogue: 0,0:08:27.23,0:08:28.44,Flashback,Himmel,0000,0000,0000,,Der Ärmste.
+Dialogue: 0,0:08:28.44,0:08:31.78,Flashback,Eisen,0000,0000,0000,,Er ist nur fix und fertig,\Nweil er zu viel gesoffen hat.
+Dialogue: 0,0:08:32.32,0:08:35.07,Flashback,Frieren,0000,0000,0000,,Ihr konntet doch alle hingehen.\NWo ist das Problem?
+Dialogue: 0,0:08:35.61,0:08:39.41,Flashback,Himmel,0000,0000,0000,,Weißt du, wir wollten eigentlich,\Ndass auch du deinen Spaß daran hast.
+Dialogue: 0,0:08:39.41,0:08:44.21,Flashback,Frieren,0000,0000,0000,,War doch nur ein Sonnenaufgang.\NDas hätte mir kaum Spaß gemacht.
+Dialogue: 0,0:08:44.21,0:08:46.54,Flashback,Himmel,0000,0000,0000,,Doch, du hättest Spaß daran gehabt.
+Dialogue: 0,0:08:46.54,0:08:47.54,Flashback,Frieren,0000,0000,0000,,Wieso?
+Dialogue: 0,0:08:48.67,0:08:50.92,Flashback,Himmel,0000,0000,0000,,Weil du nun einmal\Nso eine Person bist.
+Dialogue: 0,0:08:54.84,0:08:56.13,Default,Fern,0000,0000,0000,,Sie schläft.
+Dialogue: 0,0:08:57.84,0:08:59.10,Default,Fern,0000,0000,0000,,Sie schläft!
+Dialogue: 0,0:08:59.10,0:09:03.10,Default,Fern,0000,0000,0000,,Frieren, wach bitte auf!\NDu verpasst sonst das Neujahrsfest!
+Dialogue: 0,0:09:03.10,0:09:04.73,Default,Frieren,0000,0000,0000,,Mama …
+Dialogue: 0,0:09:04.73,0:09:06.85,Default,Fern,0000,0000,0000,,Wen nennst du hier deine Mutter?
+Dialogue: 0,0:09:08.90,0:09:11.44,Default,Fern,0000,0000,0000,,Warum mache ich das eigentlich?
+Dialogue: 0,0:09:14.11,0:09:16.99,Default,Frieren,0000,0000,0000,,Danke, Fern.
+Dialogue: 0,0:09:30.21,0:09:32.63,Internal,Frieren,0000,0000,0000,,Der Anblick ist in der Tat schön.
+Dialogue: 0,0:09:32.63,0:09:35.47,Internal,Frieren,0000,0000,0000,,Aber auch nicht so schön,\Ndass man dafür früh aufstehen muss.
+Dialogue: 0,0:09:36.30,0:09:39.14,Internal,Frieren,0000,0000,0000,,Himmel hat mich doch nicht verstanden.
+Dialogue: 0,0:09:40.30,0:09:42.14,Default,Frieren,0000,0000,0000,,Fern, ich gehe zurück und schlafe wei…
+Dialogue: 0,0:09:43.47,0:09:45.31,Default,Fern,0000,0000,0000,,Frieren …
+Dialogue: 0,0:09:45.31,0:09:47.06,Default,Fern,0000,0000,0000,,Es ist wirklich schön, nicht wahr?
+Dialogue: 0,0:09:48.56,0:09:50.19,Default,Frieren,0000,0000,0000,,Meinst du?
+Dialogue: 0,0:09:51.19,0:09:52.77,Default,Frieren,0000,0000,0000,,Ist doch nur ein Sonnenaufgang.
+Dialogue: 0,0:09:54.82,0:09:58.41,Default,Fern,0000,0000,0000,,Aber du scheinst zumindest\Nein bisschen Spaß zu haben.
+Dialogue: 0,0:09:58.41,0:10:01.91,Default,Frieren,0000,0000,0000,,Das … ist doch nur,\Nweil du gelächelt hast.
+Dialogue: 0,0:10:10.50,0:10:14.67,Default,Frieren,0000,0000,0000,,Alleine hätte ich mir diesen\NSonnenaufgang nicht ansehen können.
+Dialogue: 0,0:10:14.67,0:10:16.30,Default,Fern,0000,0000,0000,,Das kannst du laut sagen.
+Dialogue: 0,0:10:16.30,0:10:19.68,Default,Fern,0000,0000,0000,,Alleine wärst du nämlich\Nnicht aus dem Bett gekommen.
+Dialogue: 0,0:10:20.89,0:10:23.89,TypePlaceholder,Type,0000,0000,0000,,{\fnGeorgia\an3\c&HFFFFFF&\pos(560,280)}Episode 4   Wo die Seelen ruhen
+Dialogue: 0,0:10:25.60,0:10:27.39,Flashback,Heiter,0000,0000,0000,,Ruht hier deine Familie?
+Dialogue: 0,0:10:27.39,0:10:29.48,Flashback,Eisen,0000,0000,0000,,Das ist schon lange her.
+Dialogue: 0,0:10:29.48,0:10:32.98,Flashback,Eisen,0000,0000,0000,,Mein Dorf wurde einst\Nvon Monstern überfallen.
+Dialogue: 0,0:10:36.15,0:10:37.90,Flashback,Eisen,0000,0000,0000,,Was machst du da?
+Dialogue: 0,0:10:38.45,0:10:39.95,Flashback,Heiter,0000,0000,0000,,Ich bete.
+Dialogue: 0,0:10:39.95,0:10:42.91,Flashback,Eisen,0000,0000,0000,,Wenn eine Person stirbt,\Nkehrt sie ins Nichts zurück.
+Dialogue: 0,0:10:42.91,0:10:44.91,Flashback,Heiter,0000,0000,0000,,Sie geht ins Paradies.
+Dialogue: 0,0:10:45.49,0:10:50.33,Flashback,Frieren,0000,0000,0000,,Bis vor einigen Tausend Jahren herrschte der\NGedanke vor, dass sie ins Nichts zurückkehren.
+Dialogue: 0,0:10:50.33,0:10:52.75,Flashback,Frieren,0000,0000,0000,,Zwerge legen Wert auf Traditionen.
+Dialogue: 0,0:10:53.25,0:10:56.59,Flashback,Frieren,0000,0000,0000,,Wobei ich auch an der Existenz\Nvom Paradies zweifle.
+Dialogue: 0,0:10:56.59,0:11:01.84,Flashback,Frieren,0000,0000,0000,,Mit der gegenwärtigen Magie der Menschen lässt\Nsich die Seele nach dem Tod nicht beobachten,
+Dialogue: 0,0:11:01.84,0:11:04.26,Flashback,Frieren,0000,0000,0000,,weshalb das Paradies nicht beweisbar ist.
+Dialogue: 0,0:11:04.26,0:11:06.89,Flashback,Himmel,0000,0000,0000,,Mir ist es eigentlich egal,\Nwas davon zutrifft.
+Dialogue: 0,0:11:07.22,0:11:11.90,Flashback,Heiter,0000,0000,0000,,So ist es. Mir ist es auch egal,\Nob das Paradies wirklich existiert oder nicht.
+Dialogue: 0,0:11:11.90,0:11:15.77,Flashback,Himmel,0000,0000,0000,,Darfst du als Kleriker so etwa sagen?\NDu Scheinheiliger.
+Dialogue: 0,0:11:15.77,0:11:21.11,Flashback,Heiter,0000,0000,0000,,Aber selbst, wenn es nicht existieren sollte,\Nhat es trotzdem seine Daseinsberechtigung.
+Dialogue: 0,0:11:21.11,0:11:22.53,Flashback,Eisen,0000,0000,0000,,Warum?
+Dialogue: 0,0:11:22.86,0:11:25.95,Flashback,Heiter,0000,0000,0000,,Weil das für die Leute besser ist.
+Dialogue: 0,0:11:26.54,0:11:29.41,Flashback,Heiter,0000,0000,0000,,Für die Leute, die sich so\Nin ihrem Leben abstrampeln,
+Dialogue: 0,0:11:29.41,0:11:31.75,Flashback,Heiter,0000,0000,0000,,wäre es furchtbar, wenn es\Nam Ende nur das Nichts gäbe.
+Dialogue: 0,0:11:32.71,0:11:34.54,Flashback,Heiter,0000,0000,0000,,Darum halte ich es für besser,
+Dialogue: 0,0:11:34.54,0:11:39.01,Flashback,Heiter,0000,0000,0000,,wenn man daran glaubt, im Paradies\Nein wunderbares Leben führen zu können.
+Dialogue: 0,0:11:43.72,0:11:45.51,Flashback,Himmel,0000,0000,0000,,Das wäre wirklich besser.
+Dialogue: 0,0:11:46.05,0:11:47.14,Flashback,Himmel,0000,0000,0000,,Beten wir.
+Dialogue: 0,0:11:47.89,0:11:48.77,Flashback,Eisen,0000,0000,0000,,Ja.
+Dialogue: 0,0:11:55.36,0:12:01.57,TypePlaceholder,Type,0000,0000,0000,,{\fad(675,750)\fs15\an9\c&HFFFFFF&\pos(589,145)}28 Jahre nach dem Tod\Nvom Helden Himmel.\NDie Region Brett\Nin den Zentralen Ländern.
+Dialogue: 0,0:12:04.53,0:12:06.87,Default,Frieren,0000,0000,0000,,Eisen, ich bin zu Besuch gekommen.
+Dialogue: 0,0:12:07.66,0:12:11.04,Default,Eisen,0000,0000,0000,,Du benimmst dich,\Nals wären nicht 30 Jahre vergangen.
+Dialogue: 0,0:12:11.66,0:12:13.67,Default,Frieren,0000,0000,0000,,30 Jahre sind doch nichts.
+Dialogue: 0,0:12:16.13,0:12:17.50,Default,Eisen,0000,0000,0000,,Ja, stimmt.
+Dialogue: 0,0:12:18.96,0:12:22.42,Default,Eisen,0000,0000,0000,,Ich hätte nicht gedacht, dass du\Neinen Lehrling aufnehmen würdest.
+Dialogue: 0,0:12:23.88,0:12:27.55,Default,Frieren,0000,0000,0000,,Eisen, gibt es etwas,\Nbei dem du meine Hilfe brauchst?
+Dialogue: 0,0:12:28.10,0:12:34.02,Default,Eisen,0000,0000,0000,,Frieren, das Gleiche sollst du\Nauch zu Heiter gesagt haben.
+Dialogue: 0,0:12:34.02,0:12:36.19,Default,Eisen,0000,0000,0000,,Es ist noch zu früh,\Ndass ich ins Gras beiße.
+Dialogue: 0,0:12:36.73,0:12:38.32,Default,Frieren,0000,0000,0000,,Woher weißt du davon?
+Dialogue: 0,0:12:38.98,0:12:41.19,Default,Eisen,0000,0000,0000,,Wir standen im Briefkontakt zueinander.
+Dialogue: 0,0:12:41.19,0:12:43.57,Default,Frieren,0000,0000,0000,,Du bist pflichtbewusster, als du aussiehst.
+Dialogue: 0,0:12:43.90,0:12:47.03,Default,Eisen,0000,0000,0000,,Und du bist viel zu unverblümt.
+Dialogue: 0,0:12:47.03,0:12:50.87,Default,Frieren,0000,0000,0000,,Also, gibt es etwas,\Nbei dem du Hilfe brauchst?
+Dialogue: 0,0:12:54.33,0:12:55.83,Default,Frieren,0000,0000,0000,,Die Voll-Senke.
+Dialogue: 0,0:12:56.12,0:12:57.63,Default,Frieren,0000,0000,0000,,Lang ist’s her.
+Dialogue: 0,0:12:58.17,0:12:59.84,Default,Eisen,0000,0000,0000,,Dann warst du schon einmal hier?
+Dialogue: 0,0:12:59.84,0:13:01.09,Default,Frieren,0000,0000,0000,,Ja, vor langer Zeit.
+Dialogue: 0,0:13:01.71,0:13:03.80,Default,Eisen,0000,0000,0000,,Sie hat tatsächlich\N„vor langer Zeit“ gesagt.
+Dialogue: 0,0:13:03.80,0:13:05.59,Default,Eisen,0000,0000,0000,,Wie lange ist das wohl schon her?
+Dialogue: 0,0:13:06.89,0:13:08.76,Default,Fern,0000,0000,0000,,Ob sie von der Urzeit redet?
+Dialogue: 0,0:13:08.76,0:13:11.47,Default,Frieren,0000,0000,0000,,So lange lebe ich\Nnun auch wieder nicht.
+Dialogue: 0,0:13:13.81,0:13:16.73,Default,Frieren,0000,0000,0000,,Und wonach suchst du?
+Dialogue: 0,0:13:16.73,0:13:19.98,Default,Eisen,0000,0000,0000,,Nach den Aufzeichnungen\Nvon Flamme, der großen Magierin.
+Dialogue: 0,0:13:20.65,0:13:21.90,Default,Frieren,0000,0000,0000,,Hm …
+Dialogue: 0,0:13:21.90,0:13:23.74,Default,Frieren,0000,0000,0000,,Soll mir recht sein.
+Dialogue: 0,0:13:23.74,0:13:26.49,Default,Frieren,0000,0000,0000,,Die Bücher von Flamme\Nsind aber alles Fälschungen.
+Dialogue: 0,0:13:26.82,0:13:28.49,Default,Eisen,0000,0000,0000,,Ich habe aber einen Anhaltspunkt.
+Dialogue: 0,0:13:28.95,0:13:33.62,Default,Eisen,0000,0000,0000,,Heiter hat die in der Heiligen Stadt\Nhinterlassenen Schriftstücke von Flamme
+Dialogue: 0,0:13:33.62,0:13:36.12,Default,Eisen,0000,0000,0000,,zusammengetragen\Nund den Ort ermittelt.
+Dialogue: 0,0:13:36.50,0:13:40.29,Default,Eisen,0000,0000,0000,,Die wahren Aufzeichnungen von Flamme\Nbefinden sich irgendwo in der Voll-Senke.
+Dialogue: 0,0:13:41.17,0:13:44.63,Default,Eisen,0000,0000,0000,,Frieren, du solltest\Netwas darüber wissen.
+Dialogue: 0,0:13:45.59,0:13:49.64,Default,Frieren,0000,0000,0000,,Dieser Scheinheilige hat\Nalso so viel herausgefunden.
+Dialogue: 0,0:13:50.60,0:13:54.56,Default,Frieren,0000,0000,0000,,Einverstanden. Dann suchen wir\Nzuerst nach einem großen Baum.
+Dialogue: 0,0:13:54.56,0:13:56.73,Default,Eisen,0000,0000,0000,,Nach einem großen Baum?
+Dialogue: 0,0:13:56.73,0:14:00.19,Default,Eisen,0000,0000,0000,,Das ist ja lächerlich.\NDavon gibt es hier extrem viele.
+Dialogue: 0,0:14:00.73,0:14:04.32,Default,Eisen,0000,0000,0000,,Aber du hast ja jede Menge Zeit.
+Dialogue: 0,0:14:04.32,0:14:05.49,Default,Frieren,0000,0000,0000,,Ja, stimmt.
+Dialogue: 0,0:14:06.03,0:14:09.32,Default,Frieren,0000,0000,0000,,Aber Fern würde das nicht mögen.\NDarum will ich es schnell erledigen.
+Dialogue: 0,0:14:12.95,0:14:15.45,Default,Fern,0000,0000,0000,,Wir sollten möglichst effizient suchen.
+Dialogue: 0,0:14:18.08,0:14:19.50,Default,Eisen,0000,0000,0000,,Du hast dich verändert.
+Dialogue: 0,0:14:20.54,0:14:25.05,Default,Eisen,0000,0000,0000,,Früher hast du dir nie Gedanken\Num die Zeit der Menschen gemacht.
+Dialogue: 0,0:14:25.05,0:14:27.88,Default,Frieren,0000,0000,0000,,Fern ist halt furchteinflößend,\Nwenn sie wütend wird.
+Dialogue: 0,0:14:29.18,0:14:30.47,Default,Eisen,0000,0000,0000,,Ach so.
+Dialogue: 0,0:14:30.47,0:14:31.89,Default,Eisen,0000,0000,0000,,Ich werde achtgeben.
+Dialogue: 0,0:15:05.63,0:15:06.80,Default,Fern,0000,0000,0000,,Frieren.
+Dialogue: 0,0:15:07.51,0:15:11.18,Default,Fern,0000,0000,0000,,Im Westen ist ein großer Baum,\Nder auf einer Ruine gewachsen ist.
+Dialogue: 0,0:15:12.01,0:15:13.01,Default,Fern,0000,0000,0000,,Hier entlang.
+Dialogue: 0,0:15:13.76,0:15:14.93,Default,Frieren,0000,0000,0000,,Verstanden.
+Dialogue: 0,0:15:18.02,0:15:18.52,Default,Frieren,0000,0000,0000,,Sag mal, …
+Dialogue: 0,0:15:19.27,0:15:22.52,Default,Frieren,0000,0000,0000,,warum suchst du eigentlich\Nnach Flammes Aufzeichnungen?
+Dialogue: 0,0:15:23.61,0:15:25.86,Default,Eisen,0000,0000,0000,,Weil ihr mir leidtut.
+Dialogue: 0,0:15:26.23,0:15:27.15,Default,Frieren,0000,0000,0000,,Hä?
+Dialogue: 0,0:15:27.61,0:15:31.78,Default,Eisen,0000,0000,0000,,Du und Himmel,\Nihr habt mir leidgetan.
+Dialogue: 0,0:15:32.61,0:15:34.74,Default,Eisen,0000,0000,0000,,An jenem Tag vor 30 Jahren
+Dialogue: 0,0:15:34.74,0:15:38.79,Default,Eisen,0000,0000,0000,,hast du gesagt, dass du Himmel\Ngerne besser kennengelernt hättest.
+Dialogue: 0,0:15:39.29,0:15:41.54,Default,Eisen,0000,0000,0000,,Diese Worte hättest du
+Dialogue: 0,0:15:41.54,0:15:44.04,Default,Eisen,0000,0000,0000,,direkt an Himmel richten sollen.
+Dialogue: 0,0:15:45.46,0:15:48.51,Default,Eisen,0000,0000,0000,,In den Aufzeichnungen\Nder großen Magierin Flamme
+Dialogue: 0,0:15:48.51,0:15:52.93,Default,Eisen,0000,0000,0000,,sollen angeblich Gespräche, die sie\Nmit den Toten geführt hat, drinstehen.
+Dialogue: 0,0:15:52.93,0:15:55.18,Default,Frieren,0000,0000,0000,,Das ist nur ein Märchen.
+Dialogue: 0,0:15:55.18,0:15:58.18,Default,Frieren,0000,0000,0000,,Außerdem möchte ich ihm\Njetzt nicht mehr begegnen.
+Dialogue: 0,0:15:58.47,0:16:02.44,Default,Eisen,0000,0000,0000,,Jeder Zauber hat mal\Nals ein Märchen angefangen.
+Dialogue: 0,0:16:02.44,0:16:05.73,Default,Eisen,0000,0000,0000,,Außerdem willst du doch\Nmehr über Himmel erfahren, oder?
+Dialogue: 0,0:16:06.69,0:16:09.57,Default,Eisen,0000,0000,0000,,Darum habe ich mit Heiter\Ndarüber gesprochen.
+Dialogue: 0,0:16:09.57,0:16:13.07,Default,Eisen,0000,0000,0000,,Weil du das mit Sicherheit bereust, …
+Dialogue: 0,0:16:13.78,0:16:15.99,Default,Eisen,0000,0000,0000,,wollte ich dir helfen.
+Dialogue: 0,0:16:24.87,0:16:30.34,Default,Fern,0000,0000,0000,,Frieren, der große Baum und die Ruinen werden\Nvon einer mächtigen Barriere beschützt.
+Dialogue: 0,0:16:33.22,0:16:35.97,Default,Frieren,0000,0000,0000,,Obwohl das ganze\Nschon tausend Jahre her ist,
+Dialogue: 0,0:16:35.97,0:16:39.39,Default,Frieren,0000,0000,0000,,spiele ich meiner Meisterin\Nimmer noch in die Hände.
+Dialogue: 0,0:16:41.68,0:16:43.56,Flashback,Frieren,0000,0000,0000,,Das ist aber kein verlässlicher Wächter.
+Dialogue: 0,0:16:44.27,0:16:45.90,Flashback,Flamme,0000,0000,0000,,Das stimmt nicht.
+Dialogue: 0,0:16:47.69,0:16:49.44,Flashback,Flamme,0000,0000,0000,,Sobald er herangewachsen ist,
+Dialogue: 0,0:16:49.44,0:16:52.61,Flashback,Flamme,0000,0000,0000,,wird er diesen Ort selbst\Nfür tausend Jahre beschützen.
+Dialogue: 0,0:16:53.07,0:16:55.66,Flashback,Frieren,0000,0000,0000,,Bis dahin bist du aber\Nschon längst verstorben.
+Dialogue: 0,0:16:57.24,0:16:58.95,Flashback,Flamme,0000,0000,0000,,Du jedoch nicht.
+Dialogue: 0,0:16:59.33,0:17:02.58,Flashback,Flamme,0000,0000,0000,,Du wirst irgendwann\Neinen großen Fehler begehen
+Dialogue: 0,0:17:02.58,0:17:05.25,Flashback,Flamme,0000,0000,0000,,und dann mehr über\Ndie Menschen erfahren wollen.
+Dialogue: 0,0:17:05.58,0:17:07.83,Flashback,Frieren,0000,0000,0000,,Willst du, dass ich mehr über dich lerne?
+Dialogue: 0,0:17:07.83,0:17:09.00,Flashback,Frieren,0000,0000,0000,,Bist du geltungssüchtig?
+Dialogue: 0,0:17:09.00,0:17:10.55,Flashback,Flamme,0000,0000,0000,,Das ist es nicht.
+Dialogue: 0,0:17:10.88,0:17:13.97,Flashback,Flamme,0000,0000,0000,,Ich sage dir nur, dass du dann\Nhierher zurückkehren sollst.
+Dialogue: 0,0:17:14.72,0:17:16.51,Flashback,Flamme,0000,0000,0000,,Ich werde dir helfen.
+Dialogue: 0,0:17:16.51,0:17:18.51,Flashback,Flamme,0000,0000,0000,,Ich, die große Magierin
+Dialogue: 0,0:17:18.51,0:17:20.01,Flashback,Flamme,0000,0000,0000,,Flamme.
+Dialogue: 0,0:17:34.90,0:17:37.28,Default,Fern,0000,0000,0000,,Sind das Flammes Aufzeichnungen?
+Dialogue: 0,0:17:38.70,0:17:40.78,Default,Fern,0000,0000,0000,,Handelt es sich dabei um das Original?
+Dialogue: 0,0:17:40.78,0:17:42.24,Default,Frieren,0000,0000,0000,,Ja, das ist es.
+Dialogue: 0,0:17:42.62,0:17:44.70,Default,Fern,0000,0000,0000,,Woher weißt du das?
+Dialogue: 0,0:17:44.70,0:17:47.96,Default,Eisen,0000,0000,0000,,Frieren war Flammes beste Schülerin.
+Dialogue: 0,0:17:48.54,0:17:50.71,Default,Fern,0000,0000,0000,,Die große Magierin Flamme taucht
+Dialogue: 0,0:17:50.71,0:17:54.21,Default,Fern,0000,0000,0000,,in dem Buch über Magiegeschichte auf\Nund soll eine alte Heldin gewesen sein.
+Dialogue: 0,0:17:54.88,0:17:57.76,Default,Fern,0000,0000,0000,,Sie hat also wirklich\Nschon vor Urzeiten gelebt.
+Dialogue: 0,0:17:58.22,0:18:01.76,Default,Eisen,0000,0000,0000,,Steht da etwas über\NGespräche mit den Toten?
+Dialogue: 0,0:18:01.76,0:18:04.77,Default,Frieren,0000,0000,0000,,Die richtige Seite war freundlicherweise\Nschon aufgeschlagen.
+Dialogue: 0,0:18:05.68,0:18:10.02,Internal,Frieren,0000,0000,0000,,Wusste sie schon vor tausend Jahren,\Ndass ich wieder hierherkommen würde?
+Dialogue: 0,0:18:10.65,0:18:13.11,Internal,Frieren,0000,0000,0000,,Was für eine unverschämte Frau.
+Dialogue: 0,0:18:14.23,0:18:17.03,Default,Frieren; Flamme,0000,0000,0000,,{\t(1000,2400,\c&HF7ECEB&\3c&H4D0701&)}„Ich erreichte die nordöstlichste Spitze\Ndes Kontinents.
+Dialogue: 0,0:18:17.49,0:18:21.57,Flashback,Flamme,0000,0000,0000,,Dort lag Aureol, der Ort,\Nden die Menschen dieser Welt
+Dialogue: 0,0:18:21.57,0:18:23.28,Flashback,Flamme,0000,0000,0000,,als das Paradies betrachten.
+Dialogue: 0,0:18:23.28,0:18:25.62,Flashback,Flamme,0000,0000,0000,,Hier ruhen der Seelen viele.
+Dialogue: 0,0:18:26.12,0:18:29.33,Flashback,Flamme,0000,0000,0000,,Und auch ich konnte\Nmit den Kameraden sprechen,
+Dialogue: 0,0:18:29.33,0:18:32.67,Flashback,Flamme,0000,0000,0000,,mit denen ich einst\NSeit an Seit gekämpft hatte.
+Dialogue: 0,0:18:34.71,0:18:37.09,Flashback,Flamme,0000,0000,0000,,Diese Entdeckung des Jahrhunderts
+Dialogue: 0,0:18:37.09,0:18:40.93,Flashback,Frieren; Flamme,0000,0000,0000,,{\c&HF7ECEB&\3c&H4D0701&\t(300,1440,\c&HFFFFFF&\3c&H000000&)}wird die Erforschung der Seelen\Nauf dramatische Weise voranbringen.“
+Dialogue: 0,0:18:42.72,0:18:44.85,Default,Fern,0000,0000,0000,,Ob das der Wahrheit entspricht?
+Dialogue: 0,0:18:44.85,0:18:48.23,Default,Frieren,0000,0000,0000,,Das weiß ich nicht.\NSie war eine unvernünftige Person.
+Dialogue: 0,0:18:48.64,0:18:50.19,Default,Eisen,0000,0000,0000,,Das Paradies existiert.
+Dialogue: 0,0:18:50.73,0:18:53.69,Default,Eisen,0000,0000,0000,,Denn daran zu glauben,\Nwäre besser für dich.
+Dialogue: 0,0:18:55.07,0:18:56.44,Default,Frieren,0000,0000,0000,,Du hast recht.
+Dialogue: 0,0:18:56.90,0:18:59.07,Default,Frieren,0000,0000,0000,,Vielleicht sollte ich mal daran glauben.
+Dialogue: 0,0:19:00.32,0:19:03.66,Default,Fern,0000,0000,0000,,Wo genau befindet sich\Ndenn dieser Ort?
+Dialogue: 0,0:19:03.66,0:19:05.12,Default,Frieren,0000,0000,0000,,Lass mich mal sehen.
+Dialogue: 0,0:19:06.04,0:19:07.62,Default,Frieren,0000,0000,0000,,Im Norden des Kontinents …
+Dialogue: 0,0:19:08.04,0:19:09.08,Default,Frieren,0000,0000,0000,,bei Ende.
+Dialogue: 0,0:19:09.79,0:19:11.08,Default,Fern,0000,0000,0000,,Ende?
+Dialogue: 0,0:19:11.08,0:19:12.08,Default,Frieren,0000,0000,0000,,Ja, genau.
+Dialogue: 0,0:19:13.75,0:19:16.25,Default,Frieren,0000,0000,0000,,Dort liegt jetzt das Schloss\Ndes Dämonenkönigs.
+Dialogue: 0,0:19:18.55,0:19:20.38,Default,Fern,0000,0000,0000,,Warum befindet sich Aureol dort?
+Dialogue: 0,0:19:21.26,0:19:22.39,Default,Eisen,0000,0000,0000,,Frieren …
+Dialogue: 0,0:19:22.97,0:19:27.14,Default,Eisen,0000,0000,0000,,Mach dich auf die Suche nach Aureol\Nund sprich mit Himmel.
+Dialogue: 0,0:19:29.64,0:19:31.98,Default,Eisen,0000,0000,0000,,Du wolltest mir doch helfen, oder?
+Dialogue: 0,0:19:34.44,0:19:36.98,Default,Frieren,0000,0000,0000,,Du bist richtig verschlagen\Ngeworden, Eisen.
+Dialogue: 0,0:19:37.73,0:19:39.86,Default,Eisen,0000,0000,0000,,Das habe ich Heiter zu verdanken.
+Dialogue: 0,0:19:40.57,0:19:44.03,Default,Frieren,0000,0000,0000,,In Ordnung.\NMeine Reise hatte sowieso kein Ziel.
+Dialogue: 0,0:19:45.28,0:19:49.29,Default,Frieren,0000,0000,0000,,Allerdings ist es in der Umgebung\Nvom Schloss extrem kalt.
+Dialogue: 0,0:19:50.33,0:19:52.46,Default,Frieren,0000,0000,0000,,Ich will nicht dahin.
+Dialogue: 0,0:19:52.96,0:19:55.63,Internal,Fern,0000,0000,0000,,Und schon vergeht ihr die Lust.
+Dialogue: 0,0:20:00.80,0:20:02.63,Default,Fern,0000,0000,0000,,Sie ist eingeschlafen.
+Dialogue: 0,0:20:02.63,0:20:04.43,Default,Eisen,0000,0000,0000,,Sie hat echt die Ruhe weg.
+Dialogue: 0,0:20:04.72,0:20:08.89,Default,Frieren,0000,0000,0000,,Ah … Es ist so kalt.\NIch will nicht dahin.
+Dialogue: 0,0:20:08.89,0:20:10.31,Default,Fern,0000,0000,0000,,Sie jammert im Schlaf.
+Dialogue: 0,0:20:10.89,0:20:14.10,Default,Fern,0000,0000,0000,,Ist es in der Umgebung vom Schloss\Nwirklich so kalt?
+Dialogue: 0,0:20:17.65,0:20:23.20,Default,Eisen,0000,0000,0000,,Ende, wo das Schloss des Dämonenkönigs liegt,\Nist am nördlichsten Ende des Kontinents.
+Dialogue: 0,0:20:23.57,0:20:27.24,Default,Eisen,0000,0000,0000,,Außerdem ist dort so einiges vorgefallen.
+Dialogue: 0,0:20:28.16,0:20:29.70,Default,Fern,0000,0000,0000,,So einiges?
+Dialogue: 0,0:20:36.50,0:20:38.59,Internal,Fern,0000,0000,0000,,Was für ein unangenehmes Schweigen.
+Dialogue: 0,0:20:39.63,0:20:42.30,Internal,Fern,0000,0000,0000,,Vielleicht sollte ich allmählich\NFrieren aufwecken.
+Dialogue: 0,0:20:43.55,0:20:46.51,Default,Fern,0000,0000,0000,,Frieren. Frieren!
+Dialogue: 0,0:20:49.31,0:20:51.31,Default,Fern,0000,0000,0000,,Oja … Das war wohl nichts.
+Dialogue: 0,0:20:51.64,0:20:53.02,Default,Eisen,0000,0000,0000,,Du, Fern …
+Dialogue: 0,0:20:54.06,0:20:56.65,Default,Eisen,0000,0000,0000,,Ist sie eine gute Meisterin?
+Dialogue: 0,0:20:57.52,0:20:58.86,Default,Fern,0000,0000,0000,,Gute Frage.
+Dialogue: 0,0:20:59.44,0:21:01.19,Default,Fern,0000,0000,0000,,Ich weiß nicht so recht.
+Dialogue: 0,0:21:01.73,0:21:04.36,Default,Fern,0000,0000,0000,,Sie reist nur auf der Suche nach Magie …
+Dialogue: 0,0:21:05.11,0:21:06.99,Default,Fern,0000,0000,0000,,und schleppt mich mit sich herum.
+Dialogue: 0,0:21:08.24,0:21:09.16,Default,Fern,0000,0000,0000,,Allerdings …
+Dialogue: 0,0:21:09.99,0:21:14.04,Default,Fern,0000,0000,0000,,scheint sie Interesse daran zu haben,\Nmehr über Himmel zu erfahren.
+Dialogue: 0,0:21:15.25,0:21:19.67,Default,Fern,0000,0000,0000,,Möglicherweise hat sie\Nan mir kaum Interesse.
+Dialogue: 0,0:21:20.55,0:21:23.26,Default,Fern,0000,0000,0000,,Frieren hat mich nur\Nals Lehrling akzeptiert, …
+Dialogue: 0,0:21:24.09,0:21:27.01,Default,Fern,0000,0000,0000,,weil Heiter sie darum gebeten hat.
+Dialogue: 0,0:21:28.85,0:21:30.26,Default,Eisen,0000,0000,0000,,Ach so.
+Dialogue: 0,0:21:30.89,0:21:34.56,Default,Fern,0000,0000,0000,,Aber sie ist eine sehr sonderbare Person.
+Dialogue: 0,0:21:34.56,0:21:36.39,Default,Fern,0000,0000,0000,,Seit dem Beginn unserer Reise …
+Dialogue: 0,0:21:36.73,0:21:39.90,Default,Fern,0000,0000,0000,,hat sie mir jedes Jahr ein\NGeburtstagsgeschenk gemacht.
+Dialogue: 0,0:21:40.57,0:21:43.07,Default,Fern,0000,0000,0000,,Dabei zeigt sie sonst nie Interesse an mir.
+Dialogue: 0,0:21:44.57,0:21:47.28,Default,Fern,0000,0000,0000,,Was wohl in ihrem Kopf vorgeht?
+Dialogue: 0,0:21:47.28,0:21:48.66,Default,Fern,0000,0000,0000,,Es ist mir ein Rätsel.
+Dialogue: 0,0:21:54.25,0:21:57.92,Flashback,Himmel,0000,0000,0000,,Frieren, willst du nicht\Nin der Hauptstadt bleiben?
+Dialogue: 0,0:21:58.29,0:22:00.17,Flashback,Frieren,0000,0000,0000,,Ich führe meine Reise fort.
+Dialogue: 0,0:22:00.17,0:22:01.50,Flashback,Himmel,0000,0000,0000,,Etwa alleine?
+Dialogue: 0,0:22:01.50,0:22:03.42,Flashback,Frieren,0000,0000,0000,,So ist es angenehmer.
+Dialogue: 0,0:22:03.84,0:22:06.30,Flashback,Eisen,0000,0000,0000,,Willst du keinen Lehrling aufnehmen?
+Dialogue: 0,0:22:06.30,0:22:09.18,Flashback,Eisen,0000,0000,0000,,Es ist besser, auf einer Reise\Nmit jemandem reden zu können.
+Dialogue: 0,0:22:09.59,0:22:11.89,Flashback,Frieren,0000,0000,0000,,Das wäre nur Zeitverschwendung.
+Dialogue: 0,0:22:11.89,0:22:14.68,Flashback,Frieren,0000,0000,0000,,Kaum hätte ich ihm was beigebracht,\Nwürde er schon sterben.
+Dialogue: 0,0:22:17.31,0:22:21.56,Flashback,Eisen,0000,0000,0000,,Frieren, darum geht es nicht\Nbei interpersonellen Beziehungen.
+Dialogue: 0,0:22:21.94,0:22:23.86,Flashback,Frieren,0000,0000,0000,,Doch, das tut es.
+Dialogue: 0,0:22:23.86,0:22:29.03,Flashback,Frieren,0000,0000,0000,,Selbst meine Reise mit euch entspricht nicht\Neinmal einem Hundertstel meines Lebens.
+Dialogue: 0,0:22:29.86,0:22:31.57,Flashback,Frieren,0000,0000,0000,,Du solltest das verstehen, Eisen.
+Dialogue: 0,0:22:31.57,0:22:32.99,Flashback,Eisen,0000,0000,0000,,Ich …
+Dialogue: 0,0:22:35.29,0:22:38.33,Flashback,Heiter,0000,0000,0000,,Okay. Genug mit\Ndem deprimierenden Zeug.
+Dialogue: 0,0:22:38.33,0:22:42.13,Flashback,Heiter,0000,0000,0000,,Heute ist ein erfreulicher Tag.\NLasst uns darauf anstoßen!
+Dialogue: 0,0:22:42.13,0:22:45.05,Flashback,Himmel,0000,0000,0000,,Du willst doch nur\Neinen Grund zum Trinken.
+Dialogue: 0,0:22:45.05,0:22:46.59,Flashback,Heiter,0000,0000,0000,,Ich bin aufgeflogen.
+Dialogue: 0,0:22:46.59,0:22:49.09,Flashback,Eisen,0000,0000,0000,,Du bist eh immer am Trinken.
+Dialogue: 0,0:22:49.09,0:22:50.97,Flashback,Frieren,0000,0000,0000,,Du Scheinheiliger.
+Dialogue: 0,0:22:55.68,0:22:56.47,Default,Eisen,0000,0000,0000,,Fern …
+Dialogue: 0,0:22:57.35,0:22:59.98,Default,Eisen,0000,0000,0000,,Sie ist eine gute Meisterin.
+Dialogue: 0,0:23:02.61,0:23:03.94,Default,Fern,0000,0000,0000,,Ja, du hast recht.
+Dialogue: 0,0:23:08.53,0:23:11.28,Default,Frieren,0000,0000,0000,,Eisen, kommst du\Nwirklich nicht mit uns mit?
+Dialogue: 0,0:23:11.28,0:23:12.24,Default,Eisen,0000,0000,0000,,Ja.
+Dialogue: 0,0:23:12.62,0:23:14.49,Default,Eisen,0000,0000,0000,,Ich habe zuvor schon einmal gesagt,
+Dialogue: 0,0:23:14.49,0:23:16.99,Default,Eisen,0000,0000,0000,,dass ich euch nur\Nein Klotz am Bein wäre.
+Dialogue: 0,0:23:18.16,0:23:19.62,Default,Frieren,0000,0000,0000,,Ich verstehe.
+Dialogue: 0,0:23:19.62,0:23:23.33,Default,Eisen,0000,0000,0000,,Hast du dir den Weg\Nbis nach Ende gemerkt?
+Dialogue: 0,0:23:23.33,0:23:26.30,Default,Frieren,0000,0000,0000,,Ja. Zuerst geht es in die Region Wille
+Dialogue: 0,0:23:26.30,0:23:30.38,Default,Frieren,0000,0000,0000,,und dann durch die Riegel-Schlucht\Nbis an die Grenze zu den Nördlichen Ländern.
+Dialogue: 0,0:23:32.64,0:23:33.89,Default,Eisen,0000,0000,0000,,Tut mir leid.
+Dialogue: 0,0:23:34.30,0:23:36.64,Default,Eisen,0000,0000,0000,,Das wird eine lange Reise.
+Dialogue: 0,0:23:36.64,0:23:39.81,Default,Eisen,0000,0000,0000,,Wir haben dafür zehn Jahre gebraucht.
+Dialogue: 0,0:23:41.98,0:23:43.10,Default,Fern,0000,0000,0000,,Ach so.
+Dialogue: 0,0:23:43.10,0:23:47.86,Default,Fern,0000,0000,0000,,Ihr seid dieselbe Route zum Schloss\Ndes Dämonenkönigs gegangen, nicht wahr?
+Dialogue: 0,0:24:14.47,0:24:15.93,Default,Frieren,0000,0000,0000,,Ja, stimmt.
+Dialogue: 0,0:24:16.51,0:24:18.68,Default,Frieren,0000,0000,0000,,Die Reise hat nur\Nzehn Jahre gedauert.
+Dialogue: 0,0:24:20.98,0:24:26.52,TypePlaceholder,,0000,0000,0000,,{\fad(750,575)\an4\fnGeorgia\fs10\an1\pos(380,180)}Übersetzung:\N{\fs12}Sascha Berkel\N\N{\fs10}Spotting, Revision & Typesetting:\N{\fs12}Jörg Bauer\N\N{\fs10}Qualitätskontrolle:\N{\fs12}Christina Rinnerthaler\N\N{\fs10}Projektleitung:\N{\fs12}Tobias Philippi
+Dialogue: 0,0:25:50.19,0:25:52.44,Default,Kind,0000,0000,0000,,Ob ich eine starke Kämpferin werden kann?
+Dialogue: 0,0:25:50.52,0:25:52.69,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(382,106,372,116)}Ob ich\Neine starke\NKämpferin\Nwerden\Nkann?
+Dialogue: 0,0:25:50.98,0:25:53.32,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs27\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(208,92,213,102)}Sie\Nverwandeln\Nsich nach\Ndem Tod.
+Dialogue: 0,0:25:51.07,0:25:54.11,Overlap,Mann?,0000,0000,0000,,Sie verwandeln sich nach dem Tod.
+Dialogue: 0,0:25:51.32,0:25:53.19,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1230,0,2,\blur10)\move(575.333,94,565.333,104)}Du\Nsammelst\Nwirklich
+Dialogue: 0,0:25:51.98,0:25:54.82,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(567.333,151.333,557.333,161.333)}nur\Nseltsame\NZauber,
+Dialogue: 0,0:25:52.44,0:25:55.86,Default,Frau,0000,0000,0000,,Reisende, könnte ich einen Moment eurer Zeit haben?
+Dialogue: 0,0:25:52.61,0:25:54.82,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1330,0,2,\blur10)\move(290.667,47.333,290.667,60.333)}Reisende
+Dialogue: 0,0:25:53.57,0:25:55.78,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(564,196.667,554,206.667)}Frieren.
+Dialogue: 0,0:25:53.99,0:25:56.36,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs27\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1830,0,2,\blur10)\move(295.333,99.333,295.333,104.333)}Warum habt ihr den Drachen nicht besiegt?
+Dialogue: 0,0:25:54.11,0:25:55.86,Overlap,Frieren,0000,0000,0000,,Warum habt ihr den Drachen nicht besiegt?
+Dialogue: 0,0:25:54.28,0:25:56.53,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs15\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1230,0,2,\blur10)\move(333.333,215.333,327.333,220.333)}könnte ich\Neinen Moment\Neurer Zeit\Nhaben?
+Dialogue: 0,0:25:55.70,0:25:57.74,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(446.667,206,436.667,206)}Ihr\Nsucht\Ndanach,\Noder?
+Dialogue: 0,0:25:55.86,0:25:56.74,Default,Mann,0000,0000,0000,,Ihr sucht danach, oder?
+Dialogue: 0,0:25:56.53,0:25:57.82,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs27\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(196.667,125.333,206.667,135.333)}Das ist\Nlächer-\Nlich.
+Dialogue: 0,0:25:56.74,0:25:57.66,Default,Junger Mann,0000,0000,0000,,Das ist lächerlich.
+Dialogue: 0,0:25:57.49,0:25:59.82,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,0)\fnGeorgia\fsp1.5\fsp1\t(0.3,\fsp0)\blur10\t(10,200,\blur0)\pos(320,182)\t(200,650,\c&HE2E2E2&)}Episode 5\N\N\N\N\N\N\N\N\N{\fs+3}Trugbild der Toten
+Dialogue: 0,0:25:57.66,0:25:59.91,Default,Fern,0000,0000,0000,,Dies ist ein Trugbild der Toten.

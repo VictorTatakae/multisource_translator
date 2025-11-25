@@ -1,0 +1,416 @@
+[Script Info]
+Title: [Erai-raws] Português (Brasil)
+ScaledBorderAndShadow: yes
+
+ScriptType: v4.00+
+
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Sasaki-Main,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: Sasaki-Main-Top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0040,0040,0015,0
+Style: Sasaki-Italics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,0
+Style: Sasaki-Italics-Top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,1,8,0040,0040,0015,0
+Style: Sasaki-Flashback,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: Sasaki-Flashback-Top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,-1,0,0,0,100,100,0,0,1,2,1,8,0040,0040,0015,1
+Style: Sasaki-Flashback-Italics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,-1,-1,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: Sasaki-Flashback-Italics-Top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,-1,-1,0,0,100,100,0,0,1,2,1,8,0040,0040,0015,1
+Style: Sasaki-Flashback-Inside,Trebuchet MS,22,&H00CCCCCC,&H000000FF,&H00400000,&H00400000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: Sasaki-Flashback-Inside-Italics,Trebuchet MS,22,&H00CCCCCC,&H000000FF,&H00400000,&H00400000,-1,-1,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: Sasaki-EpTile,Trebuchet MS,16,&H00814AD3,&H0000FFFF,&H00E9E9E9,&H7F404040,0,0,0,0,100,100,0,0,1,0,0,1,0035,0005,0060,0
+Style: Sasaki-NextEpTitle,Trebuchet MS,16,&H00FDEFFF,&H0000FFFF,&H007B57C3,&H7F404040,0,0,0,0,100,100,0,0,1,1,0,3,0005,0050,0070,0
+Style: Gen_Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Gen_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Gen_Main_Up,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00090909,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Gen_Italics_top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Cart_TitleEp,Trebuchet MS,20,&H00000000,&H000000FF,&H00353535,&H00797979,0,0,0,0,100,110,0,0,1,0,0,1,0020,0040,0020,1
+Style: Cart_A_Tre,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_C_Tre,Trebuchet MS,24,&H00323232,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_A_Tim,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00303030,&H00303030,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0020,1
+Style: Cart_C_Tim,Times New Roman,24,&H00323232,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0020,1
+Style: Cart_A_Ari,Arial,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0020,1
+Style: Cart_C_Ari,Arial,24,&H00323232,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_Tre_NoShad,Trebuchet MS,20,&H00000000,&H000000FF,&H00FFFFFF,&H00D9D9D9,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_SeriesTitle,Courier New,25,&H006C1EDF,&H000000FF,&H00FBFCFA,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0030,0030,0020,1
+Style: Cart_Avance,Trebuchet MS,16,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0018,1
+Style: Cart_Nota,Arial,24,&H001B3140,&H000000FF,&H00F9F9F9,&H008D365A,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_Next,Trebuchet MS,24,&H00F8FFFF,&H000000FF,&H009679C7,&H009679C7,0,0,0,0,100,110,0,0,1,0,0,9,0020,0020,0020,1
+Style: Cart_TitleSeries,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00494949,&H00797979,0,0,0,0,100,110,0,0,1,1,0,5,0020,0040,0020,1
+Style: On Screen,Arial,18,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,1,0,8,0023,0023,0011,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:02.10,0:00:05.35,On Screen,,0000,0000,0000,,{\pos(466,12)\c&HFFFFFF&\3c&HB7623D&}Namorado\NRedondo
+Dialogue: 0,0:00:02.44,0:00:03.35,Sasaki-Main,Miyano,0000,0000,0000,,Comam à vontade.
+Dialogue: 0,0:00:03.35,0:00:05.35,Sasaki-Main,Miyano,0000,0000,0000,,É uma lembrança da viagem escolar.
+Dialogue: 0,0:00:05.90,0:00:07.48,Sasaki-Main,Hirano,0000,0000,0000,,Lembrancinha de Hokkaido?
+Dialogue: 0,0:00:07.48,0:00:09.48,Sasaki-Main,Miyano,0000,0000,0000,,Sim, escolhemos juntos.
+Dialogue: 0,0:00:11.44,0:00:13.36,Sasaki-Main,Hirano,0000,0000,0000,,De fato, é bem redondo.
+Dialogue: 0,0:00:13.82,0:00:15.07,Sasaki-Main,Hanzawa,0000,0000,0000,,Obrigado!
+Dialogue: 0,0:00:15.07,0:00:17.70,Sasaki-Main,Hanzawa,0000,0000,0000,,Graças a isso, o resto do dia vai render!
+Dialogue: 0,0:00:17.70,0:00:18.58,Sasaki-Main,Hirano,0000,0000,0000,,Sim.
+Dialogue: 0,0:00:18.78,0:00:20.12,Sasaki-Main,Miyano,0000,0000,0000,,Que bom.
+Dialogue: 0,0:01:57.63,0:02:02.01,Sasaki-EpTile,,0000,0000,0000,,{\fad(300,1)\c&HFFF4E9&\pos(299,71)}Uma História de um Pouco Antes de Perceber o Amor
+Dialogue: 0,0:01:58.09,0:02:03.35,Sasaki-Main,Hanzawa,0000,0000,0000,,Como isso pode acontecer,\Né bom deixar registrado.
+Dialogue: 0,0:02:03.68,0:02:06.31,Sasaki-Main,Hanzawa,0000,0000,0000,,E sobre os achados e perdidos...
+Dialogue: 0,0:02:06.31,0:02:10.23,Sasaki-Italics,Ezaki,0000,0000,0000,,Certo, o novo vice-presidente\Ntá anotando tudo!
+Dialogue: 0,0:02:08.52,0:02:13.52,On Screen,Sign,0000,0000,0000,,{\c&HAA7A4E&\3c&HFFFFFF&\pos(471,16)}Novo\Nvice-presidente
+Dialogue: 0,0:02:10.56,0:02:12.96,Sasaki-Italics,Ezaki,0000,0000,0000,,Tudo bem se eu não anotar então.
+Dialogue: 0,0:02:11.02,0:02:13.52,On Screen,Sign,0000,0000,0000,,{\c&H524DB7&\3c&HFFFFFF&\pos(226,17)}Novo\Npresidente
+Dialogue: 0,0:02:12.98,0:02:15.52,Sasaki-Main,Hanzawa,0000,0000,0000,,Ei, você precisa anotar também.
+Dialogue: 0,0:02:15.52,0:02:17.49,Sasaki-Main,Ezaki,0000,0000,0000,,Não leia a minha mente!
+Dialogue: 0,0:02:20.66,0:02:23.33,Sasaki-Main,Hanzawa,0000,0000,0000,,Acho que falei tudo o\Nque precisavam saber.
+Dialogue: 0,0:02:23.33,0:02:24.03,Sasaki-Main,Hirano,0000,0000,0000,,Talvez.
+Dialogue: 0,0:02:24.37,0:02:27.08,Sasaki-Main,Hirano,0000,0000,0000,,Se não souberem algo, podem perguntar.
+Dialogue: 0,0:02:27.45,0:02:30.33,Sasaki-Main,Miyano,0000,0000,0000,,Não quero incomodar os vestibulandos.
+Dialogue: 0,0:02:30.67,0:02:32.21,Sasaki-Main,Miyano,0000,0000,0000,,Eu pergunto pra um professor.
+Dialogue: 0,0:02:32.67,0:02:34.42,Sasaki-Main,Hanzawa,0000,0000,0000,,Não precisa ser tão educado.
+Dialogue: 0,0:02:34.42,0:02:36.30,Sasaki-Main,Hirano,0000,0000,0000,,Pare com isso, presidente.
+Dialogue: 0,0:02:36.30,0:02:38.30,Sasaki-Main,Hirano,0000,0000,0000,,Ah, você não é mais presidente...
+Dialogue: 0,0:02:39.30,0:02:40.30,Sasaki-Main,Hirano,0000,0000,0000,,Hanzawa.
+Dialogue: 0,0:02:42.43,0:02:44.64,Sasaki-Main,Hanzawa,0000,0000,0000,,É satisfatório afagar essa cabecinha.
+Dialogue: 0,0:02:44.64,0:02:46.39,Sasaki-Main,Hirano,0000,0000,0000,,O{\i1} frizz {\i0}é terrível.
+Dialogue: 0,0:02:47.89,0:02:50.27,Sasaki-Main,Ezaki,0000,0000,0000,,Podia fazer que nem eu:\Naceitar que dói menos.
+Dialogue: 0,0:02:50.69,0:02:51.94,Sasaki-Main,Calouro,0000,0000,0000,,É mesmo, né?
+Dialogue: 0,0:02:51.94,0:02:52.69,Sasaki-Main,Ezaki,0000,0000,0000,,Ei!
+Dialogue: 0,0:02:52.69,0:02:54.77,Sasaki-Main,Miyano,0000,0000,0000,,Hanzawa-senpai!
+Dialogue: 0,0:02:54.77,0:02:56.48,Sasaki-Main,Hanzawa,0000,0000,0000,,Desculpa, desculpa.
+Dialogue: 0,0:02:56.48,0:03:00.20,Sasaki-Main,Hanzawa,0000,0000,0000,,Mas se realmente tiverem dúvidas,
+Dialogue: 0,0:03:00.20,0:03:01.82,Sasaki-Main,Hanzawa,0000,0000,0000,,podem vir nos perguntar, viu?
+Dialogue: 0,0:03:01.82,0:03:02.87,Sasaki-Main,Hirano,0000,0000,0000,,Isso mesmo.
+Dialogue: 0,0:03:03.45,0:03:07.04,Sasaki-Main,Hirano,0000,0000,0000,,Se ele tiver um tempinho livre, fica\Nenchendo, falando que tá entediado.
+Dialogue: 0,0:03:07.04,0:03:09.04,Sasaki-Main,Hirano,0000,0000,0000,,Então, deem trabalho a ele.
+Dialogue: 0,0:03:10.87,0:03:11.92,Sasaki-Main,Hanzawa,0000,0000,0000,,Tédio...
+Dialogue: 0,0:03:12.71,0:03:14.25,Sasaki-Main,Hanzawa,0000,0000,0000,,Pois é...
+Dialogue: 0,0:03:14.71,0:03:19.30,Sasaki-Main,Hanzawa,0000,0000,0000,,As provas intermediárias já foram... E acabou\No Festival Cultural e a viagem escolar.
+Dialogue: 0,0:03:19.88,0:03:23.18,Sasaki-Main,Hanzawa,0000,0000,0000,,Já passei o cargo e virei um\Npresidente só de nome...
+Dialogue: 0,0:03:24.01,0:03:25.72,Sasaki-Main,Hanzawa,0000,0000,0000,,Que tédio...
+Dialogue: 0,0:03:25.72,0:03:27.72,Sasaki-Main,Hirano,0000,0000,0000,,Você já está ocupado estudando,
+Dialogue: 0,0:03:27.72,0:03:29.73,Sasaki-Main,Hirano,0000,0000,0000,,então foi em boa hora pra espairecer.
+Dialogue: 0,0:03:32.44,0:03:35.86,Sasaki-Main,Hanzawa,0000,0000,0000,,Pra mim, "espairecer" e\N"tempo livre" são diferentes.
+Dialogue: 0,0:03:43.53,0:03:46.45,Sasaki-Main,Hanzawa,0000,0000,0000,,Já sei: por que não fazemos uma\Ngrande faxina dentro da escola?
+Dialogue: 0,0:03:46.45,0:03:48.04,Sasaki-Main,Hirano,0000,0000,0000,,Claro que não!
+Dialogue: 0,0:03:48.04,0:03:49.70,Sasaki-Main,Hirano,0000,0000,0000,,Você que entre no comitê de limpeza.
+Dialogue: 0,0:03:51.16,0:03:51.70,Sasaki-Main,Miyano,0000,0000,0000,,Pois não?
+Dialogue: 0,0:03:51.70,0:03:52.79,Sasaki-Main,Miyano,0000,0000,0000,,Pode entrar.
+Dialogue: 0,0:03:52.79,0:03:54.46,Sasaki-Main,Garoto 1,0000,0000,0000,,Com licença!
+Dialogue: 0,0:03:54.46,0:03:57.71,Sasaki-Main,Garoto 1,0000,0000,0000,,Ninguém entregou um chaveiro perdido?!
+Dialogue: 0,0:03:57.71,0:04:00.05,Sasaki-Main,Miyano,0000,0000,0000,,Chaveiro?
+Dialogue: 0,0:04:03.18,0:04:04.39,Sasaki-Main,Hanzawa,0000,0000,0000,,Aqui não está...
+Dialogue: 0,0:04:05.34,0:04:09.31,Sasaki-Main,Garoto 1,0000,0000,0000,,Minha namorada fez à mão e\Neu usava na chave da bicicleta,
+Dialogue: 0,0:04:09.31,0:04:11.31,Sasaki-Main,Garoto 1,0000,0000,0000,,mas quando fui na bicicleta\Nagora, não estava lá.
+Dialogue: 0,0:04:11.31,0:04:14.35,Sasaki-Main,Garoto 1,0000,0000,0000,,Procurei por perto,\Nmas não consegui achar!
+Dialogue: 0,0:04:15.10,0:04:16.73,Sasaki-Main,Hirano,0000,0000,0000,,Tá com o formulário de perdidos?
+Dialogue: 0,0:04:16.73,0:04:18.73,Sasaki-Main,Hirano,0000,0000,0000,,Anote o que ele falou agora.
+Dialogue: 0,0:04:18.73,0:04:20.28,Sasaki-Main,Miyano,0000,0000,0000,,Ah, certo.
+Dialogue: 0,0:04:20.78,0:04:22.74,Sasaki-Main,Miyano,0000,0000,0000,,Poderia me falar seu nome e sala?
+Dialogue: 0,0:04:25.41,0:04:26.45,Sasaki-Main,Kuresawa,0000,0000,0000,,Sasaki-senpai.
+Dialogue: 0,0:04:28.41,0:04:29.74,Sasaki-Main,Kuresawa,0000,0000,0000,,Não nos vemos desde o festival, né?
+Dialogue: 0,0:04:29.86,0:04:30.72,Sasaki-Main,Kuresawa,0000,0000,0000,,É.
+Dialogue: 0,0:04:33.12,0:04:37.21,Sasaki-Main,Sasaki,0000,0000,0000,,Segundo trimestre é corrido por\Nter o festival e a viagem, né?
+Dialogue: 0,0:04:37.21,0:04:38.34,Sasaki-Main,Kuresawa,0000,0000,0000,,Sim.
+Dialogue: 0,0:04:45.47,0:04:46.39,Sasaki-Main,Kuresawa,0000,0000,0000,,Senpai.
+Dialogue: 0,0:04:46.39,0:04:49.22,Sasaki-Main,Kuresawa,0000,0000,0000,,Tem algo que sempre quis perguntar.
+Dialogue: 0,0:04:51.27,0:04:54.18,On Screen,Sign,0000,0000,0000,,{\bord2\fs27\c&H303938&\3c&HF6F9F6&\fnTimes New Roman\pos(250,71)}Comitê Disciplinar
+Dialogue: 0,0:04:52.81,0:04:54.23,Sasaki-Main,Miyano,0000,0000,0000,,A gente avisa caso encontre.
+Dialogue: 0,0:04:55.02,0:04:59.36,Sasaki-Main,Hanzawa,0000,0000,0000,,Um chaveiro de vaca feito de feltro...
+Dialogue: 0,0:04:59.36,0:05:02.32,Sasaki-Main,Miyano,0000,0000,0000,,Sim. Tomara que achem logo.
+Dialogue: 0,0:05:03.24,0:05:04.32,Sasaki-Main,Hanzawa,0000,0000,0000,,Certo!
+Dialogue: 0,0:05:05.70,0:05:07.66,Sasaki-Main,Hanzawa,0000,0000,0000,,Vamos procurar pelo objeto perdido!
+Dialogue: 0,0:05:09.37,0:05:15.36,On Screen,Hanzawa,0000,0000,0000,,{\c&H323738&\3c&HEFF0EC&\bord2\fs17\fnTrebuchet MS\pos(311,11)}Formação do Primeiro\NGrupo de Investigação
+Dialogue: 0,0:05:09.75,0:05:12.62,Sasaki-Main,,0000,0000,0000,,Formação do primeiro\Ngrupo de investigação!
+Dialogue: 0,0:05:12.82,0:05:15.37,Sasaki-Main,Hirano,0000,0000,0000,,Isso lá é coisa de colegial dizer?!
+Dialogue: 0,0:05:15.90,0:05:20.39,Sasaki-Main,Hanzawa,0000,0000,0000,,Tudo bem fazer esse tipo de\Ncoisa mesmo depois de adulto.
+Dialogue: 0,0:05:20.59,0:05:24.38,Sasaki-Main,Hanzawa,0000,0000,0000,,Ocupa bem o tempo e ajuda a espairecer.
+Dialogue: 0,0:05:24.58,0:05:27.94,Sasaki-Main,Miyano,0000,0000,0000,,No fim ele só queria ficar ocupado....
+Dialogue: 0,0:05:29.14,0:05:31.25,Sasaki-Main,Hanzawa,0000,0000,0000,,Quero ajudar pessoas.
+Dialogue: 0,0:05:36.95,0:05:38.77,Sasaki-Main,Sasaki,0000,0000,0000,,Algo que queria perguntar?
+Dialogue: 0,0:05:39.39,0:05:40.52,Sasaki-Main,Sasaki,0000,0000,0000,,O que é?
+Dialogue: 0,0:05:41.83,0:05:45.16,Sasaki-Main,Kuresawa,0000,0000,0000,,Você não está namorando\Ncom o Miyano, certo?
+Dialogue: 0,0:05:47.80,0:05:48.80,Sasaki-Main,Sasaki,0000,0000,0000,,Não...
+Dialogue: 0,0:05:49.74,0:05:51.77,Sasaki-Main,Kuresawa,0000,0000,0000,,Não vai se confessar?
+Dialogue: 0,0:05:53.89,0:05:58.69,Sasaki-Main,Kuresawa,0000,0000,0000,,Não tem nenhum motivo pessoal por trás\Ndisso, tipo sobre minha namorada ser fujoshi
+Dialogue: 0,0:05:58.89,0:06:00.59,Sasaki-Main,Kuresawa,0000,0000,0000,,e poder falar de vocês, caso dê certo.
+Dialogue: 0,0:06:00.79,0:06:02.54,Sasaki-Main,Sasaki,0000,0000,0000,,C-Certo...
+Dialogue: 0,0:06:03.49,0:06:06.62,Sasaki-Main,Kuresawa,0000,0000,0000,,Não entendo nada sobre "moe" ou "BL",
+Dialogue: 0,0:06:06.82,0:06:09.45,Sasaki-Main,Kuresawa,0000,0000,0000,,mas pensei que seria legal\Nse vocês namorassem.
+Dialogue: 0,0:06:11.74,0:06:14.18,Sasaki-Main,Kuresawa,0000,0000,0000,,Bom, é uma questão entre vocês,
+Dialogue: 0,0:06:14.38,0:06:17.20,Sasaki-Main,Kuresawa,0000,0000,0000,,então não falarei nada,\Nindependente do que aconteça.
+Dialogue: 0,0:06:17.40,0:06:21.72,Sasaki-Main,Kuresawa,0000,0000,0000,,Vocês dois me ajudaram,\Nentão quero torcer pelos dois.
+Dialogue: 0,0:06:22.27,0:06:23.82,Sasaki-Main,Kuresawa,0000,0000,0000,,É isso.
+Dialogue: 0,0:06:27.59,0:06:28.82,Sasaki-Main,Sasaki,0000,0000,0000,,Obrigado.
+Dialogue: 0,0:06:29.41,0:06:31.32,Sasaki-Main,Kuresawa,0000,0000,0000,,Era isso que eu queria falar.
+Dialogue: 0,0:06:32.35,0:06:34.58,Sasaki-Main,Miyano,0000,0000,0000,,Sasaki-senpai e Kuresawa?
+Dialogue: 0,0:06:34.82,0:06:36.33,Sasaki-Main,Sasaki,0000,0000,0000,,Mya-chan!
+Dialogue: 0,0:06:36.75,0:06:38.21,Sasaki-Main,Miyano,0000,0000,0000,,Aconteceu algo?
+Dialogue: 0,0:06:38.41,0:06:41.71,Sasaki-Main,Sasaki,0000,0000,0000,,N-Não... É que...
+Dialogue: 0,0:06:42.06,0:06:46.65,Sasaki-Main,Kuresawa,0000,0000,0000,,Soube que ele era bom em\Nmatemática e peguei umas dicas.
+Dialogue: 0,0:06:46.85,0:06:49.97,Sasaki-Main,Kuresawa/Sasaki,0000,0000,0000,,— Não é, senpai?\N— Er...
+Dialogue: 0,0:06:50.33,0:06:51.73,Sasaki-Main,Miyano,0000,0000,0000,,É mesmo?
+Dialogue: 0,0:06:52.14,0:06:55.30,Sasaki-Main,Miyano,0000,0000,0000,,Eu achava que você tirava\Nboas notas, Kuresawa,
+Dialogue: 0,0:06:55.50,0:06:57.72,Sasaki-Main,Miyano,0000,0000,0000,,mas então o senpai é melhor ainda...
+Dialogue: 0,0:07:00.10,0:07:01.23,Sasaki-Main,Kuresawa,0000,0000,0000,,Isso aí.
+Dialogue: 0,0:07:03.47,0:07:06.03,Sasaki-Italics,Sasaki,0000,0000,0000,,O Mya-chan parece não ter dito nada,
+Dialogue: 0,0:07:06.23,0:07:09.24,Sasaki-Italics,Sasaki,0000,0000,0000,,mas acabei dizendo pro Kuresawa\Nque ainda não me confessei.
+Dialogue: 0,0:07:09.83,0:07:11.74,Sasaki-Italics,Sasaki,0000,0000,0000,,O que aconteceu?
+Dialogue: 0,0:07:12.49,0:07:15.80,Sasaki-Italics,Sasaki,0000,0000,0000,,Não queria mentir pro Mya-chan...
+Dialogue: 0,0:07:16.57,0:07:18.00,Sasaki-Main,Miyano,0000,0000,0000,,Ei, pare!
+Dialogue: 0,0:07:18.39,0:07:20.87,Sasaki-Main,Miyano,0000,0000,0000,,Não pode entrar com a patinha suja.
+Dialogue: 0,0:07:21.51,0:07:23.09,Sasaki-Main,Kuresawa,0000,0000,0000,,A questão é essa?
+Dialogue: 0,0:07:24.37,0:07:26.75,Sasaki-Main,Sasaki,0000,0000,0000,,Limpe as patas e volte de novo.
+Dialogue: 0,0:07:29.15,0:07:32.26,Sasaki-Main,Sasaki,0000,0000,0000,,Já vai embora?\NPor que não vamos juntos?
+Dialogue: 0,0:07:32.50,0:07:36.00,Sasaki-Main,Miyano,0000,0000,0000,,Ah, desculpa. Estou procurando\Num pertence perdido.
+Dialogue: 0,0:07:36.20,0:07:37.54,Sasaki-Main,Sasaki,0000,0000,0000,,Pertence perdido?
+Dialogue: 0,0:07:38.04,0:07:41.07,Sasaki-Main,Miyano,0000,0000,0000,,É um chaveiro de vaca feito de feltro.
+Dialogue: 0,0:07:41.27,0:07:44.64,Sasaki-Main,Miyano,0000,0000,0000,,E tem uma chave de\Nbicicleta. Vocês viram?
+Dialogue: 0,0:07:46.49,0:07:49.33,Sasaki-Main,Miyano,0000,0000,0000,,Fizemos a primeira\Nequipe de investigação,
+Dialogue: 0,0:07:49.53,0:07:53.03,Sasaki-Main,Miyano,0000,0000,0000,,e todos do Comitê Disciplinar\Nestão procurando.
+Dialogue: 0,0:07:53.41,0:07:55.07,Sasaki-Main,Kuresawa,0000,0000,0000,,Chaveiro de vaca?
+Dialogue: 0,0:07:56.38,0:07:58.29,Sasaki-Main,Sasaki,0000,0000,0000,,Eu posso ajudar, Mya-chan.
+Dialogue: 0,0:07:58.85,0:08:00.08,Sasaki-Main,Miyano,0000,0000,0000,,Tudo bem mesmo?
+Dialogue: 0,0:08:00.28,0:08:02.41,Sasaki-Main,Sasaki,0000,0000,0000,,Não tenho nada pra fazer em casa mesmo.
+Dialogue: 0,0:08:02.81,0:08:04.27,Sasaki-Main,Miyano,0000,0000,0000,,Muito obrigado.
+Dialogue: 0,0:08:04.47,0:08:06.72,Sasaki-Main,Kuresawa,0000,0000,0000,,Desculpa, tenho compromisso\Ncom minha namorada.
+Dialogue: 0,0:08:06.92,0:08:08.05,Sasaki-Main,Miyano,0000,0000,0000,,Imaginei.
+Dialogue: 0,0:08:08.39,0:08:10.57,Sasaki-Main,Miyano/Kuresawa,0000,0000,0000,,— Então, até amanhã.\N— Até.
+Dialogue: 0,0:08:11.10,0:08:13.62,Sasaki-Main,Kuresawa,0000,0000,0000,,Sasaki-senpai, até mais.
+Dialogue: 0,0:08:13.82,0:08:15.05,Sasaki-Main,Sasaki,0000,0000,0000,,Até.
+Dialogue: 0,0:08:18.86,0:08:22.06,Sasaki-Main,Sasaki,0000,0000,0000,,Aqui é o local do incidente?
+Dialogue: 0,0:08:22.60,0:08:25.62,Sasaki-Main,Miyano,0000,0000,0000,,É, sim. É a bicicleta do canto.
+Dialogue: 0,0:08:26.69,0:08:29.34,Sasaki-Main,Miyano,0000,0000,0000,,Essa é a bicicleta da pessoa\Nque perdeu o chaveiro.
+Dialogue: 0,0:08:29.54,0:08:32.61,Sasaki-Main,Miyano,0000,0000,0000,,Ele disse que não poderá\Nusá-la, por isso vai deixar aqui.
+Dialogue: 0,0:08:35.54,0:08:38.62,Sasaki-Main,Miyano/Sasaki,0000,0000,0000,,— Não vejo por aqui.\N— Nem eu...
+Dialogue: 0,0:08:39.11,0:08:42.03,Sasaki-Main,Miyano,0000,0000,0000,,Pensei que, sendo outra pessoa\Nprocurando, poderia achar.
+Dialogue: 0,0:08:42.23,0:08:43.50,Sasaki-Main,Sasaki,0000,0000,0000,,Ah, isso que disse.
+Dialogue: 0,0:08:44.15,0:08:48.63,Sasaki-Main,Sasaki,0000,0000,0000,,Tinha no mangá que me emprestou\Nque tinha uma escola de polícia.
+Dialogue: 0,0:08:48.90,0:08:53.17,Sasaki-Main,Miyano,0000,0000,0000,,Sim! Mesmo que outra pessoa tenha investigado,\Né melhor ver com os próprios olhos!
+Dialogue: 0,0:08:53.37,0:08:57.84,Sasaki-Main,Miyano,0000,0000,0000,,Pode ser que outra pessoa olhando por\Noutra perspectiva consiga achar algo novo.
+Dialogue: 0,0:08:58.04,0:09:00.14,Sasaki-Main,Miyano/Sasaki,0000,0000,0000,,— Né?\N— Isso.
+Dialogue: 0,0:09:00.63,0:09:03.54,Sasaki-Main,Sasaki/Miyano,0000,0000,0000,,— Vamos procurar de novo.\N— Vamos!
+Dialogue: 0,0:09:06.78,0:09:08.54,Sasaki-Main,Ogasawara,0000,0000,0000,,Perdeu algo?
+Dialogue: 0,0:09:09.64,0:09:12.77,Sasaki-Main,Miyano/Sasaki,0000,0000,0000,,— Que susto...\N— Ogasawara...
+Dialogue: 0,0:09:13.46,0:09:15.48,Sasaki-Main,Sasaki,0000,0000,0000,,Não assuste o Mya-chan.
+Dialogue: 0,0:09:15.68,0:09:17.16,Sasaki-Main,Ogasawara,0000,0000,0000,,Já falei, você dá medo!
+Dialogue: 0,0:09:17.36,0:09:19.74,Sasaki-Main,Miyano,0000,0000,0000,,Er... Está tudo bem.
+Dialogue: 0,0:09:20.15,0:09:21.96,Sasaki-Main,Hirano,0000,0000,0000,,Miyano, terminou?
+Dialogue: 0,0:09:22.59,0:09:23.95,Sasaki-Main,Miyano,0000,0000,0000,,Não consegui achar.
+Dialogue: 0,0:09:24.15,0:09:28.46,Sasaki-Main,Hanzawa,0000,0000,0000,,Ué? O Sasaki e o Ogasawara\Nentraram pro grupo também?
+Dialogue: 0,0:09:29.55,0:09:30.71,Sasaki-Main,Ogasawara,0000,0000,0000,,O quê?
+Dialogue: 0,0:09:32.41,0:09:35.06,Sasaki-Main,Ogasawara,0000,0000,0000,,Um chaveiro de vaca, é...?
+Dialogue: 0,0:09:36.33,0:09:37.84,Sasaki-Main,Ogasawara,0000,0000,0000,,Ah, é só uma folha.
+Dialogue: 0,0:09:38.04,0:09:40.60,Sasaki-Main,Hirano,0000,0000,0000,,Onde que isso parece uma vaca?
+Dialogue: 0,0:09:40.83,0:09:42.31,Sasaki-Main,Sasaki,0000,0000,0000,,Pois é...
+Dialogue: 0,0:09:45.63,0:09:50.68,Sasaki-Main,Ogasawara,0000,0000,0000,,Vocês aí. É perigoso\Nficarem tanto no meu pé.
+Dialogue: 0,0:09:55.06,0:09:57.68,Sasaki-Main,Hirano/Ogasawara,0000,0000,0000,,— Você tá pisando em matatabi?\N— Claro que não.
+Dialogue: 0,0:09:57.88,0:09:59.11,Sasaki-Italics,Miyano,0000,0000,0000,,Caramba...
+Dialogue: 0,0:09:59.85,0:10:01.84,Sasaki-Italics,Ogasawara,0000,0000,0000,,Os animais vão até ele.
+Dialogue: 0,0:10:02.04,0:10:05.12,Sasaki-Italics,Ogasawara,0000,0000,0000,,Sabia, o Ogasawara-senpai\Né uma boa pessoa.
+Dialogue: 0,0:10:05.58,0:10:06.93,Sasaki-Main,Ogasawara,0000,0000,0000,,Mas enfim...
+Dialogue: 0,0:10:07.13,0:10:13.00,Sasaki-Main,Ogasawara,0000,0000,0000,,Nesses casos, pessoas educadas costumam deixar\Nalgo perdido em um lugar fácil de ver, né?
+Dialogue: 0,0:10:13.96,0:10:15.27,Sasaki-Main,Miyano,0000,0000,0000,,De fato!
+Dialogue: 0,0:10:15.91,0:10:19.01,Sasaki-Main,Ogasawara,0000,0000,0000,,Mas... não parece ser o caso.
+Dialogue: 0,0:10:19.25,0:10:21.98,Sasaki-Main,Miyano,0000,0000,0000,,Onde mais ele poderia ter deixado cair?
+Dialogue: 0,0:10:22.18,0:10:25.42,Sasaki-Main,Hirano/Hanzawa,0000,0000,0000,,— Não estava na sala.\N— Nem no sapateiro.
+Dialogue: 0,0:10:25.62,0:10:27.89,Sasaki-Main,Sasaki,0000,0000,0000,,Talvez quando ele precisou\Ndeixar isso com alguém?
+Dialogue: 0,0:10:27.89,0:10:30.40,On Screen,,0000,0000,0000,,{\c&H000000&\3c&H4B80A0&\pos(363,118)}Saco de\NItens Importantes
+Dialogue: 0,0:10:28.09,0:10:30.40,Sasaki-Main,Miyano,0000,0000,0000,,Ah, o saco de itens importantes!
+Dialogue: 0,0:10:30.71,0:10:33.49,Sasaki-Main,Miyano,0000,0000,0000,,Será que o professor ainda\Ntá na sala dos professores?
+Dialogue: 0,0:10:33.69,0:10:35.90,Sasaki-Main,Sasaki,0000,0000,0000,,— Quer passar lá?\N— Quero!
+Dialogue: 0,0:10:38.79,0:10:41.03,Sasaki-Main,Ogasawara,0000,0000,0000,,Até. Boa sorte!
+Dialogue: 0,0:10:51.00,0:10:55.59,Sasaki-Main,Hanzawa,0000,0000,0000,,Sala dos professores...\NSala dos professores...
+Dialogue: 0,0:10:58.13,0:10:59.30,Sasaki-Main,Sasaki,0000,0000,0000,,Ué?
+Dialogue: 0,0:10:59.50,0:11:01.73,Sasaki-Main,Hirano,0000,0000,0000,,Aonde o Hirano-senpai foi?
+Dialogue: 0,0:11:01.93,0:11:03.20,Sasaki-Main,Miyano,0000,0000,0000,,Banheiro?
+Dialogue: 0,0:11:05.25,0:11:07.62,Sasaki-Main,Sasaki,0000,0000,0000,,Vai ver ele se lembrou\Nde um compromisso.
+Dialogue: 0,0:11:07.82,0:11:09.67,Sasaki-Main,Sasaki,0000,0000,0000,,Talvez ele mande alguma mensagem.
+Dialogue: 0,0:11:09.87,0:11:12.95,Sasaki-Main,Miyano,0000,0000,0000,,Bom, quando sairmos\Ndaqui eu aviso, então.
+Dialogue: 0,0:11:13.70,0:11:15.94,Sasaki-Main,Sasaki,0000,0000,0000,,Sim. Você é tão certinho.
+Dialogue: 0,0:11:16.27,0:11:19.44,Sasaki-Main,Miyano,0000,0000,0000,,N-Não precisa falar isso.
+Dialogue: 0,0:11:19.69,0:11:23.75,Sasaki-Main,Hanzawa,0000,0000,0000,,Ta-shi-ro-kun... Não tá\Nfazendo corpo mole, né?
+Dialogue: 0,0:11:23.95,0:11:26.93,Sasaki-Main,Tashiro,0000,0000,0000,,Ah, capitão! Por que tá aqui?!
+Dialogue: 0,0:11:27.13,0:11:29.35,Sasaki-Main,Tashiro,0000,0000,0000,,Os veteranos já pararam de vir, poxa!
+Dialogue: 0,0:11:29.55,0:11:31.65,Sasaki-Main,Hanzawa,0000,0000,0000,,Certo, certo. Você parece bem presente.
+Dialogue: 0,0:11:31.85,0:11:34.08,Sasaki-Main,Hanzawa,0000,0000,0000,,Aliás, agora você é o capitão.
+Dialogue: 0,0:11:34.47,0:11:36.14,Sasaki-Main,Tashiro,0000,0000,0000,,Não consigo me acostumar.
+Dialogue: 0,0:11:36.34,0:11:38.09,Sasaki-Main,Hanzawa,0000,0000,0000,,Posso vir até que se acostume.
+Dialogue: 0,0:11:38.33,0:11:39.80,Sasaki-Main,Tashiro,0000,0000,0000,,Já me acostumei!
+Dialogue: 0,0:11:41.58,0:11:43.65,Sasaki-Main,Hirano,0000,0000,0000,,K-Kagi-kun?!
+Dialogue: 0,0:11:44.07,0:11:46.02,Sasaki-Main,Hirano,0000,0000,0000,,Você me assustou, caramba!
+Dialogue: 0,0:11:46.22,0:11:48.98,Sasaki-Main,Kagiura/Hirano,0000,0000,0000,,— Ai!\N— Não me puxe assim, do nada.
+Dialogue: 0,0:11:50.45,0:11:53.46,Sasaki-Main,Hirano,0000,0000,0000,,E por que tá aqui fora?\NO basquete não é lá dentro?
+Dialogue: 0,0:11:53.66,0:11:56.75,Sasaki-Main,Kagiura,0000,0000,0000,,Eu estava indo pegar mais bebida.
+Dialogue: 0,0:11:56.95,0:12:00.90,Sasaki-Main,Kagiura,0000,0000,0000,,Aí, como te vi, acabei te\Npuxando sem nem pensar.
+Dialogue: 0,0:12:01.35,0:12:04.53,Sasaki-Main,Hirano,0000,0000,0000,,Você é tipo um cachorro\Nque vai atrás da bola?
+Dialogue: 0,0:12:05.18,0:12:06.46,Sasaki-Main,Kagiura,0000,0000,0000,,Quer me adotar?
+Dialogue: 0,0:12:07.22,0:12:10.81,Sasaki-Main,Hirano,0000,0000,0000,,Eu, não. A gente tem uma relação igual.
+Dialogue: 0,0:12:11.34,0:12:13.91,Sasaki-Main,Kagiura/Hirano,0000,0000,0000,,— É.\N— Não vai voltar pro clube?
+Dialogue: 0,0:12:17.53,0:12:22.26,Sasaki-Main,Kagiura,0000,0000,0000,,Quero ficar com você, só mais um pouco...
+Dialogue: 0,0:12:23.56,0:12:25.01,Sasaki-Main,Hirano,0000,0000,0000,,Tá matando o treino?
+Dialogue: 0,0:12:25.32,0:12:29.42,Sasaki-Main,Kagiura,0000,0000,0000,,Estávamos fazendo um mini jogo,\Ne ainda tem tempo até chegar minha vez.
+Dialogue: 0,0:12:29.62,0:12:32.47,Sasaki-Main,Hirano,0000,0000,0000,,E sua bebida... Você ia pegar na máquina?
+Dialogue: 0,0:12:32.67,0:12:35.72,Sasaki-Main,Kagiura,0000,0000,0000,,Ia dissolver o pó de isotônico na água.
+Dialogue: 0,0:12:37.00,0:12:39.51,Sasaki-Main,Kagiura,0000,0000,0000,,Quer? É só colocar dois envelopes e...
+Dialogue: 0,0:12:40.29,0:12:42.02,Sasaki-Main,Kagiura,0000,0000,0000,,Prontinho.
+Dialogue: 0,0:12:44.28,0:12:45.53,Sasaki-Main,Kagiura,0000,0000,0000,,Quer beber, Hirano-san?
+Dialogue: 0,0:12:51.06,0:12:53.35,Sasaki-Main,Hirano,0000,0000,0000,,Faz tempo que não tomo isso.
+Dialogue: 0,0:12:55.54,0:12:58.71,Sasaki-Main,Hirano,0000,0000,0000,,Que cara é essa? Você\Ndisse que podia tomar.
+Dialogue: 0,0:12:58.78,0:12:59.83,Sasaki-Main,Kagiura,0000,0000,0000,,Não é nada.
+Dialogue: 0,0:13:00.03,0:13:02.21,Sasaki-Main,Kagiura/Hirano,0000,0000,0000,,— Você é lerdo, Hirano-san.\N— O quê?!
+Dialogue: 0,0:13:02.44,0:13:04.35,Sasaki-Main,Hanzawa,0000,0000,0000,,O Kagiura-kun tá fazendo corpo mole.
+Dialogue: 0,0:13:04.55,0:13:05.97,Sasaki-Main,Kagiura,0000,0000,0000,,Ah, Hanzawa-san?!
+Dialogue: 0,0:13:07.02,0:13:09.01,Sasaki-Main,Kagiura/Hirano,0000,0000,0000,,— U-Um gato?!\N— Que enorme!
+Dialogue: 0,0:13:11.00,0:13:12.22,Sasaki-Main,Hirano,0000,0000,0000,,O que é isso na boca dele?
+Dialogue: 0,0:13:12.50,0:13:14.41,Sasaki-Main,Garoto 2,0000,0000,0000,,A chave da minha casa!
+Dialogue: 0,0:13:14.61,0:13:16.92,Sasaki-Main,Garoto 2,0000,0000,0000,,Alguém pegue esse gato!
+Dialogue: 0,0:13:19.64,0:13:21.62,Sasaki-Main,Miyano,0000,0000,0000,,Senpai, boa pegada!
+Dialogue: 0,0:13:24.61,0:13:26.90,Sasaki-Main,Miyano,0000,0000,0000,,Ei, não pode pegar isso.
+Dialogue: 0,0:13:28.90,0:13:30.91,Sasaki-Main,Garoto 2,0000,0000,0000,,Muito obrigado!
+Dialogue: 0,0:13:31.11,0:13:32.90,Sasaki-Main,Garoto 2,0000,0000,0000,,Ai, que bom...
+Dialogue: 0,0:13:33.46,0:13:36.23,Sasaki-Main,Miyano,0000,0000,0000,,É um problema enorme\Nperder a chave de casa, viu?
+Dialogue: 0,0:13:36.43,0:13:38.80,Sasaki-Main,Sasaki,0000,0000,0000,,Era a sua caça, é?
+Dialogue: 0,0:13:39.24,0:13:40.67,Sasaki-Main,Hanzawa,0000,0000,0000,,Um gato...
+Dialogue: 0,0:13:41.01,0:13:42.22,Sasaki-Main,Hirano,0000,0000,0000,,O que foi?
+Dialogue: 0,0:13:43.00,0:13:45.10,Sasaki-Main,Hanzawa,0000,0000,0000,,Acho que tive uma ideia.
+Dialogue: 0,0:13:45.30,0:13:47.92,Sasaki-Main,Hanzawa/Hirano,0000,0000,0000,,— Esperem no Comitê Disciplinar.\N— Aonde vai?
+Dialogue: 0,0:13:48.65,0:13:51.17,Sasaki-Main,Hanzawa,0000,0000,0000,,No meu lugar secreto.
+Dialogue: 0,0:13:53.01,0:13:55.46,Sasaki-Main,Sasaki/Miyano,0000,0000,0000,,— Tchauzinho.\N— Até.
+Dialogue: 0,0:13:56.34,0:13:58.62,Sasaki-Main,Hirano,0000,0000,0000,,E-Ele respondeu!
+Dialogue: 0,0:14:00.28,0:14:01.65,Sasaki-Main,Kagiura,0000,0000,0000,,Sim.
+Dialogue: 0,0:14:10.09,0:14:13.49,Sasaki-Main,Sasaki,0000,0000,0000,,Então, vamos voltar pra\Nsala do comitê, Mya-chan.
+Dialogue: 0,0:14:13.69,0:14:15.09,Sasaki-Main,Miyano,0000,0000,0000,,Certo.
+Dialogue: 0,0:14:15.77,0:14:16.92,Sasaki-Main,Miyano,0000,0000,0000,,Hirano-senpai.
+Dialogue: 0,0:14:17.53,0:14:19.17,Sasaki-Main,Miyano,0000,0000,0000,,Vamos voltar, então.
+Dialogue: 0,0:14:19.54,0:14:20.36,Sasaki-Main,Miyano,0000,0000,0000,,É, vamos.
+Dialogue: 0,0:14:21.75,0:14:24.88,Sasaki-Main,Hirano,0000,0000,0000,,Kagi-kun. Você precisa voltar pro clube.
+Dialogue: 0,0:14:25.08,0:14:29.43,Sasaki-Main,Kagiura,0000,0000,0000,,Poxa... Mas queria ficar mais um\Npouco com você, Hirano-san.
+Dialogue: 0,0:14:33.14,0:14:36.14,Sasaki-Main,Hirano,0000,0000,0000,,Pronto, já foi um pouco. Chega. Volte.
+Dialogue: 0,0:14:38.26,0:14:40.06,Sasaki-Main,Kagiura,0000,0000,0000,,Você é malvado.
+Dialogue: 0,0:14:44.21,0:14:45.94,Sasaki-Main,Miyano,0000,0000,0000,,Por que será?
+Dialogue: 0,0:14:46.14,0:14:50.25,Sasaki-Main,Miyano,0000,0000,0000,,Dificilmente encontramos o que\Nperdemos quando estamos procurando.
+Dialogue: 0,0:14:50.50,0:14:51.32,Sasaki-Main,Miyano,0000,0000,0000,,É...
+Dialogue: 0,0:14:55.30,0:14:56.95,Sasaki-Italics,Miyano,0000,0000,0000,,Este corredor...
+Dialogue: 0,0:14:57.30,0:15:00.56,Sasaki-Italics,Miyano,0000,0000,0000,,Passamos por aqui na festa pós-festival...
+Dialogue: 0,0:15:10.99,0:15:15.46,Sasaki-Main,Sasaki,0000,0000,0000,,Mya-chan. Não queria ficar quieto\Nsobre isso, então vou contar uma coisa.
+Dialogue: 0,0:15:15.66,0:15:17.41,Sasaki-Main,Miyano,0000,0000,0000,,T-Tá bom...
+Dialogue: 0,0:15:18.87,0:15:21.84,Sasaki-Main,Sasaki,0000,0000,0000,,Eu não ensinei nada de\Nmatemática pro Kuresawa-kun.
+Dialogue: 0,0:15:22.99,0:15:25.44,Sasaki-Main,Miyano,0000,0000,0000,,Ah, é mesmo?
+Dialogue: 0,0:15:25.64,0:15:28.13,Sasaki-Main,Miyano,0000,0000,0000,,Por que o Kuresawa mentiu?
+Dialogue: 0,0:15:29.15,0:15:32.24,Sasaki-Main,Miyano,0000,0000,0000,,Ele perguntou se não vou\Nme confessar pra você.
+Dialogue: 0,0:15:34.02,0:15:38.95,Sasaki-Main,Sasaki,0000,0000,0000,,Parece que ele tinha percebido que\Ngosto de você já faz um tempo.
+Dialogue: 0,0:15:39.15,0:15:42.00,Sasaki-Main,Sasaki,0000,0000,0000,,A gente só estava falando disso.
+Dialogue: 0,0:15:43.53,0:15:47.41,Sasaki-Main,Sasaki,0000,0000,0000,,Bom, parece que você não\Ncomentou nada com o Kuresawa.
+Dialogue: 0,0:15:49.03,0:15:52.08,Sasaki-Main,Sasaki,0000,0000,0000,,Ele soube disso por culpa minha.
+Dialogue: 0,0:15:52.28,0:15:54.24,Sasaki-Main,Sasaki,0000,0000,0000,,Então, caso o Kuresawa-kun diga algo...
+Dialogue: 0,0:15:54.44,0:15:55.76,Sasaki-Main,Miyano,0000,0000,0000,,Tudo bem.
+Dialogue: 0,0:15:59.96,0:16:03.85,Sasaki-Main,Sasaki,0000,0000,0000,,Achei que poderia ser\Nruim esconder isso...
+Dialogue: 0,0:16:04.29,0:16:09.54,Sasaki-Main,Sasaki,0000,0000,0000,,O Kuresawa-kun ficou quieto porque\Npensou que você poderia ficar sem graça.
+Dialogue: 0,0:16:09.74,0:16:11.67,Sasaki-Main,Miyano,0000,0000,0000,,Fico com vergonha mesmo...
+Dialogue: 0,0:16:14.43,0:16:19.16,Sasaki-Italics,Miyano,0000,0000,0000,,Até que ponto o Kuresawa está sabendo?
+Dialogue: 0,0:16:19.47,0:16:22.02,Sasaki-Italics,Kuresawa,0000,0000,0000,,Não dá pra subestimar os que namoram.
+Dialogue: 0,0:16:24.38,0:16:28.17,Sasaki-Italics,Sasaki,0000,0000,0000,,Ele está consciente disso como\Numa história de romance.
+Dialogue: 0,0:16:31.15,0:16:32.48,Sasaki-Main,Sasaki,0000,0000,0000,,Miyano!
+Dialogue: 0,0:16:37.09,0:16:39.02,Sasaki-Main,Sasaki,0000,0000,0000,,Desculpa. Doeu?
+Dialogue: 0,0:16:39.22,0:16:42.23,Sasaki-Main,Miyano,0000,0000,0000,,Tudo bem, não doeu.
+Dialogue: 0,0:16:42.68,0:16:44.77,Sasaki-Main,Sasaki,0000,0000,0000,,Que bom que você está bem.
+Dialogue: 0,0:16:45.25,0:16:47.39,Sasaki-Main,Sasaki/Miyano,0000,0000,0000,,— Desculpa.\N— Tá tudo bem!
+Dialogue: 0,0:16:47.59,0:16:50.71,Sasaki-Main,Miyano,0000,0000,0000,,Graças a você, o gato não trombou comigo.
+Dialogue: 0,0:16:50.90,0:16:51.64,Sasaki-Main,Miyano,0000,0000,0000,,É.
+Dialogue: 0,0:16:52.45,0:16:53.90,Sasaki-Main,Miyano,0000,0000,0000,,Não é?
+Dialogue: 0,0:16:54.55,0:16:58.12,Sasaki-Main,Miyano,0000,0000,0000,,Aliás, estamos vendo muitos gatos hoje.
+Dialogue: 0,0:16:59.39,0:17:02.12,Sasaki-Main,Miyano,0000,0000,0000,,Esse também tá com algo na boca.
+Dialogue: 0,0:17:02.45,0:17:03.96,Sasaki-Main,Sasaki,0000,0000,0000,,É mesmo.
+Dialogue: 0,0:17:05.02,0:17:07.88,On Screen,sign,0000,0000,0000,,{\fad(200,1)\c&H000000&\3c&H789D95&\b0\bord2}Sala do\NConselho Estudantil
+Dialogue: 0,0:17:05.53,0:17:07.88,Sasaki-Main,Miyano,0000,0000,0000,,Chave da sala do Conselho Estudantil...
+Dialogue: 0,0:17:09.88,0:17:11.88,On Screen,sign,0000,0000,0000,,{\c&H303938&\3c&HCBCFDC&\fs27\bord2\fnTimes New Roman\pos(250,70)}Comitê Disciplinar
+Dialogue: 0,0:17:12.57,0:17:14.79,Sasaki-Main,Hanzawa/Miyano,0000,0000,0000,,— Bem-vindos de volta.\N— Presidente?
+Dialogue: 0,0:17:14.99,0:17:16.51,Sasaki-Main,Hanzawa,0000,0000,0000,,{\i1}Ex{\i0}-presidente.
+Dialogue: 0,0:17:17.17,0:17:18.74,Sasaki-Main,Hirano,0000,0000,0000,,O que é isso?
+Dialogue: 0,0:17:19.88,0:17:21.28,Sasaki-Main,Hanzawa,0000,0000,0000,,Achei o que perderam.
+Dialogue: 0,0:17:22.12,0:17:23.21,Sasaki-Main,Hanzawa,0000,0000,0000,,Aqui.
+Dialogue: 0,0:17:23.91,0:17:25.77,Sasaki-Main,Miyano,0000,0000,0000,,Onde achou?
+Dialogue: 0,0:17:25.97,0:17:28.43,Sasaki-Main,Hanzawa,0000,0000,0000,,Na sala do Conselho Estudantil.
+Dialogue: 0,0:17:28.63,0:17:34.05,Sasaki-Main,Hanzawa,0000,0000,0000,,Lá está sem chave. Como a porta\Nfica aberta, os gatos se aglomeram.
+Dialogue: 0,0:17:34.25,0:17:36.46,Sasaki-Main,Miyano,0000,0000,0000,,Ah, a chave.
+Dialogue: 0,0:17:38.13,0:17:39.73,Sasaki-Main,Hanzawa,0000,0000,0000,,Onde acharam?
+Dialogue: 0,0:17:39.93,0:17:41.79,Sasaki-Main,Miyano,0000,0000,0000,,Um gato estava com ela na boca.
+Dialogue: 0,0:17:45.63,0:17:48.54,Sasaki-Main,Hanzawa,0000,0000,0000,,Ei. Tá sabendo de algo, né?
+Dialogue: 0,0:17:49.13,0:17:50.98,Sasaki-Main,Hanzawa,0000,0000,0000,,Ai, parece piada.
+Dialogue: 0,0:17:51.18,0:17:54.38,Sasaki-Main,Hanzawa,0000,0000,0000,,Colheram o que plantaram.
+Dialogue: 0,0:17:54.77,0:17:58.30,Sasaki-Main,Hanzawa,0000,0000,0000,,Não contem a ninguém.\NVou falar por que para vocês.
+Dialogue: 0,0:18:00.82,0:18:04.61,Sasaki-Main,Hanzawa,0000,0000,0000,,A verdade é que o presidente\Ndo Conselho Estudantil
+Dialogue: 0,0:18:04.81,0:18:07.95,Sasaki-Main,Hanzawa,0000,0000,0000,,dá comida pros gatos escondido.
+Dialogue: 0,0:18:08.15,0:18:12.03,Sasaki-Main,Hanzawa,0000,0000,0000,,Por isso, alguns gatos começaram\Na ficar aqui na escola.
+Dialogue: 0,0:18:12.23,0:18:15.82,Sasaki-Main,Miyano,0000,0000,0000,,É mesmo, eu já vi uma caixa com ração.
+Dialogue: 0,0:18:16.09,0:18:17.20,Sasaki-Main,Sasaki,0000,0000,0000,,Ah, eu também.
+Dialogue: 0,0:18:17.49,0:18:20.07,Sasaki-Main,Ezaki/Calouro,0000,0000,0000,,— Sim, sim.\N— É, já vi.
+Dialogue: 0,0:18:20.60,0:18:24.18,Sasaki-Main,Miyano,0000,0000,0000,,Achei que algum professor ou a\Nprópria escola estivesse criando eles.
+Dialogue: 0,0:18:25.35,0:18:27.41,Sasaki-Main,Hanzawa,0000,0000,0000,,Todo mundo tá sabendo então!
+Dialogue: 0,0:18:27.61,0:18:31.55,Sasaki-Main,Hirano,0000,0000,0000,,Achei que a Associação de Estudos\Nde Criação estivesse fazendo isso.
+Dialogue: 0,0:18:31.75,0:18:34.30,Sasaki-Main,Miyano/Hirano,0000,0000,0000,,— Existe isso?\N— Sim...
+Dialogue: 0,0:18:34.50,0:18:38.03,Sasaki-Main,Hirano,0000,0000,0000,,Eles não buscam por membros,\Nentão ninguém os conhece.
+Dialogue: 0,0:18:38.23,0:18:40.44,Sasaki-Main,Hirano,0000,0000,0000,,Mas eles são mencionados\Nna caderneta da escola.
+Dialogue: 0,0:18:40.81,0:18:46.32,Sasaki-Main,Hanzawa,0000,0000,0000,,É um grupo que só tem o\Npresidente do conselho e mais um.
+Dialogue: 0,0:18:46.52,0:18:49.81,Sasaki-Main,Hanzawa,0000,0000,0000,,O presidente descobriu que estavam\Ndando ração e criou a associação.
+Dialogue: 0,0:18:50.15,0:18:52.39,Sasaki-Main,Miyano,0000,0000,0000,,Abuso de autoridade?
+Dialogue: 0,0:18:52.59,0:18:54.53,Sasaki-Main,Hanzawa,0000,0000,0000,,Eles preencheram a documentação,
+Dialogue: 0,0:18:54.73,0:18:58.32,Sasaki-Main,Hanzawa,0000,0000,0000,,e por ser uma associação,\Na escola não fornece orçamento.
+Dialogue: 0,0:18:58.52,0:19:00.57,Sasaki-Main,Hirano,0000,0000,0000,,O outro é você?
+Dialogue: 0,0:19:00.77,0:19:03.58,Sasaki-Main,Hanzawa,0000,0000,0000,,Claro que não. É um estudante comum.
+Dialogue: 0,0:19:04.37,0:19:08.47,Sasaki-Main,Hanzawa,0000,0000,0000,,De qualquer forma, desde ontem\Na chave do conselho sumiu,
+Dialogue: 0,0:19:08.67,0:19:11.83,Sasaki-Main,Hanzawa,0000,0000,0000,,e quem sabia da situação\Nestava procurando em sigilo.
+Dialogue: 0,0:19:13.08,0:19:17.09,Sasaki-Main,Hanzawa,0000,0000,0000,,Enquanto isso, os gatos que\Nestavam dentro da sala do conselho
+Dialogue: 0,0:19:17.29,0:19:20.84,Sasaki-Main,Hanzawa,0000,0000,0000,,acabaram se espalhando pelo\Ncampus, já que não dava pra trancar.
+Dialogue: 0,0:19:21.25,0:19:23.85,Sasaki-Main,Hanzawa,0000,0000,0000,,Estávamos pegando eles\Nconforme os achávamos por aí,
+Dialogue: 0,0:19:24.99,0:19:27.09,Sasaki-Main,Hanzawa,0000,0000,0000,,mas não tem fim.
+Dialogue: 0,0:19:27.97,0:19:29.90,Sasaki-Main,Hanzawa,0000,0000,0000,,Foi isso que aconteceu.
+Dialogue: 0,0:19:30.10,0:19:31.91,Sasaki-Main,Hanzawa,0000,0000,0000,,Mas parece que conseguimos resolver.
+Dialogue: 0,0:19:32.11,0:19:35.58,Sasaki-Main,Hanzawa,0000,0000,0000,,E fazia tempo que não via o presidente\Ndo conselho tão preocupado.
+Dialogue: 0,0:19:36.95,0:19:38.54,Sasaki-Main,Hanzawa,0000,0000,0000,,Foi bem divertido.
+Dialogue: 0,0:19:38.74,0:19:40.36,Sasaki-Main,Hirano,0000,0000,0000,,Foi divertido, é?
+Dialogue: 0,0:19:40.93,0:19:45.86,Sasaki-Main,Hanzawa,0000,0000,0000,,Com esse incidente, parece que\Nvai negociar pra escola criar gatos.
+Dialogue: 0,0:19:46.06,0:19:48.37,Sasaki-Main,Hanzawa,0000,0000,0000,,No fim, parece que foi bom.
+Dialogue: 0,0:19:48.57,0:19:51.11,Sasaki-Main,Miyano,0000,0000,0000,,Gostei disso. Vou torcer pra dar certo.
+Dialogue: 0,0:19:51.31,0:19:52.37,Sasaki-Main,Ezaki/Calouro,0000,0000,0000,,— Eu também!\N— Eu também!
+Dialogue: 0,0:19:54.01,0:19:56.22,Sasaki-Main,Hirano,0000,0000,0000,,E essa caixa?
+Dialogue: 0,0:19:57.50,0:19:58.84,Sasaki-Main,Hanzawa,0000,0000,0000,,Com isto...
+Dialogue: 0,0:19:59.53,0:20:04.48,Sasaki-Main,Hanzawa,0000,0000,0000,,Aqui tem diversos itens que os gatos recolheram\Nenquanto andavam livres pelo campus.
+Dialogue: 0,0:20:04.68,0:20:06.85,Sasaki-Main,Hanzawa,0000,0000,0000,,Trouxe da sala do Conselho Estudantil!
+Dialogue: 0,0:20:08.82,0:20:12.10,Sasaki-Main,Hirano,0000,0000,0000,,Não aumente nosso trabalho!\NDevolva pra eles!
+Dialogue: 0,0:20:12.10,0:20:13.28,Sasaki-Main,Hanzawa,0000,0000,0000,,Claro que não.
+Dialogue: 0,0:20:13.48,0:20:16.42,Sasaki-Main,Hanzawa,0000,0000,0000,,Achados e perdidos é responsabilidade\Ndo Conselho Disciplinar.
+Dialogue: 0,0:20:16.62,0:20:18.52,Sasaki-Main,Hanzawa,0000,0000,0000,,Não podemos negligenciar!
+Dialogue: 0,0:20:19.25,0:20:21.47,Sasaki-Main,Ezaki,0000,0000,0000,,Aumento de trabalho a essa hora?
+Dialogue: 0,0:20:21.67,0:20:22.90,Sasaki-Main,Hanzawa,0000,0000,0000,,Fazer o quê?
+Dialogue: 0,0:20:23.10,0:20:26.07,Sasaki-Main,Hanzawa,0000,0000,0000,,Se não terminar hoje, posso vir amanhã.
+Dialogue: 0,0:20:26.07,0:20:28.16,Sasaki-Main,Ezaki,0000,0000,0000,,Sério? Valeu!
+Dialogue: 0,0:20:29.22,0:20:31.16,Sasaki-Main,Hanzawa,0000,0000,0000,,Vou ficar ocupado de novo.
+Dialogue: 0,0:20:33.16,0:20:36.78,Sasaki-Main,Hanzawa,0000,0000,0000,,Ah, eu vou devolver a chave do conselho.
+Dialogue: 0,0:20:36.98,0:20:39.30,Sasaki-Main,Miyano,0000,0000,0000,,Conto com você...
+Dialogue: 0,0:20:39.50,0:20:42.41,Sasaki-Main,Hirano/Miyano,0000,0000,0000,,— Precisamos avisar sobre este aqui.\N— Sim!
+Dialogue: 0,0:20:42.61,0:20:46.30,Sasaki-Main,Calouro/Miyano,0000,0000,0000,,— Eu ligo.\N— Certo, por favor.
+Dialogue: 0,0:20:46.61,0:20:49.43,Sasaki-Main,Ezaki,0000,0000,0000,,E o grupo de investigação\Npode ser dispersado.
+Dialogue: 0,0:20:49.63,0:20:52.38,Sasaki-Main,Hanzawa,0000,0000,0000,,O tempo de atividade foi tão curto...
+Dialogue: 0,0:20:52.58,0:20:54.94,Sasaki-Main,Hanzawa,0000,0000,0000,,Eu posso continuar por mais tempo.
+Dialogue: 0,0:20:55.14,0:20:58.63,Sasaki-Main,Miyano,0000,0000,0000,,Por favor, foque em\Nestudar pro vestibular.
+Dialogue: 0,0:21:07.37,0:21:10.74,Sasaki-Main,Sasaki/Miyano,0000,0000,0000,,— Você tá cheio de pelo.\N— É mesmo.
+Dialogue: 0,0:21:10.94,0:21:13.13,Sasaki-Main,Miyano,0000,0000,0000,,Seu braço direito também, senpai!
+Dialogue: 0,0:21:13.94,0:21:16.08,Sasaki-Main,Miyano,0000,0000,0000,,Vou pegar uma fita adesiva...
+Dialogue: 0,0:21:21.95,0:21:24.61,Sasaki-Main,Miyano,0000,0000,0000,,Obrigado, Sasaki-senpai.
+Dialogue: 0,0:21:24.81,0:21:26.85,Sasaki-Main,Miyano,0000,0000,0000,,Com a sua ajuda, pudemos\Ndesvendar o mistério.
+Dialogue: 0,0:21:27.05,0:21:29.39,Sasaki-Main,Sasaki,0000,0000,0000,,Que isso. Eu nem fiz nada.
+Dialogue: 0,0:21:29.86,0:21:32.28,Sasaki-Main,Miyano,0000,0000,0000,,Você pegou o gato, oras.
+Dialogue: 0,0:21:32.89,0:21:35.14,Sasaki-Main,Sasaki,0000,0000,0000,,Peguei no momento certo.
+Dialogue: 0,0:21:38.65,0:21:42.18,Sasaki-Main,Sasaki,0000,0000,0000,,O Conselho Disciplinar é\Nsempre agitado assim?
+Dialogue: 0,0:21:42.38,0:21:44.15,Sasaki-Main,Miyano,0000,0000,0000,,Até que sim...
+Dialogue: 0,0:21:44.47,0:21:47.25,Sasaki-Main,Sasaki,0000,0000,0000,,Achei que era um lugar mais sério.
+Dialogue: 0,0:21:47.61,0:21:51.90,Sasaki-Main,Sasaki,0000,0000,0000,,Bom, se tem até um tingido\Nde loiro como o Hirano...
+Dialogue: 0,0:21:55.98,0:21:57.91,Sasaki-Main,Sasaki/Miyano,0000,0000,0000,,— Mya-chan.\N— Sim?
+Dialogue: 0,0:21:58.51,0:22:01.17,Sasaki-Main,Sasaki,0000,0000,0000,,Você se diverte no Comitê Disciplinar?
+Dialogue: 0,0:22:02.83,0:22:03.88,Sasaki-Main,Miyano,0000,0000,0000,,Sim!
+

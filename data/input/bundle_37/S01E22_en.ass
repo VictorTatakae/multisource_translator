@@ -1,0 +1,398 @@
+[Script Info]
+Title: [Erai-raws] English (US)
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: main,Trebuchet MS,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: top,Trebuchet MS,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: italics,Trebuchet MS,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: italicstop,Trebuchet MS,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashback,Trebuchet MS,26,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashbackitalics,Trebuchet MS,26,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: flashbacktop,Trebuchet MS,26,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashbackitalicstop,Trebuchet MS,26,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: doublespeak,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,4,2,0010,0010,0018,0
+Style: sign_5013_40_The_Rising_of_th,Times New Roman,30,&H00712B7A,&H000000FF,&H00D49CD8,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0030,0030,0020,1
+Style: sign_81788_789_Walking_Over_Cor,Times New Roman,20,&H00F3F4F2,&H000000FF,&H000A0A09,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0200,1
+Style: sign_24244_172_Growth_affected_,Trebuchet MS,12,&H00C0C0C0,&H000000FF,&H00101010,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0065,1
+Style: sign_3370_33_The_Rising_of_th,Times New Roman,30,&H0022009A,&H000000FF,&H00000000,&H001F273C,-1,0,0,0,100,100,0,0,1,2,3,8,0030,0030,0020,1
+Style: sign_16877_133_Missing,Times New Roman,12,&H00E0E0ED,&H000000FF,&H00110725,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0065,1
+Style: sign_3350_39_Register_the_Ake,Trebuchet MS,12,&H05FFFFFF,&H000000FF,&H19A1B8B6,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0030,0030,0240,1
+Style: sign_5367_37_Lullaby_at_Dawn,Times New Roman,14,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0090,0030,0055,1
+Style: sign_15645_100_Detecting_transf,Trebuchet MS,12,&H05EFF2EF,&H000000FF,&H6492919B,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0175,1
+Style: sign_7873_50_Detecting_transf,Trebuchet MS,12,&H05EFF2EF,&H000000FF,&H1992919B,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0030,0030,0175,1
+Style: sign_32007_288_Barbarian_Armor_,Trebuchet MS,16,&H05EFF2EF,&H000000FF,&H1992919B,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,1,0195,0030,0270,1
+Style: sign_2126_13_Would_you_like_t,Trebuchet MS,12,&H05EFF2EF,&H000000FF,&H6492919B,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0185,1
+Style: sign_17644_161_Missing,Trebuchet MS,12,&H05EFF2EF,&H000000FF,&H6492919B,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,1,0170,0030,0260,1
+Style: sign_17644_162_Missing,Trebuchet MS,8,&H05EFF2EF,&H000000FF,&H6492919B,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,7,0170,0425,0260,1
+Style: sign_17644_162_Rarity_,Trebuchet MS,11,&H05EFF2EF,&H000000FF,&H6492919B,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,7,0168,0440,0135,1
+Style: sign_17644_163_Missing_,Trebuchet MS,8,&H05EFF2EF,&H000000FF,&H6492919B,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,7,0245,0363,0136,1
+Style: sign_18220_176_Missing,Trebuchet MS,12,&H05EFF2EF,&H000000FF,&H6492919B,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,1,0210,0387,0251,1
+Style: sign_23783_246_Missing,Trebuchet MS,12,&H05EFF2EF,&H000000FF,&H6492919B,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,1,0175,0030,0255,1
+Style: sign_23783_247_Rarity_,Trebuchet MS,11,&H05EFF2EF,&H000000FF,&H6492919B,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,7,0175,0425,0140,1
+Style: sign_23783_248_Missing_,Trebuchet MS,8,&H05EFF2EF,&H000000FF,&H6492919B,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,7,0255,0030,0140,1
+Style: sign_25111_267_Soul_Eater_Shiel,Trebuchet MS,12,&H05EFF2EF,&H000000FF,&H6492919B,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,1,0194,0344,0306,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:14.82,0:00:16.07,main,R,0000,0000,0000,,Naofumi-sama...
+Dialogue: 0,0:00:16.57,0:00:17.91,main,R,0000,0000,0000,,Naofumi-sama.
+Dialogue: 0,0:00:21.27,0:00:22.75,main,F,0000,0000,0000,,We're here.
+Dialogue: 0,0:00:25.92,0:00:28.46,main,R,0000,0000,0000,,Look, Naofumi-sama.
+Dialogue: 0,0:00:29.88,0:00:32.59,main,R,0000,0000,0000,,The crest has changed from \Nthree heroes to four.
+Dialogue: 0,0:00:33.47,0:00:35.84,main,R,0000,0000,0000,,This country is about to change.
+Dialogue: 0,0:00:36.14,0:00:40.64,main,N,0000,0000,0000,,Yeah. And now we can actually upgrade \Nclasses instead of being turned away.
+Dialogue: 0,0:00:40.97,0:00:43.68,main,R,0000,0000,0000,,We'd better thank the queen.
+Dialogue: 0,0:00:47.32,0:00:52.78,main,Ake,0000,0000,0000,,Her Majesty entrusted us with \Nguarding the dragon hourglass.
+Dialogue: 0,0:00:53.07,0:00:55.03,main,Ake,0000,0000,0000,,Now, come this way.
+Dialogue: 0,0:00:57.45,0:01:01.24,main,Ake,0000,0000,0000,,We will hereby begin the \Nclass upgrade ritual.
+Dialogue: 0,0:01:13.92,0:01:15.09,sign_15645_100_Detecting_transf,Sign,0000,0000,0000,,{\fad(250,250)\blur3}Class upgrade process initiated
+Dialogue: 0,0:01:18.64,0:01:20.51,sign_2126_13_Would_you_like_t,Sign,0000,0000,0000,,{\fad(250,1)\blur3}Would you like to let the targets choose freely?
+Dialogue: 0,0:01:41.28,0:01:44.29,sign_3370_33_The_Rising_of_th,,0000,0000,0000,,{\fad(750,1)}The Rising of the Shield Hero
+Dialogue: 0,0:02:54.65,0:02:59.57,sign_5367_37_Lullaby_at_Dawn,,0000,0000,0000,,{\fad(481,500)}Four Heroes Council
+Dialogue: 0,0:03:00.19,0:03:04.07,main,Mir,0000,0000,0000,,Was there a problem?
+Dialogue: 0,0:03:04.36,0:03:08.28,main,N,0000,0000,0000,,Yeah. We got to upgrade classes \Nthanks to you, but...
+Dialogue: 0,0:03:15.17,0:03:16.59,flashback,N,0000,0000,0000,,Are you done?
+Dialogue: 0,0:03:21.80,0:03:23.97,flashback,N,0000,0000,0000,,Wow, that's incredible!
+Dialogue: 0,0:03:25.43,0:03:28.39,flashback,F,0000,0000,0000,,Hey, Master...
+Dialogue: 0,0:03:28.39,0:03:29.43,flashback,N,0000,0000,0000,,What is it?
+Dialogue: 0,0:03:29.89,0:03:32.60,flashback,F,0000,0000,0000,,I couldn't pick the one I wanted.
+Dialogue: 0,0:03:33.69,0:03:34.98,flashback,R,0000,0000,0000,,Same here.
+Dialogue: 0,0:03:34.98,0:03:37.02,flashback,R,0000,0000,0000,,I couldn't, either.
+Dialogue: 0,0:03:37.82,0:03:40.57,flashback,N,0000,0000,0000,,Hey, what's going on here?
+Dialogue: 0,0:03:40.99,0:03:43.32,flashback,Ake,0000,0000,0000,,Uh... that can't be!
+Dialogue: 0,0:03:44.11,0:03:46.33,main,Mir,0000,0000,0000,,I have heard that specific items
+Dialogue: 0,0:03:46.33,0:03:51.78,main,Mir,0000,0000,0000,,can sometimes affect the \Nclass upgrade process.
+Dialogue: 0,0:03:52.02,0:03:55.88,main,N,0000,0000,0000,,The cowlick Fitoria gave \Nher is probably the cause.
+Dialogue: 0,0:03:56.34,0:03:57.00,main,F,0000,0000,0000,,Gah!
+Dialogue: 0,0:03:57.92,0:03:59.47,main,Mir,0000,0000,0000,,Fitoria?
+Dialogue: 0,0:03:59.80,0:04:01.80,main,Mir,0000,0000,0000,,You mean the Filolial Queen?
+Dialogue: 0,0:04:02.30,0:04:04.43,main,Mel,0000,0000,0000,,I wish you could've seen her.
+Dialogue: 0,0:04:04.68,0:04:06.80,main,Mel,0000,0000,0000,,She just looked so sublime!
+Dialogue: 0,0:04:06.80,0:04:08.03,main,Mir,0000,0000,0000,,Melty!
+Dialogue: 0,0:04:08.39,0:04:11.43,main,Mir,0000,0000,0000,,Could you tell me more?
+Dialogue: 0,0:04:11.43,0:04:12.35,main,Mel,0000,0000,0000,,Of course!
+Dialogue: 0,0:04:12.35,0:04:16.24,main,Mel,0000,0000,0000,,Fitoria-san in her bird form \Nwas as big as a Tyrant,
+Dialogue: 0,0:04:16.24,0:04:18.40,main,Mel,0000,0000,0000,,and had feathers the color of the sky.
+Dialogue: 0,0:04:18.40,0:04:19.44,main,Mir,0000,0000,0000,,What else?
+Dialogue: 0,0:04:19.82,0:04:22.95,main,Mel,0000,0000,0000,,On her head, she had special feathers \Nthat were kind of like a crown.
+Dialogue: 0,0:04:22.95,0:04:26.70,main,Mel,0000,0000,0000,,When she gave me a ride, I really \Nfelt like I was in a dream!
+Dialogue: 0,0:04:29.62,0:04:31.62,main,Mir,0000,0000,0000,,U-Unbelievable!
+Dialogue: 0,0:04:31.62,0:04:35.67,main,Mir,0000,0000,0000,,I wish I could experience \Nthat just once in my life!
+Dialogue: 0,0:04:36.17,0:04:37.99,top,Mir,0000,0000,0000,,It must've been the most wonderful...
+Dialogue: 0,0:04:36.92,0:04:39.00,main,N,0000,0000,0000,,Like daughter, like mother, huh?
+Dialogue: 0,0:04:41.26,0:04:42.88,main,Mir,0000,0000,0000,,Pardon me.
+Dialogue: 0,0:04:43.30,0:04:44.47,main,N,0000,0000,0000,,So?
+Dialogue: 0,0:04:44.47,0:04:46.72,main,N,0000,0000,0000,,Why'd you call us here?
+Dialogue: 0,0:04:47.80,0:04:50.81,main,Mir,0000,0000,0000,,I'm planning to throw a party tonight,
+Dialogue: 0,0:04:50.81,0:04:53.39,main,Mir,0000,0000,0000,,with all four heroes in attendance.
+Dialogue: 0,0:04:53.98,0:04:56.27,main,N,0000,0000,0000,,Tell me things like that sooner.
+Dialogue: 0,0:04:56.27,0:04:59.48,main,Mir,0000,0000,0000,,If I had, you wouldn't have come.
+Dialogue: 0,0:05:00.40,0:05:04.78,main,Mir,0000,0000,0000,,That said, the party is but an excuse.
+Dialogue: 0,0:05:05.11,0:05:09.66,main,Mir,0000,0000,0000,,There's something I need \Nthe heroes to know about.
+Dialogue: 0,0:05:10.74,0:05:13.08,main,Mir,0000,0000,0000,,It's extremely important.
+Dialogue: 0,0:05:15.87,0:05:20.12,main,N,0000,0000,0000,,Sorry I couldn't get you the \Nclass upgrades you wanted.
+Dialogue: 0,0:05:20.54,0:05:22.34,main,R,0000,0000,0000,,It's not your fault.
+Dialogue: 0,0:05:22.34,0:05:25.92,main,N,0000,0000,0000,,I wanted you to choose freely,
+Dialogue: 0,0:05:25.92,0:05:28.72,main,N,0000,0000,0000,,so you'd be fine after I'm gone.
+Dialogue: 0,0:05:30.35,0:05:33.27,main,G,0000,0000,0000,,This way, Sir Shield Hero.
+Dialogue: 0,0:05:33.27,0:05:34.64,main,N,0000,0000,0000,,We'll talk later.
+Dialogue: 0,0:05:37.27,0:05:38.81,main,R,0000,0000,0000,,Naofumi-sama...
+Dialogue: 0,0:05:46.45,0:05:50.70,main,Mel,0000,0000,0000,,I wasn't expecting to see \Nyou so soon, Filo-chan.
+Dialogue: 0,0:05:50.70,0:05:51.91,main,F,0000,0000,0000,,Same here!
+Dialogue: 0,0:05:51.91,0:05:55.62,main,F,0000,0000,0000,,Oh, Mel-chan, let's explore \Nthe castle later.
+Dialogue: 0,0:05:55.62,0:05:56.41,main,,0000,0000,0000,,Okay!
+Dialogue: 0,0:05:57.54,0:05:59.75,main,F,0000,0000,0000,,I'm hungry...
+Dialogue: 0,0:05:59.75,0:06:01.79,main,F,0000,0000,0000,,Where's Master?
+Dialogue: 0,0:06:02.29,0:06:05.38,main,R,0000,0000,0000,,Naofumi-sama has something important to do,
+Dialogue: 0,0:06:05.38,0:06:07.05,main,R,0000,0000,0000,,so let's go ahead and start.
+Dialogue: 0,0:06:07.05,0:06:07.80,main,F,0000,0000,0000,,'Kay.
+Dialogue: 0,0:06:21.06,0:06:23.02,italics,N,0000,0000,0000,,What is with these guys?
+Dialogue: 0,0:06:33.37,0:06:36.25,italics,R,0000,0000,0000,,If Naofumi-sama really does leave...
+Dialogue: 0,0:06:38.62,0:06:43.00,main,Mald,0000,0000,0000,,Having a filthy demi in here \Nis making my wine taste bad!
+Dialogue: 0,0:06:43.92,0:06:48.22,main,Mald,0000,0000,0000,,You may be with the Shield, \Nbut know your place!
+Dialogue: 0,0:06:49.27,0:06:50.92,main,Mald,0000,0000,0000,,Listen well!
+Dialogue: 0,0:06:51.72,0:06:56.14,main,Mald,0000,0000,0000,,As long as we have Itsuki-sama, \Nwe don't need any other heroes!
+Dialogue: 0,0:06:56.45,0:06:59.85,main,Mald,0000,0000,0000,,Especially not the disgrace \Nknown as the Shield Hero!
+Dialogue: 0,0:07:01.15,0:07:03.86,main,Mald,0000,0000,0000,,Tell your coward of a master
+Dialogue: 0,0:07:03.86,0:07:06.83,main,Mald,0000,0000,0000,,to get lost before he gets hurt!
+Dialogue: 0,0:07:06.83,0:07:08.31,main,Mald,0000,0000,0000,,Got that?
+Dialogue: 0,0:07:08.57,0:07:12.41,main,R,0000,0000,0000,,Who'll be the one to really \Nget hurt, I wonder?
+Dialogue: 0,0:07:15.95,0:07:17.41,main,Maid,0000,0000,0000,,What's all this ruckus?
+Dialogue: 0,0:07:17.41,0:07:19.44,main,Maid,0000,0000,0000,,There's a fight happening \Nin the reception hall!
+Dialogue: 0,0:07:26.80,0:07:27.87,main,Mel,0000,0000,0000,,That pie...
+Dialogue: 0,0:07:29.26,0:07:31.54,main,Mel,0000,0000,0000,,Who is it for,
+Dialogue: 0,0:07:31.54,0:07:33.05,main,Mel,0000,0000,0000,,Sister?
+Dialogue: 0,0:07:36.71,0:07:40.93,main,Mir,0000,0000,0000,,I would like to begin the conference soon,
+Dialogue: 0,0:07:40.93,0:07:44.02,main,Mir,0000,0000,0000,,but you don't seem pleased to be here.
+Dialogue: 0,0:07:47.94,0:07:50.53,flashback,Fit,0000,0000,0000,,Did you really try to make up with them?
+Dialogue: 0,0:07:50.53,0:07:51.82,flashback,N,0000,0000,0000,,Not this again.
+Dialogue: 0,0:07:51.82,0:07:54.28,flashback,Fit,0000,0000,0000,,Did you try to clear your name?
+Dialogue: 0,0:07:56.16,0:07:58.20,main,N,0000,0000,0000,,Since we're all here anyway,
+Dialogue: 0,0:07:58.20,0:08:00.20,main,N,0000,0000,0000,,why don't we have a heart-to-heart?
+Dialogue: 0,0:08:03.62,0:08:04.88,main,N,0000,0000,0000,,Go ahead and start.
+Dialogue: 0,0:08:06.34,0:08:10.67,main,Mir,0000,0000,0000,,Recently, due to the \NThree Heroes Church's antics,
+Dialogue: 0,0:08:10.67,0:08:13.34,main,Mir,0000,0000,0000,,our country has caused you a lot of trouble,
+Dialogue: 0,0:08:13.76,0:08:17.56,main,Mir,0000,0000,0000,,and we would very much like \Nto make it up to you.
+Dialogue: 0,0:08:17.56,0:08:22.02,main,Mir,0000,0000,0000,,It seems Cal Mira Archipelago \Nwill activate soon.
+Dialogue: 0,0:08:22.35,0:08:23.48,main,Ren,0000,0000,0000,,Really?
+Dialogue: 0,0:08:23.48,0:08:25.89,main,Its,0000,0000,0000,,It's going to generate a bonus field?
+Dialogue: 0,0:08:26.73,0:08:28.23,main,N,0000,0000,0000,,"Activate"?
+Dialogue: 0,0:08:28.23,0:08:29.73,main,Mir,0000,0000,0000,,By activate,
+Dialogue: 0,0:08:30.25,0:08:34.66,main,Mir,0000,0000,0000,,we mean the once-in-a-decade event where
+Dialogue: 0,0:08:34.66,0:08:36.82,main,Mir,0000,0000,0000,,XP gained in the area is boosted.
+Dialogue: 0,0:08:38.15,0:08:41.37,main,Mot,0000,0000,0000,,You didn't even know about that?
+Dialogue: 0,0:08:43.50,0:08:44.37,main,Mel,0000,0000,0000,,Excuse me.
+Dialogue: 0,0:08:44.87,0:08:45.92,main,Mel,0000,0000,0000,,You may enter.
+Dialogue: 0,0:08:53.76,0:08:57.26,main,Mir,0000,0000,0000,,It's a good thing we \Ndidn't attend the party.
+Dialogue: 0,0:08:57.64,0:09:03.30,main,Mir,0000,0000,0000,,Mal—no, Bitch apparently tried to poison \Nthe food meant for Iwatani-sama's party.
+Dialogue: 0,0:09:04.39,0:09:05.52,main,Mot,0000,0000,0000,,Lies!
+Dialogue: 0,0:09:05.52,0:09:09.02,main,Mot,0000,0000,0000,,My—I mean, Slut would never do that!
+Dialogue: 0,0:09:09.36,0:09:14.52,main,Mel,0000,0000,0000,,No, Si—Bitch admitted it,\Nthanks to her slave pact.
+Dialogue: 0,0:09:15.57,0:09:17.24,main,Mot,0000,0000,0000,,N-No...
+Dialogue: 0,0:09:18.03,0:09:22.16,main,Mir,0000,0000,0000,,Kitamura-sama, you have forged \Na slave pact with her as well.
+Dialogue: 0,0:09:22.16,0:09:25.66,main,Mir,0000,0000,0000,,Why don't you confirm for yourself later?
+Dialogue: 0,0:09:27.13,0:09:29.54,main,N,0000,0000,0000,,Forget about that and keep going.
+Dialogue: 0,0:09:29.92,0:09:33.67,main,Mir,0000,0000,0000,,While my daughter's foolish \Nactions certainly played a part,
+Dialogue: 0,0:09:33.67,0:09:38.79,main,Mir,0000,0000,0000,,the infighting between you heroes has \Nprevented you from leveling up more.
+Dialogue: 0,0:09:39.55,0:09:44.22,main,Mir,0000,0000,0000,,As such, to ensure that you level up\N efficiently in Cal Mira,
+Dialogue: 0,0:09:44.22,0:09:49.27,main,Mir,0000,0000,0000,,why don't you speak your minds \Nand exchange information?
+Dialogue: 0,0:09:49.27,0:09:51.27,main,Ren,0000,0000,0000,,There's no need for that.
+Dialogue: 0,0:09:51.27,0:09:55.27,main,Mot,0000,0000,0000,,Exchange information? \NThere's nothing to say.
+Dialogue: 0,0:09:55.27,0:09:56.77,main,Its,0000,0000,0000,,It would be a waste of time.
+Dialogue: 0,0:09:57.32,0:10:00.49,italics,N,0000,0000,0000,,These guys haven't learned a thing.
+Dialogue: 0,0:10:01.53,0:10:06.66,main,Mir,0000,0000,0000,,It seems you don't understand, \Nso let me be perfectly frank.
+Dialogue: 0,0:10:07.37,0:10:10.05,main,Mir,0000,0000,0000,,If this keeps up, in the next Wave,
+Dialogue: 0,0:10:10.05,0:10:15.17,main,Mir,0000,0000,0000,,all the heroes except Iwatani-sama \Nwill lose their lives.
+Dialogue: 0,0:10:21.55,0:10:23.06,main,Ren,0000,0000,0000,,What do you mean?
+Dialogue: 0,0:10:23.06,0:10:25.02,main,Mir,0000,0000,0000,,Exactly what I said.
+Dialogue: 0,0:10:25.72,0:10:28.44,main,Mir,0000,0000,0000,,You three were defeated in the last Wave,
+Dialogue: 0,0:10:29.06,0:10:31.94,main,Mir,0000,0000,0000,,so I doubt you'll survive the next one.
+Dialogue: 0,0:10:33.23,0:10:38.74,main,Mir,0000,0000,0000,,All four heroes need to \Nrally together to survive the Waves.
+Dialogue: 0,0:10:39.28,0:10:43.04,main,Mir,0000,0000,0000,,Think of this conference as a way \Nto cultivate that solidarity.
+Dialogue: 0,0:10:43.66,0:10:46.37,italics,N,0000,0000,0000,,The queen's right on the money,
+Dialogue: 0,0:10:46.83,0:10:49.33,italics,N,0000,0000,0000,,but can I really "rally together"\N with these guys?
+Dialogue: 0,0:10:52.84,0:10:55.59,main,Its,0000,0000,0000,,First, let's ask Naofumi-san.
+Dialogue: 0,0:10:55.59,0:10:58.92,main,Ren,0000,0000,0000,,Where'd you get that cheat shield?
+Dialogue: 0,0:11:00.51,0:11:01.47,main,N,0000,0000,0000,,Huh?
+Dialogue: 0,0:11:08.79,0:11:10.69,main,R,0000,0000,0000,,I dare you to say that again!
+Dialogue: 0,0:11:10.93,0:11:13.44,main,Mald,0000,0000,0000,,I'll say it as many times as it takes!
+Dialogue: 0,0:11:13.94,0:11:14.98,main,Mald,0000,0000,0000,,Stupid Shield!
+Dialogue: 0,0:11:14.98,0:11:16.28,main,Mald,0000,0000,0000,,Loser!
+Dialogue: 0,0:11:16.28,0:11:17.70,main,Mald,0000,0000,0000,,Weakling hero!
+Dialogue: 0,0:11:18.07,0:11:20.07,main,Mald,0000,0000,0000,,If you don't like it, prove me wrong!
+Dialogue: 0,0:11:20.07,0:11:22.18,main,Mald,0000,0000,0000,,Come on, what's the matter?
+Dialogue: 0,0:11:22.18,0:11:25.66,main,Adv,0000,0000,0000,,I can understand how you must feel,\N but please calm down.
+Dialogue: 0,0:11:26.16,0:11:28.79,main,R,0000,0000,0000,,I know. I'm perfectly calm.
+Dialogue: 0,0:11:31.33,0:11:34.59,main,R,0000,0000,0000,,I'll calmly dispose of this trash.
+Dialogue: 0,0:11:38.76,0:11:40.09,main,N,0000,0000,0000,,Listen up.
+Dialogue: 0,0:11:40.51,0:11:43.64,main,N,0000,0000,0000,,This shield isn't a cheat or anything.
+Dialogue: 0,0:11:44.05,0:11:46.31,main,N,0000,0000,0000,,It's just the result of my hard work.
+Dialogue: 0,0:11:50.05,0:11:54.31,main,N,0000,0000,0000,,Fine. I'll tell you what I know.
+Dialogue: 0,0:11:55.02,0:11:56.23,main,N,0000,0000,0000,,In return,
+Dialogue: 0,0:11:57.23,0:11:59.86,main,N,0000,0000,0000,,you guys talk first.
+Dialogue: 0,0:12:00.99,0:12:02.49,main,Its,0000,0000,0000,,What do we do?
+Dialogue: 0,0:12:02.82,0:12:04.70,main,Ren,0000,0000,0000,,Do we have a choice?
+Dialogue: 0,0:12:05.03,0:12:07.03,main,Mot,0000,0000,0000,,Fine...
+Dialogue: 0,0:12:07.03,0:12:08.66,main,Mot,0000,0000,0000,,First, the basics.
+Dialogue: 0,0:12:09.20,0:12:13.83,main,Mot,0000,0000,0000,,When you pick up a weapon of the same \Ntype as your legendary weapon,
+Dialogue: 0,0:12:11.71,0:12:13.21,sign_2126_13_Would_you_like_t,,0000,0000,0000,,{\fad(250,250)\blur3}Copied Iron Spear
+Dialogue: 0,0:12:13.83,0:12:16.25,main,Mot,0000,0000,0000,,you can copy it using \Nthe weapon copy system.
+Dialogue: 0,0:12:15.88,0:12:16.88,sign_17644_161_Missing,,0000,0000,0000,,{\fad(1,478)}Iron Spear
+Dialogue: 0,0:12:15.88,0:12:16.88,sign_17644_162_Rarity_,,0000,0000,0000,,{\fad(1,478)}Rarity:
+Dialogue: 0,0:12:17.13,0:12:21.01,main,Its,0000,0000,0000,,It sure helped us at the start, because we\N got all these strong weapons for free.
+Dialogue: 0,0:12:21.01,0:12:21.72,main,Ren,0000,0000,0000,,Yeah.
+Dialogue: 0,0:12:21.72,0:12:22.72,main,N,0000,0000,0000,,Wait a second.
+Dialogue: 0,0:12:22.72,0:12:24.80,main,N,0000,0000,0000,,All you have to do is pick it up?
+Dialogue: 0,0:12:24.80,0:12:25.67,main,Mot,0000,0000,0000,,Yeah.
+Dialogue: 0,0:12:26.97,0:12:30.02,main,Its,0000,0000,0000,,Naofumi-san, don't tell me you didn't know...
+Dialogue: 0,0:12:29.22,0:12:31.14,top,N,0000,0000,0000,,Keep going.
+Dialogue: 0,0:12:31.14,0:12:34.27,main,Ren,0000,0000,0000,,Next, with the required \Ncrafting skill and recipes,
+Dialogue: 0,0:12:34.27,0:12:36.31,main,Ren,0000,0000,0000,,when you feed your weapon the materials,
+Dialogue: 0,0:12:36.31,0:12:39.36,main,Ren,0000,0000,0000,,it'll automatically craft the items you need.
+Dialogue: 0,0:12:39.36,0:12:42.24,main,N,0000,0000,0000,,God, I've been doing it by hand.
+Dialogue: 0,0:12:39.94,0:12:41.61,sign_18220_176_Missing,,0000,0000,0000,,{\fad(194,183)}Empty Bottle
+Dialogue: 0,0:12:41.82,0:12:43.78,sign_2126_13_Would_you_like_t,,0000,0000,0000,,{\fad(250,250)\blur3}Craft Empty Bottle
+Dialogue: 0,0:12:42.24,0:12:44.03,main,Its,0000,0000,0000,,What's wrong with you?
+Dialogue: 0,0:12:44.53,0:12:47.57,main,Its,0000,0000,0000,,And then, there's a teleport skill.
+Dialogue: 0,0:12:47.95,0:12:51.32,main,Its,0000,0000,0000,,You can move instantly to any \Nlocation you've registered with it.
+Dialogue: 0,0:12:51.32,0:12:54.78,main,Its,0000,0000,0000,,Wait, did you not know about this one, either?
+Dialogue: 0,0:12:54.78,0:12:57.75,italics,N,0000,0000,0000,,What did I even go through \Nall that nonsense for?
+Dialogue: 0,0:12:57.75,0:13:00.05,main,Its,0000,0000,0000,,You don't seem to be aware,
+Dialogue: 0,0:13:00.05,0:13:03.26,main,Its,0000,0000,0000,,so I'll tell you the secret \Nto growing stronger.
+Dialogue: 0,0:13:04.38,0:13:08.68,main,Its,0000,0000,0000,,In this world, weapon rarity is everything.
+Dialogue: 0,0:13:09.14,0:13:11.67,main,Its,0000,0000,0000,,So if you develop weapons \Nthat are more rare...
+Dialogue: 0,0:13:11.67,0:13:13.31,main,Ren,0000,0000,0000,,Don't lie.
+Dialogue: 0,0:13:13.31,0:13:15.52,main,Ren,0000,0000,0000,,A weapon's potency depends on proficiency.
+Dialogue: 0,0:13:15.52,0:13:17.35,main,Mot,0000,0000,0000,,Wrong. All wrong.
+Dialogue: 0,0:13:17.35,0:13:20.90,main,Mot,0000,0000,0000,,Refinement and stats are \Nthe most important factors.
+Dialogue: 0,0:13:20.90,0:13:23.78,main,Its,0000,0000,0000,,What are you saying? \NEach weapon has a rarity...
+Dialogue: 0,0:13:23.78,0:13:26.07,main,Ren,0000,0000,0000,,No, you're lying. That doesn't exist.
+Dialogue: 0,0:13:26.07,0:13:28.37,main,Mot,0000,0000,0000,,Again, you have to refine the weapons...
+Dialogue: 0,0:13:28.37,0:13:29.70,main,Its,0000,0000,0000,,{\i1}That's{\i0} the lie!
+Dialogue: 0,0:13:29.70,0:13:31.37,main,Mot,0000,0000,0000,,It's the truth! Just check the help screen!
+Dialogue: 0,0:13:31.37,0:13:33.66,main,Ren,0000,0000,0000,,My help screen doesn't say anything like that!
+Dialogue: 0,0:13:41.80,0:13:43.80,main,Lecia,0000,0000,0000,,Everyone, please sto—
+Dialogue: 0,0:13:49.09,0:13:51.60,main,Ren,0000,0000,0000,,You lying hypocrites.
+Dialogue: 0,0:13:51.60,0:13:52.43,main,Mot,0000,0000,0000,,Say what?
+Dialogue: 0,0:13:52.43,0:13:53.02,main,Ren,0000,0000,0000,,What?
+Dialogue: 0,0:13:53.02,0:13:56.02,main,Its,0000,0000,0000,,Says the show-off who's trying to act all cool.
+Dialogue: 0,0:13:56.02,0:13:56.89,main,Ren,0000,0000,0000,,Draw your sword.
+Dialogue: 0,0:13:56.89,0:13:58.48,top,Mot,0000,0000,0000,,What sword? I'm the Spear Hero!
+Dialogue: 0,0:13:57.31,0:13:58.48,main,N,0000,0000,0000,,This ain't it.
+Dialogue: 0,0:14:01.82,0:14:03.39,main,R,0000,0000,0000,,Enough!
+Dialogue: 0,0:14:03.39,0:14:04.65,main,Its,0000,0000,0000,,And I'm the Bow...
+Dialogue: 0,0:14:05.03,0:14:06.14,main,N,0000,0000,0000,,You guys...
+Dialogue: 0,0:14:07.03,0:14:08.70,main,R,0000,0000,0000,,Give it a rest!
+Dialogue: 0,0:14:09.32,0:14:10.86,main,N,0000,0000,0000,,...are a lost cause!
+Dialogue: 0,0:14:17.33,0:14:19.04,main,R,0000,0000,0000,,I'm so sorry.
+Dialogue: 0,0:14:19.04,0:14:22.54,main,R,0000,0000,0000,,I couldn't stand him insulting you.
+Dialogue: 0,0:14:22.54,0:14:25.88,main,N,0000,0000,0000,,I see. Things didn't go \Nmuch better on my end.
+Dialogue: 0,0:14:28.43,0:14:30.10,main,N,0000,0000,0000,,Oh yeah, where's Filo?
+Dialogue: 0,0:14:30.39,0:14:33.97,main,R,0000,0000,0000,,She's sleeping in Melty-chan's room tonight.
+Dialogue: 0,0:14:34.93,0:14:38.23,main,R,0000,0000,0000,,Those two really are close.
+Dialogue: 0,0:14:38.85,0:14:40.06,main,N,0000,0000,0000,,I know, right?
+Dialogue: 0,0:14:41.27,0:14:43.40,main,N,0000,0000,0000,,"Close," huh?
+Dialogue: 0,0:14:47.57,0:14:50.32,main,N,0000,0000,0000,,Yeah, I don't see a weapon copy system.
+Dialogue: 0,0:14:51.03,0:14:55.04,italics,N,0000,0000,0000,,But they didn't seem to be lying.
+Dialogue: 0,0:14:56.04,0:14:59.79,italics,N,0000,0000,0000,,If those upgrading methods they talked about
+Dialogue: 0,0:15:00.21,0:15:03.25,italics,N,0000,0000,0000,,were unique to their legendary weapons...
+Dialogue: 0,0:15:10.47,0:15:12.55,main,N,0000,0000,0000,,I guess I'll believe in them a little.
+Dialogue: 0,0:15:14.89,0:15:15.89,sign_15645_100_Detecting_transf,Sign,0000,0000,0000,,{\fad(250,250)\blur3}Weapon Copy skill unlocked
+Dialogue: 0,0:15:20.94,0:15:22.27,main,N,0000,0000,0000,,It's real!
+Dialogue: 0,0:15:26.98,0:15:28.65,main,N,0000,0000,0000,,Where are the other heroes?
+Dialogue: 0,0:15:28.65,0:15:30.70,main,Mir,0000,0000,0000,,They left earlier.
+Dialogue: 0,0:15:31.16,0:15:34.74,italics,N,0000,0000,0000,,I wanted to tell them about \Nwhat I found last night.
+Dialogue: 0,0:15:35.37,0:15:36.66,main,N,0000,0000,0000,,I can always do it later.
+Dialogue: 0,0:15:36.66,0:15:40.21,main,Mir,0000,0000,0000,,The ship you're taking is docked \Nin a harbor quite a ways away.
+Dialogue: 0,0:15:40.62,0:15:43.58,main,Mir,0000,0000,0000,,You should hurry too, Iwatani-sama.
+Dialogue: 0,0:15:43.89,0:15:46.00,main,N,0000,0000,0000,,Let's get going, then.
+Dialogue: 0,0:15:46.00,0:15:47.00,main,R,0000,0000,0000,,Right.
+Dialogue: 0,0:15:46.00,0:15:47.00,main,F,0000,0000,0000,,'Kay.
+Dialogue: 0,0:15:47.00,0:15:48.26,main,Mir,0000,0000,0000,,I wish you luck.
+Dialogue: 0,0:15:48.26,0:15:49.05,main,N,0000,0000,0000,,Thanks.
+Dialogue: 0,0:15:50.55,0:15:51.59,main,Mel,0000,0000,0000,,Naofumi...
+Dialogue: 0,0:15:55.30,0:15:58.27,main,Mel,0000,0000,0000,,You'd better work hard and level up.
+Dialogue: 0,0:16:04.77,0:16:07.57,main,Mir,0000,0000,0000,,You wanted to go with them, didn't you?
+Dialogue: 0,0:16:08.24,0:16:08.91,main,Mel,0000,0000,0000,,No.
+Dialogue: 0,0:16:09.49,0:16:13.11,main,Mel,0000,0000,0000,,I have my own job to do.
+Dialogue: 0,0:16:19.33,0:16:21.08,main,Elh,0000,0000,0000,,Heya, kid.
+Dialogue: 0,0:16:21.08,0:16:24.07,main,Elh,0000,0000,0000,,That trial felt pretty good, eh?
+Dialogue: 0,0:16:27.21,0:16:29.04,main,Elh,0000,0000,0000,,Wait, what are you doing?
+Dialogue: 0,0:16:29.46,0:16:31.34,sign_2126_13_Would_you_like_t,,0000,0000,0000,,{\fad(250,250)\blur3}Copied Shadowsteel Shield
+Dialogue: 0,0:16:31.92,0:16:34.26,sign_23783_246_Missing,,0000,0000,0000,,{\fad(1,478)}Shadowsteel Shield
+Dialogue: 0,0:16:31.92,0:16:34.26,sign_23783_247_Rarity_,,0000,0000,0000,,{\fad(1,478)}Rarity:
+Dialogue: 0,0:16:38.85,0:16:39.93,main,N,0000,0000,0000,,It worked.
+Dialogue: 0,0:16:40.68,0:16:42.94,main,Elh,0000,0000,0000,,"It worked," my ass!
+Dialogue: 0,0:16:42.94,0:16:46.02,main,Elh,0000,0000,0000,,You're gonna run me out \Nof business with that!
+Dialogue: 0,0:16:46.02,0:16:47.52,main,R,0000,0000,0000,,How did you do that?
+Dialogue: 0,0:16:47.52,0:16:49.32,main,F,0000,0000,0000,,You're amazing, Master!
+Dialogue: 0,0:16:49.32,0:16:51.57,main,Elh,0000,0000,0000,,He's not! That's just a crime!
+Dialogue: 0,0:16:51.57,0:16:53.61,main,N,0000,0000,0000,,Sorry about this, boss.
+Dialogue: 0,0:16:53.93,0:16:56.36,main,Elh,0000,0000,0000,,Don't! Stop! That one's expensive!
+Dialogue: 0,0:16:57.74,0:16:59.11,main,Elh,0000,0000,0000,,That one's really rare!
+Dialogue: 0,0:16:59.41,0:17:01.33,main,Elh,0000,0000,0000,,Hey, that shield...
+Dialogue: 0,0:17:01.33,0:17:02.54,main,R,0000,0000,0000,,Use this, too.
+Dialogue: 0,0:17:02.96,0:17:04.37,main,F,0000,0000,0000,,Got you one.
+Dialogue: 0,0:17:04.37,0:17:07.42,main,Elh,0000,0000,0000,,Whatever! Do what you want!
+Dialogue: 0,0:17:12.05,0:17:13.58,main,Elh,0000,0000,0000,,Happy now?
+Dialogue: 0,0:17:13.58,0:17:16.54,main,N,0000,0000,0000,,Yeah. I'll pay you back for this, I promise.
+Dialogue: 0,0:17:16.54,0:17:19.39,main,Elh,0000,0000,0000,,Sheesh... I'll put it on your tab.
+Dialogue: 0,0:17:19.39,0:17:21.81,main,Elh,0000,0000,0000,,Go make a killing in Cal Mira.
+Dialogue: 0,0:17:21.81,0:17:22.73,main,N,0000,0000,0000,,Got it.
+Dialogue: 0,0:17:27.31,0:17:36.41,sign_25111_267_Soul_Eater_Shiel,,0000,0000,0000,,{\blur3\fad(150,1)}Soul Eater Shield
+Dialogue: 0,0:17:35.99,0:17:36.95,main,N,0000,0000,0000,,All right.
+Dialogue: 0,0:17:36.95,0:17:38.53,main,N,0000,0000,0000,,That should do it.
+Dialogue: 0,0:17:38.99,0:17:40.41,main,R,0000,0000,0000,,Naofumi-sama...
+Dialogue: 0,0:17:40.87,0:17:43.83,main,R,0000,0000,0000,,Can we take a little detour?
+Dialogue: 0,0:17:58.80,0:17:59.88,main,R,0000,0000,0000,,Welcome home,
+Dialogue: 0,0:18:00.47,0:18:01.60,main,R,0000,0000,0000,,Rifana-chan.
+Dialogue: 0,0:18:06.10,0:18:09.10,italics,N,0000,0000,0000,,So this is Raphtalia's village.
+Dialogue: 0,0:18:10.48,0:18:12.61,main,N,0000,0000,0000,,Did you guys bury her?
+Dialogue: 0,0:18:13.23,0:18:13.94,main,Van,0000,0000,0000,,Yes.
+Dialogue: 0,0:18:14.49,0:18:16.74,main,Van,0000,0000,0000,,Everyone in the village helped.
+Dialogue: 0,0:18:17.91,0:18:19.24,main,Kee,0000,0000,0000,,Raphtalia-chan...
+Dialogue: 0,0:18:20.49,0:18:23.66,main,Kee,0000,0000,0000,,Let's make sure the village \Ngoes back to how it used to be.
+Dialogue: 0,0:18:24.41,0:18:25.25,main,R,0000,0000,0000,,Yeah.
+Dialogue: 0,0:18:26.71,0:18:28.11,main,Van,0000,0000,0000,,Just like those two,
+Dialogue: 0,0:18:28.46,0:18:32.21,main,Van,0000,0000,0000,,there must be many more survivors\N scattered throughout the land.
+Dialogue: 0,0:18:32.92,0:18:37.22,main,Van,0000,0000,0000,,I wish there was something \NI could do to help them.
+Dialogue: 0,0:18:43.13,0:18:45.93,main,N,0000,0000,0000,,"Something I could do to help," huh?
+Dialogue: 0,0:18:47.39,0:18:48.60,main,L'arc,0000,0000,0000,,Hey!
+Dialogue: 0,0:18:51.33,0:18:54.19,main,L'arc,0000,0000,0000,,Do you live here?
+Dialogue: 0,0:18:54.19,0:18:56.94,main,N,0000,0000,0000,,Nah, just passing through.
+Dialogue: 0,0:18:56.94,0:18:57.78,main,L'arc,0000,0000,0000,,I see.
+Dialogue: 0,0:18:58.36,0:19:00.51,main,L'arc,0000,0000,0000,,But man, this is an awful sight.
+Dialogue: 0,0:19:00.95,0:19:03.03,main,L'arc,0000,0000,0000,,Nothing but rubble as far as the eye can see...
+Dialogue: 0,0:19:04.03,0:19:06.04,main,L'arc,0000,0000,0000,,I bet your place got wrecked too, lad.
+Dialogue: 0,0:19:07.58,0:19:10.42,main,L'arc,0000,0000,0000,,What's wrong, lad?
+Dialogue: 0,0:19:10.42,0:19:13.03,main,N,0000,0000,0000,,Uh, I'll have you know I'm twenty.
+Dialogue: 0,0:19:13.03,0:19:15.25,main,L'arc,0000,0000,0000,,Oh, my bad.
+Dialogue: 0,0:19:15.25,0:19:18.01,main,L'arc,0000,0000,0000,,I end up talking that way to \Npeople who look younger than me.
+Dialogue: 0,0:19:18.51,0:19:19.84,main,L'arc,0000,0000,0000,,Don't let it bother you.
+Dialogue: 0,0:19:19.84,0:19:22.68,main,Ther,0000,0000,0000,,L'Arc, we should go.
+Dialogue: 0,0:19:22.68,0:19:24.01,main,L'arc,0000,0000,0000,,Got it.
+Dialogue: 0,0:19:24.56,0:19:26.22,main,L'arc,0000,0000,0000,,We have to win.
+Dialogue: 0,0:19:26.22,0:19:26.85,main,Ther,0000,0000,0000,,Yes.
+Dialogue: 0,0:19:27.31,0:19:28.23,main,L'arc,0000,0000,0000,,See ya!
+Dialogue: 0,0:19:40.11,0:19:41.53,main,N,0000,0000,0000,,Are you good to go?
+Dialogue: 0,0:19:43.78,0:19:44.57,main,R,0000,0000,0000,,I am.
+Dialogue: 0,0:19:45.74,0:19:50.91,main,R,0000,0000,0000,,I got to tell Dad, Mom, \Nand Rifana that I was on my way.
+Dialogue: 0,0:19:51.87,0:19:52.79,main,N,0000,0000,0000,,That so?
+Dialogue: 0,0:19:58.09,0:19:59.17,main,N,0000,0000,0000,,What's wrong?
+Dialogue: 0,0:20:00.34,0:20:01.84,main,R,0000,0000,0000,,Naofumi-sama...
+Dialogue: 0,0:20:02.80,0:20:05.47,main,R,0000,0000,0000,,You won't leave me, right?
+Dialogue: 0,0:20:07.18,0:20:08.07,main,R,0000,0000,0000,,I...
+Dialogue: 0,0:20:08.07,0:20:11.31,main,R,0000,0000,0000,,I can't imagine a world without you.
+Dialogue: 0,0:20:12.14,0:20:14.90,main,F,0000,0000,0000,,Master, are you going somewhere?
+Dialogue: 0,0:20:17.47,0:20:19.32,main,N,0000,0000,0000,,Don't worry.
+Dialogue: 0,0:20:19.32,0:20:20.65,main,N,0000,0000,0000,,I'm not going anywhere.
+Dialogue: 0,0:20:20.65,0:20:21.57,main,F,0000,0000,0000,,Really?
+Dialogue: 0,0:20:21.57,0:20:22.33,main,N,0000,0000,0000,,Yeah.
+Dialogue: 0,0:20:22.61,0:20:26.91,main,N,0000,0000,0000,,I can't leave this world in the hands \Nof the Three Cardinal Stooges.
+Dialogue: 0,0:20:27.83,0:20:28.91,main,N,0000,0000,0000,,Right?
+Dialogue: 0,0:20:32.16,0:20:33.17,main,R,0000,0000,0000,,Yeah.
+Dialogue: 0,0:20:34.50,0:20:37.50,italics,N,0000,0000,0000,,I can't leave until these \Ntwo find happiness.
+Dialogue: 0,0:20:37.78,0:20:39.17,main,R,0000,0000,0000,,Naofumi-sama?
+Dialogue: 0,0:20:39.17,0:20:40.30,main,F,0000,0000,0000,,What's wrong?
+Dialogue: 0,0:20:40.30,0:20:42.30,main,N,0000,0000,0000,,It's nothing.
+Dialogue: 0,0:20:42.30,0:20:45.97,main,F,0000,0000,0000,,What were you thinking just now, Master?
+Dialogue: 0,0:20:45.97,0:20:47.14,main,N,0000,0000,0000,,Drop it.
+Dialogue: 0,0:20:47.14,0:20:48.03,main,N,0000,0000,0000,,Let's go.
+Dialogue: 0,0:20:48.97,0:20:50.47,main,F,0000,0000,0000,,Why won't you tell us?
+Dialogue: 0,0:20:50.47,0:20:52.14,main,R,0000,0000,0000,,Give it a rest, Filo.
+Dialogue: 0,0:20:52.14,0:20:54.48,main,F,0000,0000,0000,,Boo! At least I'm not a nag like you!
+Dialogue: 0,0:20:54.48,0:20:54.67,main,R,0000,0000,0000,,Wha...
+Dialogue: 0,0:20:54.67,0:20:56.94,main,R,0000,0000,0000,,When did I ever nag anyone?!
+Dialogue: 0,0:20:56.94,0:20:58.98,main,F,0000,0000,0000,,Hmph! Ask yourself!
+Dialogue: 0,0:20:58.98,0:21:00.78,main,R,0000,0000,0000,,Quit messing around, Filo.
+Dialogue: 0,0:21:00.78,0:21:02.74,main,R,0000,0000,0000,,You're bothering Naofumi-sama.
+Dialogue: 0,0:21:02.74,0:21:04.53,main,F,0000,0000,0000,,I am not!
+Dialogue: 0,0:21:04.53,0:21:05.95,main,R,0000,0000,0000,,You are, too!
+Dialogue: 0,0:21:05.95,0:21:08.28,main,F,0000,0000,0000,,You bother him all the time, too!
+Dialogue: 0,0:21:10.41,0:21:12.41,main,R,0000,0000,0000,,Is that the ship we're taking?
+Dialogue: 0,0:21:17.46,0:21:20.50,main,N,0000,0000,0000,,Only so many ships can depart in a day.
+Dialogue: 0,0:21:20.50,0:21:22.00,main,N,0000,0000,0000,,They're such idiots.
+Dialogue: 0,0:21:22.00,0:21:23.82,main,R,0000,0000,0000,,Let's go, Naofumi-sama.
+Dialogue: 0,0:21:23.82,0:21:24.51,main,N,0000,0000,0000,,Yeah.
+Dialogue: 0,0:23:00.36,0:23:02.35,main,Cap,0000,0000,0000,,We're terribly sorry!
+Dialogue: 0,0:23:02.35,0:23:05.53,main,Cap,0000,0000,0000,,We prepared a private room for you,
+Dialogue: 0,0:23:06.01,0:23:12.30,main,Cap,0000,0000,0000,,but the other heroes arrived \Nearly and took over all the cabins.
+Dialogue: 0,0:23:12.30,0:23:14.27,main,N,0000,0000,0000,,Revenge for being made to wait, huh?
+Dialogue: 0,0:23:14.27,0:23:16.38,main,R,0000,0000,0000,,Not a good sign for the future.
+Dialogue: 0,0:23:18.59,0:23:22.69,main,Cap,0000,0000,0000,,You'll be sharing this room, \Nbut we really hope you'll make do.
+Dialogue: 0,0:23:22.69,0:23:23.46,main,N,0000,0000,0000,,Sure.
+Dialogue: 0,0:23:24.55,0:23:25.64,main,L'arc,0000,0000,0000,,Come in.
+Dialogue: 0,0:23:27.84,0:23:28.56,main,N,0000,0000,0000,,Ack!
+Dialogue: 0,0:23:30.43,0:23:31.84,main,L'arc,0000,0000,0000,,Oh! Hello, lad!
+Dialogue: 0,0:23:32.20,0:23:33.38,main,L'arc,0000,0000,0000,,We meet again!
+Dialogue: 0,0:23:36.31,0:23:40.05,sign_81788_789_Walking_Over_Cor,Title,0000,0000,0000,,{\fad(356,1)}Cal Mira Archipelago
+

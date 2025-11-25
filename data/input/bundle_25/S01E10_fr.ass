@@ -1,0 +1,349 @@
+[Script Info]
+Title: [Erai-raws] Français (France)
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0002,0002,0025,1
+Style: Italique,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0002,0002,0025,1
+Style: Titre,Times New Roman,16,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0080,0002,0060,1
+Style: TitreN,Times New Roman,19,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0002,0002,0110,1
+Style: SignNote,Arial,18,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0002,0002,0025,1
+Style: SignNoteS,Lucida Console,15,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0002,0002,0045,1
+Style: TiretsDefault,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,1,0020,0002,0025,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:01:31.00,0:01:36.24,Titre,sign,0000,0000,0000,,{\fad(600,800)}DANS LA TOURMENTE
+Dialogue: 0,0:01:34.28,0:01:36.42,Default,Naofumi,0000,0000,0000,,Je peux pas te faire confiance.
+Dialogue: 0,0:01:38.99,0:01:40.12,Default,Naofumi,0000,0000,0000,,Déguerpis.
+Dialogue: 0,0:01:41.13,0:01:43.34,Default,Melty,0000,0000,0000,,Attendez !\NÉcoutez ce que j’ai à dire…
+Dialogue: 0,0:01:43.47,0:01:47.05,Default,Naofumi,0000,0000,0000,,J’ai pas besoin d’écouter\Nles paroles de la royauté.
+Dialogue: 0,0:01:48.63,0:01:52.00,Default,Soldat,0000,0000,0000,,Altesse Melty, suivez-moi.\NSa Majesté souhaite vous voir.
+Dialogue: 0,0:01:55.76,0:01:57.06,Default,Melty,0000,0000,0000,,Très bien.
+Dialogue: 0,0:01:57.31,0:01:58.95,Default,Melty,0000,0000,0000,,Au revoir, Filo.
+Dialogue: 0,0:02:00.32,0:02:02.07,TiretsDefault,Filo/Naofumi,0291,0000,0000,,– Mel !\N– Filo.
+Dialogue: 0,0:02:17.19,0:02:20.60,Italique,Reine,0000,0000,0000,,Melty,\Nj’ai une mission à te confier.
+Dialogue: 0,0:02:20.73,0:02:21.48,Italique,Melty,0000,0000,0000,,D’accord.
+Dialogue: 0,0:02:21.77,0:02:26.30,Italique,Reine,0000,0000,0000,,Retourne à la capitale et admoneste\Nle roi qui traite injustement
+Dialogue: 0,0:02:26.45,0:02:28.41,Italique,Reine,0000,0000,0000,,le héros au bouclier.
+Dialogue: 0,0:02:28.72,0:02:31.92,Italique,Reine,0000,0000,0000,,En principe,\Nj’aurais dû y aller moi-même…
+Dialogue: 0,0:02:33.89,0:02:35.78,Italique,Melty,0000,0000,0000,,Mère, laissez-moi faire.
+Dialogue: 0,0:02:41.83,0:02:45.31,Default,Raphtalia,0000,0000,0000,,Tu aurais quand même pu\Nl’écouter un peu, non ?
+Dialogue: 0,0:02:45.46,0:02:47.06,Default,Armurier,0000,0000,0000,,C’est vrai, ça, petit.
+Dialogue: 0,0:02:47.36,0:02:51.31,Default,Filo,0000,0000,0000,,Dis, mon maître,\Npourquoi tu es froid avec Mel ?
+Dialogue: 0,0:02:51.89,0:02:55.02,Default,Filo,0000,0000,0000,,Pourquoi ? Hein, dis ? Pourquoi ?
+Dialogue: 0,0:02:55.85,0:02:57.16,Default,Naofumi,0000,0000,0000,,Écoute, Filo,
+Dialogue: 0,0:02:57.59,0:02:59.95,Default,Naofumi,0000,0000,0000,,tu n’as plus le droit\Nde jouer avec elle.
+Dialogue: 0,0:03:01.36,0:03:02.70,Default,Raphtalia,0000,0000,0000,,Naofumi…
+Dialogue: 0,0:03:02.84,0:03:06.61,Default,Raphtalia,0000,0000,0000,,Parler comme un père\Nn’aidera pas Filo à mieux comprendre.
+Dialogue: 0,0:03:06.75,0:03:10.40,Default,Filo,0000,0000,0000,,Quoi ? Mais pourquoi ?\NMel n’a rien fait de mal !
+Dialogue: 0,0:03:10.53,0:03:11.89,Default,Filo,0000,0000,0000,,Dis-moi pourquoi !
+Dialogue: 0,0:03:12.48,0:03:17.25,Default,Filo,0000,0000,0000,,Allez, mon maître,\Nréponds-moi ! Pourquoi ?
+Dialogue: 0,0:03:26.84,0:03:28.05,Default,Raphtalia,0000,0000,0000,,Naofumi…
+Dialogue: 0,0:03:28.99,0:03:31.48,Default,Raphtalia,0000,0000,0000,,C’est parce qu’elle est\Nde sang royal ?
+Dialogue: 0,0:03:40.92,0:03:42.86,Default,Naofumi,0000,0000,0000,,Je peux pas leur faire confiance.
+Dialogue: 0,0:03:53.52,0:03:55.04,Default,Filo,0000,0000,0000,,Mon maître…
+Dialogue: 0,0:03:55.79,0:03:58.33,Default,Naofumi,0000,0000,0000,,Reste pas plantée là, viens ici.
+Dialogue: 0,0:03:58.98,0:04:00.41,Default,Filo,0000,0000,0000,,Tu as de la visite !
+Dialogue: 0,0:04:01.64,0:04:02.79,Default,Soldat,0000,0000,0000,,Excusez-moi.
+Dialogue: 0,0:04:04.10,0:04:07.21,Default,Naofumi,0000,0000,0000,,Encore toi ?\NQu’est-ce que tu me veux ?
+Dialogue: 0,0:04:09.57,0:04:11.88,Default,Soldat,0000,0000,0000,,Euh, eh bien, nous…
+Dialogue: 0,0:04:12.55,0:04:16.86,Default,Soldat,0000,0000,0000,,Laisse-nous t’accompagner\Nlors de la prochaine vague !
+Dialogue: 0,0:04:18.05,0:04:22.32,Default,Soldat,0000,0000,0000,,Ta façon de combattre\Nlors de la précédente nous a touchés.
+Dialogue: 0,0:04:22.62,0:04:26.31,Default,Soldat,0000,0000,0000,,Nous tous, ici présents,\Nsouhaitons te venir en aide.
+Dialogue: 0,0:04:26.72,0:04:28.74,Default,Naofumi,0000,0000,0000,,C’est pour ça que tu me cherchais ?
+Dialogue: 0,0:04:28.96,0:04:29.82,Default,Soldat,0000,0000,0000,,Oui !
+Dialogue: 0,0:04:29.98,0:04:31.70,Default,Soldat,0000,0000,0000,,On comptait t’en parler
+Dialogue: 0,0:04:31.85,0:04:34.71,Default,Soldat,0000,0000,0000,,si on te croisait\Nlors d’une patrouille en ville.
+Dialogue: 0,0:04:34.88,0:04:38.97,Default,Naofumi,0000,0000,0000,,Si seules les vagues vous tentent,\Nvous êtes pas obligés de me suivre.
+Dialogue: 0,0:04:39.14,0:04:43.12,Default,Soldat,0000,0000,0000,,Si, nous voulons\Nnous battre à tes côtés !
+Dialogue: 0,0:04:43.54,0:04:44.68,Default,Naofumi,0000,0000,0000,,Pour quelle raison ?
+Dialogue: 0,0:04:45.41,0:04:48.13,Default,Soldat,0000,0000,0000,,Nous venons tous\Ndu village de Luth.
+Dialogue: 0,0:04:48.41,0:04:51.52,Default,Soldat,0000,0000,0000,,Tu as sauvé nos familles\Nlors de la vague.
+Dialogue: 0,0:04:59.26,0:05:02.02,Default,Soldat,0000,0000,0000,,Nous voulons donc\Nt’apporter notre aide.
+Dialogue: 0,0:05:02.44,0:05:05.59,Default,Soldat,0000,0000,0000,,Pour te remercier\Nd’avoir sauvé les villageois.
+Dialogue: 0,0:05:10.41,0:05:12.33,Default,Naofumi,0000,0000,0000,,Il vaut 150 pièces d’argent.
+Dialogue: 0,0:05:13.28,0:05:15.72,Default,Naofumi,0000,0000,0000,,Je réfléchirai à ton offre\Nsi tu l’achètes.
+Dialogue: 0,0:05:17.04,0:05:18.17,Default,Naofumi,0000,0000,0000,,Eh bah ?
+Dialogue: 0,0:05:18.51,0:05:21.50,Default,Naofumi,0000,0000,0000,,Tu gagneras ma confiance\Nsi tu allonges la monnaie.
+Dialogue: 0,0:05:21.65,0:05:23.07,Default,Raphtalia,0000,0000,0000,,Naofumi…
+Dialogue: 0,0:05:23.93,0:05:25.82,Default,Soldat,0000,0000,0000,,150 pièces d’argent ?
+Dialogue: 0,0:05:26.09,0:05:27.04,Default,Soldat,0000,0000,0000,,On fait quoi ?
+Dialogue: 0,0:05:27.24,0:05:28.65,Default,Soldat,0000,0000,0000,,On se débrouille.
+Dialogue: 0,0:05:29.60,0:05:33.10,Default,Soldat,0000,0000,0000,,D’accord, on va réunir\Nla somme nécessaire.
+Dialogue: 0,0:05:34.57,0:05:38.48,Default,Raphtalia,0000,0000,0000,,Tu les forces à acheter\Nun invendu au prix fort…
+Dialogue: 0,0:05:39.04,0:05:41.51,Default,Armurier,0000,0000,0000,,Tu restes fidèle à toi-même,\Np’tit gars.
+Dialogue: 0,0:05:41.66,0:05:42.52,Default,Filo,0000,0000,0000,,Méchant !
+Dialogue: 0,0:05:53.01,0:05:53.95,Default,Naofumi,0000,0000,0000,,Ça aussi.
+Dialogue: 0,0:05:55.09,0:05:56.54,Default,Armurier,0000,0000,0000,,Les sur-mesure ?
+Dialogue: 0,0:05:57.00,0:06:01.17,Default,Armurier,0000,0000,0000,,Je te fais un prix sur les matériaux,\Nmais ça te coûtera cette somme.
+Dialogue: 0,0:06:03.74,0:06:04.84,Default,Naofumi,0000,0000,0000,,Dis, patron…
+Dialogue: 0,0:06:04.17,0:06:09.34,SignNoteS,sign,0000,0000,0000,,GROUPE
+Dialogue: 0,0:06:06.02,0:06:09.34,Default,Naofumi,0000,0000,0000,,Je vois des étoiles\Nà côté des niveaux, pourquoi ?
+Dialogue: 0,0:06:09.66,0:06:12.97,Default,Armurier,0000,0000,0000,,Oh, vous êtes enfin prêts\Nà monter de classe ?
+Dialogue: 0,0:06:13.12,0:06:14.26,Default,Naofumi,0000,0000,0000,,Monter de classe ?
+Dialogue: 0,0:06:14.40,0:06:16.55,Default,Armurier,0000,0000,0000,,Tu dépasses\Nta limite de développement.
+Dialogue: 0,0:06:16.69,0:06:21.44,Default,Armurier,0000,0000,0000,,Il faut une autorisation royale,\Nmais t’es un héros, ça devrait le faire.
+Dialogue: 0,0:06:22.44,0:06:25.68,Default,Armurier,0000,0000,0000,,Il faut choisir la voie\Nqu’on veut emprunter,
+Dialogue: 0,0:06:26.12,0:06:28.12,Default,Armurier,0000,0000,0000,,j’ai eu du mal à me décider.
+Dialogue: 0,0:06:29.02,0:06:31.20,SignNoteS,sign,0000,0000,0000,,MENU D’AIDE\NMONTER DE CLASSE
+Dialogue: 0,0:06:31.65,0:06:34.98,SignNoteS,sign,0000,0000,0000,,LA MONTÉE DE CLASSE\NS’EFFECTUE GRÂCE AU SABLIER DU DRAGON
+Dialogue: 0,0:06:32.42,0:06:34.77,Default,Naofumi,0000,0000,0000,,Ça se fait\Navec le sablier du dragon ?
+Dialogue: 0,0:06:35.48,0:06:37.96,Default,Naofumi,0000,0000,0000,,Comment voudrais-tu évoluer,\NRaphtalia ?
+Dialogue: 0,0:06:38.33,0:06:41.37,Default,Raphtalia,0000,0000,0000,,Peu importe\Nce que tu décideras, ça m’ira.
+Dialogue: 0,0:06:41.52,0:06:45.17,Default,Naofumi,0000,0000,0000,,Certainement pas.\NDécide toi-même de ton avenir.
+Dialogue: 0,0:06:46.64,0:06:49.62,Default,Naofumi,0000,0000,0000,,Je rentrerai dans mon monde\Naprès les vagues,
+Dialogue: 0,0:06:50.13,0:06:52.68,Default,Naofumi,0000,0000,0000,,tu devras pouvoir vivre sans moi.
+Dialogue: 0,0:06:55.95,0:06:59.60,Default,Raphtalia,0000,0000,0000,,Naofumi va retourner\Ndans son monde ?
+Dialogue: 0,0:06:59.97,0:07:02.07,Default,Naofumi,0000,0000,0000,,Je vais prendre une brochette.
+Dialogue: 0,0:07:02.23,0:07:03.03,Default,Homme,0000,0000,0000,,Merci !
+Dialogue: 0,0:07:03.19,0:07:06.23,Default,Filo,0000,0000,0000,,Mon maître, tu me l’achètes ?\NMerci !
+Dialogue: 0,0:07:06.51,0:07:08.10,Default,Homme,0000,0000,0000,,Voilà pour vous !
+Dialogue: 0,0:07:08.26,0:07:09.70,Default,Filo,0000,0000,0000,,Ça a l’air bon !
+Dialogue: 0,0:07:10.54,0:07:12.13,Default,Naofumi,0000,0000,0000,,15 pièces d’or ?
+Dialogue: 0,0:07:12.69,0:07:16.87,Default,Nonne,0000,0000,0000,,Une montée de classe\Ncoûte 15 pièces d’or par personne.
+Dialogue: 0,0:07:17.14,0:07:18.57,Default,Raphtalia,0000,0000,0000,,C’est beaucoup trop…
+Dialogue: 0,0:07:19.09,0:07:21.79,Italique,Naofumi,0000,0000,0000,,Je jouerais à des milliers\Nde loteries, avec ça…
+Dialogue: 0,0:07:23.95,0:07:24.93,Default,Naofumi,0000,0000,0000,,Entendu.
+Dialogue: 0,0:07:25.08,0:07:27.86,Default,Naofumi,0000,0000,0000,,Raphtalia,\Nmonte de classe la première.
+Dialogue: 0,0:07:28.57,0:07:30.17,Default,Filo,0000,0000,0000,,Hein ? Et moi, alors ?
+Dialogue: 0,0:07:30.33,0:07:32.90,Default,Naofumi,0000,0000,0000,,La prochaine fois, sois patiente.
+Dialogue: 0,0:07:34.36,0:07:36.22,Default,Naofumi,0000,0000,0000,,15 pièces d’or, c’est ça ?
+Dialogue: 0,0:07:39.22,0:07:41.94,Default,Nonne,0000,0000,0000,,Il semblerait\Nqu’il y ait une erreur.
+Dialogue: 0,0:07:42.85,0:07:46.90,Default,Nonne,0000,0000,0000,,Le groupe du héros au bouclier\Nn’est pas autorisé à évoluer.
+Dialogue: 0,0:07:47.04,0:07:49.01,Default,Raphtalia,0000,0000,0000,,Quoi ? Mais elle a dit…
+Dialogue: 0,0:07:50.56,0:07:53.10,Default,Nonne,0000,0000,0000,,L’ordre a été émis\Npar le roi en personne.
+Dialogue: 0,0:08:06.07,0:08:06.90,Default,Naofumi,0000,0000,0000,,Partons.
+Dialogue: 0,0:08:11.66,0:08:13.38,Default,Filo,0000,0000,0000,,Tu vas me vendre ?
+Dialogue: 0,0:08:13.74,0:08:15.51,Default,Naofumi,0000,0000,0000,,Non, t’inquiète pas.
+Dialogue: 0,0:08:20.05,0:08:22.52,Default,Esclavagiste,0000,0000,0000,,Mais c’est le héros au bouclier !
+Dialogue: 0,0:08:22.78,0:08:24.42,Default,Esclavagiste,0000,0000,0000,,Que puis-je pour toi ?
+Dialogue: 0,0:08:24.56,0:08:26.34,Default,Naofumi,0000,0000,0000,,Ton commerce a l’air florissant.
+Dialogue: 0,0:08:26.56,0:08:29.74,Default,Esclavagiste,0000,0000,0000,,Et tout ça grâce à toi, mon cher.
+Dialogue: 0,0:08:30.23,0:08:35.59,Default,Esclavagiste,0000,0000,0000,,Depuis que tu fais du colportage,\Nje gagne aussi une petite fortune.
+Dialogue: 0,0:08:35.74,0:08:36.87,Default,Naofumi,0000,0000,0000,,Comment ça ?
+Dialogue: 0,0:08:37.01,0:08:39.93,Default,Esclavagiste,0000,0000,0000,,Grâce à la réputation\Nde la reine des filoriaux.
+Dialogue: 0,0:08:40.89,0:08:43.14,Default,Esclavagiste,0000,0000,0000,,Des nobles\Nvenant de tout Melromarc
+Dialogue: 0,0:08:43.28,0:08:47.79,Default,Esclavagiste,0000,0000,0000,,viennent me voir pour savoir\Ncomment obtenir un tel filorial.
+Dialogue: 0,0:08:48.16,0:08:49.75,Default,Esclavagiste,0000,0000,0000,,Et grâce à toi aussi.
+Dialogue: 0,0:08:50.16,0:08:54.61,Default,Esclavagiste,0000,0000,0000,,Tu m’as aidé à avoir la réputation\Nde fournir des esclaves de qualité,
+Dialogue: 0,0:08:54.76,0:08:57.50,Default,Esclavagiste,0000,0000,0000,,et ça me rapporte gros.
+Dialogue: 0,0:08:58.89,0:09:01.77,Default,Esclavagiste,0000,0000,0000,,Et donc,\Nque veux-tu, cette fois-ci ?
+Dialogue: 0,0:09:02.02,0:09:06.55,Default,Esclavagiste,0000,0000,0000,,Un esclave ? Ou tu veux m’aider\Ndans mes recherches sur les filoriaux ?
+Dialogue: 0,0:09:06.88,0:09:10.07,Default,Naofumi,0000,0000,0000,,T’as un bon plan\Npour qu’on puisse monter de classe ?
+Dialogue: 0,0:09:10.31,0:09:12.94,Default,Esclavagiste,0000,0000,0000,,Monter de classe, tu dis ?
+Dialogue: 0,0:09:13.49,0:09:17.46,Default,Naofumi,0000,0000,0000,,Ce royaume m’empêche d’évoluer,\Nça me gonfle.
+Dialogue: 0,0:09:17.78,0:09:20.90,Default,Naofumi,0000,0000,0000,,Tu as des esclaves\Nqui ont dépassé le niveau 40.
+Dialogue: 0,0:09:24.96,0:09:28.43,Default,Esclavagiste,0000,0000,0000,,Tu m’en vois navré,\Nmais je ne peux rien pour toi.
+Dialogue: 0,0:09:28.59,0:09:29.49,Default,Naofumi,0000,0000,0000,,Dommage…
+Dialogue: 0,0:09:29.62,0:09:31.88,Default,Esclavagiste,0000,0000,0000,,Mais tu n’as pas à t’inquiéter.
+Dialogue: 0,0:09:32.01,0:09:36.84,Default,Esclavagiste,0000,0000,0000,,Tu peux le faire avec le sablier\Ndu dragon d’un autre pays.
+Dialogue: 0,0:09:37.58,0:09:38.84,Default,Naofumi,0000,0000,0000,,Il y en a d’autres ?
+Dialogue: 0,0:09:39.04,0:09:39.89,Default,Esclavagiste,0000,0000,0000,,Oui.
+Dialogue: 0,0:09:40.00,0:09:43.10,Default,Esclavagiste,0000,0000,0000,,Normalement, je t’aurais\Nfait payer cette information,
+Dialogue: 0,0:09:43.33,0:09:46.18,Default,Esclavagiste,0000,0000,0000,,mais comme la demande\Nvient de toi,
+Dialogue: 0,0:09:46.32,0:09:48.27,Default,Esclavagiste,0000,0000,0000,,je vais te le dire gratis.
+Dialogue: 0,0:09:49.40,0:09:53.76,Default,Esclavagiste,0000,0000,0000,,Les pays qui seraient enclins\Nà te laisser monter de classe seraient…
+Dialogue: 0,0:09:54.58,0:09:56.80,Default,Esclavagiste,0000,0000,0000,,Zeltoble,\Nle royaume des mercenaires,
+Dialogue: 0,0:09:57.25,0:09:59.69,Default,Esclavagiste,0000,0000,0000,,ceux des semi-humains, Silt Welt
+Dialogue: 0,0:10:00.09,0:10:02.34,Default,Esclavagiste,0000,0000,0000,,et Schild Frieden.
+Dialogue: 0,0:10:03.21,0:10:05.41,Default,Esclavagiste,0000,0000,0000,,Je recommande Schild Frieden.
+Dialogue: 0,0:10:05.55,0:10:10.26,Default,Esclavagiste,0000,0000,0000,,Il est régi pas des semi-humains,\Nmais tolère les humains.
+Dialogue: 0,0:10:10.71,0:10:13.05,Default,Naofumi,0000,0000,0000,,Combien de temps pour y aller ?
+Dialogue: 0,0:10:13.22,0:10:17.47,Default,Esclavagiste,0000,0000,0000,,En bateau, deux semaines.\NEt un mois en chariot.
+Dialogue: 0,0:10:17.93,0:10:19.18,Default,Raphtalia,0000,0000,0000,,C’est loin.
+Dialogue: 0,0:10:19.33,0:10:22.39,Default,Naofumi,0000,0000,0000,,Oui, on pourra pas y aller\Navant la vague.
+Dialogue: 0,0:10:22.56,0:10:26.76,Default,Esclavagiste,0000,0000,0000,,Alors, pourquoi ne pas équiper\Nla filorial d’une arme pour vous tirer
+Dialogue: 0,0:10:26.90,0:10:28.52,Default,Esclavagiste,0000,0000,0000,,de ce mauvais pas ?
+Dialogue: 0,0:10:29.76,0:10:31.40,Default,Filo,0000,0000,0000,,Une arme pour moi ?
+Dialogue: 0,0:10:32.15,0:10:35.36,Default,Esclavagiste,0000,0000,0000,,Ce sont des griffes pour vouivre,\Nqu’en penses-tu ?
+Dialogue: 0,0:10:35.52,0:10:37.37,Default,Filo,0000,0000,0000,,C’est quoi, une vouivre ?
+Dialogue: 0,0:10:37.63,0:10:38.62,Default,Naofumi,0000,0000,0000,,C’est combien ?
+Dialogue: 0,0:10:38.88,0:10:42.07,Default,Esclavagiste,0000,0000,0000,,Pour garder tes faveurs,\Nje te propose
+Dialogue: 0,0:10:42.21,0:10:44.83,Default,Esclavagiste,0000,0000,0000,,de te les faire à 5 pièces d’argent.
+Dialogue: 0,0:10:45.70,0:10:48.71,Default,Naofumi,0000,0000,0000,,4 pièces d’argent.\NEt rajoute des rênes.
+Dialogue: 0,0:10:49.41,0:10:50.69,Default,Esclavagiste,0000,0000,0000,,Marché conclu !
+Dialogue: 0,0:10:50.83,0:10:54.93,Default,Esclavagiste,0000,0000,0000,,Tu es devenu exactement\Nle genre d’homme que j’apprécie !
+Dialogue: 0,0:10:55.17,0:10:56.81,Default,Esclavagiste,0000,0000,0000,,J’en frémis de joie !
+Dialogue: 0,0:10:57.41,0:10:59.04,Default,Naofumi,0000,0000,0000,,C’est quoi, son problème ?
+Dialogue: 0,0:10:59.30,0:11:01.48,Default,Filo,0000,0000,0000,,Ça me fait tout bizarre.
+Dialogue: 0,0:11:01.65,0:11:03.93,Default,Raphtalia,0000,0000,0000,,Tu t’habitueras avec le temps.
+Dialogue: 0,0:11:04.24,0:11:08.13,Default,Naofumi,0000,0000,0000,,Au fait, où est-ce qu’on peut\Ntester ces griffes ?
+Dialogue: 0,0:11:08.67,0:11:12.54,Default,Esclavagiste,0000,0000,0000,,Tous les monstres ici\Nsont des marchandises…
+Dialogue: 0,0:11:14.37,0:11:15.64,Default,Esclavagiste,0000,0000,0000,,Mais j’y pense,
+Dialogue: 0,0:11:16.09,0:11:19.24,Default,Esclavagiste,0000,0000,0000,,j’ai un travail parfait pour vous.
+Dialogue: 0,0:11:27.98,0:11:29.25,Default,Filo,0000,0000,0000,,Ça pue !
+Dialogue: 0,0:11:29.38,0:11:31.55,Default,Raphtalia,0000,0000,0000,,L’odeur est insoutenable…
+Dialogue: 0,0:11:31.68,0:11:33.96,Default,Naofumi,0000,0000,0000,,Merde ! Satané esclavagiste…
+Dialogue: 0,0:11:36.95,0:11:40.26,Default,Raphtalia,0000,0000,0000,,Que fait un monstre\Ndans les égouts de la capitale ?
+Dialogue: 0,0:11:40.56,0:11:45.04,Default,Naofumi,0000,0000,0000,,Quelqu’un a dû relâcher ici sa créature\Nqu’il ne pouvait plus garder.
+Dialogue: 0,0:11:49.53,0:11:50.97,Default,Filo,0000,0000,0000,,On doit combattre ça ?
+Dialogue: 0,0:11:51.11,0:11:52.98,Default,Naofumi,0000,0000,0000,,Ouais, on dirait bien !
+Dialogue: 0,0:11:57.89,0:11:58.82,Default,Naofumi,0000,0000,0000,,Raphtalia !
+Dialogue: 0,0:12:09.67,0:12:10.91,Default,Filo,0000,0000,0000,,Le coup de grâce !
+Dialogue: 0,0:12:16.52,0:12:18.33,Default,Raphtalia,0000,0000,0000,,Cette épée est très aiguisée !
+Dialogue: 0,0:12:18.47,0:12:20.29,Default,Filo,0000,0000,0000,,Mes griffes sont super aussi !
+Dialogue: 0,0:12:20.46,0:12:21.38,Default,Naofumi,0000,0000,0000,,Dites donc…
+Dialogue: 0,0:12:38.96,0:12:39.94,Default,Naofumi,0000,0000,0000,,Ça va ?
+Dialogue: 0,0:12:40.28,0:12:41.22,Default,Raphtalia,0000,0000,0000,,Oui.
+Dialogue: 0,0:12:41.37,0:12:44.91,Default,Raphtalia,0000,0000,0000,,Les endroits que tu me bandes\Nguérissent plus vite.
+Dialogue: 0,0:12:47.57,0:12:49.43,Default,Naofumi,0000,0000,0000,,Plus que dix jours avant la vague.
+Dialogue: 0,0:12:49.84,0:12:51.53,Default,Naofumi,0000,0000,0000,,J’espère que tu seras rétablie.
+Dialogue: 0,0:12:51.78,0:12:52.66,Default,Raphtalia,0000,0000,0000,,Moi aussi.
+Dialogue: 0,0:12:53.48,0:12:56.16,Default,Naofumi,0000,0000,0000,,On sait pas où elle se produira,
+Dialogue: 0,0:12:56.54,0:12:59.23,Default,Naofumi,0000,0000,0000,,donc on doit être parés\Nà toute éventualité.
+Dialogue: 0,0:12:59.44,0:13:02.06,Default,Naofumi,0000,0000,0000,,Il y aura peut-être\Ndes dégâts en ville,
+Dialogue: 0,0:13:02.69,0:13:05.22,Default,Naofumi,0000,0000,0000,,on doit préparer\Nun grand stock de remèdes.
+Dialogue: 0,0:13:06.10,0:13:09.88,Default,Naofumi,0000,0000,0000,,Il faut prévoir où elle pourrait\Nse produire et établir des…
+Dialogue: 0,0:13:12.63,0:13:13.65,Default,Naofumi,0000,0000,0000,,T’as mal ?
+Dialogue: 0,0:13:14.67,0:13:16.82,Default,Raphtalia,0000,0000,0000,,Quand on aura vaincu les vagues,
+Dialogue: 0,0:13:17.66,0:13:19.00,Default,Raphtalia,0000,0000,0000,,Naofumi, tu…
+Dialogue: 0,0:13:19.97,0:13:22.78,Default,Raphtalia,0000,0000,0000,,tu vas retourner\Ndans ton monde, hein ?
+Dialogue: 0,0:13:24.49,0:13:25.47,Default,Raphtalia,0000,0000,0000,,Pourrais-je…
+Dialogue: 0,0:13:26.66,0:13:28.57,Default,Raphtalia,0000,0000,0000,,venir avec toi ?
+Dialogue: 0,0:13:30.73,0:13:31.84,Default,Raphtalia,0000,0000,0000,,Naofumi…
+Dialogue: 0,0:13:32.72,0:13:33.66,Default,Raphtalia,0000,0000,0000,,Je…
+Dialogue: 0,0:13:35.66,0:13:39.08,Default,Filo,0000,0000,0000,,Raphtalia,\Ntu flirtes avec mon maître !
+Dialogue: 0,0:13:39.25,0:13:40.09,Default,Filo,0000,0000,0000,,Tricheuse !
+Dialogue: 0,0:13:40.54,0:13:42.17,Default,Raphtalia,0000,0000,0000,,Je ne flirtais pas !
+Dialogue: 0,0:13:42.32,0:13:44.73,Default,Filo,0000,0000,0000,,Si ! Tu allais l’embrasser !
+Dialogue: 0,0:13:44.88,0:13:45.72,Default,Raphtalia,0000,0000,0000,,Pas du tout !
+Dialogue: 0,0:13:45.86,0:13:47.80,Default,Filo,0000,0000,0000,,Si ! J’ai tout vu !
+Dialogue: 0,0:13:48.00,0:13:51.69,Default,Naofumi,0000,0000,0000,,Arrêtez votre cirque !\NOn se lève tôt demain, au lit !
+Dialogue: 0,0:14:34.61,0:14:36.06,Default,Naofumi,0000,0000,0000,,Tu as aussi la vie dure.
+Dialogue: 0,0:14:38.19,0:14:39.39,Default,Soldat,0000,0000,0000,,Désolé.
+Dialogue: 0,0:14:46.26,0:14:48.21,Default,Filo,0000,0000,0000,,Elle est triste, cette ville.
+Dialogue: 0,0:14:48.36,0:14:50.34,Default,Naofumi,0000,0000,0000,,Le seigneur doit être pourri.
+Dialogue: 0,0:14:50.98,0:14:53.03,Default,Naofumi,0000,0000,0000,,La taxe d’entrée en est l’exemple.
+Dialogue: 0,0:14:53.99,0:14:56.73,Default,Raphtalia,0000,0000,0000,,Si cette ville est attaquée\Ndurant la vague…
+Dialogue: 0,0:15:10.17,0:15:12.59,Default,Homme,0000,0000,0000,,Prenez-les\Nen échange de nourriture !
+Dialogue: 0,0:15:12.96,0:15:14.71,Default,Naofumi,0000,0000,0000,,Je préférerais de l’argent…
+Dialogue: 0,0:15:14.88,0:15:15.97,Default,Homme,0000,0000,0000,,On n’en a pas !
+Dialogue: 0,0:15:16.19,0:15:17.90,Default,Homme,0000,0000,0000,,Nous n’avons plus rien…
+Dialogue: 0,0:15:18.34,0:15:21.52,Default,Naofumi,0000,0000,0000,,Vous n’êtes pas\Ndes citoyens de Melromarc ?
+Dialogue: 0,0:15:22.46,0:15:25.06,Default,Homme,0000,0000,0000,,Non, nous sommes\Ndes réfugiés du nord.
+Dialogue: 0,0:15:25.32,0:15:28.01,Default,Homme,0000,0000,0000,,Un aventurier\Nenvoyé par ce royaume
+Dialogue: 0,0:15:28.15,0:15:31.06,Default,Homme,0000,0000,0000,,a mené une résistance\Net fait une révolution.
+Dialogue: 0,0:15:31.27,0:15:32.24,Default,Homme,0000,0000,0000,,Voilà le résultat.
+Dialogue: 0,0:15:32.44,0:15:34.94,Default,Naofumi,0000,0000,0000,,Comment est cet aventurier ?
+Dialogue: 0,0:15:35.17,0:15:38.57,Default,Homme,0000,0000,0000,,Je ne sais pas trop,\Nmais on raconte qu’il utilise un arc.
+Dialogue: 0,0:15:38.90,0:15:39.83,Default,Naofumi,0000,0000,0000,,Un arc ?
+Dialogue: 0,0:15:42.38,0:15:43.46,Default,Raphtalia,0000,0000,0000,,Naofumi…
+Dialogue: 0,0:15:43.68,0:15:44.97,Default,Naofumi,0000,0000,0000,,Préparons à manger.
+Dialogue: 0,0:15:45.11,0:15:45.95,Default,Raphtalia,0000,0000,0000,,D’accord !
+Dialogue: 0,0:16:12.18,0:16:14.48,Default,Naofumi,0000,0000,0000,,Plus que 27 heures avant la vague…
+Dialogue: 0,0:16:15.30,0:16:17.20,Default,Filo,0000,0000,0000,,Je meurs de faim !
+Dialogue: 0,0:16:17.34,0:16:18.92,Default,Naofumi,0000,0000,0000,,Moi aussi, allons manger.
+Dialogue: 0,0:16:27.45,0:16:28.68,Default,Raphtalia,0000,0000,0000,,Ce sont…
+Dialogue: 0,0:16:28.83,0:16:30.22,Default,Naofumi,0000,0000,0000,,Ren et Itsuki…
+Dialogue: 0,0:16:32.01,0:16:35.79,Default,Itsuki,0000,0000,0000,,J’ai réprimé un despote\Ndans un pays du nord,
+Dialogue: 0,0:16:36.30,0:16:40.79,Default,Itsuki,0000,0000,0000,,mais la guilde m’a annoncé que\Nquelqu’un a déjà pris la récompense.
+Dialogue: 0,0:16:40.93,0:16:44.64,Default,Ren,0000,0000,0000,,Idem, quelqu’un a pris mon dû\Nà ma place.
+Dialogue: 0,0:16:44.94,0:16:47.84,Default,Itsuki,0000,0000,0000,,On doit avoir un usurpateur.
+Dialogue: 0,0:16:47.99,0:16:49.37,Default,Naofumi,0000,0000,0000,,Une assiette pour elle.
+Dialogue: 0,0:16:49.75,0:16:50.84,Default,Femme,0000,0000,0000,,Seigneur Itsuki,
+Dialogue: 0,0:16:51.39,0:16:54.87,Default,Femme,0000,0000,0000,,la guilde nous demande\Nde destituer un tyran dans le nord.
+Dialogue: 0,0:16:55.01,0:16:56.33,Default,Femme,0000,0000,0000,,Que décidez-vous ?
+Dialogue: 0,0:16:56.66,0:16:58.03,Default,Itsuki,0000,0000,0000,,Une quête de la guilde ?
+Dialogue: 0,0:16:58.19,0:16:58.89,Default,Femme,0000,0000,0000,,Oui.
+Dialogue: 0,0:16:59.40,0:17:00.70,Default,Femme,0000,0000,0000,,Selon mes recherches,
+Dialogue: 0,0:17:00.83,0:17:04.34,Default,Femme,0000,0000,0000,,le seigneur applique une taxe\Nplus forte que celle de la cour,
+Dialogue: 0,0:17:04.61,0:17:09.67,Default,Femme,0000,0000,0000,,il emploie des mercenaires\Net se débarrasse de ses dissidents.
+Dialogue: 0,0:17:10.20,0:17:12.35,Italique,Naofumi,0000,0000,0000,,Elle parle du village\Nde l’autre jour ?
+Dialogue: 0,0:17:12.48,0:17:13.80,Default,Homme,0000,0000,0000,,Voilà pour vous !
+Dialogue: 0,0:17:14.02,0:17:15.85,Default,Filo,0000,0000,0000,,Ça a l’air bon !
+Dialogue: 0,0:17:16.55,0:17:17.94,Default,Filo,0000,0000,0000,,Bon appétit !
+Dialogue: 0,0:17:18.08,0:17:19.38,Default,Raphtalia,0000,0000,0000,,Mange lentement.
+Dialogue: 0,0:17:19.53,0:17:20.82,Default,Itsuki,0000,0000,0000,,Je vois…
+Dialogue: 0,0:17:21.36,0:17:24.39,Default,Itsuki,0000,0000,0000,,Je vais devoir lui donner\Nune bonne leçon.
+Dialogue: 0,0:17:26.86,0:17:29.15,Default,Filo,0000,0000,0000,,Mon maître, c’est dégoûtant !
+Dialogue: 0,0:17:29.28,0:17:30.28,Default,Naofumi,0000,0000,0000,,Désolé !
+Dialogue: 0,0:17:30.90,0:17:32.60,Default,Itsuki,0000,0000,0000,,Qu’est-ce qui te fait rire ?
+Dialogue: 0,0:17:34.24,0:17:37.55,Default,Naofumi,0000,0000,0000,,Rien, je t’avais pris\Npour un vieil aristo.
+Dialogue: 0,0:17:37.70,0:17:40.83,TiretsDefault,Ren/Naofumi,0213,0000,0000,,– Un vieil aristo ?\N– Laisse tomber, oublie.
+Dialogue: 0,0:17:40.98,0:17:42.29,Default,Itsuki,0000,0000,0000,,C’est bien toi
+Dialogue: 0,0:17:42.52,0:17:46.32,Default,Itsuki,0000,0000,0000,,qui te fais passer pour nous\Net nous voles nos récompenses ?
+Dialogue: 0,0:17:46.51,0:17:48.05,Default,Naofumi,0000,0000,0000,,Pourquoi ce serait moi ?
+Dialogue: 0,0:17:48.21,0:17:49.79,Default,Itsuki,0000,0000,0000,,Tu es le seul qui ferait ça…
+Dialogue: 0,0:17:49.94,0:17:53.35,Default,Naofumi,0000,0000,0000,,T’es là à jouer\Nau justicier masqué,
+Dialogue: 0,0:17:53.49,0:17:55.89,Default,Naofumi,0000,0000,0000,,c’est pour ça que tu te fais avoir.
+Dialogue: 0,0:17:56.42,0:17:57.84,Default,Itsuki,0000,0000,0000,,Comment ça ?
+Dialogue: 0,0:18:01.31,0:18:05.93,Default,Naofumi,0000,0000,0000,,C’est toi, l’aventurier qui a mené\Nla résistance dans le nord ?
+Dialogue: 0,0:18:06.19,0:18:06.97,Default,Itsuki,0000,0000,0000,,Oui.
+Dialogue: 0,0:18:07.37,0:18:11.16,Default,Naofumi,0000,0000,0000,,Tu sais ce qu’est devenu le pays\Naprès la chute du roi ?
+Dialogue: 0,0:18:17.19,0:18:18.77,Italique,Naofumi,0000,0000,0000,,Il n’y a que vous ?
+Dialogue: 0,0:18:18.91,0:18:19.79,Italique,Homme,0000,0000,0000,,Oui…
+Dialogue: 0,0:18:20.26,0:18:21.87,Italique,Homme,0000,0000,0000,,Les autres sont tous morts…
+Dialogue: 0,0:18:22.90,0:18:26.82,Italique,Homme,0000,0000,0000,,Nos vies se sont améliorées\Naprès la révolution,
+Dialogue: 0,0:18:27.30,0:18:29.03,Italique,Homme,0000,0000,0000,,mais ça n’a pas duré.
+Dialogue: 0,0:18:29.46,0:18:33.22,Italique,Homme,0000,0000,0000,,La résistance s’est vite mise\Nà augmenter les taxes.
+Dialogue: 0,0:18:34.12,0:18:35.30,Italique,Naofumi,0000,0000,0000,,Pourquoi ça ?
+Dialogue: 0,0:18:35.57,0:18:37.55,Italique,Homme,0000,0000,0000,,Je ne connais pas les détails,
+Dialogue: 0,0:18:37.68,0:18:40.48,Italique,Homme,0000,0000,0000,,mais gouverner un pays\Ncoûte de l’argent.
+Dialogue: 0,0:18:40.90,0:18:45.20,Italique,Homme,0000,0000,0000,,En y réfléchissant, l’ancien roi\Ndevait penser la même chose.
+Dialogue: 0,0:18:46.51,0:18:49.89,Default,Naofumi,0000,0000,0000,,T’as fait que changer\Nle gars à la tête du pays.
+Dialogue: 0,0:18:50.03,0:18:51.90,Default,Naofumi,0000,0000,0000,,T’as rien résolu du tout.
+Dialogue: 0,0:18:52.06,0:18:54.05,Default,Itsuki,0000,0000,0000,,Ne change pas de sujet !
+Dialogue: 0,0:18:54.42,0:18:56.34,Default,Itsuki,0000,0000,0000,,Je te parle de notre usurpateur !
+Dialogue: 0,0:18:56.51,0:18:58.40,Default,Ren,0000,0000,0000,,Comment t’expliques mon cas ?
+Dialogue: 0,0:18:58.86,0:19:00.64,Default,Naofumi,0000,0000,0000,,Par rapport à l’épidémie ?
+Dialogue: 0,0:19:00.78,0:19:04.34,Default,Ren,0000,0000,0000,,T’es au courant, ça facilite les choses.\NPourquoi avoir fait ça ?
+Dialogue: 0,0:19:04.96,0:19:07.68,Default,Naofumi,0000,0000,0000,,Tu savais que le dragon\Nque tu as terrassé
+Dialogue: 0,0:19:07.81,0:19:09.75,Default,Naofumi,0000,0000,0000,,est la cause de cette épidémie ?
+Dialogue: 0,0:19:10.95,0:19:13.12,Default,Naofumi,0000,0000,0000,,Je me suis débarrassé de son corps.
+Dialogue: 0,0:19:13.72,0:19:15.84,Default,Naofumi,0000,0000,0000,,Du coup,\Nils ont annulé leur requête.
+Dialogue: 0,0:19:16.08,0:19:17.09,Default,Ren,0000,0000,0000,,Impossible…
+Dialogue: 0,0:19:17.69,0:19:20.84,Default,Naofumi,0000,0000,0000,,Va au village vers l’est,\Nsi tu me crois pas.
+Dialogue: 0,0:19:20.99,0:19:23.84,Default,Naofumi,0000,0000,0000,,Combien de personnes sont mortes\Nà cause de vous ?
+Dialogue: 0,0:19:26.31,0:19:27.61,Default,Ren,0000,0000,0000,,À cause de moi…
+Dialogue: 0,0:19:29.10,0:19:30.57,Default,Raphtalia,0000,0000,0000,,Naofumi…
+Dialogue: 0,0:19:34.36,0:19:36.98,Default,Ren,0000,0000,0000,,Je vois, je suis désolé.
+Dialogue: 0,0:19:37.15,0:19:38.66,Default,Itsuki,0000,0000,0000,,Tu le crois ?
+Dialogue: 0,0:19:39.02,0:19:40.81,Default,Ren,0000,0000,0000,,Il a aucune raison de mentir.
+Dialogue: 0,0:19:41.93,0:19:44.03,Default,Naofumi,0000,0000,0000,,Ne créez plus de problèmes.
+Dialogue: 0,0:19:48.50,0:19:50.41,Default,Itsuki,0000,0000,0000,,Moi, je te crois pas !
+Dialogue: 0,0:19:57.46,0:20:00.72,Default,Armurier,0000,0000,0000,,J’ai inséré le noyau du dragon zombie\Ndans le plastron,
+Dialogue: 0,0:20:00.88,0:20:03.70,Default,Armurier,0000,0000,0000,,et une fonction d’autoréparation.\NJ’en suis fier !
+Dialogue: 0,0:20:04.22,0:20:04.86,Default,Armurier,0000,0000,0000,,Alors ?
+Dialogue: 0,0:20:05.01,0:20:06.05,Default,Naofumi,0000,0000,0000,,Patron…
+Dialogue: 0,0:20:06.23,0:20:09.57,Default,Naofumi,0000,0000,0000,,Tu veux vraiment faire de moi\Nle chef des brigands ?
+Dialogue: 0,0:20:09.72,0:20:11.88,Default,Filo,0000,0000,0000,,Tu es beau, mon maître !
+Dialogue: 0,0:20:12.02,0:20:13.63,Default,Raphtalia,0000,0000,0000,,Ça te va à ravir.
+Dialogue: 0,0:20:14.23,0:20:15.36,Default,Soldat,0000,0000,0000,,Excusez-nous !
+Dialogue: 0,0:20:15.57,0:20:18.27,Default,Soldat,0000,0000,0000,,Ah, tu es ici ! Tant mieux !
+Dialogue: 0,0:20:18.69,0:20:21.51,Default,Soldat,0000,0000,0000,,Nous avons couru partout\Npour réunir la somme.
+Dialogue: 0,0:20:21.80,0:20:23.32,Default,Soldat,0000,0000,0000,,150 pièces d’argent !
+Dialogue: 0,0:20:29.52,0:20:32.58,Default,Naofumi,0000,0000,0000,,Achetez-vous un meilleur équipement\Navec cet argent.
+Dialogue: 0,0:20:34.00,0:20:35.54,Default,Soldat,0000,0000,0000,,Alors, tu acceptes de…
+Dialogue: 0,0:20:36.56,0:20:38.72,Default,Naofumi,0000,0000,0000,,Je veux pas vous voir\Ncrever facilement.
+Dialogue: 0,0:20:39.22,0:20:40.65,Default,Soldat,0000,0000,0000,,Merci beaucoup !
+Dialogue: 0,0:20:39.45,0:20:43.46,SignNoteS,sign,0000,0000,0000,,GROUPE
+Dialogue: 0,0:20:41.72,0:20:42.96,Default,Naofumi,0000,0000,0000,,Que ce soit clair !
+Dialogue: 0,0:20:44.16,0:20:46.53,Default,Naofumi,0000,0000,0000,,Si vous m’utilisez ou me dupez,
+Dialogue: 0,0:20:46.80,0:20:48.66,Default,Naofumi,0000,0000,0000,,je vous le ferai payer.
+Dialogue: 0,0:20:49.18,0:20:49.85,Default,Soldat,0000,0000,0000,,Entendu !
+Dialogue: 0,0:20:49.98,0:20:51.53,Default,Soldat,0000,0000,0000,,C’est un honneur !
+Dialogue: 0,0:20:52.53,0:20:54.78,Default,Filo,0000,0000,0000,,On a plein de nouveaux copains !
+Dialogue: 0,0:20:55.12,0:20:58.88,Default,Naofumi,0000,0000,0000,,Il reste moins de 24 heures\Navant la vague, faisons une réunion.
+Dialogue: 0,0:20:59.12,0:20:59.86,Default,Soldat,0000,0000,0000,,D’accord !
+Dialogue: 0,0:21:00.00,0:21:01.62,Default,Armurier,0000,0000,0000,,Encore chez moi ?
+Dialogue: 0,0:21:02.37,0:21:05.06,Default,Armurier,0000,0000,0000,,Te sers pas de mon magasin\Ncomme QG !
+Dialogue: 0,0:21:09.07,0:21:13.25,Default,Femme,0000,0000,0000,,La princesse Melty est entrée en contact\Navec le héros au bouclier.
+Dialogue: 0,0:21:13.67,0:21:16.96,Default,Reine,0000,0000,0000,,S’il est tel que le décrivent\Nnos informations,
+Dialogue: 0,0:21:17.10,0:21:19.21,Default,Reine,0000,0000,0000,,la réconciliation prendra du temps.
+Dialogue: 0,0:21:19.68,0:21:22.12,Default,Reine,0000,0000,0000,,Je me sens mal pour Melty,
+Dialogue: 0,0:21:22.43,0:21:24.94,Default,Reine,0000,0000,0000,,mais c’est aussi ça,\Nle devoir d’un souverain.
+Dialogue: 0,0:21:26.16,0:21:27.09,Default,Femme,0000,0000,0000,,Votre Majesté…
+Dialogue: 0,0:21:27.87,0:21:29.53,Default,Reine,0000,0000,0000,,Continue de les observer.
+Dialogue: 0,0:21:30.03,0:21:30.76,Default,Femme,0000,0000,0000,,Bien reçu.
+Dialogue: 0,0:21:39.12,0:21:40.39,Default,Reine,0000,0000,0000,,Les héros…
+Dialogue: 0,0:21:41.72,0:21:44.37,Default,Reine,0000,0000,0000,,pourront-ils venir\Nà bout de cette vague ?
+Dialogue: 0,0:23:36.20,0:23:40.00,TitreN,sign,0000,0000,0000,,{\fad(200,0)}CALAMITÉS, LE RETOUR
+

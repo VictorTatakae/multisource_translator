@@ -1,0 +1,47 @@
+[Script Info]
+ScaledBorderAndShadow: yes
+Title: Deutsch
+Original Script: cr_de  [http://www.crunchyroll.com/user/cr_de]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Internal,Arial,23,&H00FFFFFF,&H000000FF,&H001E0200,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Top,Arial,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0000,0000,0020,1
+Style: Overlap,Arial,23,&H00F3EDE3,&H000000FF,&H00362B17,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Flashback,Arial,23,&H00F7ECEB,&H000000FF,&H004D0701,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: TypePlaceholder,Verdana,19,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,8,0010,0010,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:02:53.27,0:03:02.33,TypePlaceholder,SIGN,0000,0000,0000,,{\fnGeorgia\fsp1\fad(0,550)\pos(320,245)\c&HFFFFFF&\t(1000,4450,\c&HEEC36B&)\t(6300,7500,\c&HEAD347&)}Nach dem Ende der Reise
+Dialogue: 0,0:04:02.97,0:04:05.98,TypePlaceholder,Type,0000,0000,0000,,{\fnGeorgia\an3\c&HFFFFFF&\pos(560,280)}Episode 5   Trugbild der Toten
+Dialogue: 0,0:05:11.41,0:05:17.33,TypePlaceholder,Type,0000,0000,0000,,{\fad(375,0)\fs15\an9\c&HFFFFFF&\pos(589,145)}28 Jahre nach dem Tod\Nvom Helden Himmel.\NDie Region Wille in den\NZentralen Ländern.
+Dialogue: 0,0:11:43.26,0:11:48.72,TypePlaceholder,Type,0000,0000,0000,,{\fad(375,0)\fs15\an9\c&HFFFFFF&\pos(589,145)}28 Jahre nach dem Tod\Nvom Helden Himmel.\NDie Riegel-Schlucht\Nin den Zentralen Ländern
+Dialogue: 0,0:22:51.05,0:22:56.60,TypePlaceholder,Credits,0000,0000,0000,,{\fad(750,575)\an4\fnGeorgia\fs10\an1\pos(380,180)}Übersetzung:\N{\fs12}Sascha Berkel\N\N{\fs10}Spotting, Revision & Typesetting:\N{\fs12}Jörg Bauer\N\N{\fs10}Qualitätskontrolle:\N{\fs12}Christina Rinnerthaler\N\N{\fs10}Projektleitung:\N{\fs12}Tobias Philippi
+Dialogue: 0,0:24:20.31,0:24:22.60,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs22\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(83.2,100,93.2,110)}Der\NLauf der\NZeit
+Dialogue: 0,0:24:20.85,0:24:22.64,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs23\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1030,0,2,\blur10)\pos(404.8,239.2)}Alte Hexe?
+Dialogue: 0,0:24:21.23,0:24:23.56,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs20\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(559.2,70.4,549.2,80.4)}Ist\Ndas nicht
+Dialogue: 0,0:24:21.48,0:24:23.73,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs22\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(92,158.4,102,168.4)}ist grau-\Nsam.
+Dialogue: 0,0:24:21.98,0:24:23.94,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs15\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(352.8,109.6,342.8,119.6)}Wehe ihr
+Dialogue: 0,0:24:22.02,0:24:23.94,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs20\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1130,0,2,\blur10)\move(558.4,120.8,548.4,130.8)}ziemlich\Ngefährlich?
+Dialogue: 0,0:24:22.60,0:24:24.60,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs15\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(351.2,142.4,341.2,152.4)}sorgt für\NProbleme
+Dialogue: 0,0:24:23.19,0:24:25.86,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs15\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(348,183.2,338,193.2)}in der\NStadt.
+Dialogue: 0,0:24:23.73,0:24:25.94,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs19\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(481.6,76.8,461.6,96.8)}Er war\Nbestimmt\Nenttäuscht\Nvon mir.
+Dialogue: 0,0:24:24.44,0:24:26.61,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(111.2,33.6,121.2,43.6)}Wir haben uns leider
+Dialogue: 0,0:24:25.35,0:24:27.19,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1030,0,2,\blur10)\move(321.143,49.143,317.143,69.143)}Seine\NHände\Nzittern.
+Dialogue: 0,0:24:25.48,0:24:27.65,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(137.6,64,147.6,74)}im Streit getrennt.
+Dialogue: 0,0:24:25.86,0:24:27.82,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(446.4,155.2,441.4,160.2)}Er zittert sogar auf die gleiche Weise.
+Dialogue: 0,0:24:27.48,0:24:29.94,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,0)\fnGeorgia\fsp1.5\fsp1\t(0.3,\fsp0)\blur10\t(10,200,\blur0)\pos(320,182)\t(200,650,\c&HE2E2E2&)}Episode 6\N\N\N\N\N\N\N\N\N{\fs+3}Der Held des Dorfes

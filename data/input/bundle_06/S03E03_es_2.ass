@@ -1,0 +1,322 @@
+[Script Info]
+Title: [Erai-raws] Español (España)
+ScaledBorderAndShadow: yes
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Gen_Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Gen_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Gen_Main_Up,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00090909,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Gen_Italics_top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Cart_TitleEp,Times New Roman,20,&H00FFFFFF,&H000000FF,&H6F000000,&H00797979,-1,0,0,0,100,110,0,0,1,1,0,1,0020,0040,0020,1
+Style: Cart_A_Tre,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_C_Tre,Trebuchet MS,24,&H00323232,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_A_Tim,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00303030,&H00303030,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0020,1
+Style: Cart_C_Tim,Times New Roman,24,&H00323232,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0020,1
+Style: Cart_A_Ari,Arial,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0020,1
+Style: Cart_C_Ari,Arial,24,&H00323232,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_Tre_NoShad,Trebuchet MS,20,&H00000000,&H000000FF,&H00FFFFFF,&H00D9D9D9,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_SeriesTitle,Times New Roman,30,&H00320EEB,&H000000FF,&H00FBFCFA,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0030,0030,0020,1
+Style: Cart_Avance,Trebuchet MS,16,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0018,1
+Style: Cart_Nota,Trebuchet MS,9,&H00FFFFFF,&HFF0000FF,&H00000000,&H00000000,-1,0,0,0,90,100,0,0,1,0,0,1,0020,0020,0020,1
+Style: Cart_Next,Times New Roman,26,&H00F8FFFF,&H000000FF,&H00110D3A,&H005B5D5F,0,0,0,0,100,100,0,0,1,0,0,8,0020,0020,0130,1
+Style: Cart_TitleSeries,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00494949,&H00797979,0,0,0,0,100,110,0,0,1,1,0,5,0020,0040,0020,1
+Style: Cart_SeriesTitle2,Trebuchet MS,28,&H00BEBEBE,&H000000FF,&H00FBFCFA,&H00000000,0,0,0,0,100,100,0,0,1,0,0,8,0033,0030,0053,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:08.86,0:00:11.95,Gen_Main,esclavo A,0000,0000,0000,,¿Otro partido amañado? Buen trabajo.
+Dialogue: 0,0:00:35.31,0:00:37.26,Gen_Main,fohl,0000,0000,0000,,Ya he vuelto, Atla.
+Dialogue: 0,0:00:40.31,0:00:42.73,Gen_Main,atla,0000,0000,0000,,Bienvenido, hermano.
+Dialogue: 0,0:00:54.33,0:00:56.50,Gen_Main,fohl,0000,0000,0000,,Vamos a cenar.
+Dialogue: 0,0:01:22.65,0:01:25.77,Gen_Main,esclava falsa A,0000,0000,0000,,¿Tenemos que ponernos esta ropa?
+Dialogue: 0,0:01:25.94,0:01:29.38,Gen_Main,esclava falsa B,0000,0000,0000,,Espero que nos compre rápido\Npara salir de aquí.
+Dialogue: 0,0:01:30.07,0:01:33.64,Gen_Main,esclava falsa B,0000,0000,0000,,Ojalá el héroe del escudo llegue pronto.
+Dialogue: 0,0:01:34.45,0:01:36.00,Gen_Main,fohl,0000,0000,0000,,¿El héroe del escudo?
+Dialogue: 0,0:01:47.85,0:01:57.22,Cart_SeriesTitle,,0000,0000,0000,,{\c&HAB82B3&\1a&H85&\t(0,150,\alpha&H00&\1c&HFFFFFF&\bord0\blur1)\t(300,820,\1c&H653FE4&\shad1.4\bord0\blur0.4)\4c&H000000&\4a&H63&}The Rising of The Shield Hero
+Dialogue: 0,0:01:49.09,0:01:57.22,Cart_C_Tim,,0000,0000,0000,,{\fad(500,0)\1c&HFFFFFF&\fsp4\shad0\fs16\t(0,455,\bord1\blur2)\4c&H000000&\1c&HFFFFFF&\3c&HFFFFFF&\t(500,705,\4a&H2C&\1c&H7CA0A6&\shad1\bord0\blur0.3)\pos(377.6,56)}TEPMORADA
+Dialogue: 0,0:01:49.09,0:01:57.22,Cart_C_Tim,,0000,0000,0000,,{\fad(500,0)\1c&HFFFFFF&\fsp4\an5\shad0\fs36\t(0,455,\bord1\blur2)\4c&H000000&\1c&HFFFFFF&\3c&HFFFFFF&\t(500,705,\4a&H2C&\1c&H7CA0A6&\shad1\bord0\blur0.3)\pos(452.8,64)}3
+Dialogue: 0,0:03:11.96,0:03:17.72,Cart_TitleEp,,0000,0000,0000,,{\fad(700,700)\an3\blur2\pos(602.91,314.18)}Episodio 3: Los hermanos Hakoku
+Dialogue: 0,0:03:22.22,0:03:24.10,Gen_Main,esclava falsa A,0000,0000,0000,,¡Aquí, héroe del escudo!
+Dialogue: 0,0:03:24.68,0:03:26.94,Gen_Main,esclava falsa B,0000,0000,0000,,Te lo rogamos, héroe del escudo.
+Dialogue: 0,0:03:27.10,0:03:29.52,Gen_Main,esclava falsa A,0000,0000,0000,,Sálvanos, por favor.
+Dialogue: 0,0:03:29.69,0:03:32.84,Gen_Main,esclava falsa B,0000,0000,0000,,Creo que voy a morir.
+Dialogue: 0,0:03:33.03,0:03:34.94,Gen_Main,naofumi,0000,0000,0000,,Menuda farsa.
+Dialogue: 0,0:03:38.86,0:03:40.74,Gen_Main,vendedor esclavos,0000,0000,0000,,¡No esperaba menos!
+Dialogue: 0,0:03:40.91,0:03:43.76,Gen_Main,vendedor esclavos,0000,0000,0000,,Reconoce a los esclavos falsos\Nal instante.
+Dialogue: 0,0:03:43.91,0:03:45.96,Gen_Main,vendedor esclavos,0000,0000,0000,,Me estremezco.
+Dialogue: 0,0:03:46.12,0:03:47.62,Gen_Main,naofumi,0000,0000,0000,,¿Cuál es su historia?
+Dialogue: 0,0:03:47.83,0:03:51.46,Gen_Main,vendedor esclavos,0000,0000,0000,,En Siltvelt, el héroe del escudo\Nno es solo un héroe.
+Dialogue: 0,0:03:51.63,0:03:54.12,Gen_Main,vendedor esclavos,0000,0000,0000,,Lo veneran como a un dios.
+Dialogue: 0,0:03:54.30,0:03:56.94,Gen_Main,vendedor esclavos,0000,0000,0000,,Dejemos ya los juegos.
+Dialogue: 0,0:03:57.09,0:03:59.76,Gen_Main,vendedor esclavos,0000,0000,0000,,Veamos el plato principal\Ndel que le hablé.
+Dialogue: 0,0:04:02.55,0:04:07.04,Gen_Main,esclava falsa A,0000,0000,0000,,¿Qué? ¡Vine a esta pocilga\Nporque me lo ordenó papá!
+Dialogue: 0,0:04:07.98,0:04:09.66,Gen_Main,esclava falsa B,0000,0000,0000,,Qué guapo es.
+Dialogue: 0,0:04:10.19,0:04:12.44,Gen_Main,fohl,0000,0000,0000,,¡Por favor, héroe del escudo!
+Dialogue: 0,0:04:12.77,0:04:15.40,Gen_Main,fohl,0000,0000,0000,,Cómprame… ¡Cómpranos!
+Dialogue: 0,0:04:18.31,0:04:19.32,Gen_Main,naofumi,0000,0000,0000,,Eres tú.
+Dialogue: 0,0:04:21.37,0:04:23.08,Gen_Main,naofumi,0000,0000,0000,,¿Cómo te llamas?
+Dialogue: 0,0:04:23.40,0:04:24.42,Gen_Main,fohl,0000,0000,0000,,Fohl.
+Dialogue: 0,0:04:26.45,0:04:30.54,Gen_Main,vendedor esclavos,0000,0000,0000,,Su característica distintiva\Nes su potencial de combate.
+Dialogue: 0,0:04:30.71,0:04:33.17,Gen_Main,vendedor esclavos,0000,0000,0000,,Observe sus atributos.
+Dialogue: 0,0:04:33.16,0:04:34.80,Cart_Nota,,0000,0000,0000,,{\c&H74CE39&\blur2\4c&H000000&\move(32.73,300.36,32.73,289,530,696)\clip(24,237.81,299.64,278.55)}Contrato {\c&HFFFFFF&}Esclavo obtenido\N\N{\c&H74CE39&}Contrato {\c&HFFFFFF&}Esclavo obtenido\N\N{\c&H74CE39&}Contrato {\c&HFFFFFF&}Esclavo obtenido\N\N{\c&H74CE39&\alpha&HFF&\t(863,1072,\alpha&H00&)}Habilidad {\c&HFFFFFF&}Escudo de eggu azul (Evaluar 1) activado\N\N{\c&H628FE8&}Estado {\c&HFFFFFF&}Fohl  Nv. 38 PS 780 / PM 256 / ATQ 356 / MAG 196 / AGI
+Dialogue: 0,0:04:34.80,0:04:38.17,Cart_Nota,,0000,0000,0000,,{\c&H74CE39&\blur2\4c&H000000&\move(32.73,289,32.73,279,0,183)\clip(24,237.81,299.64,278.55)}Contrato {\c&HFFFFFF&}Esclavo obtenido\N\N{\c&H74CE39&}Contrato {\c&HFFFFFF&}Esclavo obtenido\N\N{\c&H74CE39&}Contrato {\c&HFFFFFF&}Esclavo obtenido\N\N{\c&H74CE39&)}Habilidad {\c&HFFFFFF&}Escudo de eggu azul (Evaluar 1) activado\N\N{\c&H628FE8&\alpha&HFF&\t(266,600,\alpha&H00&}Estado {\c&HFFFFFF&}Fohl  Nv. 38 PS 780 / PM 256 / ATQ 356 / MAG 196 / AGI
+Dialogue: 0,0:04:34.96,0:04:37.94,Gen_Main,naofumi,0000,0000,0000,,¿A este nivel aún es un niño?
+Dialogue: 0,0:04:38.34,0:04:40.86,Gen_Main,vendedor esclavos,0000,0000,0000,,A diferencia de otras razas,
+Dialogue: 0,0:04:41.01,0:04:43.68,Gen_Main,vendedor esclavos,0000,0000,0000,,los Hakoku suben de clase\Nhasta el nivel 60.
+Dialogue: 0,0:04:43.85,0:04:46.89,Gen_Main,vendedor esclavos,0000,0000,0000,,Tras eso, suben de nivel hasta el 120.
+Dialogue: 0,0:04:47.27,0:04:50.52,Gen_Main,naofumi,0000,0000,0000,,Con un límite más alto,\Nmás mejoran sus atributos.
+Dialogue: 0,0:04:50.69,0:04:53.04,Gen_Main,naofumi,0000,0000,0000,,De adulto será aún más fuerte.
+Dialogue: 0,0:04:53.19,0:04:55.18,Gen_Main,vendedor esclavos,0000,0000,0000,,Exacto. Ignorando a los héroes,
+Dialogue: 0,0:04:55.36,0:04:58.07,Gen_Main,vendedor esclavos,0000,0000,0000,,es de las cinco mejores razas que hay.
+Dialogue: 0,0:04:58.44,0:05:01.95,Gen_Main,vendedor esclavos,0000,0000,0000,,Cuesta 120 monedas de oro.
+Dialogue: 0,0:05:03.78,0:05:04.96,Gen_Main,raphtalia,0000,0000,0000,,Amo Naofumi.
+Dialogue: 0,0:05:05.66,0:05:07.91,Gen_Main,naofumi,0000,0000,0000,,Será un buen luchador.
+Dialogue: 0,0:05:08.29,0:05:10.58,Gen_Main,naofumi,0000,0000,0000,,Pero antes has dicho "cómpranos".
+Dialogue: 0,0:05:10.79,0:05:12.12,Gen_Main,fohl,0000,0000,0000,,Tengo una hermana.
+Dialogue: 0,0:05:12.88,0:05:15.32,Gen_Main,fohl,0000,0000,0000,,Llévala con nosotros, por favor.
+Dialogue: 0,0:05:15.50,0:05:17.08,Gen_Main,vendedor esclavos,0000,0000,0000,,Son hermanos.
+Dialogue: 0,0:05:17.25,0:05:21.62,Gen_Main,vendedor esclavos,0000,0000,0000,,Pero la pequeña está enferma.\NNo ve y ha de estar en cama.
+Dialogue: 0,0:05:21.80,0:05:25.08,Gen_Main,vendedor esclavos,0000,0000,0000,,No la comprarían\Nni por 30 monedas de plata.
+Dialogue: 0,0:05:25.51,0:05:26.51,Gen_Main,raphtalia,0000,0000,0000,,Qué horror.
+Dialogue: 0,0:05:26.68,0:05:31.23,Gen_Main,vendedor esclavos,0000,0000,0000,,Él lucha en el coliseo clandestino\Npor su hermana,
+Dialogue: 0,0:05:31.39,0:05:34.52,Gen_Main,vendedor esclavos,0000,0000,0000,,para conseguir dinero\Npara medicinas y comida.
+Dialogue: 0,0:05:34.69,0:05:36.69,Gen_Main,vendedor esclavos,0000,0000,0000,,Es conmovedor.
+Dialogue: 0,0:05:36.86,0:05:38.88,Gen_Main,naofumi,0000,0000,0000,,¿Conmovedor?
+Dialogue: 0,0:05:39.11,0:05:41.64,Gen_Main,naofumi,0000,0000,0000,,Seguro que le quitáis\Nla mitad del dinero.
+Dialogue: 0,0:05:41.90,0:05:45.80,Gen_Main,vendedor esclavos,0000,0000,0000,,Me quito el sombrero\Nante su perspicacia.
+Dialogue: 0,0:05:45.96,0:05:46.95,Gen_Main,naofumi,0000,0000,0000,,Degenerado.
+Dialogue: 0,0:05:48.12,0:05:49.70,Gen_Main,naofumi,0000,0000,0000,,¿Cómo se llama tu hermana?
+Dialogue: 0,0:05:50.29,0:05:51.32,Gen_Main,fohl,0000,0000,0000,,Atla.
+Dialogue: 0,0:05:52.33,0:05:53.40,Gen_Main,naofumi,0000,0000,0000,,Abre.
+Dialogue: 0,0:06:03.84,0:06:05.06,Gen_Main,atla,0000,0000,0000,,¿Quién eres?
+Dialogue: 0,0:06:06.18,0:06:09.18,Gen_Main,naofumi,0000,0000,0000,,Naofumi Iwatani, el héroe del escudo.
+Dialogue: 0,0:06:09.72,0:06:11.84,Gen_Main,atla,0000,0000,0000,,Héroe del escudo…
+Dialogue: 0,0:06:12.06,0:06:13.50,Gen_Main,atla,0000,0000,0000,,Señor Naofumi,
+Dialogue: 0,0:06:13.73,0:06:17.15,Gen_Main,atla,0000,0000,0000,,por favor, cuide de mi hermano.\NYo ya no…
+Dialogue: 0,0:06:17.31,0:06:20.32,Gen_Main,naofumi,0000,0000,0000,,Lo siento, pero no voy a hacerte caso.
+Dialogue: 0,0:06:20.30,0:06:23.52,Cart_A_Tre,,0000,0000,0000,,{\fad(0,0)\bord1\shad0\fs14\fsp1\blur2\an5\3c&H4C4C4E&\pos(320,143.27)}RESULTADO
+Dialogue: 0,0:06:20.30,0:06:23.52,Cart_A_Tre,,0000,0000,0000,,{\fad(0,0)\bord1\shad0\fs11\blur2\an5\3c&H4C4C4E&\pos(320.73,185.45)}Necesita {\c&H4490D1&\3c&H2F3B47&}[medicina de Yggdrasil] {\c&HFFFFFF&\3c&H4C4C4E&}para curarse
+Dialogue: 0,0:06:20.30,0:06:23.52,Cart_Nota,,0000,0000,0000,,{\c&H74CE39&\blur2\4c&H000000&\3c&H232323&\pos(34.91,285.82)}{\c&H628FE8&)}Estado {\c&HFFFFFF&}Fohl  Nv. 38 PS780 / PM 256 / ATQ 356 / MAG 196 / AGI _\N\N{\c&H74CE39&}Habilidad {\c&HFFFFFF&}Escudo de eggu azul (Evaluar 1) activado\N\N{\c&H628FE8&)}Estado {\c&HFFFFFF&}Atla  Nv. 1 PS 3/ PM 0 / ATQ 1 / MAG 1 / DEF 1 / AGI 1
+Dialogue: 0,0:06:27.87,0:06:30.42,Gen_Main,fohl,0000,0000,0000,,¿Eso es…?
+Dialogue: 0,0:06:30.79,0:06:32.33,Gen_Main,naofumi,0000,0000,0000,,Medicina de Yggdrasil.
+Dialogue: 0,0:06:33.04,0:06:38.25,Gen_Main,naofumi,0000,0000,0000,,¿Estás dispuesto a pasarte la vida\Nganando dinero para pagar esto?
+Dialogue: 0,0:06:39.67,0:06:41.38,Gen_Main,fohl,0000,0000,0000,,Sí. Por Atla y por mí.
+Dialogue: 0,0:06:41.67,0:06:44.47,Gen_Main,fohl,0000,0000,0000,,No. Trabajaré por tres\No cuatro personas.
+Dialogue: 0,0:06:56.06,0:06:59.52,Cart_Nota,,0000,0000,0000,,{\c&H74CE39&\blur2\4c&H000000&\3c&H232323&\pos(34.91,285.82)}{\c&H628FE8&)}{\c&H74CE39&}Habilidad {\c&HFFFFFF&}Escudo de eggu azul (Evaluar 1) activado\N\N{\c&H628FE8&)}Estado {\c&HFFFFFF&}Atla  Nv. 1 PS 3/ PM 0 / ATQ 1 / MAG 1 / DEF 1 / AGI 1\N\N{\c&H628FE8&)}Objeto {\c&HFFFFFF&}Medicina de Yggdrasil ofrecida a Atla
+Dialogue: 0,0:07:05.65,0:07:09.32,Gen_Main,atla,0000,0000,0000,,Noto el cuerpo caliente.
+Dialogue: 0,0:07:12.58,0:07:13.75,Gen_Main,fohl,0000,0000,0000,,Atla…
+Dialogue: 0,0:07:14.50,0:07:16.75,Gen_Main,fohl,0000,0000,0000,,Menos mal, Atla.
+Dialogue: 0,0:07:17.12,0:07:21.48,Gen_Main,naofumi,0000,0000,0000,,Para que haga efecto,\Nhabrá que darle varias dosis más.
+Dialogue: 0,0:07:21.71,0:07:23.21,Gen_Main,naofumi,0000,0000,0000,,De momento descansa.
+Dialogue: 0,0:07:23.71,0:07:26.60,Gen_Main,atla,0000,0000,0000,,Sí. Muchas gracias.
+Dialogue: 0,0:07:30.01,0:07:32.68,Gen_Main,naofumi,0000,0000,0000,,Raphtalia, nos los llevamos.
+Dialogue: 0,0:07:34.73,0:07:35.80,Gen_Main,raphtalia,0000,0000,0000,,¡Sí!
+Dialogue: 0,0:07:38.02,0:07:40.77,Gen_Italics,naofumi,0000,0000,0000,,Después de comprar a Fohl y a Atla,
+Dialogue: 0,0:07:40.94,0:07:45.94,Gen_Italics,naofumi,0000,0000,0000,,nos reunimos con Sadeena y los esclavos\Nde Lurolona que había comprado
+Dialogue: 0,0:07:46.11,0:07:48.20,Gen_Italics,naofumi,0000,0000,0000,,y regresamos a nuestra aldea.
+Dialogue: 0,0:07:50.87,0:07:52.12,Gen_Main,niños,0000,0000,0000,,¡Hola!
+Dialogue: 0,0:07:54.62,0:07:56.44,Gen_Main,niños,0000,0000,0000,,Qué alivio.
+Dialogue: 0,0:08:05.46,0:08:09.20,Gen_Main,habitante lurolona 20,0000,0000,0000,,Te quedarás con nosotros,\N¿verdad, tata Sadeena?
+Dialogue: 0,0:08:09.38,0:08:12.08,Gen_Main,sadeena,0000,0000,0000,,Sí. Por supuesto. Al fin y al cabo…
+Dialogue: 0,0:08:12.47,0:08:16.14,Gen_Main,sadeena,0000,0000,0000,,¡estoy coladísima por Naofumi!
+Dialogue: 0,0:08:16.56,0:08:19.26,Gen_Main,raphtalia,0000,0000,0000,,¿Qué estás diciendo, tata Sadeena?
+Dialogue: 0,0:08:19.44,0:08:22.24,Gen_Main,raphtalia,0000,0000,0000,,¿Acaso compararon quién podía beber más?
+Dialogue: 0,0:08:22.40,0:08:25.28,Gen_Main,naofumi,0000,0000,0000,,¡No! Aunque sí bebimos juntos.
+Dialogue: 0,0:08:26.49,0:08:30.68,Gen_Main,sadeena,0000,0000,0000,,Cómo has crecido, Raphtalia.\NAy, voy a llorar.
+Dialogue: 0,0:08:38.87,0:08:41.18,Gen_Italics,naofumi,0000,0000,0000,,Está bien que haya más gente,
+Dialogue: 0,0:08:41.38,0:08:43.46,Gen_Italics,naofumi,0000,0000,0000,,pero nuestras defensas son escasas.
+Dialogue: 0,0:08:44.04,0:08:48.32,Gen_Italics,naofumi,0000,0000,0000,,Hay que fortificarlas,\Naunque sea a toda prisa.
+Dialogue: 0,0:08:53.39,0:08:57.82,Gen_Italics,naofumi,0000,0000,0000,,Atla fue mejorando\Ncon cada dosis de la medicina.
+Dialogue: 0,0:09:01.19,0:09:05.76,Gen_Main,melty,0000,0000,0000,,Habrá que regularizar las bioplantas\Ny la venta de medicinas.
+Dialogue: 0,0:09:06.15,0:09:09.95,Gen_Main,melty,0000,0000,0000,,Nos faltan fondos para organizar\Nunas buenas instalaciones.
+Dialogue: 0,0:09:10.53,0:09:11.86,Gen_Main,melty,0000,0000,0000,,Oye, Naofumi,
+Dialogue: 0,0:09:12.03,0:09:16.26,Gen_Main,melty,0000,0000,0000,,¿es seguro traer\Na tantos esclavos a la vez?
+Dialogue: 0,0:09:16.45,0:09:19.45,Gen_Main,naofumi,0000,0000,0000,,No lo sé.\NLa venta de medicinas está dando frutos.
+Dialogue: 0,0:09:20.08,0:09:22.08,Gen_Main,melty,0000,0000,0000,,No es solo por el dinero.
+Dialogue: 0,0:09:22.42,0:09:25.21,Gen_Main,melty,0000,0000,0000,,Estáis haciendo de padres de muchos.
+Dialogue: 0,0:09:25.71,0:09:29.48,Gen_Main,melty,0000,0000,0000,,Os levantáis temprano\Npara darles el desayuno…
+Dialogue: 0,0:09:30.80,0:09:32.50,Gen_Main,sadeena,0000,0000,0000,,Es verdad.
+Dialogue: 0,0:09:33.84,0:09:37.60,Gen_Main,sadeena,0000,0000,0000,,Y de noche esta luz está encendida.
+Dialogue: 0,0:09:37.97,0:09:41.20,Gen_Main,sadeena,0000,0000,0000,,Está bien aceptar nuevos compañeros,
+Dialogue: 0,0:09:41.39,0:09:43.56,Gen_Main,sadeena,0000,0000,0000,,pero no te agotes, ¿vale?
+Dialogue: 0,0:09:44.69,0:09:45.81,Gen_Main,sadeena,0000,0000,0000,,Además…
+Dialogue: 0,0:09:47.15,0:09:48.28,Gen_Main,naofumi,0000,0000,0000,,¿Además qué?
+Dialogue: 0,0:09:53.57,0:09:55.07,Gen_Main,raphtalia,0000,0000,0000,,¡Tata Sadeena!
+Dialogue: 0,0:09:55.57,0:09:58.18,Gen_Main,raphtalia,0000,0000,0000,,El amo Naofumi está trabajando.
+Dialogue: 0,0:09:58.33,0:10:00.45,Gen_Main,raphtalia,0000,0000,0000,,No entres aquí con una copa.
+Dialogue: 0,0:10:00.83,0:10:03.33,Gen_Main,sadeena,0000,0000,0000,,Ay, no, Raphtalia.
+Dialogue: 0,0:10:03.50,0:10:07.36,Gen_Main,sadeena,0000,0000,0000,,Para mí esto es agua.
+Dialogue: 0,0:10:07.54,0:10:08.58,Gen_Main,raphtalia,0000,0000,0000,,Cielos…
+Dialogue: 0,0:10:08.75,0:10:10.76,Gen_Main,sadeena,0000,0000,0000,,El agua de la vida.
+Dialogue: 0,0:10:40.83,0:10:45.38,Gen_Main,naofumi,0000,0000,0000,,Me alegro de que puedas\Nquitarte las vendas tan rápido.
+Dialogue: 0,0:10:46.04,0:10:49.29,Gen_Main,atla,0000,0000,0000,,Muchas gracias, señor Naofumi.
+Dialogue: 0,0:10:50.59,0:10:53.13,Gen_Main,naofumi,0000,0000,0000,,¿Estás bien? Ten cuidado.
+Dialogue: 0,0:10:56.22,0:11:00.96,Gen_Main,naofumi,0000,0000,0000,,Vamos a Riyute a vender\Ny hablar de rutas comerciales.
+Dialogue: 0,0:11:01.68,0:11:04.44,Gen_Main,naofumi,0000,0000,0000,,Puedes ir de paseo\Npara practicar cómo andar.
+Dialogue: 0,0:11:04.62,0:11:05.64,Gen_Main,atla,0000,0000,0000,,Sí.
+Dialogue: 0,0:11:07.81,0:11:09.42,Gen_Main,fohl,0000,0000,0000,,Vamos, Atla.
+Dialogue: 0,0:11:09.61,0:11:11.36,Gen_Main,atla,0000,0000,0000,,Sí, hermano.
+Dialogue: 0,0:11:16.82,0:11:18.28,Gen_Main,atla,0000,0000,0000,,Qué bien huele.
+Dialogue: 0,0:11:18.66,0:11:19.72,Gen_Main,fohl,0000,0000,0000,,Sí.
+Dialogue: 0,0:11:21.33,0:11:23.75,Gen_Italics,fohl,0000,0000,0000,,Ya he sentido esto antes.
+Dialogue: 0,0:11:26.37,0:11:27.62,Gen_Main,atla,0000,0000,0000,,¿Hermano?
+Dialogue: 0,0:11:29.92,0:11:31.44,Gen_Main,fohl,0000,0000,0000,,Perdón. ¿Qué pasa?
+Dialogue: 0,0:11:31.59,0:11:33.73,Gen_Main,atla,0000,0000,0000,,Quiero probar a ponerme de pie.
+Dialogue: 0,0:11:33.91,0:11:34.92,Gen_Main,fohl,0000,0000,0000,,Vale.
+Dialogue: 0,0:11:39.26,0:11:42.18,Gen_Main,fohl,0000,0000,0000,,Te voy a soltar, Atla.
+Dialogue: 0,0:11:42.33,0:11:43.35,Gen_Main,atla,0000,0000,0000,,Vale.
+Dialogue: 0,0:11:50.40,0:11:52.22,Gen_Main,fohl,0000,0000,0000,,Dejémoslo por hoy.
+Dialogue: 0,0:11:53.32,0:11:54.48,Gen_Main,atla,0000,0000,0000,,No.
+Dialogue: 0,0:11:55.11,0:11:57.95,Gen_Main,atla,0000,0000,0000,,Quiero probar otra vez.
+Dialogue: 0,0:12:22.51,0:12:23.68,Gen_Main,atla,0000,0000,0000,,Hermano…
+Dialogue: 0,0:12:24.35,0:12:26.32,Gen_Main,fohl,0000,0000,0000,,Sí. Sí.
+Dialogue: 0,0:12:26.85,0:12:29.42,Gen_Main,fohl,0000,0000,0000,,¡Lo has conseguido, Atla!
+Dialogue: 0,0:12:31.86,0:12:35.20,Gen_Main,fohl,0000,0000,0000,,¡Muy bien! ¡Atla está de pie!
+Dialogue: 0,0:12:52.13,0:12:55.09,Gen_Main,ake,0000,0000,0000,,Despierta a los niños. ¡Nos atacan!
+Dialogue: 0,0:13:00.63,0:13:02.38,Gen_Main,traficantes,0000,0000,0000,,¡Eso es!
+Dialogue: 0,0:13:02.55,0:13:06.81,Gen_Main,jefe traficantes,0000,0000,0000,,Los semihumanos de este pueblo\Nse venden caros.
+Dialogue: 0,0:13:07.22,0:13:09.24,Gen_Main,jefe traficantes,0000,0000,0000,,¡Capturadlos vivos!
+Dialogue: 0,0:13:13.81,0:13:15.78,Gen_Main,traficante B,0000,0000,0000,,Rendíos de una vez.
+Dialogue: 0,0:13:16.15,0:13:18.74,Gen_Main,traficante B,0000,0000,0000,,¿O no os importa lo que le pase?
+Dialogue: 0,0:13:18.90,0:13:20.95,Gen_Main,keel,0000,0000,0000,,¡Suéltala! No seas cobarde.
+Dialogue: 0,0:13:21.32,0:13:24.20,Gen_Main,traficante B,0000,0000,0000,,Tomar rehenes también es una estrategia.
+Dialogue: 0,0:13:24.37,0:13:26.66,Gen_Main,traficante B,0000,0000,0000,,Rendíos y soltad las armas.
+Dialogue: 0,0:13:28.20,0:13:29.54,Gen_Main,keel,0000,0000,0000,,Maldita sea.
+Dialogue: 0,0:13:33.63,0:13:36.29,Gen_Main,traficante F/C,0000,0000,0000,,-Buscad por todas las casas.\N-Sí.
+Dialogue: 0,0:13:55.06,0:13:58.92,Gen_Main,jefe traficantes,0000,0000,0000,,Si los vendemos,\Nno nos faltará dinero en la vida.
+Dialogue: 0,0:13:59.32,0:14:00.76,Gen_Main,niños,0000,0000,0000,,Han quemado las casas.
+Dialogue: 0,0:14:00.94,0:14:02.86,Gen_Main,niños,0000,0000,0000,,Papá… Mamá…
+Dialogue: 0,0:14:03.03,0:14:04.36,Gen_Main,jefe traficantes,0000,0000,0000,,¡Hazlo!
+Dialogue: 0,0:14:18.50,0:14:20.24,Gen_Main,keel,0000,0000,0000,,Nuestra bandera…
+Dialogue: 0,0:14:25.14,0:14:27.44,Gen_Main,naofumi,0000,0000,0000,,Dejo una bengala aquí.
+Dialogue: 0,0:14:27.85,0:14:30.92,Gen_Main,naofumi,0000,0000,0000,,Si pasara algo, usadla.
+Dialogue: 0,0:14:45.32,0:14:48.37,Gen_Main,traficante F,0000,0000,0000,,¡Eh, tú! ¿Qué estás haciendo?
+Dialogue: 0,0:14:53.37,0:14:54.64,Gen_Main,fohl,0000,0000,0000,,¡Atla!
+Dialogue: 0,0:14:55.08,0:14:58.38,Gen_Main,jefe traficantes,0000,0000,0000,,Has enviado una señal,\Npero siento decirte
+Dialogue: 0,0:14:58.59,0:15:01.40,Gen_Main,jefe traficantes,0000,0000,0000,,que aunque vuelvan, ya es tarde.
+Dialogue: 0,0:15:02.01,0:15:05.05,Gen_Main,jefe traficantes,0000,0000,0000,,Anda, una Hakoku. Qué inusual.
+Dialogue: 0,0:15:05.59,0:15:08.76,Gen_Main,fohl,0000,0000,0000,,¡Si tocas a mi hermana,\Nno te lo perdonaré!
+Dialogue: 0,0:15:09.89,0:15:12.38,Gen_Main,traficante F,0000,0000,0000,,¡Estate quieto!
+Dialogue: 0,0:15:14.23,0:15:15.77,Gen_Main,traficante F,0000,0000,0000,,¿Qué haces?
+Dialogue: 0,0:15:18.52,0:15:20.11,Gen_Main,jefe traficantes,0000,0000,0000,,Qué ojos más rebeldes.
+Dialogue: 0,0:15:20.61,0:15:22.68,Gen_Main,jefe traficantes,0000,0000,0000,,Habiendo tantos esclavos,
+Dialogue: 0,0:15:22.86,0:15:25.64,Gen_Main,jefe traficantes,0000,0000,0000,,tendremos que dar ejemplo con alguno.
+Dialogue: 0,0:15:31.79,0:15:32.99,Gen_Main,atla,0000,0000,0000,,¡Hermano!
+Dialogue: 0,0:15:35.21,0:15:36.70,Gen_Main,jefe traficantes,0000,0000,0000,,Adiós.
+Dialogue: 0,0:15:48.22,0:15:49.64,Gen_Main,jefe traficantes,0000,0000,0000,,¿El héroe del escudo?
+Dialogue: 0,0:15:51.01,0:15:52.64,Gen_Main,naofumi,0000,0000,0000,,Bien hecho, Fohl.
+Dialogue: 0,0:15:53.06,0:15:54.43,Gen_Main,naofumi,0000,0000,0000,,¡Prisión de escudo!
+Dialogue: 0,0:16:00.98,0:16:03.64,Gen_Main,jefe traficantes,0000,0000,0000,,¿Cómo ha vuelto tan rápido?
+Dialogue: 0,0:16:03.86,0:16:06.28,Gen_Main,naofumi,0000,0000,0000,,Has subestimado nuestra movilidad.
+Dialogue: 0,0:16:06.44,0:16:09.24,Gen_Main,naofumi,0000,0000,0000,,¡Os arrepentiréis\Nde haber atacado la aldea!
+Dialogue: 0,0:16:22.38,0:16:24.48,Gen_Main,naofumi,0000,0000,0000,,¡Que no escapen los traficantes!
+Dialogue: 0,0:16:24.71,0:16:26.55,Gen_Main,naofumi,0000,0000,0000,,Han quemado nuestras casas…
+Dialogue: 0,0:16:27.05,0:16:29.38,Gen_Main,naofumi,0000,0000,0000,,¿Sabes cuánto costará repararlas?
+Dialogue: 0,0:16:29.55,0:16:31.89,Gen_Main,jefe traficantes,0000,0000,0000,,¡Me importa un bledo,\Ndemonio del escudo!
+Dialogue: 0,0:16:32.05,0:16:34.31,Gen_Main,jefe traficantes,0000,0000,0000,,¡Te volverás óxido en mi espada!
+Dialogue: 0,0:16:38.60,0:16:39.89,Gen_Main,naofumi,0000,0000,0000,,¡Prisión de escudo!
+Dialogue: 0,0:16:48.57,0:16:52.28,Gen_Main,jefe traficantes,0000,0000,0000,,¿Qué es esto? ¡Mierda! ¡Déjame salir!
+Dialogue: 0,0:16:52.45,0:16:55.44,Gen_Main,naofumi,0000,0000,0000,,Como desees. Raphtalia.
+Dialogue: 0,0:16:59.12,0:17:01.08,Gen_Main,raphtalia,0000,0000,0000,,¡Bruma!
+Dialogue: 0,0:17:13.68,0:17:17.12,Gen_Main,jefe traficantes,0000,0000,0000,,¡Me rindo! ¡Me rindo!
+Dialogue: 0,0:17:18.56,0:17:20.58,Gen_Main,raphtalia,0000,0000,0000,,Nunca olvidaré tu rostro.
+Dialogue: 0,0:17:20.85,0:17:23.48,Gen_Main,raphtalia,0000,0000,0000,,Eres el que nos secuestró.
+Dialogue: 0,0:17:23.65,0:17:27.26,Gen_Main,jefe traficantes,0000,0000,0000,,Si me matáis,\Nvuestra aldea estará acabada.
+Dialogue: 0,0:17:27.44,0:17:28.58,Gen_Main,jefe traficantes,0000,0000,0000,,¿Sois conscientes?
+Dialogue: 0,0:17:28.74,0:17:31.94,Gen_Main,naofumi,0000,0000,0000,,Cierra el pico.\NEnseguida os ejecutaremos.
+Dialogue: 0,0:17:37.04,0:17:38.56,Gen_Main,eclair,0000,0000,0000,,Siento llegar tarde.
+Dialogue: 0,0:17:38.75,0:17:40.87,Gen_Main,naofumi,0000,0000,0000,,Llegas justo a tiempo.
+Dialogue: 0,0:17:41.29,0:17:44.06,Gen_Main,naofumi,0000,0000,0000,,Vamos a ejecutar a estos villanos.
+Dialogue: 0,0:17:44.46,0:17:47.09,Gen_Main,eclair,0000,0000,0000,,Veo que no necesitabas refuerzos.
+Dialogue: 0,0:17:50.88,0:17:53.47,Gen_Main,eclair,0000,0000,0000,,Ese emblema… ¿Acaso…?
+Dialogue: 0,0:17:55.30,0:17:56.38,Gen_Main,naofumi,0000,0000,0000,,¿Qué pasa?
+Dialogue: 0,0:17:57.35,0:18:02.69,Gen_Main,eclair,0000,0000,0000,,Es el blasón de la nobleza de una zona\Nde la fe de los Tres Héroes.
+Dialogue: 0,0:18:04.10,0:18:09.22,Gen_Main,naofumi,0000,0000,0000,,No dirás que no podemos ejecutarlos\Npara no alterar a la nobleza, ¿no?
+Dialogue: 0,0:18:09.48,0:18:10.82,Gen_Main,eclair,0000,0000,0000,,Lamentablemente…
+Dialogue: 0,0:18:15.49,0:18:18.32,Gen_Main,naofumi,0000,0000,0000,,Basta con dejarlo con vida, ¿no?
+Dialogue: 0,0:18:18.49,0:18:20.24,Gen_Main,eclair,0000,0000,0000,,Sí, pero…
+Dialogue: 0,0:18:20.41,0:18:22.91,Gen_Main,naofumi,0000,0000,0000,,Vais a convertiros en esclavos.
+Dialogue: 0,0:18:23.08,0:18:25.08,Gen_Main,jefe traficantes,0000,0000,0000,,¿Vas a venderme?
+Dialogue: 0,0:18:25.25,0:18:26.62,Gen_Main,jefe traficantes,0000,0000,0000,,No podrás.
+Dialogue: 0,0:18:26.79,0:18:29.63,Gen_Main,naofumi,0000,0000,0000,,Tranquilo, vais a ir a Siltvelt.
+Dialogue: 0,0:18:30.63,0:18:31.88,Gen_Main,jefe traficantes,0000,0000,0000,,¿Siltvelt?
+Dialogue: 0,0:18:32.05,0:18:35.26,Gen_Main,jefe traficantes,0000,0000,0000,,¿Ese país que adora\Nal demonio del escudo?
+Dialogue: 0,0:18:35.43,0:18:39.98,Gen_Main,naofumi,0000,0000,0000,,El mismísimo héroe del escudo\Nles enviará los esclavos.
+Dialogue: 0,0:18:40.18,0:18:42.58,Gen_Main,naofumi,0000,0000,0000,,Seguro que os tratan bien.
+Dialogue: 0,0:18:43.23,0:18:46.06,Gen_Main,naofumi,0000,0000,0000,,Desearéis haber muerto.
+Dialogue: 0,0:18:46.23,0:18:49.92,Gen_Main,jefe traficantes,0000,0000,0000,,¡No, por favor! Te pagaré lo que sea.
+Dialogue: 0,0:18:50.07,0:18:52.66,Gen_Main,jefe traficantes,0000,0000,0000,,¡No quiero ser un esclavo!
+Dialogue: 0,0:18:52.82,0:18:55.82,Gen_Main,naofumi,0000,0000,0000,,Me da igual.\NArrepiéntete de lo que has hecho.
+Dialogue: 0,0:18:58.45,0:19:02.70,Gen_Main,jefe traficantes,0000,0000,0000,,¡Ayuda!\N¡No quiero ser un miserable esclavo!
+Dialogue: 0,0:19:02.87,0:19:06.94,Gen_Main,jefe traficantes,0000,0000,0000,,¡Por favor! ¡No!
+Dialogue: 0,0:19:07.13,0:19:09.88,Gen_Italics,naofumi,0000,0000,0000,,Hablé con el vendedor\Nde esclavos de Zeltbull
+Dialogue: 0,0:19:10.04,0:19:12.68,Gen_Italics,naofumi,0000,0000,0000,,y puse a los traficantes en la subasta.
+Dialogue: 0,0:19:14.09,0:19:15.93,Gen_Italics,naofumi,0000,0000,0000,,Pese a los problemas,
+Dialogue: 0,0:19:16.38,0:19:19.89,Gen_Italics,naofumi,0000,0000,0000,,acabamos recibiendo\Nganancias adicionales.
+Dialogue: 0,0:19:20.05,0:19:22.72,Gen_Main,melty,0000,0000,0000,,Es increíble que trates así a un noble.
+Dialogue: 0,0:19:22.93,0:19:25.64,Gen_Main,melty,0000,0000,0000,,Intenta no ponerte\Nuna diana en la espalda.
+Dialogue: 0,0:19:25.81,0:19:28.92,Gen_Main,naofumi,0000,0000,0000,,Al ir a vender\Nhe ido extendiendo el rumor.
+Dialogue: 0,0:19:29.31,0:19:32.36,Gen_Main,naofumi,0000,0000,0000,,Dudo que vuelvan a atacar la aldea.
+Dialogue: 0,0:19:33.11,0:19:36.14,Gen_Italics,naofumi,0000,0000,0000,,"Los necios que osaron atacar\Nla aldea de semihumanos
+Dialogue: 0,0:19:36.32,0:19:39.03,Gen_Italics,naofumi,0000,0000,0000,,protegida por el héroe del escudo"
+Dialogue: 0,0:19:39.49,0:19:43.46,Gen_Italics,naofumi,0000,0000,0000,,fueron bien recibidos\Npor la nobleza de Siltvelt.
+Dialogue: 0,0:19:45.75,0:19:47.18,Gen_Main,atla,0000,0000,0000,,No podía dormir.
+Dialogue: 0,0:19:47.54,0:19:50.72,Gen_Main,atla,0000,0000,0000,,¿Podemos hablar un rato, señor Naofumi?
+Dialogue: 0,0:19:51.00,0:19:52.71,Gen_Main,naofumi,0000,0000,0000,,Solo un ratito.
+Dialogue: 0,0:19:53.17,0:19:58.20,Gen_Main,atla,0000,0000,0000,,Señor Naofumi,\Naquel día no pude hacer nada.
+Dialogue: 0,0:19:58.76,0:20:02.70,Gen_Main,atla,0000,0000,0000,,Siempre he sido\Nuna carga para mi hermano.
+Dialogue: 0,0:20:03.06,0:20:05.98,Gen_Main,atla,0000,0000,0000,,No quiero que tenga que protegerme.
+Dialogue: 0,0:20:06.52,0:20:08.39,Gen_Main,atla,0000,0000,0000,,Quiero hacerme fuerte.
+Dialogue: 0,0:20:08.77,0:20:10.40,Gen_Main,naofumi,0000,0000,0000,,No te preocupes.
+Dialogue: 0,0:20:10.65,0:20:14.61,Gen_Main,naofumi,0000,0000,0000,,Haré que todos vosotros\Npodáis defenderos solos.
+Dialogue: 0,0:20:15.03,0:20:17.18,Gen_Main,atla,0000,0000,0000,,Sí, señor Naofumi.
+Dialogue: 0,0:20:17.82,0:20:22.84,Gen_Main,atla,0000,0000,0000,,Aspiraré a ser el escudo que le proteja.
+Dialogue: 0,0:20:23.45,0:20:24.52,Gen_Main,naofumi,0000,0000,0000,,Vale.
+Dialogue: 0,0:20:35.59,0:20:39.46,Gen_Main,naofumi,0000,0000,0000,,Vigílala bien para que no se escape.
+Dialogue: 0,0:20:39.72,0:20:40.78,Gen_Main,fohl,0000,0000,0000,,Yo…
+Dialogue: 0,0:20:42.10,0:20:45.10,Gen_Main,fohl,0000,0000,0000,,Tengo que hacerme más fuerte
+Dialogue: 0,0:20:45.39,0:20:47.02,Gen_Main,fohl,0000,0000,0000,,o no podré protegerla.
+Dialogue: 0,0:20:49.60,0:20:50.98,Gen_Main,naofumi,0000,0000,0000,,Sois igualitos.
+Dialogue: 0,0:20:51.73,0:20:54.78,Gen_Main,naofumi,0000,0000,0000,,Mañana iremos a reiniciar\Nel nivel de Sadeena.
+Dialogue: 0,0:20:55.02,0:20:56.24,Gen_Main,naofumi,0000,0000,0000,,Ven tú también.
+Dialogue: 0,0:20:58.15,0:21:02.20,Gen_Italics,naofumi,0000,0000,0000,,Reiniciamos el nivel de Sadeena y Fohl\Npara que se hagan más fuertes
+Dialogue: 0,0:21:02.37,0:21:03.92,Gen_Italics,naofumi,0000,0000,0000,,con el bufo del héroe.
+Dialogue: 0,0:21:04.37,0:21:07.36,Gen_Italics,naofumi,0000,0000,0000,,Serán muy útiles en combate.
+Dialogue: 0,0:21:07.79,0:21:12.44,Gen_Italics,naofumi,0000,0000,0000,,Hay que empezar a prepararse\Npara la batalla contra el Fénix.
+Dialogue: 0,0:21:22.47,0:21:23.58,Gen_Main,aultcray,0000,0000,0000,,Escudo…
+Dialogue: 0,0:21:34.44,0:21:35.44,Gen_Main,fohl,0000,0000,0000,,¡Eh!
+Dialogue: 0,0:21:36.23,0:21:37.70,Gen_Main,atla,0000,0000,0000,,¿Hermano?
+Dialogue: 0,0:21:38.48,0:21:39.64,Gen_Main,aultcray,0000,0000,0000,,¿No ves?
+Dialogue: 0,0:21:40.32,0:21:42.36,Gen_Main,fohl,0000,0000,0000,,¿Qué quieres de mi hermana?
+Dialogue: 0,0:21:43.57,0:21:46.45,Gen_Main,aultcray,0000,0000,0000,,Nada. ¿Cómo os llamáis?
+Dialogue: 0,0:21:46.95,0:21:48.02,Gen_Main,fohl,0000,0000,0000,,Fohl.
+Dialogue: 0,0:21:48.33,0:21:49.91,Gen_Main,atla,0000,0000,0000,,Mi nombre es Atla.
+Dialogue: 0,0:21:50.75,0:21:52.06,Gen_Main,aultcray,0000,0000,0000,,Ya veo.
+Dialogue: 0,0:22:00.84,0:22:06.01,Gen_Main,atla,0000,0000,0000,,Ese hombre parecía\Nuna copia tuya, hermano.
+Dialogue: 0,0:22:15.10,0:22:17.92,Gen_Main,mirelia,0000,0000,0000,,Así que se acercó.
+Dialogue: 0,0:22:19.07,0:22:22.60,Gen_Main,mirelia,0000,0000,0000,,Deja que te vea bien, Atla.
+Dialogue: 0,0:22:31.87,0:22:35.16,Gen_Main,mirelia,0000,0000,0000,,¿Conocéis la leyenda\Ndel héroe del bastón vasallo?
+Dialogue: 0,0:22:35.67,0:22:37.84,Gen_Main,naofumi,0000,0000,0000,,¿Tiene una?
+Dialogue: 0,0:22:38.59,0:22:42.18,Gen_Main,mirelia,0000,0000,0000,,Se llamaba Rouge Lancers Faubley.
+Dialogue: 0,0:22:42.63,0:22:46.10,Gen_Main,mirelia,0000,0000,0000,,Dejó su país y su nombre\Npor su querida hermana
+Dialogue: 0,0:22:46.26,0:22:50.68,Gen_Main,mirelia,0000,0000,0000,,y destacó militarmente\Ncomo soldado raso en Melromarc.
+Dialogue: 0,0:22:52.23,0:22:58.19,Gen_Main,mirelia,0000,0000,0000,,Aunque él usaba su mente\Ny sus tácticas por su única hermana,
+Dialogue: 0,0:22:58.77,0:23:01.50,Gen_Main,mirelia,0000,0000,0000,,él mundo lo puso a prueba.
+Dialogue: 0,0:23:02.99,0:23:07.37,Gen_Main,mirelia,0000,0000,0000,,Siltvelt secuestró a su hermana.
+Dialogue: 0,0:23:07.87,0:23:11.86,Gen_Main,mirelia,0000,0000,0000,,Cuando ella desapareció,\Nla venganza lo consumió
+Dialogue: 0,0:23:12.04,0:23:16.08,Gen_Main,mirelia,0000,0000,0000,,y derribó al rey Tyran Ga Fayon.
+Dialogue: 0,0:23:19.79,0:23:22.00,Gen_Main,mirelia,0000,0000,0000,,Vayamos al grano.
+Dialogue: 0,0:23:22.46,0:23:23.54,Gen_Main,naofumi,0000,0000,0000,,Sí.
+Dialogue: 0,0:23:23.76,0:23:27.47,Gen_Main,mirelia,0000,0000,0000,,Si nos has llamado,\Nserá porque ha habido algún avance.
+Dialogue: 0,0:23:28.01,0:23:32.70,Gen_Main_Up,mirelia,0000,0000,0000,,En efecto. Hemos encontrado a Motoyasu,\Nel héroe de la lanza.
+Dialogue: 0,0:23:28.97,0:23:34.93,Cart_A_Tim,,0000,0000,0000,,{\fad(500,0)\fs14\bord1\blur2\shad0\3c&H000000&\pos(149.82,282.18)}Traducción: Iris de la Fuente y Nicolás Sepúlveda\NPautado: Iris de la Fuente\NEdición: Sergio Vaca\NControl de calidad: Nicolás Sepúlveda
+Dialogue: 0,0:23:36.16,0:23:41.70,Cart_Next,,0000,0000,0000,,{\fad(230,0)\pos(320,140)}Operación capturar al héroe de la lanza
+

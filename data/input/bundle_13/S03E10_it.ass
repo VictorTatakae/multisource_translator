@@ -1,0 +1,387 @@
+[Script Info]
+Title: [Erai-raws] Italiano
+ScaledBorderAndShadow: yes
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: main,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0015,0
+Style: top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,0010,0010,0015,0
+Style: italics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,0,2,0010,0010,0015,0
+Style: italicstop,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,0,8,0010,0010,0015,0
+Style: flashback,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: flashback italics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: flashbacktop,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,0
+Style: flashbackitalicstop,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,0
+Style: overlap,Trebuchet MS,22,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+Style: overlaptop,Trebuchet MS,22,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,0
+Style: overlap italics,Trebuchet MS,22,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+Style: doublespeak,Trebuchet MS,22,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,4,2,0010,0010,0015,0
+Style: sign_81788_789_Walking_Over_Cor,Times New Roman,20,&H00F3F4F2,&H000000FF,&H000A0A09,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0200,1
+Style: sign_3005_15_The_Records_of_t,Times New Roman,16,&H007C87A3,&H000000FF,&H005E5682,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0030,0030,0020,1
+Style: sign_1787_24_Pekkul_Kigurumi,Trebuchet MS,16,&H05FFFFFF,&H000000FF,&H4BA1B8B6,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,1,0030,0030,0020,1
+Style: sign_5878_69_The_Rising_of_th,Times New Roman,30,&H00712B7A,&H000000FF,&H00D49CD8,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0030,0030,0020,1
+Style: sign_6006_70_Episode_1__A_New,Times New Roman,16,&H00F3F4F2,&H000000FF,&H960A0A09,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,1,0030,0030,0020,1
+Style: sign_22640_194_If_a_______summo,Times New Roman,15,&H00000000,&H000000FF,&H00232E31,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0030,0030,0020,1
+Style: sign_904_11_tl_dr___don_t_ca,Arial,15,&H05212918,&H000000FF,&H19A1B8B6,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,1,0030,0030,0020,1
+Style: sign_1870_10_Illustration__Su,Georgia,8,&H05FFFFFF,&H000000FF,&H19000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,1,0030,0030,0020,1
+Style: sign_34289_276_Thank_you__,Arial,25,&H05434643,&H000000FF,&H19A1B8B6,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,9,0030,0030,0020,1
+Style: flashbackitalics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:10.82,0:00:12.49,flashback italics,Itsuki,0000,0000,0000,,Rishia...
+Dialogue: 0,0:00:13.32,0:00:16.21,flashback,Itsuki,0000,0000,0000,,Sei stata tu a rompere il mio braccialetto?
+Dialogue: 0,0:00:18.54,0:00:20.66,flashback italics,Mald,0000,0000,0000,,È inutile fare la finita tonta.
+Dialogue: 0,0:00:21.24,0:00:24.12,flashback,Mald,0000,0000,0000,,Abbiamo visto che lo rompevi.
+Dialogue: 0,0:00:26.34,0:00:28.08,flashback,Rishia,0000,0000,0000,,V-Vi sbagliate!
+Dialogue: 0,0:00:28.41,0:00:30.52,flashback,Mald,0000,0000,0000,,Ci sono dei testimoni!
+Dialogue: 0,0:00:30.52,0:00:32.17,flashback,Rishia,0000,0000,0000,,Non ne so nulla, davvero!
+Dialogue: 0,0:00:33.05,0:00:35.18,flashback,Itsuki,0000,0000,0000,,Non sei nemmeno pentita?
+Dialogue: 0,0:00:35.49,0:00:36.14,flashback,Itsuki,0000,0000,0000,,Allora...
+Dialogue: 0,0:00:36.78,0:00:39.35,flashback,Itsuki,0000,0000,0000,,ti chiedo gentilmente \Ndi lasciare subito questo gruppo.
+Dialogue: 0,0:00:40.68,0:00:42.85,flashback,Rishia,0000,0000,0000,,Nobile Itsuki, vi prego di credermi!
+Dialogue: 0,0:00:42.85,0:00:43.98,flashback,Rishia,0000,0000,0000,,Io...
+Dialogue: 0,0:00:43.22,0:00:43.98,overlap,Itsuki,0000,0000,0000,,Rishia.
+Dialogue: 0,0:00:45.15,0:00:46.43,flashback,Itsuki,0000,0000,0000,,Non ha comunque importanza.
+Dialogue: 0,0:00:47.11,0:00:49.55,flashback,Itsuki,0000,0000,0000,,La tua debolezza ti rende solo un peso.
+Dialogue: 0,0:00:54.51,0:00:55.93,main,Rishia,0000,0000,0000,,Nobile Itsuki...
+Dialogue: 0,0:00:57.52,0:01:00.63,main,Rishia,0000,0000,0000,,Io... diventerò più forte.
+Dialogue: 0,0:01:02.74,0:01:04.45,main,Rishia,0000,0000,0000,,Vi mostrerò che posso riuscirci!
+Dialogue: 0,0:01:11.82,0:01:14.20,main,Elrasla,0000,0000,0000,,Il tuo Ki ha perso concentrazione.
+Dialogue: 0,0:01:16.01,0:01:17.76,main,Elrasla,0000,0000,0000,,Rishia, mia discepola...
+Dialogue: 0,0:01:18.14,0:01:19.55,main,Rishia,0000,0000,0000,,Maestra!
+Dialogue: 0,0:01:20.21,0:01:22.15,main,Elrasla,0000,0000,0000,,Ti darò una mano io.
+Dialogue: 0,0:01:24.05,0:01:25.89,main,Rishia,0000,0000,0000,,Va bene! Grazie migl—
+Dialogue: 0,0:01:34.86,0:01:44.24,sign_5878_69_The_Rising_of_th,sign,0000,0000,0000,,{\bord1\3c&HD49CD8&\3a&HC8&\shad1\4c&H000000&\4a&HC8&\c&HC1B0C9&\t(1,110,\c&HF6FFFB&)\t(235,611,\c&H643CE9&)}The Rising of the Shield Hero
+Dialogue: 0,0:02:58.82,0:03:03.45,sign_6006_70_Episode_1__A_New,sign,0000,0000,0000,,{\blur2\fad(550,1)\3c&H0A0A09&\3a&H7D&\pos(240,312)\fscx94}Episodio 10\h\h\h\h\h\h{\fscx120\fsp3.4}Perfect = Hide = Justice
+Dialogue: 0,0:03:02.53,0:03:03.45,top,Naofumi,0000,0000,0000,,Dunque...
+Dialogue: 0,0:03:03.91,0:03:05.53,main,Naofumi,0000,0000,0000,,Questo come lo sistemiamo?
+Dialogue: 0,0:03:05.53,0:03:07.29,main,Melty,0000,0000,0000,,Sarà un bel salasso...
+Dialogue: 0,0:03:07.29,0:03:08.41,main,Raphtalia,0000,0000,0000,,Già...
+Dialogue: 0,0:03:11.75,0:03:14.33,main,Filo,0000,0000,0000,,Sono io che porto in giro il padroncino!
+Dialogue: 0,0:03:15.41,0:03:17.15,main,Filo,0000,0000,0000,,Io e solo io!
+Dialogue: 0,0:03:18.35,0:03:21.04,main,Naofumi,0000,0000,0000,,Smettetela di litigare, voi due! \NNon ha importanza!
+Dialogue: 0,0:03:21.04,0:03:22.63,main,Filo,0000,0000,0000,,E invece ce l'ha!
+Dialogue: 0,0:03:24.92,0:03:28.11,main,Naofumi,0000,0000,0000,,Anzitutto, Gaelion, \Ntu per un po' te ne starai relegato qui.
+Dialogue: 0,0:03:30.86,0:03:33.82,main,Wyndia,0000,0000,0000,,Relegato?! \NNon prendertela con Gaelion!
+Dialogue: 0,0:03:34.11,0:03:36.23,main,Naofumi,0000,0000,0000,,Non me la prendo con lui, è in punizione.
+Dialogue: 0,0:03:36.23,0:03:39.25,main,Raphtalia,0000,0000,0000,,Ha causato un bel po' di guai, dopotutto...
+Dialogue: 0,0:03:41.51,0:03:44.37,main,Naofumi,0000,0000,0000,,Tu invece, Filo, devi salire un po' di livello.
+Dialogue: 0,0:03:45.53,0:03:48.79,main,Naofumi,0000,0000,0000,,Fortunatamente, grazie a quell'incidente\Nla tua maledizione si è spezzata.
+Dialogue: 0,0:03:49.45,0:03:50.95,main,Filo,0000,0000,0000,,Agli ordini!
+Dialogue: 0,0:03:51.60,0:03:55.59,main,Filo,0000,0000,0000,,Salirò di livello insieme a te, piccola Mel!
+Dialogue: 0,0:03:56.13,0:03:59.87,main,Filo,0000,0000,0000,,E dopo che saremo diventate forti,\Npotremo giocare con il padroncino!
+Dialogue: 0,0:03:59.87,0:04:01.01,main,Melty,0000,0000,0000,,Aspetta un attimo, Filo!
+Dialogue: 0,0:04:01.29,0:04:04.37,main,Melty,0000,0000,0000,,Non ho tempo per livellare.
+Dialogue: 0,0:04:04.37,0:04:06.73,main,Melty,0000,0000,0000,,Ho una montagna di lavoro da svolgere!
+Dialogue: 0,0:04:07.66,0:04:11.06,main,Naofumi,0000,0000,0000,,Ma tu avevi detto che volevi salire di livello!
+Dialogue: 0,0:04:11.06,0:04:13.24,main,Melty,0000,0000,0000,,Sì, è vero, ma non intendevo subito!
+Dialogue: 0,0:04:13.68,0:04:15.13,main,Filo,0000,0000,0000,,Però tu,
+Dialogue: 0,0:04:15.13,0:04:19.04,main,Filo,0000,0000,0000,,quando ti arrabbi con le persone importanti, gli dici\N"se non puoi farlo oggi, non lo farai nemmeno domani"!
+Dialogue: 0,0:04:19.04,0:04:19.95,main,Melty,0000,0000,0000,,Beh, ecco...
+Dialogue: 0,0:04:19.95,0:04:23.94,top,Filo,0000,0000,0000,,Dici sempre che non si va da nessuna parte se \Nnon si fa ciò che si vuole anche quando si è impegnati!
+Dialogue: 0,0:04:21.32,0:04:25.87,main,Raphtalia,0000,0000,0000,,Andrà avanti\Nfino a quando Melty non si sarà arresa.
+Dialogue: 0,0:04:23.94,0:04:26.07,top,Melty,0000,0000,0000,,Sì, però... però...
+Dialogue: 0,0:04:25.87,0:04:26.91,main,Naofumi,0000,0000,0000,,Già.
+Dialogue: 0,0:04:26.07,0:04:28.96,top,Melty,0000,0000,0000,,Se ti dico che non posso, non posso!
+Dialogue: 0,0:04:28.96,0:04:30.55,main,Filo,0000,0000,0000,,Ma perché?!
+Dialogue: 0,0:04:32.68,0:04:34.67,main,Naofumi,0000,0000,0000,,Ci siete tutti?
+Dialogue: 0,0:04:36.08,0:04:42.51,main,Naofumi,0000,0000,0000,,La principessa ereditaria Melty è partita per un viaggio\Ndi addestramento insieme al suo amato pennuto!
+Dialogue: 0,0:04:46.43,0:04:48.30,main,Filo,0000,0000,0000,,Evviva!
+Dialogue: 0,0:04:48.57,0:04:49.94,main,Melty,0000,0000,0000,,In che senso "è partita"?!
+Dialogue: 0,0:04:49.94,0:04:51.79,main,Melty,0000,0000,0000,,Con che frasi te ne esci?!
+Dialogue: 0,0:04:51.79,0:04:53.67,main,Naofumi,0000,0000,0000,,È la spiegazione ufficiale.
+Dialogue: 0,0:04:53.67,0:04:56.32,main,Naofumi,0000,0000,0000,,Fa' in modo che anche in città\N si sparga la voce, Eclair.
+Dialogue: 0,0:04:56.63,0:04:58.03,main,Eclair,0000,0000,0000,,D-D'accordo...
+Dialogue: 0,0:04:58.03,0:05:01.03,main,Melty,0000,0000,0000,,Aspetta un attimo, Naofumi!\NNon puoi decidere di tua iniziativa!
+Dialogue: 0,0:05:01.03,0:05:02.77,main,Naofumi,0000,0000,0000,,È giunto il nullaosta dalle Ombre.
+Dialogue: 0,0:05:03.17,0:05:06.01,main,Naofumi,0000,0000,0000,,A quanto pare, è stata giudicata un'ottima idea.
+Dialogue: 0,0:05:06.89,0:05:10.10,main,Naofumi,0000,0000,0000,,Sei molto portata nell'uso dei poteri magici,
+Dialogue: 0,0:05:10.10,0:05:13.02,main,Naofumi,0000,0000,0000,,ma da un po' di tempo ci sono dubbi \Nsulla tua capacità di governare il regno,
+Dialogue: 0,0:05:13.02,0:05:15.44,main,Naofumi,0000,0000,0000,,dato che il tuo livello è così basso.
+Dialogue: 0,0:05:15.44,0:05:16.70,main,Ombra,0000,0000,0000,,Esatto, se mi è concesso l'ardire.
+Dialogue: 0,0:05:16.94,0:05:19.11,main,Melty,0000,0000,0000,,Ok, ma così all'improvviso...
+Dialogue: 0,0:05:19.11,0:05:20.29,main,Naofumi,0000,0000,0000,,Pertanto, Filo...
+Dialogue: 0,0:05:20.63,0:05:22.74,main,Naofumi,0000,0000,0000,,va' a livellare insieme a Melty.
+Dialogue: 0,0:05:22.74,0:05:23.40,main,Melty,0000,0000,0000,,Asp—
+Dialogue: 0,0:05:23.00,0:05:23.92,overlap,Filo,0000,0000,0000,,Evvai!
+Dialogue: 0,0:05:24.38,0:05:26.10,main,Filo,0000,0000,0000,,Andiamo!
+Dialogue: 0,0:05:29.09,0:05:31.72,main,Melty,0000,0000,0000,,Aspetta, Filo! \NNon ho ancora accettato di part—
+Dialogue: 0,0:05:31.72,0:05:33.86,main,Filo,0000,0000,0000,,Partenza!
+Dialogue: 0,0:05:34.53,0:05:36.14,main,Melty,0000,0000,0000,,Naofumi!
+Dialogue: 0,0:05:36.68,0:05:40.95,main,Melty,0000,0000,0000,,Questa me la lego al dito!
+Dialogue: 0,0:05:42.15,0:05:44.23,main,Sadina,0000,0000,0000,,Vanno a livellare, eh?
+Dialogue: 0,0:05:44.23,0:05:45.47,main,Naofumi,0000,0000,0000,,Che c'è?
+Dialogue: 0,0:05:45.47,0:05:49.82,main,Sadina,0000,0000,0000,,Anche una bimba piena di impegni come Melty \Nha bisogno di svagarsi, ogni tanto.
+Dialogue: 0,0:05:49.82,0:05:52.54,main,Raphtalia,0000,0000,0000,,Con lei ci sono Filo e Raph, quindi sarà al sicuro.
+Dialogue: 0,0:05:52.54,0:05:54.69,main,Raphtalia,0000,0000,0000,,Speriamo si diverta.
+Dialogue: 0,0:05:54.69,0:05:56.54,main,Naofumi,0000,0000,0000,,Mah, dite pure ciò che volete.
+Dialogue: 0,0:05:57.05,0:05:59.13,main,Naofumi,0000,0000,0000,,Chi ha da fare si rimetta all'opera.
+Dialogue: 0,0:06:02.48,0:06:03.62,main,Naofumi,0000,0000,0000,,Eclair.
+Dialogue: 0,0:06:04.45,0:06:09.56,main,Naofumi,0000,0000,0000,,In assenza di Melty, ti occuperai tu \Ndi governare la città e di gestire i compiti di routine.
+Dialogue: 0,0:06:09.56,0:06:11.30,main,Eclair,0000,0000,0000,,M-Messer Iwatani...
+Dialogue: 0,0:06:11.30,0:06:13.40,main,Naofumi,0000,0000,0000,,In origine, questo era un tuo dovere.
+Dialogue: 0,0:06:13.79,0:06:16.81,main,Naofumi,0000,0000,0000,,Chi pensi se ne sia occupato, \Nmentre tu poltrivi?
+Dialogue: 0,0:06:17.88,0:06:20.65,main,Naofumi,0000,0000,0000,,Fai troppo affidamento su Melty.
+Dialogue: 0,0:06:23.11,0:06:25.19,main,Ren,0000,0000,0000,,Se c'è qualcosa che posso fare...
+Dialogue: 0,0:06:26.05,0:06:27.86,main,Ren,0000,0000,0000,,Posso dare un mano, vero?
+Dialogue: 0,0:06:29.36,0:06:31.71,main,Naofumi,0000,0000,0000,,Se è quello che vuoi, fa' pure.
+Dialogue: 0,0:06:40.66,0:06:41.78,main,Naofumi,0000,0000,0000,,Che c'è?
+Dialogue: 0,0:06:42.26,0:06:43.74,main,Raphtalia,0000,0000,0000,,Signorina Sadina?
+Dialogue: 0,0:06:44.77,0:06:46.97,main,Sadina,0000,0000,0000,,No, nulla...
+Dialogue: 0,0:06:50.05,0:06:51.79,main,S'yne,0000,0000,0000,,È successo qual{\i1\fs26}c{\fs14}o{\fs20}s{\fs22}a?
+Dialogue: 0,0:06:52.07,0:06:54.30,main,Naofumi,0000,0000,0000,,Non sbucare fuori all'improvviso!
+Dialogue: 0,0:06:55.81,0:06:57.35,main,Naofumi,0000,0000,0000,,Andiamo a mangiare un boccone?
+Dialogue: 0,0:07:01.36,0:07:02.89,main,S'yne,0000,0000,0000,,Grazie.
+Dialogue: 0,0:07:03.36,0:07:05.02,main,Pupazzo,0000,0000,0000,,È tutto buonissimo!
+Dialogue: 0,0:07:05.02,0:07:07.33,main,Naofumi,0000,0000,0000,,Beh? Che fine avevi fatto?
+Dialogue: 0,0:07:07.33,0:07:09.86,main,Naofumi,0000,0000,0000,,Mentre non c'eri è successo un casino.
+Dialogue: 0,0:07:09.86,0:07:13.81,main,Sadina,0000,0000,0000,,La cara S'yne stava lavorando nell'ombra.
+Dialogue: 0,0:07:14.21,0:07:14.90,main,S'yne,0000,0000,0000,,Sì.
+Dialogue: 0,0:07:15.22,0:07:16.53,main,Fohl,0000,0000,0000,,Nell'ombra?
+Dialogue: 0,0:07:16.53,0:07:18.66,main,Raphtalia,0000,0000,0000,,Intende il colosseo sotterraneo.
+Dialogue: 0,0:07:18.66,0:07:22.62,main,Pupazzo,0000,0000,0000,,Ovviamente ti cederò la metà \Ndei miei guadagni, Naofumi.
+Dialogue: 0,0:07:25.04,0:07:27.45,main,Naofumi,0000,0000,0000,,Ottimo! Continuiamo a far soldi!
+Dialogue: 0,0:07:27.45,0:07:29.38,main,Raphtalia,0000,0000,0000,,Signor Naofumi, \Nnon mi sembra una cosa bella da dire.
+Dialogue: 0,0:07:29.38,0:07:31.68,main,Atla,0000,0000,0000,,Degno di voi, messer Naofumi!
+Dialogue: 0,0:07:31.68,0:07:33.17,main,Raphtalia,0000,0000,0000,,Ma degno cosa?!
+Dialogue: 0,0:07:33.46,0:07:38.16,main,Sadina,0000,0000,0000,,Comunque sono davvero stupita che tu \Nabbia guadagnato così tanto in così poco tempo!
+Dialogue: 0,0:07:38.16,0:07:40.45,main,S'yne,0000,0000,0000,,C'è {\i1}q{\fs26}u{\fs14}a{\fs24}l{\fs16}c{\fs14}u{\fs20}n{\fs22}o{\i0} che ha fatto più soldi di me.
+Dialogue: 0,0:07:40.45,0:07:46.03,main,Pupazzo,0000,0000,0000,,Gira voce che ci sia un arciere che \Npassa giornalmente da un colosseo all'altro.
+Dialogue: 0,0:07:46.66,0:07:48.77,main,Rishia,0000,0000,0000,,Un arciere?
+Dialogue: 0,0:07:50.27,0:07:51.53,main,S'yne,0000,0000,0000,,Si fa chiamare...
+Dialogue: 0,0:07:51.93,0:07:54.23,main,S'yne,0000,0000,0000,,"Perfect Hide Justice".
+Dialogue: 0,0:07:55.78,0:07:57.81,main,Naofumi,0000,0000,0000,,No, non può essere...
+Dialogue: 0,0:07:57.81,0:08:02.20,main,Ren,0000,0000,0000,,Con un nome così infantile, \Nè impossibile che non sia lui...
+Dialogue: 0,0:08:03.92,0:08:07.04,main,Rishia,0000,0000,0000,,Dite che è il nobile Itsuki?
+Dialogue: 0,0:08:07.63,0:08:10.56,main,Naofumi,0000,0000,0000,,A ogni modo, non abbiamo altre piste.
+Dialogue: 0,0:08:10.56,0:08:12.16,main,Naofumi,0000,0000,0000,,Vale la pena controllare.
+Dialogue: 0,0:08:12.43,0:08:15.68,main,Keel,0000,0000,0000,,Andrete al colosseo?\NVoglio venire con voi!
+Dialogue: 0,0:08:15.68,0:08:17.25,main,Naofumi,0000,0000,0000,,Guarda che non andiamo a spassarcela.
+Dialogue: 0,0:08:17.25,0:08:18.13,main,Keel,0000,0000,0000,,Lo so!
+Dialogue: 0,0:08:18.48,0:08:21.10,main,Keel,0000,0000,0000,,Io voglio diventare ancora più forte!
+Dialogue: 0,0:08:22.36,0:08:24.44,main,Elrasla,0000,0000,0000,,Portatela con voi.
+Dialogue: 0,0:08:24.93,0:08:27.06,main,Elrasla,0000,0000,0000,,È ora che quella ragazza
+Dialogue: 0,0:08:27.06,0:08:30.78,main,Elrasla,0000,0000,0000,,affronti dei mercenari, anziché\Nle solite facce note, sarà un buon allenamento.
+Dialogue: 0,0:08:33.70,0:08:37.65,main,Elrasla,0000,0000,0000,,È abbastanza forte \Nper potere combattere nel colosseo.
+Dialogue: 0,0:08:48.54,0:08:50.71,main,Keel,0000,0000,0000,,Wow, è incredibile!
+Dialogue: 0,0:08:51.18,0:08:53.65,main,Keel,0000,0000,0000,,Combatteremo qua dentro?!
+Dialogue: 0,0:08:53.65,0:08:54.60,main,Naofumi,0000,0000,0000,,Esatto.
+Dialogue: 0,0:08:54.60,0:08:56.41,main,Naofumi,0000,0000,0000,,Vedi di non fare stupidaggini, ok?
+Dialogue: 0,0:08:56.41,0:08:57.67,main,Keel,0000,0000,0000,,Sì, lo so!
+Dialogue: 0,0:08:58.36,0:09:01.00,main,Raphtalia,0000,0000,0000,,Fohl non è voluto venire, eh?
+Dialogue: 0,0:09:01.00,0:09:03.24,main,Naofumi,0000,0000,0000,,Si rende perfettamente conto della sua debolezza
+Dialogue: 0,0:09:03.24,0:09:05.56,main,Naofumi,0000,0000,0000,,e ha chiesto alla nonnina di allenarlo.
+Dialogue: 0,0:09:06.31,0:09:08.56,main,Naofumi,0000,0000,0000,,Erano entrambi belli infervorati.
+Dialogue: 0,0:09:09.01,0:09:11.86,main,Naofumi,0000,0000,0000,,Prevedo che sarà un allenamento molto duro.
+Dialogue: 0,0:09:16.19,0:09:19.41,main,Mercante di schiavi,0000,0000,0000,,Benvenuti, gentili ospiti!
+Dialogue: 0,0:09:20.83,0:09:24.46,main,Mercante di schiavi,0000,0000,0000,,Sono loro i contendenti di oggi?
+Dialogue: 0,0:09:24.46,0:09:28.48,main,Mercante di schiavi,0000,0000,0000,,Ottimo. Non per nulla siete gli schiavi \Ndel nobile Eroe dello Scudo.
+Dialogue: 0,0:09:28.48,0:09:31.91,main,Mercante di schiavi,0000,0000,0000,,Avete tutti delle espressioni magnifiche.
+Dialogue: 0,0:09:33.58,0:09:39.20,main,Mercante di schiavi,0000,0000,0000,,Tranquilli, il torneo di oggi\N è più per sport che per altro.
+Dialogue: 0,0:09:39.20,0:09:41.30,main,Mercante di schiavi,0000,0000,0000,,Non dovete temere, davvero!
+Dialogue: 0,0:09:41.68,0:09:43.86,main,Naofumi,0000,0000,0000,,Sadina, qui pensaci tu.
+Dialogue: 0,0:09:43.86,0:09:47.00,main,Sadina,0000,0000,0000,,D'accordo! La vostra tata\Nsi prenderà cura di voi!
+Dialogue: 0,0:09:47.00,0:09:50.47,main,Naofumi,0000,0000,0000,,Fate tutti molta attenzione mentre combattete.
+Dialogue: 0,0:09:50.47,0:09:51.61,main,Bambini,0000,0000,0000,,Ok!
+Dialogue: 0,0:09:51.90,0:09:54.60,main,Sadina,0000,0000,0000,,Forza, bimbi! In marcia!
+Dialogue: 0,0:09:54.91,0:09:55.92,main,Bambini,0000,0000,0000,,Bene!
+Dialogue: 0,0:09:55.92,0:09:56.96,main,Bambini,0000,0000,0000,,Andiamo!
+Dialogue: 0,0:09:58.21,0:10:01.98,main,Mercante di schiavi,0000,0000,0000,,Ordunque, mi pare di capire \Nche hai qualcosa da chiedermi.
+Dialogue: 0,0:10:01.98,0:10:07.54,main,Naofumi,0000,0000,0000,,Sì. Tra i combattenti c'è un arciere che\Nsi fa chiamare Perfect Hide Justice?
+Dialogue: 0,0:10:14.12,0:10:15.51,main,Rishia,0000,0000,0000,,Nobile Itsuki!
+Dialogue: 0,0:10:15.74,0:10:16.92,main,Naofumi,0000,0000,0000,,Ehi, Rishia!
+Dialogue: 0,0:10:16.92,0:10:17.71,main,Raphtalia,0000,0000,0000,,Rishia!
+Dialogue: 0,0:10:21.35,0:10:22.68,italics,Rishia,0000,0000,0000,,Nobile Itsuki...
+Dialogue: 0,0:10:30.30,0:10:32.21,main,Rishia,0000,0000,0000,,Nobile Itsuki!
+Dialogue: 0,0:10:39.61,0:10:41.14,main,Naofumi,0000,0000,0000,,Ma che ti è preso, Rishia?
+Dialogue: 0,0:10:41.66,0:10:42.94,main,Rishia,0000,0000,0000,,Nobile Itsuki...
+Dialogue: 0,0:10:43.38,0:10:44.98,main,Ren,0000,0000,0000,,Ehi, ma quello...
+Dialogue: 0,0:10:46.51,0:10:47.96,main,Ren,0000,0000,0000,,Sbaglio o è Itsuki?
+Dialogue: 0,0:10:52.95,0:10:54.13,main,Rishia,0000,0000,0000,,Nobile Itsuki!
+Dialogue: 0,0:10:54.67,0:10:59.77,main,Mercante di schiavi,0000,0000,0000,,Per la miseria! Siete corsi via all'improvviso,\Nmi chiedevo giusto dove foste finiti...
+Dialogue: 0,0:10:59.77,0:11:02.63,main,Mercante di schiavi,0000,0000,0000,,È lui il combattente che cercavate?
+Dialogue: 0,0:11:02.63,0:11:05.35,main,Naofumi,0000,0000,0000,,L'incontro non è ancora iniziato,\Npotremmo parlare con lui?
+Dialogue: 0,0:11:05.35,0:11:09.57,main,Mercante di schiavi,0000,0000,0000,,Ma certo. Vi darò io il permesso.
+Dialogue: 0,0:11:09.57,0:11:10.28,main,Mercante di schiavi,0000,0000,0000,,Prego.
+Dialogue: 0,0:11:21.06,0:11:22.55,main,Rishia,0000,0000,0000,,Nobile Itsuki...
+Dialogue: 0,0:11:24.35,0:11:26.99,main,Rishia,0000,0000,0000,,Uhm... Ne è passato di tempo...
+Dialogue: 0,0:11:26.99,0:11:27.98,main,Rishia,0000,0000,0000,,Io...
+Dialogue: 0,0:11:26.99,0:11:28.49,overlap,Itsuki,0000,0000,0000,,Va tutto bene.
+Dialogue: 0,0:11:28.78,0:11:30.91,main,Itsuki,0000,0000,0000,,Io... Già...
+Dialogue: 0,0:11:31.27,0:11:32.20,main,Itsuki,0000,0000,0000,,Tutti quanti...
+Dialogue: 0,0:11:32.81,0:11:34.08,main,Rishia,0000,0000,0000,,Nobile Itsuki?
+Dialogue: 0,0:11:34.99,0:11:35.81,main,Itsuki,0000,0000,0000,,Sì...
+Dialogue: 0,0:11:36.69,0:11:39.09,main,Itsuki,0000,0000,0000,,Tutti quanti contano su di me...
+Dialogue: 0,0:11:39.72,0:11:42.48,main,Itsuki,0000,0000,0000,,I soldi che guadagnerò oggi \Nsalveranno delle persone.
+Dialogue: 0,0:11:43.22,0:11:45.42,main,Rishia,0000,0000,0000,,Ascoltate, nobile Itsuki...
+Dialogue: 0,0:11:45.69,0:11:48.88,main,Itsuki,0000,0000,0000,,Io... non sono rimasto indietro...
+Dialogue: 0,0:11:49.48,0:11:50.63,main,Itsuki,0000,0000,0000,,Io...
+Dialogue: 0,0:11:50.96,0:11:52.59,main,Itsuki,0000,0000,0000,,sono un paladino della giustizia!
+Dialogue: 0,0:11:57.73,0:11:58.77,main,Raphtalia; Naofumi,0000,0000,0000,,Rishia!
+Dialogue: 0,0:11:59.46,0:12:00.61,main,Raphtalia,0000,0000,0000,,Stai bene?!
+Dialogue: 0,0:12:02.44,0:12:03.81,main,Naofumi,0000,0000,0000,,Ehi, Itsuki!
+Dialogue: 0,0:12:07.19,0:12:08.83,main,Itsuki,0000,0000,0000,,Naofumi.
+Dialogue: 0,0:12:09.86,0:12:11.42,main,Itsuki,0000,0000,0000,,Ho saputo tutto.
+Dialogue: 0,0:12:12.59,0:12:16.62,main,Itsuki,0000,0000,0000,,La principessa Malty mi ha parlato\Ndi tutti i crimini che hai commesso!
+Dialogue: 0,0:12:17.76,0:12:20.83,main,Itsuki,0000,0000,0000,,Perché hai tirato fuori il nome di Stronza?
+Dialogue: 0,0:12:21.20,0:12:24.60,main,Ren,0000,0000,0000,,Non dirmi che Stronza si trova qui!
+Dialogue: 0,0:12:24.87,0:12:26.77,main,Itsuki,0000,0000,0000,,E anche se fosse?
+Dialogue: 0,0:12:26.77,0:12:29.18,main,Itsuki,0000,0000,0000,,Non è minimamente affar tuo.
+Dialogue: 0,0:12:29.18,0:12:32.17,main,Naofumi,0000,0000,0000,,Ascoltami bene, Itsuki.\NDevi levartela subito di torno.
+Dialogue: 0,0:12:32.17,0:12:33.41,main,Ren,0000,0000,0000,,Fa' come dice.
+Dialogue: 0,0:12:33.41,0:12:37.37,main,Ren,0000,0000,0000,,Nulla di ciò che dice quella donna è affidabile.
+Dialogue: 0,0:12:37.37,0:12:40.65,main,Itsuki,0000,0000,0000,,Come fai a esserne certo,\Nse non l'hai nemmeno sentita parlare?
+Dialogue: 0,0:12:40.65,0:12:42.00,main,Ren,0000,0000,0000,,Perché la conosco!
+Dialogue: 0,0:12:42.76,0:12:44.67,main,Ren,0000,0000,0000,,Conosco bene quella donna.
+Dialogue: 0,0:12:44.67,0:12:46.32,main,Ren,0000,0000,0000,,"Tu sei nel giusto"...
+Dialogue: 0,0:12:46.32,0:12:48.28,main,Ren,0000,0000,0000,,"Io sono l'unica che ti crede"...
+Dialogue: 0,0:12:48.28,0:12:50.96,main,Ren,0000,0000,0000,,Dice solo ciò che vuoi sentire, te ne rendi conto?!
+Dialogue: 0,0:12:51.44,0:12:52.83,main,Ren,0000,0000,0000,,Le sue parole...
+Dialogue: 0,0:12:53.17,0:12:55.70,main,Ren,0000,0000,0000,,sono tutte menzogne per trarti in inganno!
+Dialogue: 0,0:12:59.09,0:13:01.11,main,Itsuki,0000,0000,0000,,Questa discussione è inutile.
+Dialogue: 0,0:13:01.73,0:13:03.55,main,Itsuki,0000,0000,0000,,Sta per iniziare il mio incontro.
+Dialogue: 0,0:13:04.42,0:13:05.72,main,Naofumi,0000,0000,0000,,Ehi, aspetta!
+Dialogue: 0,0:13:06.04,0:13:07.17,main,Naofumi,0000,0000,0000,,Itsuki!
+Dialogue: 0,0:13:12.95,0:13:15.40,main,Mercante di schiavi,0000,0000,0000,,Contendente numero 982.
+Dialogue: 0,0:13:15.40,0:13:19.15,main,Mercante di schiavi,0000,0000,0000,,Perfect Hide Justice, dico bene?
+Dialogue: 0,0:13:19.58,0:13:24.20,main,Mercante di schiavi,0000,0000,0000,,Dovrebbe essere apparso poco dopo\Nla tua partenza, nobile Eroe dello Scudo.
+Dialogue: 0,0:13:24.20,0:13:27.78,main,Mercante di schiavi,0000,0000,0000,,L'ho visto spesso anche nel mio colosseo.
+Dialogue: 0,0:13:28.43,0:13:31.11,main,Naofumi,0000,0000,0000,,Dunque le voci che ha sentito S'yne erano vere...
+Dialogue: 0,0:13:32.07,0:13:35.45,main,Ren,0000,0000,0000,,Naofumi, è un bene averlo trovato,\Nma ora che facciamo?
+Dialogue: 0,0:13:35.45,0:13:37.07,main,Raphtalia,0000,0000,0000,,Vista la situazione...
+Dialogue: 0,0:13:37.07,0:13:40.83,main,Naofumi,0000,0000,0000,,Già... Dubito che riusciremo a ragionare con lui.
+Dialogue: 0,0:13:43.24,0:13:47.50,main,Atla,0000,0000,0000,,E allora dovremo stenderlo\Nsenza troppi complimenti e catturarlo.
+Dialogue: 0,0:13:48.35,0:13:51.36,main,Atla,0000,0000,0000,,In alternativa, lasceremo che\Nsiano i nostri pugni a parlare.
+Dialogue: 0,0:13:51.36,0:13:53.94,main,Raphtalia,0000,0000,0000,,Perché entrambe le opzioni sono così violente?
+Dialogue: 0,0:13:53.94,0:13:55.25,main,Raphtalia,0000,0000,0000,,Per la miseria...
+Dialogue: 0,0:13:55.25,0:13:57.73,main,Naofumi,0000,0000,0000,,Mi piacerebbe sistemare la cosa\N in modo pacifico, ma...
+Dialogue: 0,0:13:58.17,0:14:01.01,main,Ren,0000,0000,0000,,Se Stronza è nei paraggi, \Nnon abbiamo molto tempo.
+Dialogue: 0,0:14:01.01,0:14:02.17,main,Naofumi,0000,0000,0000,,Esatto.
+Dialogue: 0,0:14:02.17,0:14:05.75,main,Naofumi,0000,0000,0000,,E poi ci sono anche quei nemici\Ndi cui ha parlato S'yne.
+Dialogue: 0,0:14:05.75,0:14:06.89,main,Naofumi,0000,0000,0000,,Che facciamo?
+Dialogue: 0,0:14:12.79,0:14:14.39,italics,Itsuki,0000,0000,0000,,Non è vero...
+Dialogue: 0,0:14:14.39,0:14:16.84,italics,Itsuki,0000,0000,0000,,Non mi sta ingannando.
+Dialogue: 0,0:14:18.29,0:14:19.81,italics,Itsuki,0000,0000,0000,,Non mi sto sbagliando...
+Dialogue: 0,0:14:21.87,0:14:25.93,italics,Itsuki,0000,0000,0000,,Le occhiate di disprezzo che\Nho ricevuto dopo quel giorno...
+Dialogue: 0,0:14:27.47,0:14:29.27,italics,Itsuki,0000,0000,0000,,Gli insulti che mi sono stati rivolti...
+Dialogue: 0,0:14:30.14,0:14:33.85,italics,Itsuki,0000,0000,0000,,Sono tutti gli altri a essere in torto, non io!
+Dialogue: 0,0:14:35.18,0:14:38.47,italics,Itsuki,0000,0000,0000,,Me l'ha detto anche la principessa Malty.
+Dialogue: 0,0:14:39.76,0:14:44.89,italics,Itsuki,0000,0000,0000,,Persino Mald e gli altri, che erano andati\Nper la loro strada, sono tornati da me.
+Dialogue: 0,0:14:47.16,0:14:48.48,italics,Itsuki,0000,0000,0000,,Giusto.
+Dialogue: 0,0:14:48.48,0:14:50.79,italics,Itsuki,0000,0000,0000,,Tutti quanti mi desiderano.
+Dialogue: 0,0:14:50.79,0:14:52.29,italics,Itsuki,0000,0000,0000,,Per questo combatto!
+Dialogue: 0,0:14:52.97,0:14:56.74,italics,Itsuki,0000,0000,0000,,Per il bene della principessa Malty\Ne dei compagni che credono in me...
+Dialogue: 0,0:14:57.62,0:14:59.67,italics,Itsuki,0000,0000,0000,,io continuerò a combattere!
+Dialogue: 0,0:15:16.38,0:15:17.77,italics,Naofumi,0000,0000,0000,,Come pensavo.
+Dialogue: 0,0:15:17.77,0:15:20.50,italics,Naofumi,0000,0000,0000,,Nemmeno lui è riuscito\Na potenziare la sua Arma Sacra.
+Dialogue: 0,0:15:21.05,0:15:22.79,italics,Naofumi,0000,0000,0000,,Inoltre, quell'arco...
+Dialogue: 0,0:15:23.52,0:15:25.51,italics,Naofumi,0000,0000,0000,,mi dà una brutta sensazione.
+Dialogue: 0,0:15:28.17,0:15:29.32,main,Raphtalia,0000,0000,0000,,Rishia...
+Dialogue: 0,0:15:29.72,0:15:31.36,main,Raphtalia,0000,0000,0000,,Va tutto bene?
+Dialogue: 0,0:15:31.36,0:15:34.03,main,Rishia,0000,0000,0000,,S-Sì... Io...
+Dialogue: 0,0:16:05.24,0:16:06.89,main,Rishia,0000,0000,0000,,S-Scusatemi...
+Dialogue: 0,0:16:07.84,0:16:11.22,main,Rishia,0000,0000,0000,,Permettetemi di affrontare il nobile Itsuki!
+Dialogue: 0,0:16:11.98,0:16:13.11,main,Rishia,0000,0000,0000,,Non posso?
+Dialogue: 0,0:16:13.41,0:16:15.14,main,Naofumi,0000,0000,0000,,Vuoi affrontarlo?
+Dialogue: 0,0:16:15.14,0:16:17.57,main,Rishia,0000,0000,0000,,Voglio parlargli come si deve.
+Dialogue: 0,0:16:17.97,0:16:23.38,main,Rishia,0000,0000,0000,,Ho sempre desiderato ringraziare\Nil nobile Itsuki per avermi salvata.
+Dialogue: 0,0:16:25.32,0:16:29.30,main,Rishia,0000,0000,0000,,Quando ero nel suo gruppo,\Nnon gli sono mai stata utile.
+Dialogue: 0,0:16:30.18,0:16:34.08,main,Rishia,0000,0000,0000,,Non ho mai avuto il permesso di combattere,\Nero relegata al ruolo di galoppina.
+Dialogue: 0,0:16:35.12,0:16:39.15,main,Rishia,0000,0000,0000,,Una debole come me\Nera solo un peso per lui.
+Dialogue: 0,0:16:39.95,0:16:41.16,main,Raphtalia,0000,0000,0000,,Rishia...
+Dialogue: 0,0:16:41.56,0:16:44.76,main,Rishia,0000,0000,0000,,A dirla tutta,\Nle mie statistiche erano molto basse...
+Dialogue: 0,0:16:45.80,0:16:51.41,main,Rishia,0000,0000,0000,,Ma nel tempo che ho trascorso insieme a tutti voi,\Nvi ho visto aiutarvi a vicenda innumerevoli volte!
+Dialogue: 0,0:16:52.71,0:16:54.38,main,Rishia,0000,0000,0000,,Quindi ora voglio fare altrettanto.
+Dialogue: 0,0:16:56.02,0:16:57.54,main,Rishia,0000,0000,0000,,L'ho visto così sofferente,
+Dialogue: 0,0:16:57.54,0:17:01.36,main,Rishia,0000,0000,0000,,e credo di potergli essere d'aiuto, \Nanche solo un poco...
+Dialogue: 0,0:17:02.18,0:17:04.36,main,Naofumi,0000,0000,0000,,Capisco ciò che provi.
+Dialogue: 0,0:17:04.36,0:17:06.49,main,Naofumi,0000,0000,0000,,Ma ora come ora,\N dubito si possa ragionare con—
+Dialogue: 0,0:17:06.49,0:17:07.99,main,Rishia,0000,0000,0000,,Per questo voglio affrontarlo!
+Dialogue: 0,0:17:08.72,0:17:11.40,main,Rishia,0000,0000,0000,,In un duello uno contro uno,\Nsono certa che anche il nobile Itsuki...
+Dialogue: 0,0:17:14.66,0:17:16.34,main,Mercante di schiavi,0000,0000,0000,,Nobile Eroe dello Scudo...
+Dialogue: 0,0:17:16.58,0:17:20.61,main,Mercante di schiavi,0000,0000,0000,,Credo di avere un'idea che\Nfarà proprio al caso vostro, sì.
+Dialogue: 0,0:17:26.24,0:17:27.89,main,Itsuki,0000,0000,0000,,Eccovi i guadagni di oggi.
+Dialogue: 0,0:17:28.58,0:17:31.30,main,Mald,0000,0000,0000,,Non vi smentite mai, nobile Itsuki.
+Dialogue: 0,0:17:31.30,0:17:32.99,main,Lanciera,0000,0000,0000,,Già, siete incredibile!
+Dialogue: 0,0:17:32.99,0:17:35.17,main,Myne,0000,0000,0000,,Vi sono infinitamente grata...
+Dialogue: 0,0:17:37.34,0:17:38.84,main,Itsuki,0000,0000,0000,,Qualcosa non va?
+Dialogue: 0,0:17:39.22,0:17:40.28,main,Myne,0000,0000,0000,,Ecco...
+Dialogue: 0,0:17:40.67,0:17:44.54,main,Myne,0000,0000,0000,,Temo che il denaro non basti ancora\Nper salvare tutti gli schiavi.
+Dialogue: 0,0:17:44.54,0:17:46.90,main,Myne,0000,0000,0000,,E se penso ai bambini che\Nnon potremo liberare...
+Dialogue: 0,0:17:46.90,0:17:48.51,main,Itsuki,0000,0000,0000,,Non vi preoccupate.
+Dialogue: 0,0:17:48.51,0:17:50.24,main,Itsuki,0000,0000,0000,,Lasciate che me ne occupi io.
+Dialogue: 0,0:17:51.43,0:17:55.26,main,Itsuki,0000,0000,0000,,Principessa Malty,\Ncon quest'arco che mi avete donato
+Dialogue: 0,0:17:55.26,0:17:56.36,main,Itsuki,0000,0000,0000,,credo che...
+Dialogue: 0,0:17:57.23,0:17:59.92,main,Itsuki,0000,0000,0000,,Anzi, no... \NSono certo di poterli salvare.
+Dialogue: 0,0:18:00.34,0:18:01.87,main,Myne,0000,0000,0000,,Nobile Itsuki...
+Dialogue: 0,0:18:01.87,0:18:04.91,main,Itsuki,0000,0000,0000,,A proposito, ho incontrato Naofumi.
+Dialogue: 0,0:18:06.11,0:18:10.61,main,Itsuki,0000,0000,0000,,Ha con sé degli schiavi,\Nproprio come mi avevate detto voi.
+Dialogue: 0,0:18:10.61,0:18:11.69,main,Itsuki,0000,0000,0000,,Inoltre...
+Dialogue: 0,0:18:11.69,0:18:14.20,main,Itsuki,0000,0000,0000,,ha detto che mi state ingannando.
+Dialogue: 0,0:18:15.22,0:18:18.02,main,Mald,0000,0000,0000,,D-Dubitate forse di noi?
+Dialogue: 0,0:18:18.02,0:18:20.12,main,Itsuki,0000,0000,0000,,Assolutamente no.
+Dialogue: 0,0:18:20.77,0:18:24.35,main,Itsuki,0000,0000,0000,,Vedrò di far ragionare Naofumi.
+Dialogue: 0,0:18:24.35,0:18:27.07,main,Itsuki,0000,0000,0000,,Otterrò il premio in denaro, libererò gli schiavi...
+Dialogue: 0,0:18:27.81,0:18:30.35,main,Itsuki,0000,0000,0000,,e gli mostrerò che noi siamo nel giusto.
+Dialogue: 0,0:18:30.89,0:18:32.16,main,Myne,0000,0000,0000,,Esatto.
+Dialogue: 0,0:18:34.71,0:18:36.50,main,Uomo incappucciato,0000,0000,0000,,L'Eroe dello Scudo è qui?
+Dialogue: 0,0:18:36.86,0:18:41.25,main,Myne,0000,0000,0000,,Temo che non potremo\Nvendere come schiavo il ragazzino.
+Dialogue: 0,0:18:41.25,0:18:42.50,main,Uomo incappucciato,0000,0000,0000,,Già...
+Dialogue: 0,0:18:42.50,0:18:46.23,main,Uomo incappucciato,0000,0000,0000,,Peccato perché vale molto, visto che è giovane,\Nma ci ha già fruttato un bel gruzzolo.
+Dialogue: 0,0:18:46.74,0:18:47.40,main,Uomo incappucciato,0000,0000,0000,,Può bast—
+Dialogue: 0,0:18:47.40,0:18:49.06,main,Myne,0000,0000,0000,,No, non basta.
+Dialogue: 0,0:18:49.06,0:18:52.06,main,Myne,0000,0000,0000,,Mi sono dovuta sorbire\Ni suoi discorsi infantili sulla giustizia,
+Dialogue: 0,0:18:52.06,0:18:54.94,main,Myne,0000,0000,0000,,intendo spremerlo fino all'ultima goccia.
+Dialogue: 0,0:18:55.63,0:18:59.95,main,Myne,0000,0000,0000,,È mio dovere di brava adulta\Nmostrargli come gira davvero il mondo.
+Dialogue: 0,0:19:16.06,0:19:17.30,main,Uomo,0000,0000,0000,,La ricompensa di oggi.
+Dialogue: 0,0:19:17.67,0:19:18.82,main,Uomo,0000,0000,0000,,E poi...
+Dialogue: 0,0:19:20.33,0:19:21.55,main,Itsuki,0000,0000,0000,,Cos'è?
+Dialogue: 0,0:19:22.48,0:19:27.63,flashback italics,Mercante di schiavi,0000,0000,0000,,Farò consegnare da un mio sottoposto\Nun invito all'Eroe dell'Arco.
+Dialogue: 0,0:19:27.63,0:19:31.23,flashback italics,Mercante di schiavi,0000,0000,0000,,E stanotte lo attirerò nell'arena clandestina
+Dialogue: 0,0:19:31.23,0:19:33.73,flashback italics,Mercante di schiavi,0000,0000,0000,,dove sarà attivo\Nl'incantesimo congiunto "Santuario",
+Dialogue: 0,0:19:33.73,0:19:36.73,flashback italics,Mercante di schiavi,0000,0000,0000,,che gli impedirà di fuggire tramite un portale...
+Dialogue: 0,0:19:37.00,0:19:40.94,flashback,Mercante di schiavi,0000,0000,0000,,E in questo modo cattureremo l'Eroe dell'Arco, sì!
+Dialogue: 0,0:19:42.13,0:19:45.00,flashback,Mercante di schiavi,0000,0000,0000,,Oh? C'è forse qualche problema?
+Dialogue: 0,0:19:45.00,0:19:47.45,flashback,Naofumi,0000,0000,0000,,Mi chiedo perché tu voglia aiutarci.
+Dialogue: 0,0:19:47.79,0:19:50.72,flashback,Naofumi,0000,0000,0000,,Certo, sono sicuro che la regina di Melromarc
+Dialogue: 0,0:19:50.72,0:19:54.22,flashback,Naofumi,0000,0000,0000,,sarà disposta a pagare una lauta ricompensa\Nper la cattura di un Eroe...
+Dialogue: 0,0:19:54.22,0:19:56.32,flashback,Mercante di schiavi,0000,0000,0000,,Non ti smentisci mai, nobile Eroe dello Scudo!
+Dialogue: 0,0:19:56.32,0:20:01.64,flashback,Mercante di schiavi,0000,0000,0000,,Tanto di cappello\Nper aver intuito le mie vere intenzioni, già!
+Dialogue: 0,0:20:01.64,0:20:03.46,flashback,Naofumi,0000,0000,0000,,Ma fammi il piacere...
+Dialogue: 0,0:20:03.90,0:20:07.19,flashback,Naofumi,0000,0000,0000,,Vuoi trasformare anche questo incontro\Nin un spettacolo redditizio, vero?
+Dialogue: 0,0:20:07.19,0:20:10.81,flashback,Mercante di schiavi,0000,0000,0000,,Ovviamente! \NNon ho ancora spedito gli inviti.
+Dialogue: 0,0:20:13.61,0:20:16.99,flashback,Mercante di schiavi,0000,0000,0000,,Pare che l'Eroe dell'Arco sia arrivato.
+Dialogue: 0,0:20:18.06,0:20:20.18,flashback,Naofumi,0000,0000,0000,,Anche se non è forte come dovrebbe essere,
+Dialogue: 0,0:20:20.18,0:20:23.08,flashback,Naofumi,0000,0000,0000,,c'è la possibilità che anche Itsuki\Nsia gravato da una Curse Series.
+Dialogue: 0,0:20:24.47,0:20:25.45,flashback,Raphtalia,0000,0000,0000,,Tranquilla.
+Dialogue: 0,0:20:25.75,0:20:27.75,flashback,Raphtalia,0000,0000,0000,,Ci siamo noi con te.
+Dialogue: 0,0:20:27.75,0:20:30.65,flashback,Naofumi,0000,0000,0000,,In caso di necessità,\Nscenderemo anche noi in campo.
+Dialogue: 0,0:20:34.88,0:20:36.06,flashback,Rishia,0000,0000,0000,,Ragazzi...
+Dialogue: 0,0:20:36.70,0:20:40.08,flashback,Naofumi,0000,0000,0000,,Va' e mostra a Itsuki ciò che sei diventata!
+Dialogue: 0,0:20:40.08,0:20:42.54,flashback,Naofumi,0000,0000,0000,,Fagli vedere che ora sei abbastanza forte.
+Dialogue: 0,0:20:44.89,0:20:46.83,flashback,Rishia,0000,0000,0000,,D'accordo! Farò del mio miglio!
+Dialogue: 0,0:21:01.53,0:21:06.77,main,Raphtalia,0000,0000,0000,,L'Eroe dell'Arco è una persona\Nmolto importante per Rishia, dico bene?
+Dialogue: 0,0:21:08.65,0:21:10.16,main,Arbitro,0000,0000,0000,,Molto bene, signore e signori!
+Dialogue: 0,0:21:10.79,0:21:13.37,main,Arbitro,0000,0000,0000,,Che l'incontro tra Rishia Ivyred...
+Dialogue: 0,0:21:15.36,0:21:19.04,main,Arbitro,0000,0000,0000,,e il contendente chiamato\NPerfect Hide Justice...
+Dialogue: 0,0:21:19.04,0:21:22.50,main,Arbitro,0000,0000,0000,,abbia ora inizio!
+Dialogue: 0,0:21:26.86,0:21:28.88,main,Bambini,0000,0000,0000,,Metticela tutta, signorina Rishia!
+Dialogue: 0,0:21:29.25,0:21:30.85,main,Itsuki,0000,0000,0000,,Io non ho fatto nulla...
+Dialogue: 0,0:21:29.73,0:21:30.85,overlap,Rishia,0000,0000,0000,,Nobile Itsuki!
+Dialogue: 0,0:21:35.07,0:21:38.77,main,Itsuki,0000,0000,0000,,Ma dai? Sei tu la mia avversaria, Rishia?
+Dialogue: 0,0:21:39.12,0:21:41.39,main,Itsuki,0000,0000,0000,,Sarà una passeggiata.
+Dialogue: 0,0:21:41.39,0:21:44.93,main,Rishia,0000,0000,0000,,Voi mi avete salvata da un abisso di disperazione.
+Dialogue: 0,0:21:45.99,0:21:48.74,main,Itsuki,0000,0000,0000,,E io che mi immaginavo chissà quali discorsi...
+Dialogue: 0,0:21:49.17,0:21:50.45,main,Rishia,0000,0000,0000,,Quindi, ora...
+Dialogue: 0,0:21:52.89,0:21:55.40,main,Rishia,0000,0000,0000,,tocca a me salvare voi!
+Dialogue: 0,0:23:36.31,0:23:40.05,sign_81788_789_Walking_Over_Cor,sign,0000,0000,0000,,{\fad(356,1)\bord0}Giustizia contro giustizia
+

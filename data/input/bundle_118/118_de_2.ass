@@ -1,0 +1,49 @@
+[Script Info]
+ScaledBorderAndShadow: yes
+Title: Deutsch
+Original Script: cr_de  [http://www.crunchyroll.com/user/cr_de]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Internal,Arial,23,&H00FFFFFF,&H000000FF,&H001E0200,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Top,Arial,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0000,0000,0020,1
+Style: Top Internal,Arial,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,8,0000,0000,0020,1
+Style: Overlap,Arial,23,&H00F3EDE3,&H000000FF,&H00362B17,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Overlap Internal,Arial,23,&H00F3EDE3,&H000000FF,&H00362B17,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Flashback,Arial,23,&H00F7ECEB,&H000000FF,&H004D0701,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Flashback Internal,Arial,23,&H00F7ECEB,&H000000FF,&H004D0701,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Flashback Top,Arial,23,&H00F7ECEB,&H000000FF,&H004D0701,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0000,0000,0020,0
+Style: Narrator,Arial,23,&H00F2F2F9,&H000000FF,&H00000050,&H00000050,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: TypePlaceholder,Arial,19,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,8,0010,0010,0020,1
+Style: Songs,Arial,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:20.24,0:00:29.30,TypePlaceholder,SIGN,0000,0000,0000,,{\fnGeorgia\fsp1\fad(0,550)\pos(320,245)\c&HFFFFFF&\t(1000,4450,\c&HEEC36B&)\t(6300,7500,\c&HEAD347&)}Nach dem Ende der Reise
+Dialogue: 0,0:11:15.02,0:11:18.02,TypePlaceholder,Type,0000,0000,0000,,{\fnGeorgia\an3\c&HFFFFFF&\pos(561,280)}Episode 2   Es hätte nicht unbedingt Magie sein müssen …
+Dialogue: 0,0:11:26.70,0:11:32.20,TypePlaceholder,Type,0000,0000,0000,,{\fs15\an9\c&HFFFFFF&\pos(490,41)}26 Jahre nach dem Tod\Nvom Helden Himmel.\NDie Region Tag\Nin den Zentralen Ländern.
+Dialogue: 0,0:24:21.10,0:24:26.65,TypePlaceholder,,0000,0000,0000,,{\fad(750,575)\an4\fnGeorgia\fs10\an1\pos(380,180)}Übersetzung:\N{\fs12}Sascha Berkel\N\N{\fs10}Spotting, Revision & Typesetting:\N{\fs12}Jörg Bauer\N\N{\fs10}Qualitätskontrolle:\N{\fs12}Christina Rinnerthaler\N\N{\fs10}Projektleitung:\N{\fs12}Tobias Philippi
+Dialogue: 0,0:25:50.43,0:25:52.65,TypePlaceholder,,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs20\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1530,0.3,\blur10)\pos(378.667,69.333)}Ist dieser
+Dialogue: 0,0:25:51.11,0:25:53.32,TypePlaceholder,,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs20\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1530,0.3,\blur10)\move(306.267,93.867,316.267,93.867)}Zauber nicht viel zu stark?
+Dialogue: 0,0:25:51.40,0:25:53.65,TypePlaceholder,,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs27\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1530,0.3,\blur10)\pos(247.467,176)}Ich\Nbin Qual,\Nder Weise der\NVerderbnis.
+Dialogue: 0,0:25:52.65,0:25:55.53,TypePlaceholder,,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs20\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1930,0,3,\blur10)\move(592,182.933,572,182.933)}Er\Nhat dich\Nherzlos\Ngenannt,\Nweil du\Nnicht nach\Nuns ge-\Nsehen\Nhast.
+Dialogue: 0,0:25:53.82,0:25:56.07,TypePlaceholder,,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs32\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1530,0.3,\blur10)\pos(57.067,105.067)}Dann
+Dialogue: 0,0:25:54.15,0:25:56.95,TypePlaceholder,,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1930,0,3,\blur10)\move(145.6,28.8,175.6,33.8)}Was glaubst du, wie viele Jahre wir\Nschon miteinander gereist sind?
+Dialogue: 0,0:25:54.36,0:25:56.57,TypePlaceholder,,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs32\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1600,0,3,\blur10)\pos(124.8,152.533)}setzen wir das mal\Nin die Praxis um.
+Dialogue: 0,0:25:55.74,0:25:58.03,TypePlaceholder,,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1530,0.3,\blur10)\pos(380.267,141.333)}Hat\Nunsere\NReise
+Dialogue: 0,0:25:56.11,0:25:58.03,TypePlaceholder,,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs22\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1530,0.3,\blur10)\pos(438.933,39.467)}Theorie ist ebenfalls wichtig.
+Dialogue: 0,0:25:56.32,0:25:58.03,TypePlaceholder,,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1530,0.3,\blur10)\move(454.4,173.867,434.4,173.867)}eigentlich irgendein Ziel?
+Dialogue: 0,0:25:57.57,0:26:00.03,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,0)\fnGeorgia\fs20\fsp1\t(0.3,\fsp0)\blur10\t(10,300,\blur0)\pos(320,182)\t(340,550,\c&HE2E2E2&)}Episode 3\N\N\N\N\N\N\N\N\N{\fs+3}Tötungszauber

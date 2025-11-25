@@ -1,0 +1,334 @@
+[Script Info]
+ScaledBorderAndShadow: yes
+Title: Español (España)
+Original Script: crunchyroll_es  [http://www.crunchyroll.com/user/crunchyroll_es]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Gen_Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Gen_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Gen_Main_Up,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00090909,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Gen_Italics_top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Cart_A_Tre,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_C_Tre,Trebuchet MS,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_A_Tim,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_C_Tim,Times New Roman,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_A_Verd,Verdana,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,110,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_EpiTitle,Times New Roman,20,&H00FFFFFF,&H000000FF,&H32494949,&H00494949,0,0,0,0,100,100,0,0,1,0,0,6,0020,0020,0020,1
+Style: Cart_Serieslogo,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,10,0,1,0,0,8,0005,0005,0000,1
+Style: Cart_C_Verd,Verdana,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_EndCards,Times New Roman,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,8,0020,0020,0020,1
+Style: Cart_NextTitle,Times New Roman,20,&H00000000,&H000000FF,&H32494949,&H00494949,0,0,0,0,100,100,0,0,1,0,0,5,0020,0020,0020,1
+Style: Cart_Opening,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00494949,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_Ending,Times New Roman,20,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:08.48,0:00:12.04,Gen_Main,FRIEREN,0000,0000,0000,,¿Quién eres tú? Creo que no estamos\Nen horario de visitas.
+Dialogue: 0,0:00:14.03,0:00:19.17,Gen_Main,DRAHT,0000,0000,0000,,Sirvo a Aura la Guillotina.\NSoy uno de sus verdugos. Me llamo Draht.
+Dialogue: 0,0:00:19.74,0:00:21.60,Gen_Main,DRAHT,0000,0000,0000,,Y he venido a matarte.
+Dialogue: 0,0:00:22.50,0:00:26.16,Gen_Main,FRIEREN,0000,0000,0000,,Ya veo. ¿Habéis terminado\Ncon la pantomima diplomática?
+Dialogue: 0,0:00:26.71,0:00:28.04,Gen_Main,DRAHT,0000,0000,0000,,Estamos en ello.
+Dialogue: 0,0:00:32.13,0:00:34.56,Gen_Main,FRIEREN,0000,0000,0000,,Te lo advierto: soy fuerte.
+Dialogue: 0,0:00:36.05,0:00:37.37,Gen_Main,DRAHT,0000,0000,0000,,¿Más fuerte que yo?
+Dialogue: 0,0:00:38.68,0:00:40.97,Gen_Main,FRIEREN,0000,0000,0000,,Más fuerte que Aura la Guillotina.
+Dialogue: 0,0:00:43.73,0:00:45.35,Gen_Main,DRAHT,0000,0000,0000,,Permíteme que lo dude.
+Dialogue: 0,0:00:45.85,0:00:46.86,Gen_Main,FRIEREN,0000,0000,0000,,¿Por qué?
+Dialogue: 0,0:00:49.44,0:00:51.87,Gen_Main,DRAHT,0000,0000,0000,,Porque esto ya ha terminado.
+Dialogue: 0,0:00:56.28,0:00:59.95,Gen_Main,FRIEREN,0000,0000,0000,,Conque un hilo mágico…\NQué hechizo más curioso.
+Dialogue: 0,0:01:00.37,0:01:04.09,Gen_Main,DRAHT,0000,0000,0000,,Has evitado la decapitación concentrando\Ntu poder mágico en el cuello.
+Dialogue: 0,0:01:04.62,0:01:05.93,Gen_Main,DRAHT,0000,0000,0000,,Qué ecuánime.
+Dialogue: 0,0:01:06.54,0:01:10.84,Gen_Main,DRAHT,0000,0000,0000,,Una maga normal habría perdido la cabeza\Nsin percatarse de nada.
+Dialogue: 0,0:01:11.38,0:01:15.26,Gen_Main,DRAHT,0000,0000,0000,,Pero el poder de este hilo\Nsupera al de cualquier magia demoníaca.
+Dialogue: 0,0:01:15.76,0:01:18.71,Gen_Main,DRAHT,0000,0000,0000,,No hay nada que la magia humana\Npueda hacer contra él.
+Dialogue: 0,0:01:20.93,0:01:24.59,Gen_Main,DRAHT,0000,0000,0000,,Tengas el poder que tengas,\Nvoy a decapitarte igualmente.
+Dialogue: 0,0:01:25.56,0:01:29.60,Gen_Main,FRIEREN,0000,0000,0000,,Cierto. Creo que este hilo\Nsupera mis capacidades.
+Dialogue: 0,0:01:31.52,0:01:34.48,Gen_Main,FRIEREN,0000,0000,0000,,Pero ¿crees que con esto\Nbasta para derrotarme?
+Dialogue: 0,0:01:34.65,0:01:38.69,Gen_Main,FRIEREN,0000,0000,0000,,Los demonios de hoy no tenéis remedio.\NOs falta experiencia de combate.
+Dialogue: 0,0:01:44.75,0:01:45.83,Gen_Italics,DRAHT,0000,0000,0000,,Sucia maga…
+Dialogue: 0,0:01:46.46,0:01:48.03,Gen_Italics,DRAHT,0000,0000,0000,,¡Me ha cortado la mano!
+Dialogue: 0,0:01:49.17,0:01:50.46,Gen_Main,DRAHT,0000,0000,0000,,¡Hija de…!
+Dialogue: 0,0:01:55.80,0:01:57.24,Gen_Main,DRAHT,0000,0000,0000,,¡Espera! ¡Vamos a hablarlo!
+Dialogue: 0,0:02:07.18,0:02:09.05,Gen_Main,FRIEREN,0000,0000,0000,,Uno menos.
+Dialogue: 0,0:02:12.73,0:02:20.03,Gen_Italics,FRIEREN,0000,0000,0000,,Si informo de este ataque al conde\Ny mato a los otros dos, me perdonará.
+Dialogue: 0,0:02:29.71,0:02:31.86,Gen_Main,FRIEREN,0000,0000,0000,,El guardia está muerto.
+Dialogue: 0,0:02:33.71,0:02:36.13,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}Un cuento de hadas parece,
+Dialogue: 0,0:02:36.30,0:02:38.55,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}mas la historia\Nha llegado a su desenlace.
+Dialogue: 0,0:02:38.72,0:02:41.47,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}Un solo camino es el que tomo
+Dialogue: 0,0:02:41.64,0:02:43.09,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}de un viaje tan prolongado.
+Dialogue: 0,0:02:43.26,0:02:47.77,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}Sobre esta aldea el mal proyectó\Nuna sombra que nos aterrorizó.
+Dialogue: 0,0:02:47.94,0:02:52.56,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}Los recuerdos de tan breve viaje atesoro\Njunto al héroe que a ese mal derrotó.
+Dialogue: 0,0:02:53.28,0:03:02.32,Cart_Serieslogo,CARTEL,0000,0000,0000,,{\fsp1\fad(0,550)\fsp4\pos(320,245)\c&HFFFFFF&\t(1000,4450,\c&HEEC36B&)\t(6300,7500,\c&HEAD347&)}Tras finalizar el viaje
+Dialogue: 0,0:03:02.62,0:03:07.37,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}La historia, pues, concluyó,\Ny el héroe así se durmió.
+Dialogue: 0,0:03:07.54,0:03:11.88,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}Esta tierra abandonó\Ny paz y sosiego en ella dejó.
+Dialogue: 0,0:03:12.05,0:03:16.54,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}Cuán cruel es ver el tiempo marchar,\Npues a las personas hace olvidar.
+Dialogue: 0,0:03:16.71,0:03:19.34,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}Hasta las huellas\Nque a su paso fue dejando
+Dialogue: 0,0:03:19.51,0:03:21.13,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}se van oxidando.
+Dialogue: 0,0:03:21.30,0:03:22.97,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}Pero en mí prevalecerán,
+Dialogue: 0,0:03:23.14,0:03:25.26,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}pues tus palabras, deseos y valor
+Dialogue: 0,0:03:25.43,0:03:28.60,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}siguen viviendo en mi interior
+Dialogue: 0,0:03:28.77,0:03:30.48,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}y no morirán.
+Dialogue: 0,0:03:31.31,0:03:35.15,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}El mismo camino decidimos recorrer,\Ny es que así debía ser.
+Dialogue: 0,0:03:35.32,0:03:36.69,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}El momento llegó.
+Dialogue: 0,0:03:36.86,0:03:42.32,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}Quise comprender el motivo\Npor el que aquella vez lloré.
+Dialogue: 0,0:03:42.49,0:03:45.78,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}En el presente, si el viaje\Nque hicimos vuelvo a recorrer,
+Dialogue: 0,0:03:45.95,0:03:49.33,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}aunque a mi lado no estés,
+Dialogue: 0,0:03:49.50,0:03:51.00,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}encontrarlo sé que podré.
+Dialogue: 0,0:04:10.31,0:04:12.01,Gen_Main,FERN,0000,0000,0000,,Qué rico está.
+Dialogue: 0,0:04:15.06,0:04:20.13,Gen_Main,STARK,0000,0000,0000,,Según mi maestro, si en una ciudad\Nse come bien, es que goza de paz.
+Dialogue: 0,0:04:21.11,0:04:23.33,Gen_Main,STARK,0000,0000,0000,,Seguro que no es una excepción.
+Dialogue: 0,0:04:29.99,0:04:31.16,Gen_Main,FERN,0000,0000,0000,,Señor Stark.
+Dialogue: 0,0:04:31.33,0:04:32.58,Gen_Main,STARK,0000,0000,0000,,Ni se te ocurra.
+Dialogue: 0,0:04:33.46,0:04:37.95,Gen_Main,FERN,0000,0000,0000,,¿Y si le pedimos al conde Granat\Nque suelte a la señorita Frieren?
+Dialogue: 0,0:04:40.50,0:04:44.60,Gen_Main,FERN,0000,0000,0000,,Es cuestión de tiempo\Nque esta ciudad sufra una desgracia.
+Dialogue: 0,0:04:45.18,0:04:49.32,Gen_Main,FERN,0000,0000,0000,,Hay que sacarla del calabozo\Npara que derrote a los demonios.
+Dialogue: 0,0:04:52.02,0:04:54.10,Gen_Main,STARK,0000,0000,0000,,Pues sí, no nos queda otra.
+Dialogue: 0,0:04:54.56,0:04:57.05,Gen_Main,STARK,0000,0000,0000,,No creo que nosotros podamos con ellos.
+Dialogue: 0,0:04:57.81,0:05:01.49,Gen_Main,STARK,0000,0000,0000,,Y menos con ese tal Lügner.\NParece muy poderoso.
+Dialogue: 0,0:05:02.61,0:05:04.43,Gen_Main,STARK,0000,0000,0000,,Antes solo ha mirado a Frieren.
+Dialogue: 0,0:05:05.49,0:05:08.24,Gen_Main,STARK,0000,0000,0000,,Y a su lado estábamos\Nnosotros y los guardias.
+Dialogue: 0,0:05:09.78,0:05:11.93,Gen_Main,STARK,0000,0000,0000,,La ha mirado a ella y a nadie más.
+Dialogue: 0,0:05:14.83,0:05:17.67,Gen_Main,STARK,0000,0000,0000,,Sabe que a nosotros\Npuede matarnos cuando quiera.
+Dialogue: 0,0:05:19.00,0:05:21.19,Gen_Main,STARK,0000,0000,0000,,Aún siento que me tiemblan las manos.
+Dialogue: 0,0:05:27.18,0:05:30.46,Gen_Main,STARK,0000,0000,0000,,Vaya, hombre,\Nahora va a parecer que me he meado.
+Dialogue: 0,0:05:31.10,0:05:32.89,Gen_Main,STARK,0000,0000,0000,,Imagínate lo fuerte que puede ser.
+Dialogue: 0,0:05:34.10,0:05:37.05,Gen_Main,FERN,0000,0000,0000,,Tome, séqueselo rápido.\NTenemos que irnos.
+Dialogue: 0,0:05:38.90,0:05:41.74,Gen_Main,STARK,0000,0000,0000,,Lügner y los suyos\Nestán ahora con el conde.
+Dialogue: 0,0:05:42.52,0:05:44.51,Gen_Main,STARK,0000,0000,0000,,Igual acabamos en una batalla.
+Dialogue: 0,0:05:44.82,0:05:47.51,Gen_Main,FERN,0000,0000,0000,,Eso no habría detenido\Nal grupo de héroes.
+Dialogue: 0,0:05:52.33,0:05:53.49,Gen_Main,STARK,0000,0000,0000,,Tienes razón.
+Dialogue: 0,0:05:53.87,0:05:58.13,Gen_Main,STARK,0000,0000,0000,,Si me acobardase ahora,\Nno podría mirar a los ojos a mi maestro.
+Dialogue: 0,0:05:59.29,0:06:00.32,Gen_Main,STARK,0000,0000,0000,,En marcha.
+Dialogue: 0,0:06:01.21,0:06:03.00,Gen_Main,FERN,0000,0000,0000,,Puede quedarse con el pañuelo.
+Dialogue: 0,0:06:09.43,0:06:10.76,Gen_Main,FERN,0000,0000,0000,,¿Qué ocurre?
+Dialogue: 0,0:06:11.26,0:06:13.14,Gen_Main,STARK,0000,0000,0000,,Estoy cagadito de miedo.
+Dialogue: 0,0:06:18.14,0:06:20.73,Gen_Main,LINIE,0000,0000,0000,,No percibo el poder mágico de Draht.
+Dialogue: 0,0:06:23.48,0:06:24.70,Gen_Main,LÜGNER,0000,0000,0000,,Habrá muerto.
+Dialogue: 0,0:06:25.57,0:06:28.73,Gen_Main,LINIE,0000,0000,0000,,Menudo tarugo. La ha subestimado.
+Dialogue: 0,0:06:30.11,0:06:31.20,Gen_Main,LÜGNER,0000,0000,0000,,¿Subestimado?
+Dialogue: 0,0:06:32.49,0:06:37.37,Gen_Main,LÜGNER,0000,0000,0000,,Somos la mano derecha\Nde nuestra señora Aura, sus verdugos.
+Dialogue: 0,0:06:37.96,0:06:40.49,Gen_Main,LÜGNER,0000,0000,0000,,¿Crees que pueden\Nmatarnos tan fácilmente?
+Dialogue: 0,0:06:42.58,0:06:45.00,Gen_Main,LINIE,0000,0000,0000,,¿Quién diantres será esa maga?
+Dialogue: 0,0:06:51.09,0:06:53.25,Gen_Main,GRANAT,0000,0000,0000,,Mis disculpas por la demora.
+Dialogue: 0,0:06:55.47,0:06:58.32,Gen_Main,GRANAT,0000,0000,0000,,La maga a la que capturamos ha escapado.
+Dialogue: 0,0:06:58.89,0:07:01.15,Gen_Main,GRANAT,0000,0000,0000,,El guardia de la celda\Nha sido decapitado.
+Dialogue: 0,0:07:01.39,0:07:03.31,Gen_Main,LÜGNER,0000,0000,0000,,Eso es terrible.
+Dialogue: 0,0:07:03.48,0:07:05.56,Gen_Main,LÜGNER,0000,0000,0000,,Le ayudaremos a buscarla.
+Dialogue: 0,0:07:05.73,0:07:07.52,Gen_Main,LÜGNER,0000,0000,0000,,Linie es muy hábil detectando…
+Dialogue: 0,0:07:07.69,0:07:08.85,Gen_Main,GRANAT,0000,0000,0000,,No, gracias.
+Dialogue: 0,0:07:11.86,0:07:16.09,Gen_Main,GRANAT,0000,0000,0000,,A propósito, ¿no falta uno de los suyos?
+Dialogue: 0,0:07:17.04,0:07:19.90,Gen_Main,LÜGNER,0000,0000,0000,,Está en el aseo. No tardará en volver.
+Dialogue: 0,0:07:20.08,0:07:22.24,Gen_Main,GRANAT,0000,0000,0000,,¿Ha ido sin preguntar a mis sirvientes?
+Dialogue: 0,0:07:25.25,0:07:29.14,Gen_Main,GRANAT,0000,0000,0000,,Además, hasta yo sé ver\Nque es una maga habilidosa.
+Dialogue: 0,0:07:30.30,0:07:33.22,Gen_Main,GRANAT,0000,0000,0000,,Y, aun así,\Nse dejó capturar con suma facilidad.
+Dialogue: 0,0:07:34.26,0:07:37.99,Gen_Main,GRANAT,0000,0000,0000,,Es consciente de la pena\Nque conlleva matar a un guardia.
+Dialogue: 0,0:07:39.27,0:07:42.51,Gen_Main,GRANAT,0000,0000,0000,,Don Lügner, se lo preguntaré de nuevo.
+Dialogue: 0,0:07:47.44,0:07:49.37,Gen_Main,GRANAT,0000,0000,0000,,¿Dónde está su compañero?
+Dialogue: 0,0:07:59.45,0:08:01.03,Gen_Main,LÜGNER,0000,0000,0000,,Será posible…
+Dialogue: 0,0:08:07.84,0:08:09.90,Gen_Main,LÜGNER,0000,0000,0000,,Draht es un descerebrado.
+Dialogue: 0,0:08:19.22,0:08:20.94,Gen_Main,LÜGNER,0000,0000,0000,,Lo ha echado todo a perder.
+Dialogue: 0,0:08:36.49,0:08:38.63,Gen_Main,LÜGNER,0000,0000,0000,,Pero resulta curioso.
+Dialogue: 0,0:08:39.70,0:08:44.37,Gen_Main,LÜGNER,0000,0000,0000,,La situación se ha complicado tanto\Nque he de recurrir a la violencia,
+Dialogue: 0,0:08:44.71,0:08:48.59,Gen_Main,LÜGNER,0000,0000,0000,,pero la verdad\Nes que lo estoy disfrutando a lo grande.
+Dialogue: 0,0:08:49.80,0:08:53.08,Gen_Main,LÜGNER,0000,0000,0000,,Conde Granat, ¿qué son las palabras?
+Dialogue: 0,0:08:53.51,0:08:56.08,Gen_Main,LÜGNER,0000,0000,0000,,¿En qué se diferencian de las espadas?
+Dialogue: 0,0:08:57.01,0:09:00.63,Gen_Main,LÜGNER,0000,0000,0000,,Usemos lo que usemos,\Nlos débiles mueren.
+Dialogue: 0,0:09:03.35,0:09:05.85,Gen_Main,LÜGNER,0000,0000,0000,,Como la persona\Na la que pertenecía esto.
+Dialogue: 0,0:09:06.90,0:09:08.97,Gen_Main,GRANAT,0000,0000,0000,,¡Lügner!
+Dialogue: 0,0:09:18.28,0:09:21.41,Gen_Main,LÜGNER,0000,0000,0000,,Al fin y al cabo,\Nno somos más que bestias.
+Dialogue: 0,0:09:22.49,0:09:25.17,Gen_Main,LÜGNER,0000,0000,0000,,Pero tranquilo, no le voy a matar.
+Dialogue: 0,0:09:27.33,0:09:32.09,Gen_Main,LÜGNER,0000,0000,0000,,Va a ayudarnos a suprimir\Nla barrera de esta ciudad.
+Dialogue: 0,0:09:37.34,0:09:39.40,Gen_Main,STARK,0000,0000,0000,,Pronto llegaremos al palacio del conde.
+Dialogue: 0,0:09:43.81,0:09:45.16,Gen_Main,FERN,0000,0000,0000,,¿Señorita Frieren?
+Dialogue: 0,0:09:49.06,0:09:50.73,Gen_Main,FERN,0000,0000,0000,,Es usted, ¿verdad que sí?
+Dialogue: 0,0:09:58.78,0:10:00.99,Gen_Main,STARK,0000,0000,0000,,¿Qué estás haciendo tú aquí?
+Dialogue: 0,0:10:01.41,0:10:03.61,Gen_Main,FERN,0000,0000,0000,,No me diga que ha escapado del calabozo.
+Dialogue: 0,0:10:04.54,0:10:06.56,Gen_Main,FRIEREN,0000,0000,0000,,No me ha quedado más remedio.
+Dialogue: 0,0:10:07.37,0:10:11.42,Gen_Main,FRIEREN,0000,0000,0000,,Un demonio llamado Draht\Nfue a atacarme a mi celda.
+Dialogue: 0,0:10:11.59,0:10:13.51,Gen_Main,FRIEREN,0000,0000,0000,,Y claro, lo he matado,
+Dialogue: 0,0:10:14.17,0:10:17.82,Gen_Main,FRIEREN,0000,0000,0000,,pero, cuando un demonio muere,\Nse queda sin poder mágico y desaparece.
+Dialogue: 0,0:10:18.59,0:10:20.49,Gen_Main,FERN,0000,0000,0000,,¿Y eso qué tiene de malo?
+Dialogue: 0,0:10:20.93,0:10:24.26,Gen_Main,FRIEREN,0000,0000,0000,,Pues que ese demonio\Nya había matado al guardia.
+Dialogue: 0,0:10:25.38,0:10:27.45,Gen_Main,FRIEREN,0000,0000,0000,,Solo había quedado un cadáver
+Dialogue: 0,0:10:27.68,0:10:32.52,Gen_Main,FRIEREN,0000,0000,0000,,decapitado con magia\Ny yo misma, una maga.
+Dialogue: 0,0:10:33.36,0:10:35.16,Gen_Main,FRIEREN,0000,0000,0000,,¿Qué creéis que implicaría?
+Dialogue: 0,0:10:36.98,0:10:39.49,Gen_Main,FERN,0000,0000,0000,,Le caería pena de muerte\Npor matar al guardia.
+Dialogue: 0,0:10:39.84,0:10:43.57,Gen_Main,FRIEREN,0000,0000,0000,,Exacto. Y yo ya paso de líos,\Nasí que me marcho de la ciudad.
+Dialogue: 0,0:10:43.74,0:10:44.98,Gen_Main,FERN,0000,0000,0000,,Espere un momento.
+Dialogue: 0,0:10:45.49,0:10:47.84,Gen_Main,FERN,0000,0000,0000,,Si se va,\Nlos demonios camparán a sus anchas.
+Dialogue: 0,0:10:48.79,0:10:51.00,Gen_Main,FERN,0000,0000,0000,,¿De verdad va a abandonar esta ciudad?
+Dialogue: 0,0:10:52.63,0:10:54.62,Gen_Main,FRIEREN,0000,0000,0000,,Podríais matarlos vosotros, ¿no?
+Dialogue: 0,0:10:54.96,0:10:57.25,Gen_Main,FERN,0000,0000,0000,,Claro, decirlo es muy fácil.
+Dialogue: 0,0:10:57.80,0:11:00.76,Gen_Main,STARK,0000,0000,0000,,Nosotros no somos rivales para ellos.
+Dialogue: 0,0:11:01.22,0:11:03.88,Gen_Main,FRIEREN,0000,0000,0000,,¿No les plantáis cara\Nporque os parecen poderosos?
+Dialogue: 0,0:11:07.14,0:11:12.48,Gen_Main,FRIEREN,0000,0000,0000,,Pues ya os digo yo\Nque no sois más débiles que ellos.
+Dialogue: 0,0:11:16.78,0:11:18.11,Gen_Main,STARK,0000,0000,0000,,¡Oye, espera!
+Dialogue: 0,0:11:18.28,0:11:21.86,Gen_Main,STARK,0000,0000,0000,,Está bien, lucharemos.\N¡Pero échanos una mano!
+Dialogue: 0,0:11:22.03,0:11:23.12,Gen_Main,STARK,0000,0000,0000,,¡Por favor!
+Dialogue: 0,0:11:25.87,0:11:26.91,Gen_Main,STARK,0000,0000,0000,,¿Y bien?
+Dialogue: 0,0:11:27.65,0:11:29.62,Gen_Main,STARK,0000,0000,0000,,Pero ¿quieres esperar?
+Dialogue: 0,0:11:29.79,0:11:31.62,Gen_Main,STARK,0000,0000,0000,,¡Te lo ruego, Frieren!
+Dialogue: 0,0:11:31.79,0:11:35.25,Gen_Main,FERN,0000,0000,0000,,Desde luego, es usted un cabezota.\NPreparémonos para lo peor.
+Dialogue: 0,0:11:35.42,0:11:39.13,Gen_Main,STARK,0000,0000,0000,,Venga ya… Va a ser imposible.
+Dialogue: 0,0:11:39.30,0:11:40.78,Gen_Main,FERN,0000,0000,0000,,No sea infantil, por favor.
+Dialogue: 0,0:11:50.56,0:11:53.80,Gen_Italics,FRIEREN,0000,0000,0000,,A unos diez kilómetros de la ciudad,
+Dialogue: 0,0:11:53.98,0:11:55.85,Gen_Italics,FRIEREN,0000,0000,0000,,percibo un poder mágico abrumador.
+Dialogue: 0,0:11:56.02,0:11:58.30,Gen_Italics,FRIEREN,0000,0000,0000,,Creo que alguien nos está observando.
+Dialogue: 0,0:12:16.25,0:12:19.91,Gen_Main,FRIEREN,0000,0000,0000,,Es Aura la Guillotina,\Nde los Siete Sabios de la Destrucción.
+Dialogue: 0,0:12:21.76,0:12:25.52,Gen_Main,FRIEREN,0000,0000,0000,,A mí tampoco me hace gracia\Nluchar contra enemigos poderosos.
+Dialogue: 0,0:12:28.85,0:12:31.98,Gen_Main,FRIEREN,0000,0000,0000,,Pero, cuanto antes acabemos\Ncon lo que no nos gusta, mejor.
+Dialogue: 0,0:13:23.07,0:13:26.88,Gen_Main,STARK,0000,0000,0000,,¿Seguro que hacemos bien\Nen entrar así, a hurtadillas?
+Dialogue: 0,0:13:27.82,0:13:32.39,Gen_Main,FERN,0000,0000,0000,,¿Prefiere decirles a los guardias\Nque venimos a matar a los emisarios?
+Dialogue: 0,0:13:49.26,0:13:50.89,Gen_Main,STARK,0000,0000,0000,,Esto está demasiado tranquilo.
+Dialogue: 0,0:14:00.19,0:14:03.00,Gen_Main,LÜGNER,0000,0000,0000,,Me entusiasma la magia, ¿sabe?
+Dialogue: 0,0:14:04.69,0:14:07.37,Gen_Main,LÜGNER,0000,0000,0000,,Del mismo modo que Qual,\Nel Sabio de la Corrupción,
+Dialogue: 0,0:14:08.45,0:14:14.23,Gen_Main,LÜGNER,0000,0000,0000,,dedicó gran parte de su vida\Na desarrollar una magia asesina,
+Dialogue: 0,0:14:17.70,0:14:24.76,Gen_Main,LÜGNER,0000,0000,0000,,los demonios aprovechamos\Nesta longevidad en un tipo de magia.
+Dialogue: 0,0:14:25.51,0:14:29.32,Gen_Main,LÜGNER,0000,0000,0000,,Durante largos periodos,\Nnos entregamos a la investigación.
+Dialogue: 0,0:14:30.14,0:14:34.76,Gen_Main,LÜGNER,0000,0000,0000,,Al cabo de diez años,\Nnuestra magia es mucho mejor
+Dialogue: 0,0:14:34.93,0:14:37.93,Gen_Main,LÜGNER,0000,0000,0000,,y nuestro poder\Nes más sólido que nunca.
+Dialogue: 0,0:14:41.40,0:14:46.29,Gen_Main,LÜGNER,0000,0000,0000,,Pero la magia es un misterio.
+Dialogue: 0,0:14:46.82,0:14:52.35,Gen_Main,LÜGNER,0000,0000,0000,,La gran maga Flamme levantó\Nuna barrera defensiva contra demonios
+Dialogue: 0,0:14:52.53,0:14:54.70,Gen_Main,LÜGNER,0000,0000,0000,,para proteger esta ciudad.
+Dialogue: 0,0:15:19.15,0:15:25.77,Gen_Main,LÜGNER,0000,0000,0000,,Es curioso que la magia de un prodigio\Nde hace mil años supere a la actual.
+Dialogue: 0,0:15:28.82,0:15:30.91,Gen_Main,LÜGNER,0000,0000,0000,,No soporto a los prodigios.
+Dialogue: 0,0:15:31.40,0:15:34.28,Gen_Main,LÜGNER,0000,0000,0000,,Carecen de la belleza\Nque brinda el esfuerzo.
+Dialogue: 0,0:15:36.16,0:15:41.17,Gen_Main,LÜGNER,0000,0000,0000,,La familia Granat se ha encargado\Nde administrar la barrera durante eras.
+Dialogue: 0,0:15:42.29,0:15:49.40,Gen_Main,LÜGNER,0000,0000,0000,,Que hayamos accedido a la ciudad\Nimplica que hay un modo de controlarla.
+Dialogue: 0,0:15:50.76,0:15:52.29,Gen_Main,LÜGNER,0000,0000,0000,,¿Me enseña cómo funciona?
+Dialogue: 0,0:15:57.89,0:16:00.02,Gen_Main,LÜGNER,0000,0000,0000,,Le concederé algo de tiempo.
+Dialogue: 0,0:16:02.48,0:16:04.35,Gen_Main,LÜGNER,0000,0000,0000,,Piénselo bien.
+Dialogue: 0,0:16:05.31,0:16:10.33,Gen_Main,LÜGNER,0000,0000,0000,,Sé que es eficaz hacer de rogar\Na los humanos como táctica diplomática.
+Dialogue: 0,0:16:11.49,0:16:15.63,Gen_Main,LÜGNER,0000,0000,0000,,Pero, si no habla,\Nsolo le esperan más torturas.
+Dialogue: 0,0:16:25.20,0:16:28.88,Gen_Main,LÜGNER,0000,0000,0000,,Tiene que haber un grimorio\Nque mencione la barrera.
+Dialogue: 0,0:16:29.05,0:16:32.17,Gen_Main,LÜGNER,0000,0000,0000,,Inspecciona los dormitorios.\NYo buscaré en la biblioteca.
+Dialogue: 0,0:16:45.93,0:16:49.47,Gen_Main,GRANAT,0000,0000,0000,,Vaya, pero si eres uno\Nde esos críos aventureros de antes.
+Dialogue: 0,0:16:49.64,0:16:52.69,Gen_Main,GRANAT,0000,0000,0000,,Y yo pensando que mi hijo\Nhabía venido a por mí.
+Dialogue: 0,0:16:52.86,0:16:56.13,Gen_Main,STARK,0000,0000,0000,,Estás hecho polvo, tío.\NSe han pasado de la raya contigo.
+Dialogue: 0,0:16:58.12,0:16:59.64,Gen_Main,STARK,0000,0000,0000,,Voy a soltarte.
+Dialogue: 0,0:17:05.36,0:17:06.74,Gen_Main,GRANAT,0000,0000,0000,,Estás temblando, ¿no?
+Dialogue: 0,0:17:06.91,0:17:08.29,Gen_Main,STARK,0000,0000,0000,,¿Y qué pasa?
+Dialogue: 0,0:17:08.46,0:17:10.34,Gen_Main,GRANAT,0000,0000,0000,,Nada. Eres valiente.
+Dialogue: 0,0:17:11.46,0:17:14.62,Gen_Main,GRANAT,0000,0000,0000,,Mi difunto hijo también temblaba\Nantes de partir a la batalla.
+Dialogue: 0,0:17:20.96,0:17:22.93,Gen_Main,STARK,0000,0000,0000,,Mierda, no puedo cortar la cuerda.
+Dialogue: 0,0:17:23.10,0:17:24.15,Gen_Main,STARK,0000,0000,0000,,¿Será mágica?
+Dialogue: 0,0:17:24.60,0:17:28.34,Gen_Main,GRANAT,0000,0000,0000,,No te preocupes por mí.\NDe todas formas, ya estoy acabado.
+Dialogue: 0,0:17:29.11,0:17:31.89,Gen_Main,GRANAT,0000,0000,0000,,Evacuar a los ciudadanos\Ndebe ser la prioridad.
+Dialogue: 0,0:17:32.07,0:17:36.40,Gen_Main,STARK,0000,0000,0000,,Si no estás tú para decírselo,\Nno me van a hacer caso.
+Dialogue: 0,0:17:36.57,0:17:40.42,Gen_Main,GRANAT,0000,0000,0000,,Llevo colgado en el cuello\Nel blasón de la familia Granat.
+Dialogue: 0,0:17:41.95,0:17:45.58,Gen_Main,GRANAT,0000,0000,0000,,Muéstraselo a los guardias\Ny creerán lo que les cuentes.
+Dialogue: 0,0:17:46.96,0:17:52.81,Gen_Main,GRANAT,0000,0000,0000,,Y que sepas, niñato, que hablarme\Ncon tan poco respeto es una ofensa.
+Dialogue: 0,0:17:59.80,0:18:02.84,Gen_Main,GRANAT,0000,0000,0000,,Pero, dadas las circunstancias,\Nharé la vista gorda.
+Dialogue: 0,0:18:03.68,0:18:05.31,Gen_Main,GRANAT,0000,0000,0000,,Lárgate de una vez.
+Dialogue: 0,0:18:05.48,0:18:06.62,Gen_Main,STARK,0000,0000,0000,,Entiendo.
+Dialogue: 0,0:18:07.27,0:18:08.89,Gen_Main,STARK,0000,0000,0000,,Pues lo siento, viejo.
+Dialogue: 0,0:18:10.31,0:18:12.63,Gen_Main,STARK,0000,0000,0000,,Esta silla parece cara,\Npero voy a romperla.
+Dialogue: 0,0:18:14.78,0:18:16.98,Gen_Main,STARK,0000,0000,0000,,No voy a poder pagártela, ¿eh?
+Dialogue: 0,0:18:18.32,0:18:20.54,Gen_Main,LINIE,0000,0000,0000,,Señor Lügner, se ha colado una rata.
+Dialogue: 0,0:18:23.57,0:18:26.16,Gen_Main,LÜGNER,0000,0000,0000,,¿Es un conocido suyo, conde Granat?
+Dialogue: 0,0:18:26.33,0:18:29.67,Gen_Main,GRANAT,0000,0000,0000,,No. Es uno de los aventureros\Nque hemos visto hoy.
+Dialogue: 0,0:18:30.07,0:18:33.33,Gen_Main,GRANAT,0000,0000,0000,,Habrá venido a negociar\Nla liberación de su compañera
+Dialogue: 0,0:18:33.50,0:18:36.05,Gen_Main,GRANAT,0000,0000,0000,,sin saber que ella ya había escapado.
+Dialogue: 0,0:18:37.22,0:18:38.80,Gen_Main,GRANAT,0000,0000,0000,,Es un mocoso idiota.
+Dialogue: 0,0:18:39.47,0:18:40.52,Gen_Main,LÜGNER,0000,0000,0000,,Ya veo.
+Dialogue: 0,0:18:41.72,0:18:42.81,Gen_Italics,STARK,0000,0000,0000,,Otra vez.
+Dialogue: 0,0:18:43.35,0:18:45.32,Gen_Main,LÜGNER,0000,0000,0000,,Puedes marcharte, jovencito.
+Dialogue: 0,0:18:45.66,0:18:47.26,Gen_Main,LÜGNER,0000,0000,0000,,Lo pasaré por alto.
+Dialogue: 0,0:18:47.43,0:18:48.46,Gen_Italics,STARK,0000,0000,0000,,Otra vez igual.
+Dialogue: 0,0:18:50.48,0:18:53.15,Gen_Italics,STARK,0000,0000,0000,,Ni se digna a mirarme a la cara.
+Dialogue: 0,0:18:54.23,0:18:56.59,Gen_Main,LÜGNER,0000,0000,0000,,¿Qué sucede? Hazte a un lado.
+Dialogue: 0,0:18:56.90,0:18:59.12,Gen_Main,LÜGNER,0000,0000,0000,,Si te entrometes, tendré que matarte.
+Dialogue: 0,0:19:03.07,0:19:04.58,Gen_Main,STARK,0000,0000,0000,,Inténtalo a ver si puedes.
+Dialogue: 0,0:19:08.91,0:19:09.93,Gen_Italics,LÜGNER,0000,0000,0000,,Es rápido.
+Dialogue: 0,0:19:11.42,0:19:14.20,Gen_Main,LÜGNER,0000,0000,0000,,Bueno, eres solo un humano.
+Dialogue: 0,0:19:25.33,0:19:29.55,Gen_Main,LÜGNER,0000,0000,0000,,Has protegido tus órganos vitales.\NNo tienes malos reflejos.
+Dialogue: 0,0:19:29.72,0:19:33.48,Gen_Main,LÜGNER,0000,0000,0000,,Pero los jóvenes sois imprudentes,\Ntanto los humanos como los demonios.
+Dialogue: 0,0:19:33.65,0:19:35.31,Gen_Main,LÜGNER,0000,0000,0000,,Sois irreflexivos y temerarios.
+Dialogue: 0,0:19:37.57,0:19:41.62,Gen_Main,LÜGNER,0000,0000,0000,,Aun así, reconozco tu valor\Nde enfrentarte a mí a solas.
+Dialogue: 0,0:19:42.28,0:19:43.61,Gen_Main,STARK,0000,0000,0000,,¿A solas?
+Dialogue: 0,0:19:43.99,0:19:47.91,Gen_Main,STARK,0000,0000,0000,,Ya entiendo.\NEstá claro que no nos prestáis atención.
+Dialogue: 0,0:19:48.11,0:19:49.15,Gen_Main,LÜGNER,0000,0000,0000,,¿Cómo dices?
+Dialogue: 0,0:19:49.50,0:19:52.95,Gen_Main,STARK,0000,0000,0000,,Fern, ya lo tienes a tiro,\Ncomo me habías pedido.
+Dialogue: 0,0:19:53.79,0:19:56.36,Gen_Main,LINIE,0000,0000,0000,,Señor Lügner, detecto a una maga.
+Dialogue: 0,0:20:11.58,0:20:12.89,Gen_Italics,LÜGNER,0000,0000,0000,,No es posible.
+Dialogue: 0,0:20:13.06,0:20:18.35,Gen_Italics,LÜGNER,0000,0000,0000,,¿Una maga humana\Nha escapado a los sentidos de Linie?
+Dialogue: 0,0:20:19.78,0:20:22.41,Gen_Italics,LÜGNER,0000,0000,0000,,Y, además, este hechizo…
+Dialogue: 0,0:20:25.24,0:20:27.82,Gen_Main,LINIE,0000,0000,0000,,Señor Lügner, yo me encargo.
+Dialogue: 0,0:20:27.99,0:20:29.01,Gen_Main,LÜGNER,0000,0000,0000,,No lo hagas.
+Dialogue: 0,0:20:29.66,0:20:32.60,Gen_Main,LÜGNER,0000,0000,0000,,Jovencita, ¿qué ha sido ese hechizo?
+Dialogue: 0,0:20:33.21,0:20:35.08,Gen_Main,FERN,0000,0000,0000,,Un hechizo ofensivo corriente.
+Dialogue: 0,0:20:35.66,0:20:40.50,Gen_Main,FERN,0000,0000,0000,,Si no recuerdo mal,\Nvosotros lo llamáis Zoltraak.
+Dialogue: 0,0:20:40.67,0:20:42.89,Gen_Main,LÜGNER,0000,0000,0000,,¿Eso ha sido Zoltraak?
+Dialogue: 0,0:20:43.40,0:20:45.13,Gen_Main,LÜGNER,0000,0000,0000,,No me vengas con estupideces.
+Dialogue: 0,0:20:45.30,0:20:50.06,Gen_Main,LÜGNER,0000,0000,0000,,Los demonios dominamos el Zoltraak\Nhace más de medio siglo.
+Dialogue: 0,0:20:51.18,0:20:53.37,Gen_Main,LÜGNER,0000,0000,0000,,¿Quién te ha enseñado a utilizarlo?
+Dialogue: 0,0:20:54.56,0:20:56.59,Gen_Main,FERN,0000,0000,0000,,Intentas ganar tiempo, ¿no es así?
+Dialogue: 0,0:20:57.27,0:20:58.40,Gen_Main,FERN,0000,0000,0000,,Le pondré fin a esto.
+Dialogue: 0,0:20:59.48,0:21:00.62,Gen_Main,LINIE,0000,0000,0000,,No te lo permitiré.
+Dialogue: 0,0:21:03.03,0:21:04.08,Gen_Main,STARK,0000,0000,0000,,¡Fern!
+Dialogue: 0,0:21:04.78,0:21:06.90,Gen_Main,STARK,0000,0000,0000,,El conde está malherido.
+Dialogue: 0,0:21:07.07,0:21:08.53,Gen_Main,STARK,0000,0000,0000,,No hay tiempo para luchar.
+Dialogue: 0,0:21:08.70,0:21:09.77,Gen_Main,STARK,0000,0000,0000,,¡Nos vamos!
+Dialogue: 0,0:21:10.74,0:21:11.82,Gen_Main,FERN,0000,0000,0000,,De acuerdo.
+Dialogue: 0,0:21:21.67,0:21:24.20,Gen_Main,LÜGNER,0000,0000,0000,,Iremos a por ellos\Ncuando pare la hemorragia.
+Dialogue: 0,0:21:24.38,0:21:26.26,Gen_Main,LÜGNER,0000,0000,0000,,Tú mata a ese guerrero.
+Dialogue: 0,0:21:28.93,0:21:32.26,Gen_Main,LÜGNER,0000,0000,0000,,Esos dos están manchados con mi sangre.
+Dialogue: 0,0:21:32.60,0:21:34.36,Gen_Main,LÜGNER,0000,0000,0000,,No los perderemos de vista.
+Dialogue: 0,0:21:34.81,0:21:38.14,Gen_Main,LINIE,0000,0000,0000,,No tiene por qué luchar\Nusted en persona, señor Lügner.
+Dialogue: 0,0:21:38.31,0:21:40.44,Gen_Main,LINIE,0000,0000,0000,,Puedo ocuparme yo de esa maga.
+Dialogue: 0,0:21:40.61,0:21:44.14,Gen_Main,LÜGNER,0000,0000,0000,,Si te hubiera dado a ti\Ncon ese hechizo, estarías muerta.
+Dialogue: 0,0:21:46.53,0:21:52.15,Gen_Main,LÜGNER,0000,0000,0000,,Lo han mejorado respecto al original,\Ny ahora sirve para matar a los nuestros.
+Dialogue: 0,0:21:52.79,0:21:56.92,Gen_Main,LÜGNER,0000,0000,0000,,Ya no es el Zoltraak que conocimos.
+Dialogue: 0,0:21:58.79,0:22:01.36,Gen_Main,LÜGNER,0000,0000,0000,,Es magia asesina de demonios.
+Dialogue: 0,0:22:02.38,0:22:05.56,Gen_Main,LÜGNER,0000,0000,0000,,Los ademanes de esa muchacha\Nme han traído recuerdos.
+Dialogue: 0,0:22:06.55,0:22:10.36,Gen_Main,LÜGNER,0000,0000,0000,,Y hace tiempo ya experimenté\Nuna magia parecida.
+Dialogue: 0,0:22:20.86,0:22:22.39,Gen_Main,LÜGNER,0000,0000,0000,,Claro.
+Dialogue: 0,0:22:24.19,0:22:25.60,Gen_Main,LÜGNER,0000,0000,0000,,Ahora caigo.
+Dialogue: 0,0:22:26.86,0:22:28.27,Gen_Main,LÜGNER,0000,0000,0000,,Era Frieren.
+Dialogue: 0,0:22:30.11,0:22:35.19,Gen_Main,LÜGNER,0000,0000,0000,,Contribuyó en gran medida\Na la investigación humana del Zoltraak
+Dialogue: 0,0:22:35.37,0:22:39.96,Gen_Main,LÜGNER,0000,0000,0000,,y es la maga que más demonios\Nha aniquilado en toda la historia.
+Dialogue: 0,0:22:42.34,0:22:44.48,Gen_Main,LÜGNER,0000,0000,0000,,Frieren la Sepulturera.
+Dialogue: 0,0:22:45.92,0:22:49.93,Cart_A_Tim,CARTEL,0000,0000,0000,,{\bord0\an8\b0\fad(0,0)\pos(320,110)}Episodio 8\N\N\N\N\N\N\N\N\N{\fs30}Frieren la Sepulturera
+Dialogue: 0,0:22:46.92,0:22:49.55,Gen_Main,LÜGNER,0000,0000,0000,,Un prodigio de los que tanto detesto.
+Dialogue: 0,0:22:50.09,0:22:52.60,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}¿Va todo bien?
+Dialogue: 0,0:22:53.18,0:22:55.10,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}¿Puedes oírme?
+Dialogue: 0,0:22:56.02,0:23:01.98,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}Las vías solitarias del tren recorro
+Dialogue: 0,0:23:02.15,0:23:04.32,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}mientras en exceso lloro.
+Dialogue: 0,0:23:04.94,0:23:07.48,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}Tu sonrisa deseo ver.
+Dialogue: 0,0:23:07.65,0:23:13.53,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}Me aferro a los recuerdos\Nque vivos anhelo mantener.
+Dialogue: 0,0:23:13.70,0:23:20.00,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}Palabras más valiosas que una despedida\Nson las que quisiera expresarte.
+Dialogue: 0,0:23:20.17,0:23:25.67,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}Normales y corrientes, pero especiales.
+Dialogue: 0,0:23:25.84,0:23:29.21,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}Existen cosas\Nque no habría podido presenciar
+Dialogue: 0,0:23:29.38,0:23:32.26,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}si con esta vista\Nno hubiese podido contar.
+Dialogue: 0,0:23:32.43,0:23:37.01,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}Ignoro por qué estas imágenes\Nempezaron a rebosar.
+Dialogue: 0,0:23:37.18,0:23:43.10,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}Lo tengo claro,\Nque si volviera a nacer,
+Dialogue: 0,0:23:43.27,0:23:48.94,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}este mismo lugar volvería a escoger.
+Dialogue: 0,0:23:49.11,0:23:54.95,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}E igual de claro tengo\Nque, si nos volviéramos a encontrar,
+Dialogue: 0,0:23:55.12,0:24:00.70,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}de la mano jamás te iba a soltar\Ny en el presente querría habitar.
+Dialogue: 0,0:24:00.87,0:24:03.67,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}Aunque a mi palabra faltase,
+Dialogue: 0,0:24:03.84,0:24:06.58,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}aunque en días de soledad me perdiese,
+Dialogue: 0,0:24:06.75,0:24:12.73,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}mis lágrimas de alegría serán,\Npues un nuevo amanecer llegará.
+Dialogue: 0,0:24:12.93,0:24:15.34,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}Al oído esta nana te canto
+Dialogue: 0,0:24:15.56,0:24:19.90,Cart_C_Tim,CARTEL,0000,0000,0000,,{\b0\fad(800,0)\bord1\blur0.6\fs18\pos(320,245)}Traducción: Iván Fraile Ramos\NEdición: Álvaro Jimeno\NControl de calidad: Nicolás Sepúlveda{\b1}
+Dialogue: 0,0:24:15.60,0:24:19.35,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}para que a casa vuelvas sano y salvo.
+Dialogue: 0,0:24:20.14,0:24:22.14,Gen_Main_Up,LINIE,0000,0000,0000,,El señor Lügner volverá a disgustarse.
+Dialogue: 0,0:24:20.81,0:24:23.56,Gen_Main,STARK,0000,0000,0000,,{\a9}¿En serio? Qué locura.
+Dialogue: 0,0:24:21.02,0:24:23.12,Gen_Main,PRIEST,0000,0000,0000,,Debes descansar un rato.
+Dialogue: 0,0:24:22.31,0:24:24.93,Gen_Main,FRIEREN,0000,0000,0000,,{\a11}Los demonios sois unas bestias.
+Dialogue: 0,0:24:23.19,0:24:25.73,Gen_Main,LÜGNER,0000,0000,0000,,Cualquier demonio es capaz.
+Dialogue: 0,0:24:23.60,0:24:26.96,Gen_Main_Up,AURA,0000,0000,0000,,Porque tengo una ventaja apabullante.
+Dialogue: 0,0:24:24.10,0:24:26.58,Gen_Main,FRIEREN,0000,0000,0000,,{\a9}Puedo matarte sin miramientos.
+Dialogue: 0,0:24:26.65,0:24:29.84,Gen_Main,GRANAT,0000,0000,0000,,Era Aura,\Nde los Siete Sabios de la Destrucción.
+Dialogue: 0,0:24:27.44,0:24:29.89,Cart_A_Tim,CARTEL,0000,0000,0000,,{\fsp1\b0\fad(500,0)\pos(320,86)\bord0\c&H201B1C&\blur5\t(0,271,\blur0)\t(312,1188,\c&HFFFFFF&)\t(\fsp0)}Episodio 9\N{\fs30}Aura la Guillotina

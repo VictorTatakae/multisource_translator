@@ -1,0 +1,330 @@
+[Script Info]
+Title: [Erai-raws] Português (Brasil)
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: main,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0040,0040,0015,1
+Style: italics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: flashback,Trebuchet MS,22,&H00FBFBFE,&H000000FF,&H005C0718,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,0
+Style: sign_81788_789_Walking_Over_Cor,Times New Roman,20,&H00F3F4F2,&H000000FF,&H000A0A09,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0200,1
+Style: sign_4208_16_Uma_Conspira____,Times New Roman,19,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0023,0344,0060,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:03.64,0:00:06.94,main,Priest,0000,0000,0000,,Está chegando a hora.
+Dialogue: 0,0:00:08.69,0:00:12.49,main,Priest,0000,0000,0000,,Finalmente o nosso desejo será concedido.
+Dialogue: 0,0:00:25.54,0:00:29.21,main,R,0000,0000,0000,,Obrigada por nos trazer\Naté aqui, Fitoria-san.
+Dialogue: 0,0:00:30.00,0:00:32.51,main,Mel,0000,0000,0000,,E também pela carruagem nova.
+Dialogue: 0,0:00:32.88,0:00:36.23,main,R,0000,0000,0000,,A Filo realmente gosta\Nde puxar carruagens.
+Dialogue: 0,0:00:45.10,0:00:47.27,main,F,0000,0000,0000,,Agora é meu, viu?
+Dialogue: 0,0:00:49.02,0:00:51.03,main,N,0000,0000,0000,,Não é seu.
+Dialogue: 0,0:00:52.94,0:00:53.79,main,N,0000,0000,0000,,Fitoria...
+Dialogue: 0,0:00:54.53,0:00:56.57,main,N,0000,0000,0000,,Tem outro herói por perto?
+Dialogue: 0,0:00:57.16,0:00:59.87,main,Fit,0000,0000,0000,,Sim, eu sinto um.
+Dialogue: 0,0:01:00.16,0:01:01.51,main,N,0000,0000,0000,,Entendi.
+Dialogue: 0,0:01:01.51,0:01:02.96,main,Fit,0000,0000,0000,,Herói de Escudo...
+Dialogue: 0,0:01:04.20,0:01:06.12,main,Fit,0000,0000,0000,,Cuide dela.
+Dialogue: 0,0:01:07.21,0:01:10.34,main,Fit,0000,0000,0000,,E mantenha sua promessa.
+Dialogue: 0,0:01:11.88,0:01:14.17,main,N,0000,0000,0000,,Sim, farei o que puder.
+Dialogue: 0,0:02:55.48,0:03:01.20,sign_4208_16_Uma_Conspira____,,0000,0000,0000,,{\fad(486,768)}Uma Conspiração Interligada
+Dialogue: 0,0:03:20.88,0:03:24.60,main,R,0000,0000,0000,,Se a gente pudesse passar por essa\Nmuralha, cruzaríamos a fronteira.
+Dialogue: 0,0:03:25.05,0:03:27.89,main,Mel,0000,0000,0000,,Não temos outro caminho, Raphtalia-san?
+Dialogue: 0,0:03:29.39,0:03:33.48,main,R,0000,0000,0000,,Se formos dar a volta,\Nperderíamos mais alguns dias.
+Dialogue: 0,0:03:34.10,0:03:38.78,main,Mel,0000,0000,0000,,Fitoria-san disse que tem\Num herói por perto, não é?
+Dialogue: 0,0:03:38.78,0:03:41.74,main,Mel,0000,0000,0000,,Nesse caso, não é melhor\Nfazermos um desvio?
+Dialogue: 0,0:03:42.45,0:03:44.78,main,R,0000,0000,0000,,O que faremos, Naofumi-sama?
+Dialogue: 0,0:03:46.08,0:03:48.70,flashback,Fit,0000,0000,0000,,Você realmente tentou\Nser amigável com eles?
+Dialogue: 0,0:03:49.04,0:03:53.29,flashback,Fit,0000,0000,0000,,Se você não explicar que estão errados,\Né a mesma coisa que assumir o problema.
+Dialogue: 0,0:03:53.63,0:03:56.71,flashback,Fit,0000,0000,0000,,Herói de Escudo...\NMantenha sua promessa.
+Dialogue: 0,0:03:59.21,0:04:01.09,main,N,0000,0000,0000,,Vamos direto pra alfândega.
+Dialogue: 0,0:04:01.34,0:04:04.68,main,N,0000,0000,0000,,Se o Itsuki ou Ren estiverem lá,\Nexplicaremos a situação.
+Dialogue: 0,0:04:05.14,0:04:08.22,main,Mel,0000,0000,0000,,E se eles não deixarem?
+Dialogue: 0,0:04:08.22,0:04:10.72,main,N,0000,0000,0000,,Então passaremos à força.
+Dialogue: 0,0:04:11.31,0:04:12.69,main,Mel,0000,0000,0000,,Certo.
+Dialogue: 0,0:04:15.02,0:04:16.02,main,Mel,0000,0000,0000,,O quê?
+Dialogue: 0,0:04:16.02,0:04:16.81,main,N,0000,0000,0000,,Bom...
+Dialogue: 0,0:04:17.23,0:04:21.19,main,N,0000,0000,0000,,Eu achei que você me pararia,\Npara que minha reputação não piorasse.
+Dialogue: 0,0:04:21.19,0:04:27.28,main,Mel,0000,0000,0000,,Existem pessoas, como o Idol,\Nque invocariam monstros só para te derrotar.
+Dialogue: 0,0:04:27.28,0:04:29.70,main,Mel,0000,0000,0000,,Não é tempo de ficar pensando nisso.
+Dialogue: 0,0:04:30.24,0:04:31.41,main,N,0000,0000,0000,,De fato.
+Dialogue: 0,0:04:33.12,0:04:35.25,main,N,0000,0000,0000,,Vamos. Hora de partir.
+Dialogue: 0,0:04:35.25,0:04:36.92,main,All,0000,0000,0000,,Certo!
+Dialogue: 0,0:04:42.21,0:04:43.69,main,G,0000,0000,0000,,A-Ali é...
+Dialogue: 0,0:04:55.48,0:04:57.36,main,F,0000,0000,0000,,Mestre...
+Dialogue: 0,0:04:58.06,0:05:00.11,main,F,0000,0000,0000,,Tô vendo o cara de lança.
+Dialogue: 0,0:05:01.44,0:05:05.11,main,N,0000,0000,0000,,É o cara que menos vai querer me ouvir.
+Dialogue: 0,0:05:05.11,0:05:06.78,main,R,0000,0000,0000,,E agora?
+Dialogue: 0,0:05:06.78,0:05:08.48,main,N,0000,0000,0000,,É tarde demais para recuar.
+Dialogue: 0,0:05:08.91,0:05:10.28,main,N,0000,0000,0000,,Vamos prosseguir.
+Dialogue: 0,0:05:15.58,0:05:17.88,main,N,0000,0000,0000,,Motoyasu, ouça.
+Dialogue: 0,0:05:18.58,0:05:20.38,main,N,0000,0000,0000,,Não queremos lutar.
+Dialogue: 0,0:05:21.30,0:05:23.84,main,N,0000,0000,0000,,Só queremos que nos deixe passar.
+Dialogue: 0,0:05:24.72,0:05:26.80,main,Mot,0000,0000,0000,,É só isso que tem a dizer?
+Dialogue: 0,0:05:27.34,0:05:28.22,main,N,0000,0000,0000,,Hã?
+Dialogue: 0,0:05:29.01,0:05:30.93,main,Mot,0000,0000,0000,,É só isso que tem a dizer,
+Dialogue: 0,0:05:30.93,0:05:33.39,main,Mot,0000,0000,0000,,Diabo de Escudo?!
+Dialogue: 0,0:05:37.98,0:05:39.24,main,R,0000,0000,0000,,Naofumi-sama!
+Dialogue: 0,0:05:39.56,0:05:42.69,main,N,0000,0000,0000,,Vai me atacar sem perguntar nada mesmo?
+Dialogue: 0,0:05:42.69,0:05:45.70,main,Mot,0000,0000,0000,,Você ainda está usando seu\Nescudo de lavagem cerebral
+Dialogue: 0,0:05:45.70,0:05:48.11,main,Mot,0000,0000,0000,,e escravizando a Filo-chan\Ne Raphtalia-chan.
+Dialogue: 0,0:05:48.61,0:05:50.15,main,Mot,0000,0000,0000,,Que desprezível!
+Dialogue: 0,0:05:50.15,0:05:51.66,main,N,0000,0000,0000,,Não existe esse escudo!
+Dialogue: 0,0:05:51.66,0:05:54.49,main,Mot,0000,0000,0000,,Não tente arranjar desculpas!
+Dialogue: 0,0:05:56.12,0:05:58.92,flashback,Fit,0000,0000,0000,,Heróis devem lutar juntos.
+Dialogue: 0,0:06:00.63,0:06:02.63,main,N,0000,0000,0000,,Ouça o que tenho a dizer, Motoyasu!
+Dialogue: 0,0:06:02.63,0:06:04.80,main,N,0000,0000,0000,,Eu não quero lutar com você!
+Dialogue: 0,0:06:04.80,0:06:06.13,main,N,0000,0000,0000,,Aliás, da outra vez também—
+Dialogue: 0,0:06:06.13,0:06:08.63,main,Mot,0000,0000,0000,,Talvez eu tenha sido invocado pra cá...
+Dialogue: 0,0:06:09.55,0:06:12.64,main,Mot,0000,0000,0000,,Para acabar com você!
+Dialogue: 0,0:06:14.31,0:06:16.39,main,Mot,0000,0000,0000,,Lança de Meteoro!
+Dialogue: 0,0:06:32.83,0:06:34.49,main,Mot,0000,0000,0000,,Você ainda resiste?
+Dialogue: 0,0:06:34.49,0:06:36.91,main,Mot,0000,0000,0000,,Você é muito insistente, maldito diabo.
+Dialogue: 0,0:06:36.91,0:06:38.66,main,F,0000,0000,0000,,Mestre!
+Dialogue: 0,0:06:40.37,0:06:43.37,main,R,0000,0000,0000,,Naofumi-sama, não dá\Npra conversar desse jeito!
+Dialogue: 0,0:06:43.88,0:06:45.13,italics,N,0000,0000,0000,,Esse cara...
+Dialogue: 0,0:06:45.63,0:06:47.05,italics,N,0000,0000,0000,,Por que ele tá fazendo isso?
+Dialogue: 0,0:06:49.22,0:06:50.76,main,N,0000,0000,0000,,Ei, Motoyasu.
+Dialogue: 0,0:06:51.34,0:06:53.60,main,N,0000,0000,0000,,Por que está tão bravo?
+Dialogue: 0,0:06:53.60,0:06:56.47,main,N,0000,0000,0000,,A gente ter fugido da outra\Nvez de irritou tanto assim?
+Dialogue: 0,0:06:57.47,0:06:58.98,main,Mot,0000,0000,0000,,Pra você...
+Dialogue: 0,0:07:00.35,0:07:03.31,main,Mot,0000,0000,0000,,Ren e Itsuki não significavam nada?
+Dialogue: 0,0:07:04.02,0:07:08.32,main,Mot,0000,0000,0000,,Agora eu finalmente entendi\Nque você é mesmo o diabo!
+Dialogue: 0,0:07:08.32,0:07:09.65,main,N,0000,0000,0000,,O quê?
+Dialogue: 0,0:07:09.65,0:07:12.74,main,Mot,0000,0000,0000,,Você pretende enganar a nós\NHeróis, seus companheiros,
+Dialogue: 0,0:07:12.74,0:07:15.33,main,Mot,0000,0000,0000,,nos pegar desprevenidos... Então...
+Dialogue: 0,0:07:16.20,0:07:17.08,main,Mot,0000,0000,0000,,Você...
+Dialogue: 0,0:07:18.33,0:07:20.18,main,Mot,0000,0000,0000,,Você é um...
+Dialogue: 0,0:07:23.95,0:07:26.55,main,Mot,0000,0000,0000,,Juro que vou...
+Dialogue: 0,0:07:27.46,0:07:30.05,main,N,0000,0000,0000,,Ei, o que eu fiz?
+Dialogue: 0,0:07:30.05,0:07:31.00,main,Mot,0000,0000,0000,,Reflita em sua mente!
+Dialogue: 0,0:07:31.00,0:07:31.88,main,Mot,0000,0000,0000,,E você saberá!
+Dialogue: 0,0:07:32.59,0:07:34.64,italics,N,0000,0000,0000,,Ele realmente quer me matar?
+Dialogue: 0,0:07:37.18,0:07:38.39,main,Mot,0000,0000,0000,,Não vou perdoar.
+Dialogue: 0,0:07:39.60,0:07:43.19,main,Mot,0000,0000,0000,,Farei você pagar por matar Itsuki e Ren!
+Dialogue: 0,0:07:48.57,0:07:49.74,main,N,0000,0000,0000,,Eu matei?
+Dialogue: 0,0:07:50.11,0:07:51.62,main,N,0000,0000,0000,,Do que você tá falando?
+Dialogue: 0,0:07:51.62,0:07:54.53,main,Mot,0000,0000,0000,,Pretende se fazer de desentendido, diabo?
+Dialogue: 0,0:07:58.95,0:08:01.96,main,Mot,0000,0000,0000,,Você deveria saber porque\Nestou tão furioso e triste!
+Dialogue: 0,0:08:01.96,0:08:04.63,main,Mot,0000,0000,0000,,Você matou os dois!
+Dialogue: 0,0:08:05.00,0:08:07.09,main,Mot,0000,0000,0000,,E mesmo assim...
+Dialogue: 0,0:08:08.00,0:08:10.01,main,Mel,0000,0000,0000,,O que significa isso?
+Dialogue: 0,0:08:10.01,0:08:12.52,main,Mel,0000,0000,0000,,Os Heróis de Arco e Espada foram mortos?
+Dialogue: 0,0:08:13.43,0:08:16.72,main,Mot,0000,0000,0000,,Você fez lavagem cerebral\Nna princesa Melty também?
+Dialogue: 0,0:08:16.72,0:08:18.39,main,Mot,0000,0000,0000,,Quanta covardia!
+Dialogue: 0,0:08:18.39,0:08:20.48,main,N,0000,0000,0000,,Já disse que não existe isso!
+Dialogue: 0,0:08:21.10,0:08:23.56,italics,N,0000,0000,0000,,Se Motoyasu está falando a verdade...
+Dialogue: 0,0:08:24.56,0:08:27.86,flashback,Fit,0000,0000,0000,,Se mesmo um Herói estiver\Nfaltando quando a Onda chegar,
+Dialogue: 0,0:08:27.86,0:08:30.65,flashback,Fit,0000,0000,0000,,a batalha se tornará\Nexponencialmente mais difícil.
+Dialogue: 0,0:08:31.28,0:08:33.61,main,N,0000,0000,0000,,Ouça bem, Motoyasu.
+Dialogue: 0,0:08:34.03,0:08:37.62,main,N,0000,0000,0000,,Eu não matei nem Ren ou Itsuki!\NNão tenho motivos pra isso!
+Dialogue: 0,0:08:37.62,0:08:38.58,main,Mot,0000,0000,0000,,O quê?
+Dialogue: 0,0:08:38.58,0:08:41.62,main,N,0000,0000,0000,,Você viu os corpos deles?
+Dialogue: 0,0:08:42.58,0:08:44.12,main,N,0000,0000,0000,,Não viu, né?
+Dialogue: 0,0:08:44.12,0:08:45.62,main,N,0000,0000,0000,,Então pode ser uma menti—
+Dialogue: 0,0:08:45.62,0:08:49.00,main,Myne,0000,0000,0000,,São informações confiáveis\Nde um agente da Igreja.
+Dialogue: 0,0:08:49.00,0:08:52.97,main,Myne,0000,0000,0000,,O Diabo de Escudo liberou um monstro\Nque estava selado no centro da cidade
+Dialogue: 0,0:08:53.38,0:08:57.03,main,Myne,0000,0000,0000,,e matou o Itsuki-sama e Ren-sama\Nenquanto estavam distraídos.
+Dialogue: 0,0:08:57.80,0:08:59.23,main,R,0000,0000,0000,,O quê?
+Dialogue: 0,0:08:59.23,0:09:02.52,main,Myne,0000,0000,0000,,Motoyasu-sama, cuidado com\No escudo de lavagem cerebral.
+Dialogue: 0,0:09:02.76,0:09:05.69,main,Myne,0000,0000,0000,,Não deixe o diabo te\Nenganar com suas palavras.
+Dialogue: 0,0:09:05.69,0:09:07.48,main,Mot,0000,0000,0000,,É, eu sei.
+Dialogue: 0,0:09:07.86,0:09:09.69,main,Mot,0000,0000,0000,,Não serei enganado!
+Dialogue: 0,0:09:10.02,0:09:12.40,main,N,0000,0000,0000,,Por que ela sempre faz isso?
+Dialogue: 0,0:09:14.45,0:09:15.70,main,F,0000,0000,0000,,Mel-chan?
+Dialogue: 0,0:09:15.70,0:09:17.95,main,Mel,0000,0000,0000,,Irmã, não me diga que...
+Dialogue: 0,0:09:18.66,0:09:20.66,main,N,0000,0000,0000,,Você matou Ren e Itsuki?!
+Dialogue: 0,0:09:20.66,0:09:23.70,main,Myne,0000,0000,0000,,Agora é hora de lutar.
+Dialogue: 0,0:09:32.67,0:09:33.96,main,R,0000,0000,0000,,O que é isso?
+Dialogue: 0,0:09:33.96,0:09:35.67,main,Mel,0000,0000,0000,,Uma gaiola de relâmpagos?!
+Dialogue: 0,0:09:35.67,0:09:39.85,main,Myne,0000,0000,0000,,Exato. Um item que sela\No conjurador e o alvo
+Dialogue: 0,0:09:39.85,0:09:42.18,main,Myne,0000,0000,0000,,numa prisão de raios invencíveis.
+Dialogue: 0,0:09:42.18,0:09:43.89,main,Mot,0000,0000,0000,,Você não vai fugir!
+Dialogue: 0,0:09:43.89,0:09:45.81,main,Mot,0000,0000,0000,,Eu vou vingar a morte deles!
+Dialogue: 0,0:09:46.23,0:09:48.85,main,N,0000,0000,0000,,Fique calmo e pense bem, Motoyasu!
+Dialogue: 0,0:09:48.85,0:09:52.08,main,N,0000,0000,0000,,Você vai acreditar em algo que não viu?
+Dialogue: 0,0:09:52.30,0:09:56.29,main,Mot,0000,0000,0000,,Eu acredito nos meus amigos confiáveis!
+Dialogue: 0,0:09:56.59,0:09:58.24,italics,N,0000,0000,0000,,Que palhaço!
+Dialogue: 0,0:09:58.24,0:10:00.78,italics,N,0000,0000,0000,,Ele está na palma da\Nmão daquela mulher!
+Dialogue: 0,0:10:01.12,0:10:02.16,main,Mot,0000,0000,0000,,Vamos!
+Dialogue: 0,0:10:09.58,0:10:10.84,main,N,0000,0000,0000,,Prisão de Escudo!
+Dialogue: 0,0:10:18.13,0:10:19.80,italics,N,0000,0000,0000,,A diferença de nível é muito grande!
+Dialogue: 0,0:10:20.22,0:10:21.05,main,N,0000,0000,0000,,Filo!
+Dialogue: 0,0:10:21.05,0:10:23.31,main,F,0000,0000,0000,,Tá!
+Dialogue: 0,0:10:23.31,0:10:24.85,main,Myne,0000,0000,0000,,Não permitirei.
+Dialogue: 0,0:10:25.39,0:10:28.76,main,Myne,0000,0000,0000,,Como fonte de meu poder,\Neu, a próxima rainha, ordeno.
+Dialogue: 0,0:10:29.06,0:10:31.48,main,N,0000,0000,0000,,Que encantamento arrogante.
+Dialogue: 0,0:10:31.74,0:10:37.24,main,Myne,0000,0000,0000,,Decifre as leis da criação e envolva\Nmeu alvo com chuva de fogo!
+Dialogue: 0,0:10:37.24,0:10:40.20,main,Myne,0000,0000,0000,,Tempestade de Fogo!
+Dialogue: 0,0:10:43.99,0:10:48.46,main,Mel,0000,0000,0000,,Anule as chamas que\Ncaem sobre meus alvos!
+Dialogue: 0,0:10:48.83,0:10:52.17,main,Mel,0000,0000,0000,,Anti-tempestade de Fogo!
+Dialogue: 0,0:10:53.50,0:10:54.67,main,Mel,0000,0000,0000,,Naofumi!
+Dialogue: 0,0:10:55.00,0:10:56.63,main,N,0000,0000,0000,,Você consegue, Filo?
+Dialogue: 0,0:10:56.63,0:10:57.50,main,F,0000,0000,0000,,Sim!
+Dialogue: 0,0:11:03.30,0:11:04.67,main,Adv,0000,0000,0000,,Não vai, não!
+Dialogue: 0,0:11:04.93,0:11:06.80,main,Adv,0000,0000,0000,,Tiro de Vento!
+Dialogue: 0,0:11:24.91,0:11:26.37,main,Mel,0000,0000,0000,,Incrível.
+Dialogue: 0,0:11:26.37,0:11:29.41,main,R,0000,0000,0000,,É o ataque que ela aprendeu\Nenquanto lutava contra Fitoria-san.
+Dialogue: 0,0:11:29.41,0:11:31.08,main,R,0000,0000,0000,,Ela já consegue usar!
+Dialogue: 0,0:11:31.79,0:11:33.38,main,Mot,0000,0000,0000,,Desculpe, Filo-chan.
+Dialogue: 0,0:11:33.38,0:11:38.09,main,Mot,0000,0000,0000,,Eu preciso lutar pelo Ren e Itsuki,\Nmesmo que precise te machucar.
+Dialogue: 0,0:11:49.35,0:11:52.02,main,Mot,0000,0000,0000,,Lança de Meteoro!
+Dialogue: 0,0:11:56.52,0:11:58.00,main,Mot,0000,0000,0000,,Não acabei ainda!
+Dialogue: 0,0:11:58.28,0:11:59.61,main,Mot,0000,0000,0000,,Lança do Caos!
+Dialogue: 0,0:12:01.70,0:12:03.49,main,Mot,0000,0000,0000,,Myne! Pessoal!
+Dialogue: 0,0:12:03.49,0:12:05.20,main,Myne,0000,0000,0000,,Fogo Duplo!
+Dialogue: 0,0:12:05.20,0:12:07.24,main,Adv,0000,0000,0000,,Tiro de Ar!
+Dialogue: 0,0:12:11.21,0:12:15.58,main,Mot,0000,0000,0000,,Este é um combo envolvendo\Nfogo, ar e minha lança!
+Dialogue: 0,0:12:17.25,0:12:19.76,main,Mot,0000,0000,0000,,Lança Explosiva de Ar e Fogo!
+Dialogue: 0,0:12:27.55,0:12:28.85,main,R,0000,0000,0000,,Naofumi-sama!
+Dialogue: 0,0:12:29.31,0:12:31.31,main,Adv,0000,0000,0000,,Tiro de Ar!
+Dialogue: 0,0:12:32.06,0:12:33.98,main,Mel,0000,0000,0000,,Tiro de Água!
+Dialogue: 0,0:12:37.82,0:12:38.89,main,Myne,0000,0000,0000,,Melty...
+Dialogue: 0,0:12:39.78,0:12:40.94,main,R,0000,0000,0000,,Naofumi-sama!
+Dialogue: 0,0:12:43.36,0:12:46.07,main,N,0000,0000,0000,,Isso é uma... Habilidade de Combo?
+Dialogue: 0,0:12:47.49,0:12:50.54,main,N,0000,0000,0000,,Você viu o ataque deles, não?
+Dialogue: 0,0:12:50.54,0:12:51.58,main,R,0000,0000,0000,,Sim.
+Dialogue: 0,0:12:51.58,0:12:52.96,main,Mot,0000,0000,0000,,Raphtalia-chan.
+Dialogue: 0,0:12:53.70,0:12:57.16,main,Mot,0000,0000,0000,,Se você ficar ao lado dele,\Nnão terei piedade.
+Dialogue: 0,0:12:57.96,0:13:00.71,main,R,0000,0000,0000,,Como fonte de meu poder, eu ordeno a ti.
+Dialogue: 0,0:13:00.71,0:13:03.97,main,R,0000,0000,0000,,Decifre as leis da natureza\Ne oculte meu alvo.
+Dialogue: 0,0:13:04.47,0:13:06.18,main,R,0000,0000,0000,,Ocultando Alvo!
+Dialogue: 0,0:13:06.64,0:13:08.26,main,N,0000,0000,0000,,Escudo Oculto!
+Dialogue: 0,0:13:14.27,0:13:15.77,main,N,0000,0000,0000,,Mudança de Escudo!
+Dialogue: 0,0:13:20.94,0:13:22.19,main,Myne,0000,0000,0000,,Motoyasu-sama!
+Dialogue: 0,0:13:27.91,0:13:30.20,main,Mot,0000,0000,0000,,Ele drenou os pontos de magia?
+Dialogue: 0,0:13:30.20,0:13:32.42,main,Mot,0000,0000,0000,,Quem pensa que sou?!
+Dialogue: 0,0:13:33.66,0:13:35.79,main,Mot,0000,0000,0000,,Eu não preciso nem usar\Nminhas habilidades!
+Dialogue: 0,0:13:35.79,0:13:36.75,main,N,0000,0000,0000,,Filo!
+Dialogue: 0,0:13:37.17,0:13:38.63,main,F,0000,0000,0000,,Investida Veloz!
+Dialogue: 0,0:13:42.37,0:13:44.13,main,Myne,0000,0000,0000,,Motoyasu-sama!
+Dialogue: 0,0:13:44.13,0:13:45.35,main,R,0000,0000,0000,,Você tá cheia de brechas.
+Dialogue: 0,0:13:48.14,0:13:50.39,main,R,0000,0000,0000,,Você não vai atrapalhar o Naofumi-sama!
+Dialogue: 0,0:13:52.18,0:13:55.38,main,Myne,0000,0000,0000,,Uma maldita demi-humana pensa\Nmesmo que pode me atacar duas vezes?
+Dialogue: 0,0:13:55.73,0:13:56.86,main,Myne,0000,0000,0000,,Como ousa?!
+Dialogue: 0,0:13:56.86,0:14:01.27,main,Mot,0000,0000,0000,,Como pode forçar a Filo-chan\Ne a Raphtalia-chan a atacar os outros por você?
+Dialogue: 0,0:14:01.27,0:14:03.07,main,N,0000,0000,0000,,Você ainda não entendeu?
+Dialogue: 0,0:14:03.07,0:14:03.95,main,Mot,0000,0000,0000,,O quê?
+Dialogue: 0,0:14:03.95,0:14:05.82,main,N,0000,0000,0000,,Filo! Melty!
+Dialogue: 0,0:14:06.32,0:14:09.16,main,Mel,0000,0000,0000,,Como fonte de meu poder, eu ordeno a ti!
+Dialogue: 0,0:14:09.16,0:14:13.66,main,F,0000,0000,0000,,Decifre as leis da natureza\Ne traga uma ventania atroz!
+Dialogue: 0,0:14:13.66,0:14:16.91,main,Mel,0000,0000,0000,,Traga uma chuva perfurante!
+Dialogue: 0,0:14:17.93,0:14:20.29,main,Bo,0000,0000,0000,,E produza uma tempestade\Nque acaba com os alvos!
+Dialogue: 0,0:14:20.67,0:14:22.75,main,F,0000,0000,0000,,Tufão!
+Dialogue: 0,0:14:20.67,0:14:22.75,top,Mel,0000,0000,0000,,Tufão!
+Dialogue: 0,0:14:29.81,0:14:32.68,main,Mel,0000,0000,0000,,Foi ótimo, Filo-chan!\NEstávamos sincronizadas!
+Dialogue: 0,0:14:32.68,0:14:33.81,main,F,0000,0000,0000,,É!
+Dialogue: 0,0:14:39.23,0:14:40.65,main,Mot,0000,0000,0000,,Droga...
+Dialogue: 0,0:14:40.65,0:14:44.48,main,Mot,0000,0000,0000,,Como pode ser tão forte se\Nnem melhorou sua classe?
+Dialogue: 0,0:14:44.48,0:14:47.74,main,Mot,0000,0000,0000,,Isso também é o poder do\Nescudo de lavagem cerebral?
+Dialogue: 0,0:14:47.74,0:14:50.86,main,N,0000,0000,0000,,Enquanto vocês estavam\Nbrincando de Herói,
+Dialogue: 0,0:14:50.86,0:14:54.46,main,N,0000,0000,0000,,nós estávamos lutando e\Nadquirindo habilidades.
+Dialogue: 0,0:14:54.46,0:14:55.70,main,Mot,0000,0000,0000,,Mentira!
+Dialogue: 0,0:14:55.70,0:14:58.67,main,Mot,0000,0000,0000,,Você acha que aceitarei uma\Nexplicação tosca dessas?!
+Dialogue: 0,0:14:58.93,0:15:00.62,main,N,0000,0000,0000,,É a verdade.
+Dialogue: 0,0:15:01.75,0:15:05.58,main,N,0000,0000,0000,,Fizemos o que precisávamos,\Nnão importa se era tosco ou trivial.
+Dialogue: 0,0:15:05.58,0:15:07.55,main,N,0000,0000,0000,,E é por isso que você perdeu.
+Dialogue: 0,0:15:08.97,0:15:12.14,main,N,0000,0000,0000,,Chega disso, Motoyasu.\NOuça o que tenho a dizer.
+Dialogue: 0,0:15:13.22,0:15:14.56,main,Mot,0000,0000,0000,,Mesmo assim...
+Dialogue: 0,0:15:15.14,0:15:19.64,main,Mot,0000,0000,0000,,Mesmo assim, preciso vingar Itsuki e Ren.
+Dialogue: 0,0:15:19.64,0:15:23.23,main,Mot,0000,0000,0000,,Se eu perder aqui, nem a princesa\NMelty, Raphtalia-chan, e Filo-chan
+Dialogue: 0,0:15:24.65,0:15:27.69,main,Mot,0000,0000,0000,,ficarão livres do Diabo de Escudo!
+Dialogue: 0,0:15:27.69,0:15:30.15,main,Mot,0000,0000,0000,,Jamais aceitarei isso!
+Dialogue: 0,0:15:30.15,0:15:33.91,main,Mot,0000,0000,0000,,Porque eu sou o Herói de Lança!
+Dialogue: 0,0:15:34.23,0:15:36.86,main,Myne,0000,0000,0000,,Esse é o Motoyasu-sama!
+Dialogue: 0,0:15:37.24,0:15:42.50,main,Myne,0000,0000,0000,,Vamos, traga a cabeça do Diabo\Nde Escudo e minha irmã Melty!
+Dialogue: 0,0:15:45.25,0:15:50.26,italics,N,0000,0000,0000,,Como posso convencer um cara\Ndesses que tem complexo de herói?
+Dialogue: 0,0:15:51.01,0:15:52.05,main,Mel,0000,0000,0000,,Filo-chan?
+Dialogue: 0,0:15:54.64,0:15:55.77,main,R,0000,0000,0000,,Que estranho.
+Dialogue: 0,0:15:56.35,0:15:58.97,main,R,0000,0000,0000,,Tinham tantos cavaleiros\Nantes, mas nenhum agora.
+Dialogue: 0,0:16:12.78,0:16:14.57,main,N,0000,0000,0000,,Filo, o que vai fazer?
+Dialogue: 0,0:16:14.57,0:16:16.46,main,F,0000,0000,0000,,Mestre, o escudo!
+Dialogue: 0,0:16:16.46,0:16:18.62,main,F,0000,0000,0000,,Use aquele escudo preto!
+Dialogue: 0,0:16:18.62,0:16:22.46,main,F,0000,0000,0000,,E ponha um monte de coisa\Nem cima, se não já era!
+Dialogue: 0,0:16:22.46,0:16:23.42,main,R,0000,0000,0000,,Do que tá falando...
+Dialogue: 0,0:16:23.62,0:16:25.78,main,F,0000,0000,0000,,Vamos, agora!
+Dialogue: 0,0:16:28.97,0:16:30.80,main,N,0000,0000,0000,,Prisão de Escudo!
+Dialogue: 0,0:16:34.39,0:16:35.63,main,F,0000,0000,0000,,Mais!
+Dialogue: 0,0:16:36.22,0:16:37.85,main,F,0000,0000,0000,,Mais em cima!
+Dialogue: 0,0:16:37.85,0:16:39.60,main,N,0000,0000,0000,,Escudo de Ataque Aéreo!
+Dialogue: 0,0:16:40.18,0:16:42.10,main,N,0000,0000,0000,,Segundo Escudo!
+Dialogue: 0,0:16:44.40,0:16:46.77,main,Myne,0000,0000,0000,,Que palhaçada é essa?
+Dialogue: 0,0:16:47.11,0:16:48.48,main,Mel,0000,0000,0000,,Cala boca, irmã!
+Dialogue: 0,0:16:48.86,0:16:49.94,main,F,0000,0000,0000,,Lá vem!
+Dialogue: 0,0:17:57.97,0:17:59.18,main,R,0000,0000,0000,,Naofumi-sama...
+Dialogue: 0,0:18:00.35,0:18:01.72,main,N,0000,0000,0000,,E a Filo e Melty?
+Dialogue: 0,0:18:02.14,0:18:03.27,main,Mel,0000,0000,0000,,Estamos bem.
+Dialogue: 0,0:18:03.81,0:18:04.85,main,Mot,0000,0000,0000,,O quê?
+Dialogue: 0,0:18:06.39,0:18:08.68,main,Mot,0000,0000,0000,,O que aconteceu, Myne?
+Dialogue: 0,0:18:09.31,0:18:11.41,main,Myne,0000,0000,0000,,E-Esse poder...
+Dialogue: 0,0:18:12.27,0:18:13.61,main,Myne,0000,0000,0000,,Não me diga que...
+Dialogue: 0,0:18:21.58,0:18:23.87,main,Pope,0000,0000,0000,,Nossa, mas que incrível.
+Dialogue: 0,0:18:25.08,0:18:29.75,main,Pope,0000,0000,0000,,Você recebe o Julgamento, um ritual mágico\Nde alta classe com multi-conjuradores,
+Dialogue: 0,0:18:30.28,0:18:32.63,main,Pope,0000,0000,0000,,e ainda permanece de pé?
+Dialogue: 0,0:18:34.30,0:18:37.68,main,Pope,0000,0000,0000,,Não esperaria menos do Diabo de Escudo.
+Dialogue: 0,0:18:39.84,0:18:41.55,main,Mel,0000,0000,0000,,O papa?
+Dialogue: 0,0:18:42.60,0:18:45.72,main,N,0000,0000,0000,,Você é o cara que estava\Nna catedral da capital!
+Dialogue: 0,0:18:45.72,0:18:48.81,main,Pope,0000,0000,0000,,Oh? Você se lembra de mim?
+Dialogue: 0,0:18:48.81,0:18:52.23,main,Pope,0000,0000,0000,,Então você deve estar\Nciente de seu pecado.
+Dialogue: 0,0:18:52.23,0:18:53.69,main,N,0000,0000,0000,,Meu pecado?
+Dialogue: 0,0:18:54.02,0:19:00.45,main,Pope,0000,0000,0000,,Você não só não mostrou gratidão pela\Nágua benta que Deus lhe concedeu,
+Dialogue: 0,0:19:00.45,0:19:04.95,main,Pope,0000,0000,0000,,como enganou o povo e\Nos colocou contra o país.
+Dialogue: 0,0:19:04.95,0:19:06.16,main,Pope,0000,0000,0000,,Logo,
+Dialogue: 0,0:19:06.50,0:19:12.29,main,Pope,0000,0000,0000,,eu devo purificar todos\Nvocês, em nome de Deus.
+Dialogue: 0,0:19:13.38,0:19:15.13,main,Myne,0000,0000,0000,,Papa Balmus!
+Dialogue: 0,0:19:15.13,0:19:17.63,main,Myne,0000,0000,0000,,Você tem ideia do que acabou de fazer?!
+Dialogue: 0,0:19:17.63,0:19:22.09,main,Myne,0000,0000,0000,,Você quase matou o Herói\Nde Lança e a próxima rainha!
+Dialogue: 0,0:19:22.09,0:19:27.56,main,Pope,0000,0000,0000,,O Herói de Lança e a próxima rainha\Nforam mortos pelo Diabo de Escudo.
+Dialogue: 0,0:19:27.56,0:19:30.06,main,Pope,0000,0000,0000,,Ou era assim que seria a história.
+Dialogue: 0,0:19:30.35,0:19:34.11,main,Pope,0000,0000,0000,,Em outras palavras, vocês\Nsão cadáveres andantes.
+Dialogue: 0,0:19:34.11,0:19:35.40,main,Mot,0000,0000,0000,,O quê?
+Dialogue: 0,0:19:35.40,0:19:38.04,main,Mot,0000,0000,0000,,Myne, o que ele tá falando?
+Dialogue: 0,0:19:38.36,0:19:42.74,main,Pope,0000,0000,0000,,E se cadáveres andantes\Nvirarem cadáveres de verdade,
+Dialogue: 0,0:19:42.74,0:19:45.28,main,Pope,0000,0000,0000,,não haverá problema algum.
+Dialogue: 0,0:19:45.28,0:19:49.01,main,Pope,0000,0000,0000,,É o desejo de Deus.
+Dialogue: 0,0:19:49.01,0:19:50.90,main,R,0000,0000,0000,,Mas que sem noção!
+Dialogue: 0,0:19:51.50,0:19:53.38,main,Mel,0000,0000,0000,,Que lógica absurda.
+Dialogue: 0,0:19:53.88,0:19:55.42,main,Mel,0000,0000,0000,,Isso me lembra alguém.
+Dialogue: 0,0:19:56.05,0:19:58.55,main,Pope,0000,0000,0000,,Oh, mas fique tranquila.
+Dialogue: 0,0:19:58.55,0:20:02.13,main,Pope,0000,0000,0000,,Já planejamos um sistema governamental\Nque tomará o lugar da família real.
+Dialogue: 0,0:20:02.13,0:20:02.96,main,Myne,0000,0000,0000,,O quê—
+Dialogue: 0,0:20:03.47,0:20:05.05,main,Myne,0000,0000,0000,,Que ridículo!
+Dialogue: 0,0:20:05.48,0:20:09.13,main,Myne,0000,0000,0000,,Ninguém além de nós\Npode governar este país!
+Dialogue: 0,0:20:09.13,0:20:12.85,main,Myne,0000,0000,0000,,Uma realeza abusa de seu\Npoder e maltrata a igreja,
+Dialogue: 0,0:20:12.85,0:20:15.89,main,Myne,0000,0000,0000,,os apóstolos de Deus?
+Dialogue: 0,0:20:16.19,0:20:18.90,main,Myne,0000,0000,0000,,Nem o país e nem o povo\Nprecisam dessas blasfêmias.
+Dialogue: 0,0:20:19.90,0:20:23.10,main,Myne,0000,0000,0000,,Diria que são uma praga.
+Dialogue: 0,0:20:23.57,0:20:26.20,main,Myne,0000,0000,0000,,E o mesmo vale para os Heróis.
+Dialogue: 0,0:20:26.20,0:20:32.71,main,Myne,0000,0000,0000,,Nós adoramos aqueles que salvam\Nas pessoas e o mundo das Ondas.
+Dialogue: 0,0:20:32.71,0:20:33.79,main,Myne,0000,0000,0000,,Mas...
+Dialogue: 0,0:20:34.17,0:20:38.13,main,Myne,0000,0000,0000,,O Herói de Escudo soltou o\Nmonstro selado no mundo,
+Dialogue: 0,0:20:38.13,0:20:40.75,main,Myne,0000,0000,0000,,o Herói de Espada trouxe uma epidemia,
+Dialogue: 0,0:20:41.22,0:20:44.34,main,Myne,0000,0000,0000,,e o Herói de Arco tentou se\Nesconder e fugir de seus deveres.
+Dialogue: 0,0:20:45.59,0:20:51.97,main,Myne,0000,0000,0000,,Heróis que prejudicam o país e abalam\Nas crenças do povo são farsantes.
+Dialogue: 0,0:20:51.97,0:20:56.90,main,Mot,0000,0000,0000,,Eu... Eu fiz isso porque\Nachei que ajudaria o mundo.
+Dialogue: 0,0:20:57.23,0:20:59.19,main,Mot,0000,0000,0000,,Ren e Itsuki também.
+Dialogue: 0,0:20:59.19,0:21:01.40,main,Mot,0000,0000,0000,,Está chamando a gente de farsante?
+Dialogue: 0,0:21:02.15,0:21:05.11,main,Pope,0000,0000,0000,,Essa tolice é a maior prova.
+Dialogue: 0,0:21:05.11,0:21:10.12,main,Pope,0000,0000,0000,,Eles também começaram a\Ninvestigar o que não deveriam.
+Dialogue: 0,0:21:10.12,0:21:11.29,main,N,0000,0000,0000,,Investigar?
+Dialogue: 0,0:21:11.29,0:21:15.62,main,Pope,0000,0000,0000,,É por isso que o julgamento\Ndivino caiu sobre eles.
+Dialogue: 0,0:21:16.08,0:21:17.96,main,Mot,0000,0000,0000,,Julgamento divino?
+Dialogue: 0,0:21:17.96,0:21:22.46,main,Mot,0000,0000,0000,,E-Espere aí! Não foi o\NNaofumi que os matou?
+Dialogue: 0,0:21:27.24,0:21:30.62,main,Pope,0000,0000,0000,,Foi uma divertida farsa, mas já chega.
+Dialogue: 0,0:21:35.60,0:21:37.72,main,Pope,0000,0000,0000,,Pelo falso Herói de Lança
+Dialogue: 0,0:21:37.72,0:21:39.40,main,Pope,0000,0000,0000,,e pelo Diabo de Escudo,
+Dialogue: 0,0:21:39.40,0:21:43.02,main,Pope,0000,0000,0000,,apegados desesperadamente pela vida,
+Dialogue: 0,0:21:43.02,0:21:45.40,main,Pope,0000,0000,0000,,deixe que aconteça o Julgamento Divino.
+Dialogue: 0,0:21:47.05,0:21:48.36,main,Pope,0000,0000,0000,,E...
+Dialogue: 0,0:21:49.45,0:21:52.33,main,Pope,0000,0000,0000,,Por este país, que haja a ordem virtuosa!
+Dialogue: 0,0:21:56.43,0:21:58.00,main,Mel,0000,0000,0000,,Cuidado, Naofumi!
+Dialogue: 0,0:21:58.40,0:21:59.80,main,Mel,0000,0000,0000,,Aquela espada...
+Dialogue: 0,0:23:36.27,0:23:40.01,sign_81788_789_Walking_Over_Cor,Title,0000,0000,0000,,{\fad(356,1)}Os Quatro Heróis Cardinais
+

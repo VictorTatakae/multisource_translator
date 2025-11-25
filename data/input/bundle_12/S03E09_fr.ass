@@ -1,0 +1,238 @@
+[Script Info]
+Title: [Erai-raws] Français (France)
+ScaledBorderAndShadow: yes
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,1,2,0002,0002,0025,1
+Style: Italique,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1,1,2,0002,0002,0025,1
+Style: TiretsDefault,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,1,1,0020,0002,0025,1
+Style: TiretsItalique,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1,1,1,0020,0002,0025,1
+Style: Sign,Arial,18,&H00FFFFFF,&H000000FF,&H00292929,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,0010,0010,0030,1
+Style: Titre,Times New Roman,16,&H00FFFFFF,&H000000FF,&H00232326,&H00000000,0,0,0,0,100,100,0,0,1,1,0,8,0010,0010,0030,1
+Style: TitreS,Times New Roman,26,&H00712B7A,&H000000FF,&H00CDC7D2,&H00000000,-1,0,0,0,100,100,0,0,1,1,1,8,0090,0090,0060,1
+Style: SignNoteS,Lucida Console,15,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0002,0002,0045,1
+Style: SignNote,Arial,18,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0002,0002,0025,1
+Style: TitreN,Times New Roman,19,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0002,0002,0110,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:24.74,0:00:27.25,Default,Naofumi,0000,0000,0000,,Une autre attaque me sera fatale !
+Dialogue: 0,0:00:30.96,0:00:32.04,Default,Atla,0000,0000,0000,,Hors de question !
+Dialogue: 0,0:00:38.40,0:00:39.10,Default,Fohl,0000,0000,0000,,Atla !
+Dialogue: 0,0:00:49.86,0:00:50.73,Default,Naofumi,0000,0000,0000,,Atla !
+Dialogue: 0,0:00:53.66,0:00:55.09,Default,Fohl,0000,0000,0000,,Atla !
+Dialogue: 0,0:00:55.46,0:00:56.99,Default,Raphtalia,0000,0000,0000,,Naofumi !
+Dialogue: 0,0:01:07.47,0:01:08.48,Default,Naofumi,0000,0000,0000,,Atla !
+Dialogue: 0,0:01:17.43,0:01:26.23,TitreS,sign,0000,0000,0000,,{\bord0\c&H623CE1&\pos(320,17)}The Rising of the Shield Hero
+Dialogue: 0,0:02:41.01,0:02:45.31,Titre,sign,0000,0000,0000,,{\an4\blur2\fad(530,750)\pos(463,301)}ÉPISODE 9\NDRAGON DÉMONIAQUE
+Dialogue: 0,0:02:41.01,0:02:45.31,Titre,sign,0000,0000,0000,,{\an4\bord0\fad(530,750)\pos(463,301)}ÉPISODE 9\NDRAGON DÉMONIAQUE
+Dialogue: 0,0:02:46.92,0:02:48.89,Default,Éclair,0000,0000,0000,,Vous ne savez pas nager ?
+Dialogue: 0,0:02:49.74,0:02:51.10,Default,Ren,0000,0000,0000,,C’est pas mon fort, non.
+Dialogue: 0,0:02:53.02,0:02:55.24,Default,Sadina,0000,0000,0000,,Pardon. Ça te fait mal ?
+Dialogue: 0,0:02:55.37,0:02:57.13,Default,Atla,0000,0000,0000,,Non, ça peut aller.
+Dialogue: 0,0:02:57.26,0:02:58.57,Default,Fohl,0000,0000,0000,,Aïe !
+Dialogue: 0,0:02:58.92,0:03:00.98,Default,Melty,0000,0000,0000,,Tu n’as rien ! Prends sur toi !
+Dialogue: 0,0:03:05.28,0:03:06.52,Default,Raphtalia,0000,0000,0000,,Naofumi,
+Dialogue: 0,0:03:07.49,0:03:08.50,Default,Raphtalia,0000,0000,0000,,où est Filo ?
+Dialogue: 0,0:03:08.63,0:03:12.23,Default,Naofumi,0000,0000,0000,,Elle est vivante,\Nmais elle perd des niveaux.
+Dialogue: 0,0:03:12.36,0:03:15.88,Default,Raphtalia,0000,0000,0000,,Ce qui signifie que Gaelion…\Nenfin, le dragon démoniaque aussi…
+Dialogue: 0,0:03:16.19,0:03:18.12,Default,Naofumi,0000,0000,0000,,Oui, tu as tout compris.
+Dialogue: 0,0:03:18.26,0:03:21.93,Default,Naofumi,0000,0000,0000,,À ce train-là,\Nil aura fusionné avec elle à l’aube.
+Dialogue: 0,0:03:22.44,0:03:25.47,Italique,Naofumi,0000,0000,0000,,Actuellement,\Nla seule chose efficace,
+Dialogue: 0,0:03:25.60,0:03:28.07,Italique,Naofumi,0000,0000,0000,,c’est le perce-armure d’Atla.
+Dialogue: 0,0:03:34.82,0:03:36.13,Default,Wyndia,0000,0000,0000,,Et ta blessure ?
+Dialogue: 0,0:03:36.44,0:03:38.44,Default,Atla,0000,0000,0000,,Ça va beaucoup mieux.
+Dialogue: 0,0:03:38.76,0:03:39.82,Default,Wyndia,0000,0000,0000,,Tant mieux !
+Dialogue: 0,0:03:40.30,0:03:43.80,Default,Atla,0000,0000,0000,,Wyndia,\Nj’ai une question à te poser.
+Dialogue: 0,0:03:43.94,0:03:44.78,Default,Wyndia,0000,0000,0000,,Laquelle ?
+Dialogue: 0,0:03:45.38,0:03:46.62,Default,Atla,0000,0000,0000,,Ce dragon,
+Dialogue: 0,0:03:46.91,0:03:49.87,Default,Atla,0000,0000,0000,,est-ce que c’est vraiment ton père ?
+Dialogue: 0,0:03:52.20,0:03:55.13,Default,Wyndia,0000,0000,0000,,Oui, c’est bel et bien mon père.
+Dialogue: 0,0:04:22.97,0:04:26.07,Italique,Wyndia papa,0000,0000,0000,,Tu veux bien protéger ma fille ?
+Dialogue: 0,0:04:34.12,0:04:35.20,Italique,Wyndia papa,0000,0000,0000,,Je compte sur toi.
+Dialogue: 0,0:04:35.46,0:04:38.62,Italique,Wyndia papa,0000,0000,0000,,Cette petite s’appelle Wyndia.
+Dialogue: 0,0:05:59.28,0:06:01.45,Italique,Wyndia,0000,0000,0000,,C’est un régal, hein, papa ?
+Dialogue: 0,0:06:10.64,0:06:12.43,Italique,Wyndia,0000,0000,0000,,Elle est à l’envers ?
+Dialogue: 0,0:06:16.40,0:06:19.60,Italique,Wyndia,0000,0000,0000,,Papa ?\NQu’est-ce qui te prend ? Calme-toi !
+Dialogue: 0,0:06:19.99,0:06:23.00,Italique,Wyndia,0000,0000,0000,,Papa ! Papa !
+Dialogue: 0,0:06:23.90,0:06:25.78,Default,Wyndia,0000,0000,0000,,Mais oui, son écaille !
+Dialogue: 0,0:06:27.44,0:06:29.08,Default,Wyndia,0000,0000,0000,,L’écaille inversée du dragon…
+Dialogue: 0,0:06:29.20,0:06:30.50,Default,Atla,0000,0000,0000,,Wyndia ?
+Dialogue: 0,0:06:30.74,0:06:32.70,Default,Wyndia,0000,0000,0000,,Je préviens le héros au bouclier !
+Dialogue: 0,0:06:34.30,0:06:36.66,Default,Naofumi,0000,0000,0000,,Cet endroit est assez éloigné\Ndu village.
+Dialogue: 0,0:06:36.80,0:06:40.08,Default,Naofumi,0000,0000,0000,,On pourra attaquer le dragon\Ndepuis le ciel.
+Dialogue: 0,0:06:40.56,0:06:43.83,Default,Sadina,0000,0000,0000,,Le pouvoir des veines du dragon\Nest intense, ici.
+Dialogue: 0,0:06:43.97,0:06:46.16,Default,Sadina,0000,0000,0000,,On aura la bénédiction du sol.
+Dialogue: 0,0:06:46.32,0:06:48.58,Default,Ren,0000,0000,0000,,OK, on veut l’affronter ici,
+Dialogue: 0,0:06:48.78,0:06:50.92,Default,Ren,0000,0000,0000,,mais comment on fait\Npour l’attirer ?
+Dialogue: 0,0:06:51.48,0:06:53.39,Default,Naofumi,0000,0000,0000,,Grâce à mon bouclier de la colère.
+Dialogue: 0,0:06:54.36,0:06:57.06,Default,Melty,0000,0000,0000,,Nous devons absolument sauver Filo.
+Dialogue: 0,0:06:57.36,0:07:00.19,Default,Sadina,0000,0000,0000,,C’est décidé !\NMaintenant, on doit se préparer !
+Dialogue: 0,0:07:00.33,0:07:04.54,Default,Melty,0000,0000,0000,,J’ai déployé plein d’eau de mana\Net de potions dans la forêt.
+Dialogue: 0,0:07:04.68,0:07:07.40,Default,Éclair,0000,0000,0000,,Profitons-en\Npour vérifier nos équipements.
+Dialogue: 0,0:07:07.53,0:07:08.82,Default,Ren,0000,0000,0000,,On a un plan ?
+Dialogue: 0,0:07:09.01,0:07:10.12,Default,Naofumi,0000,0000,0000,,À ce propos…
+Dialogue: 0,0:07:10.26,0:07:11.74,Default,Wyndia,0000,0000,0000,,Héros au bouclier !
+Dialogue: 0,0:07:15.37,0:07:19.58,Default,Wyndia,0000,0000,0000,,Écoutez-moi ! J’ai trouvé\Nle point faible du dragon démoniaque !
+Dialogue: 0,0:07:23.30,0:07:24.50,Default,Naofumi,0000,0000,0000,,Une écaille inversée ?
+Dialogue: 0,0:07:24.92,0:07:25.76,Default,Wyndia,0000,0000,0000,,Oui.
+Dialogue: 0,0:07:25.88,0:07:29.48,Default,Wyndia,0000,0000,0000,,Une des écailles sur sa poitrine\Nest à l’envers.
+Dialogue: 0,0:07:29.71,0:07:33.11,Default,Wyndia,0000,0000,0000,,Je pense\Nque c’est le point faible des dragons.
+Dialogue: 0,0:07:33.25,0:07:35.85,Default,Ren,0000,0000,0000,,On fait quoi,\Ns’il s’échappe dans les airs ?
+Dialogue: 0,0:07:36.11,0:07:38.62,Default,Naofumi,0000,0000,0000,,Je l’appâterai\Npour qu’il reste au sol.
+Dialogue: 0,0:07:38.77,0:07:41.80,Default,Naofumi,0000,0000,0000,,Vous pouvez bloquer ses mouvements,\Nentre-temps ?
+Dialogue: 0,0:07:41.94,0:07:44.90,Default,Sadina,0000,0000,0000,,Oui ! J’ai un sort à l’unisson\Nparfait pour ça !
+Dialogue: 0,0:07:45.02,0:07:49.09,Default,Sadina,0000,0000,0000,,Il faut que Wyndia et Melty\Nm’aident à le lancer.
+Dialogue: 0,0:07:50.38,0:07:52.11,Default,Sadina,0000,0000,0000,,Je compte sur vous !
+Dialogue: 0,0:07:52.40,0:07:54.66,Default,Melty,0000,0000,0000,,Très bien, j’en suis !
+Dialogue: 0,0:07:54.85,0:07:56.37,Default,Wyndia,0000,0000,0000,,Je vais tout donner !
+Dialogue: 0,0:07:56.59,0:08:01.06,Default,Naofumi,0000,0000,0000,,Raphtalia, Éclair, attaquez-le\Npour l’épuiser et percer ses défenses.
+Dialogue: 0,0:08:01.20,0:08:04.39,Default,Naofumi,0000,0000,0000,,Ren et Sadina,\Nvous trancherez son écaille.
+Dialogue: 0,0:08:04.66,0:08:06.79,Default,Naofumi,0000,0000,0000,,On doit tout miser sur ce plan.
+Dialogue: 0,0:08:14.45,0:08:15.72,Default,Fohl,0000,0000,0000,,Ça va aller ?
+Dialogue: 0,0:08:15.86,0:08:16.87,Default,Wyndia,0000,0000,0000,,Pour quoi ?
+Dialogue: 0,0:08:17.16,0:08:21.53,Default,Fohl,0000,0000,0000,,L’ennemi qu’on va affronter,\Nc’est ton père, non ?
+Dialogue: 0,0:08:21.79,0:08:24.51,Default,Wyndia,0000,0000,0000,,Oui,\Nmais ne t’en fais pas pour moi.
+Dialogue: 0,0:08:25.32,0:08:29.70,Default,Wyndia,0000,0000,0000,,Je suis revenue ici\Npour lui faire mes adieux.
+Dialogue: 0,0:08:31.64,0:08:33.75,Default,Fohl,0000,0000,0000,,Tu es drôlement forte.
+Dialogue: 0,0:08:34.51,0:08:35.76,Default,Fohl,0000,0000,0000,,Ton père…
+Dialogue: 0,0:08:36.67,0:08:39.49,Default,Sadina,0000,0000,0000,,Je vous jure !\NVous êtes si courageux !
+Dialogue: 0,0:08:39.75,0:08:41.73,Default,Wyndia,0000,0000,0000,,Tu bois avant un combat ?
+Dialogue: 0,0:08:41.86,0:08:43.87,Default,Sadina,0000,0000,0000,,C’est l’occasion idéale !
+Dialogue: 0,0:08:44.66,0:08:46.08,Default,Sadina,0000,0000,0000,,N’ayez crainte,
+Dialogue: 0,0:08:46.34,0:08:49.47,Default,Sadina,0000,0000,0000,,je me charge de vous protéger,\Ntous les deux.
+Dialogue: 0,0:08:50.34,0:08:53.21,Default,Sadina,0000,0000,0000,,Parce que vous êtes à croquer !
+Dialogue: 0,0:08:53.35,0:08:54.62,Default,Fohl,0000,0000,0000,,Tu empestes l’alcool !
+Dialogue: 0,0:08:54.74,0:08:57.01,Default,Wyndia,0000,0000,0000,,Tu pourras te battre, même ivre ?
+Dialogue: 0,0:08:57.88,0:09:02.28,Default,Sadina,0000,0000,0000,,Un peu, mon neveu !\NÇa me rend même plus forte !
+Dialogue: 0,0:09:07.43,0:09:10.67,Default,Melty,0000,0000,0000,,Donne-moi la force\Nde dépasser l’obstacle devant moi !
+Dialogue: 0,0:09:12.69,0:09:13.89,Default,Melty,0000,0000,0000,,Filo…
+Dialogue: 0,0:09:25.40,0:09:26.90,Default,Naofumi,0000,0000,0000,,Va te cacher avec Fohl et…
+Dialogue: 0,0:09:27.03,0:09:29.16,Default,Atla,0000,0000,0000,,Naofumi, je viens avec toi !
+Dialogue: 0,0:09:29.30,0:09:30.63,TiretsDefault,Naofumi/Atla,0286,0000,0000,,– Non.\N– Mais…
+Dialogue: 0,0:09:30.85,0:09:35.22,Default,Naofumi,0000,0000,0000,,Ton pouvoir nous servira\Nuniquement en dernier recours.
+Dialogue: 0,0:09:35.36,0:09:37.22,Default,Naofumi,0000,0000,0000,,Tu dois rester notre atout.
+Dialogue: 0,0:09:37.40,0:09:38.72,Default,Atla,0000,0000,0000,,Votre atout ?
+Dialogue: 0,0:09:38.88,0:09:41.42,Default,Atla,0000,0000,0000,,D’accord !\NJe saurai me montrer utile !
+Dialogue: 0,0:09:41.60,0:09:45.40,Default,Atla,0000,0000,0000,,Fohl ! Je suis votre atout, Fohl !
+Dialogue: 0,0:09:45.94,0:09:49.28,Italique,Naofumi,0000,0000,0000,,Je sais pas combien de fois\Nelle pourra l’utiliser.
+Dialogue: 0,0:09:49.41,0:09:52.06,Italique,Naofumi,0000,0000,0000,,Ça passe ou ça casse.\NJe peux pas compter dessus.
+Dialogue: 0,0:09:52.64,0:09:54.57,Italique,Naofumi,0000,0000,0000,,Le lever du soleil sera décisif.
+Dialogue: 0,0:09:54.94,0:09:56.54,Default,Naofumi,0000,0000,0000,,En avant, Raph.
+Dialogue: 0,0:09:58.74,0:10:01.49,Default,Naofumi,0000,0000,0000,,Viens à moi, bouclier de la colère !
+Dialogue: 0,0:10:32.74,0:10:33.52,Default,Naofumi,0000,0000,0000,,Bouge pas !
+Dialogue: 0,0:10:34.74,0:10:35.91,Default,Naofumi,0000,0000,0000,,Je vais bien.
+Dialogue: 0,0:10:40.00,0:10:41.18,Default,Naofumi,0000,0000,0000,,Le voilà.
+Dialogue: 0,0:10:45.02,0:10:48.37,Default,Sadina/Melty/Wyndia,0000,0000,0000,,Veines du dragon,\Nentendez notre prière.
+Dialogue: 0,0:10:48.69,0:10:51.22,Default,Sadina/Melty/Wyndia,0000,0000,0000,,Source du pouvoir, nous t’ordonnons
+Dialogue: 0,0:10:51.35,0:10:53.29,Default,Sadina/Melty/Wyndia,0000,0000,0000,,de déchiffrer les lois de la nature
+Dialogue: 0,0:10:53.51,0:10:56.68,Default,Sadina/Melty/Wyndia,0000,0000,0000,,et de retirer les obstacles\Nqui se dressent devant nous !
+Dialogue: 0,0:10:57.86,0:11:00.59,Default,Dragon démoniaque,0000,0000,0000,,Sois mon sacrifice,\Nhéros au bouclier.
+Dialogue: 0,0:11:00.72,0:11:04.96,Default,Dragon démoniaque,0000,0000,0000,,Si tu acceptes, je me charge\Nde te venger à ta place.
+Dialogue: 0,0:11:05.09,0:11:07.06,Default,Dragon démoniaque,0000,0000,0000,,Les humains t’ont persécuté.
+Dialogue: 0,0:11:07.82,0:11:09.06,Default,Naofumi,0000,0000,0000,,La bonne blague.
+Dialogue: 0,0:11:10.12,0:11:13.31,Default,Sadina/Melty/Wyndia,0000,0000,0000,,Sort à l’unisson ! Océan !
+Dialogue: 0,0:11:27.58,0:11:28.95,Default,Sadina,0000,0000,0000,,Fureur du dragon !
+Dialogue: 0,0:11:32.74,0:11:35.50,Default,Sadina,0000,0000,0000,,Ce n’est pas fini ! Attaque d’orque !
+Dialogue: 0,0:11:43.46,0:11:46.35,Default,Wyndia,0000,0000,0000,,Mince ! À deux,\Non ne maintient pas la barrière !
+Dialogue: 0,0:11:46.60,0:11:49.77,Default,Melty,0000,0000,0000,,On se plaindra plus tard !\NOn doit recommencer !
+Dialogue: 0,0:11:50.20,0:11:51.16,Default,Wyndia,0000,0000,0000,,Oui !
+Dialogue: 0,0:11:53.80,0:11:55.23,Default,Naofumi,0000,0000,0000,,Éclair, maintenant !
+Dialogue: 0,0:11:56.51,0:11:58.11,Default,Éclair,0000,0000,0000,,Attaques multiples !
+Dialogue: 0,0:11:58.78,0:12:01.28,Italique,Naofumi,0000,0000,0000,,S’il se défend, on perce son armure.
+Dialogue: 0,0:12:01.43,0:12:04.37,Italique,Naofumi,0000,0000,0000,,Sinon, on l’assaille d’attaques\Nde type feu.
+Dialogue: 0,0:12:06.24,0:12:07.34,Default,Naofumi,0000,0000,0000,,Ça peut le faire.
+Dialogue: 0,0:12:09.17,0:12:10.37,Default,Naofumi,0000,0000,0000,,Bouclier-étoile filante !
+Dialogue: 0,0:12:22.74,0:12:23.63,Default,Naofumi,0000,0000,0000,,Raphtalia !
+Dialogue: 0,0:12:25.54,0:12:27.30,Default,Raphtalia,0000,0000,0000,,Lame briseuse de défense !
+Dialogue: 0,0:12:52.01,0:12:54.07,Default,Raphtalia,0000,0000,0000,,Naofumi…
+Dialogue: 0,0:13:00.97,0:13:02.84,Default,Dragon démoniaque,0000,0000,0000,,Héros au bouclier,
+Dialogue: 0,0:13:02.98,0:13:06.50,Default,Dragon démoniaque,0000,0000,0000,,je vais graver dans ta chair\Nta stupidité !
+Dialogue: 0,0:13:14.60,0:13:18.52,Default,Melty/Wyndia,0000,0000,0000,,Purifiez ces terres\Net ces veines du dragon maudites !
+Dialogue: 0,0:13:24.06,0:13:24.90,Default,Atla,0000,0000,0000,,Pas encore.
+Dialogue: 0,0:13:25.34,0:13:27.66,Default,Atla,0000,0000,0000,,Encore… bien plus…
+Dialogue: 0,0:13:29.81,0:13:31.95,Italique,Fohl,0000,0000,0000,,Imaginons… et si…
+Dialogue: 0,0:13:32.90,0:13:35.08,Italique,Fohl,0000,0000,0000,,ce plan est un échec total ?
+Dialogue: 0,0:13:35.40,0:13:37.54,Italique,Atla,0000,0000,0000,,Si Naofumi nous l’ordonne,
+Dialogue: 0,0:13:37.70,0:13:41.09,Italique,Atla,0000,0000,0000,,nous, ses subalternes,\Non doit accomplir notre mission,
+Dialogue: 0,0:13:41.44,0:13:43.41,Italique,Atla,0000,0000,0000,,quitte à périr.
+Dialogue: 0,0:13:43.63,0:13:44.78,Italique,Fohl,0000,0000,0000,,Atla…
+Dialogue: 0,0:13:57.78,0:13:59.12,Italique,Atla,0000,0000,0000,,Impossible à percer !
+Dialogue: 0,0:14:06.10,0:14:07.32,Default,Atla,0000,0000,0000,,Fohl !
+Dialogue: 0,0:14:12.33,0:14:13.20,Default,Fohl,0000,0000,0000,,Atla !
+Dialogue: 0,0:14:13.61,0:14:15.13,Default,Atla,0000,0000,0000,,Fohl, vas-y !
+Dialogue: 0,0:14:17.16,0:14:20.29,Default,Fohl,0000,0000,0000,,Bon sang !
+Dialogue: 0,0:14:30.94,0:14:33.05,Italique,Atla,0000,0000,0000,,C’est ma dernière attaque.
+Dialogue: 0,0:14:33.55,0:14:35.70,Italique,Atla,0000,0000,0000,,Peu importe si j’y perds la vie.
+Dialogue: 0,0:14:35.88,0:14:39.40,Italique,Atla,0000,0000,0000,,J’éliminerai tous les obstacles\Nsur le chemin de Naofumi.
+Dialogue: 0,0:14:40.92,0:14:42.57,Default,Atla,0000,0000,0000,,Parce que je suis…
+Dialogue: 0,0:14:51.71,0:14:53.17,Default,Atla,0000,0000,0000,,le bouclier…
+Dialogue: 0,0:14:53.94,0:14:56.72,Default,Atla,0000,0000,0000,,de Naofumi !
+Dialogue: 0,0:15:16.86,0:15:18.18,Default,Naofumi,0000,0000,0000,,Beau travail.
+Dialogue: 0,0:15:19.15,0:15:20.07,Default,Atla,0000,0000,0000,,Merci.
+Dialogue: 0,0:15:26.01,0:15:27.19,Default,Ren,0000,0000,0000,,Les voilà !
+Dialogue: 0,0:15:41.34,0:15:42.39,Default,Melty/Raphtalia,0000,0000,0000,,Filo !
+Dialogue: 0,0:15:42.52,0:15:43.83,Default,Wyndia,0000,0000,0000,,Gaelion !
+Dialogue: 0,0:15:44.58,0:15:45.48,Default,Raphtalia,0000,0000,0000,,Filo !
+Dialogue: 0,0:15:45.73,0:15:49.27,Default,Melty,0000,0000,0000,,Filo, ouvre les yeux !\NJe t’en supplie !
+Dialogue: 0,0:15:52.82,0:15:56.26,Default,Filo,0000,0000,0000,,Mel… Raphtalia…
+Dialogue: 0,0:15:56.54,0:15:57.68,Default,Raphtalia,0000,0000,0000,,Filo…
+Dialogue: 0,0:15:57.90,0:15:59.72,Default,Melty,0000,0000,0000,,Tu es saine et sauve !
+Dialogue: 0,0:16:00.03,0:16:01.63,Default,Wyndia,0000,0000,0000,,Gaelion !
+Dialogue: 0,0:16:36.40,0:16:38.79,Italique,Wyndia,0000,0000,0000,,Allez ! Fonce, papa !
+Dialogue: 0,0:16:44.10,0:16:46.93,Italique,Wyndia,0000,0000,0000,,Bonne nuit, papa.
+Dialogue: 0,0:16:49.07,0:16:53.28,Default,Wyndia,0000,0000,0000,,Je suis si fière d’être ta fille,\Npapa !
+Dialogue: 0,0:17:06.35,0:17:09.10,Default,Sadina/Melty/Wyndia,0000,0000,0000,,Que l’eau limpide,\Nqui purifie la terre
+Dialogue: 0,0:17:09.22,0:17:13.05,Default,Sadina/Melty/Wyndia,0000,0000,0000,,maudite et remplie de haine,
+Dialogue: 0,0:17:13.22,0:17:16.05,Default,Sadina/Melty/Wyndia,0000,0000,0000,,devienne la force\Nqui sauve ce monde !
+Dialogue: 0,0:17:16.62,0:17:19.76,Default,Sadina/Melty/Wyndia,0000,0000,0000,,Veines du dragon,\Naccomplissez un miracle !
+Dialogue: 0,0:17:20.15,0:17:22.68,Default,Sadina/Melty/Wyndia,0000,0000,0000,,Erase Aqua Splash !
+Dialogue: 0,0:18:00.92,0:18:02.21,Default,Raphtalia,0000,0000,0000,,Tu n’iras nulle part !
+Dialogue: 0,0:18:02.35,0:18:05.93,Default,Naofumi,0000,0000,0000,,Bouclier aérien !\NDeuxième bouclier ! Troisième bouclier !
+Dialogue: 0,0:18:10.37,0:18:12.73,Default,Raphtalia,0000,0000,0000,,Coup instantané ! Brume linéaire !
+Dialogue: 0,0:18:28.87,0:18:30.98,Default,Fohl,0000,0000,0000,,Ça y est, c’est terminé ?
+Dialogue: 0,0:18:32.00,0:18:32.94,Default,Naofumi,0000,0000,0000,,Oui.
+Dialogue: 0,0:18:42.18,0:18:43.36,Default,Raphtalia,0000,0000,0000,,Naofumi !
+Dialogue: 0,0:18:48.85,0:18:52.90,Italique,Dragon démoniaque,0000,0000,0000,,La rage hantera toujours\Nun coin de ton cœur.
+Dialogue: 0,0:19:16.32,0:19:20.78,Default,Chef village,0000,0000,0000,,Ça alors ! On a de la chance\Nde vous avoir, héros au bouclier !
+Dialogue: 0,0:19:20.92,0:19:24.89,Default,Chef village,0000,0000,0000,,On a subi énormément de pertes,\Nà cause du héros à l’épée.
+Dialogue: 0,0:19:25.26,0:19:27.03,Default,Naofumi,0000,0000,0000,,Ne mettez pas tout sur son dos.
+Dialogue: 0,0:19:28.14,0:19:29.44,Default,Naofumi,0000,0000,0000,,Tout ceci est arrivé,
+Dialogue: 0,0:19:29.56,0:19:33.10,Default,Naofumi,0000,0000,0000,,car vous vous êtes servis de lui\Npour voler les trésors du dragon.
+Dialogue: 0,0:19:33.24,0:19:34.64,Default,Naofumi,0000,0000,0000,,C’est le retour de bâton.
+Dialogue: 0,0:19:46.54,0:19:47.76,Default,Ren,0000,0000,0000,,Je suis désolé.
+Dialogue: 0,0:19:49.14,0:19:52.20,Default,Ren,0000,0000,0000,,J’ai fait quelque chose\Nd’impardonnable.
+Dialogue: 0,0:19:53.84,0:19:55.21,Default,Wyndia,0000,0000,0000,,J’étais au courant.
+Dialogue: 0,0:19:56.70,0:20:00.88,Default,Wyndia,0000,0000,0000,,Je savais que les villageois\Nt’avaient manipulé,
+Dialogue: 0,0:20:01.08,0:20:03.34,Default,Wyndia,0000,0000,0000,,mais je n’arrivais pas\Nà te pardonner.
+Dialogue: 0,0:20:09.84,0:20:10.85,Default,Wyndia,0000,0000,0000,,Merci !
+Dialogue: 0,0:20:13.40,0:20:15.77,Default,Wyndia,0000,0000,0000,,Tu m’as sauvé la vie deux fois.
+Dialogue: 0,0:20:24.00,0:20:28.53,Italique,Gaelion,0000,0000,0000,,C’est plaisant de voir son enfant grandir,\Nhein, héros au bouclier ?
+Dialogue: 0,0:20:29.42,0:20:31.37,Default,Naofumi,0000,0000,0000,,Cette voix ! Me dis pas que…
+Dialogue: 0,0:20:31.90,0:20:33.83,Italique,Gaelion,0000,0000,0000,,Ce corps a pu éviter la mort
+Dialogue: 0,0:20:34.06,0:20:36.54,Italique,Gaelion,0000,0000,0000,,en recueillant mon esprit.
+Dialogue: 0,0:20:37.60,0:20:39.75,Default,Naofumi,0000,0000,0000,,Tu veux pas aller lui parler ?
+Dialogue: 0,0:20:40.46,0:20:43.51,Italique,Gaelion,0000,0000,0000,,Wyndia doit faire son deuil.
+Dialogue: 0,0:20:43.91,0:20:47.22,Italique,Gaelion,0000,0000,0000,,Pour son bien,\Nje te demande de garder le secret.
+Dialogue: 0,0:20:47.90,0:20:48.93,Default,Naofumi,0000,0000,0000,,Entendu.
+Dialogue: 0,0:20:53.07,0:20:55.90,Default,Filo,0000,0000,0000,,Rends les points d’expérience\Nque tu m’as volés !
+Dialogue: 0,0:20:59.72,0:21:03.04,Default,Filo,0000,0000,0000,,Rends-les-moi !\NAllez ! Ils sont à moi !
+Dialogue: 0,0:21:04.02,0:21:08.38,Italique,Naofumi,0000,0000,0000,,La malédiction de Filo a été levée\Nparce qu’on l’a sortie du dragon ?
+Dialogue: 0,0:21:11.11,0:21:13.76,Italique,Naofumi,0000,0000,0000,,Tout est bien qui finit bien,\Non dirait.
+Dialogue: 0,0:21:25.48,0:21:26.68,Default,Wyndia,0000,0000,0000,,Je viens aussi !
+Dialogue: 0,0:21:39.56,0:21:41.20,Default,Filo,0000,0000,0000,,Pas si vite !
+Dialogue: 0,0:21:41.89,0:21:46.26,Default,Filo,0000,0000,0000,,Je suis la seule\Nque mon maître a le droit de monter !
+Dialogue: 0,0:21:49.14,0:21:50.39,Default,Wyndia,0000,0000,0000,,Gaelion…
+Dialogue: 0,0:21:50.55,0:21:54.12,Default,Wyndia,0000,0000,0000,,deviens un magnifique dragon,\Ncomme mon père !
+Dialogue: 0,0:23:28.84,0:23:31.93,Default,credits,0000,0000,0000,,{\an8\fad(400,400)}Traduction : Marylou Leclerc\NAdaptation : Kiddo Maxx
+Dialogue: 0,0:23:31.93,0:23:35.01,Default,credits,0000,0000,0000,,{\an8\fad(400,0)}Repérage : Clément Hautavoine\NRelecture : Edmond H.
+Dialogue: 0,0:23:36.26,0:23:40.02,TitreN,sign,0000,0000,0000,,{\fad(200,0)}PERFECT = HIDE = JUSTICE
+

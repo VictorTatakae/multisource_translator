@@ -1,0 +1,30 @@
+[Script Info]
+Title: Français (France)
+Original Script: cr_fr  [http://www.crunchyroll.com/user/cr_fr]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,1,2,0002,0002,0025,1
+Style: Italique,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1,1,2,0002,0002,0025,1
+Style: Sign,Arial,18,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,8,0002,0002,0025,1
+Style: TiretsDefault,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,1,1,0020,0002,0025,1
+Style: TiretsItalique,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1,1,1,0020,0002,0025,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:23:50.74,0:23:54.64,Default,Crédits,0000,0000,0000,,{\fad(500,500)}Traduction, adaptation :\NKevin Stocker
+Dialogue: 0,0:23:54.64,0:23:58.54,Default,Crédits,0000,0000,0000,,{\fad(500,0)}Repérage : Elouan Tapounie\NRelecture : Ninon Masella
+Dialogue: 0,0:24:17.05,0:24:20.08,Sign,sign,0000,0000,0000,,{\fnTimes New Roman\bord0.2\blur2\an9\fs14\fad(0,0)\3c&HFFFFFF&\3a&HD7&\pos(602.067,316.754)}ÉPISODE 28 : NOS RETROUVAILLES EN DEVIENDRAIENT GÊNANTES
+Dialogue: 0,0:24:20.08,0:24:23.02,Sign,sign,0000,0000,0000,,{\fnTimes New Roman\bord0.2\blur2\an8\fs12.5\fad(0,0)\3c&HFFFFFF&\3a&HD7&\pos(320.031,193.004)\2c&H0000FF&\c&HFFFFFF&\1a&H23&}LE VOYAGE VERS ENDE CONTINUE

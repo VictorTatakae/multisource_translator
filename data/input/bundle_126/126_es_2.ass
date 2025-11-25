@@ -1,0 +1,360 @@
+[Script Info]
+ScaledBorderAndShadow: yes
+Title: Español (España)
+Original Script: crunchyroll_es  [http://www.crunchyroll.com/user/crunchyroll_es]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Gen_Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Gen_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Gen_Main_Up,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00090909,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Gen_Italics_top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Cart_A_Tre,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_C_Tre,Trebuchet MS,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_A_Tim,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_C_Tim,Times New Roman,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_A_Verd,Verdana,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,110,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_EpiTitle,Times New Roman,20,&H00FFFFFF,&H000000FF,&H32494949,&H00494949,0,0,0,0,100,100,0,0,1,0,0,6,0020,0020,0020,1
+Style: Cart_Serieslogo,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,10,0,1,0,0,8,0005,0005,0000,1
+Style: Cart_C_Verd,Verdana,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_EndCards,Times New Roman,20,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,8,0020,0020,0020,1
+Style: Cart_NextTitle,Times New Roman,20,&H00000000,&H000000FF,&H32494949,&H00494949,0,0,0,0,100,100,0,0,1,0,0,5,0020,0020,0020,1
+Style: Cart_Opening,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00494949,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+Style: Cart_Ending,Times New Roman,20,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:17.53,0:00:18.58,Gen_Main,FRIEREN,0000,0000,0000,,Flamme.
+Dialogue: 0,0:00:18.75,0:00:19.92,Gen_Main,FLAMME,0000,0000,0000,,Llámame maestra.
+Dialogue: 0,0:00:22.12,0:00:23.17,Gen_Main,FLAMME,0000,0000,0000,,¿Qué?
+Dialogue: 0,0:00:23.62,0:00:26.83,Gen_Main,FRIEREN,0000,0000,0000,,¿De verdad le parece rastrera, maestra?
+Dialogue: 0,0:00:28.67,0:00:32.72,Gen_Main,FLAMME,0000,0000,0000,,Frieren, ¿recuerdas\Nlas últimas palabras de Basalt?
+Dialogue: 0,0:00:34.43,0:00:35.63,Gen_Main,FRIEREN,0000,0000,0000,,No.
+Dialogue: 0,0:00:36.30,0:00:39.43,Gen_Main,FRIEREN,0000,0000,0000,,Utilizan las palabras\Npara engañar a los humanos.
+Dialogue: 0,0:00:39.97,0:00:41.18,Gen_Main,FLAMME,0000,0000,0000,,Exacto.
+Dialogue: 0,0:00:41.35,0:00:44.48,Gen_Main,FLAMME,0000,0000,0000,,No son más que bestias\Ncapaces de comunicarse.
+Dialogue: 0,0:00:44.89,0:00:48.81,Gen_Main,FLAMME,0000,0000,0000,,Esa es la naturaleza\Nde estas criaturas, los demonios.
+Dialogue: 0,0:00:50.57,0:00:55.95,Gen_Main,FLAMME,0000,0000,0000,,Recurren a trucos sucios,\Nasí que debemos jugar aún más sucio.
+Dialogue: 0,0:00:57.07,0:01:03.00,Gen_Main,FLAMME,0000,0000,0000,,Si así puedo exterminar a los demonios,\Nestoy dispuesta a cometer tal deshonor.
+Dialogue: 0,0:01:07.63,0:01:10.05,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}Un cuento de hadas parece,
+Dialogue: 0,0:01:10.22,0:01:12.47,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}mas la historia\Nha llegado a su desenlace.
+Dialogue: 0,0:01:12.64,0:01:15.39,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}Un solo camino es el que tomo
+Dialogue: 0,0:01:15.56,0:01:17.01,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}de un viaje tan prolongado.
+Dialogue: 0,0:01:17.18,0:01:21.69,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}Sobre esta aldea el mal proyectó\Nuna sombra que nos aterrorizó.
+Dialogue: 0,0:01:21.86,0:01:26.48,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}Los recuerdos de tan breve viaje atesoro\Njunto al héroe que a ese mal derrotó.
+Dialogue: 0,0:01:27.25,0:01:36.24,Cart_Serieslogo,CARTEL,0000,0000,0000,,{\fsp1\fad(0,550)\fsp4\pos(320,245)\c&HFFFFFF&\t(1000,4450,\c&HEEC36B&)\t(6300,7500,\c&HEAD347&)}Tras finalizar el viaje
+Dialogue: 0,0:01:36.54,0:01:41.29,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}La historia, pues, concluyó,\Ny el héroe así se durmió.
+Dialogue: 0,0:01:41.46,0:01:45.80,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}Esta tierra abandonó\Ny paz y sosiego en ella dejó.
+Dialogue: 0,0:01:45.97,0:01:50.46,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}Cuán cruel es ver el tiempo marchar,\Npues a las personas hace olvidar.
+Dialogue: 0,0:01:50.63,0:01:53.26,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}Hasta las huellas\Nque a su paso fue dejando
+Dialogue: 0,0:01:53.43,0:01:55.05,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}se van oxidando.
+Dialogue: 0,0:01:55.22,0:01:56.89,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}Pero en mí prevalecerán,
+Dialogue: 0,0:01:57.06,0:01:59.18,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}pues tus palabras, deseos y valor
+Dialogue: 0,0:01:59.35,0:02:02.52,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}siguen viviendo en mi interior
+Dialogue: 0,0:02:02.69,0:02:04.40,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}y no morirán.
+Dialogue: 0,0:02:05.23,0:02:09.07,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}El mismo camino decidimos recorrer,\Ny es que así debía ser.
+Dialogue: 0,0:02:09.24,0:02:10.61,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}El momento llegó.
+Dialogue: 0,0:02:10.78,0:02:16.24,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}Quise comprender el motivo\Npor el que aquella vez lloré.
+Dialogue: 0,0:02:16.41,0:02:19.70,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}En el presente, si el viaje\Nque hicimos vuelvo a recorrer,
+Dialogue: 0,0:02:19.87,0:02:23.25,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}aunque a mi lado no estés,
+Dialogue: 0,0:02:23.42,0:02:24.92,Cart_Opening,OP LYRICS,0000,0000,0000,,{\blur2}encontrarlo sé que podré.
+Dialogue: 0,0:02:37.01,0:02:40.01,Cart_A_Tim,CARTEL,0000,0000,0000,,{\an3\pos(562,285)\b0\fad(0,0)}Episodio 10: Una maga poderosa
+Dialogue: 0,0:02:44.72,0:02:46.77,Gen_Italics,LÜGNER,0000,0000,0000,,No dejo de sangrar.
+Dialogue: 0,0:02:47.43,0:02:48.89,Gen_Italics,LÜGNER,0000,0000,0000,,¿He llegado a mi fin?
+Dialogue: 0,0:02:49.35,0:02:52.10,Gen_Main,FERN,0000,0000,0000,,El plan de los suyos ha fracasado.
+Dialogue: 0,0:02:53.51,0:02:55.06,Gen_Main,LÜGNER,0000,0000,0000,,Eso parece.
+Dialogue: 0,0:02:55.23,0:02:57.86,Gen_Main,LÜGNER,0000,0000,0000,,Pero Frieren no saldrá ilesa de esta.
+Dialogue: 0,0:02:58.36,0:03:02.24,Gen_Main,LÜGNER,0000,0000,0000,,Ahora debe de estar\Nluchando contra la señora Aura.
+Dialogue: 0,0:03:03.03,0:03:07.12,Gen_Main,LÜGNER,0000,0000,0000,,La última vez, el grupo de héroes\Nnos obligó a retirarnos.
+Dialogue: 0,0:03:07.29,0:03:10.96,Gen_Main,LÜGNER,0000,0000,0000,,Pero, esta vez,\Nno tiene a nadie que la proteja.
+Dialogue: 0,0:03:12.29,0:03:15.21,Gen_Main,LÜGNER,0000,0000,0000,,Sin duda, Frieren supone\Nuna amenaza para nosotros,
+Dialogue: 0,0:03:15.38,0:03:18.88,Gen_Main,LÜGNER,0000,0000,0000,,pero su poder mágico queda\Nmuy por debajo del de la señora Aura.
+Dialogue: 0,0:03:19.55,0:03:23.72,Gen_Main,LÜGNER,0000,0000,0000,,Si se enfrentan cara a cara,\NFrieren lleva todas las de perder.
+Dialogue: 0,0:03:23.89,0:03:26.72,Gen_Main,FERN,0000,0000,0000,,Se equivoca. Frieren vencerá.
+Dialogue: 0,0:03:27.97,0:03:32.39,Gen_Main,FERN,0000,0000,0000,,Jamás osaría enfrentarse\Ncara a cara a un demonio.
+Dialogue: 0,0:03:32.77,0:03:35.06,Gen_Main,FERN,0000,0000,0000,,Recurrirá al engaño para matar a Aura.
+Dialogue: 0,0:03:36.72,0:03:38.06,Gen_Italics,LÜGNER,0000,0000,0000,,Eso es absurdo.
+Dialogue: 0,0:03:38.23,0:03:43.91,Gen_Italics,LÜGNER,0000,0000,0000,,Frieren la Sepulturera\Nsiempre ha luchado de frente.
+Dialogue: 0,0:03:45.53,0:03:48.29,Gen_Italics,LÜGNER,0000,0000,0000,,¿Qué es esta inquietud que siento?
+Dialogue: 0,0:03:49.66,0:03:51.96,Gen_Italics,LÜGNER,0000,0000,0000,,El poder mágico de la muchacha es débil,
+Dialogue: 0,0:03:52.54,0:03:56.84,Gen_Italics,LÜGNER,0000,0000,0000,,pero sus ágiles e incesantes ataques\Nme han abrumado.
+Dialogue: 0,0:03:58.13,0:04:02.55,Gen_Italics,LÜGNER,0000,0000,0000,,¿Cómo ha podido lograr semejante hazaña\Nsin agotar todo su poder mágico?
+Dialogue: 0,0:04:04.18,0:04:08.06,Gen_Main,LÜGNER,0000,0000,0000,,Ya entiendo. Si tú has podido hacerlo…
+Dialogue: 0,0:04:09.39,0:04:11.31,Gen_Main,LÜGNER,0000,0000,0000,,Frieren también puede hacerlo.
+Dialogue: 0,0:04:12.31,0:04:13.81,Gen_Main,LÜGNER,0000,0000,0000,,Cobardes.
+Dialogue: 0,0:04:15.02,0:04:18.65,Gen_Main,LÜGNER,0000,0000,0000,,Sois una vergüenza\Npara el gremio de magos.
+Dialogue: 0,0:04:18.82,0:04:22.28,Gen_Main,FERN,0000,0000,0000,,Eso la señorita Frieren\Nlo sabe mejor que nadie.
+Dialogue: 0,0:04:32.12,0:04:34.25,Gen_Main,FLAMME,0000,0000,0000,,Se encuentra en un estado deplorable.
+Dialogue: 0,0:04:35.79,0:04:37.42,Gen_Main,FLAMME,0000,0000,0000,,¿Es una aldea élfica?
+Dialogue: 0,0:04:49.55,0:04:51.51,Gen_Main,FLAMME,0000,0000,0000,,Basalt, el del Trono,
+Dialogue: 0,0:04:51.68,0:04:53.81,Gen_Main,FLAMME,0000,0000,0000,,un general del ejército del Rey Demonio.
+Dialogue: 0,0:04:54.52,0:04:58.19,Gen_Main,FLAMME,0000,0000,0000,,Habrá sido él quien dirigió\Nel ataque a esta aldea.
+Dialogue: 0,0:05:00.52,0:05:04.32,Gen_Main,FLAMME,0000,0000,0000,,¿Has sido tú quien lo ha matado?\NEstás moribunda.
+Dialogue: 0,0:05:10.94,0:05:12.99,Gen_Main,FLAMME,0000,0000,0000,,Qué cantidad de poder mágico.
+Dialogue: 0,0:05:13.16,0:05:14.46,Gen_Main,FLAMME,0000,0000,0000,,Eres fuerte, ¿sabes?
+Dialogue: 0,0:05:14.83,0:05:17.37,Gen_Main,FLAMME,0000,0000,0000,,¿Has luchado cara a cara\Ncontra los demonios?
+Dialogue: 0,0:05:19.96,0:05:22.96,Gen_Main,FLAMME,0000,0000,0000,,Menuda insensatez.\NYa hay que ser idiota.
+Dialogue: 0,0:05:23.51,0:05:26.55,Gen_Main,FLAMME,0000,0000,0000,,¿Por qué has tenido\Nque enfrentarte a ellos cara a cara?
+Dialogue: 0,0:05:26.72,0:05:29.09,Gen_Main,FLAMME,0000,0000,0000,,Debiste huir, esconderte,\Natacar por sorpresa.
+Dialogue: 0,0:05:29.26,0:05:31.72,Gen_Main,FLAMME,0000,0000,0000,,Tenías muchas opciones distintas.
+Dialogue: 0,0:05:32.26,0:05:35.31,Gen_Main,FLAMME,0000,0000,0000,,No comprendo a los magos poderosos.
+Dialogue: 0,0:05:36.10,0:05:37.48,Gen_Main,FRIEREN,0000,0000,0000,,A mí me parece que sí.
+Dialogue: 0,0:05:38.35,0:05:39.36,Gen_Main,FLAMME,0000,0000,0000,,¿Qué?
+Dialogue: 0,0:05:39.77,0:05:42.86,Gen_Main,FRIEREN,0000,0000,0000,,Creo que entiendes lo que siento…
+Dialogue: 0,0:05:45.11,0:05:49.95,Gen_Main,FRIEREN,0000,0000,0000,,porque eres una maga\Nmucho más poderosa que yo.
+Dialogue: 0,0:06:00.29,0:06:02.25,Gen_Main,FLAMME,0000,0000,0000,,¿Qué te hace pensar eso?
+Dialogue: 0,0:06:03.75,0:06:05.26,Gen_Main,FRIEREN,0000,0000,0000,,Es una corazonada.
+Dialogue: 0,0:06:07.17,0:06:09.39,Gen_Main,FLAMME,0000,0000,0000,,Dime, ¿cómo te llamas?
+Dialogue: 0,0:06:13.64,0:06:15.85,Gen_Main,FRIEREN,0000,0000,0000,,¿Qué le ha ocurrido a la aldea?
+Dialogue: 0,0:06:16.02,0:06:19.69,Gen_Main,FLAMME,0000,0000,0000,,Están todos muertos.\NHan asesinado hasta a mujeres y niños.
+Dialogue: 0,0:06:20.90,0:06:25.23,Gen_Main,FRIEREN,0000,0000,0000,,No he podido protegerlos,\Ny eso que yo era la más fuerte.
+Dialogue: 0,0:06:25.78,0:06:27.90,Gen_Main,FLAMME,0000,0000,0000,,Mira que eres boba.
+Dialogue: 0,0:06:28.07,0:06:31.28,Gen_Main,FLAMME,0000,0000,0000,,Yo en tu lugar habría huido\Nsin pensármelo dos veces.
+Dialogue: 0,0:06:32.56,0:06:33.82,Gen_Main,FRIEREN,0000,0000,0000,,Bájame.
+Dialogue: 0,0:06:33.99,0:06:38.83,Gen_Main,FLAMME,0000,0000,0000,,Ni hablar. Tienes mucho talento.\NVas a ser mi discípula.
+Dialogue: 0,0:06:40.00,0:06:45.71,Gen_Main,FLAMME,0000,0000,0000,,Y sabes que, de no ser por mí,\Ntú también habrías acabado muriendo.
+Dialogue: 0,0:06:45.88,0:06:50.05,Gen_Main,FLAMME,0000,0000,0000,,Además de fracasar al proteger la aldea,\Ncasi pierdes la vida.
+Dialogue: 0,0:06:50.59,0:06:52.64,Gen_Main,FLAMME,0000,0000,0000,,Y tu muerte habría sido en vano.
+Dialogue: 0,0:06:55.47,0:06:56.64,Gen_Main,FLAMME,0000,0000,0000,,Nos persiguen.
+Dialogue: 0,0:06:57.72,0:07:00.52,Gen_Main,FLAMME,0000,0000,0000,,Son más fuertes\Nque el general al que has matado.
+Dialogue: 0,0:07:07.73,0:07:09.95,Gen_Main,FLAMME,0000,0000,0000,,Qué criaturas tan interesantes.
+Dialogue: 0,0:07:10.32,0:07:12.99,Gen_Main,FLAMME,0000,0000,0000,,Pretendían asaltarnos\Ncon la guardia baja
+Dialogue: 0,0:07:13.16,0:07:15.45,Gen_Main,FLAMME,0000,0000,0000,,ocultando todo su poder mágico,
+Dialogue: 0,0:07:15.78,0:07:20.83,Gen_Main,FLAMME,0000,0000,0000,,pero, cuando han visto que somos magas,\Nse han expuesto sin reparo.
+Dialogue: 0,0:07:21.99,0:07:24.58,Gen_Main,FLAMME,0000,0000,0000,,Son unos cobardes astutos,
+Dialogue: 0,0:07:24.75,0:07:29.30,Gen_Main,FLAMME,0000,0000,0000,,pero, al mismo tiempo,\Nles encanta presumir de su magia.
+Dialogue: 0,0:07:30.17,0:07:34.89,Gen_Main,DEMON A,0000,0000,0000,,Maga humana, deja a la elfa y márchate.
+Dialogue: 0,0:07:35.42,0:07:38.01,Gen_Main,FLAMME,0000,0000,0000,,¿Vais a permitir que me vaya sin más?
+Dialogue: 0,0:07:38.18,0:07:40.68,Gen_Main,DEMON A,0000,0000,0000,,"Masacrad a los elfos",
+Dialogue: 0,0:07:40.85,0:07:43.02,Gen_Main,DEMON A,0000,0000,0000,,esa es la orden del Rey Demonio.
+Dialogue: 0,0:07:43.19,0:07:45.94,Gen_Main,DEMON A,0000,0000,0000,,Tu vida nos trae sin cuidado.
+Dialogue: 0,0:07:46.52,0:07:47.73,Gen_Main,FLAMME,0000,0000,0000,,Ya veo.
+Dialogue: 0,0:07:52.16,0:07:58.16,Gen_Main,FLAMME,0000,0000,0000,,Frieren, tenías razón en que sé\Nlo que siente un mago poderoso.
+Dialogue: 0,0:07:58.95,0:08:02.29,Gen_Main,FLAMME,0000,0000,0000,,Y también comprendo\Nlos sentimientos de estas criaturas.
+Dialogue: 0,0:08:02.83,0:08:08.17,Gen_Main,FLAMME,0000,0000,0000,,Sé que tienen una confianza absoluta\Nen la magia que tanto han estudiado.
+Dialogue: 0,0:08:08.96,0:08:12.67,Gen_Main,FLAMME,0000,0000,0000,,Es decir, son arrogantes\Ny sumamente descuidados.
+Dialogue: 0,0:08:26.98,0:08:32.49,Gen_Main,FLAMME,0000,0000,0000,,A diferencia de ti, ellos me han tratado\Ncomo si no fuera nadie.
+Dialogue: 0,0:08:33.64,0:08:40.16,Gen_Main,FLAMME,0000,0000,0000,,Eran unos magos excepcionales,\Npero han perdido por su arrogancia.
+Dialogue: 0,0:08:40.33,0:08:45.21,Gen_Main,FRIEREN,0000,0000,0000,,Has limitado el poder mágico que emite\Ntu cuerpo para que te subestimaran.
+Dialogue: 0,0:08:46.71,0:08:47.74,Gen_Main,FLAMME,0000,0000,0000,,Así es.
+Dialogue: 0,0:08:48.17,0:08:52.34,Gen_Main,FLAMME,0000,0000,0000,,Hay que eliminar al enemigo engañándolo\Npara que erre a la hora de juzgarte.
+Dialogue: 0,0:08:53.13,0:08:58.47,Gen_Main,FLAMME,0000,0000,0000,,Es una táctica cobarde y rastrera\Nque se mofa de la magia.
+Dialogue: 0,0:09:14.36,0:09:16.61,Gen_Main,FLAMME,0000,0000,0000,,Tus heridas están mucho mejor.
+Dialogue: 0,0:09:19.20,0:09:21.74,Gen_Main,FLAMME,0000,0000,0000,,Podríamos empezar con el entrenamiento.
+Dialogue: 0,0:09:23.38,0:09:24.49,Gen_Main,FRIEREN,0000,0000,0000,,Flamme.
+Dialogue: 0,0:09:24.68,0:09:26.02,Gen_Main,FLAMME,0000,0000,0000,,Llámame maestra.
+Dialogue: 0,0:09:30.29,0:09:33.46,Gen_Main,FRIEREN,0000,0000,0000,,Los demonios me han arrebatado\Ntodo cuanto tenía.
+Dialogue: 0,0:09:33.63,0:09:34.67,Gen_Main,FLAMME,0000,0000,0000,,A mí también.
+Dialogue: 0,0:09:35.38,0:09:38.76,Gen_Main,FRIEREN,0000,0000,0000,,Los detesto tantísimo\Nque desearía erradicarlos por completo.
+Dialogue: 0,0:09:38.93,0:09:40.01,Gen_Main,FLAMME,0000,0000,0000,,Ya somos dos.
+Dialogue: 0,0:09:41.39,0:09:43.89,Gen_Main,FRIEREN,0000,0000,0000,,Pero la verdad es que adoro la magia.
+Dialogue: 0,0:09:44.06,0:09:45.14,Gen_Main,FLAMME,0000,0000,0000,,Yo también.
+Dialogue: 0,0:09:47.64,0:09:52.90,Gen_Main,FLAMME,0000,0000,0000,,Por eso no hay problema en que tú y yo\Nseamos cobardes y nos mofemos de ella.
+Dialogue: 0,0:09:55.15,0:09:57.99,Gen_Main,FRIEREN,0000,0000,0000,,¿Qué he de hacer para entrenar?
+Dialogue: 0,0:09:58.16,0:10:02.53,Gen_Main,FLAMME,0000,0000,0000,,Intenta limitar el poder mágico\Nque emites a una décima parte.
+Dialogue: 0,0:10:04.70,0:10:07.79,Gen_Main,FLAMME,0000,0000,0000,,Me lo imaginaba.\NTienes un buen control sobre él.
+Dialogue: 0,0:10:08.87,0:10:11.96,Gen_Main,FRIEREN,0000,0000,0000,,Cualquier elfo es capaz de hacer esto.
+Dialogue: 0,0:10:12.13,0:10:17.09,Gen_Main,FLAMME,0000,0000,0000,,De forma paralela a este ejercicio,\Nmejorarás tu poder mágico elemental.
+Dialogue: 0,0:10:17.55,0:10:19.13,Gen_Main,FRIEREN,0000,0000,0000,,¿Eso es todo?
+Dialogue: 0,0:10:19.30,0:10:20.39,Gen_Main,FLAMME,0000,0000,0000,,Sencillo, ¿verdad?
+Dialogue: 0,0:10:22.17,0:10:26.51,Gen_Main,FRIEREN,0000,0000,0000,,¿Y cuánto tiempo he de seguir\Nlimitando mi poder mágico?
+Dialogue: 0,0:10:26.68,0:10:29.19,Gen_Main,FRIEREN,0000,0000,0000,,Me acabaré agotando si es mucho tiempo.
+Dialogue: 0,0:10:29.42,0:10:31.02,Gen_Main,FLAMME,0000,0000,0000,,El mismo que yo.
+Dialogue: 0,0:10:32.02,0:10:33.44,Gen_Main,FLAMME,0000,0000,0000,,Toda tu vida.
+Dialogue: 0,0:10:33.90,0:10:37.32,Gen_Main,FLAMME,0000,0000,0000,,Mientras vivas,\Nno dejarás de engañar a los demonios.
+Dialogue: 0,0:10:42.70,0:10:44.62,Gen_Main,AURA,0000,0000,0000,,Conque Lügner ha muerto…
+Dialogue: 0,0:10:45.20,0:10:48.12,Gen_Main,FRIEREN,0000,0000,0000,,Era el último de tus verdugos.
+Dialogue: 0,0:10:48.29,0:10:50.25,Gen_Main,FRIEREN,0000,0000,0000,,Has fracasado, Aura.
+Dialogue: 0,0:10:50.92,0:10:53.21,Gen_Main,AURA,0000,0000,0000,,Cierto es. Es una lástima.
+Dialogue: 0,0:10:53.71,0:10:57.88,Gen_Main,AURA,0000,0000,0000,,Sin embargo, si acabo contigo,\Npodré darme por satisfecha.
+Dialogue: 0,0:10:59.78,0:11:05.77,Gen_Main,AURA,0000,0000,0000,,A lo largo de esta batalla, has liberado\Nde mi control a muchos no muertos.
+Dialogue: 0,0:11:06.77,0:11:11.98,Gen_Main,AURA,0000,0000,0000,,¿No te preocupa gastar\Ntanto poder mágico contra mí?
+Dialogue: 0,0:11:14.48,0:11:16.19,Gen_Italics,FRIEREN,0000,0000,0000,,La Balanza de la Sumisión.
+Dialogue: 0,0:11:16.69,0:11:19.32,Gen_Italics,FRIEREN,0000,0000,0000,,Cuando dos almas\Nse colocan en sus platos,
+Dialogue: 0,0:11:19.49,0:11:22.74,Gen_Italics,FRIEREN,0000,0000,0000,,la que posee un mayor poder mágico\Nsomete a la otra.
+Dialogue: 0,0:11:23.62,0:11:29.04,Gen_Italics,FRIEREN,0000,0000,0000,,Como Aura tiene tanto poder mágico,\Npuede usar esa técnica con tranquilidad.
+Dialogue: 0,0:11:29.62,0:11:31.33,Gen_Italics,FRIEREN,0000,0000,0000,,Por lo general, el poder mágico
+Dialogue: 0,0:11:31.50,0:11:34.50,Gen_Italics,FRIEREN,0000,0000,0000,,que se posee es proporcional\Nal tiempo que ha entrenado.
+Dialogue: 0,0:11:36.46,0:11:39.34,Gen_Italics,FRIEREN,0000,0000,0000,,Por lo que percibo\Ndel poder mágico de Aura,
+Dialogue: 0,0:11:39.88,0:11:43.51,Gen_Italics,FRIEREN,0000,0000,0000,,es una gran demonio\Nque ha vivido más de 500 años,
+Dialogue: 0,0:11:43.68,0:11:47.01,Gen_Italics,FRIEREN,0000,0000,0000,,durante los cuales\Nha estudiado y desarrollado su magia.
+Dialogue: 0,0:11:48.43,0:11:49.85,Gen_Italics,FRIEREN,0000,0000,0000,,Así que 500 años.
+Dialogue: 0,0:11:50.51,0:11:53.14,Gen_Italics,FRIEREN,0000,0000,0000,,Es bastante incluso para una demonio.
+Dialogue: 0,0:11:53.31,0:11:55.38,Gen_Italics,FRIEREN,0000,0000,0000,,Seguro que nadie ha estado a su altura.
+Dialogue: 0,0:11:56.44,0:12:00.53,Gen_Italics,FRIEREN,0000,0000,0000,,Basta con observar su poder mágico\Npara tenerlo claro.
+Dialogue: 0,0:12:01.11,0:12:05.91,Gen_Italics,FRIEREN,0000,0000,0000,,Aun así, los demonios no ocultan\Nsu poder mágico, pero porque no pueden.
+Dialogue: 0,0:12:06.99,0:12:08.12,Gen_Main,FRIEREN,0000,0000,0000,,Es una pena.
+Dialogue: 0,0:12:12.08,0:12:13.54,Gen_Main,AURA,0000,0000,0000,,Azerilyse.
+Dialogue: 0,0:12:17.50,0:12:18.55,Gen_Main,FRIEREN,0000,0000,0000,,Maestra.
+Dialogue: 0,0:12:19.96,0:12:22.55,Gen_Main,FRIEREN,0000,0000,0000,,Los demonios son astutos, ¿no?
+Dialogue: 0,0:12:22.72,0:12:26.68,Gen_Main,FRIEREN,0000,0000,0000,,Entonces, ¿por qué no limitan\Nsu poder mágico, como hace usted?
+Dialogue: 0,0:12:28.18,0:12:29.43,Gen_Main,FLAMME,0000,0000,0000,,Porque no pueden.
+Dialogue: 0,0:12:30.46,0:12:33.43,Gen_Main,FLAMME,0000,0000,0000,,Los demonios son individualistas,
+Dialogue: 0,0:12:33.60,0:12:37.94,Gen_Main,FLAMME,0000,0000,0000,,pero deben actuar como organización\Npara combatir a los humanos.
+Dialogue: 0,0:12:39.48,0:12:41.82,Gen_Main,FLAMME,0000,0000,0000,,¿Qué consideras esencial\Nen una organización?
+Dialogue: 0,0:12:42.99,0:12:45.45,Gen_Main,FRIEREN/FLAMME,0000,0000,0000,,-¿Una jerarquía?\N-Eso es.
+Dialogue: 0,0:12:45.72,0:12:49.95,Gen_Main,FLAMME,0000,0000,0000,,O lo que es lo mismo,\Nhace falta una élite que la lidere.
+Dialogue: 0,0:12:50.70,0:12:52.41,Gen_Main,FLAMME,0000,0000,0000,,En el caso de los humanos,
+Dialogue: 0,0:12:52.58,0:12:57.46,Gen_Main,FLAMME,0000,0000,0000,,las élites se eligen por su estatus\No por su riqueza, como en este país.
+Dialogue: 0,0:12:58.25,0:13:02.21,Gen_Main,FLAMME,0000,0000,0000,,Ese hombre tan bien vestido\Nque sale del palacio es de la élite.
+Dialogue: 0,0:13:03.17,0:13:05.34,Gen_Main,FLAMME,0000,0000,0000,,Es difícil distinguir sus categorías.
+Dialogue: 0,0:13:05.51,0:13:09.43,Gen_Main,FLAMME,0000,0000,0000,,Por eso se engalanan de esta forma,\Npara que se pueda saber qué son.
+Dialogue: 0,0:13:09.93,0:13:11.60,Gen_Main,FRIEREN,0000,0000,0000,,¿Los demonios son distintos?
+Dialogue: 0,0:13:12.10,0:13:16.52,Gen_Main,FLAMME,0000,0000,0000,,No han cambiado nada\Ndesde que eran simples monstruos.
+Dialogue: 0,0:13:16.69,0:13:18.52,Gen_Main,FLAMME,0000,0000,0000,,Su élite la conforman los fuertes.
+Dialogue: 0,0:13:18.72,0:13:20.76,Gen_Main,FLAMME,0000,0000,0000,,Son más simples que los humanos.
+Dialogue: 0,0:13:21.23,0:13:23.46,Gen_Main,FLAMME,0000,0000,0000,,Con solo mirarlos, se conoce su fuerza.
+Dialogue: 0,0:13:23.74,0:13:24.99,Gen_Main,FREIREN,0000,0000,0000,,O sea, su poder mágico.
+Dialogue: 0,0:13:25.36,0:13:30.03,Gen_Main,FLAMME,0000,0000,0000,,El poder mágico para ellos\Nes como las riquezas para los humanos.
+Dialogue: 0,0:13:30.20,0:13:32.49,Gen_Main,FLAMME,0000,0000,0000,,En él albergan su dignidad.
+Dialogue: 0,0:13:33.03,0:13:38.16,Gen_Main,FLAMME,0000,0000,0000,,Quizá limiten su poder mágico\Nde forma puntual para encubrirse,
+Dialogue: 0,0:13:38.33,0:13:42.63,Gen_Main,FLAMME,0000,0000,0000,,pero no son tan necios\Ncomo para hacerlo permanentemente.
+Dialogue: 0,0:13:42.80,0:13:47.05,Gen_Main,FLAMME,0000,0000,0000,,Es distinto que un noble disimule\Nsu identidad para visitar una ciudad
+Dialogue: 0,0:13:47.22,0:13:51.39,Gen_Main,FLAMME,0000,0000,0000,,a que se degrade renunciando\Na su posición y sus fortunas.
+Dialogue: 0,0:13:52.47,0:13:55.18,Gen_Main,FLAMME,0000,0000,0000,,El mundo demoníaco es cruel.
+Dialogue: 0,0:13:55.35,0:13:59.31,Gen_Main,FLAMME,0000,0000,0000,,No existe dignidad\Npara aquellos con poco poder mágico.
+Dialogue: 0,0:13:59.98,0:14:04.65,Gen_Main,FLAMME,0000,0000,0000,,Cuanto más fuertes sean,\Nmás desean mostrar su poder mágico.
+Dialogue: 0,0:14:05.06,0:14:10.15,Gen_Main,FLAMME,0000,0000,0000,,Limitar su poder mágico\Nde forma permanente no les beneficia.
+Dialogue: 0,0:14:10.32,0:14:12.91,Gen_Main,FLAMME,0000,0000,0000,,Ni siquiera se les pasa\Npor la cabeza hacerlo.
+Dialogue: 0,0:14:13.54,0:14:15.12,Gen_Main,FLAMME,0000,0000,0000,,Qué lástima.
+Dialogue: 0,0:14:15.29,0:14:20.67,Gen_Main,FLAMME,0000,0000,0000,,El ser humano está atado a las riquezas\Ny al estatus. Los demonios, a su poder.
+Dialogue: 0,0:14:20.88,0:14:25.46,Gen_Main,FLAMME,0000,0000,0000,,Pese a que se enorgullecen\Nde la magia y la veneran,
+Dialogue: 0,0:14:25.63,0:14:28.30,Gen_Main,FLAMME,0000,0000,0000,,son incapaces\Nde controlar su poder mágico.
+Dialogue: 0,0:14:29.42,0:14:32.88,Gen_Main,FLAMME,0000,0000,0000,,Frieren, es una suerte\Nque no seas una demonio, ¿eh?
+Dialogue: 0,0:14:33.05,0:14:36.18,Gen_Main,FRIEREN,0000,0000,0000,,Desde luego que sí.\NY, gracias a ello, podemos engañarlos.
+Dialogue: 0,0:14:40.65,0:14:44.07,Gen_Main,FLAMME,0000,0000,0000,,Ya hace tres años que empezaste\Na limitar tu poder mágico.
+Dialogue: 0,0:14:44.44,0:14:47.44,Gen_Main,FLAMME,0000,0000,0000,,Veo que no me equivocaba contigo.
+Dialogue: 0,0:14:52.28,0:14:54.58,Gen_Main,FLAMME,0000,0000,0000,,Has progresado muchísimo.
+Dialogue: 0,0:14:56.95,0:15:00.00,Gen_Main,FLAMME,0000,0000,0000,,Frieren, dime, ¿todavía adoras la magia?
+Dialogue: 0,0:15:01.37,0:15:03.54,Gen_Main,FRIEREN,0000,0000,0000,,¿A qué viene esa pregunta, maestra?
+Dialogue: 0,0:15:04.84,0:15:06.21,Gen_Main,FRIEREN,0000,0000,0000,,Supongo que sí.
+Dialogue: 0,0:15:07.17,0:15:11.89,Gen_Main,FLAMME,0000,0000,0000,,Hace tiempo me dijiste de forma clara\Nque adorabas la magia.
+Dialogue: 0,0:15:12.39,0:15:14.39,Gen_Main,FRIEREN,0000,0000,0000,,De eso solo han pasado 50 años.
+Dialogue: 0,0:15:15.68,0:15:17.14,Gen_Main,FLAMME,0000,0000,0000,,Es cierto.
+Dialogue: 0,0:15:18.92,0:15:24.14,Gen_Main,FLAMME,0000,0000,0000,,Al final solo te he enseñado\Ncosas para usar en combate.
+Dialogue: 0,0:15:24.31,0:15:26.40,Gen_Main,FLAMME,0000,0000,0000,,Magia para la venganza.
+Dialogue: 0,0:15:27.53,0:15:29.11,Gen_Main,FRIEREN,0000,0000,0000,,¿Y se arrepiente?
+Dialogue: 0,0:15:29.74,0:15:34.99,Gen_Main,FLAMME,0000,0000,0000,,No. Me complace\Nhaberte confiado mi magia.
+Dialogue: 0,0:15:35.78,0:15:37.95,Gen_Main,FLAMME,0000,0000,0000,,Con la larga vida que te espera,
+Dialogue: 0,0:15:38.12,0:15:42.04,Gen_Main,FLAMME,0000,0000,0000,,obtendrás la fuerza necesaria\Npara vencer al Rey Demonio.
+Dialogue: 0,0:15:44.63,0:15:47.34,Gen_Main,FLAMME,0000,0000,0000,,Frieren, quiero pedirte una cosa.
+Dialogue: 0,0:15:48.05,0:15:49.08,Gen_Main,FRIEREN,0000,0000,0000,,Dígame.
+Dialogue: 0,0:15:49.38,0:15:53.30,Gen_Main,FLAMME,0000,0000,0000,,Haz crecer un campo de flores\Nalrededor de mi tumba.
+Dialogue: 0,0:15:53.47,0:15:55.01,Gen_Main,FREIREN,0000,0000,0000,,Eso no es propio de usted.
+Dialogue: 0,0:15:55.18,0:15:56.18,Gen_Main,FLAMME,0000,0000,0000,,Tienes razón.
+Dialogue: 0,0:15:58.06,0:16:05.02,Gen_Main,FLAMME,0000,0000,0000,,Mi tipo de magia favorita es la que crea\Ncampos de flores preciosas, Frieren.
+Dialogue: 0,0:16:06.44,0:16:09.44,Gen_Main,FLAMME,0000,0000,0000,,Mis padres me la enseñaron\Ncuando era pequeña.
+Dialogue: 0,0:16:09.61,0:16:12.11,Gen_Main,FLAMME,0000,0000,0000,,Por eso empezó a gustarme la magia.
+Dialogue: 0,0:16:16.07,0:16:18.16,Gen_Main,FRIEREN,0000,0000,0000,,Pues enséñeme el hechizo.
+Dialogue: 0,0:16:26.33,0:16:27.88,Gen_Main,FLAMME,0000,0000,0000,,Escúchame bien, Frieren.
+Dialogue: 0,0:16:28.42,0:16:31.42,Gen_Main,FLAMME,0000,0000,0000,,No ansíes dejar tu nombre\Nescrito en la historia.
+Dialogue: 0,0:16:32.05,0:16:33.80,Gen_Main,FLAMME,0000,0000,0000,,Vive sin llamar la atención.
+Dialogue: 0,0:16:34.84,0:16:39.76,Gen_Main,FLAMME,0000,0000,0000,,Tu nombre pasará a la historia\Npor sí solo cuando mates al Rey Demonio.
+Dialogue: 0,0:17:39.53,0:17:43.70,Gen_Main,HIMMEL,0000,0000,0000,,Dicen que en estos bosques\Nhabita una maga que ha vivido mucho.
+Dialogue: 0,0:17:44.33,0:17:45.58,Gen_Main,HIMMEL,0000,0000,0000,,¿Se trata de ti?
+Dialogue: 0,0:17:46.58,0:17:50.59,Gen_Main,FRIEREN,0000,0000,0000,,Es cierto que he vivido mucho,\Npero no he hecho gran cosa en mi vida.
+Dialogue: 0,0:17:51.88,0:17:53.71,Gen_Main,FRIEREN,0000,0000,0000,,No soy nadie excepcional.
+Dialogue: 0,0:17:55.13,0:17:57.22,Gen_Main,EISEN,0000,0000,0000,,¿Qué opinas, Heiter?
+Dialogue: 0,0:17:58.97,0:18:01.87,Gen_Main,HEITER,0000,0000,0000,,Tendrá alrededor\Nde una quinta parte de mi poder mágico.
+Dialogue: 0,0:18:02.26,0:18:04.22,Gen_Main,HEITER,0000,0000,0000,,Es decir, que ni fu ni fa.
+Dialogue: 0,0:18:04.39,0:18:06.10,Gen_Main,FRIEREN,0000,0000,0000,,Oye, pero ¿tú qué te has creído?
+Dialogue: 0,0:18:06.73,0:18:10.56,Gen_Main,FRIEREN,0000,0000,0000,,Marchaos, no tenéis nada de qué hablar\Ncon una maga que ni fu ni fa.
+Dialogue: 0,0:18:11.02,0:18:15.24,Gen_Main,HIMMEL,0000,0000,0000,,En absoluto. Eres la más fuerte\Nde todos los magos que he conocido.
+Dialogue: 0,0:18:16.57,0:18:18.24,Gen_Main,FRIEREN,0000,0000,0000,,¿Qué te hace pensar eso?
+Dialogue: 0,0:18:19.78,0:18:20.91,Gen_Main,HIMMEL,0000,0000,0000,,Es una corazonada.
+Dialogue: 0,0:18:26.37,0:18:27.46,Gen_Main,AURA,0000,0000,0000,,Azerilyse.
+Dialogue: 0,0:18:46.89,0:18:48.85,Gen_Main,FRIEREN,0000,0000,0000,,Se te ve contenta, Aura.
+Dialogue: 0,0:18:49.02,0:18:51.10,Gen_Main,FRIEREN,0000,0000,0000,,¿Tan segura estás de tu victoria?
+Dialogue: 0,0:18:52.52,0:18:54.11,Gen_Main,AURA,0000,0000,0000,,Ya lo veremos.
+Dialogue: 0,0:18:55.19,0:18:56.86,Gen_Italics,AURA,0000,0000,0000,,Frieren la Sepulturera.
+Dialogue: 0,0:18:57.82,0:19:01.82,Gen_Italics,AURA,0000,0000,0000,,Hiciste tu gran aparición\Nhace unos 80 años.
+Dialogue: 0,0:19:02.45,0:19:05.62,Gen_Italics,AURA,0000,0000,0000,,Junto a tu grupo de héroes,\Nderrotaste al Rey Demonio.
+Dialogue: 0,0:19:05.79,0:19:09.33,Gen_Italics,AURA,0000,0000,0000,,Eres una maga elfa misteriosa\Ncuya edad se desconoce.
+Dialogue: 0,0:19:10.04,0:19:15.46,Gen_Italics,AURA,0000,0000,0000,,Pero no importa los años que llevas viva\Nni desde cuándo eres una maga.
+Dialogue: 0,0:19:15.63,0:19:18.34,Gen_Italics,AURA,0000,0000,0000,,Tu poder mágico\Nme dice todo lo que necesito saber.
+Dialogue: 0,0:19:19.47,0:19:21.80,Gen_Italics,AURA,0000,0000,0000,,Lo veo muy claro.
+Dialogue: 0,0:19:21.97,0:19:27.43,Gen_Italics,AURA,0000,0000,0000,,Aunque seas buena como maga,\Ntu poder mágico deja mucho que desear.
+Dialogue: 0,0:19:27.84,0:19:32.14,Gen_Italics,AURA,0000,0000,0000,,Habrás acumulado, como mucho,\Nun siglo de experiencia.
+Dialogue: 0,0:19:32.31,0:19:35.57,Gen_Italics,AURA,0000,0000,0000,,Y no parece que hayas progresado mucho\Nen estos 80 años.
+Dialogue: 0,0:19:36.14,0:19:39.27,Gen_Italics,AURA,0000,0000,0000,,Habrás pulido habilidades\Nindependientes al poder mágico
+Dialogue: 0,0:19:39.44,0:19:42.07,Gen_Italics,AURA,0000,0000,0000,,o quizá te hayas dedicado a holgazanear.
+Dialogue: 0,0:19:42.78,0:19:47.58,Gen_Italics,AURA,0000,0000,0000,,Pero, sea como sea,\Nno eres rival para mí.
+Dialogue: 0,0:19:57.21,0:19:58.84,Gen_Main,AURA,0000,0000,0000,,La victoria es mía.
+Dialogue: 0,0:20:01.88,0:20:06.35,Gen_Main,AURA,0000,0000,0000,,Ya solo me queda\Ncortarte yo misma la cabeza.
+Dialogue: 0,0:20:10.68,0:20:14.69,Gen_Italics,AURA,0000,0000,0000,,Ni siquiera me habría hecho falta\Ntratar de agotar su poder mágico.
+Dialogue: 0,0:20:15.15,0:20:17.36,Gen_Italics,AURA,0000,0000,0000,,He sido demasiado prudente.
+Dialogue: 0,0:20:18.31,0:20:20.98,Gen_Italics,AURA,0000,0000,0000,,Aun así, logró acabar\Ncon muchos de mis no muertos.
+Dialogue: 0,0:20:21.15,0:20:22.74,Gen_Italics,AURA,0000,0000,0000,,Tendré que suplir las bajas.
+Dialogue: 0,0:20:26.32,0:20:27.34,Gen_Italics,AURA,0000,0000,0000,,Pero ¿qué…?
+Dialogue: 0,0:20:28.45,0:20:31.41,Gen_Italics,AURA,0000,0000,0000,,La balanza empieza a decantarse\Nhacia el lado de Frieren.
+Dialogue: 0,0:20:32.08,0:20:35.63,Gen_Main,FRIEREN,0000,0000,0000,,Has puesto mi alma en la balanza,\N¿correcto, Aura?
+Dialogue: 0,0:20:37.00,0:20:41.46,Gen_Main,FRIEREN,0000,0000,0000,,Habría estado en apuros si tu ejército\Nhubiera seguido presionándome.
+Dialogue: 0,0:20:42.12,0:20:45.66,Gen_Main,FRIEREN,0000,0000,0000,,Pero me alegra que hayas confiado\Ntan ciegamente en tu poder mágico.
+Dialogue: 0,0:20:46.14,0:20:48.10,Gen_Main,FRIEREN,0000,0000,0000,,Ahora por fin puedo vencerte.
+Dialogue: 0,0:20:49.18,0:20:50.52,Gen_Main,AURA,0000,0000,0000,,¿De qué estás hablando?
+Dialogue: 0,0:20:51.02,0:20:53.02,Gen_Main,FRIEREN,0000,0000,0000,,Ya tenías que haberte dado cuenta.
+Dialogue: 0,0:20:53.56,0:20:56.02,Gen_Main,FRIEREN,0000,0000,0000,,He estado limitando mi poder mágico.
+Dialogue: 0,0:20:56.60,0:20:59.52,Gen_Main,FRIEREN,0000,0000,0000,,Has juzgado erróneamente\Nla situación, Aura.
+Dialogue: 0,0:21:01.28,0:21:06.16,Gen_Main,AURA,0000,0000,0000,,Eso es imposible.\NJamás se me habría pasado por alto.
+Dialogue: 0,0:21:06.74,0:21:12.29,Gen_Main,AURA,0000,0000,0000,,No he percibido inestabilidad alguna\Nen la limitación de tu poder mágico.
+Dialogue: 0,0:21:12.87,0:21:17.96,Gen_Main,FRIEREN,0000,0000,0000,,Qué sorpresa. ¿Los demonios podéis medir\Nel poder mágico con tanta precisión?
+Dialogue: 0,0:21:18.71,0:21:21.55,Gen_Main,FRIEREN,0000,0000,0000,,Parece que mi maestra\Ndio con la técnica adecuada.
+Dialogue: 0,0:21:22.61,0:21:27.17,Gen_Main,FRIEREN,0000,0000,0000,,Me he pasado casi toda la vida\Nlimitando mi poder mágico.
+Dialogue: 0,0:21:27.34,0:21:29.49,Gen_Main,FRIEREN,0000,0000,0000,,Ahora para mí este es mi estado natural.
+Dialogue: 0,0:21:30.97,0:21:35.06,Gen_Main,AURA,0000,0000,0000,,Pero ¿tú eres idiota?\N¿Para qué haces algo tan absurdo?
+Dialogue: 0,0:21:35.23,0:21:37.94,Gen_Main,FRIEREN,0000,0000,0000,,Tienes razón, parece ridículo.
+Dialogue: 0,0:21:38.73,0:21:40.69,Gen_Main,FRIEREN,0000,0000,0000,,Pero así puedo acabar con vosotros.
+Dialogue: 0,0:21:44.49,0:21:45.95,Gen_Main,AURA,0000,0000,0000,,No me tomes el pelo.
+Dialogue: 0,0:21:46.40,0:21:49.20,Gen_Main,AURA,0000,0000,0000,,He vivido más de cinco siglos\Ncomo gran demonio.
+Dialogue: 0,0:21:51.24,0:21:54.37,Gen_Main,FRIEREN,0000,0000,0000,,Aura, la persona\Nque tienes delante de ti
+Dialogue: 0,0:21:57.58,0:22:00.63,Gen_Main,FRIEREN,0000,0000,0000,,es una maga que ha vivido\Nmás de un milenio.
+Dialogue: 0,0:22:14.39,0:22:15.52,Gen_Italics,FLAMME,0000,0000,0000,,Frieren.
+Dialogue: 0,0:22:16.23,0:22:19.30,Gen_Italics,FLAMME,0000,0000,0000,,Igual que los demonios\Nengañan a las personas con palabras,
+Dialogue: 0,0:22:20.02,0:22:23.02,Gen_Italics,FLAMME,0000,0000,0000,,tú los engañarás a ellos\Ncon tu poder mágico.
+Dialogue: 0,0:22:24.53,0:22:25.53,Gen_Main,FRIEREN,0000,0000,0000,,Aura,
+Dialogue: 0,0:22:26.15,0:22:27.28,Gen_Main,FRIEREN,0000,0000,0000,,quítate la vida.
+Dialogue: 0,0:22:36.20,0:22:37.75,Gen_Main,AURA,0000,0000,0000,,No puede ser.
+Dialogue: 0,0:22:39.58,0:22:41.38,Gen_Main,AURA,0000,0000,0000,,¿Cómo es posible que yo…?
+Dialogue: 0,0:22:50.17,0:22:52.68,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}¿Va todo bien?
+Dialogue: 0,0:22:53.26,0:22:55.18,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}¿Puedes oírme?
+Dialogue: 0,0:22:56.10,0:23:02.06,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}Las vías solitarias del tren recorro
+Dialogue: 0,0:23:02.23,0:23:04.40,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}mientras en exceso lloro.
+Dialogue: 0,0:23:05.02,0:23:07.56,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}Tu sonrisa deseo ver.
+Dialogue: 0,0:23:07.73,0:23:13.61,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}Me aferro a los recuerdos\Nque vivos anhelo mantener.
+Dialogue: 0,0:23:13.78,0:23:20.08,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}Palabras más valiosas que una despedida\Nson las que quisiera expresarte.
+Dialogue: 0,0:23:20.25,0:23:25.75,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}Normales y corrientes, pero especiales.
+Dialogue: 0,0:23:25.92,0:23:29.29,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}Existen cosas\Nque no habría podido presenciar
+Dialogue: 0,0:23:29.46,0:23:32.34,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}si con esta vista\Nno hubiese podido contar.
+Dialogue: 0,0:23:32.51,0:23:37.09,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}Ignoro por qué estas imágenes\Nempezaron a rebosar.
+Dialogue: 0,0:23:37.26,0:23:43.18,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}Lo tengo claro,\Nque si volviera a nacer,
+Dialogue: 0,0:23:43.35,0:23:49.02,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}este mismo lugar volvería a escoger.
+Dialogue: 0,0:23:49.19,0:23:55.03,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}E igual de claro tengo\Nque, si nos volviéramos a encontrar,
+Dialogue: 0,0:23:55.20,0:24:00.78,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}de la mano jamás te iba a soltar\Ny en el presente querría habitar.
+Dialogue: 0,0:24:00.95,0:24:03.75,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}Aunque a mi palabra faltase,
+Dialogue: 0,0:24:03.92,0:24:06.66,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}aunque en días de soledad me perdiese,
+Dialogue: 0,0:24:06.83,0:24:12.81,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}mis lágrimas de alegría serán,\Npues un nuevo amanecer llegará.
+Dialogue: 0,0:24:13.01,0:24:15.42,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}Al oído esta nana te canto
+Dialogue: 0,0:24:15.64,0:24:20.02,Cart_C_Tim,CARTEL,0000,0000,0000,,{\b0\fad(800,0)\bord1\blur0.6\fs18\pos(320,245)}Traducción: Iván Fraile Ramos\NEdición: Álvaro Jimeno\NControl de calidad: Nicolás Sepúlveda{\b1}
+Dialogue: 0,0:24:15.68,0:24:19.43,Cart_Ending,ED LYRICS,0000,0000,0000,,{\blur2}para que a casa vuelvas sano y salvo.
+Dialogue: 0,0:24:20.27,0:24:22.89,Gen_Main,HEITER,0000,0000,0000,,¿Hay alguien que te halague?
+Dialogue: 0,0:24:20.89,0:24:22.89,Gen_Main_Up,KRAFT,0000,0000,0000,,¿Estás en un viaje al cielo?
+Dialogue: 0,0:24:21.31,0:24:23.06,Gen_Main,FERN,0000,0000,0000,,{\a9}No sé si lo entiendo.
+Dialogue: 0,0:24:22.81,0:24:24.69,Gen_Main_Up,STARK,0000,0000,0000,,Qué bien te conservas, viejo.
+Dialogue: 0,0:24:23.06,0:24:26.19,Gen_Main,GRANAT,0000,0000,0000,,La mayor ciudad de la magia\Nen el norte: Äusserst.
+Dialogue: 0,0:24:24.56,0:24:26.02,Gen_Main,FRIEREN,0000,0000,0000,,{\a11}¿Un mago de primer nivel?
+Dialogue: 0,0:24:25.23,0:24:27.15,Gen_Main,FERN,0000,0000,0000,,{\a9}¿Qué es esa baratija?
+Dialogue: 0,0:24:26.19,0:24:27.90,Gen_Main_Up,KRAFT,0000,0000,0000,,Significa que somos elfos.
+Dialogue: 0,0:24:27.57,0:24:30.03,Cart_A_Tim,CARTEL,0000,0000,0000,,{\fsp1\b0\fad(500,0)\pos(320,86)\bord0\c&H201B1C&\blur5\t(0,271,\blur0)\t(312,1188,\c&HFFFFFF&)\t(\fsp0)}Episodio 11\N{\fs30}El invierno de las tierras del norte
+Dialogue: 0,0:24:27.98,0:24:30.10,Gen_Main,FRIEREN,0000,0000,0000,,Es el invierno de las tierras del norte.

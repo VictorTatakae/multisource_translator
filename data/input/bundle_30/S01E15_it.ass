@@ -1,0 +1,362 @@
+[Script Info]
+Title: [Erai-raws] Italiano
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: main,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0015,0
+Style: top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,0010,0010,0015,0
+Style: italics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,0,2,0010,0010,0015,0
+Style: italicstop,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,0,8,0010,0010,0015,0
+Style: flashback,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: flashbackitalics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+Style: flashbacktop,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,0
+Style: flashbackitalicstop,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,0
+Style: doublespeak,Trebuchet MS,22,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,4,2,0010,0010,0015,0
+Style: flashdoublespeak,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,4,2,0010,0010,0018,0
+Style: overlap,Trebuchet MS,22,&H00109000,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+Style: Location,Trebuchet MS,14,&H00E6EEF4,&H000000FF,&H0030343C,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0010,0010,0065,1
+Style: NextEp,Times New Roman,20,&H00F3F4F2,&H000000FF,&H000A0A09,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0010,0010,0200,1
+Style: Logo Sigla,Verdana,34,&H002A0496,&H000000FF,&H000E075B,&H000E075B,-1,0,0,0,100,100,0,0,1,0,2,7,0372,0010,0017,1
+Style: TitoloEp,Times New Roman,16,&H00DCDFDE,&H000000FF,&H00BBBBBB,&H00000000,-1,0,0,0,100,100,0,0,1,0,1,7,0038,0010,0050,1
+Style: Messaggi,Arial,14,&H00EFF4FF,&H000000FF,&H00120F26,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,0010,0010,0229,1
+Style: Schermate,Trebuchet MS,16,&H00FFFFFD,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,1,0168,0010,0284,1
+Style: Eyecatch,Verdana,10,&H00290298,&H000000FF,&H00D9D5FE,&H000E075B,-1,0,0,0,100,100,0,0,1,1,0,1,0568,0000,0071,1
+Style: Cartelli,Trebuchet MS,16,&H00E1E9E5,&H000000FF,&H000C1410,&H00000000,-1,-1,0,0,100,100,0,0,1,1,0,2,0010,0010,0050,1
+Style: doppelganger,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+Style: sign_16006_140_DEsideri_il_pote,Arial,40,&H002400D8,&H000000FF,&H00120F26,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0010,0010,0229,1
+Style: flashbackdoublespeak,Trebuchet MS,22,&H00400000,&H000000FF,&H00FFFFFF,&H00400000,-1,0,0,0,100,100,0,0,1,2,4,2,0010,0010,0015,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:14.69,0:00:16.03,flashback,R,0000,0000,0000,,Qualcuno a cui voglio bene?
+Dialogue: 0,0:00:16.03,0:00:17.03,flashback,Rif,0000,0000,0000,,Esatto.
+Dialogue: 0,0:00:17.03,0:00:19.01,flashback,Rif,0000,0000,0000,,Hai già una persona speciale?
+Dialogue: 0,0:00:19.45,0:00:21.29,flashback,R,0000,0000,0000,,Vediamo...
+Dialogue: 0,0:00:22.91,0:00:24.87,flashback,R,0000,0000,0000,,Il mio papà, credo.
+Dialogue: 0,0:00:24.87,0:00:28.50,flashback,Rif,0000,0000,0000,,No... non era quello che intendevo...
+Dialogue: 0,0:00:29.09,0:00:30.95,flashback,R,0000,0000,0000,,Tu invece, Riphana?
+Dialogue: 0,0:00:30.95,0:00:32.06,flashback,R,0000,0000,0000,,C'è qualcuno a cui vuoi bene?
+Dialogue: 0,0:00:33.55,0:00:35.17,flashback,Rif,0000,0000,0000,,Io...
+Dialogue: 0,0:00:35.64,0:00:39.05,flashback,Rif,0000,0000,0000,,Vorrei sposare qualcuno che\Nsomigli a uno degli eroi leggendari.
+Dialogue: 0,0:00:39.61,0:00:41.66,flashback,R,0000,0000,0000,,Tipo l'Eroe dello Scudo?
+Dialogue: 0,0:00:42.14,0:00:43.64,flashback,R,0000,0000,0000,,Piacerebbe anche a me incontrarlo!
+Dialogue: 0,0:00:53.74,0:00:55.15,flashback,Keel,0000,0000,0000,,Guardate!
+Dialogue: 0,0:01:03.29,0:01:05.37,main,Idol,0000,0000,0000,,T-Ti scongiuro!
+Dialogue: 0,0:01:05.37,0:01:07.08,main,Idol,0000,0000,0000,,Risparmiami!
+Dialogue: 0,0:01:08.67,0:01:12.10,main,R,0000,0000,0000,,Tu, che nei tuoi sotterranei\Nhai privato della vita innumerevoli semi-umani...
+Dialogue: 0,0:01:12.10,0:01:13.55,main,R,0000,0000,0000,,mi chiedi di risparmiarti?!
+Dialogue: 0,0:01:13.88,0:01:14.85,main,Idol,0000,0000,0000,,Ma tu...
+Dialogue: 0,0:01:15.16,0:01:16.11,main,Idol,0000,0000,0000,,Non è possibile!
+Dialogue: 0,0:01:16.51,0:01:18.86,main,Idol,0000,0000,0000,,Sei uno di quelli che tenevo nei sotterranei?!
+Dialogue: 0,0:01:18.86,0:01:20.01,main,Idol,0000,0000,0000,,Uno dei semi-umani
+Dialogue: 0,0:01:20.01,0:01:21.64,main,Idol,0000,0000,0000,,di quel villaggio?!
+Dialogue: 0,0:01:39.49,0:01:43.29,Logo Sigla,,0000,0000,0000,,{\fad(925,0)\shad0\c&HFEFDFF&\t(736,1278,\c&H25029D&}The Rising\Nof the\NShield Hero
+Dialogue: 0,0:02:53.52,0:02:57.23,TitoloEp,,0000,0000,0000,,{\fad(486,750)}1   5       {\fs20}Raphtalia
+Dialogue: 0,0:02:56.82,0:02:57.36,main,Idol,0000,0000,0000,,Asp—
+Dialogue: 0,0:02:57.36,0:02:58.82,main,Idol,0000,0000,0000,,Aspetta!
+Dialogue: 0,0:02:58.82,0:03:03.96,main,Idol,0000,0000,0000,,Se non vi avessi comprati io,\Nvoialtri sareste morti come cani!
+Dialogue: 0,0:03:03.96,0:03:05.33,main,R,0000,0000,0000,,Silenzio!
+Dialogue: 0,0:03:06.16,0:03:09.08,main,R,0000,0000,0000,,Credi che mi sia scordata ciò che hai fatto?!
+Dialogue: 0,0:03:09.08,0:03:10.71,main,R,0000,0000,0000,,Non l'ho dimenticato!
+Dialogue: 0,0:03:10.71,0:03:12.29,main,R,0000,0000,0000,,Non potrò mai dimenticarlo!
+Dialogue: 0,0:03:12.29,0:03:14.63,main,Idol,0000,0000,0000,,A-Ammetto di aver sbagliato!
+Dialogue: 0,0:03:14.63,0:03:16.11,main,Idol,0000,0000,0000,,T-Ti chiedo perdono!
+Dialogue: 0,0:03:16.11,0:03:17.34,main,Idol,0000,0000,0000,,Mi pento amaramente!
+Dialogue: 0,0:03:18.12,0:03:21.30,main,R,0000,0000,0000,,Per colpa di un simile infame, Riphana...
+Dialogue: 0,0:03:23.95,0:03:24.77,main,Idol,0000,0000,0000,,Non farlo!
+Dialogue: 0,0:03:24.77,0:03:25.93,main,Idol,0000,0000,0000,,Fermati, ti prego!
+Dialogue: 0,0:03:28.56,0:03:29.81,main,N,0000,0000,0000,,Raphtalia.
+Dialogue: 0,0:03:30.64,0:03:35.02,main,N,0000,0000,0000,,Uccidere questo tizio\Nti permetterebbe di chiudere i conti con il passato?
+Dialogue: 0,0:03:35.48,0:03:38.78,main,N,0000,0000,0000,,Non sei diventata forte\Nsolo grazie a quella spada, dico bene?
+Dialogue: 0,0:03:47.53,0:03:51.64,main,R,0000,0000,0000,,Hai torturato e ucciso\Nun gran numero di poveri bambini semi-umani...
+Dialogue: 0,0:03:52.16,0:03:53.92,main,R,0000,0000,0000,,Sei feccia della peggior specie.
+Dialogue: 0,0:03:54.54,0:03:56.67,main,R,0000,0000,0000,,Non potrò mai perdonarti.
+Dialogue: 0,0:03:57.25,0:03:59.17,main,R,0000,0000,0000,,Ma se ora ti uccidessi...
+Dialogue: 0,0:03:59.67,0:04:02.88,main,R,0000,0000,0000,,finirei per diventare in tutto e per tutto uguale a te.
+Dialogue: 0,0:04:05.18,0:04:07.30,main,R,0000,0000,0000,,Pertanto ti risparmierò.
+Dialogue: 0,0:04:07.72,0:04:11.73,main,R,0000,0000,0000,,Continuerai a vivere\Ne farai ammenda per i tuoi peccati.
+Dialogue: 0,0:04:12.27,0:04:14.48,main,Idol,0000,0000,0000,,Insolente...
+Dialogue: 0,0:04:14.48,0:04:16.81,main,Idol,0000,0000,0000,,Sei un insetto schifoso!
+Dialogue: 0,0:04:32.66,0:04:34.12,main,Idol,0000,0000,0000,,Maledetta!
+Dialogue: 0,0:04:35.08,0:04:38.04,main,Idol,0000,0000,0000,,I semi-umani dovrebbero morire tutti!
+Dialogue: 0,0:04:48.89,0:04:49.94,main,Sol,0000,0000,0000,,Nobile Idol!
+Dialogue: 0,0:04:50.09,0:04:51.31,top,Sol,0000,0000,0000,,Nobile Idol!
+Dialogue: 0,0:04:51.17,0:04:52.93,main,Sol,0000,0000,0000,,Il nobile Idol è morto!
+Dialogue: 0,0:04:52.93,0:04:53.81,main,Sol,0000,0000,0000,,Ritirata!
+Dialogue: 0,0:04:53.81,0:04:55.27,main,Sol,0000,0000,0000,,Ritiriamoci!
+Dialogue: 0,0:04:55.27,0:04:57.27,main,F,0000,0000,0000,,Raphtalia, stai bene?
+Dialogue: 0,0:04:57.27,0:04:58.27,main,Melt,0000,0000,0000,,Raphtalia...
+Dialogue: 0,0:04:58.65,0:05:00.07,main,R,0000,0000,0000,,Signor Naofumi...
+Dialogue: 0,0:05:00.50,0:05:01.68,main,R,0000,0000,0000,,Io...
+Dialogue: 0,0:05:02.12,0:05:03.61,main,N,0000,0000,0000,,Non è colpa tua.
+Dialogue: 0,0:05:03.94,0:05:04.95,main,R,0000,0000,0000,,Però...
+Dialogue: 0,0:05:06.49,0:05:07.78,main,N,0000,0000,0000,,Tranquilla.
+Dialogue: 0,0:05:07.78,0:05:09.58,main,Van,0000,0000,0000,,Nobile Eroe dello Scudo...
+Dialogue: 0,0:05:09.58,0:05:12.79,main,Van,0000,0000,0000,,Vi sono riconoscente. Mi avete salvato.
+Dialogue: 0,0:05:12.79,0:05:14.08,main,Melt,0000,0000,0000,,Reichnott!
+Dialogue: 0,0:05:14.08,0:05:15.12,main,Melt,0000,0000,0000,,Siete ferito?
+Dialogue: 0,0:05:15.12,0:05:16.25,main,Van,0000,0000,0000,,Sto bene.
+Dialogue: 0,0:05:16.25,0:05:17.75,main,Melt,0000,0000,0000,,Fast Aqua Heal.
+Dialogue: 0,0:05:21.00,0:05:22.76,main,Van,0000,0000,0000,,Approfittiamone per scappare.
+Dialogue: 0,0:05:22.76,0:05:23.93,main,N,0000,0000,0000,,Sì.
+Dialogue: 0,0:05:23.93,0:05:26.09,main,N,0000,0000,0000,,Ma prima di farlo...
+Dialogue: 0,0:05:28.59,0:05:31.89,main,R,0000,0000,0000,,Idol rinchiudeva i suoi schiavi semi-umani\Nnei sotterranei...
+Dialogue: 0,0:05:32.64,0:05:34.18,main,R,0000,0000,0000,,e li torturava.
+Dialogue: 0,0:05:34.60,0:05:35.89,main,Van,0000,0000,0000,,Come fai a saperlo?
+Dialogue: 0,0:05:36.48,0:05:37.55,main,R,0000,0000,0000,,Perché anche io...
+Dialogue: 0,0:05:37.88,0:05:39.90,main,R,0000,0000,0000,,sono stata imprigionata là sotto.
+Dialogue: 0,0:05:45.03,0:05:46.82,main,N,0000,0000,0000,,Possiamo andarcene subito, se vuoi.
+Dialogue: 0,0:05:47.12,0:05:49.20,main,R,0000,0000,0000,,No, ce la faccio.
+Dialogue: 0,0:05:53.49,0:05:57.08,flashbackitalics,RMom,0000,0000,0000,,Sii sempre sorridente e cerca di andare d'accordo \Ncon gli abitanti del villaggio.
+Dialogue: 0,0:05:57.08,0:05:59.12,flashbackitalics,RDad,0000,0000,0000,,E, nelle avversità, sorridi ancora di più.
+Dialogue: 0,0:05:59.12,0:06:03.46,flashback,RDad,0000,0000,0000,,Devi continuare a sorridere\Nper rendere felice anche chi ti sta attorno.
+Dialogue: 0,0:06:05.63,0:06:08.30,flashback,R,0000,0000,0000,,Papà... Mamma...
+Dialogue: 0,0:06:08.30,0:06:10.72,flashback,R,0000,0000,0000,,Non piangerò mai più.
+Dialogue: 0,0:06:12.43,0:06:14.85,flashback,R,0000,0000,0000,,Quindi... vegliate su di me.
+Dialogue: 0,0:06:21.36,0:06:22.69,flashback,R,0000,0000,0000,,Ascoltatemi tutti!
+Dialogue: 0,0:06:25.15,0:06:27.16,flashback,R,0000,0000,0000,,Siamo ancora vivi!
+Dialogue: 0,0:06:27.71,0:06:29.49,flashback,R,0000,0000,0000,,E continueremo a vivere!
+Dialogue: 0,0:06:29.49,0:06:34.12,flashback,R,0000,0000,0000,,Quindi, noi che siamo sopravvissuti\Nfaremo tornare questo villaggio com'era un tempo!
+Dialogue: 0,0:06:34.12,0:06:35.37,flashback,R,0000,0000,0000,,Sono certa che lo vorrebbero
+Dialogue: 0,0:06:35.87,0:06:38.00,flashback,R,0000,0000,0000,,anche coloro che non ci sono più!
+Dialogue: 0,0:06:40.12,0:06:41.04,flashback,Keel,0000,0000,0000,,Esatto!
+Dialogue: 0,0:06:42.33,0:06:44.67,flashback,Keel,0000,0000,0000,,Raphtalia ha ragione!
+Dialogue: 0,0:06:44.67,0:06:46.80,flashback,Rif,0000,0000,0000,,Proprio così! Rimbocchiamoci le maniche!
+Dialogue: 0,0:06:47.09,0:06:48.42,flashback,VilA,0000,0000,0000,,Giusto!
+Dialogue: 0,0:06:48.42,0:06:50.05,flashback,VilB,0000,0000,0000,,Ricostruiamo il villaggio!
+Dialogue: 0,0:06:58.64,0:07:00.56,flashback,Keel,0000,0000,0000,,Senti, Raphtalia...
+Dialogue: 0,0:07:02.60,0:07:06.03,flashback,Keel,0000,0000,0000,,I tuoi genitori sono morti.
+Dialogue: 0,0:07:06.03,0:07:07.07,flashback,Keel,0000,0000,0000,,Ecco...
+Dialogue: 0,0:07:07.55,0:07:09.07,flashback,Keel,0000,0000,0000,,Non sei triste?
+Dialogue: 0,0:07:11.37,0:07:12.74,flashback,R,0000,0000,0000,,Certo che lo sono.
+Dialogue: 0,0:07:13.87,0:07:15.58,flashback,R,0000,0000,0000,,Ma non voglio piangere.
+Dialogue: 0,0:07:16.04,0:07:20.66,flashback,R,0000,0000,0000,,Perché mio padre mi ha detto\Ndi sorridere anche nelle avversità.
+Dialogue: 0,0:07:21.62,0:07:24.42,flashback,Rif,0000,0000,0000,,Tu ce la stai mettendo tutta\Ncon un sorriso in volto.
+Dialogue: 0,0:07:24.42,0:07:26.09,flashback,Rif,0000,0000,0000,,Anche io farò del mio meglio!
+Dialogue: 0,0:07:26.09,0:07:27.13,flashback,Bo,0000,0000,0000,,Già!
+Dialogue: 0,0:07:29.09,0:07:30.05,flashback,Rif,0000,0000,0000,,Ehi.
+Dialogue: 0,0:07:30.05,0:07:31.13,flashback,Rif,0000,0000,0000,,Guardate.
+Dialogue: 0,0:07:33.47,0:07:35.10,flashback,VilC,0000,0000,0000,,Sono degli aiuti dalla capitale?
+Dialogue: 0,0:07:35.10,0:07:35.97,flashback,VilD,0000,0000,0000,,Evviva!
+Dialogue: 0,0:07:44.11,0:07:45.90,flashback,Sol,0000,0000,0000,,Forza! Sbrigati a salire!
+Dialogue: 0,0:07:47.11,0:07:48.90,flashback,Sol,0000,0000,0000,,Non farci perdere tempo!
+Dialogue: 0,0:07:51.40,0:07:52.55,flashback,Keel,0000,0000,0000,,Raphtalia!
+Dialogue: 0,0:07:52.55,0:07:53.82,flashback,Sol,0000,0000,0000,,Sali, moccioso!
+Dialogue: 0,0:08:14.72,0:08:16.72,main,F,0000,0000,0000,,Mel, va tutto bene?
+Dialogue: 0,0:08:17.06,0:08:17.93,main,Mel,0000,0000,0000,,Sì.
+Dialogue: 0,0:08:24.94,0:08:27.15,italics,N,0000,0000,0000,,Raphtalia era rinchiusa in un posto simile?
+Dialogue: 0,0:08:28.98,0:08:31.49,italics,N,0000,0000,0000,,Non ci vuole molto a capire cosa accadeva qua dentro.
+Dialogue: 0,0:08:31.49,0:08:34.07,italics,N,0000,0000,0000,,Il solo pensiero mi dà la nausea.
+Dialogue: 0,0:08:45.33,0:08:46.66,flashback,Idol,0000,0000,0000,,Maledizione!
+Dialogue: 0,0:08:47.96,0:08:49.34,flashback,Idol,0000,0000,0000,,Mi annoi!
+Dialogue: 0,0:08:50.00,0:08:51.76,flashback,Idol,0000,0000,0000,,Urla un po' di più!
+Dialogue: 0,0:09:06.81,0:09:08.23,flashback,R,0000,0000,0000,,Riphana...
+Dialogue: 0,0:09:15.73,0:09:18.16,flashback,R,0000,0000,0000,,Riphana, mangia qualcosa.
+Dialogue: 0,0:09:21.37,0:09:25.91,flashback,R,0000,0000,0000,,Non preoccuparti.\NSono certa che l'Eroe dello Scudo verrà a salvarci.
+Dialogue: 0,0:09:37.33,0:09:38.34,flashback,R,0000,0000,0000,,Riphana?
+Dialogue: 0,0:09:41.81,0:09:43.34,flashback,R,0000,0000,0000,,Scotti tantissimo!
+Dialogue: 0,0:09:44.60,0:09:45.56,flashback,Rif,0000,0000,0000,,Ascolta...
+Dialogue: 0,0:09:46.11,0:09:47.64,flashback,Rif,0000,0000,0000,,Quella bandiera...
+Dialogue: 0,0:09:48.22,0:09:49.52,flashback,Rif,0000,0000,0000,,te la ricordi?
+Dialogue: 0,0:09:51.11,0:09:56.61,flashback,Rif,0000,0000,0000,,Era la testimonianza che a noi semi-umani \Nera stato concesso di costruire il nostro villaggio.
+Dialogue: 0,0:09:57.40,0:09:58.09,flashback,R,0000,0000,0000,,Sì...
+Dialogue: 0,0:09:58.66,0:10:00.82,flashback,R,0000,0000,0000,,Sì, me la ricordo.
+Dialogue: 0,0:10:02.37,0:10:04.16,flashback,Rif,0000,0000,0000,,Vorrei rivederla ancora...
+Dialogue: 0,0:10:05.25,0:10:07.12,flashback,R,0000,0000,0000,,Ci riuscirai! Ne sono certa!
+Dialogue: 0,0:10:08.04,0:10:09.00,flashback,Rif,0000,0000,0000,,Sì...
+Dialogue: 0,0:10:18.08,0:10:19.76,flashback,Rif,0000,0000,0000,,Raphtalia...
+Dialogue: 0,0:10:24.97,0:10:26.02,flashback,R,0000,0000,0000,,Cosa?
+Dialogue: 0,0:10:27.86,0:10:30.44,flashback,Rif,0000,0000,0000,,Voglio tornare... al villaggio...
+Dialogue: 0,0:10:31.98,0:10:32.64,flashback,R,0000,0000,0000,,Sì...
+Dialogue: 0,0:10:33.14,0:10:34.15,flashback,R,0000,0000,0000,,Torniamo a casa...
+Dialogue: 0,0:10:34.69,0:10:36.44,flashback,R,0000,0000,0000,,Torniamo insieme al villaggio.
+Dialogue: 0,0:10:37.17,0:10:38.65,flashback,Rif,0000,0000,0000,,Voglio andare a casa...
+Dialogue: 0,0:10:43.49,0:10:44.66,flashback,Rif,0000,0000,0000,,Ma quella...
+Dialogue: 0,0:10:49.55,0:10:50.99,flashback,R,0000,0000,0000,,Scusami.
+Dialogue: 0,0:10:50.99,0:10:53.25,flashback,R,0000,0000,0000,,Non mi è uscita molto bene.
+Dialogue: 0,0:10:53.25,0:10:54.29,flashback,Rif,0000,0000,0000,,No...
+Dialogue: 0,0:10:54.71,0:10:55.94,flashback,Rif,0000,0000,0000,,È bellissima.
+Dialogue: 0,0:10:56.56,0:10:57.72,flashback,Rif,0000,0000,0000,,Grazie.
+Dialogue: 0,0:11:07.65,0:11:09.02,flashback,R,0000,0000,0000,,Riphana?
+Dialogue: 0,0:11:12.48,0:11:13.48,flashback,Guard,0000,0000,0000,,Ehi!
+Dialogue: 0,0:11:15.00,0:11:15.86,flashback,Guard,0000,0000,0000,,Esci.
+Dialogue: 0,0:11:23.64,0:11:26.45,flashback,Guard,0000,0000,0000,,Sei stata venduta a un mercante di schiavi.
+Dialogue: 0,0:11:26.83,0:11:29.20,flashback,R,0000,0000,0000,,E Riphana?
+Dialogue: 0,0:11:29.68,0:11:31.12,flashback,R,0000,0000,0000,,Ehi!
+Dialogue: 0,0:11:31.12,0:11:33.46,flashback,Guard,0000,0000,0000,,Questa è l'unica che è stata venduta.
+Dialogue: 0,0:11:33.46,0:11:34.46,flashback,Guard,0000,0000,0000,,Parti pure.
+Dialogue: 0,0:11:34.46,0:11:35.96,flashback,R,0000,0000,0000,,Che ne sarà di Riphana?!
+Dialogue: 0,0:11:36.99,0:11:38.80,flashback,Guard,0000,0000,0000,,Quella ormai è spacciata.
+Dialogue: 0,0:11:50.23,0:11:53.53,flashback,R,0000,0000,0000,,...sorridi... nelle avversità...
+Dialogue: 0,0:11:55.65,0:11:56.61,flashback,R,0000,0000,0000,,Eh?
+Dialogue: 0,0:11:57.41,0:11:59.49,flashback,R,0000,0000,0000,,Com'è che si faceva a sorridere?
+Dialogue: 0,0:12:16.11,0:12:17.84,main,Van,0000,0000,0000,,Qui c'è qualcuno ancora vivo!
+Dialogue: 0,0:12:19.55,0:12:21.51,main,N,0000,0000,0000,,Raphtalia! Andiamo!
+Dialogue: 0,0:12:29.43,0:12:31.06,main,Van,0000,0000,0000,,Non hai più nulla da temere.
+Dialogue: 0,0:12:31.98,0:12:33.14,main,Melt,0000,0000,0000,,Naofumi!
+Dialogue: 0,0:12:33.14,0:12:34.35,main,Melt,0000,0000,0000,,Ce n'è uno anche qui!
+Dialogue: 0,0:12:43.75,0:12:45.82,main,F,0000,0000,0000,,Ce n'è un altro anche qui!
+Dialogue: 0,0:12:56.79,0:12:59.29,main,R,0000,0000,0000,,Keel... sei tu?
+Dialogue: 0,0:12:57.54,0:13:02.26,Eyecatch,R,0000,0000,0000,,{\fad(475,1)\pos(91,289)}The Rising\Nof the\NShield Hero
+Dialogue: 0,0:13:02.92,0:13:04.05,main,R,0000,0000,0000,,Keel!
+Dialogue: 0,0:13:04.47,0:13:05.59,main,R,0000,0000,0000,,Cosa ci fai qui?
+Dialogue: 0,0:13:06.80,0:13:08.64,main,Keel,0000,0000,0000,,Chi... sei?
+Dialogue: 0,0:13:09.60,0:13:12.35,main,R,0000,0000,0000,,Allora hanno portato qui anche te?
+Dialogue: 0,0:13:12.85,0:13:13.91,main,R,0000,0000,0000,,Meno male...
+Dialogue: 0,0:13:14.46,0:13:15.94,main,R,0000,0000,0000,,Sono felice che tu sia vivo.
+Dialogue: 0,0:13:25.07,0:13:27.16,main,Keel,0000,0000,0000,,Signorina... chi sei?
+Dialogue: 0,0:13:27.16,0:13:29.78,main,R,0000,0000,0000,,L'hai dimenticato? Sono Raphtalia.
+Dialogue: 0,0:13:29.78,0:13:31.49,main,Keel,0000,0000,0000,,Raphtalia?
+Dialogue: 0,0:13:31.96,0:13:33.24,main,Keel,0000,0000,0000,,Non è possibile.
+Dialogue: 0,0:13:33.24,0:13:35.26,main,Keel,0000,0000,0000,,Non puoi essere lei.
+Dialogue: 0,0:13:35.75,0:13:37.04,main,Keel,0000,0000,0000,,N-Non ti avvicinare!
+Dialogue: 0,0:13:37.04,0:13:39.04,main,R,0000,0000,0000,,Ti ricordi quella volta?
+Dialogue: 0,0:13:39.04,0:13:41.92,main,R,0000,0000,0000,,Quando ti sei tuffato in mare e stavi per affogare,
+Dialogue: 0,0:13:41.92,0:13:44.17,main,R,0000,0000,0000,,e la signorina Sadina ha dovuto salvarti?
+Dialogue: 0,0:13:45.00,0:13:48.93,main,R,0000,0000,0000,,E di quando hai mangiato quel fungo velenoso\Ne ti è venuto il mal di pancia?
+Dialogue: 0,0:13:49.26,0:13:53.89,main,R,0000,0000,0000,,Stavi malissimo\Ne mi hai pregata di mantenere il segreto.
+Dialogue: 0,0:13:54.35,0:13:58.01,main,R,0000,0000,0000,,Dopo l'Ondata,\Nquando ho proposto di ricostruire il villaggio,
+Dialogue: 0,0:13:58.01,0:14:00.98,main,R,0000,0000,0000,,tu sei stato il primo ad accettare.
+Dialogue: 0,0:14:02.07,0:14:03.15,main,R,0000,0000,0000,,Mi hai resa...
+Dialogue: 0,0:14:03.96,0:14:05.40,main,R,0000,0000,0000,,molto felice.
+Dialogue: 0,0:14:06.92,0:14:08.45,main,Keel,0000,0000,0000,,Raphtalia...
+Dialogue: 0,0:14:09.66,0:14:11.30,main,Keel,0000,0000,0000,,Sei davvero tu!
+Dialogue: 0,0:14:11.90,0:14:13.14,main,R,0000,0000,0000,,Grazie!
+Dialogue: 0,0:14:13.14,0:14:15.66,main,R,0000,0000,0000,,Sono felice che tu sia ancora vivo!
+Dialogue: 0,0:14:17.71,0:14:19.50,main,Keel,0000,0000,0000,,Loro chi sono?
+Dialogue: 0,0:14:19.50,0:14:20.74,main,R,0000,0000,0000,,Ascolta...
+Dialogue: 0,0:14:21.33,0:14:23.84,main,R,0000,0000,0000,,Ora combatto al fianco dell'Eroe dello Scudo.
+Dialogue: 0,0:14:24.49,0:14:26.88,main,Keel,0000,0000,0000,,L'Eroe... dello Scudo?
+Dialogue: 0,0:14:27.34,0:14:28.00,main,R,0000,0000,0000,,Esatto.
+Dialogue: 0,0:14:28.42,0:14:31.20,main,R,0000,0000,0000,,È venuto qui per salvarvi.
+Dialogue: 0,0:14:31.61,0:14:33.10,main,N,0000,0000,0000,,Mostrami quelle ferite.
+Dialogue: 0,0:14:41.02,0:14:42.66,main,Keel,0000,0000,0000,,È davvero lui.
+Dialogue: 0,0:14:42.66,0:14:45.82,main,Keel,0000,0000,0000,,L'Eroe dello Scudo esiste davvero!
+Dialogue: 0,0:14:47.24,0:14:48.08,main,R,0000,0000,0000,,Va tutto bene?
+Dialogue: 0,0:14:49.70,0:14:50.70,main,Keel,0000,0000,0000,,Sì.
+Dialogue: 0,0:14:51.20,0:14:52.49,main,Keel,0000,0000,0000,,Capisco...
+Dialogue: 0,0:14:52.95,0:14:56.49,main,Keel,0000,0000,0000,,Sono certo che anche Riphana sarebbe stata felice\Ndi poter incontrare l'Eroe dello Scudo.
+Dialogue: 0,0:14:56.93,0:14:58.08,main,R,0000,0000,0000,,Keel...
+Dialogue: 0,0:14:58.91,0:15:00.10,main,R,0000,0000,0000,,Dov'è Riphana?
+Dialogue: 0,0:15:00.65,0:15:02.21,main,R,0000,0000,0000,,Anche lei...
+Dialogue: 0,0:15:05.67,0:15:07.51,flashbackitalics,Rif,0000,0000,0000,,Ascolta, Raphtalia.
+Dialogue: 0,0:15:08.59,0:15:12.97,flashback,Rif,0000,0000,0000,,Pensi che l'Eroe dello Scudo... verrà a salvarci?
+Dialogue: 0,0:15:13.43,0:15:15.56,flashbackitalics,R,0000,0000,0000,,Ne sono certa!
+Dialogue: 0,0:15:15.56,0:15:17.47,flashbackitalics,Rif,0000,0000,0000,,Non vedo l'ora di incontrarlo.
+Dialogue: 0,0:15:17.93,0:15:19.06,flashbackitalics,Rif,0000,0000,0000,,E poi...
+Dialogue: 0,0:15:19.48,0:15:20.44,flashbackitalics,R,0000,0000,0000,,E poi?
+Dialogue: 0,0:15:24.40,0:15:26.57,flashback,Rif,0000,0000,0000,,Gli chiederò di prendermi in sposa.
+Dialogue: 0,0:16:00.06,0:16:02.19,main,F,0000,0000,0000,,Padroncino...
+Dialogue: 0,0:16:02.90,0:16:06.90,main,Melt,0000,0000,0000,,Non riesco a credere che a Melromarc\Naccadano queste atrocità.
+Dialogue: 0,0:16:07.52,0:16:08.98,main,Van,0000,0000,0000,,Principessa Melty...
+Dialogue: 0,0:16:08.98,0:16:13.91,main,Van,0000,0000,0000,,Mi rincresce dirvelo,\Nma cose simili si verificano in tutto il regno.
+Dialogue: 0,0:16:13.91,0:16:15.41,main,Melt,0000,0000,0000,,Non è possibile...
+Dialogue: 0,0:16:15.99,0:16:18.87,main,Van,0000,0000,0000,,Per questo l'esistenza del feudo di Sayette\Nera importante...
+Dialogue: 0,0:16:19.62,0:16:21.04,main,Van,0000,0000,0000,,Tuttavia, ora...
+Dialogue: 0,0:16:21.62,0:16:25.08,flashback,Mirelia,0000,0000,0000,,Melty, ho bisogno che tu faccia una cosa per me.
+Dialogue: 0,0:16:26.09,0:16:27.29,flashback,Mirelia,0000,0000,0000,,Ritorna alla capitale
+Dialogue: 0,0:16:27.29,0:16:31.84,flashback,Mirelia,0000,0000,0000,,e ammonisci il Re per l'ingiusto\Ncomportamento discriminatorio che sta tenendo.
+Dialogue: 0,0:16:32.72,0:16:35.89,flashback,Mirelia,0000,0000,0000,,{\fad(0,575)}In condizioni normali lo farei io, tuttavia...
+Dialogue: 0,0:16:38.68,0:16:39.84,main,R,0000,0000,0000,,Ti chiedo scusa.
+Dialogue: 0,0:16:40.63,0:16:41.82,main,R,0000,0000,0000,,Sono arrivata tardi.
+Dialogue: 0,0:16:42.73,0:16:45.02,main,N,0000,0000,0000,,Raphtalia, di chi sono quelle ossa?
+Dialogue: 0,0:16:45.69,0:16:47.02,main,R,0000,0000,0000,,Di Riphana.
+Dialogue: 0,0:16:48.02,0:16:51.78,main,R,0000,0000,0000,,Una bambina più delicata e gentile di me...
+Dialogue: 0,0:16:52.36,0:16:53.66,main,R,0000,0000,0000,,che avrebbe voluto conoscerti...
+Dialogue: 0,0:16:54.39,0:16:57.62,main,R,0000,0000,0000,,Che diceva sempre\Ndi voler incontrare l'Eroe dello Scudo...
+Dialogue: 0,0:16:59.99,0:17:02.96,main,N,0000,0000,0000,,Seppelliamo lei e tutti gli altri come si deve.
+Dialogue: 0,0:17:03.40,0:17:05.46,main,N,0000,0000,0000,,Non possiamo lasciarli in un posto simile.
+Dialogue: 0,0:17:07.00,0:17:07.92,main,N,0000,0000,0000,,Che c'è?
+Dialogue: 0,0:17:09.08,0:17:11.21,main,R,0000,0000,0000,,Non riesco a perdonarmi.
+Dialogue: 0,0:17:11.80,0:17:14.34,main,R,0000,0000,0000,,Non sono riuscita a proteggere nessuno.
+Dialogue: 0,0:17:15.09,0:17:18.10,main,R,0000,0000,0000,,Prima di incontrarti, ero del tutto impotente.
+Dialogue: 0,0:17:18.80,0:17:20.31,main,R,0000,0000,0000,,Non potevo fare nulla.
+Dialogue: 0,0:17:21.56,0:17:25.52,main,R,0000,0000,0000,,Se solo fossi stata più forte,\Nsarei riuscita a proteggerli!
+Dialogue: 0,0:17:25.98,0:17:27.19,main,R,0000,0000,0000,,Sarebbero ancora...
+Dialogue: 0,0:17:28.06,0:17:29.84,main,Keel,0000,0000,0000,,Ma tu mi hai protetto!
+Dialogue: 0,0:17:30.31,0:17:33.00,main,Keel,0000,0000,0000,,Se tu non fossi venuta qui a salvarmi...
+Dialogue: 0,0:17:33.73,0:17:36.24,main,Keel,0000,0000,0000,,probabilmente sarei morto.
+Dialogue: 0,0:17:37.32,0:17:40.96,main,Keel,0000,0000,0000,,E se non ci siamo arresi,\Nse abbiamo continuato a resistere,
+Dialogue: 0,0:17:40.96,0:17:43.00,main,Keel,0000,0000,0000,,è solo merito del tuo sorriso.
+Dialogue: 0,0:17:43.00,0:17:46.00,main,Keel,0000,0000,0000,,Abbiamo deciso di sorridere nonostante le avversità!
+Dialogue: 0,0:17:46.00,0:17:46.99,main,R,0000,0000,0000,,Scusami.
+Dialogue: 0,0:17:48.83,0:17:51.09,main,R,0000,0000,0000,,Mi dispiace, Keel.
+Dialogue: 0,0:17:51.67,0:17:55.30,main,R,0000,0000,0000,,Io... non riesco più a sorridere come facevo un tempo.
+Dialogue: 0,0:17:56.26,0:17:57.68,main,R,0000,0000,0000,,Perché...
+Dialogue: 0,0:17:59.22,0:18:00.20,main,R,0000,0000,0000,,ho ucciso...
+Dialogue: 0,0:18:01.38,0:18:02.68,main,R,0000,0000,0000,,una persona.
+Dialogue: 0,0:18:05.18,0:18:06.35,main,N,0000,0000,0000,,Non è così.
+Dialogue: 0,0:18:06.94,0:18:07.98,main,R,0000,0000,0000,,Sono certa...
+Dialogue: 0,0:18:08.91,0:18:11.07,main,R,0000,0000,0000,,che ho sempre sbagliato tutto.
+Dialogue: 0,0:18:11.73,0:18:14.82,main,R,0000,0000,0000,,Tutto ciò che ho fatto finora...
+Dialogue: 0,0:18:14.82,0:18:16.99,main,R,0000,0000,0000,,è stato un errore.
+Dialogue: 0,0:18:16.99,0:18:18.57,main,N,0000,0000,0000,,Ti sbagli!
+Dialogue: 0,0:18:19.20,0:18:20.37,main,N,0000,0000,0000,,Raphtalia...
+Dialogue: 0,0:18:20.37,0:18:23.54,main,R,0000,0000,0000,,Non ho alcun diritto di stare al tuo fianco,\Nsignor Naofumi!
+Dialogue: 0,0:18:25.16,0:18:27.04,main,N,0000,0000,0000,,Tu non hai fatto nulla di male!
+Dialogue: 0,0:18:27.67,0:18:29.79,main,N,0000,0000,0000,,Se non ti avessi incontrata,
+Dialogue: 0,0:18:29.79,0:18:33.38,main,N,0000,0000,0000,,avrei abbandonato questo mondo,\Nsenza credere a nessuno!
+Dialogue: 0,0:18:38.76,0:18:39.97,main,N,0000,0000,0000,,Se ora mi trovo qui...
+Dialogue: 0,0:18:40.39,0:18:42.50,main,N,0000,0000,0000,,è solo merito tuo,
+Dialogue: 0,0:18:42.50,0:18:44.01,main,N,0000,0000,0000,,perché quella volta hai creduto in me.
+Dialogue: 0,0:18:44.79,0:18:46.73,main,N,0000,0000,0000,,È grazie a te che ho incontrato Filo e Melty.
+Dialogue: 0,0:18:47.48,0:18:50.35,main,Keel,0000,0000,0000,,Giusto! Sono certo che non è stato tutto un errore.
+Dialogue: 0,0:18:50.35,0:18:53.46,main,Keel,0000,0000,0000,,Dopotutto, tu che eri una bambina così minuta...
+Dialogue: 0,0:18:53.91,0:18:55.82,main,Keel,0000,0000,0000,,hai incontrato l'Eroe dello Scudo...
+Dialogue: 0,0:18:56.23,0:18:58.27,main,Keel,0000,0000,0000,,sei diventata così forte...
+Dialogue: 0,0:18:58.66,0:19:01.20,main,Keel,0000,0000,0000,,e sei venuta qui a salvarci!
+Dialogue: 0,0:19:02.74,0:19:03.62,main,N,0000,0000,0000,,Guarda.
+Dialogue: 0,0:19:04.79,0:19:07.62,main,N,0000,0000,0000,,È merito tuo se quei bambini sono sani e salvi.
+Dialogue: 0,0:19:09.50,0:19:11.08,main,R,0000,0000,0000,,Signor Naofumi...
+Dialogue: 0,0:19:12.29,0:19:13.63,main,N,0000,0000,0000,,Non piangere più.
+Dialogue: 0,0:19:15.38,0:19:17.66,main,Keel,0000,0000,0000,,Sono certo che anche Riphana è contenta
+Dialogue: 0,0:19:18.35,0:19:20.59,main,Keel,0000,0000,0000,,che tu sia riuscita a incontrare l'Eroe dello Scudo.
+Dialogue: 0,0:19:21.84,0:19:24.35,main,N,0000,0000,0000,,D'ora in poi li proteggeremo noi.
+Dialogue: 0,0:19:24.81,0:19:28.60,main,N,0000,0000,0000,,Faremo in modo che nessun altro\Nsubisca la vostra stessa sorte.
+Dialogue: 0,0:19:29.52,0:19:31.85,main,N,0000,0000,0000,,È per questo che stai combattendo al mio fianco, no?
+Dialogue: 0,0:19:34.82,0:19:36.33,main,N,0000,0000,0000,,Insieme all'Eroe dello Scudo.
+Dialogue: 0,0:19:36.97,0:19:38.07,main,N,0000,0000,0000,,Insieme a me.
+Dialogue: 0,0:19:44.74,0:19:45.66,main,R,0000,0000,0000,,Sì!
+Dialogue: 0,0:19:51.46,0:19:52.88,main,Rif,0000,0000,0000,,Beata te.
+Dialogue: 0,0:19:52.88,0:19:55.38,main,Rif,0000,0000,0000,,Sei insieme all'Eroe dello Scudo.
+Dialogue: 0,0:19:58.21,0:19:59.84,main,R,0000,0000,0000,,Immagino sarai invidiosa, eh?
+Dialogue: 0,0:20:00.38,0:20:01.88,main,Rif,0000,0000,0000,,Cattiva!
+Dialogue: 0,0:20:06.51,0:20:08.47,main,Rif,0000,0000,0000,,Veglierò sempre su di te.
+Dialogue: 0,0:20:08.47,0:20:09.56,main,R,0000,0000,0000,,Si.
+Dialogue: 0,0:20:10.68,0:20:11.89,main,Rif,0000,0000,0000,,E un giorno...
+Dialogue: 0,0:20:12.75,0:20:15.06,main,Rif,0000,0000,0000,,torneremo nel villaggio\Nsu cui svetta quella bandiera.
+Dialogue: 0,0:20:15.06,0:20:15.90,main,R,0000,0000,0000,,Sì!
+Dialogue: 0,0:20:31.34,0:20:32.54,main,R,0000,0000,0000,,Riphana.
+Dialogue: 0,0:20:33.79,0:20:37.25,main,R,0000,0000,0000,,Ti prometto che farò sventolare di nuovo\Nla bandiera di quei tempi.
+Dialogue: 0,0:20:37.88,0:20:39.67,main,R,0000,0000,0000,,Insieme al signor Naofumi.
+Dialogue: 0,0:20:51.60,0:20:52.69,main,Van,0000,0000,0000,,Ma quelli...
+Dialogue: 0,0:20:53.56,0:20:55.73,main,N,0000,0000,0000,,I semi-umani hanno causato una rivolta
+Dialogue: 0,0:20:55.73,0:20:57.73,main,N,0000,0000,0000,,per poterti liberare.
+Dialogue: 0,0:20:57.73,0:20:59.90,main,N,0000,0000,0000,,Va' ad avvertirli che sei sano e salvo.
+Dialogue: 0,0:20:59.90,0:21:00.86,main,Van,0000,0000,0000,,Certamente.
+Dialogue: 0,0:21:02.77,0:21:03.74,main,N,0000,0000,0000,,Cos'è stato?
+Dialogue: 0,0:21:03.74,0:21:06.03,main,F,0000,0000,0000,,Padroncino, guarda laggiù!
+Dialogue: 0,0:21:12.91,0:21:15.33,main,N,0000,0000,0000,,Quel bastardo è ancora vivo?
+Dialogue: 0,0:21:15.33,0:21:17.54,main,Idol,0000,0000,0000,,Oh, Signore Onnipotente,
+Dialogue: 0,0:21:17.54,0:21:20.38,main,Idol,0000,0000,0000,,concedimi la forza per punire il Demonio!
+Dialogue: 0,0:21:21.21,0:21:23.29,main,Van,0000,0000,0000,,Un attimo... non vorrà...
+Dialogue: 0,0:21:23.29,0:21:24.38,main,N,0000,0000,0000,,Qual è il problema?
+Dialogue: 0,0:21:24.38,0:21:28.86,main,Van,0000,0000,0000,,Quell'obelisco è stato eretto dagli Eroi del passato,\Nal fine di sigillare un feroce mostro.
+Dialogue: 0,0:21:28.86,0:21:32.06,main,Van,0000,0000,0000,,Non avrà intenzione di infrangere il sigillo?!
+Dialogue: 0,0:21:35.14,0:21:38.21,main,Idol,0000,0000,0000,,Orsù! Semina la distruzione!
+Dialogue: 0,0:21:38.21,0:21:40.11,main,Idol,0000,0000,0000,,Ora sei libera, immonda bestia!
+Dialogue: 0,0:21:40.11,0:21:43.25,main,Idol,0000,0000,0000,,Che il giudizio divino\Nsi abbatta sul Diavolo dello Scudo!
+Dialogue: 0,0:21:46.83,0:21:49.09,main,Idol,0000,0000,0000,,Ormai nessuno potrà più fermarlo!
+Dialogue: 0,0:21:49.09,0:21:51.00,main,Idol,0000,0000,0000,,Se ucciderò il Diavolo dello Scudo,
+Dialogue: 0,0:21:51.00,0:21:52.29,main,Idol,0000,0000,0000,,la grazia di Dio
+Dialogue: 0,0:21:52.29,0:21:54.25,main,Idol,0000,0000,0000,,scenderà su di me!
+Dialogue: 0,0:23:36.27,0:23:40.01,NextEp,Next Episode Title,0000,0000,0000,,{\fad(375,1)}La regina dei Filolial
+

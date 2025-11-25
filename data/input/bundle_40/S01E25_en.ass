@@ -1,0 +1,470 @@
+[Script Info]
+Title: [Erai-raws] English (US)
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: main,Trebuchet MS,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: top,Trebuchet MS,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: italics,Trebuchet MS,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: italicstop,Trebuchet MS,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashback,Trebuchet MS,26,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashbackitalics,Trebuchet MS,26,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: flashbacktop,Trebuchet MS,26,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashbackitalicstop,Trebuchet MS,26,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: doublespeak,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,4,2,0010,0010,0018,0
+Style: sign_5013_40_The_Rising_of_th,Times New Roman,30,&H00712B7A,&H000000FF,&H00D49CD8,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0030,0030,0020,1
+Style: sign_81788_789_Walking_Over_Cor,Times New Roman,20,&H00F3F4F2,&H000000FF,&H000A0A09,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0200,1
+Style: sign_24244_172_Growth_affected_,Trebuchet MS,12,&H00C0C0C0,&H000000FF,&H00101010,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0065,1
+Style: sign_3370_33_The_Rising_of_th,Times New Roman,30,&H0022009A,&H000000FF,&H00000000,&H001F273C,-1,0,0,0,100,100,0,0,1,2,3,8,0030,0030,0020,1
+Style: sign_16877_133_Missing,Times New Roman,12,&H00E0E0ED,&H000000FF,&H00110725,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0065,1
+Style: sign_3350_39_Register_the_Ake,Trebuchet MS,12,&H05FFFFFF,&H000000FF,&H19A1B8B6,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0030,0030,0240,1
+Style: sign_5367_37_Lullaby_at_Dawn,Times New Roman,14,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0090,0030,0055,1
+Style: sign_15645_100_Detecting_transf,Trebuchet MS,12,&H05EFF2EF,&H000000FF,&H6492919B,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0175,1
+Style: sign_7873_50_Detecting_transf,Trebuchet MS,12,&H05EFF2EF,&H000000FF,&H1992919B,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0030,0030,0175,1
+Style: sign_32007_288_Barbarian_Armor_,Trebuchet MS,16,&H05EFF2EF,&H000000FF,&H1992919B,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,1,0195,0030,0270,1
+Style: sign_2126_13_Would_you_like_t,Trebuchet MS,12,&H05EFF2EF,&H000000FF,&H6492919B,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0185,1
+Style: sign_17644_161_Missing,Trebuchet MS,12,&H05EFF2EF,&H000000FF,&H6492919B,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,1,0170,0030,0260,1
+Style: sign_17644_162_Missing,Trebuchet MS,8,&H05EFF2EF,&H000000FF,&H6492919B,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,7,0170,0425,0260,1
+Style: sign_17644_162_Rarity_,Trebuchet MS,11,&H05EFF2EF,&H000000FF,&H6492919B,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,7,0168,0440,0135,1
+Style: sign_17644_163_Missing_,Trebuchet MS,8,&H05EFF2EF,&H000000FF,&H6492919B,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,7,0245,0363,0136,1
+Style: sign_18220_176_Missing,Trebuchet MS,12,&H05EFF2EF,&H000000FF,&H6492919B,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,1,0210,0387,0251,1
+Style: sign_23783_246_Missing,Trebuchet MS,12,&H05EFF2EF,&H000000FF,&H6492919B,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,1,0175,0030,0255,1
+Style: sign_23783_247_Rarity_,Trebuchet MS,11,&H05EFF2EF,&H000000FF,&H6492919B,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,7,0175,0425,0140,1
+Style: sign_23783_248_Missing_,Trebuchet MS,8,&H05EFF2EF,&H000000FF,&H6492919B,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,7,0255,0030,0140,1
+Style: sign_25111_267_Soul_Eater_Shiel,Trebuchet MS,12,&H05EFF2EF,&H000000FF,&H6492919B,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,1,0194,0344,0306,1
+Style: sign_15837_182_Missing,Trebuchet MS,12,&H05EFF2EF,&H000000FF,&H6492919B,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,1,0215,0030,0270,1
+Style: sign_3005_15_The_Records_of_t,Times New Roman,16,&H007C87A3,&H000000FF,&H005E5682,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0030,0030,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:03.56,0:00:06.48,top,G,0000,0000,0000,,The rescue operations will finish shortly.
+Dialogue: 0,0:00:06.48,0:00:08.69,main,Mir,0000,0000,0000,,You all did very well.
+Dialogue: 0,0:00:11.86,0:00:14.61,top,Mir,0000,0000,0000,,But the Wave shows no signs of receding.
+Dialogue: 0,0:00:14.86,0:00:19.12,top,Mir,0000,0000,0000,,Does that mean it won't end \Nuntil they are defeated?
+Dialogue: 0,0:00:19.41,0:00:24.62,main,Mir,0000,0000,0000,,And the fighting is so intense...\NWe have to leave it all to Iwatani-sama.
+Dialogue: 0,0:00:27.79,0:00:30.55,italics,N,0000,0000,0000,,She thinks only the Wrath Shield\N can hurt her, huh?
+Dialogue: 0,0:00:32.51,0:00:33.63,main,R,0000,0000,0000,,Naofumi-sama!
+Dialogue: 0,0:00:38.64,0:00:40.47,top,N,0000,0000,0000,,The Soul Eater Shield.
+Dialogue: 0,0:00:41.02,0:00:43.02,italicstop,N,0000,0000,0000,,It drains the enemy's SP.
+Dialogue: 0,0:00:43.52,0:00:46.98,italicstop,N,0000,0000,0000,,But what was that reaction? I've never \Nseen Glass hesitate like that before.
+Dialogue: 0,0:00:46.98,0:00:47.53,main,Th,0000,0000,0000,,So I pray,
+Dialogue: 0,0:00:47.53,0:00:51.15,main,Th,0000,0000,0000,,may your sacrifice carve \Nopen a path to our future!
+Dialogue: 0,0:00:51.15,0:00:51.73,main,Th,0000,0000,0000,,Bejeweled...
+Dialogue: 0,0:00:51.73,0:00:52.82,top,N,0000,0000,0000,,Meteor Shield!
+Dialogue: 0,0:00:52.82,0:00:54.45,top,Th,0000,0000,0000,,...Compressor Bomb!
+Dialogue: 0,0:00:56.20,0:00:57.66,main,Mel,0000,0000,0000,,Is this really magic?
+Dialogue: 0,0:00:57.66,0:01:00.41,top,N,0000,0000,0000,,Yeah. Looks like it's powered by her jewels.
+Dialogue: 0,0:01:01.54,0:01:03.87,main,N,0000,0000,0000,,The attack that blew away \NMotoyasu and the others last time!
+Dialogue: 0,0:01:03.87,0:01:06.17,main,Th,0000,0000,0000,,I beseech thee, \Npower of jewels far and wide.
+Dialogue: 0,0:01:06.87,0:01:08.88,main,Th,0000,0000,0000,,Heed my call and come to me.
+Dialogue: 0,0:01:08.88,0:01:12.64,top,Th,0000,0000,0000,,My name is Therese Alexanderite.
+Dialogue: 0,0:01:09.04,0:01:12.64,italics,N,0000,0000,0000,,Crap! They can use combo skills, too?
+Dialogue: 0,0:01:13.01,0:01:17.76,main,Th,0000,0000,0000,,My friends, summon a freezing \Nstorm that destroys my targets!
+Dialogue: 0,0:01:17.76,0:01:19.43,main,N,0000,0000,0000,,Shield Prison!
+Dialogue: 0,0:01:21.01,0:01:22.64,main,Th,0000,0000,0000,,Bejeweled Blizzard!
+Dialogue: 0,0:01:22.64,0:01:25.89,main,Gl,0000,0000,0000,,Combo-Stance: Reverse Hail Seasons!
+Dialogue: 0,0:01:33.44,0:01:34.94,main,R,0000,0000,0000,,Naofumi-sama!
+Dialogue: 0,0:01:34.94,0:01:36.36,main,Mel,0000,0000,0000,,You okay, Naofumi?
+Dialogue: 0,0:01:36.36,0:01:38.86,main,N,0000,0000,0000,,Yeah, somehow.
+Dialogue: 0,0:01:39.87,0:01:42.66,main,Gl,0000,0000,0000,,Not even that combo move could put you down?
+Dialogue: 0,0:01:42.66,0:01:48.08,main,Gl,0000,0000,0000,,It seems that everything I knew \Nabout you is useless now.
+Dialogue: 0,0:01:49.63,0:01:53.09,main,N,0000,0000,0000,,Good thing we leveled up at Cal Mira, huh?
+Dialogue: 0,0:01:53.09,0:01:53.96,main,R,0000,0000,0000,,Yeah!
+Dialogue: 0,0:01:54.96,0:01:56.92,italics,N,0000,0000,0000,,But that's not all.
+Dialogue: 0,0:01:57.30,0:02:00.76,italics,N,0000,0000,0000,,Glass's reaction to the \NSoul Eater Shield bothers me.
+Dialogue: 0,0:02:01.30,0:02:02.89,italics,N,0000,0000,0000,,Could it be...?
+Dialogue: 0,0:02:03.18,0:02:07.02,main,N,0000,0000,0000,,Listen up. Let me take Glass alone.
+Dialogue: 0,0:02:07.02,0:02:09.31,main,Mel,0000,0000,0000,,What? That's reckless!
+Dialogue: 0,0:02:09.31,0:02:11.90,main,N,0000,0000,0000,,You three handle L'Arc and Therese.
+Dialogue: 0,0:02:11.90,0:02:13.90,main,R,0000,0000,0000,,Naofumi-sama, you're not going to...
+Dialogue: 0,0:02:13.90,0:02:16.24,main,N,0000,0000,0000,,It's to make sure I don't \Nhave to use that shield.
+Dialogue: 0,0:02:18.28,0:02:19.53,main,R,0000,0000,0000,,Understood.
+Dialogue: 0,0:02:19.53,0:02:22.03,main,Mel,0000,0000,0000,,If that's the case, you've got it.
+Dialogue: 0,0:02:22.03,0:02:23.95,main,F,0000,0000,0000,,Yeah! I'll do my best!
+Dialogue: 0,0:02:23.95,0:02:25.12,main,N,0000,0000,0000,,Let's roll!
+Dialogue: 0,0:02:26.79,0:02:28.08,main,Gl,0000,0000,0000,,You're not getting away!
+Dialogue: 0,0:02:28.08,0:02:30.62,main,R,0000,0000,0000,,You two are fighting us!
+Dialogue: 0,0:02:31.75,0:02:32.92,main,L,0000,0000,0000,,Sounds fun.
+Dialogue: 0,0:02:38.05,0:02:39.93,main,Gl,0000,0000,0000,,You want to fight one-on-one?
+Dialogue: 0,0:02:39.93,0:02:42.34,main,Gl,0000,0000,0000,,Perfect. I was thinking the same.
+Dialogue: 0,0:02:42.34,0:02:43.60,main,Gl,0000,0000,0000,,That said...
+Dialogue: 0,0:02:44.10,0:02:47.51,main,Gl,0000,0000,0000,,You left them to fight a duo as \Nstrong as L'Arc and Therese?
+Dialogue: 0,0:02:47.51,0:02:50.77,main,Gl,0000,0000,0000,,You must really trust your party.
+Dialogue: 0,0:02:51.35,0:02:55.86,main,N,0000,0000,0000,,L'Arc said he was a hero from another world.
+Dialogue: 0,0:02:56.57,0:02:58.69,main,N,0000,0000,0000,,Are you the same, Glass?
+Dialogue: 0,0:03:00.15,0:03:01.36,main,Gl,0000,0000,0000,,That's right.
+Dialogue: 0,0:03:01.36,0:03:06.49,main,Gl,0000,0000,0000,,I, too, am a Vassal Wielder—the Fan Hero.
+Dialogue: 0,0:03:07.16,0:03:08.70,main,N,0000,0000,0000,,"Vassal Wielder"?
+Dialogue: 0,0:03:10.16,0:03:11.67,main,Gl,0000,0000,0000,,En garde!
+Dialogue: 0,0:03:12.04,0:03:16.96,sign_3370_33_The_Rising_of_th,,0000,0000,0000,,{\fad(500,1)}The Rising of the Shield Hero
+Dialogue: 0,0:03:17.38,0:03:22.59,main,Th,0000,0000,0000,,My friends, bring forth a wall of fire \Nto stop my targets in their tracks!
+Dialogue: 0,0:03:17.46,0:03:22.59,sign_5367_37_Lullaby_at_Dawn,,0000,0000,0000,,{\fad(481,1)}The Rising of the Shield Hero
+Dialogue: 0,0:03:22.59,0:03:24.39,main,Th,0000,0000,0000,,Bejeweled Flame Bulwark!
+Dialogue: 0,0:03:25.39,0:03:27.51,main,Mel,0000,0000,0000,,Zweit Aqua Slash!
+Dialogue: 0,0:03:30.68,0:03:32.44,main,F,0000,0000,0000,,Not so fast!
+Dialogue: 0,0:03:33.15,0:03:34.10,main,L,0000,0000,0000,,Damn!
+Dialogue: 0,0:03:38.03,0:03:39.49,main,L,0000,0000,0000,,You're good.
+Dialogue: 0,0:03:39.49,0:03:41.36,main,L,0000,0000,0000,,No wonder Naofumi trusts you.
+Dialogue: 0,0:03:41.90,0:03:43.24,main,R,0000,0000,0000,,Naofumi-sama...
+Dialogue: 0,0:03:48.16,0:03:49.37,italics,N,0000,0000,0000,,So quick.
+Dialogue: 0,0:03:49.37,0:03:51.75,italics,N,0000,0000,0000,,But she lacks her edge from before.
+Dialogue: 0,0:03:51.75,0:03:52.67,italics,N,0000,0000,0000,,I can take her.
+Dialogue: 0,0:03:52.67,0:03:55.17,main,Gl,0000,0000,0000,,Rupture-Stance Rondo: \NTortoise Shell Cracker!
+Dialogue: 0,0:03:55.79,0:03:57.09,main,N,0000,0000,0000,,Dog Bite!
+Dialogue: 0,0:04:00.42,0:04:01.76,main,N,0000,0000,0000,,Change Shield!
+Dialogue: 0,0:04:01.76,0:04:04.09,main,N,0000,0000,0000,,Soul Eater Shield!
+Dialogue: 0,0:04:06.97,0:04:08.60,main,N,0000,0000,0000,,I knew it!
+Dialogue: 0,0:04:08.60,0:04:11.02,italics,N,0000,0000,0000,,Glass is weak to the Soul Eater!
+Dialogue: 0,0:04:11.31,0:04:12.52,main,L,0000,0000,0000,,Glassy!
+Dialogue: 0,0:04:13.85,0:04:15.40,main,Gl,0000,0000,0000,,Naofumi...
+Dialogue: 0,0:04:15.40,0:04:18.52,main,N,0000,0000,0000,,This shield would only drain \NSP from anybody else,
+Dialogue: 0,0:04:18.52,0:04:22.11,main,N,0000,0000,0000,,but it seems it sucks out \Nyour very life force.
+Dialogue: 0,0:04:22.90,0:04:24.61,main,N,0000,0000,0000,,You've lost.
+Dialogue: 0,0:04:24.61,0:04:27.03,main,N,0000,0000,0000,,The Wave will die down \Nif you retreat, right?
+Dialogue: 0,0:04:27.03,0:04:28.74,main,N,0000,0000,0000,,Let's end this here.
+Dialogue: 0,0:04:29.24,0:04:31.70,main,Gl,0000,0000,0000,,"End this here"? Nay.
+Dialogue: 0,0:04:31.70,0:04:36.08,main,Gl,0000,0000,0000,,This battle isn't over until one of us dies.
+Dialogue: 0,0:04:36.08,0:04:37.75,main,Gl,0000,0000,0000,,I can't let it end!
+Dialogue: 0,0:04:38.79,0:04:39.84,main,N,0000,0000,0000,,Hey!
+Dialogue: 0,0:04:42.92,0:04:45.93,main,N,0000,0000,0000,,Stop it! If you keep this up, you'll die!
+Dialogue: 0,0:04:46.72,0:04:49.68,main,Gl,0000,0000,0000,,So long as I still draw breath,
+Dialogue: 0,0:04:49.68,0:04:52.52,main,Gl,0000,0000,0000,,I will come for your life \Ntime and time again.
+Dialogue: 0,0:04:53.06,0:04:55.81,main,Gl,0000,0000,0000,,I must, for the world I love so much!
+Dialogue: 0,0:04:56.77,0:05:00.69,main,Gl,0000,0000,0000,,You'll have to kill me to get rid of me.
+Dialogue: 0,0:05:00.69,0:05:03.53,main,Gl,0000,0000,0000,,If you don't, this world will end!
+Dialogue: 0,0:05:04.03,0:05:05.61,main,Mel,0000,0000,0000,,That's absurd!
+Dialogue: 0,0:05:06.11,0:05:07.36,main,R,0000,0000,0000,,Naofumi-sama...
+Dialogue: 0,0:05:07.36,0:05:10.20,main,Gl,0000,0000,0000,,You're like me, aren't you, Naofumi?
+Dialogue: 0,0:05:10.20,0:05:12.70,main,Gl,0000,0000,0000,,You wish to protect this world, don't you?!
+Dialogue: 0,0:05:12.70,0:05:15.71,main,Gl,0000,0000,0000,,Then you should look to kill \Nme right here and now!
+Dialogue: 0,0:05:16.67,0:05:17.67,main,N,0000,0000,0000,,I...
+Dialogue: 0,0:05:18.88,0:05:22.05,italics,N,0000,0000,0000,,Protect this world?
+Dialogue: 0,0:05:23.01,0:05:27.47,italics,N,0000,0000,0000,,This other world I was summoned to against \Nmy will and put through hell in?
+Dialogue: 0,0:05:27.47,0:05:30.93,italics,N,0000,0000,0000,,Do I really want to protect it as badly\N as she wants to protect her own world?
+Dialogue: 0,0:05:31.47,0:05:34.22,italics,N,0000,0000,0000,,Why have I been fighting the Waves?
+Dialogue: 0,0:05:41.23,0:05:42.32,italics,N,0000,0000,0000,,What is this?
+Dialogue: 0,0:05:42.32,0:05:44.53,main,Gl,0000,0000,0000,,They're waiting for us.
+Dialogue: 0,0:05:46.15,0:05:51.08,main,Gl,0000,0000,0000,,My people are fighting the Wave, \Nawaiting our triumphant return.
+Dialogue: 0,0:05:51.49,0:05:53.45,italics,N,0000,0000,0000,,Is this a vision of Glass's world?
+Dialogue: 0,0:05:53.45,0:05:55.75,main,Gl,0000,0000,0000,,So I absolutely cannot lose!
+Dialogue: 0,0:05:57.21,0:06:00.46,main,Gl,0000,0000,0000,,This is the end! It's do or die, Naofumi!
+Dialogue: 0,0:06:00.79,0:06:05.51,italics,N,0000,0000,0000,,Do I care enough about protecting \Nthis world to crush her hopes?
+Dialogue: 0,0:06:05.51,0:06:06.72,main,L,0000,0000,0000,,Glassy!
+Dialogue: 0,0:06:08.22,0:06:09.43,main,N,0000,0000,0000,,A soul soothing potion?
+Dialogue: 0,0:06:09.72,0:06:13.51,main,L,0000,0000,0000,,It only lets me use more skills.
+Dialogue: 0,0:06:13.51,0:06:14.56,main,L,0000,0000,0000,,But for her...
+Dialogue: 0,0:06:14.56,0:06:15.89,main,N,0000,0000,0000,,Crap!
+Dialogue: 0,0:06:19.94,0:06:21.31,main,R,0000,0000,0000,,Naofumi-sama!
+Dialogue: 0,0:06:22.52,0:06:23.36,main,N,0000,0000,0000,,Raphtalia!
+Dialogue: 0,0:06:26.03,0:06:27.57,main,N,0000,0000,0000,,Are you stupid? Why'd you come?!
+Dialogue: 0,0:06:27.57,0:06:31.41,main,R,0000,0000,0000,,Because I'm the Shield Hero's...\NI'm your sword!
+Dialogue: 0,0:06:31.87,0:06:38.41,main,R,0000,0000,0000,,I'll never again let anyone in this world \Ngo through what Rifana-chan and I did!
+Dialogue: 0,0:06:38.41,0:06:39.50,main,R,0000,0000,0000,,So...
+Dialogue: 0,0:06:40.17,0:06:41.13,main,N,0000,0000,0000,,Raphtalia...
+Dialogue: 0,0:06:41.13,0:06:44.55,main,R,0000,0000,0000,,We have our own reasons for not losing!
+Dialogue: 0,0:06:45.92,0:06:47.05,main,N,0000,0000,0000,,Oh no, you don't!
+Dialogue: 0,0:06:47.05,0:06:48.47,main,N,0000,0000,0000,,Air Strike Shield!
+Dialogue: 0,0:06:49.43,0:06:50.76,main,R,0000,0000,0000,,Naofumi-sama!
+Dialogue: 0,0:06:53.30,0:06:56.22,main,R,0000,0000,0000,,Dark Gas Burning!
+Dialogue: 0,0:06:58.52,0:07:00.52,main,Gl,0000,0000,0000,,Naofumi! Raphtalia-san!
+Dialogue: 0,0:07:00.52,0:07:01.77,main,L,0000,0000,0000,,Glassy!
+Dialogue: 0,0:07:04.36,0:07:08.44,main,Mir,0000,0000,0000,,Is there... Is there nothing \Nwe can do to help?
+Dialogue: 0,0:07:08.44,0:07:11.07,main,Lec,0000,0000,0000,,Save me, Your Majesty!
+Dialogue: 0,0:07:13.12,0:07:14.83,main,Mir,0000,0000,0000,,That's it!
+Dialogue: 0,0:07:19.29,0:07:20.75,main,N,0000,0000,0000,,She tanked it?
+Dialogue: 0,0:07:23.21,0:07:25.17,main,N,0000,0000,0000,,Wait, that's...
+Dialogue: 0,0:07:25.17,0:07:27.80,main,Gl,0000,0000,0000,,The next move will be the last.
+Dialogue: 0,0:07:28.09,0:07:30.59,main,L,0000,0000,0000,,Glassy, it's too risky!
+Dialogue: 0,0:07:30.59,0:07:32.05,main,Th,0000,0000,0000,,That's enough, Glass!
+Dialogue: 0,0:07:32.55,0:07:34.18,main,Gl,0000,0000,0000,,Blank-Stance Rondo...
+Dialogue: 0,0:07:36.93,0:07:40.35,main,R,0000,0000,0000,,No, Naofumi-sama! Not that shield!
+Dialogue: 0,0:07:40.35,0:07:42.56,main,N,0000,0000,0000,,I'm an outsider.
+Dialogue: 0,0:07:42.56,0:07:46.44,main,N,0000,0000,0000,,Once I finish fighting off the Waves, \NI'll just go back to my world.
+Dialogue: 0,0:07:48.95,0:07:49.90,main,N,0000,0000,0000,,However...
+Dialogue: 0,0:07:50.11,0:07:51.15,main,N,0000,0000,0000,,Raphtalia,
+Dialogue: 0,0:07:51.15,0:07:53.07,main,N,0000,0000,0000,,Filo, Melty...
+Dialogue: 0,0:07:53.45,0:07:55.62,main,N,0000,0000,0000,,This world has you three.
+Dialogue: 0,0:07:55.62,0:07:58.62,main,N,0000,0000,0000,,That's reason enough for \Nme to use this shield.
+Dialogue: 0,0:07:59.24,0:08:01.82,main,N,0000,0000,0000,,Reason enough to defeat Glass!
+Dialogue: 0,0:08:02.46,0:08:03.83,main,R,0000,0000,0000,,Naofumi-sama...
+Dialogue: 0,0:08:06.17,0:08:10.30,main,N,0000,0000,0000,,Foolish sinner, I sentence you to cast\Nyour screams unto the heavens!
+Dialogue: 0,0:08:10.71,0:08:12.63,main,R,0000,0000,0000,,Wait... Please don't.
+Dialogue: 0,0:08:11.30,0:08:14.84,top,N,0000,0000,0000,,Within the dragon's jaws \Nborn from my flesh,
+Dialogue: 0,0:08:14.84,0:08:18.10,main,N,0000,0000,0000,,become an offering to the \Ngods as you howl in pain!
+Dialogue: 0,0:08:18.43,0:08:20.77,main,R,0000,0000,0000,,No!
+Dialogue: 0,0:08:21.93,0:08:22.89,main,N,0000,0000,0000,,Blood Sacri—
+Dialogue: 0,0:08:22.89,0:08:24.40,main,Mir,0000,0000,0000,,Iwatani-sama!
+Dialogue: 0,0:08:25.56,0:08:27.94,main,Lec,0000,0000,0000,,As source of thy power, I order thee.
+Dialogue: 0,0:08:27.94,0:08:31.24,main,Lec,0000,0000,0000,,Decipher the laws of nature \Nand unleash a fist of wind.
+Dialogue: 0,0:08:31.24,0:08:32.95,main,Lec,0000,0000,0000,,Fast Wind Blow!
+Dialogue: 0,0:08:35.28,0:08:36.66,main,Lec,0000,0000,0000,,Use these!
+Dialogue: 0,0:08:36.66,0:08:38.12,main,N,0000,0000,0000,,Are those...
+Dialogue: 0,0:08:38.12,0:08:39.54,main,N,0000,0000,0000,,Meteor Shield!
+Dialogue: 0,0:08:44.37,0:08:46.33,main,R,0000,0000,0000,,You blew up the cask bombs in mid-air?
+Dialogue: 0,0:08:47.46,0:08:49.42,main,Gl,0000,0000,0000,,What is this?
+Dialogue: 0,0:08:49.75,0:08:51.67,main,L,0000,0000,0000,,Wait, don't tell me...
+Dialogue: 0,0:08:51.96,0:08:53.88,main,N,0000,0000,0000,,They were filled with luchol berries.
+Dialogue: 0,0:08:53.88,0:08:56.26,main,R,0000,0000,0000,,You mean the ones they make wine from?
+Dialogue: 0,0:08:56.55,0:09:00.81,main,N,0000,0000,0000,,Apparently, they don't do anything to me.
+Dialogue: 0,0:09:01.22,0:09:03.39,main,N,0000,0000,0000,,What now? Wanna keep going?
+Dialogue: 0,0:09:03.39,0:09:05.60,main,Gl,0000,0000,0000,,Yes. I'll end this.
+Dialogue: 0,0:09:06.90,0:09:08.15,main,N,0000,0000,0000,,L'Arc?
+Dialogue: 0,0:09:08.15,0:09:09.48,main,R,0000,0000,0000,,Therese-san!
+Dialogue: 0,0:09:09.48,0:09:11.90,main,L,0000,0000,0000,,This fight's over. Time's up.
+Dialogue: 0,0:09:14.78,0:09:18.12,main,L,0000,0000,0000,,So yeah, you win this time.
+Dialogue: 0,0:09:18.12,0:09:20.74,main,Th,0000,0000,0000,,Let us fight again when the time comes.
+Dialogue: 0,0:09:20.74,0:09:22.79,main,Gl,0000,0000,0000,,What are you two thinking?
+Dialogue: 0,0:09:22.79,0:09:25.12,main,Gl,0000,0000,0000,,If we don't kill Naofumi now...
+Dialogue: 0,0:09:25.12,0:09:27.50,main,L,0000,0000,0000,,Save that talk for when you're \Nnot about to throw up.
+Dialogue: 0,0:09:28.29,0:09:30.09,main,L,0000,0000,0000,,See ya, Naofumi.
+Dialogue: 0,0:09:30.34,0:09:32.84,main,L,0000,0000,0000,,Man, that sounds really awkward.
+Dialogue: 0,0:09:32.84,0:09:34.63,main,L,0000,0000,0000,,I think I'll stick with "kiddo."
+Dialogue: 0,0:09:35.97,0:09:37.18,main,N,0000,0000,0000,,L'Arc!
+Dialogue: 0,0:09:42.14,0:09:43.43,main,Myne,0000,0000,0000,,Motoyasu-sama!
+Dialogue: 0,0:09:43.43,0:09:46.06,main,Mot,0000,0000,0000,,Huh? What about the Wave?
+Dialogue: 0,0:09:46.77,0:09:49.31,main,Its,0000,0000,0000,,Looks like it's over.
+Dialogue: 0,0:09:49.31,0:09:51.36,main,Ren,0000,0000,0000,,Naofumi soloed it again?
+Dialogue: 0,0:09:51.36,0:09:54.82,main,Mir,0000,0000,0000,,No. The Shield Hero and \Neach one of us played a part.
+Dialogue: 0,0:09:55.32,0:09:57.03,main,Mir,0000,0000,0000,,This victory belongs to all of us!
+Dialogue: 0,0:10:00.07,0:10:01.99,main,Lec,0000,0000,0000,,I can't drink any more... hic...
+Dialogue: 0,0:10:06.71,0:10:11.17,main,R,0000,0000,0000,,Oh, Naofumi-sama, it's an accessory shop.\NLet's take a look.
+Dialogue: 0,0:10:14.09,0:10:17.93,italics,N,0000,0000,0000,,After the Wave died down, \Nwe decided we'd leveled up enough.
+Dialogue: 0,0:10:17.93,0:10:20.72,italics,N,0000,0000,0000,,We planned to leave Cal Mira despite \Nthe bonus field still being in effect,
+Dialogue: 0,0:10:20.72,0:10:22.64,italics,N,0000,0000,0000,,and return to Melromarc.
+Dialogue: 0,0:10:23.22,0:10:24.10,italics,N,0000,0000,0000,,However...
+Dialogue: 0,0:10:25.10,0:10:28.10,main,R,0000,0000,0000,,See those dark clouds on the horizon?
+Dialogue: 0,0:10:28.39,0:10:31.02,main,R,0000,0000,0000,,We can't head back while \Nthose are still looming.
+Dialogue: 0,0:10:31.69,0:10:34.02,main,N,0000,0000,0000,,You know a lot about the sea, huh?
+Dialogue: 0,0:10:35.36,0:10:38.49,main,F,0000,0000,0000,,Wow! You caught another one!
+Dialogue: 0,0:10:38.49,0:10:40.24,main,R,0000,0000,0000,,I grew up in a fishing village, after all.
+Dialogue: 0,0:10:40.24,0:10:42.70,main,N,0000,0000,0000,,Oh, that's right.
+Dialogue: 0,0:10:43.20,0:10:48.29,italics,N,0000,0000,0000,,An offshore storm meant we'd get to extend \Nour holiday for a few more days.
+Dialogue: 0,0:10:48.29,0:10:52.25,italics,N,0000,0000,0000,,And yet, I just couldn't relax.
+Dialogue: 0,0:10:52.63,0:10:56.34,italics,N,0000,0000,0000,,L'Arc and Glass, who said they \Nwere heroes from another world...
+Dialogue: 0,0:10:56.80,0:10:59.76,italics,N,0000,0000,0000,,They're fighting the Waves \Nin their own world.
+Dialogue: 0,0:10:59.76,0:11:02.43,italics,N,0000,0000,0000,,And in order to defend their world,
+Dialogue: 0,0:11:02.43,0:11:07.18,italics,N,0000,0000,0000,,they must defeat heroes in \Nanother world. Namely, us.
+Dialogue: 0,0:11:09.31,0:11:12.56,main,R,0000,0000,0000,,What shall we do once we get back?
+Dialogue: 0,0:11:12.56,0:11:15.19,main,N,0000,0000,0000,,Prepare for the next Wave, of course.
+Dialogue: 0,0:11:15.57,0:11:16.23,main,R,0000,0000,0000,,Right.
+Dialogue: 0,0:11:17.15,0:11:20.20,italics,N,0000,0000,0000,,But if we're up against Glass's group again,
+Dialogue: 0,0:11:20.61,0:11:22.53,italics,N,0000,0000,0000,,will I be able to kill them?
+Dialogue: 0,0:11:23.57,0:11:26.79,flashback,Fit,0000,0000,0000,,I can't tell you after how \Nmany Waves it will happen,
+Dialogue: 0,0:11:26.79,0:11:30.37,flashback,Fit,0000,0000,0000,,but there will come a time when the \Nworld demands sacrifices from all life.
+Dialogue: 0,0:11:30.75,0:11:35.04,flashback,Fit,0000,0000,0000,,The heroes will be forced to choose \Nwhat they fight for in that battle.
+Dialogue: 0,0:11:35.04,0:11:38.67,italics,N,0000,0000,0000,,Choose which world to sacrifice?
+Dialogue: 0,0:11:38.67,0:11:41.38,italics,N,0000,0000,0000,,Is that what you meant, Fitoria?
+Dialogue: 0,0:11:41.38,0:11:42.51,main,R,0000,0000,0000,,Naofumi-sama?
+Dialogue: 0,0:11:42.51,0:11:44.09,main,R,0000,0000,0000,,Is something on your mind?
+Dialogue: 0,0:11:44.09,0:11:45.39,main,N,0000,0000,0000,,Well...
+Dialogue: 0,0:11:45.39,0:11:49.43,main,N,0000,0000,0000,,I was just thinking it was about \Ntime we recruited more people.
+Dialogue: 0,0:11:49.43,0:11:50.85,main,R,0000,0000,0000,,You're right.
+Dialogue: 0,0:11:50.85,0:11:53.81,main,R,0000,0000,0000,,Melty-san's busy with her official duties.
+Dialogue: 0,0:11:53.81,0:11:57.61,main,N,0000,0000,0000,,We should stock up on as many weapons\Nand party members as we can.
+Dialogue: 0,0:11:57.61,0:12:00.44,main,N,0000,0000,0000,,There's no telling if we'll be able to \Nfight off Glass's group every time.
+Dialogue: 0,0:12:01.11,0:12:04.03,main,N,0000,0000,0000,,If we Four Cardinal Heroes \Nend up getting killed,
+Dialogue: 0,0:12:04.03,0:12:06.37,main,N,0000,0000,0000,,you guys will be the world's only hope.
+Dialogue: 0,0:12:06.78,0:12:07.45,main,R,0000,0000,0000,,Um...
+Dialogue: 0,0:12:07.45,0:12:09.24,main,F,0000,0000,0000,,Master!
+Dialogue: 0,0:12:12.67,0:12:14.29,main,R,0000,0000,0000,,Y-You were trying to drown?!
+Dialogue: 0,0:12:15.67,0:12:17.63,main,F,0000,0000,0000,,I saved her.
+Dialogue: 0,0:12:17.63,0:12:19.42,main,N,0000,0000,0000,,Wasn't she in Itsuki's party?
+Dialogue: 0,0:12:19.71,0:12:21.59,main,Mel,0000,0000,0000,,Her name is Lecia, apparently.
+Dialogue: 0,0:12:22.05,0:12:27.26,main,Mel,0000,0000,0000,,She lost hope after being kicked \Nout of the Bow Hero's party.
+Dialogue: 0,0:12:27.26,0:12:28.81,main,N,0000,0000,0000,,Kicked out?
+Dialogue: 0,0:12:28.81,0:12:30.89,main,Mel,0000,0000,0000,,She was accused of something she didn't do.
+Dialogue: 0,0:12:32.85,0:12:34.60,main,Lec,0000,0000,0000,,I didn't do it!
+Dialogue: 0,0:12:34.60,0:12:39.78,main,Lec,0000,0000,0000,,They said I broke one of Itsuki-sama's \Nfavorite accessories!
+Dialogue: 0,0:12:40.15,0:12:41.53,main,R,0000,0000,0000,,That's awful.
+Dialogue: 0,0:12:41.53,0:12:43.65,main,Mel,0000,0000,0000,,A fine excuse to get rid of her.
+Dialogue: 0,0:12:43.65,0:12:49.28,main,N,0000,0000,0000,,I bet the others didn't take kindly to \Nher stealing the spotlight in the Wave.
+Dialogue: 0,0:12:49.28,0:12:54.04,main,N,0000,0000,0000,,Knowing Itsuki, he must've trusted \Nthem blindly and thrown her out.
+Dialogue: 0,0:12:55.79,0:13:00.21,main,Lec,0000,0000,0000,,Itsuki-sama cast me aside! \NI should just die!
+Dialogue: 0,0:13:00.21,0:13:01.76,main,N,0000,0000,0000,,Lecia, was it?
+Dialogue: 0,0:13:02.17,0:13:04.76,main,N,0000,0000,0000,,Are you going to take that \Nfalse accusation lying down?
+Dialogue: 0,0:13:05.09,0:13:09.35,main,Lec,0000,0000,0000,,But they're not wrong about me \Nbeing weak and useless.
+Dialogue: 0,0:13:09.35,0:13:13.43,main,N,0000,0000,0000,,Don't you want to teach Itsuki \Nand the others a lesson?
+Dialogue: 0,0:13:14.14,0:13:16.40,main,N,0000,0000,0000,,You were a huge help to me during the Wave.
+Dialogue: 0,0:13:18.56,0:13:22.11,main,Lec,0000,0000,0000,,I helped the Shield Hero?
+Dialogue: 0,0:13:22.11,0:13:23.86,main,N,0000,0000,0000,,You saved everyone.
+Dialogue: 0,0:13:23.86,0:13:26.49,main,N,0000,0000,0000,,You have the courage for it. \NYou can grow much stronger.
+Dialogue: 0,0:13:26.49,0:13:30.20,main,Lec,0000,0000,0000,,You mean it? Can I really grow stronger?
+Dialogue: 0,0:13:30.20,0:13:33.04,main,N,0000,0000,0000,,Yeah. So join us.
+Dialogue: 0,0:13:33.04,0:13:36.71,main,N,0000,0000,0000,,I don't mind helping you out until \Nyou can clear your own name.
+Dialogue: 0,0:13:38.25,0:13:40.38,main,R,0000,0000,0000,,Let's become stronger together.
+Dialogue: 0,0:13:40.38,0:13:42.21,main,F,0000,0000,0000,,I'll teach you how to swim.
+Dialogue: 0,0:13:43.84,0:13:47.05,main,Lec,0000,0000,0000,,Th-Thank you for having me!
+Dialogue: 0,0:13:47.05,0:13:49.64,main,N,0000,0000,0000,,Training another hero's party member?
+Dialogue: 0,0:13:49.64,0:13:51.56,main,N,0000,0000,0000,,You're a softie, Naofumi.
+Dialogue: 0,0:13:51.56,0:13:54.48,main,N,0000,0000,0000,,If their parties are as useless as they are,
+Dialogue: 0,0:13:54.48,0:13:56.23,main,N,0000,0000,0000,,it'll cause real problems down the line.
+Dialogue: 0,0:13:59.77,0:14:02.27,main,F,0000,0000,0000,,Hey, where's the food?
+Dialogue: 0,0:14:04.19,0:14:06.57,main,N,0000,0000,0000,,All right. First, we eat.
+Dialogue: 0,0:14:06.57,0:14:07.36,main,F,0000,0000,0000,,'Kay!
+Dialogue: 0,0:14:06.57,0:14:07.86,main,R,0000,0000,0000,,Right.
+Dialogue: 0,0:14:08.66,0:14:10.91,italics,N,0000,0000,0000,,Soon, the storm died down,
+Dialogue: 0,0:14:10.91,0:14:13.20,italics,N,0000,0000,0000,,and it was time for us \Nto return to Melromarc.
+Dialogue: 0,0:14:14.08,0:14:19.83,main,Mir,0000,0000,0000,,Shield Hero, I thank you deeply\Nonce again for all you've done.
+Dialogue: 0,0:14:20.04,0:14:24.13,main,N,0000,0000,0000,,I couldn't do anything by myself. \NIt's all thanks to my friends.
+Dialogue: 0,0:14:24.13,0:14:25.80,main,N,0000,0000,0000,,And thanks to you,
+Dialogue: 0,0:14:25.80,0:14:26.88,main,N,0000,0000,0000,,Your Majesty.
+Dialogue: 0,0:14:27.88,0:14:29.76,main,Mir,0000,0000,0000,,You honor me.
+Dialogue: 0,0:14:30.05,0:14:32.81,main,N,0000,0000,0000,,But who knows if things \Nwill work out next time?
+Dialogue: 0,0:14:32.81,0:14:35.47,main,N,0000,0000,0000,,The other heroes are way too useless.
+Dialogue: 0,0:14:35.47,0:14:37.02,main,Mir,0000,0000,0000,,Indeed.
+Dialogue: 0,0:14:37.02,0:14:39.81,main,N,0000,0000,0000,,I need to talk to them once again.
+Dialogue: 0,0:14:39.81,0:14:42.61,main,Mir,0000,0000,0000,,Yes, and soon.
+Dialogue: 0,0:14:42.61,0:14:46.86,main,Mir,0000,0000,0000,,By the way, Iwatani-sama, \Nhave you decided on your reward yet?
+Dialogue: 0,0:14:47.57,0:14:53.41,main,Mir,0000,0000,0000,,What can I offer you for your \Npart in getting rid of the pope?
+Dialogue: 0,0:14:53.41,0:14:54.33,main,N,0000,0000,0000,,Ah...
+Dialogue: 0,0:14:54.79,0:14:57.33,main,Mir,0000,0000,0000,,And then, there's everything \Nyou did here in Cal Mira.
+Dialogue: 0,0:14:57.33,0:15:01.63,main,Mir,0000,0000,0000,,If I don't do something now, \NI'll never be able to repay you enough.
+Dialogue: 0,0:15:02.58,0:15:05.67,main,N,0000,0000,0000,,In that case, I do have an idea.
+Dialogue: 0,0:15:08.76,0:15:12.68,main,Mir,0000,0000,0000,,As you wish, Sir Shield Hero.
+Dialogue: 0,0:15:13.01,0:15:15.39,main,Elh,0000,0000,0000,,Oh, you're back, kid!
+Dialogue: 0,0:15:15.72,0:15:18.77,main,Elh,0000,0000,0000,,Where'd you pick up this cutie?
+Dialogue: 0,0:15:18.77,0:15:23.15,main,N,0000,0000,0000,,Forget that. Put together some \Nequipment for her and us.
+Dialogue: 0,0:15:23.15,0:15:26.23,main,N,0000,0000,0000,,I'll buy as much as I can, \Nas thanks for last time.
+Dialogue: 0,0:15:26.23,0:15:28.07,main,Elh,0000,0000,0000,,That's what I like to hear!
+Dialogue: 0,0:15:28.07,0:15:30.07,main,Elh,0000,0000,0000,,You gonna stick around a while?
+Dialogue: 0,0:15:30.07,0:15:33.16,main,N,0000,0000,0000,,Nah, we're leaving immediately. \NThere's somewhere we need to be.
+Dialogue: 0,0:15:33.16,0:15:34.53,main,Elh,0000,0000,0000,,Oh, that's right.
+Dialogue: 0,0:15:34.53,0:15:37.16,main,R,0000,0000,0000,,What? Do you know something, boss?
+Dialogue: 0,0:15:37.16,0:15:39.58,main,Elh,0000,0000,0000,,Huh? Nothing, really...
+Dialogue: 0,0:15:39.58,0:15:41.17,main,Elh,0000,0000,0000,,Right, kid?
+Dialogue: 0,0:15:41.17,0:15:42.08,main,N,0000,0000,0000,,Right.
+Dialogue: 0,0:15:42.08,0:15:45.04,main,R,0000,0000,0000,,What's with you two? Tell me!
+Dialogue: 0,0:15:45.04,0:15:48.09,main,Elh,0000,0000,0000,,You're one lucky missy.
+Dialogue: 0,0:15:49.01,0:15:52.34,main,Elh,0000,0000,0000,,Come back anytime if you need anything!
+Dialogue: 0,0:15:55.10,0:15:56.51,main,R,0000,0000,0000,,Naofumi-sama...
+Dialogue: 0,0:15:57.47,0:16:00.43,main,R,0000,0000,0000,,Why won't you tell me where we're going?
+Dialogue: 0,0:16:00.43,0:16:01.73,main,N,0000,0000,0000,,Oh, sorry.
+Dialogue: 0,0:16:02.10,0:16:04.73,main,N,0000,0000,0000,,We're going to take the queen's reward.
+Dialogue: 0,0:16:04.73,0:16:06.82,main,R,0000,0000,0000,,That you were talking about on the boat?
+Dialogue: 0,0:16:09.78,0:16:14.11,main,R,0000,0000,0000,,Um... You will stay with us, won't you?
+Dialogue: 0,0:16:16.45,0:16:18.45,main,R,0000,0000,0000,,Is that salt in the air?
+Dialogue: 0,0:16:19.04,0:16:21.71,main,N,0000,0000,0000,,I should've known you'd notice.
+Dialogue: 0,0:16:21.71,0:16:22.96,main,R,0000,0000,0000,,You don't mean...
+Dialogue: 0,0:16:22.96,0:16:25.42,main,N,0000,0000,0000,,Yeah. We'll be there soon.
+Dialogue: 0,0:16:37.76,0:16:39.14,main,K,0000,0000,0000,,Raphtalia-chan!
+Dialogue: 0,0:16:39.14,0:16:43.19,main,R,0000,0000,0000,,Keel-kun! I'm so glad you're better now!
+Dialogue: 0,0:16:43.19,0:16:47.27,main,V,0000,0000,0000,,So much so that Keel's the one \Nworking the hardest every day.
+Dialogue: 0,0:16:47.27,0:16:49.61,main,R,0000,0000,0000,,Van-san? Why are you here?
+Dialogue: 0,0:16:49.61,0:16:52.15,main,V,0000,0000,0000,,Oh? Haven't you heard?
+Dialogue: 0,0:16:52.78,0:16:55.36,main,Mel,0000,0000,0000,,Naofumi really is a jerk.
+Dialogue: 0,0:16:55.36,0:16:57.45,main,F,0000,0000,0000,,Hey, Mel-chan!
+Dialogue: 0,0:16:58.58,0:17:01.41,main,R,0000,0000,0000,,What's going on, Naofumi-sama?
+Dialogue: 0,0:17:02.04,0:17:03.79,main,N,0000,0000,0000,,Just watch. You'll find out.
+Dialogue: 0,0:17:04.54,0:17:07.58,main,Mel,0000,0000,0000,,Representing the Queen of Melromarc,
+Dialogue: 0,0:17:07.96,0:17:10.88,main,Mel,0000,0000,0000,,I, Second Princess Melty Melromarc,
+Dialogue: 0,0:17:10.88,0:17:14.55,main,Mel,0000,0000,0000,,I hereby confer upon the Shield Hero,\N Naofumi Iwatani-sama,
+Dialogue: 0,0:17:14.55,0:17:19.39,main,Mel,0000,0000,0000,,all rights to govern \NSeyaette's Demi-Human Region.
+Dialogue: 0,0:17:19.39,0:17:20.39,main,R,0000,0000,0000,,What?
+Dialogue: 0,0:17:20.39,0:17:23.48,main,N,0000,0000,0000,,Basically, that's the reward from the queen.
+Dialogue: 0,0:17:23.48,0:17:25.94,main,N,0000,0000,0000,,I'm now the lord of this area.
+Dialogue: 0,0:17:26.35,0:17:27.86,main,R,0000,0000,0000,,You are?
+Dialogue: 0,0:17:28.31,0:17:32.23,main,N,0000,0000,0000,,Going forward, we will need a home base.
+Dialogue: 0,0:17:32.23,0:17:35.82,main,Mel,0000,0000,0000,,But you could've lived in the capital now.
+Dialogue: 0,0:17:35.82,0:17:40.45,main,N,0000,0000,0000,,If I did, I'd run the risk of running \Ninto Trash or Bitch somewhere.
+Dialogue: 0,0:17:40.45,0:17:41.70,main,Mel,0000,0000,0000,,Sheesh.
+Dialogue: 0,0:17:41.70,0:17:43.37,main,F,0000,0000,0000,,Let's play, Mel-chan.
+Dialogue: 0,0:17:43.87,0:17:44.75,top,Mel,0000,0000,0000,,Yeah.
+Dialogue: 0,0:17:43.87,0:17:45.04,main,N,0000,0000,0000,,Follow me, Raphtalia.
+Dialogue: 0,0:17:45.58,0:17:48.63,main,N,0000,0000,0000,,There's more I want to show you.
+Dialogue: 0,0:17:52.38,0:17:53.46,main,R,0000,0000,0000,,Boats?
+Dialogue: 0,0:17:53.46,0:17:56.51,main,N,0000,0000,0000,,Restarting the fishing business \Nshould help rebuild the place.
+Dialogue: 0,0:17:56.51,0:17:58.84,main,N,0000,0000,0000,,And we also have you, the fishing expert.
+Dialogue: 0,0:18:00.26,0:18:02.89,main,N,0000,0000,0000,,Show the newcomers the ropes.
+Dialogue: 0,0:18:06.52,0:18:07.60,main,N,0000,0000,0000,,Here.
+Dialogue: 0,0:18:09.02,0:18:11.23,main,Gran,0000,0000,0000,,Oh, Shield Hero!
+Dialogue: 0,0:18:11.23,0:18:13.36,main,N,0000,0000,0000,,Gran! You're at it, huh?
+Dialogue: 0,0:18:13.36,0:18:16.99,main,Gran,0000,0000,0000,,I'll train all the new recruits you want.
+Dialogue: 0,0:18:16.99,0:18:18.78,main,N,0000,0000,0000,,I know. I'm counting on you.
+Dialogue: 0,0:18:18.78,0:18:21.53,main,N,0000,0000,0000,,And I've brought you a \Ntrainee with potential.
+Dialogue: 0,0:18:22.24,0:18:23.87,main,Gran,0000,0000,0000,,Can't wait!
+Dialogue: 0,0:18:24.37,0:18:27.58,main,Med,0000,0000,0000,,Oh, hey. I've stocked us up \Non all the medicine we need, too.
+Dialogue: 0,0:18:27.58,0:18:30.13,main,Wit,0000,0000,0000,,Let us know if you need anything else, okay?
+Dialogue: 0,0:18:30.42,0:18:32.67,main,R,0000,0000,0000,,You all moved here?
+Dialogue: 0,0:18:32.67,0:18:37.63,main,N,0000,0000,0000,,The moment they found I'd become the \Nlocal lord here, they insisted on helping.
+Dialogue: 0,0:18:44.26,0:18:47.73,main,N,0000,0000,0000,,If this keeps up, \Nrebuilding will be finished in no time.
+Dialogue: 0,0:18:47.73,0:18:49.14,main,R,0000,0000,0000,,Why?
+Dialogue: 0,0:18:49.90,0:18:52.19,main,N,0000,0000,0000,,I chose this place a long time ago.
+Dialogue: 0,0:18:52.73,0:18:55.53,main,N,0000,0000,0000,,Your village was destroyed in a Wave,
+Dialogue: 0,0:18:55.53,0:18:58.45,main,N,0000,0000,0000,,so we'll use it as our symbol \Nof resistance against them.
+Dialogue: 0,0:18:58.82,0:19:01.20,main,N,0000,0000,0000,,We'll recruit more people after Lecia,
+Dialogue: 0,0:19:01.20,0:19:05.65,main,N,0000,0000,0000,,train them here, and build an army \Nbigger than the other heroes have.
+Dialogue: 0,0:19:05.65,0:19:06.57,main,N,0000,0000,0000,,That way, if...
+Dialogue: 0,0:19:08.16,0:19:09.58,main,N,0000,0000,0000,,Raphtalia?
+Dialogue: 0,0:19:10.12,0:19:13.67,main,R,0000,0000,0000,,Naofumi-sama, please don't say any more.
+Dialogue: 0,0:19:13.96,0:19:16.96,main,R,0000,0000,0000,,This is too much!
+Dialogue: 0,0:19:16.96,0:19:20.93,main,R,0000,0000,0000,,It's like you're preparing \Nus for life without you!
+Dialogue: 0,0:19:21.34,0:19:24.39,main,R,0000,0000,0000,,It doesn't matter if Glass-san, L'Arc-san, \Nor Therese-san show up again!
+Dialogue: 0,0:19:24.39,0:19:27.14,main,R,0000,0000,0000,,I know we can fight them and the Waves off!
+Dialogue: 0,0:19:27.14,0:19:29.18,main,R,0000,0000,0000,,So you won't die!
+Dialogue: 0,0:19:29.18,0:19:30.94,main,R,0000,0000,0000,,I won't let you die!
+Dialogue: 0,0:19:30.94,0:19:31.81,main,N,0000,0000,0000,,Raphtalia...
+Dialogue: 0,0:19:31.81,0:19:34.40,main,R,0000,0000,0000,,But once the Waves are all gone,
+Dialogue: 0,0:19:34.40,0:19:37.94,main,R,0000,0000,0000,,you'll return to your world.
+Dialogue: 0,0:19:37.94,0:19:39.70,main,R,0000,0000,0000,,I'll never see you again.
+Dialogue: 0,0:19:39.70,0:19:41.57,main,R,0000,0000,0000,,I never want that day to come!
+Dialogue: 0,0:19:41.57,0:19:42.61,main,N,0000,0000,0000,,Well...
+Dialogue: 0,0:19:42.61,0:19:44.62,main,R,0000,0000,0000,,Never! I refuse to accept it!
+Dialogue: 0,0:19:44.62,0:19:49.54,main,R,0000,0000,0000,,Just thinking of life \Nwithout you makes me...
+Dialogue: 0,0:19:50.04,0:19:53.50,main,R,0000,0000,0000,,Don't go, Naofumi-sama! Please stay!
+Dialogue: 0,0:19:53.50,0:19:55.00,main,R,0000,0000,0000,,Even after the Waves are gone,
+Dialogue: 0,0:19:55.46,0:19:58.30,main,R,0000,0000,0000,,stay with us forever!
+Dialogue: 0,0:20:02.26,0:20:04.39,main,N,0000,0000,0000,,It's been eating away at you, huh?
+Dialogue: 0,0:20:06.01,0:20:07.51,main,N,0000,0000,0000,,Forgive me.
+Dialogue: 0,0:20:07.51,0:20:10.81,main,R,0000,0000,0000,,Oh, no! You don't have to apologize!
+Dialogue: 0,0:20:11.14,0:20:14.15,main,N,0000,0000,0000,,I certainly was wavering before.
+Dialogue: 0,0:20:19.57,0:20:21.53,main,N,0000,0000,0000,,But not anymore.
+Dialogue: 0,0:20:22.32,0:20:23.95,main,N,0000,0000,0000,,That's why I came here.
+Dialogue: 0,0:20:27.83,0:20:29.24,main,N,0000,0000,0000,,We'll start over.
+Dialogue: 0,0:20:29.75,0:20:32.75,main,N,0000,0000,0000,,Be it fighting the Waves or \Nlooking for new party members,
+Dialogue: 0,0:20:33.87,0:20:35.46,main,N,0000,0000,0000,,it all begins here.
+Dialogue: 0,0:20:36.75,0:20:41.09,main,N,0000,0000,0000,,Meeting you helped me find \Nmeaning in fighting the Waves.
+Dialogue: 0,0:20:41.09,0:20:45.22,main,N,0000,0000,0000,,Meeting Filo and Melty helped me \Ndecide to fight for my friends.
+Dialogue: 0,0:20:45.59,0:20:51.18,main,N,0000,0000,0000,,Meeting so many other people made me want \Nto protect this world as its Shield Hero.
+Dialogue: 0,0:20:52.02,0:20:56.27,main,N,0000,0000,0000,,This will be our origin, \Nour starting point, and our home.
+Dialogue: 0,0:20:56.81,0:20:57.94,main,R,0000,0000,0000,,Naofumi-sama...
+Dialogue: 0,0:20:58.36,0:21:02.40,main,N,0000,0000,0000,,I hope you'll keep fighting with \Nme as my sword, Raphtalia.
+Dialogue: 0,0:21:02.82,0:21:05.61,main,R,0000,0000,0000,,Yes, of course, Naofumi-sama!
+Dialogue: 0,0:21:07.20,0:21:09.45,main,F,0000,0000,0000,,Hey, that's no fair!
+Dialogue: 0,0:21:11.94,0:21:14.37,main,F,0000,0000,0000,,I want in, Master!
+Dialogue: 0,0:21:17.71,0:21:19.50,main,F,0000,0000,0000,,Join us, Mel-chan.
+Dialogue: 0,0:21:19.50,0:21:22.04,main,Mel,0000,0000,0000,,I-I'll pass!
+Dialogue: 0,0:21:25.39,0:21:26.68,main,Ke,0000,0000,0000,,Ready?
+Dialogue: 0,0:21:26.68,0:21:28.15,main,Ke,0000,0000,0000,,Here I go!
+Dialogue: 0,0:21:33.23,0:21:35.35,main,R,0000,0000,0000,,Are you watching, Rifana-chan?
+Dialogue: 0,0:21:35.35,0:21:38.68,main,R,0000,0000,0000,,Our flag flies in our village once again.
+Dialogue: 0,0:21:38.99,0:21:41.65,main,Lec,0000,0000,0000,,That's a really pretty shield flag.
+Dialogue: 0,0:21:55.75,0:21:58.21,sign_3005_15_The_Records_of_t,,0000,0000,0000,,{\fad(1,1061)}The Records of the Four Cardinal Weapons
+Dialogue: 0,0:21:57.06,0:21:58.44,main,R,0000,0000,0000,,Naofumi-sama...
+Dialogue: 0,0:22:01.26,0:22:02.42,main,N,0000,0000,0000,,Yeah.
+Dialogue: 0,0:22:02.42,0:22:06.61,main,N,0000,0000,0000,,The Shield Hero's story begins anew!
+Dialogue: 0,0:22:25.23,0:22:27.90,main,Its,0000,0000,0000,,I see. Naofumi-san has his own domain?
+Dialogue: 0,0:22:28.15,0:22:32.00,top,Its,0000,0000,0000,,Looks like we're the only ones who can go \Naround making the world a better place.
+Dialogue: 0,0:22:34.36,0:22:36.27,italics,Ren,0000,0000,0000,,I will be stronger.
+Dialogue: 0,0:22:36.27,0:22:39.58,italicstop,Ren,0000,0000,0000,,Far stronger than you \Ncould ever be, Naofumi!
+Dialogue: 0,0:22:39.82,0:22:43.71,main,Myne,0000,0000,0000,,It's outrageous that the \NDevil of the Shield has a domain.
+Dialogue: 0,0:22:43.71,0:22:45.71,main,Myne,0000,0000,0000,,Don't you agree, Motoyasu-sama?
+Dialogue: 0,0:22:45.96,0:22:47.65,top,Mot,0000,0000,0000,,I don't see the problem.
+Dialogue: 0,0:22:47.65,0:22:49.53,top,Mot,0000,0000,0000,,Let's go visit sometime.
+Dialogue: 0,0:22:49.53,0:22:51.65,top,Mot,0000,0000,0000,,I'd like to see Filo-chan.
+Dialogue: 0,0:22:53.53,0:22:56.98,top,Mot,0000,0000,0000,,I say it would behoove you \Nto keep an open mind.
+Dialogue: 0,0:22:56.98,0:22:58.51,main,Myne,0000,0000,0000,,"Behoove"?
+Dialogue: 0,0:22:58.51,0:23:00.69,top,Mot,0000,0000,0000,,Huh? Why'd I say that?
+Dialogue: 0,0:23:00.69,0:23:02.74,main,Aul,0000,0000,0000,,I'm counting on you two.
+Dialogue: 0,0:23:08.26,0:23:12.10,main,SM,0000,0000,0000,,Quite the bold decision by the Shield Hero.
+Dialogue: 0,0:23:12.10,0:23:15.96,main,SM,0000,0000,0000,,I suppose he won't be coming \Nto see me for a while now.
+Dialogue: 0,0:23:16.23,0:23:19.38,main,SM,0000,0000,0000,,But you are still my golden goose.
+Dialogue: 0,0:23:19.38,0:23:24.93,main,SM,0000,0000,0000,,I trust that you'll become an even better \Npatron and bring me even more profits.
+

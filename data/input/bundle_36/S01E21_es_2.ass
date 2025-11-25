@@ -1,0 +1,394 @@
+[Script Info]
+Title: [Erai-raws] Español
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Gen_Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Gen_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Gen_Main_Up,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00090909,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Gen_Italics_top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Cart_TitleEp,Trebuchet MS,18,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,1,7,0038,0060,0055,1
+Style: Gen_Avance,Arial,28,&H000D00D3,&H000000FF,&H00060503,&H00000000,-1,0,0,0,100,100,0,0,1,3,2,8,0020,0020,0100,1
+Style: Gen_Next,Times New Roman,22,&H00FFFFFF,&H000000FF,&H00C5E4E5,&H009AD7EC,-1,0,0,0,100,100,0,0,1,0,0,8,0020,0020,0140,1
+Style: Cart_Nota,Trebuchet MS,18,&H00FFFFFF,&H000000FF,&H003D3D3D,&H003D3D3D,-1,0,0,0,100,100,0,0,1,1,1,8,0010,0010,0020,1
+Style: Cart_A_Tre,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00303030,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0020,1
+Style: Cart_B_Tre,Trebuchet MS,24,&H00323232,&H000000FF,&H00D9D9D9,&H00D9D9D9,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0020,1
+Style: Cart_C_Tre,Trebuchet MS,24,&H00323232,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0020,1
+Style: Cart_A_Tim,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0020,1
+Style: Cart_B_Tim,Times New Roman,24,&H00323232,&H000000FF,&H00D9D9D9,&H00D9D9D9,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0020,1
+Style: Cart_C_Tim,Times New Roman,24,&H00323232,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0020,1
+Style: Cart_A_Ari,Arial,24,&H00FFFFFF,&H000000FF,&H00303030,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0020,1
+Style: Cart_B_Ari,Arial,24,&H00323232,&H000000FF,&H00D9D9D9,&H00D9D9D9,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0020,1
+Style: Cart_C_Ari,Arial,24,&H00323232,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0020,1
+Style: Cart_Special,Times New Roman,24,&H00FFFFFF,&H000000FF,&H003D3D3D,&H003D3D3D,-1,0,0,0,100,100,0,0,1,1,1,8,0010,0010,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:38.94,0:00:41.36,Gen_Main,,0000,0000,0000,,¿Qué hacen?
+Dialogue: 0,0:00:42.96,0:00:44.44,Gen_Main,,0000,0000,0000,,¡Amo Naofumi!
+Dialogue: 0,0:00:44.44,0:00:46.70,Gen_Main,,0000,0000,0000,,¡Amo!
+Dialogue: 0,0:00:47.52,0:00:50.81,Gen_Main,,0000,0000,0000,,¿Hasta cuándo pensabas dormir?
+Dialogue: 0,0:00:52.34,0:00:54.03,Gen_Italics,,0000,0000,0000,,¿Qué está pasando?
+Dialogue: 0,0:00:59.95,0:01:03.79,Cart_TitleEp,,0000,0000,0000,,El retorno triunfal de Naofumi
+Dialogue: 0,0:01:00.16,0:01:03.68,Gen_Italics,,0000,0000,0000,,Quedé inconsciente\Ntras la batalla contra el pontífice
+Dialogue: 0,0:01:03.68,0:01:07.55,Gen_Italics,,0000,0000,0000,,y me trajeron a la clínica\Nque usa la realeza.
+Dialogue: 0,0:01:07.55,0:01:09.90,Gen_Italics,,0000,0000,0000,,Pasé tres días durmiendo.
+Dialogue: 0,0:01:10.81,0:01:16.07,Gen_Italics,,0000,0000,0000,,Raphtalia dice que la reina\Nintentó salvarme a toda costa.
+Dialogue: 0,0:01:18.92,0:01:20.97,Gen_Main,,0000,0000,0000,,Tardaré un mes en recuperarme.
+Dialogue: 0,0:01:21.40,0:01:24.78,Gen_Main,,0000,0000,0000,,Y eso que las heridas\Nme las sanaron casi al instante.
+Dialogue: 0,0:01:25.56,0:01:31.18,Gen_Main,,0000,0000,0000,,El tiempo es lo único que puede curar\Nuna maldición de este calibre.
+Dialogue: 0,0:01:31.58,0:01:35.16,Gen_Italics,,0000,0000,0000,,El escudo de ira,\Nel sacrificio de sangre…
+Dialogue: 0,0:01:35.72,0:01:40.78,Gen_Main,,0000,0000,0000,,Es una técnica poderosa, pero también\Nconsume el cuerpo del que la usa.
+Dialogue: 0,0:01:42.34,0:01:46.34,Gen_Main,,0000,0000,0000,,Gracias a Fitoria, la maldición\Nde las chicas no fue grave.
+Dialogue: 0,0:01:48.61,0:01:51.13,Gen_Main,,0000,0000,0000,,Vinimos a {\i1}cabiarle{\i0} las vendas.
+Dialogue: 0,0:01:51.98,0:01:53.35,Gen_Main,,0000,0000,0000,,¿"Cabiar"?
+Dialogue: 0,0:01:53.35,0:01:56.07,Gen_Main,,0000,0000,0000,,Pero si acaban de venir a tratarlo.
+Dialogue: 0,0:01:57.01,0:01:59.93,Gen_Main,,0000,0000,0000,,No son enfermeras, son de Sombra.
+Dialogue: 0,0:02:01.81,0:02:05.10,Gen_Main,,0000,0000,0000,,Vine en cuanto oí que estaba despierto.
+Dialogue: 0,0:02:06.83,0:02:10.06,Gen_Main,,0000,0000,0000,,Me alegro de que no fuera nada grave.
+Dialogue: 0,0:02:10.06,0:02:11.26,Gen_Main,,0000,0000,0000,,Madre…
+Dialogue: 0,0:02:11.26,0:02:12.76,Gen_Main,,0000,0000,0000,,Digo, majestad.
+Dialogue: 0,0:02:13.74,0:02:15.65,Gen_Main,,0000,0000,0000,,Vine a presentarme nuevamente.
+Dialogue: 0,0:02:16.05,0:02:20.61,Gen_Main,,0000,0000,0000,,Soy Mirellia Q Melromarc,\Nreina de Melromarc.
+Dialogue: 0,0:02:21.10,0:02:25.12,Gen_Main,,0000,0000,0000,,Muchas gracias por salvar al amo Naofumi
+Dialogue: 0,0:02:25.52,0:02:28.55,Gen_Main,,0000,0000,0000,,Hice lo que debía hacer.
+Dialogue: 0,0:02:28.55,0:02:34.66,Gen_Main,,0000,0000,0000,,El señor Iwatani es uno de los cuatro\Nhéroes que nos protege de las olas.
+Dialogue: 0,0:02:34.66,0:02:39.38,Gen_Main,,0000,0000,0000,,Pues en este reino\Nla gente parece odiarme bastante.
+Dialogue: 0,0:02:39.76,0:02:42.52,Gen_Main,,0000,0000,0000,,Desde antes\Nde que me acusaran injustamente.
+Dialogue: 0,0:02:42.92,0:02:44.22,Gen_Main,,0000,0000,0000,,Amo Naofumi…
+Dialogue: 0,0:02:44.87,0:02:47.18,Gen_Main,,0000,0000,0000,,Se lo contaré todo.
+Dialogue: 0,0:02:49.01,0:02:55.04,Gen_Main,,0000,0000,0000,,Me alejé de Melromarc para asistir\Na una reunión mundial
+Dialogue: 0,0:02:55.04,0:02:58.01,Gen_Main,,0000,0000,0000,,sobre cómo acometer las olas.
+Dialogue: 0,0:02:58.92,0:03:03.95,Gen_Main,,0000,0000,0000,,Se acordó que cada uno de los grandes\Nreinos invocaría a un héroe
+Dialogue: 0,0:03:03.95,0:03:07.83,Gen_Main,,0000,0000,0000,,y colaboraríamos para superar las olas.
+Dialogue: 0,0:03:08.78,0:03:16.09,Gen_Main,,0000,0000,0000,,No obstante, Melromarc\Nya había invocado a los cuatro héroes.
+Dialogue: 0,0:03:16.90,0:03:22.05,Gen_Main,,0000,0000,0000,,Esto enfureció a los otros reinos\Ny yo acudí a aplacar su ira.
+Dialogue: 0,0:03:22.67,0:03:26.99,Gen_Main,,0000,0000,0000,,¿El desecho de rey y la zorra de\Nla princesa lo hicieron por su cuenta?
+Dialogue: 0,0:03:28.32,0:03:31.20,Gen_Main,,0000,0000,0000,,Para que no hicieran ninguna locura,
+Dialogue: 0,0:03:31.20,0:03:37.08,Gen_Main,,0000,0000,0000,,dejé al mando a un noble\Nen el que confiaba plenamente.
+Dialogue: 0,0:03:37.08,0:03:38.03,Gen_Main,,0000,0000,0000,,Pero…
+Dialogue: 0,0:03:38.63,0:03:43.35,Gen_Main,,0000,0000,0000,,Falleció durante la primera ola.
+Dialogue: 0,0:03:43.35,0:03:46.94,Gen_Main,,0000,0000,0000,,Era el gobernador de Seyaette.
+Dialogue: 0,0:03:48.23,0:03:49.96,Gen_Main,,0000,0000,0000,,Seyaette…
+Dialogue: 0,0:03:51.03,0:03:52.58,Gen_Main,,0000,0000,0000,,Ya veo.
+Dialogue: 0,0:03:53.90,0:03:55.36,Gen_Main,,0000,0000,0000,,Melty.
+Dialogue: 0,0:03:56.38,0:03:58.92,Gen_Main,,0000,0000,0000,,¿Por qué hablas tan raro?
+Dialogue: 0,0:03:59.94,0:04:02.59,Gen_Main,,0000,0000,0000,,¡Porque estamos delante de la reina!
+Dialogue: 0,0:04:04.14,0:04:08.28,Gen_Main,,0000,0000,0000,,Me alegra ver una faceta\Nde Melty que desconocía.
+Dialogue: 0,0:04:08.28,0:04:12.11,Gen_Main,,0000,0000,0000,,Espero que sigas siendo\Nbuena amiga del señor Iwatani.
+Dialogue: 0,0:04:12.11,0:04:13.56,Gen_Main,,0000,0000,0000,,¡Madre!
+Dialogue: 0,0:04:14.12,0:04:15.56,Gen_Main,,0000,0000,0000,,¿Y?
+Dialogue: 0,0:04:15.96,0:04:19.36,Gen_Main,,0000,0000,0000,,¿Por qué solo odian al héroe del escudo?
+Dialogue: 0,0:04:22.41,0:04:26.83,Gen_Main,,0000,0000,0000,,Aultcray odia al héroe del escudo\Npor un motivo concreto.
+Dialogue: 0,0:04:27.32,0:04:30.86,Gen_Main,,0000,0000,0000,,La Iglesia de los Tres Héroes\Nse aprovechó de eso.
+Dialogue: 0,0:04:30.86,0:04:33.64,Gen_Main,,0000,0000,0000,,Odia a un héroe anterior, ¿no?
+Dialogue: 0,0:04:33.64,0:04:37.00,Gen_Main,,0000,0000,0000,,En mi caso es totalmente infundado.
+Dialogue: 0,0:04:37.26,0:04:41.34,Gen_Main,,0000,0000,0000,,Con la contribución de Malty,\Ncometieron un ultraje contra usted.
+Dialogue: 0,0:04:41.70,0:04:45.97,Gen_Main,,0000,0000,0000,,Todo habría sido diferente\Nsi me hubiera invocado otro reino.
+Dialogue: 0,0:04:45.97,0:04:50.15,Gen_Main,,0000,0000,0000,,Como el de Siltvelt, que aboga\Npor la supremacía de los semihumanos.
+Dialogue: 0,0:04:50.15,0:04:53.87,Gen_Main,,0000,0000,0000,,En otros reinos\Nadoran al héroe del escudo.
+Dialogue: 0,0:04:54.85,0:04:56.98,Gen_Main,,0000,0000,0000,,Ir a Siltvelt es tentador.
+Dialogue: 0,0:04:57.45,0:05:01.12,Gen_Main,,0000,0000,0000,,No tengo derecho\Nni autoridad para negárselo.
+Dialogue: 0,0:05:01.67,0:05:07.28,Gen_Main,,0000,0000,0000,,No obstante,\Nle prometo que limpiaré su nombre
+Dialogue: 0,0:05:07.28,0:05:10.16,Gen_Main,,0000,0000,0000,,de las humillaciones sufridas.
+Dialogue: 0,0:05:10.83,0:05:15.97,Gen_Main,,0000,0000,0000,,Hablaré de su contribución en las\Nbatallas contra las olas y la Iglesia
+Dialogue: 0,0:05:15.97,0:05:22.47,Gen_Main,,0000,0000,0000,,y le entregaré una condecoración\Ny 500 monedas de oro.
+Dialogue: 0,0:05:23.45,0:05:24.63,Gen_Main,,0000,0000,0000,,¡Amo Naofumi!
+Dialogue: 0,0:05:25.45,0:05:28.39,Gen_Main,,0000,0000,0000,,¿Con eso podré comer mucho?
+Dialogue: 0,0:05:28.74,0:05:29.88,Gen_Main,,0000,0000,0000,,¡Por supuesto!
+Dialogue: 0,0:05:29.88,0:05:31.22,Gen_Main,,0000,0000,0000,,¡Viva!
+Dialogue: 0,0:05:31.90,0:05:33.83,Gen_Main_Up,,0000,0000,0000,,¡Qué bueno!
+Dialogue: 0,0:05:32.58,0:05:36.44,Gen_Main,,0000,0000,0000,,Por último,\Nquiero hablar con usted a solas.
+Dialogue: 0,0:05:37.61,0:05:41.40,Gen_Main,,0000,0000,0000,,Raphtalia, Filo,\Nentremos nosotras primero.
+Dialogue: 0,0:05:41.40,0:05:42.57,Gen_Main,,0000,0000,0000,,Sí.
+Dialogue: 0,0:05:42.57,0:05:44.90,Gen_Main,,0000,0000,0000,,¡Sí! ¡Yo tengo hambre!
+Dialogue: 0,0:05:46.56,0:05:48.08,Gen_Main,,0000,0000,0000,,¿No está conforme?
+Dialogue: 0,0:05:48.08,0:05:51.08,Gen_Main,,0000,0000,0000,,Seguro que quieres algo a cambio.
+Dialogue: 0,0:05:52.05,0:05:57.33,Gen_Main,,0000,0000,0000,,Melromarc no puede sobrevivir\Nsin el héroe del escudo.
+Dialogue: 0,0:05:57.33,0:05:59.98,Gen_Main,,0000,0000,0000,,No tengo intención de quedarme.
+Dialogue: 0,0:06:00.96,0:06:04.88,Gen_Main,,0000,0000,0000,,Iré donde aparezcan las olas\Ny me marcharé cuando terminen.
+Dialogue: 0,0:06:05.27,0:06:09.18,Gen_Italics,,0000,0000,0000,,Es la forma más rápida\Nde volver a mi mundo.
+Dialogue: 0,0:06:10.16,0:06:11.35,Gen_Main,,0000,0000,0000,,Lo comprendo.
+Dialogue: 0,0:06:11.87,0:06:15.12,Gen_Main,,0000,0000,0000,,¿Ya se encuentra mejor, señor Iwatani?
+Dialogue: 0,0:06:16.38,0:06:18.65,Gen_Main,,0000,0000,0000,,Puedo caminar, como ves.
+Dialogue: 0,0:06:19.32,0:06:23.07,Gen_Main,,0000,0000,0000,,En ese caso, ¿podría presentarse\Nen el castillo mañana?
+Dialogue: 0,0:06:23.07,0:06:24.20,Gen_Main,,0000,0000,0000,,¿En el castillo?
+Dialogue: 0,0:06:24.20,0:06:27.95,Gen_Main,,0000,0000,0000,,Aclararé en público\Nlas falsedades que se le atribuyen.
+Dialogue: 0,0:06:28.36,0:06:32.41,Gen_Main,,0000,0000,0000,,Y juzgaré a Aultcray y Malty\Npor sus crímenes.
+Dialogue: 0,0:06:35.85,0:06:39.53,Gen_Main,,0000,0000,0000,,Por el momento\Neso solo lo sabemos nosotros.
+Dialogue: 0,0:06:39.53,0:06:44.63,Gen_Main,,0000,0000,0000,,Lo realizaré tanto si decide ayudar\Na nuestro reino como si no.
+Dialogue: 0,0:06:45.01,0:06:49.67,Gen_Main,,0000,0000,0000,,Es mi deber como Melromarc y como reina.
+Dialogue: 0,0:06:50.63,0:06:53.50,Gen_Main,,0000,0000,0000,,¿Estás segura? Son tu esposo y tu hija.
+Dialogue: 0,0:06:54.01,0:06:56.40,Gen_Main,,0000,0000,0000,,No me dejaron otra opción.
+Dialogue: 0,0:06:56.40,0:06:59.83,Gen_Main,,0000,0000,0000,,Cometieron crímenes muy graves.
+Dialogue: 0,0:07:00.70,0:07:03.46,Gen_Main,,0000,0000,0000,,El pueblo está informado.
+Dialogue: 0,0:07:03.46,0:07:08.28,Gen_Main,,0000,0000,0000,,Pedí que se reunieran frente al castillo\Nporque habrá un anuncio importante.
+Dialogue: 0,0:07:08.65,0:07:13.33,Gen_Main,,0000,0000,0000,,Déjese ver al menos mañana,\Npor favor, señor Iwatani.
+Dialogue: 0,0:07:13.33,0:07:17.92,Gen_Main,,0000,0000,0000,,Sé que no es suficiente\Npara calmar su ira,
+Dialogue: 0,0:07:18.30,0:07:19.61,Gen_Main,,0000,0000,0000,,pero se lo ruego.
+Dialogue: 0,0:07:22.92,0:07:23.92,Gen_Main,,0000,0000,0000,,Mira.
+Dialogue: 0,0:07:23.92,0:07:25.66,Gen_Main,,0000,0000,0000,,¡Qué divertido!
+Dialogue: 0,0:07:25.66,0:07:28.21,Gen_Main,,0000,0000,0000,,Me lo enseñó el amo.
+Dialogue: 0,0:07:28.67,0:07:31.62,Gen_Main,,0000,0000,0000,,¿De qué hablaste con la reina?
+Dialogue: 0,0:07:31.62,0:07:33.32,Gen_Main,,0000,0000,0000,,De nada importante.
+Dialogue: 0,0:07:33.73,0:07:37.10,Gen_Main,,0000,0000,0000,,Dijo que vaya al castillo\Nmañana para limpiar mi nombre.
+Dialogue: 0,0:07:37.52,0:07:39.42,Gen_Main,,0000,0000,0000,,¿De verdad?
+Dialogue: 0,0:07:39.42,0:07:40.46,Gen_Main,,0000,0000,0000,,Oye…
+Dialogue: 0,0:07:40.46,0:07:41.80,Gen_Main,,0000,0000,0000,,Qué alegría.
+Dialogue: 0,0:07:41.80,0:07:46.92,Gen_Main,,0000,0000,0000,,Por fin se demostrará\Nque no hiciste nada malo.
+Dialogue: 0,0:07:49.07,0:07:50.81,Gen_Main,,0000,0000,0000,,Qué alegría, de verdad.
+Dialogue: 0,0:08:03.70,0:08:07.72,Gen_Italics,,0000,0000,0000,,¿Por qué me miran así? Se lo merecen.
+Dialogue: 0,0:08:08.84,0:08:12.34,Gen_Italics,,0000,0000,0000,,¡Merecen pagar con la muerte\Npor lo que hicieron!
+Dialogue: 0,0:08:20.03,0:08:21.45,Gen_Main,,0000,0000,0000,,¿Amo Naofumi?
+Dialogue: 0,0:08:23.50,0:08:25.19,Gen_Main,,0000,0000,0000,,¿Sucede algo?
+Dialogue: 0,0:08:25.56,0:08:27.44,Gen_Main,,0000,0000,0000,,No es nada.
+Dialogue: 0,0:08:27.44,0:08:28.37,Gen_Main,,0000,0000,0000,,Pero…
+Dialogue: 0,0:08:28.37,0:08:31.65,Gen_Main,,0000,0000,0000,,Mañana madrugaremos, así que descansa.
+Dialogue: 0,0:08:34.10,0:08:37.65,Gen_Italics,,0000,0000,0000,,No me importa lo que les pase.
+Dialogue: 0,0:08:47.67,0:08:54.08,Gen_Main,,0000,0000,0000,,¿Por qué solo pueden entrar al castillo\Nlos que obedecen al héroe del escudo?
+Dialogue: 0,0:08:54.08,0:08:55.80,Gen_Main,,0000,0000,0000,,¡Cálmese, señor Mard!
+Dialogue: 0,0:08:55.80,0:08:57.05,Gen_Main,,0000,0000,0000,,¡Silencio!
+Dialogue: 0,0:08:59.94,0:09:02.11,Gen_Main,,0000,0000,0000,,Hay mucha gente afuera.
+Dialogue: 0,0:09:02.11,0:09:02.98,Gen_Main,,0000,0000,0000,,Sí.
+Dialogue: 0,0:09:02.98,0:09:04.64,Gen_Main,,0000,0000,0000,,¿Dónde está Mel?
+Dialogue: 0,0:09:04.64,0:09:08.48,Gen_Main,,0000,0000,0000,,Se fue con unos soldados\Nen cuanto llegamos al castillo.
+Dialogue: 0,0:09:08.83,0:09:11.32,Gen_Main,,0000,0000,0000,,Debe estar con la reina.
+Dialogue: 0,0:09:12.36,0:09:14.03,Gen_Main,,0000,0000,0000,,Me alegra verte bien.
+Dialogue: 0,0:09:14.03,0:09:17.61,Gen_Main,,0000,0000,0000,,Pareces muy sano tras usar\Nuna técnica tan sucia como esa.
+Dialogue: 0,0:09:17.61,0:09:20.40,Gen_Main,,0000,0000,0000,,Por dentro estoy destrozado.
+Dialogue: 0,0:09:20.40,0:09:22.73,Gen_Main,,0000,0000,0000,,¿Sabes dónde está Mein?
+Dialogue: 0,0:09:22.73,0:09:25.20,Gen_Main,,0000,0000,0000,,No la veo desde entonces.
+Dialogue: 0,0:09:25.20,0:09:27.67,Gen_Main,,0000,0000,0000,,Es una princesa. Debe estar ocupada.
+Dialogue: 0,0:09:28.12,0:09:31.91,Gen_Main,,0000,0000,0000,,Quizás esté preparando\Nuna sorpresa para nosotros.
+Dialogue: 0,0:09:31.91,0:09:34.36,Gen_Main,,0000,0000,0000,,¡Tiene que ser eso!
+Dialogue: 0,0:09:35.38,0:09:39.18,Gen_Main,,0000,0000,0000,,Cuatro héroes, entren, por favor.
+Dialogue: 0,0:09:44.12,0:09:48.27,Gen_Main,,0000,0000,0000,,Bienvenidos, cuatro héroes sagrados.
+Dialogue: 0,0:09:48.94,0:09:50.33,Gen_Main,,0000,0000,0000,,¿Y Mein?
+Dialogue: 0,0:09:50.33,0:09:51.92,Gen_Main,,0000,0000,0000,,El rey tampoco está.
+Dialogue: 0,0:09:52.85,0:09:54.48,Gen_Main,,0000,0000,0000,,Tráiganlos.
+Dialogue: 0,0:09:57.12,0:09:58.21,Gen_Main,,0000,0000,0000,,¡Mein!
+Dialogue: 0,0:09:58.74,0:10:00.35,Gen_Main,,0000,0000,0000,,¡Ayúdame, Motoyasu!
+Dialogue: 0,0:10:00.35,0:10:03.66,Gen_Main,,0000,0000,0000,,¿Esposaron al rey también? ¿Por qué?
+Dialogue: 0,0:10:03.66,0:10:06.58,Gen_Main,,0000,0000,0000,,Como pueden ver, son criminales.
+Dialogue: 0,0:10:08.30,0:10:14.55,Gen_Main,,0000,0000,0000,,Empecemos el juicio del necio rey\Ny la primera princesa.
+Dialogue: 0,0:10:18.87,0:10:20.05,Gen_Main,,0000,0000,0000,,¿Un juicio?
+Dialogue: 0,0:10:20.37,0:10:22.30,Gen_Main,,0000,0000,0000,,¿Del rey y la princesa?
+Dialogue: 0,0:10:22.65,0:10:25.51,Gen_Main,,0000,0000,0000,,Esto se pone interesante, chico.
+Dialogue: 0,0:10:25.51,0:10:28.26,Gen_Main,,0000,0000,0000,,¡Mamá, esto es muy cruel!
+Dialogue: 0,0:10:28.26,0:10:31.93,Gen_Main,,0000,0000,0000,,Mi reina, ¿a qué se debe esta violencia?
+Dialogue: 0,0:10:31.93,0:10:33.40,Gen_Main,,0000,0000,0000,,¡No es propio de ti!
+Dialogue: 0,0:10:33.94,0:10:36.55,Gen_Main,,0000,0000,0000,,En presencia de los cuatro héroes
+Dialogue: 0,0:10:36.55,0:10:43.24,Gen_Main,,0000,0000,0000,,juzgaré personalmente a los criminales\Nque actuaron en contra de nuestro reino.
+Dialogue: 0,0:10:43.24,0:10:44.46,Gen_Main,,0000,0000,0000,,¿Qué?
+Dialogue: 0,0:10:44.46,0:10:48.08,Gen_Main,,0000,0000,0000,,¿El demonio del escudo\Ntambién te lavó el cerebro?
+Dialogue: 0,0:10:49.79,0:10:52.77,Gen_Main,,0000,0000,0000,,El héroe del escudo no posee tal poder.
+Dialogue: 0,0:10:52.77,0:10:55.30,Gen_Main,,0000,0000,0000,,Pensando un poco lo sabrías.
+Dialogue: 0,0:10:55.30,0:10:57.02,Gen_Main,,0000,0000,0000,,¿Qué es eso?
+Dialogue: 0,0:10:57.02,0:11:01.40,Gen_Main,,0000,0000,0000,,Se te dibujará un distintivo de esclavo\Ntemporal para que el juicio sea justo.
+Dialogue: 0,0:11:01.40,0:11:02.63,Gen_Main,,0000,0000,0000,,¡Mamá!
+Dialogue: 0,0:11:04.66,0:11:06.18,Gen_Italics,,0000,0000,0000,,Un distintivo de esclavo…
+Dialogue: 0,0:11:07.56,0:11:10.06,Gen_Main,,0000,0000,0000,,¡Es su propia hija!
+Dialogue: 0,0:11:10.06,0:11:12.93,Gen_Main,,0000,0000,0000,,Malty tiene el mal hábito de mentir.
+Dialogue: 0,0:11:12.93,0:11:16.90,Gen_Main,,0000,0000,0000,,¡No! ¡Soy una hija sincera y buena!
+Dialogue: 0,0:11:18.03,0:11:20.36,Gen_Main,,0000,0000,0000,,¡Mamá, no lo hagas!
+Dialogue: 0,0:11:32.52,0:11:35.06,Gen_Main,,0000,0000,0000,,Que empiece el juicio.
+Dialogue: 0,0:11:35.06,0:11:40.01,Gen_Main,,0000,0000,0000,,Aunque sus crímenes son tan claros\Nque no pueden negarlos.
+Dialogue: 0,0:11:40.45,0:11:43.06,Gen_Main,,0000,0000,0000,,¡Tiene que haber un juicio!
+Dialogue: 0,0:11:43.06,0:11:46.01,Gen_Main,,0000,0000,0000,,¿Se puede saber de qué se les acusa?
+Dialogue: 0,0:11:46.78,0:11:48.10,Gen_Italics,,0000,0000,0000,,Esto va para largo.
+Dialogue: 0,0:11:48.10,0:11:50.53,Gen_Main,,0000,0000,0000,,De diversos incidentes.
+Dialogue: 0,0:11:50.53,0:11:52.68,Gen_Main,,0000,0000,0000,,Ya castigué al pontífice
+Dialogue: 0,0:11:52.68,0:11:59.48,Gen_Main,,0000,0000,0000,,por posesión de un arma sagrada falsa\Ny el intento de asesinato de los héroes.
+Dialogue: 0,0:11:59.48,0:12:02.99,Gen_Main,,0000,0000,0000,,Estamos lidiando\Ncon los últimos creyentes.
+Dialogue: 0,0:12:03.41,0:12:05.35,Gen_Main,,0000,0000,0000,,¿Qué importa eso ahora?
+Dialogue: 0,0:12:05.35,0:12:10.20,Gen_Main,,0000,0000,0000,,El rey y la princesa colaboraron\Ncon la Iglesia de los Tres Héroes.
+Dialogue: 0,0:12:10.20,0:12:11.88,Gen_Main,,0000,0000,0000,,¿Qué?
+Dialogue: 0,0:12:11.88,0:12:13.80,Gen_Main,,0000,0000,0000,,¿Alguna objeción?
+Dialogue: 0,0:12:13.80,0:12:16.13,Gen_Main,,0000,0000,0000,,Jamás colaboraría con la Iglesia de…
+Dialogue: 0,0:12:18.97,0:12:22.97,Gen_Main,,0000,0000,0000,,Es impensable que la primera princesa\Nintente derribar el reino.
+Dialogue: 0,0:12:22.97,0:12:24.37,Gen_Main,,0000,0000,0000,,¡No es verdad!
+Dialogue: 0,0:12:24.37,0:12:27.84,Gen_Main,,0000,0000,0000,,Querían matar a los cuatro héroes.
+Dialogue: 0,0:12:27.84,0:12:29.43,Gen_Main,,0000,0000,0000,,¡Incluso a la realeza!
+Dialogue: 0,0:12:29.43,0:12:33.45,Gen_Main,,0000,0000,0000,,¡Yo jamás colaboraría\Nen algo tan espantoso!
+Dialogue: 0,0:12:34.23,0:12:36.62,Gen_Main,,0000,0000,0000,,¿Ven? Mein no hizo nada malo.
+Dialogue: 0,0:12:36.62,0:12:40.44,Gen_Main,,0000,0000,0000,,¿Tampoco intentaste asesinar\Na Melty, heredera al trono,
+Dialogue: 0,0:12:40.44,0:12:43.77,Gen_Main,,0000,0000,0000,,e inculpar del asesinato\Nal héroe del escudo?
+Dialogue: 0,0:12:43.77,0:12:47.28,Gen_Main,,0000,0000,0000,,Yo no hice nada pare…
+Dialogue: 0,0:12:47.87,0:12:49.00,Gen_Main,,0000,0000,0000,,Hermana…
+Dialogue: 0,0:12:49.00,0:12:51.68,Gen_Main,,0000,0000,0000,,¿Es eso cierto, Malty?
+Dialogue: 0,0:12:51.68,0:12:55.36,Gen_Main,,0000,0000,0000,,¡No! No, papá, yo…
+Dialogue: 0,0:12:56.81,0:12:59.13,Gen_Main,,0000,0000,0000,,Cooperaste con la Iglesia
+Dialogue: 0,0:12:59.13,0:13:03.44,Gen_Main,,0000,0000,0000,,e intentaste quedarte con la corona\Ndeshaciéndote de Melty.
+Dialogue: 0,0:13:03.44,0:13:07.17,Gen_Main,,0000,0000,0000,,Para ello, acusaste al héroe\Ndel escudo de secuestrador
+Dialogue: 0,0:13:07.17,0:13:09.91,Gen_Main,,0000,0000,0000,,y le prendiste fuego a una montaña.
+Dialogue: 0,0:13:09.91,0:13:11.18,Gen_Main,,0000,0000,0000,,¿No es así?
+Dialogue: 0,0:13:11.98,0:13:15.92,Gen_Main,,0000,0000,0000,,Melty es mi querida hermana.\NClaro que no…
+Dialogue: 0,0:13:17.52,0:13:22.26,Gen_Main,,0000,0000,0000,,Sí, parecía querer matar\Na la segunda princesa.
+Dialogue: 0,0:13:22.26,0:13:24.44,Gen_Main,,0000,0000,0000,,Sí. Lo vi con mis propios ojos.
+Dialogue: 0,0:13:24.44,0:13:25.42,Gen_Main,,0000,0000,0000,,No…
+Dialogue: 0,0:13:25.42,0:13:27.46,Gen_Main,,0000,0000,0000,,¿Cómo pudiste, Malty?
+Dialogue: 0,0:13:27.46,0:13:30.12,Gen_Main,,0000,0000,0000,,Tú también conspiraste con la Iglesia.
+Dialogue: 0,0:13:30.63,0:13:34.25,Gen_Main,,0000,0000,0000,,Invocaste a los cuatro héroes\Nmientras yo no estaba.
+Dialogue: 0,0:13:34.25,0:13:39.77,Gen_Main,,0000,0000,0000,,¡Necesitábamos el poder de los héroes\Npara superar las olas!
+Dialogue: 0,0:13:39.77,0:13:43.84,Gen_Main,,0000,0000,0000,,Además, el héroe del escudo\Ncometió una atrocidad contra mi hija.
+Dialogue: 0,0:13:43.84,0:13:46.88,Gen_Main,,0000,0000,0000,,¡Sí! ¡Naofumi asaltó a Mein!
+Dialogue: 0,0:13:47.78,0:13:49.62,Gen_Main,,0000,0000,0000,,Se lo preguntaré a Malty.
+Dialogue: 0,0:13:49.62,0:13:52.77,Gen_Main,,0000,0000,0000,,¿El héroe del escudo\Nintentó hacerte daño?
+Dialogue: 0,0:13:52.77,0:13:56.85,Gen_Main,,0000,0000,0000,,¡Sí! ¡El demonio del escudo\Nintentó viola…!
+Dialogue: 0,0:14:04.50,0:14:07.24,Gen_Main,,0000,0000,0000,,¡Esto tiene que ser algún truco!
+Dialogue: 0,0:14:07.24,0:14:11.49,Gen_Main,,0000,0000,0000,,De acuerdo. Forme un pacto\Nde esclavitud con ella usted mismo.
+Dialogue: 0,0:14:11.49,0:14:15.47,Gen_Main,,0000,0000,0000,,Sí. ¡Demostraré su inocencia!
+Dialogue: 0,0:14:18.27,0:14:24.50,Gen_Main,,0000,0000,0000,,Mein, viniste a pedirme ayuda porque\NNaofumi se abalanzó sobre ti, ¿verdad?
+Dialogue: 0,0:14:24.92,0:14:28.68,Gen_Main,,0000,0000,0000,,¡Sí! Tenía mucho miedo y…
+Dialogue: 0,0:14:30.67,0:14:32.22,Gen_Main,,0000,0000,0000,,¿Era mentira?
+Dialogue: 0,0:14:32.22,0:14:34.15,Gen_Main,,0000,0000,0000,,Tiene sentido.
+Dialogue: 0,0:14:34.15,0:14:36.33,Gen_Main,,0000,0000,0000,,¿Tanto odia al héroe del escudo?
+Dialogue: 0,0:14:36.33,0:14:39.19,Gen_Italics,,0000,0000,0000,,La farsa continuó.
+Dialogue: 0,0:14:39.76,0:14:43.77,Gen_Italics,,0000,0000,0000,,Se demostró mi inocencia\Nante el público.
+Dialogue: 0,0:14:43.77,0:14:46.65,Gen_Italics,,0000,0000,0000,,Pero mi corazón no se apaciguó.
+Dialogue: 0,0:14:47.42,0:14:49.88,Gen_Italics,,0000,0000,0000,,¿Porque sé lo que viene a continuación?
+Dialogue: 0,0:14:49.88,0:14:52.82,Gen_Italics,,0000,0000,0000,,¿Es el resultado que deseo?
+Dialogue: 0,0:14:53.81,0:14:55.79,Gen_Main,,0000,0000,0000,,¿Lo comprenden ahora?
+Dialogue: 0,0:14:56.27,0:14:59.13,Gen_Main,,0000,0000,0000,,Forman parte de la realeza,
+Dialogue: 0,0:14:59.13,0:15:03.60,Gen_Main,,0000,0000,0000,,pero usaron sucias maquinaciones\Npara destruir a quien se les opusiera
+Dialogue: 0,0:15:03.60,0:15:09.11,Gen_Main,,0000,0000,0000,,y beneficiarse\Nsin demostrar valor alguno.
+Dialogue: 0,0:15:09.11,0:15:10.87,Gen_Main,,0000,0000,0000,,No, yo…
+Dialogue: 0,0:15:13.16,0:15:16.68,Gen_Main,,0000,0000,0000,,Es posible que hiciera\Nalgo impropio de la realeza.
+Dialogue: 0,0:15:17.65,0:15:22.10,Gen_Main,,0000,0000,0000,,Pero lo hice porque amo\Na mi reino y a mi familia.
+Dialogue: 0,0:15:22.56,0:15:25.36,Gen_Main,,0000,0000,0000,,Por eso intenté deshacerme del escudo.
+Dialogue: 0,0:15:25.81,0:15:26.97,Gen_Main,,0000,0000,0000,,Es un demonio.
+Dialogue: 0,0:15:26.97,0:15:30.99,Gen_Main,,0000,0000,0000,,Se repetirá la tragedia\Nque ya vivió una vez nuestra familia.
+Dialogue: 0,0:15:30.99,0:15:34.70,Gen_Main,,0000,0000,0000,,¡Y no lo permitiré! ¡Jamás!
+Dialogue: 0,0:15:35.14,0:15:40.65,Gen_Italics,,0000,0000,0000,,¿Odias tanto al héroe del escudo como\Npara desperdiciar tu última oportunidad?
+Dialogue: 0,0:15:42.41,0:15:44.31,Gen_Main,,0000,0000,0000,,Declararé su veredicto.
+Dialogue: 0,0:15:44.31,0:15:48.95,Gen_Main,,0000,0000,0000,,Aultcray Melromarc XXXII\Ny Malty Melromarc,
+Dialogue: 0,0:15:48.95,0:15:53.51,Gen_Main,,0000,0000,0000,,como traidores quedan despojados\Nde todo derecho al trono
+Dialogue: 0,0:15:53.51,0:15:56.14,Gen_Main,,0000,0000,0000,,¡y son condenados a muerte!
+Dialogue: 0,0:15:59.56,0:16:02.02,Gen_Main,,0000,0000,0000,,¡No!
+Dialogue: 0,0:16:02.02,0:16:03.20,Gen_Main,,0000,0000,0000,,¿A muerte?
+Dialogue: 0,0:16:03.20,0:16:04.24,Gen_Main,,0000,0000,0000,,¿En serio?
+Dialogue: 0,0:16:04.24,0:16:05.90,Gen_Italics,,0000,0000,0000,,¡Eso es demasiado extremo!
+Dialogue: 0,0:16:05.90,0:16:08.08,Gen_Main,,0000,0000,0000,,Sí, es demasiado.
+Dialogue: 0,0:16:08.08,0:16:09.73,Gen_Main,,0000,0000,0000,,Pobre princesa.
+Dialogue: 0,0:16:09.73,0:16:14.64,Gen_Italics,,0000,0000,0000,,Estando en una posición\Nen la que debían proteger al pueblo,
+Dialogue: 0,0:16:14.64,0:16:17.78,Gen_Italics,,0000,0000,0000,,se negaron a ayudarlo tras las olas.
+Dialogue: 0,0:16:18.32,0:16:22.80,Gen_Italics,,0000,0000,0000,,Como consecuencia, muchos de nuestros\Nsúbditos murieron y sufrieron.
+Dialogue: 0,0:16:22.80,0:16:24.62,Gen_Italics,,0000,0000,0000,,Es imperdonable.
+Dialogue: 0,0:16:25.10,0:16:30.74,Gen_Main,,0000,0000,0000,,Viste con tus propios ojos\Nsu tristeza y su ira.
+Dialogue: 0,0:16:32.41,0:16:33.55,Gen_Main,,0000,0000,0000,,Pero…
+Dialogue: 0,0:16:36.16,0:16:39.35,Gen_Main,,0000,0000,0000,,Serán ejecutados mañana a esta hora.
+Dialogue: 0,0:16:39.66,0:16:43.65,Gen_Main,,0000,0000,0000,,Todos podrán contemplar\Nel final de estos criminales.
+Dialogue: 0,0:16:48.07,0:16:49.52,Gen_Main,,0000,0000,0000,,¿Es un festival?
+Dialogue: 0,0:16:51.03,0:16:53.24,Gen_Italics,,0000,0000,0000,,Es tal como lo vi en el sueño.
+Dialogue: 0,0:16:58.52,0:17:01.42,Gen_Main,,0000,0000,0000,,Los criminales serán decapitados.
+Dialogue: 0,0:17:01.42,0:17:05.28,Gen_Main,,0000,0000,0000,,Traicionar al reino y a su gente\Nse castiga con la muerte.
+Dialogue: 0,0:17:05.28,0:17:08.42,Gen_Main,,0000,0000,0000,,Especialmente en el caso de la realeza.
+Dialogue: 0,0:17:08.42,0:17:10.87,Gen_Main,,0000,0000,0000,,¡Y lo demostraremos aquí y ahora!
+Dialogue: 0,0:17:11.36,0:17:13.15,Gen_Main,,0000,0000,0000,,¡Sí! ¡Mátenlos!
+Dialogue: 0,0:17:13.15,0:17:15.17,Gen_Main,,0000,0000,0000,,¡Mi hija murió por su culpa!
+Dialogue: 0,0:17:15.17,0:17:18.48,Gen_Main,,0000,0000,0000,,¡Devuélvanme mi casa y a mi familia!
+Dialogue: 0,0:17:18.48,0:17:21.46,Gen_Main,,0000,0000,0000,,¡No! ¡No!
+Dialogue: 0,0:17:21.46,0:17:24.61,Gen_Italics,,0000,0000,0000,,¿Seguro que esto es lo mejor?
+Dialogue: 0,0:17:26.07,0:17:27.77,Gen_Main,,0000,0000,0000,,¡Ayuda!
+Dialogue: 0,0:17:28.43,0:17:30.62,Gen_Main,,0000,0000,0000,,¡Ayúdame, Motoyasu!
+Dialogue: 0,0:17:30.62,0:17:33.05,Gen_Main,,0000,0000,0000,,¡Motoyasu!
+Dialogue: 0,0:17:43.58,0:17:45.10,Gen_Main,,0000,0000,0000,,Señor…
+Dialogue: 0,0:17:46.54,0:17:50.21,Gen_Main,,0000,0000,0000,,¡Señor Naofumi, por favor, ayúdeme!
+Dialogue: 0,0:17:50.21,0:17:54.84,Gen_Main,,0000,0000,0000,,¡Señor Naofumi! ¡Señor Naofumi!
+Dialogue: 0,0:18:00.36,0:18:01.63,Gen_Main,,0000,0000,0000,,¡Esperen!
+Dialogue: 0,0:18:05.83,0:18:09.00,Gen_Main,,0000,0000,0000,,La muerte es demasiado buena para ellos.
+Dialogue: 0,0:18:09.00,0:18:10.61,Gen_Main,,0000,0000,0000,,Una vez muertos, se acabó.
+Dialogue: 0,0:18:10.98,0:18:13.94,Gen_Main,,0000,0000,0000,,¿Vamos a permitir que descansen en paz?
+Dialogue: 0,0:18:14.98,0:18:17.57,Gen_Main,,0000,0000,0000,,El distintivo de esclavo no reaccionó.
+Dialogue: 0,0:18:18.23,0:18:24.51,Gen_Main,,0000,0000,0000,,De verdad le rogaba por su vida\Nal hombre que engañó una y otra vez.
+Dialogue: 0,0:18:24.51,0:18:28.63,Gen_Main,,0000,0000,0000,,No sé si la guillotina podrá cortar\Nuna cara tan dura.
+Dialogue: 0,0:18:30.54,0:18:32.13,Gen_Main,,0000,0000,0000,,Amo Naofumi…
+Dialogue: 0,0:18:34.34,0:18:36.80,Gen_Main,,0000,0000,0000,,Tengo una propuesta.
+Dialogue: 0,0:18:36.80,0:18:41.30,Gen_Main,,0000,0000,0000,,El rey se llamara Escoria\Ny la princesa se llamará Perra.
+Dialogue: 0,0:18:41.30,0:18:42.68,Gen_Main,,0000,0000,0000,,¿Escoria?
+Dialogue: 0,0:18:42.68,0:18:44.68,Gen_Main,,0000,0000,0000,,¿Perra, dices?
+Dialogue: 0,0:18:45.07,0:18:47.88,Gen_Main,,0000,0000,0000,,Vivirán sus vidas con esos nombres.
+Dialogue: 0,0:18:47.88,0:18:50.94,Gen_Main,,0000,0000,0000,,Si no les gusta, ¡que los ejecuten aquí!
+Dialogue: 0,0:18:50.94,0:18:55.86,Gen_Main,,0000,0000,0000,,El nombre de aventurera\Nde Malty es Mein.
+Dialogue: 0,0:18:55.86,0:18:56.82,Gen_Main,,0000,0000,0000,,¿Y ese?
+Dialogue: 0,0:18:56.82,0:18:59.72,Gen_Main,,0000,0000,0000,,Su nombre de aventurera será…
+Dialogue: 0,0:19:00.21,0:19:01.27,Gen_Main,,0000,0000,0000,,Zorra.
+Dialogue: 0,0:19:04.38,0:19:08.77,Gen_Main,,0000,0000,0000,,El héroe del escudo\Nfue el más perjudicado por sus acciones,
+Dialogue: 0,0:19:08.77,0:19:11.31,Gen_Main,,0000,0000,0000,,pero mostró compasión.
+Dialogue: 0,0:19:11.31,0:19:14.77,Gen_Main,,0000,0000,0000,,Aultcray pasará a llamarse Escoria
+Dialogue: 0,0:19:14.77,0:19:16.83,Gen_Main,,0000,0000,0000,,y Malty será ahora Perra.
+Dialogue: 0,0:19:17.47,0:19:20.22,Gen_Main,,0000,0000,0000,,Zorra cuando viaje como aventurera.
+Dialogue: 0,0:19:20.61,0:19:25.55,Gen_Main,,0000,0000,0000,,La Iglesia de los Tres Héroes\Nqueda oficialmente desmantelada.
+Dialogue: 0,0:19:25.55,0:19:29.56,Gen_Main,,0000,0000,0000,,Melromarc adopta la nueva religión\Nde los Cuatro Héroes.
+Dialogue: 0,0:19:29.56,0:19:30.91,Gen_Main,,0000,0000,0000,,¿Los Cuatro Héroes?
+Dialogue: 0,0:19:30.91,0:19:33.51,Gen_Main,,0000,0000,0000,,Venerará a los cuatro héroes por igual.
+Dialogue: 0,0:19:33.51,0:19:34.76,Gen_Main,,0000,0000,0000,,¡Genial!
+Dialogue: 0,0:19:38.57,0:19:43.53,Gen_Main,,0000,0000,0000,,No se enemista con los creyentes\Nde los Tres Héroes ni los del escudo.
+Dialogue: 0,0:19:43.53,0:19:46.58,Gen_Main,,0000,0000,0000,,Puede que ella sea\Nla más hipócrita de todos.
+Dialogue: 0,0:19:50.23,0:19:52.12,Gen_Main,,0000,0000,0000,,¡Naofumi!
+Dialogue: 0,0:19:52.12,0:19:53.66,Gen_Main,,0000,0000,0000,,¿Adónde vas?
+Dialogue: 0,0:19:53.66,0:19:55.63,Gen_Main,,0000,0000,0000,,La celebración apenas empieza.
+Dialogue: 0,0:19:56.18,0:20:00.58,Gen_Main,,0000,0000,0000,,¿No le prestará ayuda a nuestro reino?
+Dialogue: 0,0:20:01.10,0:20:07.03,Gen_Main,,0000,0000,0000,,De todos modos, en breve entregaremos\Ncondecoraciones y recompensas.
+Dialogue: 0,0:20:07.89,0:20:09.25,Gen_Main,,0000,0000,0000,,Quédese al menos a eso.
+Dialogue: 0,0:20:09.25,0:20:12.31,Gen_Main,,0000,0000,0000,,No me hace ninguna ilusión.
+Dialogue: 0,0:20:12.85,0:20:15.15,Gen_Main,,0000,0000,0000,,Pero colaboraré.
+Dialogue: 0,0:20:16.41,0:20:18.11,Gen_Main,,0000,0000,0000,,No solo con Melromarc.
+Dialogue: 0,0:20:18.52,0:20:20.68,Gen_Main,,0000,0000,0000,,Con todos los reinos.
+Dialogue: 0,0:20:20.68,0:20:25.03,Gen_Main,,0000,0000,0000,,Somos los héroes\Nque salvan al mundo de las olas, ¿no?
+Dialogue: 0,0:20:25.78,0:20:27.05,Gen_Main,,0000,0000,0000,,Naofumi…
+Dialogue: 0,0:20:29.43,0:20:30.97,Gen_Main,,0000,0000,0000,,Así es.
+Dialogue: 0,0:20:30.97,0:20:34.15,Gen_Main,,0000,0000,0000,,Pero no me quedaré tranquila\Nsi no acepta nada.
+Dialogue: 0,0:20:34.15,0:20:37.75,Gen_Main,,0000,0000,0000,,Si desea cualquier cosa, pídamela.
+Dialogue: 0,0:20:38.38,0:20:39.83,Gen_Main,,0000,0000,0000,,Lo pensaré.
+Dialogue: 0,0:20:40.36,0:20:43.42,Gen_Main,,0000,0000,0000,,Vayamos nosotros a la ceremonia.
+Dialogue: 0,0:20:43.42,0:20:44.72,Gen_Main,,0000,0000,0000,,Sí.
+Dialogue: 0,0:20:51.90,0:20:53.31,Gen_Main,,0000,0000,0000,,Gracias por todo.
+Dialogue: 0,0:20:53.31,0:20:54.94,Gen_Main,,0000,0000,0000,,Ven con nosotros, Mel.
+Dialogue: 0,0:20:54.94,0:20:57.52,Gen_Main,,0000,0000,0000,,No seas caprichosa, Filo.
+Dialogue: 0,0:20:58.36,0:21:00.66,Gen_Main,,0000,0000,0000,,Gracias, Raphtalia.
+Dialogue: 0,0:21:00.66,0:21:05.80,Gen_Main,,0000,0000,0000,,Te prometo que haré que Melromarc\Nsea seguro para los semihumanos.
+Dialogue: 0,0:21:05.80,0:21:09.12,Gen_Main,,0000,0000,0000,,Sí. Sé que tú podrás lograrlo.
+Dialogue: 0,0:21:10.12,0:21:13.08,Gen_Main,,0000,0000,0000,,¡Raphtalia, Filo, las dejaré atrás!
+Dialogue: 0,0:21:13.08,0:21:14.93,Gen_Main,,0000,0000,0000,,¡Vamos!
+Dialogue: 0,0:21:14.93,0:21:16.92,Gen_Main,,0000,0000,0000,,Nos vemos, Mel.
+Dialogue: 0,0:21:17.92,0:21:21.95,Gen_Main,,0000,0000,0000,,Cielos, Naofumi no tiene corazón.
+Dialogue: 0,0:21:21.95,0:21:24.88,Gen_Main,,0000,0000,0000,,¡Y es muy maleducado! Debería tratarla…
+Dialogue: 0,0:21:28.18,0:21:29.56,Gen_Main,,0000,0000,0000,,¿Madre?
+Dialogue: 0,0:21:29.96,0:21:33.48,Gen_Main,,0000,0000,0000,,Si el señor Iwatani\Nno hubiera detenido la ejecución,
+Dialogue: 0,0:21:33.48,0:21:37.77,Gen_Main,,0000,0000,0000,,habría rogado que los salvaran\Na cambio de mi vida.
+Dialogue: 0,0:21:39.16,0:21:43.41,Gen_Main,,0000,0000,0000,,Es posible\Nque el señor Iwatani lo intuyera.
+Dialogue: 0,0:21:44.14,0:21:45.56,Gen_Main,,0000,0000,0000,,¡Naofumi!
+Dialogue: 0,0:21:50.78,0:21:54.84,Gen_Main,,0000,0000,0000,,Melty no te dijo nada.
+Dialogue: 0,0:21:54.84,0:21:56.41,Gen_Main,,0000,0000,0000,,¿Qué podría decir?
+Dialogue: 0,0:21:56.85,0:22:00.06,Gen_Main,,0000,0000,0000,,Es que no le diste tiempo.
+Dialogue: 0,0:22:00.06,0:22:01.31,Gen_Main,,0000,0000,0000,,¿Y qué?
+Dialogue: 0,0:22:01.31,0:22:02.63,Gen_Main,,0000,0000,0000,,Cielos…
+Dialogue: 0,0:22:04.58,0:22:05.97,Gen_Main,,0000,0000,0000,,¡Santo!
+Dialogue: 0,0:22:05.97,0:22:07.22,Gen_Main,,0000,0000,0000,,¡Héroe del escudo!
+Dialogue: 0,0:22:07.70,0:22:10.30,Gen_Main,,0000,0000,0000,,Amo Naofumi, esta gente…
+Dialogue: 0,0:22:13.52,0:22:17.43,Gen_Main,,0000,0000,0000,,¡Consagren sus espadas\Nal héroe del escudo!
+Dialogue: 0,0:22:21.30,0:22:22.76,Gen_Main,,0000,0000,0000,,Chicos…
+Dialogue: 0,0:22:28.27,0:22:29.40,Gen_Main,,0000,0000,0000,,Gracias.
+Dialogue: 0,0:22:29.40,0:22:31.24,Gen_Main,,0000,0000,0000,,Sigue comprándome a mí.
+Dialogue: 0,0:22:32.30,0:22:33.96,Gen_Main,,0000,0000,0000,,¡Naofumi!
+Dialogue: 0,0:22:38.21,0:22:42.43,Gen_Main,,0000,0000,0000,,¡Gracias por acompañarme\Nhasta aquí, Naofumi!
+Dialogue: 0,0:22:42.96,0:22:47.51,Gen_Main,,0000,0000,0000,,¡Gracias por salvar a mi padre\Ny a mi hermana!
+Dialogue: 0,0:22:50.90,0:22:53.43,Gen_Main,,0000,0000,0000,,Hasta otra.
+Dialogue: 0,0:22:54.90,0:22:55.89,Gen_Main,,0000,0000,0000,,Sí.
+Dialogue: 0,0:22:58.92,0:23:01.06,Gen_Italics,,0000,0000,0000,,La primera vez que salí de aquí,
+Dialogue: 0,0:23:01.06,0:23:06.24,Gen_Italics,,0000,0000,0000,,perdí la credibilidad, el dinero,\Nel honor y mi orgullo como héroe.
+Dialogue: 0,0:23:06.24,0:23:08.57,Gen_Italics,,0000,0000,0000,,Todo por ser el héroe del escudo.
+Dialogue: 0,0:23:09.03,0:23:13.78,Gen_Italics,,0000,0000,0000,,No creo que lo haya recuperado\Nni quiero hacerlo.
+Dialogue: 0,0:23:14.25,0:23:19.25,Gen_Italics,,0000,0000,0000,,Al convertirme en héroe del escudo\Nobtuve algo mejor.
+Dialogue: 0,0:23:21.70,0:23:26.38,Gen_Italics,,0000,0000,0000,,Viajaré adonde sea\Ncuando se acerque una ola.
+Dialogue: 0,0:23:27.43,0:23:32.54,Gen_Italics,,0000,0000,0000,,Ese es mi deber como héroe del escudo.
+Dialogue: 0,0:23:36.22,0:23:41.95,Gen_Next,,0000,0000,0000,,Reunión de héroes
+

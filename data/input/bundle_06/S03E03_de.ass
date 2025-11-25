@@ -1,0 +1,296 @@
+[Script Info]
+Title: [Erai-raws] Deutsch
+ScaledBorderAndShadow: yes
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial Bold,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Internal,Arial Bold Italic,23,&H00FFFFFF,&H000000FF,&H001E0200,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: TypePlaceholder,Arial,19,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,8,0010,0010,0020,1
+Style: ep_title(fad500;700/blur2),Georgia Bold,23,&H00FFFFFF,&H000000FF,&H00000000,&H00FFFFFF,0,0,0,0,90,100,0,0,1,1,0,9,0000,0040,0020,1
+Style: EpNext(fad375;0),Georgia,20,&H00FFFFFF,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,115,115,1,0,1,0,0,8,0000,0000,0212,1
+Style: Credits,Georgia,15,&H00FFFFFF,&H000000FF,&H00000000,&H00FFFFFF,0,0,0,0,115,115,0,0,1,1,0,9,0040,0040,0020,1
+Style: stats_unlock(fad250;175),Georgia,15,&H00FFFFFF,&H000000FF,&H00000000,&H00FFFFFF,0,0,0,0,100,100,1,0,1,0,0,5,0000,0000,0000,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:08.74,0:00:11.95,Default,Sklave,0000,0000,0000,,Wieder ein manipuliertes Spiel heute,\Nwas? Willkommen zurück.
+Dialogue: 0,0:00:35.26,0:00:37.52,Default,Fohl,0000,0000,0000,,Ich bin zurück, Atla.
+Dialogue: 0,0:00:40.27,0:00:42.73,Default,Atla,0000,0000,0000,,Willkommen zurück,\NBruderherz …
+Dialogue: 0,0:00:54.33,0:00:56.56,Default,Fohl,0000,0000,0000,,Komm, lass uns\Nzu Abend essen.
+Dialogue: 0,0:01:22.60,0:01:25.77,Default,Falsche Sklaven,0000,0000,0000,,Hm? Müssen wir diese\NKlamotten tragen?
+Dialogue: 0,0:01:25.77,0:01:29.99,Default,Falsche Sklaven,0000,0000,0000,,Ich kann es kaum erwarten, gekauft zu werden,\Ndamit wir von hier verschwinden können!
+Dialogue: 0,0:01:29.99,0:01:34.32,Default,Falsche Sklaven,0000,0000,0000,,Ich hoffe, der Held\Ndes Schildes kommt bald!
+Dialogue: 0,0:01:34.32,0:01:36.03,Default,Fohl,0000,0000,0000,,Der Held des Schildes?
+Dialogue: 0,0:01:47.88,0:01:57.26,TypePlaceholder,TITEL,0000,0000,0000,,{\fad(125,0)\fnGeorgia Bold\blur5\bord1\shad2\c&HFFFFFF&\t(250,700,\shad1\c&H653DE8&\bord0.5\blur1\3a&HFF&\4c&H000000&)\4a&H50&\fsp2\t(\fscx90\fscy90)\pos(320,40)}\h    T{\fs16}HE {\fs}R{\fs16}ISING OF THE\N{\fs30}\h                    S{\fs27}HIELD\N\h                        {\fs30}H{\fs27}ERO
+Dialogue: 0,0:03:11.96,0:03:17.72,ep_title(fad500;700/blur2),INSERT,0000,0000,0000,,{\blur2\fad(500,700)}Folge 3: Die Hakuko-Geschwister
+Dialogue: 0,0:03:21.39,0:03:24.10,Default,Falsche Sklaven,0000,0000,0000,,Hier drüben,\NHeld des Schildes!
+Dialogue: 0,0:03:24.60,0:03:26.94,Default,Falsche Sklaven,0000,0000,0000,,Bitte, Held des Schildes!
+Dialogue: 0,0:03:26.94,0:03:29.61,Default,Falsche Sklaven,0000,0000,0000,,Rette mich!
+Dialogue: 0,0:03:29.61,0:03:32.57,Default,Falsche Sklaven,0000,0000,0000,,Ich könnte jeden\NMoment sterben!
+Dialogue: 0,0:03:32.90,0:03:34.94,Default,Naofumi,0000,0000,0000,,Du kannst niemandem\Netwas vormachen.
+Dialogue: 0,0:03:38.78,0:03:40.74,Default,Sklavenhändler,0000,0000,0000,,Beeindruckend,\NHeld des Schildes!
+Dialogue: 0,0:03:40.74,0:03:43.91,Default,Sklavenhändler,0000,0000,0000,,Deine Augen erkennen\Nfalsche Sklaven natürlich sofort!
+Dialogue: 0,0:03:43.91,0:03:45.96,Default,Sklavenhändler,0000,0000,0000,,Da laufen mir Schauer\Nüber den Rücken!
+Dialogue: 0,0:03:46.29,0:03:47.75,Default,Naofumi,0000,0000,0000,,Was ist hier eigentlich los?
+Dialogue: 0,0:03:47.75,0:03:50.29,Default,Sklavenhändler,0000,0000,0000,,In Siltvelt giltst du nicht als Held,
+Dialogue: 0,0:03:50.29,0:03:54.21,Default,Sklavenhändler,0000,0000,0000,,sondern als Gott, der angebetet\Nwerden muss, verstehst du?
+Dialogue: 0,0:03:54.21,0:03:57.01,Default,Sklavenhändler,0000,0000,0000,,Also, lass uns zur Sache\Nkommen.
+Dialogue: 0,0:03:57.01,0:03:59.76,Default,Sklavenhändler,0000,0000,0000,,Das ist das Hauptgericht,\Nvon dem ich dir erzählt habe.
+Dialogue: 0,0:04:02.51,0:04:07.06,Default,Falsche Sklaven,0000,0000,0000,,Was soll das denn? Wozu hat mein Vater mich\Nüberhaupt in dieses Drecksloch geschickt?!
+Dialogue: 0,0:04:07.89,0:04:09.19,Default,Falsche Sklaven,0000,0000,0000,,Der Mann gefällt mir.
+Dialogue: 0,0:04:10.19,0:04:12.44,Default,Fohl,0000,0000,0000,,Held des Schildes! Bitte …
+Dialogue: 0,0:04:12.44,0:04:15.40,Default,Fohl,0000,0000,0000,,Kauf mich … Kauf uns!
+Dialogue: 0,0:04:18.28,0:04:19.32,Default,Naofumi,0000,0000,0000,,Du warst doch neulich …
+Dialogue: 0,0:04:21.32,0:04:23.24,Default,Naofumi,0000,0000,0000,,Wie ist dein Name?
+Dialogue: 0,0:04:23.24,0:04:24.33,Default,Fohl,0000,0000,0000,,Fohl.
+Dialogue: 0,0:04:26.37,0:04:30.58,Default,Sklavenhändler,0000,0000,0000,,Was ihn besonders macht,\Nist natürlich seine Kampffähigkeit.
+Dialogue: 0,0:04:30.58,0:04:33.17,Default,Sklavenhändler,0000,0000,0000,,Sieh dir seine Statuswerte an.
+Dialogue: 0,0:04:34.92,0:04:38.17,Default,Naofumi,0000,0000,0000,,Er ist schon in so jungen Jahren\Nauf so einem hohen Level?
+Dialogue: 0,0:04:38.17,0:04:43.72,Default,Sklavenhändler,0000,0000,0000,,Im Gegensatz zu anderen Spezies kann ein\NHakuko sein Level bis zu Stufe 60 aufwerten.
+Dialogue: 0,0:04:43.72,0:04:46.89,Default,Sklavenhändler,0000,0000,0000,,Wenn es eine Klasse aufgestiegen ist,\Nkann es Level 120 erreichen.
+Dialogue: 0,0:04:47.27,0:04:50.60,Default,Naofumi,0000,0000,0000,,Ein höherer Level\Nbedeutet höhere Werte.
+Dialogue: 0,0:04:50.60,0:04:53.06,Default,Naofumi,0000,0000,0000,,Er wird also stärker werden,\Nwenn er erwachsen ist?
+Dialogue: 0,0:04:53.06,0:04:58.07,Default,Sklavenhändler,0000,0000,0000,,Ja. Wenn du die Helden nicht mitzählst,\Ngehören sie zu den mächtigsten Wesen der Welt.
+Dialogue: 0,0:04:58.36,0:05:01.95,Default,Sklavenhändler,0000,0000,0000,,Und er kostet nur 120 Goldmünzen!
+Dialogue: 0,0:05:03.74,0:05:04.95,Default,Raphtalia,0000,0000,0000,,Meister Naofumi …
+Dialogue: 0,0:05:05.62,0:05:07.91,Default,Naofumi,0000,0000,0000,,Na gut, ich verstehe,\Ndass er wertvoll sein könnte.
+Dialogue: 0,0:05:08.33,0:05:10.66,Default,Naofumi,0000,0000,0000,,Aber er hat gerade „uns“ gesagt.
+Dialogue: 0,0:05:10.66,0:05:12.12,Default,Fohl,0000,0000,0000,,Ich habe eine\Nkleine Schwester.
+Dialogue: 0,0:05:12.83,0:05:15.42,Default,Fohl,0000,0000,0000,,Nimm sie bitte mit mir mit.
+Dialogue: 0,0:05:15.42,0:05:17.21,Default,Sklavenhändler,0000,0000,0000,,Sie sind Geschwister.
+Dialogue: 0,0:05:17.21,0:05:21.68,Default,Sklavenhändler,0000,0000,0000,,Aber die Schwester ist krank. Sie ist blind\Nund kann nicht aus dem Bett aufstehen.
+Dialogue: 0,0:05:21.68,0:05:25.01,Default,Sklavenhändler,0000,0000,0000,,Sie ist nicht einmal\N30 Silbermünzen wert!
+Dialogue: 0,0:05:25.55,0:05:26.51,Default,Raphtalia,0000,0000,0000,,Wie furchtbar …
+Dialogue: 0,0:05:26.51,0:05:31.23,Default,Sklavenhändler,0000,0000,0000,,Für seine Schwester, die nichts wert ist,\Nkämpft er sogar im unterirdischen Kolosseum,
+Dialogue: 0,0:05:31.23,0:05:34.52,Default,Sklavenhändler,0000,0000,0000,,um Essen und Medizin zu bezahlen.
+Dialogue: 0,0:05:34.52,0:05:36.69,Default,Sklavenhändler,0000,0000,0000,,Treibt dir das nicht\Ndie Tränen in die Augen?
+Dialogue: 0,0:05:36.69,0:05:41.74,Default,Naofumi,0000,0000,0000,,Von wegen. Ich wette, du bekommst\Neinen großen Anteil an seinem Verdienst.
+Dialogue: 0,0:05:41.74,0:05:46.12,Default,Sklavenhändler,0000,0000,0000,,Du bist so schlau, Held!\NIch bin voller Ehrfurcht!
+Dialogue: 0,0:05:46.12,0:05:46.95,Default,Naofumi,0000,0000,0000,,Du Stück Scheiße.
+Dialogue: 0,0:05:48.12,0:05:49.66,Default,Naofumi,0000,0000,0000,,Wie heißt deine Schwester?
+Dialogue: 0,0:05:50.33,0:05:51.58,Default,Fohl,0000,0000,0000,,Atla.
+Dialogue: 0,0:05:52.41,0:05:53.42,Default,Naofumi,0000,0000,0000,,Mach auf.
+Dialogue: 0,0:05:53.42,0:05:54.12,Default,Sklavenhändler,0000,0000,0000,,Hä?
+Dialogue: 0,0:06:03.63,0:06:05.09,Default,Atla,0000,0000,0000,,Wer bist du?
+Dialogue: 0,0:06:06.18,0:06:09.18,Default,Naofumi,0000,0000,0000,,Iwatani Naofumi.\NDer Held des Schildes.
+Dialogue: 0,0:06:09.64,0:06:16.56,Default,Atla,0000,0000,0000,,Held des Schildes … Meister Naofumi …\NBitte kümmere dich um meinen Bruder.
+Dialogue: 0,0:06:16.56,0:06:17.15,Default,Atla,0000,0000,0000,,Ich …
+Dialogue: 0,0:06:17.15,0:06:20.32,Default,Naofumi,0000,0000,0000,,Es tut mir leid, aber ich werde\Nnicht tun, was du willst.
+Dialogue: 0,0:06:20.32,0:06:23.53,stats_unlock(fad250;175),INSERT,0000,0000,0000,,Zur Heilung ist ein {\c&H18A0FF&}[Yggdrasil-Elixier]{\c} notwendig.
+Dialogue: 0,0:06:27.70,0:06:30.62,Default,Fohl,0000,0000,0000,,Das ist doch nicht etwa …?
+Dialogue: 0,0:06:30.62,0:06:32.33,Default,Naofumi,0000,0000,0000,,Das ist ein Yggdrasil-Elixier.
+Dialogue: 0,0:06:33.04,0:06:38.25,Default,Naofumi,0000,0000,0000,,Bist du bereit, den Rest deines\NLebens dafür zu bezahlen?
+Dialogue: 0,0:06:39.67,0:06:44.47,Default,Fohl,0000,0000,0000,,Ich werde genug verdienen, um nicht nur für sie,\Nsondern für drei, nein, vier Leute zu bezahlen!
+Dialogue: 0,0:07:05.61,0:07:09.20,Default,Atla,0000,0000,0000,,Mir ist so … warm …
+Dialogue: 0,0:07:12.49,0:07:13.75,Default,Fohl,0000,0000,0000,,Atla …
+Dialogue: 0,0:07:14.50,0:07:16.75,Default,Fohl,0000,0000,0000,,Atla! Ich bin so froh!
+Dialogue: 0,0:07:17.12,0:07:21.59,Default,Naofumi,0000,0000,0000,,Du musst das Elixier mehrmals einnehmen,\Ndamit es seine volle Wirkung entfalten kann.
+Dialogue: 0,0:07:21.59,0:07:23.21,Default,Naofumi,0000,0000,0000,,Aber jetzt solltest du dich ausruhen.
+Dialogue: 0,0:07:23.76,0:07:26.59,Default,Atla,0000,0000,0000,,Ja … Vielen Dank.
+Dialogue: 0,0:07:29.89,0:07:32.68,Default,Naofumi,0000,0000,0000,,Raphtalia, wir nehmen sie mit.
+Dialogue: 0,0:07:34.60,0:07:35.73,Default,Raphtalia,0000,0000,0000,,Ja!
+Dialogue: 0,0:07:38.02,0:07:40.77,Internal,Naofumi,0000,0000,0000,,Nachdem wir Fohl\Nund Atla gekauft hatten,
+Dialogue: 0,0:07:40.77,0:07:43.53,Internal,Naofumi,0000,0000,0000,,trafen wir uns mit Sadeena\Nund den anderen Sklaven aus Lurolona,
+Dialogue: 0,0:07:43.53,0:07:45.94,Internal,Naofumi,0000,0000,0000,,die wir aus dem Kolosseum\Nzurückgeholt hatten.
+Dialogue: 0,0:07:45.94,0:07:48.39,Internal,Naofumi,0000,0000,0000,,Wir beschlossen,\Nerst einmal zurück ins Dorf zu gehen.
+Dialogue: 0,0:08:05.34,0:08:09.26,Default,Junger Sklave,0000,0000,0000,,Sadeena, wir werden\Njetzt für immer zusammen sein, oder?
+Dialogue: 0,0:08:09.26,0:08:12.30,Default,Sadeena,0000,0000,0000,,Ja, das werden wir!
+Dialogue: 0,0:08:12.30,0:08:16.14,Default,Sadeena,0000,0000,0000,,Denn jetzt bin ich\Nin Naofumi verliebt!
+Dialogue: 0,0:08:16.39,0:08:19.35,Default,Raphtalia,0000,0000,0000,,Sadeena, was machst du da?
+Dialogue: 0,0:08:19.35,0:08:22.48,Default,Raphtalia,0000,0000,0000,,Hast du dich mit ihr auf einen\NTrinkwettbewerb eingelassen?!
+Dialogue: 0,0:08:22.48,0:08:25.28,Default,Naofumi,0000,0000,0000,,Nein, habe ich nicht! Ich habe\Nnur etwas mit ihr getrunken, aber …
+Dialogue: 0,0:08:26.49,0:08:30.86,Default,Sadeena,0000,0000,0000,,Und du bist so erwachsen geworden,\NRaphtalia! Du bringst mich zum Weinen!
+Dialogue: 0,0:08:38.83,0:08:43.46,Internal,Naofumi,0000,0000,0000,,Wir haben jetzt mehr Leute im Dorf,\Naber unsere Verteidigung ist noch löchrig.
+Dialogue: 0,0:08:44.00,0:08:48.22,Internal,Naofumi,0000,0000,0000,,Wenn wir es sicher halten wollen, müssen\Nwir unsere Verteidigung schnell verstärken.
+Dialogue: 0,0:08:53.26,0:08:57.89,Internal,Naofumi,0000,0000,0000,,Atla ging es mit jedem\NSchluck des Tranks besser.
+Dialogue: 0,0:09:01.06,0:09:05.98,Default,Melty,0000,0000,0000,,Wir müssen uns ernsthaft darum kümmern,\Ndiese Biopflanzen-Medikamente zu verkaufen.
+Dialogue: 0,0:09:05.98,0:09:09.95,Default,Melty,0000,0000,0000,,Wir haben noch nicht genug Geld,\Num richtige Anlagen zu bauen.
+Dialogue: 0,0:09:10.40,0:09:16.33,Default,Melty,0000,0000,0000,,Hey, Naofumi. Ist alles in Ordnung\Nmit all den neuen Sklavenkindern hier?
+Dialogue: 0,0:09:16.33,0:09:19.45,Default,Naofumi,0000,0000,0000,,Ich weiß nicht. Zumindest verdienen\Nwir langsam mehr Geld mit dem Handel.
+Dialogue: 0,0:09:20.04,0:09:22.25,Default,Melty,0000,0000,0000,,Ich meine nicht nur das Geld.
+Dialogue: 0,0:09:22.25,0:09:25.21,Default,Melty,0000,0000,0000,,Wir sind jetzt die Eltern\Neiner riesigen Familie, oder?
+Dialogue: 0,0:09:25.71,0:09:29.72,Default,Melty,0000,0000,0000,,Du stehst doch immer total früh auf,\Num allen Frühstück zu machen.
+Dialogue: 0,0:09:30.76,0:09:32.76,Default,Sadeena,0000,0000,0000,,Ja, das stimmt.
+Dialogue: 0,0:09:33.84,0:09:37.60,Default,Sadeena,0000,0000,0000,,Die Lichter sind hier\Ndie ganze Nacht an.
+Dialogue: 0,0:09:37.93,0:09:41.35,Default,Sadeena,0000,0000,0000,,Ist ja schön,\Nneue Freundschaften zu knüpfen,
+Dialogue: 0,0:09:41.35,0:09:43.56,Default,Sadeena,0000,0000,0000,,aber pass auf,\Ndass es dir nicht zu viel wird.
+Dialogue: 0,0:09:44.61,0:09:45.81,Default,Sadeena,0000,0000,0000,,Außerdem …
+Dialogue: 0,0:09:47.19,0:09:48.28,Default,Naofumi,0000,0000,0000,,Außerdem …?
+Dialogue: 0,0:09:53.41,0:09:58.24,Default,Raphtalia,0000,0000,0000,,Sadeena! Meister Naofumi\Nist noch bei der Arbeit!
+Dialogue: 0,0:09:58.24,0:10:00.45,Default,Raphtalia,0000,0000,0000,,Du kannst hier keinen\NAlkohol mit reinbringen!
+Dialogue: 0,0:10:00.79,0:10:03.33,Default,Sadeena,0000,0000,0000,,Ach, Raphtalia!
+Dialogue: 0,0:10:03.33,0:10:07.59,Default,Sadeena,0000,0000,0000,,Für mich ist das Wasser!\NWasser!
+Dialogue: 0,0:10:07.59,0:10:08.54,Default,Raphtalia,0000,0000,0000,,Mensch!
+Dialogue: 0,0:10:08.54,0:10:10.76,Default,Sadeena,0000,0000,0000,,Aber es ist das Wasser\Ndes Lebens!
+Dialogue: 0,0:10:40.70,0:10:45.58,Default,Naofumi,0000,0000,0000,,Schön, dass du die Verbände\Nso schnell abnehmen konntest. Stimmt’s?
+Dialogue: 0,0:10:45.96,0:10:48.79,Default,Atla,0000,0000,0000,,Meister Naofumi, ich danke dir!
+Dialogue: 0,0:10:50.55,0:10:53.13,Default,Naofumi,0000,0000,0000,,Hey, alles gut?\NÜberanstrenge dich nicht zu sehr!
+Dialogue: 0,0:10:56.22,0:11:01.31,Default,Naofumi,0000,0000,0000,,Ich gehe ins Dorf Riyute, um über\NHandelsrouten und Geschäfte zu sprechen.
+Dialogue: 0,0:11:01.68,0:11:04.85,Default,Naofumi,0000,0000,0000,,Gewöhn dich erst mal ans Laufen\Nund geh spazieren oder so.
+Dialogue: 0,0:11:04.85,0:11:05.64,Default,Atla,0000,0000,0000,,Ja.
+Dialogue: 0,0:11:07.77,0:11:09.52,Default,Fohl,0000,0000,0000,,Los geht’s, Atla.
+Dialogue: 0,0:11:09.52,0:11:11.61,Default,Atla,0000,0000,0000,,Ja, Bruderherz.
+Dialogue: 0,0:11:16.61,0:11:18.28,Default,Atla,0000,0000,0000,,Es duftet so schön.
+Dialogue: 0,0:11:18.66,0:11:19.49,Default,Fohl,0000,0000,0000,,Ja …
+Dialogue: 0,0:11:21.24,0:11:23.75,Internal,Fohl,0000,0000,0000,,Dieses Gefühl …\NIch habe es schon einmal gespürt.
+Dialogue: 0,0:11:26.42,0:11:27.25,Default,Atla,0000,0000,0000,,Bruderherz …
+Dialogue: 0,0:11:29.88,0:11:31.55,Default,Fohl,0000,0000,0000,,Entschuldige. Was ist los?
+Dialogue: 0,0:11:31.55,0:11:34.09,Default,Atla,0000,0000,0000,,Ich möchte heute wieder\Ndas Aufstehen üben.
+Dialogue: 0,0:11:34.09,0:11:34.92,Default,Fohl,0000,0000,0000,,Gut.
+Dialogue: 0,0:11:39.18,0:11:42.39,Default,Fohl,0000,0000,0000,,Okay, Atla,\Nich werde loslassen.
+Dialogue: 0,0:11:42.39,0:11:43.35,Default,Atla,0000,0000,0000,,Ja.
+Dialogue: 0,0:11:50.31,0:11:52.23,Default,Fohl,0000,0000,0000,,Das war’s für heute.
+Dialogue: 0,0:11:53.28,0:11:54.48,Default,Atla,0000,0000,0000,,Nein.
+Dialogue: 0,0:11:55.07,0:11:57.95,Default,Atla,0000,0000,0000,,Nur noch ein Mal … bitte.
+Dialogue: 0,0:12:22.43,0:12:23.68,Default,Atla,0000,0000,0000,,Bruderherz!
+Dialogue: 0,0:12:24.31,0:12:29.44,Default,Fohl,0000,0000,0000,,Ja … ja! Du hast es geschafft, Atla!
+Dialogue: 0,0:12:31.65,0:12:35.44,Default,Fohl,0000,0000,0000,,Juhu! Atla! Du bist aufgestanden!
+Dialogue: 0,0:12:52.17,0:12:55.09,Default,Ake,0000,0000,0000,,Weck sofort die Kinder auf!\NWir werden angegriffen!
+Dialogue: 0,0:13:02.30,0:13:04.93,Default,Sklavenjäger-Boss,0000,0000,0000,,Für Demis aus diesem Dorf\Nwird ein hoher Preis gezahlt.
+Dialogue: 0,0:13:05.56,0:13:09.18,Default,Sklavenjäger-Boss,0000,0000,0000,,Fangt sie lebendig, Männer!
+Dialogue: 0,0:13:05.89,0:13:12.77,TypePlaceholder,TITEL,0000,0000,0000,,{\fad(562,521)\fs-4\fnGeorgia BOld\blur0\bord1\3a&H30&\shad0\c&H210D8E&\3c&HFFFFFF&\pos(66,248)}T{\fs-3}HE {\fs+4}R{\fs-3}ISING OF THE\N{\fs+10}\hS{\fs-3}HIELD\h{\fs+5}H{\fs-3}ERO
+Dialogue: 0,0:13:13.73,0:13:15.98,Default,Sklavenjäger,0000,0000,0000,,Werft eure Schwerter weg!
+Dialogue: 0,0:13:15.98,0:13:18.74,Default,Sklavenjäger,0000,0000,0000,,Sonst könnte dem Kind hier\Nganz schnell was passieren!
+Dialogue: 0,0:13:18.74,0:13:20.95,Default,Keel,0000,0000,0000,,Lass sie gehen, du Feigling!
+Dialogue: 0,0:13:21.40,0:13:24.37,Default,Sklavenjäger,0000,0000,0000,,Geiseln zu nehmen ist eine\NTaktik wie jede andere auch.
+Dialogue: 0,0:13:24.37,0:13:26.66,Default,Sklavenjäger,0000,0000,0000,,Jetzt gebt auf\Nund werft die Waffen weg.
+Dialogue: 0,0:13:28.25,0:13:29.54,Default,Keel,0000,0000,0000,,Mist!
+Dialogue: 0,0:13:33.46,0:13:35.71,Default,Sklavenjäger,0000,0000,0000,,Durchsucht jedes Haus,\Neins nach dem anderen!
+Dialogue: 0,0:13:35.71,0:13:36.84,Default,Sklavenjäger,0000,0000,0000,,Ja!
+Dialogue: 0,0:13:55.06,0:13:58.90,Default,Sklavenjäger,0000,0000,0000,,Wenn wir die verkaufen, haben wir\Nfür den Rest des Lebens ausgesorgt!
+Dialogue: 0,0:13:59.53,0:14:00.82,Default,Kinder,0000,0000,0000,,Die Häuser stehen in Flammen!
+Dialogue: 0,0:14:00.82,0:14:02.86,Default,Kinder,0000,0000,0000,,Mama … Papa …
+Dialogue: 0,0:14:02.86,0:14:04.36,Default,Sklavenjäger-Boss,0000,0000,0000,,Los, tu es!
+Dialogue: 0,0:14:18.55,0:14:20.55,Default,Keel,0000,0000,0000,,Unsere Flagge …
+Dialogue: 0,0:14:25.01,0:14:27.64,Flashback,Naofumi,0000,0000,0000,,Ich werde hier eine\NSignalfackel verstecken.
+Dialogue: 0,0:14:27.64,0:14:30.89,Flashback,Naofumi,0000,0000,0000,,Wenn etwas passiert,\Nfeuert sie ab.
+Dialogue: 0,0:14:45.16,0:14:48.37,Default,Sklavenjäger,0000,0000,0000,,Du! Was soll das werden?!
+Dialogue: 0,0:14:53.54,0:14:54.92,Default,Fohl,0000,0000,0000,,Atla!
+Dialogue: 0,0:14:54.92,0:14:58.42,Default,Sklavenjäger-Boss,0000,0000,0000,,Du hast wohl ein Signal abgefeuert.\NTja, trotzdem Pech gehabt.
+Dialogue: 0,0:14:58.42,0:15:01.42,Default,Sklavenjäger-Boss,0000,0000,0000,,Selbst wenn sie zurückkommen,\Nwird es zu spät sein.
+Dialogue: 0,0:15:01.96,0:15:05.05,Default,Sklavenjäger-Boss,0000,0000,0000,,Oh? Ein Hakuko? Sieh einer an.
+Dialogue: 0,0:15:05.51,0:15:08.76,Default,Fohl,0000,0000,0000,,D-Du! Wehe, du tust\Nmeiner Schwester was!
+Dialogue: 0,0:15:09.76,0:15:11.85,Default,Sklavenjäger,0000,0000,0000,,Du hältst gefälligst still, Kleiner!
+Dialogue: 0,0:15:14.06,0:15:15.77,Default,Sklavenjäger,0000,0000,0000,,Hörst du wohl?!
+Dialogue: 0,0:15:18.40,0:15:20.11,Default,Sklavenjäger-Boss,0000,0000,0000,,So ein rebellischer Blick …
+Dialogue: 0,0:15:20.52,0:15:25.86,Default,Sklavenjäger-Boss,0000,0000,0000,,Bei so vielen Sklaven sollten wir\Nwohl an einem ein Exempel statuieren.
+Dialogue: 0,0:15:31.62,0:15:32.99,Default,Atla,0000,0000,0000,,Bruderherz!
+Dialogue: 0,0:15:35.21,0:15:36.96,Default,Sklavenjäger-Boss,0000,0000,0000,,Mach’s gut.
+Dialogue: 0,0:15:40.79,0:15:42.13,Default,Sklavenjäger-Boss,0000,0000,0000,,Was?!
+Dialogue: 0,0:15:48.05,0:15:49.64,Default,Sklavenjäger-Boss,0000,0000,0000,,Der Held des Schildes?
+Dialogue: 0,0:15:51.14,0:15:52.64,Default,Naofumi,0000,0000,0000,,Fohl, gut gemacht!
+Dialogue: 0,0:15:53.10,0:15:55.06,Default,Naofumi,0000,0000,0000,,Shield Prison!
+Dialogue: 0,0:16:00.81,0:16:03.73,Default,Sklavenjäger-Boss,0000,0000,0000,,Mist! Wie konnte der\Nso schnell herkommen?!
+Dialogue: 0,0:16:03.73,0:16:06.28,Default,Naofumi,0000,0000,0000,,Ihr habt unterschätzt,\Nwie schnell wir uns bewegen können.
+Dialogue: 0,0:16:06.28,0:16:09.24,Default,Naofumi,0000,0000,0000,,Ihr werdet es noch bereuen,\Ndass ihr dieses Dorf angegriffen habt!
+Dialogue: 0,0:16:22.34,0:16:24.73,Default,Naofumi,0000,0000,0000,,Lasst nicht einen einzigen\NSklavenjäger entkommen!
+Dialogue: 0,0:16:24.73,0:16:26.55,Default,Naofumi,0000,0000,0000,,Gerade gebaute Häuser angezündet …
+Dialogue: 0,0:16:27.01,0:16:29.38,Default,Naofumi,0000,0000,0000,,Wisst ihr eigentlich,\Nwie viel der Schaden kostet?!
+Dialogue: 0,0:16:29.38,0:16:31.89,Default,Sklavenjäger-Boss,0000,0000,0000,,Das ist mir egal, Schildteufel!
+Dialogue: 0,0:16:31.89,0:16:34.31,Default,Sklavenjäger-Boss,0000,0000,0000,,Stirb durch meine Klinge!
+Dialogue: 0,0:16:38.44,0:16:39.89,Default,Naofumi,0000,0000,0000,,Shield Prison!
+Dialogue: 0,0:16:48.19,0:16:52.28,Default,Sklavenjäger-Boss,0000,0000,0000,,W-Was ist das?! Lasst mich raus!
+Dialogue: 0,0:16:52.28,0:16:54.46,Default,Naofumi,0000,0000,0000,,Aber mit Vergnügen!
+Dialogue: 0,0:16:54.46,0:16:55.41,Default,Naofumi,0000,0000,0000,,Raphtalia!
+Dialogue: 0,0:16:58.96,0:17:01.08,Default,Raphtalia,0000,0000,0000,,Nebelkreuz!
+Dialogue: 0,0:17:13.51,0:17:17.97,Default,Sklavenjäger-Boss,0000,0000,0000,,I-Ich ergebe mich!\NIch ergebe mich!
+Dialogue: 0,0:17:18.43,0:17:23.48,Default,Raphtalia,0000,0000,0000,,Ich werde dein Gesicht nie vergessen.\NDu bist derjenige, der uns damals entführt hat.
+Dialogue: 0,0:17:23.48,0:17:27.40,Default,Sklavenjäger-Boss,0000,0000,0000,,Wenn du mich tötest,\Nist dieses Dorf am Ende.
+Dialogue: 0,0:17:27.40,0:17:28.74,Default,Sklavenjäger-Boss,0000,0000,0000,,Hast du das verstanden?
+Dialogue: 0,0:17:28.74,0:17:32.03,Default,Naofumi,0000,0000,0000,,Halt die Klappe!\NWir werden dich gleich hier hinrichten.
+Dialogue: 0,0:17:36.79,0:17:38.62,Default,Eclair,0000,0000,0000,,Tut mir leid,\Ndass ich zu spät komme!
+Dialogue: 0,0:17:38.62,0:17:40.87,Default,Naofumi,0000,0000,0000,,Ah, du kommst genau rechtzeitig.
+Dialogue: 0,0:17:41.25,0:17:44.21,Default,Naofumi,0000,0000,0000,,Wir sind gerade dabei,\Ndiesen Halunken hinzurichten.
+Dialogue: 0,0:17:44.21,0:17:47.09,Default,Eclair,0000,0000,0000,,Verstehe. Dann braucht ihr\Nwohl keine Verstärkung.
+Dialogue: 0,0:17:50.84,0:17:53.47,Default,Eclair,0000,0000,0000,,Dieses Zeichen … Du …
+Dialogue: 0,0:17:55.22,0:17:56.26,Default,Naofumi,0000,0000,0000,,Was ist los?
+Dialogue: 0,0:17:57.26,0:17:58.72,Default,Eclair,0000,0000,0000,,Dieses Wappen gehört zu einer
+Dialogue: 0,0:17:58.72,0:18:02.69,Default,Eclair,0000,0000,0000,,adligen Familie aus einer Region,\Ndie gläubige Verehrer der Drei Helden waren.
+Dialogue: 0,0:18:04.06,0:18:06.87,Default,Naofumi,0000,0000,0000,,Du willst mir doch jetzt\Nnicht erzählen, dass der Adel
+Dialogue: 0,0:18:06.87,0:18:09.36,Default,Naofumi,0000,0000,0000,,es uns übelnimmt,\Nwenn wir den hinrichten.
+Dialogue: 0,0:18:09.36,0:18:10.69,Default,Eclair,0000,0000,0000,,Ich fürchte doch.
+Dialogue: 0,0:18:15.45,0:18:18.37,Default,Naofumi,0000,0000,0000,,Aber solange er noch lebt,\Nist alles in Ordnung, ja?
+Dialogue: 0,0:18:18.37,0:18:20.37,Default,Eclair,0000,0000,0000,,Schon, aber …
+Dialogue: 0,0:18:20.37,0:18:22.91,Default,Naofumi,0000,0000,0000,,Ihr seid von jetzt an Sklaven.
+Dialogue: 0,0:18:22.91,0:18:26.63,Default,Sklavenjäger-Boss,0000,0000,0000,,Ihr wollt mich als Sklaven verkaufen?\NDas könnt ihr nicht.
+Dialogue: 0,0:18:26.63,0:18:29.63,Default,Naofumi,0000,0000,0000,,Mach dir keine Sorgen.\NIhr kommt nach Siltvelt.
+Dialogue: 0,0:18:30.63,0:18:35.26,Default,Sklavenjäger-Boss,0000,0000,0000,,Siltvelt? D-Das Land,\Ndas den Schildteufel anbetet?
+Dialogue: 0,0:18:35.26,0:18:40.10,Default,Naofumi,0000,0000,0000,,Kein Geringerer als der Schildheld selbst\Nbietet ihnen Sklaven als Geschenk an.
+Dialogue: 0,0:18:40.10,0:18:42.35,Default,Naofumi,0000,0000,0000,,Die werden euch sicher gut behandeln.
+Dialogue: 0,0:18:43.06,0:18:46.06,Default,Naofumi,0000,0000,0000,,Auch wenn euch\Nder Tod wohl lieber wäre.
+Dialogue: 0,0:18:46.06,0:18:49.94,Default,Sklavenjäger-Boss,0000,0000,0000,,Nein! Bitte nicht!\NIch zahle so viel, wie du willst!
+Dialogue: 0,0:18:49.94,0:18:51.61,Default,Sklavenjäger-Boss,0000,0000,0000,,Ich will kein Sklave sein!
+Dialogue: 0,0:18:51.61,0:18:55.82,Default,Naofumi,0000,0000,0000,,Das ist mir egal! Ihr werdet bis ans\NLebensende bereuen, was ihr getan habt!
+Dialogue: 0,0:18:58.28,0:19:02.79,Default,Sklavenjäger-Boss,0000,0000,0000,,Hilfe! Ich will kein Sklave sein!
+Dialogue: 0,0:19:02.79,0:19:07.00,Default,Sklavenjäger-Boss,0000,0000,0000,,Bitte nicht! Nicht!
+Dialogue: 0,0:19:07.00,0:19:09.92,Internal,Naofumi,0000,0000,0000,,Ich habe dem Sklavenhändler\Nvon Zeltoble alles erklärt
+Dialogue: 0,0:19:09.92,0:19:12.96,Internal,Naofumi,0000,0000,0000,,und ihn alle Sklaven\Nzur Auktion anbieten lassen.
+Dialogue: 0,0:19:14.05,0:19:15.93,Internal,Naofumi,0000,0000,0000,,Das war eine Menge\Nzusätzlicher Arbeit, …
+Dialogue: 0,0:19:16.34,0:19:19.89,Internal,Naofumi,0000,0000,0000,,aber wir haben eine anständige\NMenge Geld dafür bekommen.
+Dialogue: 0,0:19:20.18,0:19:22.81,Default,Melty,0000,0000,0000,,Dass der Adel\Ndas mit sich machen lässt …
+Dialogue: 0,0:19:22.81,0:19:25.64,Default,Melty,0000,0000,0000,,Pass besser auf, dass man’s dir\Nnicht doch heimzahlen will.
+Dialogue: 0,0:19:25.64,0:19:29.19,Default,Naofumi,0000,0000,0000,,Ich habe Gerüchte verbreitet,\Nals ich unsere Waren verkaufen war.
+Dialogue: 0,0:19:29.19,0:19:32.36,Default,Naofumi,0000,0000,0000,,Niemand sonst wird versuchen,\Nsich mit dem Dorf anzulegen.
+Dialogue: 0,0:19:33.07,0:19:37.61,Default,Naofumi,0000,0000,0000,,Es waren törichte Menschen, die das Dorf\Ndes Helden des Schildes angegriffen haben,
+Dialogue: 0,0:19:37.61,0:19:39.03,Default,Naofumi,0000,0000,0000,,der die Demis beschützt.
+Dialogue: 0,0:19:39.41,0:19:43.41,Default,Naofumi,0000,0000,0000,,Der Adel von Siltvelt war bereit, einen hohen\NPreis zu zahlen, wenn wir es so ausdrücken.
+Dialogue: 0,0:19:45.58,0:19:47.33,Default,Atla,0000,0000,0000,,Ich kann nicht schlafen.
+Dialogue: 0,0:19:47.33,0:19:50.88,Default,Atla,0000,0000,0000,,Willst du ein bisschen reden,\NMeister Naofumi?
+Dialogue: 0,0:19:50.88,0:19:52.71,Default,Naofumi,0000,0000,0000,,Aber nur ganz kurz.
+Dialogue: 0,0:19:53.09,0:19:58.51,Default,Atla,0000,0000,0000,,Meister Naofumi, ich konnte nichts tun,\Nals wir angegriffen wurden.
+Dialogue: 0,0:19:58.51,0:20:02.68,Default,Atla,0000,0000,0000,,Ich war die ganze Zeit\Nnur eine Last für meinen Bruder.
+Dialogue: 0,0:20:03.06,0:20:06.06,Default,Atla,0000,0000,0000,,Ich will nicht, dass er mich\Nimmer beschützen muss.
+Dialogue: 0,0:20:06.43,0:20:08.39,Default,Atla,0000,0000,0000,,Ich will auch stark werden.
+Dialogue: 0,0:20:08.73,0:20:10.52,Default,Naofumi,0000,0000,0000,,Mach dir keine Sorgen.
+Dialogue: 0,0:20:10.52,0:20:14.61,Default,Naofumi,0000,0000,0000,,Ich werde dafür sorgen,\Ndass ihr euch alle selbst beschützen könnt.
+Dialogue: 0,0:20:14.98,0:20:17.20,Default,Atla,0000,0000,0000,,Ja, Meister Naofumi.
+Dialogue: 0,0:20:17.86,0:20:23.08,Default,Atla,0000,0000,0000,,Ich werde versuchen,\Nder Schild zu sein, der Euch beschützt.
+Dialogue: 0,0:20:23.45,0:20:24.45,Default,Naofumi,0000,0000,0000,,Verstehe.
+Dialogue: 0,0:20:35.42,0:20:39.51,Default,Naofumi,0000,0000,0000,,Pass gut auf sie auf, damit sie\Nsich nicht wieder wegschleicht, ja?
+Dialogue: 0,0:20:39.51,0:20:40.64,Default,Fohl,0000,0000,0000,,Ich …
+Dialogue: 0,0:20:42.01,0:20:47.02,Default,Fohl,0000,0000,0000,,Ich muss noch viel stärker werden.\NSonst kann ich Atla nicht beschützen.
+Dialogue: 0,0:20:49.44,0:20:50.98,Default,Naofumi,0000,0000,0000,,Man merkt, dass ihr Geschwister seid.
+Dialogue: 0,0:20:51.60,0:20:56.15,Default,Naofumi,0000,0000,0000,,Morgen werde ich Sadeenas Level\Nzurücksetzen. Komm mit mir.
+Dialogue: 0,0:20:58.07,0:21:02.28,Internal,Naofumi,0000,0000,0000,,Damit Sadeenas und Fohls Level\Nvon meinen Helden-Buffs profitieren,
+Dialogue: 0,0:21:02.28,0:21:04.16,Internal,Naofumi,0000,0000,0000,,habe ich ihre Levels zurückgesetzt.
+Dialogue: 0,0:21:04.16,0:21:07.58,Internal,Naofumi,0000,0000,0000,,Von ihnen kann ich mir\Nvor allem im Kampf viel erhoffen.
+Dialogue: 0,0:21:07.58,0:21:12.46,Internal,Naofumi,0000,0000,0000,,Ich muss alle für den Kampf\Ngegen den Phönix vorbereiten.
+Dialogue: 0,0:21:22.47,0:21:23.47,Default,Aultcray,0000,0000,0000,,Der Schild!
+Dialogue: 0,0:21:34.40,0:21:35.44,Default,Fohl,0000,0000,0000,,Hey …
+Dialogue: 0,0:21:36.19,0:21:37.90,Default,Atla,0000,0000,0000,,Bruderherz?
+Dialogue: 0,0:21:38.48,0:21:39.57,Default,Aultcray,0000,0000,0000,,Ihre Augen …
+Dialogue: 0,0:21:40.24,0:21:42.32,Default,Fohl,0000,0000,0000,,Willst du etwas von meiner Schwester?
+Dialogue: 0,0:21:43.49,0:21:46.45,Default,Aultcray,0000,0000,0000,,Nein … Wie heißt ihr?
+Dialogue: 0,0:21:46.91,0:21:48.12,Default,Fohl,0000,0000,0000,,Fohl.
+Dialogue: 0,0:21:48.12,0:21:49.91,Default,Atla,0000,0000,0000,,Ich bin Atla.
+Dialogue: 0,0:21:50.71,0:21:52.14,Default,Aultcray,0000,0000,0000,,Ich verstehe …
+Dialogue: 0,0:21:54.38,0:21:58.55,Credits,CREDITS,0000,0000,0000,,{\blur2\fad(450,450)}Übersetzung: Michael Ebersberger\NSpotting: Michael Gohl
+Dialogue: 0,0:22:00.05,0:22:04.05,Credits,CREDITS,0000,0000,0000,,{\blur2\fad(450,450)}Revision & Typeset: Mia Herkt\NQualitätskontrolle: Jacqueline Philippi
+Dialogue: 0,0:22:00.67,0:22:06.01,Default,Atla,0000,0000,0000,,Er war meinem Bruder so ähnlich,\Ndass man meinen könnte, er sei sein Alter Ego.
+Dialogue: 0,0:22:04.30,0:22:08.47,Credits,CREDITS,0000,0000,0000,,{\blur2\fad(450,450)}Projektleitung: Tobias Philippi
+Dialogue: 0,0:22:15.02,0:22:17.98,Default,Mirelia,0000,0000,0000,,Verstehe … Dieser Mann …
+Dialogue: 0,0:22:18.98,0:22:22.61,Default,Mirelia,0000,0000,0000,,Atla, darf ich dein Gesicht\Naus der Nähe sehen?
+Dialogue: 0,0:22:31.75,0:22:35.00,Default,Mirelia,0000,0000,0000,,Kennst du die Geschichten über\Ndie Heldentaten des Helden des Stabes?
+Dialogue: 0,0:22:35.58,0:22:38.42,Default,Naofumi,0000,0000,0000,,Es gibt Geschichten über ihn?
+Dialogue: 0,0:22:38.42,0:22:41.76,Default,Mirelia,0000,0000,0000,,Sein Name war Lüge Lansarz Faubrey.
+Dialogue: 0,0:22:42.55,0:22:46.09,Default,Mirelia,0000,0000,0000,,Um seiner geliebten Schwester willen\Ngab er sein Land und seinen Namen auf,
+Dialogue: 0,0:22:46.09,0:22:50.72,Default,Mirelia,0000,0000,0000,,und wurde ein einfacher Soldat in Melromarc,\Num dann zu Ruhm und Ehre zu gelangen.
+Dialogue: 0,0:22:52.18,0:22:56.02,Default,Mirelia,0000,0000,0000,,Er setzte seinen immensen Intellekt\Nund sein strategisches Talent
+Dialogue: 0,0:22:56.02,0:22:58.19,Default,Mirelia,0000,0000,0000,,nur für seine Schwester ein.
+Dialogue: 0,0:22:58.69,0:23:01.53,Default,Mirelia,0000,0000,0000,,Und die Welt stellte ihn ein\Nums andere Mal auf die Probe.
+Dialogue: 0,0:23:02.94,0:23:07.37,Default,Mirelia,0000,0000,0000,,Seine Schwester\Nwurde von Siltvelt entführt.
+Dialogue: 0,0:23:07.87,0:23:11.91,Default,Mirelia,0000,0000,0000,,Als seine Schwester verschwand,\Nwurde er von Rachegelüsten getrieben.
+Dialogue: 0,0:23:11.91,0:23:16.33,Default,Mirelia,0000,0000,0000,,Er stürzte ihren König, Tyran Ga Fayon.
+Dialogue: 0,0:23:19.75,0:23:22.00,Default,Mirelia,0000,0000,0000,,Aber nun lasst uns zur Sache kommen.
+Dialogue: 0,0:23:22.46,0:23:27.47,Default,Naofumi,0000,0000,0000,,Ja. Ihr habt uns herbestellt,\Nweil Ihr uns etwas zu sagen habt, richtig?
+Dialogue: 0,0:23:27.97,0:23:32.77,Default,Mirelia,0000,0000,0000,,Ja. Wir haben den Helden des Speers,\NMeister Motoyasu, gefunden.
+Dialogue: 0,0:23:36.14,0:23:40.06,EpNext(fad375;0),INSERT,0000,0000,0000,,{\fad(375,0)}Die Operation zur Ergreifung des Helden des Speers
+

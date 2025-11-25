@@ -1,0 +1,413 @@
+[Script Info]
+Title: [Erai-raws] Deutsch
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial Bold,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Internal,Arial Bold Italic,23,&H00FFFFFF,&H000000FF,&H001E0200,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Flashback,Arial Bold,23,&H00F7ECEB,&H000000FF,&H004D0701,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Overlap,Arial Bold,23,&H00F3EDE3,&H000000FF,&H00362B17,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: EpTitle(blur2),Georgia,17,&H00FFFFFF,&H000000FF,&H78000000,&H00000000,0,0,0,0,115,115,0,0,1,1,0,7,0085,0000,0050,1
+Style: Next,Georgia,17,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,115,115,0,0,1,0,0,8,0000,0000,0205,1
+Style: sign_10816_114_Heiltrankverst__(fad250;0),Arial,11,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,115,115,0,0,1,0,0,2,0000,0000,0173,1
+Style: Top,Arial Bold,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0000,0000,0020,1
+Style: type,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Internal Top,Arial Bold Italic,23,&H00FFFFFF,&H000000FF,&H001E0200,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,8,0000,0000,0020,1
+Style: Flashback Internal,Arial Bold Italic,23,&H00F7ECEB,&H000000FF,&H004D0701,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Flashback Top,Arial Bold,23,&H00F7ECEB,&H000000FF,&H004D0701,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0000,0000,0020,1
+Style: Narrator,Arial Bold,23,&H00F2F2F9,&H000000FF,&H00000050,&H00000050,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: TypePlaceholder,Arial,19,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,8,0010,0010,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:38.93,0:00:41.27,Default,,0000,0000,0000,,Was treibt ihr da bitte?
+Dialogue: 0,0:00:43.02,0:00:44.56,Default,,0000,0000,0000,,Meister Naofumi!
+Dialogue: 0,0:00:44.56,0:00:45.81,Default,,0000,0000,0000,,Meister!
+Dialogue: 0,0:00:47.35,0:00:50.52,Default,,0000,0000,0000,,Menschenskinder …\NWie lange wolltest du noch schlafen?
+Dialogue: 0,0:00:52.49,0:00:54.03,Internal,,0000,0000,0000,,Was ist hier los?
+Dialogue: 0,0:00:59.62,0:01:04.04,EpTitle(blur2),,0000,0000,0000,,{\fad(500,750)\blur2}Naofumis triumphale Heimkehr
+Dialogue: 0,0:01:00.24,0:01:04.04,Narrator,,0000,0000,0000,,Nachdem ich im Kampf gegen den\NPapst mein Bewusstsein verloren hatte,
+Dialogue: 0,0:01:04.04,0:01:07.88,Narrator,,0000,0000,0000,,wurde ich hierher, in das\NKönigliche Krankenhaus gebracht.
+Dialogue: 0,0:01:07.88,0:01:10.34,Narrator,,0000,0000,0000,,Anscheinend hatte ich\Ndrei Tage durchgeschlafen.
+Dialogue: 0,0:01:10.84,0:01:15.84,Narrator,,0000,0000,0000,,Laut Raphtalia hatte die Königin\Nihr Bestes gegeben, um mich zu retten.
+Dialogue: 0,0:01:19.05,0:01:20.97,Default,,0000,0000,0000,,Meine Reha wird noch\Neinen Monat dauern?
+Dialogue: 0,0:01:21.51,0:01:24.64,Default,,0000,0000,0000,,Die Wunden selbst waren\Nkein Problem mit Heilmagie …
+Dialogue: 0,0:01:25.60,0:01:27.23,Default,,0000,0000,0000,,Aber wenn es um solche Flüche geht, …
+Dialogue: 0,0:01:27.98,0:01:31.19,Default,,0000,0000,0000,,hilft wohl nur die Zeit.
+Dialogue: 0,0:01:31.57,0:01:35.15,Internal,,0000,0000,0000,,Blood Sacrifice des Zornschilds …
+Dialogue: 0,0:01:35.78,0:01:40.78,Internal,,0000,0000,0000,,Es ist ein mächtiger Skill, aber er zerstört\Nneben dem Gegner auch meinen Körper.
+Dialogue: 0,0:01:42.33,0:01:46.33,Internal,,0000,0000,0000,,Die anderen drei haben nur schwache\NFlüche abbekommen. War das dank Fitoria?
+Dialogue: 0,0:01:48.62,0:01:51.13,Default,,0000,0000,0000,,Wir sind hier, um die Verbände\Nzu wechseln. So sage ich.
+Dialogue: 0,0:01:52.13,0:01:53.38,Default,,0000,0000,0000,,„So sage ich“?
+Dialogue: 0,0:01:53.38,0:01:55.88,Default,,0000,0000,0000,,Es war doch gerade\Nschon jemand deswegen hier.
+Dialogue: 0,0:01:57.09,0:01:59.93,Default,,0000,0000,0000,,Sie sind keine Pflegerinnen.\NSie sind „Schatten“.
+Dialogue: 0,0:02:01.85,0:02:05.10,Default,,0000,0000,0000,,Als ich hörte, dass Sie aufgewacht seien,\Nbin ich sofort hergeeilt.
+Dialogue: 0,0:02:06.93,0:02:10.06,Default,,0000,0000,0000,,Ich bin erleichtert,\Ndass Ihr Leben nicht mehr in Gefahr ist.
+Dialogue: 0,0:02:10.06,0:02:12.69,Default,,0000,0000,0000,,Mutter?! Äh, Eure Majestät!
+Dialogue: 0,0:02:13.82,0:02:15.65,Default,,0000,0000,0000,,Ich würde mich gerne\Nerneut vorstellen.
+Dialogue: 0,0:02:16.03,0:02:20.61,Default,,0000,0000,0000,,Ich bin die Königin Melromarcs,\NMirelia Q. Melromarc.
+Dialogue: 0,0:02:21.20,0:02:25.12,Default,,0000,0000,0000,,Vielen Dank dafür, dass Sie\NMeister Naofumi gerettet haben.
+Dialogue: 0,0:02:25.54,0:02:28.62,Default,,0000,0000,0000,,Ach was. Ich habe getan,\Nwas getan werden musste.
+Dialogue: 0,0:02:28.62,0:02:31.17,Default,,0000,0000,0000,,Herr Iwatani ist einer\Nder vier heiligen Helden.
+Dialogue: 0,0:02:31.17,0:02:34.67,Default,,0000,0000,0000,,Er ist einer derjenigen,\Ndie die Welt vor den Wellen retten werden.
+Dialogue: 0,0:02:34.67,0:02:39.38,Default,,0000,0000,0000,,Und trotzdem scheint dieses Land\Nden Schild ziemlich zu hassen.
+Dialogue: 0,0:02:39.80,0:02:42.85,Default,,0000,0000,0000,,Schon bevor man mich\Nfälschlicherweise beschuldigt hat.
+Dialogue: 0,0:02:42.85,0:02:44.22,Default,,0000,0000,0000,,Meister Naofumi …
+Dialogue: 0,0:02:44.93,0:02:47.18,Default,,0000,0000,0000,,Ich werde Ihnen alles erzählen.
+Dialogue: 0,0:02:49.02,0:02:53.02,Default,,0000,0000,0000,,Es passierte, während\Nich Melromarc verlassen hatte,
+Dialogue: 0,0:02:53.02,0:02:57.99,Default,,0000,0000,0000,,um an einer Konferenz zum Thema\NAbwehr der Wellen teilzunehmen.
+Dialogue: 0,0:02:58.99,0:03:03.91,Default,,0000,0000,0000,,Auf der Konferenz wurde entschieden,\Ndass jedes Land einen Helden beschwören würde,
+Dialogue: 0,0:03:03.91,0:03:07.20,Default,,0000,0000,0000,,um gemeinsam gegen\Ndie Wellen anzutreten.
+Dialogue: 0,0:03:08.87,0:03:12.83,Default,,0000,0000,0000,,Doch zu dem Zeitpunkt hatte\NMelromarc schon im Alleingang
+Dialogue: 0,0:03:12.83,0:03:16.09,Default,,0000,0000,0000,,alle vier heiligen\NHelden beschworen.
+Dialogue: 0,0:03:16.96,0:03:18.84,Default,,0000,0000,0000,,Die anderen Länder waren erzürnt
+Dialogue: 0,0:03:18.84,0:03:22.05,Default,,0000,0000,0000,,und ich musste dort bleiben,\Num die Lage zu entschärfen.
+Dialogue: 0,0:03:22.84,0:03:26.89,Default,,0000,0000,0000,,Das war also ein Alleingang des Abschaums\Nvon König und der Schlampe von Prinzessin?
+Dialogue: 0,0:03:28.27,0:03:31.23,Default,,0000,0000,0000,,Natürlich hatte ich einen\Nvertrauenswürdigen Fürsten damit beauftragt,
+Dialogue: 0,0:03:31.23,0:03:37.15,Default,,0000,0000,0000,,die beiden unter Kontrolle zu halten,\Nwährend ich nicht zugegen war.
+Dialogue: 0,0:03:37.15,0:03:38.03,Default,,0000,0000,0000,,Aber leider …
+Dialogue: 0,0:03:38.65,0:03:43.32,Default,,0000,0000,0000,,… fiel er während der ersten Welle\Nin der Abwesenheit Ihrer Majestät.
+Dialogue: 0,0:03:43.32,0:03:46.83,Default,,0000,0000,0000,,Es war der Fürst von Seyaette.
+Dialogue: 0,0:03:48.49,0:03:49.83,Default,,0000,0000,0000,,Seyaette …
+Dialogue: 0,0:03:51.08,0:03:52.58,Default,,0000,0000,0000,,So war das also …
+Dialogue: 0,0:03:53.96,0:03:55.13,Default,,0000,0000,0000,,Ach, übrigens, Melty.
+Dialogue: 0,0:03:56.38,0:03:58.92,Default,,0000,0000,0000,,Du sprichst auf einmal komisch.
+Dialogue: 0,0:03:58.92,0:04:02.59,Default,,0000,0000,0000,,N-Natürlich. Ihre Majestät ist doch hier!
+Dialogue: 0,0:04:04.18,0:04:08.26,Default,,0000,0000,0000,,Es freut mich sehr, dass ich eine\Nneue Seite bei Melty entdecken darf.
+Dialogue: 0,0:04:08.26,0:04:12.35,Default,,0000,0000,0000,,Stelle sicher, dass du dich auch\Nweiterhin mit Herrn Iwatani verträgst.
+Dialogue: 0,0:04:12.35,0:04:13.44,Default,,0000,0000,0000,,Mutter!
+Dialogue: 0,0:04:14.14,0:04:15.56,Default,,0000,0000,0000,,Also …
+Dialogue: 0,0:04:16.02,0:04:19.36,Default,,0000,0000,0000,,Warum habe nur ich, der Schild,\Nso viel Ablehnung zu spüren bekommen?
+Dialogue: 0,0:04:22.49,0:04:24.45,Default,,0000,0000,0000,,Aultcray hat den Helden des Schilds
+Dialogue: 0,0:04:24.45,0:04:27.16,Default,,0000,0000,0000,,aus einem bestimmten\NGrund schon zuvor gehasst.
+Dialogue: 0,0:04:27.16,0:04:30.87,Default,,0000,0000,0000,,Die Drei-Helden-Kirche hat das ausgenutzt,\Num ihn zu manipulieren.
+Dialogue: 0,0:04:30.87,0:04:33.71,Default,,0000,0000,0000,,Es geht also um einen\Nfrüheren Helden des Schilds?
+Dialogue: 0,0:04:33.71,0:04:37.00,Default,,0000,0000,0000,,Was hat das dann\Neigentlich mit mir zu tun?
+Dialogue: 0,0:04:37.00,0:04:41.63,Default,,0000,0000,0000,,Und dann hat sich auch Malty beteiligt,\Num Sie aufs Kreuz zu legen.
+Dialogue: 0,0:04:41.63,0:04:45.97,Default,,0000,0000,0000,,Es wäre wohl völlig anders gelaufen,\Nwenn mich ein anderes Land beschworen hätte.
+Dialogue: 0,0:04:45.97,0:04:50.06,Default,,0000,0000,0000,,Ja. Zum Beispiel Siltvelt, in dem\Ndie Demis das Heft in der Hand halten.
+Dialogue: 0,0:04:50.06,0:04:53.85,Default,,0000,0000,0000,,In anderen Ländern wird\Nder Held des Schilds tief verehrt.
+Dialogue: 0,0:04:54.94,0:04:56.98,Default,,0000,0000,0000,,Ich sollte vielleicht immer\Nnoch nach Siltvelt gehen.
+Dialogue: 0,0:04:57.48,0:05:01.53,Default,,0000,0000,0000,,Ich habe kein Recht,\Ndieser Entscheidung zu widersprechen.
+Dialogue: 0,0:05:01.53,0:05:02.44,Default,,0000,0000,0000,,Aber …
+Dialogue: 0,0:05:03.40,0:05:07.32,Default,,0000,0000,0000,,Ich werde alles daran setzen,\NIhren Namen reinzuwaschen
+Dialogue: 0,0:05:07.32,0:05:10.16,Default,,0000,0000,0000,,und Wiedergutmachung anzubieten.
+Dialogue: 0,0:05:10.91,0:05:16.00,Default,,0000,0000,0000,,Und wir werden Sie für Ihre Leistungen\Nwährend der Wellen und die Niederschlagung
+Dialogue: 0,0:05:16.00,0:05:19.00,Default,,0000,0000,0000,,der Drei-Helden-Kirche die höchste\NAuszeichnung unseres Landes
+Dialogue: 0,0:05:19.00,0:05:22.42,Default,,0000,0000,0000,,und 500 Goldmünzen\Nals Belohnung überreichen.
+Dialogue: 0,0:05:23.42,0:05:24.63,Default,,0000,0000,0000,,Meister Naofumi!
+Dialogue: 0,0:05:25.47,0:05:28.39,Default,,0000,0000,0000,,Kann ich ganz viel essen,\Nwenn wir das bekommen?
+Dialogue: 0,0:05:28.39,0:05:29.89,Default,,0000,0000,0000,,Natürlich!
+Dialogue: 0,0:05:29.89,0:05:31.22,Default,,0000,0000,0000,,Juhuu!
+Dialogue: 0,0:05:32.06,0:05:33.52,Top,,0000,0000,0000,,Da freu ich mich drauf!
+Dialogue: 0,0:05:32.64,0:05:36.44,Default,,0000,0000,0000,,Außerdem muss ich Ihnen\Nnoch etwas im Privaten sagen.
+Dialogue: 0,0:05:37.73,0:05:41.36,Default,,0000,0000,0000,,Raphtalia, Filo, wir gehen schon\Nmal zurück in unser Zimmer.
+Dialogue: 0,0:05:41.36,0:05:42.52,Default,,0000,0000,0000,,Oh, na gut.
+Dialogue: 0,0:05:42.52,0:05:44.90,Default,,0000,0000,0000,,Ja, ich hab auch Hunger!
+Dialogue: 0,0:05:46.90,0:05:48.11,Default,,0000,0000,0000,,Reicht das nicht aus?
+Dialogue: 0,0:05:48.11,0:05:51.08,Default,,0000,0000,0000,,Sie planen doch sicher irgendwas.
+Dialogue: 0,0:05:52.16,0:05:55.49,Default,,0000,0000,0000,,Melromarc hat womöglich keine\Nandere Chance zu überleben,
+Dialogue: 0,0:05:55.49,0:05:57.33,Default,,0000,0000,0000,,als mit Ihnen zusammenzuarbeiten.
+Dialogue: 0,0:05:57.33,0:06:00.67,Default,,0000,0000,0000,,Ich habe nicht vor,\Nin diesem Land zu bleiben.
+Dialogue: 0,0:06:01.04,0:06:04.88,Default,,0000,0000,0000,,Ich werde hingehen, wo immer Wellen\Nauftauchen, und mich um sie kümmern.
+Dialogue: 0,0:06:05.34,0:06:09.13,Internal,,0000,0000,0000,,Denn das ist der schnellste Weg,\Num in meine eigentliche Welt zurückzukehren.
+Dialogue: 0,0:06:10.22,0:06:11.35,Default,,0000,0000,0000,,Ich verstehe.
+Dialogue: 0,0:06:11.93,0:06:14.97,Default,,0000,0000,0000,,Wie steht es eigentlich um\NIhre Gesundheit, Herr Iwatani?
+Dialogue: 0,0:06:14.97,0:06:19.06,Default,,0000,0000,0000,,Hm? Wie Sie sehen,\Nkann ich schon wieder laufen.
+Dialogue: 0,0:06:19.06,0:06:23.07,Default,,0000,0000,0000,,Wäre es möglich, dass Sie\Nmorgen ins Schloss kommen könnten?
+Dialogue: 0,0:06:23.07,0:06:24.27,Default,,0000,0000,0000,,Ins Schloss?
+Dialogue: 0,0:06:24.27,0:06:27.95,Default,,0000,0000,0000,,Ich möchte Ihren Namen\Nöffentlich reinwaschen.
+Dialogue: 0,0:06:28.53,0:06:32.41,Default,,0000,0000,0000,,Außerdem sollen Aultcray und Malty …
+Dialogue: 0,0:06:35.91,0:06:39.54,Default,,0000,0000,0000,,Nur Sie und ich wissen davon.
+Dialogue: 0,0:06:39.54,0:06:44.63,Default,,0000,0000,0000,,Es wird passieren, unabhängig davon,\Nob Sie unserem Land helfen oder nicht.
+Dialogue: 0,0:06:44.63,0:06:49.55,Default,,0000,0000,0000,,Das ist Melromarcs,\Nnein, meine Sühne als Königin.
+Dialogue: 0,0:06:50.72,0:06:54.01,Default,,0000,0000,0000,,Wollen Sie das wirklich?\NSie sind Ihr Mann und Ihre Tochter.
+Dialogue: 0,0:06:54.01,0:06:56.43,Default,,0000,0000,0000,,Es muss getan werden.
+Dialogue: 0,0:06:56.43,0:06:59.81,Default,,0000,0000,0000,,Das ist die passende Strafe\Nfür ihre Verfehlungen.
+Dialogue: 0,0:07:00.73,0:07:03.56,Default,,0000,0000,0000,,Das Volk wurde schon dazu aufgerufen,\Nsich wegen einer wichtigen
+Dialogue: 0,0:07:03.56,0:07:08.28,Default,,0000,0000,0000,,Ankündigung in möglichst großer Zahl\Nvor dem Schloss zu versammeln.
+Dialogue: 0,0:07:08.61,0:07:13.32,Default,,0000,0000,0000,,Ich möchte, dass Sie zumindest\Nmorgen erscheinen.
+Dialogue: 0,0:07:13.32,0:07:17.91,Default,,0000,0000,0000,,Ich glaube nicht, dass dies reicht,\Num Ihren Zorn zu besänftigen, …
+Dialogue: 0,0:07:18.41,0:07:19.87,Default,,0000,0000,0000,,aber ich bitte Sie trotzdem.
+Dialogue: 0,0:07:22.92,0:07:23.92,Default,,0000,0000,0000,,Schau mal!
+Dialogue: 0,0:07:23.92,0:07:25.71,Default,,0000,0000,0000,,Das ist lustig.
+Dialogue: 0,0:07:25.71,0:07:28.55,Default,,0000,0000,0000,,Das hat mir der Meister gezeigt.
+Dialogue: 0,0:07:28.55,0:07:31.59,Default,,0000,0000,0000,,Worüber hast du mit\Nder Königin gesprochen?
+Dialogue: 0,0:07:31.59,0:07:33.59,Default,,0000,0000,0000,,War nicht so wichtig.
+Dialogue: 0,0:07:33.59,0:07:37.10,Default,,0000,0000,0000,,Sie will, dass ich morgen ins Schloss komme,\Ndamit mein Name reingewaschen werden kann.
+Dialogue: 0,0:07:37.10,0:07:39.35,Default,,0000,0000,0000,,W-Wirklich?!
+Dialogue: 0,0:07:39.35,0:07:40.43,Default,,0000,0000,0000,,N-Na.
+Dialogue: 0,0:07:40.43,0:07:41.69,Default,,0000,0000,0000,,So ein Glück.
+Dialogue: 0,0:07:41.69,0:07:45.23,Default,,0000,0000,0000,,Es wird also endlich bekannt werden,
+Dialogue: 0,0:07:45.23,0:07:46.82,Default,,0000,0000,0000,,dass du nichts Böses getan hast!
+Dialogue: 0,0:07:49.11,0:07:50.82,Default,,0000,0000,0000,,Ich bin so froh …
+Dialogue: 0,0:08:03.37,0:08:05.58,Internal,,0000,0000,0000,,Was soll dieser Blick?!
+Dialogue: 0,0:08:05.58,0:08:07.71,Internal,,0000,0000,0000,,Das habt ihr euch\Ndoch selbst eingebrockt!
+Dialogue: 0,0:08:08.84,0:08:12.34,Internal,,0000,0000,0000,,Ihr habt den Tod verdient für das,\Nwas ihr getan habt!
+Dialogue: 0,0:08:20.14,0:08:21.35,Default,,0000,0000,0000,,Meister Naofumi?
+Dialogue: 0,0:08:23.60,0:08:25.19,Default,,0000,0000,0000,,Ist etwas passiert?
+Dialogue: 0,0:08:25.56,0:08:27.44,Default,,0000,0000,0000,,Nein. Alles ist gut.
+Dialogue: 0,0:08:27.44,0:08:28.27,Default,,0000,0000,0000,,Aber …
+Dialogue: 0,0:08:28.27,0:08:31.49,Default,,0000,0000,0000,,Morgen müssen wir früh raus.\NRuh dich gut aus.
+Dialogue: 0,0:08:34.20,0:08:37.66,Internal,,0000,0000,0000,,Mir sollte doch egal sein,\Nwas mit denen passiert …
+Dialogue: 0,0:08:47.63,0:08:50.67,Default,,0000,0000,0000,,Warum dürfen wir\Ndas Schloss nicht betreten?
+Dialogue: 0,0:08:50.67,0:08:54.13,Default,,0000,0000,0000,,Warum dürfen nur die Begleiter\Ndes Helden des Schilds eintreten?!
+Dialogue: 0,0:08:54.13,0:08:56.01,Default,,0000,0000,0000,,H-Herr Mald, beruhigen Sie sich!
+Dialogue: 0,0:08:56.01,0:08:57.05,Default,,0000,0000,0000,,Ach, sei still!
+Dialogue: 0,0:09:00.06,0:09:02.27,Default,,0000,0000,0000,,Draußen war eine\Nriesige Menschenmenge, oder?
+Dialogue: 0,0:09:02.27,0:09:02.98,Default,,0000,0000,0000,,Ja.
+Dialogue: 0,0:09:02.98,0:09:04.69,Default,,0000,0000,0000,,Wo ist denn Melly?
+Dialogue: 0,0:09:04.69,0:09:08.48,Default,,0000,0000,0000,,Die Ritter haben sie abgeholt,\Nsobald wir am Schloss ankamen …
+Dialogue: 0,0:09:08.48,0:09:11.32,Default,,0000,0000,0000,,Sie ist wahrscheinlich\Njetzt bei der Königin.
+Dialogue: 0,0:09:12.44,0:09:14.03,Default,,0000,0000,0000,,Schön, dich erholt zu sehen.
+Dialogue: 0,0:09:14.03,0:09:17.61,Default,,0000,0000,0000,,Du bist ja schon wieder ziemlich fit,\Nobwohl du diesen Cheat-Skill verwendet hast.
+Dialogue: 0,0:09:17.61,0:09:20.41,Default,,0000,0000,0000,,Im Inneren bin ich\Nnoch ziemlich durchgequirlt.
+Dialogue: 0,0:09:20.41,0:09:25.21,Default,,0000,0000,0000,,Habt ihr Myne gesehen?\NIch habe sie seitdem gar nicht mehr gesehen.
+Dialogue: 0,0:09:25.21,0:09:27.67,Default,,0000,0000,0000,,Vielleicht erledigt sie\NArbeit als Prinzessin?
+Dialogue: 0,0:09:28.13,0:09:31.92,Default,,0000,0000,0000,,Oder sie bereitet eine Überraschung vor,\Num unseren Sieg über den Papst zu feiern?
+Dialogue: 0,0:09:31.92,0:09:34.26,Default,,0000,0000,0000,,Ah, stimmt. Das muss es sein.
+Dialogue: 0,0:09:35.42,0:09:39.18,Default,,0000,0000,0000,,Werte vier heilige Helden,\Nfolgen Sie mir.
+Dialogue: 0,0:09:44.18,0:09:48.27,Default,,0000,0000,0000,,Danke, dass Ihr alle hergekommen seid,\Nwerte vier heilige Helden.
+Dialogue: 0,0:09:49.06,0:09:50.31,Default,,0000,0000,0000,,Wo ist Myne?
+Dialogue: 0,0:09:50.31,0:09:51.90,Default,,0000,0000,0000,,Der König ist auch nicht hier.
+Dialogue: 0,0:09:52.94,0:09:54.48,Default,,0000,0000,0000,,Bringt sie herein.
+Dialogue: 0,0:09:57.11,0:09:58.20,Default,,0000,0000,0000,,Myne!
+Dialogue: 0,0:09:58.82,0:10:00.37,Default,,0000,0000,0000,,Herr Motoyasu! Helfen Sie mir!
+Dialogue: 0,0:10:00.37,0:10:03.74,Default,,0000,0000,0000,,Selbst der König ist in Ketten?\NWas ist hier los?
+Dialogue: 0,0:10:03.74,0:10:06.46,Default,,0000,0000,0000,,Wie Sie sehen können,\Nsind die beiden Verbrecher.
+Dialogue: 0,0:10:06.46,0:10:07.21,Default,,0000,0000,0000,,Was?!
+Dialogue: 0,0:10:08.33,0:10:10.17,Default,,0000,0000,0000,,Wir werden nun richten …
+Dialogue: 0,0:10:10.58,0:10:14.55,Default,,0000,0000,0000,,über den törichten König\Nund die erste Prinzessin.
+Dialogue: 0,0:10:18.97,0:10:20.05,Default,,0000,0000,0000,,Richten?!
+Dialogue: 0,0:10:20.39,0:10:22.30,Default,,0000,0000,0000,,Über den König und die Prinzessin?!
+Dialogue: 0,0:10:22.55,0:10:25.52,Default,,0000,0000,0000,,Jetzt wird es interessant, was, Kleiner?
+Dialogue: 0,0:10:25.52,0:10:28.27,Default,,0000,0000,0000,,Mama! Das ist gemein!\NDas ist doch übertrieben!
+Dialogue: 0,0:10:28.27,0:10:31.94,Default,,0000,0000,0000,,Meine Königin, wie kommt es,\Ndass Ihr solch etwas Empörendes tut?!
+Dialogue: 0,0:10:31.94,0:10:33.40,Default,,0000,0000,0000,,Das passt nicht zu Euch!
+Dialogue: 0,0:10:34.02,0:10:36.49,Default,,0000,0000,0000,,Wir werden nun, im Beisein\Nder vier heiligen Helden,
+Dialogue: 0,0:10:36.49,0:10:39.74,Default,,0000,0000,0000,,die Strafe für diejenigen finden, die die\NGrundfesten des Reiches erschüttert haben.
+Dialogue: 0,0:10:39.74,0:10:43.24,Default,,0000,0000,0000,,Ich, die Königin,\Nwerde Richter und Henker sein.
+Dialogue: 0,0:10:43.24,0:10:44.95,Default,,0000,0000,0000,,Wie bitte?!
+Dialogue: 0,0:10:44.95,0:10:48.08,Default,,0000,0000,0000,,Unterliegt Ihr etwa auch der Gehirnwäsche\Ndes Teufels des Schilds?!
+Dialogue: 0,0:10:49.79,0:10:52.88,Default,,0000,0000,0000,,Der Held des Schilds\Nbesitzt keine solche Fähigkeit.
+Dialogue: 0,0:10:52.88,0:10:55.30,Default,,0000,0000,0000,,Wenn du darüber nachdenkst,\Nsollte das doch klar sein.
+Dialogue: 0,0:10:55.30,0:10:57.09,Default,,0000,0000,0000,,W-Was wird das?!
+Dialogue: 0,0:10:57.09,0:11:01.43,Default,,0000,0000,0000,,Um eine gerechte Verhandlung zu garantieren,\Nwird ein vorläufiges Sklavensiegel eingesetzt.
+Dialogue: 0,0:11:01.43,0:11:03.01,Default,,0000,0000,0000,,Mama!
+Dialogue: 0,0:11:04.68,0:11:05.76,Internal,,0000,0000,0000,,Ein Sklavensiegel?
+Dialogue: 0,0:11:07.56,0:11:10.06,Default,,0000,0000,0000,,Was habt Ihr mit Eurer\Neigenen Tochter vor?!
+Dialogue: 0,0:11:10.06,0:11:12.94,Default,,0000,0000,0000,,Malty ist leider\Neine notorische Lügnerin.
+Dialogue: 0,0:11:12.94,0:11:16.90,Default,,0000,0000,0000,,Was?! Ich bin ein gutes, ehrliches Mädchen!
+Dialogue: 0,0:11:18.11,0:11:19.61,Default,,0000,0000,0000,,Nein, nicht! Mama!
+Dialogue: 0,0:11:32.54,0:11:35.00,Default,,0000,0000,0000,,Wir beginnen nun mit dem Verfahren.
+Dialogue: 0,0:11:35.00,0:11:40.01,Default,,0000,0000,0000,,Aber eure Verfehlungen sind\Neigentlich schon für alle offensichtlich.
+Dialogue: 0,0:11:40.42,0:11:43.05,Default,,0000,0000,0000,,Das muss doch erst\Nalles bewiesen werden!
+Dialogue: 0,0:11:43.05,0:11:46.01,Default,,0000,0000,0000,,Und welche Verfehlungen\Nsollen es überhaupt gewesen sein?!
+Dialogue: 0,0:11:46.76,0:11:48.10,Internal,,0000,0000,0000,,So verblendet ist er?
+Dialogue: 0,0:11:48.10,0:11:50.46,Default,,0000,0000,0000,,Fangen wir mit den kürzlichen\NGeschehnissen an.
+Dialogue: 0,0:11:50.46,0:11:52.69,Default,,0000,0000,0000,,Mithilfe einer gefälschten\Nheiligen Waffe
+Dialogue: 0,0:11:52.69,0:11:57.73,Default,,0000,0000,0000,,hat der Papst der Drei-Helden-Kirche versucht,\Ndie Retter der Welt, die vier heiligen Helden,
+Dialogue: 0,0:11:57.73,0:11:59.48,Default,,0000,0000,0000,,zu töten, und wurde dabei besiegt.
+Dialogue: 0,0:11:59.48,0:12:02.99,Default,,0000,0000,0000,,Wir sind derzeit dabei, die letzten\Nflüchtigen Verschwörer gefangenzunehmen.
+Dialogue: 0,0:12:03.41,0:12:05.37,Default,,0000,0000,0000,,Und was haben\Ndie beiden damit zu tun?!
+Dialogue: 0,0:12:05.37,0:12:07.89,Default,,0000,0000,0000,,Leider haben der König\Nund die erste Prinzessin
+Dialogue: 0,0:12:07.89,0:12:10.20,Default,,0000,0000,0000,,der Kirche bei ihren\NPlänen zugearbeitet.
+Dialogue: 0,0:12:10.20,0:12:11.87,Default,,0000,0000,0000,,W-Wie bitte?!
+Dialogue: 0,0:12:11.87,0:12:13.83,Default,,0000,0000,0000,,Wollt ihr gegen diesen\NVorwurf aussagen?
+Dialogue: 0,0:12:13.83,0:12:16.13,Default,,0000,0000,0000,,Ich würde doch niemals\Nder Drei-Helden-Kirche zua…
+Dialogue: 0,0:12:19.13,0:12:22.97,Default,,0000,0000,0000,,Wer hätte gedacht, dass die erste Prinzessin\Ntatsächlich einen Umsturz unterstützt hat?
+Dialogue: 0,0:12:22.97,0:12:24.43,Default,,0000,0000,0000,,H-Habe ich nicht!
+Dialogue: 0,0:12:24.43,0:12:27.81,Default,,0000,0000,0000,,Sie haben nicht nur den Schild,\Nsondern auch die anderen drei töten wollen.
+Dialogue: 0,0:12:27.81,0:12:29.43,Default,,0000,0000,0000,,Und sogar die Königsfamilie …
+Dialogue: 0,0:12:29.43,0:12:33.27,Default,,0000,0000,0000,,Ich würde doch niemals\Nbei so etwas helfen!
+Dialogue: 0,0:12:34.31,0:12:36.44,Default,,0000,0000,0000,,S-Schaut! Myne ist tatsächlich unschu…
+Dialogue: 0,0:12:36.44,0:12:40.48,Default,,0000,0000,0000,,Was ist dann mit dem versuchten Mord\Nan Melty, der ernannten Thronfolgerin,
+Dialogue: 0,0:12:40.48,0:12:43.78,Default,,0000,0000,0000,,und dem Versuch,\Ndies dem Helden des Schilds anzuhängen?
+Dialogue: 0,0:12:43.78,0:12:47.28,Default,,0000,0000,0000,,Das hab ich nicht …!
+Dialogue: 0,0:12:47.99,0:12:48.99,Default,,0000,0000,0000,,Schwester …
+Dialogue: 0,0:12:48.99,0:12:51.70,Default,,0000,0000,0000,,M-Malty, stimmt das wirklich?!
+Dialogue: 0,0:12:51.70,0:12:55.46,Default,,0000,0000,0000,,Nein, tut es nicht, Papa! Ich ha…
+Dialogue: 0,0:12:56.79,0:12:59.13,Default,,0000,0000,0000,,Du hast mit der\NDrei-Helden-Kirche konspiriert
+Dialogue: 0,0:12:59.13,0:13:03.55,Default,,0000,0000,0000,,und versucht, Melty zu töten,\Num in der Thronfolge an Platz eins zu rücken.
+Dialogue: 0,0:13:03.55,0:13:07.22,Default,,0000,0000,0000,,Um dieses Ziel zu erreichen, hast du den Helden\Ndes Schilds als Entführer brandmarken
+Dialogue: 0,0:13:07.22,0:13:09.93,Default,,0000,0000,0000,,und den Berg anzünden lassen,\Nauf den Melty geflüchtet war.
+Dialogue: 0,0:13:09.93,0:13:11.01,Default,,0000,0000,0000,,Stimmt das etwa nicht?
+Dialogue: 0,0:13:12.02,0:13:16.23,Default,,0000,0000,0000,,Melty ist meine süße, kleine Schwester.\NNatürlich stimmt das ni…
+Dialogue: 0,0:13:17.52,0:13:22.36,Default,,0000,0000,0000,,Es stimmt … Sie hat wirklich mal versucht,\Ndie zweite Prinzessin zu töten.
+Dialogue: 0,0:13:22.36,0:13:24.61,Default,,0000,0000,0000,,Ja, das kann ich bestätigen.
+Dialogue: 0,0:13:24.61,0:13:25.40,Default,,0000,0000,0000,,Ach du …
+Dialogue: 0,0:13:25.40,0:13:27.47,Default,,0000,0000,0000,,Malty … W-Wie kannst du es wagen?!
+Dialogue: 0,0:13:27.47,0:13:30.12,Default,,0000,0000,0000,,Und du hast mit der\NDrei-Helden-Kirche zusammengearbeitet, …
+Dialogue: 0,0:13:30.62,0:13:34.25,Default,,0000,0000,0000,,um während meiner Abwesenheit\Nalle vier Helden gleichzeitig zu beschwören.
+Dialogue: 0,0:13:34.83,0:13:36.83,Default,,0000,0000,0000,,Wir brauchten unbedingt die Helden,
+Dialogue: 0,0:13:36.83,0:13:39.75,Default,,0000,0000,0000,,um uns gegen die furchtbaren\NWellen zu schützen!
+Dialogue: 0,0:13:39.75,0:13:43.88,Default,,0000,0000,0000,,Und dann hat der Schild unserer Tochter\Nnoch Unaussprechliches angetan!
+Dialogue: 0,0:13:43.88,0:13:46.88,Default,,0000,0000,0000,,Genau! Naofumi ist über Myne hergefallen!
+Dialogue: 0,0:13:47.88,0:13:49.59,Default,,0000,0000,0000,,Dann befragen wir\NMalty zu dem Vorwurf.
+Dialogue: 0,0:13:49.59,0:13:52.85,Default,,0000,0000,0000,,Ist der Held des Schilds\Nüber dich hergefallen?
+Dialogue: 0,0:13:52.85,0:13:56.52,Default,,0000,0000,0000,,Genau! Ich wäre fast vom\NTeufel des Schilds vergewa…
+Dialogue: 0,0:14:04.48,0:14:07.24,Default,,0000,0000,0000,,D-Das kann nicht sein!\NDas ist doch Unsinn!
+Dialogue: 0,0:14:07.24,0:14:09.32,Default,,0000,0000,0000,,Held des Speers, wie wäre es,\Nwenn Sie zur Prüfung
+Dialogue: 0,0:14:09.32,0:14:11.49,Default,,0000,0000,0000,,mit Malty einen\NSklavenvertrag eingehen?
+Dialogue: 0,0:14:11.49,0:14:15.45,Default,,0000,0000,0000,,Ja! Ich werde Mynes Unschuld beweisen!
+Dialogue: 0,0:14:18.25,0:14:22.24,Default,,0000,0000,0000,,Gut, Myne. In dieser Nacht wurdest\Ndu von Naofumi angegriffen
+Dialogue: 0,0:14:22.24,0:14:24.50,Default,,0000,0000,0000,,und hast mich um Hilfe gebeten.\NStimmt doch, oder?
+Dialogue: 0,0:14:24.92,0:14:28.68,Default,,0000,0000,0000,,Genau! Ich hatte solche Angst.\NUnd nur du konntest mir he…
+Dialogue: 0,0:14:30.64,0:14:32.22,Default,,0000,0000,0000,,Was? Das war auch eine Lüge?
+Dialogue: 0,0:14:32.22,0:14:34.22,Default,,0000,0000,0000,,Wenn man genau darüber nachdenkt …
+Dialogue: 0,0:14:34.22,0:14:36.35,Default,,0000,0000,0000,,Sie ist so weit gegangen,\Num den Helden des Schilds …
+Dialogue: 0,0:14:36.35,0:14:39.19,Narrator,,0000,0000,0000,,Das Theater ging noch\Neine Weile lang so weiter.
+Dialogue: 0,0:14:39.81,0:14:43.86,Narrator,,0000,0000,0000,,Obwohl mein Name doch\Nreingewaschen werden sollte,
+Dialogue: 0,0:14:43.86,0:14:47.11,Narrator,,0000,0000,0000,,brachte es mir keinerlei Genugtuung.
+Dialogue: 0,0:14:47.53,0:14:49.86,Narrator,,0000,0000,0000,,Vielleicht, weil ich wusste,\Nwas danach geschehen sollte?
+Dialogue: 0,0:14:49.86,0:14:52.82,Narrator,,0000,0000,0000,,Warte ich etwa darauf?
+Dialogue: 0,0:14:53.87,0:14:55.79,Default,,0000,0000,0000,,Nun solltet ihr es alles begriffen haben.
+Dialogue: 0,0:14:56.33,0:14:59.12,Default,,0000,0000,0000,,Diese beiden haben,\Nobwohl sie von blauem Blute sind,
+Dialogue: 0,0:14:59.12,0:15:03.59,Default,,0000,0000,0000,,hinterhältigste List angewendet,\Num ihre Gegner auszuschalten,
+Dialogue: 0,0:15:03.59,0:15:05.80,Default,,0000,0000,0000,,im dem Wissen,\Ndass sie dem Reich schaden.
+Dialogue: 0,0:15:05.80,0:15:08.72,Default,,0000,0000,0000,,Und alles nur, um ihre\Neigene Macht zu stärken.
+Dialogue: 0,0:15:08.72,0:15:11.43,Default,,0000,0000,0000,,N-Nein … Ich ha…
+Dialogue: 0,0:15:13.18,0:15:16.68,Default,,0000,0000,0000,,Es stimmt. Ich mag etwas getan haben,\Nwas für einen König ungebührlich ist.
+Dialogue: 0,0:15:17.64,0:15:22.10,Default,,0000,0000,0000,,Aber ich habe dies alles für mein\Ngeliebtes Land und meine geliebte Familie getan!
+Dialogue: 0,0:15:22.56,0:15:25.36,Default,,0000,0000,0000,,Deshalb habe ich versucht,\Nden Schild aus dem Weg zu schaffen!
+Dialogue: 0,0:15:25.82,0:15:30.99,Default,,0000,0000,0000,,Der Schild ist ein Teufel! Er wird erneut\NUnheil über meine Familie bringen!
+Dialogue: 0,0:15:30.99,0:15:34.70,Default,,0000,0000,0000,,Das kann ich nicht zulassen! Niemals!
+Dialogue: 0,0:15:35.20,0:15:38.04,Internal,,0000,0000,0000,,Er hat auch noch\Nseine letzte Chance vertan.
+Dialogue: 0,0:15:38.04,0:15:40.66,Internal,,0000,0000,0000,,Hasst er den Helden\Ndes Schilds etwa so sehr?
+Dialogue: 0,0:15:42.46,0:15:44.25,Default,,0000,0000,0000,,Ich werde nun mein Urteil fällen.
+Dialogue: 0,0:15:44.25,0:15:49.84,Default,,0000,0000,0000,,Aultcray Melromarc, der XXIII.\Nund Malty Melromarc, sind des Hochverrats
+Dialogue: 0,0:15:49.84,0:15:53.55,Default,,0000,0000,0000,,und der Verschwörung schuldig.\NSie verlieren hiermit ihren Status.
+Dialogue: 0,0:15:53.55,0:15:56.14,Default,,0000,0000,0000,,Sie sind unverzüglich hinzurichten!
+Dialogue: 0,0:15:59.56,0:16:02.02,Default,,0000,0000,0000,,N-Nein!
+Dialogue: 0,0:16:02.02,0:16:03.14,Default,,0000,0000,0000,,Hinzurichten?!
+Dialogue: 0,0:16:03.14,0:16:04.15,Default,,0000,0000,0000,,Im Ernst?!
+Dialogue: 0,0:16:04.15,0:16:05.90,Default,,0000,0000,0000,,Eure Majestät! Das geht zu weit …
+Dialogue: 0,0:16:05.90,0:16:08.27,Default,,0000,0000,0000,,Genau … Die Todesstrafe geht zu weit!
+Dialogue: 0,0:16:08.27,0:16:09.73,Default,,0000,0000,0000,,Die arme Prinzessin!
+Dialogue: 0,0:16:09.73,0:16:14.66,Default,,0000,0000,0000,,Diese beiden haben versucht, Einfluss zu\Ngewinnen, anstatt ihr Volk zu beschützen.
+Dialogue: 0,0:16:14.66,0:16:17.78,Default,,0000,0000,0000,,Sie haben auch nicht versucht,\Nnach der Welle ihrem Volk zu helfen.
+Dialogue: 0,0:16:18.54,0:16:22.87,Default,,0000,0000,0000,,Wie viele Menschen deshalb wohl\Nverletzt wurden und gestorben sind?
+Dialogue: 0,0:16:22.87,0:16:24.62,Default,,0000,0000,0000,,Das ist unverzeihlich.
+Dialogue: 0,0:16:25.04,0:16:28.42,Default,,0000,0000,0000,,Du solltest sie auch mit\Neigenen Augen gesehen haben.
+Dialogue: 0,0:16:28.42,0:16:30.63,Default,,0000,0000,0000,,Die Trauer und den Zorn der Menschen.
+Dialogue: 0,0:16:32.38,0:16:33.55,Default,,0000,0000,0000,,Na ja …
+Dialogue: 0,0:16:36.14,0:16:39.35,Default,,0000,0000,0000,,Die Hinrichtung findet augenblicklich statt.\NOhne jeden Verzug.
+Dialogue: 0,0:16:39.72,0:16:43.64,Default,,0000,0000,0000,,Das Volk soll dem Ende\Ndieser Verräter beiwohnen dürfen!
+Dialogue: 0,0:16:48.36,0:16:49.52,Default,,0000,0000,0000,,Gibt’s ein Fest?
+Dialogue: 0,0:16:51.03,0:16:53.24,Internal,,0000,0000,0000,,Genau so habe ich es\Nin meinem Traum gesehen.
+Dialogue: 0,0:16:58.62,0:17:01.45,Default,,0000,0000,0000,,Die Verurteilten werden nun enthauptet.
+Dialogue: 0,0:17:01.45,0:17:05.29,Default,,0000,0000,0000,,Diejenigen, die sich gegen Reich\Nund Volk wenden, erwartet nur der Tod.
+Dialogue: 0,0:17:05.29,0:17:08.46,Default,,0000,0000,0000,,Das gilt umso mehr für\NMitglieder der königlichen Familie.
+Dialogue: 0,0:17:08.46,0:17:10.71,Default,,0000,0000,0000,,Das werden wir hier und jetzt beweisen.
+Dialogue: 0,0:17:11.63,0:17:13.13,Default,,0000,0000,0000,,Genau! Kopf ab!
+Dialogue: 0,0:17:13.13,0:17:15.13,Default,,0000,0000,0000,,Meine Tochter ist euretwegen gestorben!
+Dialogue: 0,0:17:15.13,0:17:18.76,Default,,0000,0000,0000,,Gebt mir mein Haus\Nund meine Familie zurück!
+Dialogue: 0,0:17:18.76,0:17:21.56,Default,,0000,0000,0000,,Nein! Nein!
+Dialogue: 0,0:17:21.56,0:17:24.14,Internal,,0000,0000,0000,,Soll ich das wirklich zulassen?
+Dialogue: 0,0:17:26.06,0:17:27.77,Default,,0000,0000,0000,,Helfen Sie mir!
+Dialogue: 0,0:17:28.61,0:17:30.61,Default,,0000,0000,0000,,Helfen Sie mir, Herr Motoyasu!
+Dialogue: 0,0:17:30.61,0:17:32.32,Default,,0000,0000,0000,,Herr Motoyasu!
+Dialogue: 0,0:17:46.54,0:17:48.75,Default,,0000,0000,0000,,Herr Naofumi … Ich bitte Sie …
+Dialogue: 0,0:17:48.75,0:17:52.17,Default,,0000,0000,0000,,Helfen Sie mir! Herr Naofumi!
+Dialogue: 0,0:17:52.17,0:17:54.84,Default,,0000,0000,0000,,Herr Naofumi!
+Dialogue: 0,0:18:00.43,0:18:01.35,Default,,0000,0000,0000,,Wartet!
+Dialogue: 0,0:18:05.85,0:18:10.61,Default,,0000,0000,0000,,Der Tod wäre für sie eine zu geringe Bestrafung!\NNach dem Tod wäre alles aus.
+Dialogue: 0,0:18:10.61,0:18:13.78,Default,,0000,0000,0000,,Sollen sie es wirklich so einfach haben?
+Dialogue: 0,0:18:15.03,0:18:17.57,Default,,0000,0000,0000,,Selbst das Sklavensiegel\Nhat nicht ausgelöst.
+Dialogue: 0,0:18:18.28,0:18:22.33,Default,,0000,0000,0000,,Sie ist so hartnäckig, dass sie ehrlich den Kerl,\Nden sie reingelegt hat, um ihr Leben anfleht.
+Dialogue: 0,0:18:22.33,0:18:24.58,Default,,0000,0000,0000,,Die sind echt hartnäckig.
+Dialogue: 0,0:18:24.58,0:18:27.91,Default,,0000,0000,0000,,Bei der Hartnäckigkeit ist das Fallbeil\Nwahrscheinlich nicht scharf genug.
+Dialogue: 0,0:18:30.46,0:18:32.13,Default,,0000,0000,0000,,Meister Naofumi …
+Dialogue: 0,0:18:34.34,0:18:36.76,Default,,0000,0000,0000,,Also habe ich einen Vorschlag zu machen.
+Dialogue: 0,0:18:36.76,0:18:41.30,Default,,0000,0000,0000,,Der König soll ab sofort „Abschaum“\Nund die erste Prinzessin „Schlampe“ heißen!
+Dialogue: 0,0:18:41.30,0:18:42.68,Default,,0000,0000,0000,,Abschaum …
+Dialogue: 0,0:18:42.68,0:18:44.68,Default,,0000,0000,0000,,„S-Schlampe“ hast du gesagt?!
+Dialogue: 0,0:18:45.01,0:18:47.85,Default,,0000,0000,0000,,Sie werden diese Namen\Nbis an ihr Lebensende tragen.
+Dialogue: 0,0:18:47.85,0:18:50.94,Default,,0000,0000,0000,,Wenn das nicht reicht,\Ndürft ihr sie gerne hinrichten!
+Dialogue: 0,0:18:50.94,0:18:55.94,Default,,0000,0000,0000,,Malty scheint doch auch als Abenteurerin\Nunter dem Namen Myne aktiv zu sein.
+Dialogue: 0,0:18:55.94,0:18:56.82,Default,,0000,0000,0000,,Wird das auch geändert?
+Dialogue: 0,0:18:56.82,0:19:00.16,Default,,0000,0000,0000,,Dann soll Schlampes\NAbenteurername ab sofort …
+Dialogue: 0,0:19:00.16,0:19:01.28,Default,,0000,0000,0000,,„Flittchen“ sein.
+Dialogue: 0,0:19:04.41,0:19:08.79,Default,,0000,0000,0000,,Der Mann, der hier bisher am meisten geleistet\Nhat und am meisten unter ihnen leiden musste,
+Dialogue: 0,0:19:08.79,0:19:11.29,Default,,0000,0000,0000,,hat ihnen das höchste Maß\Nan Gnade zukommen lassen.
+Dialogue: 0,0:19:11.29,0:19:14.75,Default,,0000,0000,0000,,Dementsprechend heißt\NAultcray ab sofort „Abschaum“
+Dialogue: 0,0:19:14.75,0:19:17.46,Default,,0000,0000,0000,,und Prinzessin Malty „Schlampe“
+Dialogue: 0,0:19:17.46,0:19:20.22,Default,,0000,0000,0000,,und als Abenteurerin „Flittchen“.
+Dialogue: 0,0:19:20.59,0:19:25.56,Default,,0000,0000,0000,,Und die Drei-Helden-Kirche,\Ndie hinter allem steht, wird hiermit abgeschafft.
+Dialogue: 0,0:19:25.56,0:19:29.56,Default,,0000,0000,0000,,Die neue Staatsreligion\Nwird die Vier-Helden-Kirche sein.
+Dialogue: 0,0:19:29.56,0:19:30.98,Default,,0000,0000,0000,,Vier-Helden-Kirche?
+Dialogue: 0,0:19:30.98,0:19:33.61,Default,,0000,0000,0000,,Wohl eine Kirche, die alle\Nvier Helden gleich verehrt!
+Dialogue: 0,0:19:33.61,0:19:34.77,Default,,0000,0000,0000,,Das find ich gut!
+Dialogue: 0,0:19:38.57,0:19:42.36,Default,,0000,0000,0000,,Weder die Drei-Helden-Kirche noch\Ndie Schild-Kirche werden sie als Feind sehen.
+Dialogue: 0,0:19:42.36,0:19:46.37,Default,,0000,0000,0000,,Verstehe. Sie ist wahrscheinlich die\Nhartnäckigste Ränkespielerin von allen hier.
+Dialogue: 0,0:19:50.33,0:19:52.12,Default,,0000,0000,0000,,H-Hey, Naofumi!
+Dialogue: 0,0:19:52.12,0:19:53.71,Default,,0000,0000,0000,,Wo willst du hin?
+Dialogue: 0,0:19:53.71,0:19:55.63,Default,,0000,0000,0000,,Die Stimmung erreicht\Ngerade ihren Höhepunkt.
+Dialogue: 0,0:19:56.25,0:20:00.59,Default,,0000,0000,0000,,Können wir Sie wirklich nicht dafür gewinnen,\Nmit unserem Land zusammenzuarbeiten?
+Dialogue: 0,0:20:01.13,0:20:03.64,Default,,0000,0000,0000,,Ich würde nun gerne\Ndie Zeremonie abhalten,
+Dialogue: 0,0:20:03.64,0:20:07.06,Default,,0000,0000,0000,,bei der Sie Ihre Auszeichnungen\Nund Belohnungen erhalten.
+Dialogue: 0,0:20:08.01,0:20:09.27,Default,,0000,0000,0000,,Wenn Sie zumindest dabei mi…
+Dialogue: 0,0:20:09.27,0:20:12.31,Default,,0000,0000,0000,,Ich fühle mich auch nicht besser,\Nwenn ich diese Sachen erhalte.
+Dialogue: 0,0:20:12.85,0:20:15.15,Default,,0000,0000,0000,,Aber ich werde mit euch\Nzusammenarbeiten.
+Dialogue: 0,0:20:15.15,0:20:16.15,Default,,0000,0000,0000,,Huch?
+Dialogue: 0,0:20:16.44,0:20:20.74,Default,,0000,0000,0000,,Nicht nur mit Melromarc,\Nsondern mit allen Ländern der Welt.
+Dialogue: 0,0:20:20.74,0:20:24.24,Default,,0000,0000,0000,,Wir sind doch die vier heiligen Helden,\Ndie die Welt vor den Wellen retten, oder?
+Dialogue: 0,0:20:25.82,0:20:26.87,Default,,0000,0000,0000,,Du …
+Dialogue: 0,0:20:29.41,0:20:34.17,Default,,0000,0000,0000,,So ist es. Aber ich muss immer noch\Netwas wiedergutmachen.
+Dialogue: 0,0:20:34.17,0:20:37.75,Default,,0000,0000,0000,,Ich werde Ihnen besorgen,\Nwas immer Sie auch benötigen.
+Dialogue: 0,0:20:38.38,0:20:40.26,Default,,0000,0000,0000,,Ich werde darüber nachdenken.
+Dialogue: 0,0:20:40.26,0:20:43.51,Default,,0000,0000,0000,,Dann gehen wir einfach\Nzu dritt zur Zeremonie.
+Dialogue: 0,0:20:43.51,0:20:44.43,Default,,0000,0000,0000,,Ja.
+Dialogue: 0,0:20:43.51,0:20:44.43,Overlap,,0000,0000,0000,,Jo.
+Dialogue: 0,0:20:51.93,0:20:53.31,Default,,0000,0000,0000,,Danke für alles.
+Dialogue: 0,0:20:53.31,0:20:54.94,Default,,0000,0000,0000,,Komm doch auch mit, Melly.
+Dialogue: 0,0:20:54.94,0:20:58.40,Default,,0000,0000,0000,,Filo, das ist kein Wunschkonzert.
+Dialogue: 0,0:20:58.40,0:21:00.82,Default,,0000,0000,0000,,Danke, Raphtalia.
+Dialogue: 0,0:21:00.82,0:21:02.95,Default,,0000,0000,0000,,Ich werde dafür sorgen,\Ndass auch Demis
+Dialogue: 0,0:21:02.95,0:21:05.74,Default,,0000,0000,0000,,irgendwann ohne Sorgen\Nin Melromarc leben können.
+Dialogue: 0,0:21:05.74,0:21:09.12,Default,,0000,0000,0000,,Ja. Ich glaube,\Ndass du das auch schaffst, Melty.
+Dialogue: 0,0:21:10.20,0:21:13.08,Default,,0000,0000,0000,,Raphtalia, Filo! Kommt endlich,\Nsonst lass ich euch zurück!
+Dialogue: 0,0:21:13.08,0:21:14.33,Default,,0000,0000,0000,,Ja!
+Dialogue: 0,0:21:14.33,0:21:15.00,Default,,0000,0000,0000,,Wir sehen uns.
+Dialogue: 0,0:21:15.00,0:21:16.75,Default,,0000,0000,0000,,Bis dann, Melly.
+Dialogue: 0,0:21:17.92,0:21:22.01,Default,,0000,0000,0000,,Mensch, der blöde Naofumi.\NWarum muss er immer so kalt sein?
+Dialogue: 0,0:21:22.01,0:21:24.88,Default,,0000,0000,0000,,Und unhöflich!\NEr hätte sich bei Mutter bedanken müssen!
+Dialogue: 0,0:21:28.51,0:21:29.55,Default,,0000,0000,0000,,Mutter?
+Dialogue: 0,0:21:29.93,0:21:33.56,Default,,0000,0000,0000,,Wenn Herr Iwatani\Ndie Hinrichtung nicht gestoppt hätte,
+Dialogue: 0,0:21:33.56,0:21:37.77,Default,,0000,0000,0000,,wäre ich bereit gewesen, mein eigenes Leben\Nim Tausch für das der beiden zu opfern.
+Dialogue: 0,0:21:37.77,0:21:39.06,Default,,0000,0000,0000,,Was?
+Dialogue: 0,0:21:39.06,0:21:43.23,Default,,0000,0000,0000,,Her Iwatani hat wohl gespürt,\Ndass ich das vorhatte.
+Dialogue: 0,0:21:44.32,0:21:45.40,Default,,0000,0000,0000,,Naofumi!
+Dialogue: 0,0:21:50.83,0:21:54.87,Default,,0000,0000,0000,,Melty hat gar nichts zu dir gesagt,\NMeister Naofumi.
+Dialogue: 0,0:21:54.87,0:21:56.41,Default,,0000,0000,0000,,So läuft das manchmal.
+Dialogue: 0,0:21:56.83,0:22:00.13,Default,,0000,0000,0000,,Du hast ihr einfach keine Chance\Ndafür gegeben, Meister Naofumi.
+Dialogue: 0,0:22:00.13,0:22:01.38,Default,,0000,0000,0000,,Mir doch egal.
+Dialogue: 0,0:22:04.59,0:22:07.22,Default,,0000,0000,0000,,Unser Retter! Held des Schilds!
+Dialogue: 0,0:22:07.84,0:22:10.14,Default,,0000,0000,0000,,Meister Naofumi,\Ndiese Leute sind doch …
+Dialogue: 0,0:22:13.51,0:22:17.35,Default,,0000,0000,0000,,Ehre sei dem Helden des Schilds!\NPräsentiert die Schwerter!
+Dialogue: 0,0:22:21.31,0:22:22.65,Default,,0000,0000,0000,,Diese Kerle …
+Dialogue: 0,0:22:28.28,0:22:29.36,Default,,0000,0000,0000,,Haut rein!
+Dialogue: 0,0:22:30.20,0:22:31.24,Default,,0000,0000,0000,,Werter Held!
+Dialogue: 0,0:22:31.24,0:22:32.33,Default,,0000,0000,0000,,Passt auf euch auf.
+Dialogue: 0,0:22:32.33,0:22:33.95,Default,,0000,0000,0000,,Naofumi!
+Dialogue: 0,0:22:38.33,0:22:42.84,Default,,0000,0000,0000,,Naofumi! Danke!\NDanke, dass du mich heimgebracht hast!
+Dialogue: 0,0:22:42.84,0:22:47.51,Default,,0000,0000,0000,,Danke, dass du meinen Vater\Nund meine Schwester gerettet hast!
+Dialogue: 0,0:22:51.01,0:22:53.43,Default,,0000,0000,0000,,Jo. Wir sehen uns.
+Dialogue: 0,0:22:55.01,0:22:55.89,Default,,0000,0000,0000,,Ja.
+Dialogue: 0,0:22:58.98,0:23:02.27,Narrator,,0000,0000,0000,,Als ich das erste Mal dieses Tor passierte,\Nwaren all mein Geld, Vertrauen
+Dialogue: 0,0:23:02.27,0:23:06.23,Narrator,,0000,0000,0000,,und meine Ehre als Held verloren.
+Dialogue: 0,0:23:06.23,0:23:08.57,Narrator,,0000,0000,0000,,Weil ich zum Helden\Ndes Schilds geworden war.
+Dialogue: 0,0:23:09.03,0:23:13.78,Narrator,,0000,0000,0000,,Aber ich glaube nicht, dass ich das alles\Nzurückhabe oder zurückhaben will.
+Dialogue: 0,0:23:14.24,0:23:19.25,Narrator,,0000,0000,0000,,Weil ich der Held des Schilds geworden bin,\Nhabe ich viel wichtigere Dinge gewonnen.
+Dialogue: 0,0:23:21.79,0:23:26.38,Narrator,,0000,0000,0000,,Wo auch immer die Wellen erscheinen,\Nwerde ich mit meinen Freunden hingehen.
+Dialogue: 0,0:23:27.51,0:23:30.34,Narrator,,0000,0000,0000,,Weil es mir als einer\Nder vier heiligen Helden,
+Dialogue: 0,0:23:30.34,0:23:32.43,Narrator,,0000,0000,0000,,dem Held des Schilds,\Nso vorbestimmt ist.
+Dialogue: 0,0:23:36.31,0:23:40.23,Next,,0000,0000,0000,,{\fad(125,0)}Die Vier-Helden-Konferenz
+

@@ -1,0 +1,227 @@
+[Script Info]
+Title: [Erai-raws] Deutsch
+ScaledBorderAndShadow: yes
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial Bold,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Internal,Arial Bold Italic,23,&H00FFFFFF,&H000000FF,&H001E0200,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: TypePlaceholder,Arial,19,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,8,0010,0010,0020,1
+Style: ep_title(fad500;700/blur2),Georgia Bold,23,&H00FFFFFF,&H000000FF,&H00000000,&H00FFFFFF,0,0,0,0,90,100,0,0,1,1,0,9,0000,0040,0020,1
+Style: EpNext(fad375;0),Georgia,20,&H00FFFFFF,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,115,115,1,0,1,0,0,8,0000,0000,0212,1
+Style: Credits,Georgia,15,&H00A1C18A,&H000000FF,&H00000000,&H00FFFFFF,0,0,0,0,115,115,0,0,1,1,0,7,0040,0040,0020,1
+Style: Flashback,Arial,23,&H00F7ECEB,&H000000FF,&H004D0701,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:24.75,0:00:27.26,Default,Naofumi,0000,0000,0000,,Mist. Den Nächsten kann ich\Nnicht verhindern!
+Dialogue: 0,0:00:31.01,0:00:32.34,Default,Atla,0000,0000,0000,,Das lasse ich nicht zu!
+Dialogue: 0,0:00:38.27,0:00:39.10,Default,Fohl,0000,0000,0000,,Atla!
+Dialogue: 0,0:00:49.74,0:00:50.74,Default,Naofumi,0000,0000,0000,,Atla!
+Dialogue: 0,0:00:53.62,0:00:55.45,Default,Fohl,0000,0000,0000,,Atla!
+Dialogue: 0,0:00:55.45,0:00:56.99,Default,Raphtalia,0000,0000,0000,,Meister Naofumi!
+Dialogue: 0,0:01:07.46,0:01:08.59,Default,Naofumi,0000,0000,0000,,Atla …
+Dialogue: 0,0:01:16.85,0:01:26.19,TypePlaceholder,TITEL,0000,0000,0000,,{\fad(125,0)\fnGeorgia Bold\blur5\bord1\shad2\c&HFFFFFF&\t(250,700,\shad1\c&H653DE8&\bord0.5\blur1\3a&HFF&\4c&H000000&)\4a&H50&\fsp2\t(\fscx90\fscy90)\pos(320,40)}\h    T{\fs16}HE {\fs}R{\fs16}ISING OF THE\N{\fs30}\h                    S{\fs27}HIELD\N\h                        {\fs30}H{\fs27}ERO
+Dialogue: 0,0:02:41.02,0:02:45.31,ep_title(fad500;700/blur2),,0000,0000,0000,,{\blur2\fad(500,700)}Folge 9: Dämonendrache
+Dialogue: 0,0:02:46.90,0:02:48.90,Default,Eclair,0000,0000,0000,,Ihr könnt ja nicht schwimmen …
+Dialogue: 0,0:02:49.69,0:02:51.11,Default,Ren,0000,0000,0000,,Ist nicht meine Stärke.
+Dialogue: 0,0:02:52.99,0:02:55.24,Default,Sadeena,0000,0000,0000,,Tut mir leid, hat das wehgetan?
+Dialogue: 0,0:02:55.24,0:02:57.24,Default,Atla,0000,0000,0000,,Schon gut, das halte ich aus.
+Dialogue: 0,0:02:57.24,0:02:58.57,Default,Fohl,0000,0000,0000,,Aua!
+Dialogue: 0,0:02:58.57,0:03:00.99,Default,Melty,0000,0000,0000,,Jetzt stell dich nicht so an!
+Dialogue: 0,0:03:05.16,0:03:06.75,Default,Raphtalia,0000,0000,0000,,Meister Naofumi …
+Dialogue: 0,0:03:07.50,0:03:08.58,Default,Raphtalia,0000,0000,0000,,Wie steht es um Filo?
+Dialogue: 0,0:03:08.58,0:03:12.34,Default,Naofumi,0000,0000,0000,,Sie scheint am Leben zu sein,\Naber ihr Level sinkt immer weiter.
+Dialogue: 0,0:03:12.34,0:03:16.09,Default,Raphtalia,0000,0000,0000,,Soll heißen, dass Gaelion …\NNein, der Dämonendrache …
+Dialogue: 0,0:03:16.09,0:03:18.26,Default,Naofumi,0000,0000,0000,,Sieht ganz danach aus.
+Dialogue: 0,0:03:18.26,0:03:21.93,Default,Naofumi,0000,0000,0000,,Wenn es so weitergeht,\Nwird sie morgen früh ausgelöscht sein.
+Dialogue: 0,0:03:22.39,0:03:25.56,Internal,Naofumi,0000,0000,0000,,Am effektivsten ist derzeit\NAtlas Angriff,
+Dialogue: 0,0:03:25.56,0:03:28.06,Internal,Naofumi,0000,0000,0000,,der proportional zur\NVerteidigung ist, aber …
+Dialogue: 0,0:03:34.74,0:03:36.32,Default,Wyndia,0000,0000,0000,,Was machen die Verletzungen?
+Dialogue: 0,0:03:36.32,0:03:38.78,Default,Atla,0000,0000,0000,,Viel besser.
+Dialogue: 0,0:03:38.78,0:03:39.82,Default,Wyndia,0000,0000,0000,,Das freut mich.
+Dialogue: 0,0:03:40.24,0:03:44.04,Default,Atla,0000,0000,0000,,Ich habe eine Frage an dich, Wyndia.
+Dialogue: 0,0:03:44.04,0:03:44.79,Default,Wyndia,0000,0000,0000,,Was denn?
+Dialogue: 0,0:03:45.33,0:03:49.88,Default,Atla,0000,0000,0000,,Dieser Drache …\NIst das wirklich dein Vater?
+Dialogue: 0,0:03:52.13,0:03:55.17,Default,Wyndia,0000,0000,0000,,Ja, er ist mein Papa.
+Dialogue: 0,0:04:22.95,0:04:26.08,Flashback,Mann,0000,0000,0000,,Wirst du … sie beschützen?
+Dialogue: 0,0:04:34.13,0:04:38.97,Flashback,Mann,0000,0000,0000,,Bitte, der Name des Kindes\Nist Wyndia …
+Dialogue: 0,0:05:59.30,0:06:01.47,Flashback,Wyndia,0000,0000,0000,,Schmeckt echt gut, Papa!
+Dialogue: 0,0:06:10.72,0:06:12.43,Flashback,Wyndia,0000,0000,0000,,Nur die hier ist verkehrt herum …
+Dialogue: 0,0:06:16.36,0:06:19.61,Flashback,Wyndia,0000,0000,0000,,Papa! Was ist denn los? Beruhige dich!
+Dialogue: 0,0:06:20.07,0:06:23.32,Flashback,Wyndia,0000,0000,0000,,Papa! Papa!
+Dialogue: 0,0:06:23.99,0:06:25.78,Default,Wyndia,0000,0000,0000,,Genau! Die Schuppe!
+Dialogue: 0,0:06:27.24,0:06:29.16,Default,Wyndia,0000,0000,0000,,Die Drachenschuppe.
+Dialogue: 0,0:06:29.16,0:06:30.66,Default,Atla,0000,0000,0000,,Wyndia?
+Dialogue: 0,0:06:30.66,0:06:33.12,Default,Wyndia,0000,0000,0000,,Das muss ich dem Helden\Ndes Schildes sagen!
+Dialogue: 0,0:06:34.29,0:06:36.75,Default,Naofumi,0000,0000,0000,,Wir sind weit genug vom Dorf entfernt.
+Dialogue: 0,0:06:36.75,0:06:40.09,Default,Naofumi,0000,0000,0000,,Wir können den Drachen herauslocken\Nund von oben angreifen.
+Dialogue: 0,0:06:40.63,0:06:43.92,Default,Sadeena,0000,0000,0000,,Außerdem sind die\NDrachenadern hier stark.
+Dialogue: 0,0:06:43.92,0:06:46.22,Default,Sadeena,0000,0000,0000,,Also werden wir den Segen\Nder Erde haben.
+Dialogue: 0,0:06:46.22,0:06:50.85,Default,Ren,0000,0000,0000,,Wir wollen die Schlacht also hier austragen,\Naber wird er dabei mitspielen?
+Dialogue: 0,0:06:51.43,0:06:53.10,Default,Naofumi,0000,0000,0000,,Ich werde den Wrath Shield benutzen.
+Dialogue: 0,0:06:54.35,0:06:57.06,Default,Melty,0000,0000,0000,,Wir werden Filo auf jeden Fall retten!
+Dialogue: 0,0:06:57.40,0:07:00.27,Default,Sadeena,0000,0000,0000,,Da dies entschieden ist,\Nmüssen wir uns bereitmachen.
+Dialogue: 0,0:07:00.27,0:07:04.65,Default,Melty,0000,0000,0000,,Ich setze so viel magisches Wasser und\NStärkungsmittel ein, wie ich im Wald finde.
+Dialogue: 0,0:07:04.65,0:07:07.49,Default,Eclair,0000,0000,0000,,Wir müssen uns auch um unsere\NWaffen und Ausrüstung kümmern.
+Dialogue: 0,0:07:07.49,0:07:08.82,Default,Ren,0000,0000,0000,,Wie sieht der Plan aus?
+Dialogue: 0,0:07:08.82,0:07:10.16,Default,Naofumi,0000,0000,0000,,Was den betrifft …
+Dialogue: 0,0:07:10.16,0:07:12.16,Default,Wyndia,0000,0000,0000,,Held des Schildes!
+Dialogue: 0,0:07:15.37,0:07:19.59,Default,Wyndia,0000,0000,0000,,Hört alle zu! Ich kenne die\NSchwachstelle des Dämonendrachens!
+Dialogue: 0,0:07:23.30,0:07:24.51,Default,Naofumi,0000,0000,0000,,Eine umgekehrte Schuppe?
+Dialogue: 0,0:07:24.92,0:07:29.76,Default,Wyndia,0000,0000,0000,,Ja, eine Schuppe wächst\Nverkehrt herum auf seiner Brust.
+Dialogue: 0,0:07:29.76,0:07:33.14,Default,Wyndia,0000,0000,0000,,Ich glaube, das ist die Schwachstelle\Ndes Drachen …
+Dialogue: 0,0:07:33.14,0:07:35.85,Default,Ren,0000,0000,0000,,Aber was ist,\Nwenn er sich in die Luft flieht?
+Dialogue: 0,0:07:36.19,0:07:38.77,Default,Naofumi,0000,0000,0000,,Ich werde als Köder fungieren,\Num ihn auf den Boden zu locken.
+Dialogue: 0,0:07:38.77,0:07:41.90,Default,Naofumi,0000,0000,0000,,Könntet ihr in der Zwischenzeit\Ndie Bewegung des Drachens blockieren?
+Dialogue: 0,0:07:41.90,0:07:44.99,Default,Sadeena,0000,0000,0000,,Überlasst das mir, ich habe genau\Nden richtigen Kooperationszauber.
+Dialogue: 0,0:07:44.99,0:07:48.99,Default,Sadeena,0000,0000,0000,,Ich werde hierzu Meltys\Nund Wyndias Hilfe benötigen.
+Dialogue: 0,0:07:48.99,0:07:49.70,Default,Melty,0000,0000,0000,,Wie?
+Dialogue: 0,0:07:50.32,0:07:52.24,Default,Sadeena,0000,0000,0000,,Ich verlasse mich auf euch.
+Dialogue: 0,0:07:52.24,0:07:54.66,Default,Melty,0000,0000,0000,,Also gut. Packen wir’s an.
+Dialogue: 0,0:07:54.66,0:07:56.37,Default,Wyndia,0000,0000,0000,,Ich werde auch mein Bestes geben!
+Dialogue: 0,0:07:56.66,0:08:01.17,Default,Naofumi,0000,0000,0000,,Raphtalia und Eclair verringern mit propor-\Ntionalen Angriffen die Kraft des Drachen,
+Dialogue: 0,0:08:01.17,0:08:04.71,Default,Naofumi,0000,0000,0000,,während Ren und Sadeena zusammenarbeiten,\Num die umgekehrte Schuppe zu durchstoßen.
+Dialogue: 0,0:08:04.71,0:08:06.80,Default,Naofumi,0000,0000,0000,,Wir können nur auf diese Strategie bauen.
+Dialogue: 0,0:08:14.60,0:08:15.85,Default,Fohl,0000,0000,0000,,Ist das auch in Ordnung?
+Dialogue: 0,0:08:15.85,0:08:17.02,Default,Wyndia,0000,0000,0000,,Was?
+Dialogue: 0,0:08:17.02,0:08:21.65,Default,Fohl,0000,0000,0000,,Wir kämpfen ja nicht gegen irgendwen,\Nsondern gegen deinen Vater.
+Dialogue: 0,0:08:21.65,0:08:24.48,Default,Wyndia,0000,0000,0000,,Ja, aber das macht mir nichts aus.
+Dialogue: 0,0:08:25.23,0:08:30.16,Default,Wyndia,0000,0000,0000,,Ich bin hierher zurückgekommen,\Num mich von Vater zu verabschieden.
+Dialogue: 0,0:08:31.62,0:08:33.78,Default,Fohl,0000,0000,0000,,Wyndia, du bist so stark …
+Dialogue: 0,0:08:34.41,0:08:36.04,Default,Fohl,0000,0000,0000,,Dein Vater also?
+Dialogue: 0,0:08:36.66,0:08:39.50,Default,Sadeena,0000,0000,0000,,So tapfer und heldenhaft!
+Dialogue: 0,0:08:39.83,0:08:41.75,Default,Wyndia,0000,0000,0000,,Ausgerechnet jetzt betrinkst du dich?
+Dialogue: 0,0:08:41.75,0:08:43.88,Default,Sadeena,0000,0000,0000,,Gerade in solchen Zeiten\Nmuss man sich betrinken.
+Dialogue: 0,0:08:44.63,0:08:49.47,Default,Sadeena,0000,0000,0000,,Keine Sorge, ich werde euch beschützen.
+Dialogue: 0,0:08:50.34,0:08:53.51,Default,Sadeena,0000,0000,0000,,Weil ich euch total süß finde!
+Dialogue: 0,0:08:53.51,0:08:54.81,Default,Fohl,0000,0000,0000,,Du hast voll die Fahne!
+Dialogue: 0,0:08:54.81,0:08:57.02,Default,Wyndia,0000,0000,0000,,Kannst du so betrunken\Nnoch richtig kämpfen?
+Dialogue: 0,0:08:57.81,0:09:02.15,Default,Sadeena,0000,0000,0000,,Natürlich! Ich werde sogar noch stärker!
+Dialogue: 0,0:09:07.36,0:09:10.70,Default,Melty,0000,0000,0000,,Gib uns die Kraft, das Böse\Nzu besiegen, das vor uns liegt!
+Dialogue: 0,0:09:12.66,0:09:13.74,Default,Melty,0000,0000,0000,,Filo …
+Dialogue: 0,0:09:25.42,0:09:27.05,Default,Naofumi,0000,0000,0000,,Versteck dich mit Fohl und den anderen.
+Dialogue: 0,0:09:27.05,0:09:29.30,Default,Atla,0000,0000,0000,,Meister Naofumi, ich komme mit!
+Dialogue: 0,0:09:29.30,0:09:29.97,Default,Naofumi,0000,0000,0000,,Nein.
+Dialogue: 0,0:09:29.97,0:09:30.63,Default,Atla,0000,0000,0000,,Aber …!
+Dialogue: 0,0:09:30.63,0:09:35.30,Default,Naofumi,0000,0000,0000,,Deine Kraft ist unser letztes Mittel,\Nwenn sonst nichts funktioniert hat.
+Dialogue: 0,0:09:35.30,0:09:37.22,Default,Naofumi,0000,0000,0000,,Bleib bitte als\NTrumpfkarte zurück.
+Dialogue: 0,0:09:37.22,0:09:41.52,Default,Atla,0000,0000,0000,,Eine Trumpfkarte … Ja!\NIch werde nützlich sein!
+Dialogue: 0,0:09:41.52,0:09:42.85,Default,Atla,0000,0000,0000,,Bruderherz!
+Dialogue: 0,0:09:42.85,0:09:45.19,Default,Atla,0000,0000,0000,,Ich bin die Trumpfkarte, Bruderherz!
+Dialogue: 0,0:09:45.90,0:09:49.40,Internal,Naofumi,0000,0000,0000,,Wobei ich nicht mal weiß,\Nwas Atla mit ihrer Kraft ausrichten kann …
+Dialogue: 0,0:09:49.40,0:09:51.95,Internal,Naofumi,0000,0000,0000,,Ich kann mich nicht darauf verlassen,\Ndass sie uns rettet.
+Dialogue: 0,0:09:52.57,0:09:54.57,Internal,Naofumi,0000,0000,0000,,Vor Sonnenaufgang muss\Nalles entschieden sein.
+Dialogue: 0,0:09:54.95,0:09:56.58,Default,Naofumi,0000,0000,0000,,Lass uns gehen, Raph-chan.
+Dialogue: 0,0:09:58.70,0:10:01.50,Default,Naofumi,0000,0000,0000,,Komm! Wrath Shield!
+Dialogue: 0,0:10:16.39,0:10:26.81,TypePlaceholder,TITEL,0000,0000,0000,,{\fad(562,0)\fs-4\fnGeorgia Bold\blur0\bord1\3a&H30&\shad0\c&H210D8E&\3c&HFFFFFF&\pos(563.455,245.818)}T{\fs-3}HE {\fs+4}R{\fs-3}ISING OF THE\N{\fs+10}\hS{\fs-3}HIELD\h{\fs+5}H{\fs-3}ERO
+Dialogue: 0,0:10:32.69,0:10:33.53,Default,Naofumi,0000,0000,0000,,Bleib zurück!
+Dialogue: 0,0:10:34.70,0:10:35.86,Default,Naofumi,0000,0000,0000,,Es ist alles in Ordnung.
+Dialogue: 0,0:10:40.04,0:10:41.20,Default,Naofumi,0000,0000,0000,,Er ist gekommen.
+Dialogue: 0,0:10:44.92,0:10:48.38,Default,Sadeena; Wyndia; Melty,0000,0000,0000,,Drachenader.\NErhöre unseren Wunsch!
+Dialogue: 0,0:10:48.75,0:10:53.30,Default,Sadeena; Wyndia; Melty,0000,0000,0000,,Wir als Quelle deiner Macht befehlen dir,\Nentschlüssle die Naturgesetze
+Dialogue: 0,0:10:53.63,0:10:56.47,Default,Sadeena; Wyndia; Melty,0000,0000,0000,,und gib uns die Kraft, das Böse\Nzu besiegen, das vor uns liegt!
+Dialogue: 0,0:10:57.80,0:11:00.72,Default,Dämonendrache,0000,0000,0000,,Sei mein Opfer, Held des Schildes!
+Dialogue: 0,0:11:00.72,0:11:05.06,Default,Dämonendrache,0000,0000,0000,,Dann werde ich mich an denen rächen,
+Dialogue: 0,0:11:05.06,0:11:07.06,Default,Dämonendrache,0000,0000,0000,,die dich verfolgten!
+Dialogue: 0,0:11:07.06,0:11:09.06,Default,Naofumi,0000,0000,0000,,Bring mich nicht zum Lachen.
+Dialogue: 0,0:11:10.11,0:11:13.32,Default,Sadeena; Wyndia; Melty,0000,0000,0000,,Kooperationsmagie: Weltmeer!
+Dialogue: 0,0:11:27.58,0:11:28.96,Default,Sadeena,0000,0000,0000,,Zweischneidige Drachenklinge!
+Dialogue: 0,0:11:32.84,0:11:35.72,Default,Sadeena,0000,0000,0000,,Noch einmal! Orca-Angriff!
+Dialogue: 0,0:11:43.39,0:11:46.35,Default,Wyndia,0000,0000,0000,,Oh nein. Zu zweit schaffen wir das nicht.
+Dialogue: 0,0:11:46.35,0:11:49.77,Default,Melty,0000,0000,0000,,Jammern können wir später!\NWir machen es noch mal!
+Dialogue: 0,0:11:50.19,0:11:51.36,Default,Wyndia,0000,0000,0000,,Ja!
+Dialogue: 0,0:11:53.82,0:11:55.24,Default,Naofumi,0000,0000,0000,,Eclair! Jetzt!
+Dialogue: 0,0:11:56.49,0:11:58.11,Default,Eclair,0000,0000,0000,,Mehrschichtiger Vernichtungsschlag!
+Dialogue: 0,0:11:58.32,0:12:01.28,Internal,Naofumi,0000,0000,0000,,Erhöht man die Verteidigung,\Nerhält man einen proportionalen Angriff.
+Dialogue: 0,0:12:01.28,0:12:04.41,Internal,Naofumi,0000,0000,0000,,Senkt man die Verteidigung, ergibt das\Neinen Angriff mit hoher Intensität …
+Dialogue: 0,0:12:06.33,0:12:07.58,Default,Naofumi,0000,0000,0000,,Wir können es schaffen!
+Dialogue: 0,0:12:09.33,0:12:10.38,Default,Naofumi,0000,0000,0000,,Meteorschild!
+Dialogue: 0,0:12:22.55,0:12:23.64,Default,Naofumi,0000,0000,0000,,Raphtalia!
+Dialogue: 0,0:12:25.64,0:12:27.31,Default,Raphtalia,0000,0000,0000,,Seelenschwert: Verteidigungsbrecher!
+Dialogue: 0,0:12:51.96,0:12:54.17,Default,Raphtalia,0000,0000,0000,,Meister Naofumi …
+Dialogue: 0,0:13:00.93,0:13:06.68,Default,Dämonendrache,0000,0000,0000,,Held des Schildes, lass deine Torheit\Nin deinen Körper eingraviert sein!
+Dialogue: 0,0:13:14.61,0:13:18.53,Default,Melty; Wyndia,0000,0000,0000,,Verflucht ist die Erde, durch die\Neine verfluchte Drachenader fließt …
+Dialogue: 0,0:13:23.99,0:13:24.91,Default,Atla,0000,0000,0000,,Noch nicht.
+Dialogue: 0,0:13:25.37,0:13:27.87,Default,Atla,0000,0000,0000,,Mehr, mehr …
+Dialogue: 0,0:13:29.75,0:13:31.79,Flashback,Fohl,0000,0000,0000,,Was, wenn …
+Dialogue: 0,0:13:32.83,0:13:35.09,Flashback,Fohl,0000,0000,0000,,dieser Plan fehlschlägt …?
+Dialogue: 0,0:13:35.38,0:13:39.46,Flashback,Atla,0000,0000,0000,,Wenn es Naofumis Befehl ist, haben wir\Nunter seinem Kommando die Pflicht,
+Dialogue: 0,0:13:39.46,0:13:43.64,Flashback,Atla,0000,0000,0000,,ihn auszuführen, auch wenn wir\Ndabei unser Leben riskieren.
+Dialogue: 0,0:13:43.64,0:13:44.76,Flashback,Fohl,0000,0000,0000,,Atla …
+Dialogue: 0,0:13:53.81,0:13:54.73,Internal,Atla,0000,0000,0000,,Eine Mauer …?!
+Dialogue: 0,0:13:57.77,0:13:59.15,Internal,Atla,0000,0000,0000,,Ich komme nicht durch!
+Dialogue: 0,0:14:05.87,0:14:07.33,Default,Atla,0000,0000,0000,,Bruderherz!
+Dialogue: 0,0:14:12.16,0:14:13.21,Default,Fohl,0000,0000,0000,,Atla!
+Dialogue: 0,0:14:13.58,0:14:15.38,Default,Atla,0000,0000,0000,,Bruder, bitte …!
+Dialogue: 0,0:14:17.21,0:14:20.30,Default,Fohl,0000,0000,0000,,Verdammte Scheiße!
+Dialogue: 0,0:14:30.89,0:14:33.06,Internal,Atla,0000,0000,0000,,Das ist der letzte Angriff …
+Dialogue: 0,0:14:33.56,0:14:37.69,Internal,Atla,0000,0000,0000,,Selbst wenn mein Körper zugrunde geht,\Nwerde ich alle Hindernisse
+Dialogue: 0,0:14:37.69,0:14:39.40,Internal,Atla,0000,0000,0000,,für Meister Naofumi beseitigen!
+Dialogue: 0,0:14:40.86,0:14:42.40,Default,Atla,0000,0000,0000,,Denn ich bin …
+Dialogue: 0,0:14:51.58,0:14:56.79,Default,Atla,0000,0000,0000,,Meister Naofumis Schild!
+Dialogue: 0,0:15:16.81,0:15:18.19,Default,Naofumi,0000,0000,0000,,Gut gemacht.
+Dialogue: 0,0:15:19.11,0:15:20.02,Default,Atla,0000,0000,0000,,Danke …
+Dialogue: 0,0:15:25.78,0:15:27.16,Default,Ren,0000,0000,0000,,Da!
+Dialogue: 0,0:15:41.21,0:15:42.46,Default,Raphtalia; Melty,0000,0000,0000,,Filo!
+Dialogue: 0,0:15:42.46,0:15:44.13,Default,Wyndia,0000,0000,0000,,Gaelion!
+Dialogue: 0,0:15:44.59,0:15:45.76,Default,Raphtalia,0000,0000,0000,,Filo!
+Dialogue: 0,0:15:45.76,0:15:49.34,Default,Melty,0000,0000,0000,,Filo, wach auf! Bitte …
+Dialogue: 0,0:15:52.72,0:15:56.27,Default,Filo,0000,0000,0000,,Mel … Raphtalia …
+Dialogue: 0,0:15:56.73,0:15:57.89,Default,Raphtalia,0000,0000,0000,,Filo!
+Dialogue: 0,0:15:57.89,0:15:59.73,Default,Melty,0000,0000,0000,,Ein Glück. Dir geht es gut!
+Dialogue: 0,0:16:00.06,0:16:01.61,Default,Wyndia,0000,0000,0000,,Gaelion!
+Dialogue: 0,0:16:36.35,0:16:39.10,Flashback,Wyndia,0000,0000,0000,,Los, Papa!
+Dialogue: 0,0:16:44.15,0:16:46.86,Flashback,Wyndia,0000,0000,0000,,Gute Nacht, Papa.
+Dialogue: 0,0:16:49.07,0:16:53.28,Default,Wyndia,0000,0000,0000,,Ich bin froh,\Ndass ich deine Tochter bin.
+Dialogue: 0,0:17:06.34,0:17:13.05,Default,Sadeena; Wyndia; Melty,0000,0000,0000,,Verfluchte Erde, Gedanken wie klare Ströme,\Ndie Hass und Groll wegschwemmen
+Dialogue: 0,0:17:13.05,0:17:16.06,Default,Sadeena; Wyndia; Melty,0000,0000,0000,,und den Wunsch wecken,\Ndie Welt zu retten.
+Dialogue: 0,0:17:16.60,0:17:19.77,Default,Sadeena; Wyndia; Melty,0000,0000,0000,,Drachenader, hiermit wünschen\Nwir uns ein Wunder!
+Dialogue: 0,0:17:20.06,0:17:22.69,Default,Sadeena; Wyndia; Melty,0000,0000,0000,,Erase Aqua Splash!
+Dialogue: 0,0:18:00.77,0:18:02.35,Default,Raphtalia,0000,0000,0000,,Du wirst nicht entkommen!
+Dialogue: 0,0:18:02.35,0:18:05.94,Default,Naofumi,0000,0000,0000,,Erst Shield! Second Shield! Dritt Shield!
+Dialogue: 0,0:18:10.40,0:18:12.74,Default,Raphtalia,0000,0000,0000,,Augenblickliche Klinge: Nebellinie!
+Dialogue: 0,0:18:28.92,0:18:31.21,Default,Fohl,0000,0000,0000,,Ist es vorbei?
+Dialogue: 0,0:18:32.09,0:18:33.17,Default,Naofumi,0000,0000,0000,,Ja.
+Dialogue: 0,0:18:42.10,0:18:43.52,Default,Raphtalia,0000,0000,0000,,Meister Naofumi!
+Dialogue: 0,0:18:48.86,0:18:52.90,Default,Dämonendrache,0000,0000,0000,,Wut ist immer in deinem Herzen.
+Dialogue: 0,0:19:16.26,0:19:20.93,Default,Dorfvorsteher,0000,0000,0000,,Wir sind so froh, dass Ihr,\Nder Held des Schildes, gekommen seid.
+Dialogue: 0,0:19:20.93,0:19:24.89,Default,Dorfvorsteher,0000,0000,0000,,Das Dorf hat wegen des Helden des Schwertes\Nschrecklichen Schaden erlitten.
+Dialogue: 0,0:19:25.23,0:19:27.02,Default,Naofumi,0000,0000,0000,,Gebt Ren nicht die Schuld.
+Dialogue: 0,0:19:28.19,0:19:29.55,Default,Naofumi,0000,0000,0000,,Sondern euch selbst,
+Dialogue: 0,0:19:29.55,0:19:33.19,Default,Naofumi,0000,0000,0000,,weil ihr Ren benutzt habt,\Num an den Schatz des Drachen zu kommen.
+Dialogue: 0,0:19:33.19,0:19:34.94,Default,Naofumi,0000,0000,0000,,Ihr habt’s nicht anders verdient.
+Dialogue: 0,0:19:46.54,0:19:47.79,Default,Ren,0000,0000,0000,,Es tut mir leid.
+Dialogue: 0,0:19:49.00,0:19:52.50,Default,Ren,0000,0000,0000,,Ich habe etwas getan,\Ndas ich nicht rückgängig machen kann.
+Dialogue: 0,0:19:53.84,0:19:55.22,Default,Wyndia,0000,0000,0000,,Ich wusste es …
+Dialogue: 0,0:19:56.72,0:20:01.01,Default,Wyndia,0000,0000,0000,,Der Held des Schwertes wurde\Nvon den Dorfbewohnern benutzt.
+Dialogue: 0,0:20:01.01,0:20:03.35,Default,Wyndia,0000,0000,0000,,Aber ich konnte dir\Ntrotzdem nicht verzeihen.
+Dialogue: 0,0:20:09.90,0:20:10.86,Default,Wyndia,0000,0000,0000,,Danke!
+Dialogue: 0,0:20:13.32,0:20:15.78,Default,Wyndia,0000,0000,0000,,Dass du mir zweimal\Ndas Leben gerettet hast.
+Dialogue: 0,0:20:23.95,0:20:28.67,Internal,Gaelion (Papa),0000,0000,0000,,Es ist schön, meine Tochter aufwachsen\Nzu sehen, Held des Schildes.
+Dialogue: 0,0:20:28.67,0:20:31.38,Default,Naofumi,0000,0000,0000,,Was? Diese Stimme …\NDas kann nicht sein!
+Dialogue: 0,0:20:31.88,0:20:36.55,Internal,Gaelion (Papa),0000,0000,0000,,Offenbar hat dieser Körper mich aufgenommen\Nund bewahrt mich nun vor dem Erlöschen.
+Dialogue: 0,0:20:37.59,0:20:39.76,Default,Naofumi,0000,0000,0000,,Willst du sie wirklich\Nnicht ansprechen?
+Dialogue: 0,0:20:40.39,0:20:43.51,Internal,Gaelion (Papa),0000,0000,0000,,Wyndia will meinen Tod bewältigen.
+Dialogue: 0,0:20:43.93,0:20:47.23,Internal,Gaelion (Papa),0000,0000,0000,,Bitte behalte das für dich,\Num meiner Tochter willen.
+Dialogue: 0,0:20:47.89,0:20:48.94,Default,Naofumi,0000,0000,0000,,Gut.
+Dialogue: 0,0:20:53.06,0:20:55.90,Default,Filo,0000,0000,0000,,Gib mir die Erfahrung zurück,\Ndie du mir gestohlen hast!
+Dialogue: 0,0:20:59.78,0:21:03.20,Default,Filo,0000,0000,0000,,Gib sie mir zurück,\Ngib sie mir zurück, gib sie mir zurück!
+Dialogue: 0,0:21:03.99,0:21:08.41,Internal,Naofumi,0000,0000,0000,,Filos Fluch ist aufgehoben. Weil er vom\NDämonendrachen absorbiert wurde?
+Dialogue: 0,0:21:11.08,0:21:13.88,Internal,Naofumi,0000,0000,0000,,Ende gut, alles gut …
+Dialogue: 0,0:21:25.47,0:21:26.68,Default,Wyndia,0000,0000,0000,,Ich will auch!
+Dialogue: 0,0:21:39.44,0:21:41.45,Default,Filo,0000,0000,0000,,Wartet!
+Dialogue: 0,0:21:41.99,0:21:46.08,Default,Filo,0000,0000,0000,,Wenn der Meister auf jemandem reitet,\Ndann auf mir!
+Dialogue: 0,0:21:49.12,0:21:54.13,Default,,0000,0000,0000,,Gaelion … Werde ein großartiger Drache\Nwie mein Vater!
+Dialogue: 0,0:22:05.05,0:22:12.27,Credits,CREDITS,0000,0000,0000,,{\blur2\fad(450,450)}Übersetzung: Michael Ebersberger\NSpotting: Michael Gohl
+Dialogue: 0,0:22:12.56,0:22:19.78,Credits,CREDITS,0000,0000,0000,,{\blur2\fad(450,450)}Revision & Typeset: Mia Herkt\NQualitätskontrolle: Jacqueline Philippi
+Dialogue: 0,0:22:20.07,0:22:23.53,Credits,CREDITS,0000,0000,0000,,{\blur2\fad(450,450)}Projektleitung: Tobias Philippi
+Dialogue: 0,0:23:36.27,0:23:40.31,EpNext(fad375;0),,0000,0000,0000,,{\fad(375,0)}Perfect Hide Justice
+

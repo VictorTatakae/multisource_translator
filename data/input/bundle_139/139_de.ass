@@ -1,0 +1,353 @@
+[Script Info]
+Title: Deutsch
+Original Script: cr_de  [http://www.crunchyroll.com/user/cr_de]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Internal,Arial,23,&H00FFFFFF,&H000000FF,&H001E0200,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Top,Arial,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0000,0000,0020,1
+Style: Top Internal,Arial,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,8,0000,0000,0020,1
+Style: Overlap,Arial,23,&H00F3EDE3,&H000000FF,&H00362B17,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Overlap Internal,Arial,23,&H00F3EDE3,&H000000FF,&H00362B17,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Overlap Top,Arial,23,&H00F3EDE3,&H000000FF,&H00362B17,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0000,0000,0020,0
+Style: Flashback,Arial,23,&H00F7ECEB,&H000000FF,&H004D0701,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Flashback Internal,Arial,23,&H00F7ECEB,&H000000FF,&H004D0701,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: Flashback Top,Arial,23,&H00F7ECEB,&H000000FF,&H004D0701,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0000,0000,0020,0
+Style: Narrator,Arial,23,&H00F2F2F9,&H000000FF,&H00000050,&H00000050,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: TypePlaceholder,Verdana,19,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,8,0010,0010,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:03.85,TypePlaceholder,Type,0000,0000,0000,,{\fs15\an9\c&HFFFFFF&\pos(540,41)}Das Grab des gefallenen Königs\Nin den Nördlichen Ländern
+Dialogue: 0,0:00:06.50,0:00:09.69,Default,Sense,0000,0000,0000,,Achtzehn Teilnehmer haben\Ndie erste Prüfungsphase bestanden.
+Dialogue: 0,0:00:09.69,0:00:13.20,TypePlaceholder,Type,0000,0000,0000,,{\fs15\an2\c&HFFFFFF&\bord1\blur2\3a&HCD&\3c&H000000&\pos(333,280)}Leiterin der zweiten Prüfung\NSense – Magierin des ersten Ranges
+Dialogue: 0,0:00:10.31,0:00:13.20,Default,Sense,0000,0000,0000,,Zunächst einmal möchte ich\Neuch zum Bestehen gratulieren.
+Dialogue: 0,0:00:14.13,0:00:17.26,Default,Sense,0000,0000,0000,,Mir ist zu Ohren gekommen,\Ndass über meine Prüfungen
+Dialogue: 0,0:00:17.26,0:00:21.95,Default,Sense,0000,0000,0000,,basierend auf den bisherigen Ergebnissen\Ndiverse Gerüchte im Umlauf gekommen sind.
+Dialogue: 0,0:00:23.93,0:00:27.84,Default,Sense,0000,0000,0000,,Einige von euch werden wohl\Ndiese Gerüchte gehört haben.
+Dialogue: 0,0:00:27.84,0:00:30.26,Default,Sense,0000,0000,0000,,Aber ihr braucht deswegen\Nnicht zu verzagen.
+Dialogue: 0,0:00:30.96,0:00:33.26,Default,Sense,0000,0000,0000,,Die Prüfung ist überaus simpel.
+Dialogue: 0,0:00:33.91,0:00:38.45,Default,Sense,0000,0000,0000,,Wer Magier des ersten Ranges werden will,\Nmuss alle Schwierigkeiten überwinden können.
+Dialogue: 0,0:00:40.09,0:00:44.12,Default,Sense,0000,0000,0000,,Ich werde euch nun den Inhalt\Nder zweiten Prüfung erklären.
+Dialogue: 0,0:00:54.23,0:01:02.70,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}So wie der Wind kommst du\Nin der Abenddämmerung zur Ruhe.
+Dialogue: 0,0:01:02.70,0:01:08.75,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}Woran magst du wohl denken?
+Dialogue: 0,0:01:08.75,0:01:13.58,TypePlaceholder,SIGN,0000,0000,0000,,{\fnGeorgia\fsp1\fs25\fad(925,0)\c&HFFF871&\blur2\t(0,900,\blur0)\pos(320,270)}Na{\t(4720,4720,\alpha&HFF&}ch dem En{\t(4600,4600,\alpha&HFF&}de {\t(4350,4350,\alpha&HFF&}de{\t(4220,4220,\alpha&HFF&}r R{\t(4100,4100,\alpha&HFF&}eise
+Dialogue: 0,0:01:13.08,0:01:21.59,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}Bei geöffneten Augenlidern\Nwirken deine Augen wie aus Glas.
+Dialogue: 0,0:01:21.59,0:01:28.47,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}Es roch ein klein wenig\Nnach dem aufklarenden Himmel.
+Dialogue: 0,0:01:34.27,0:01:39.44,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}Es ist klar und scheint.\NO Blumen, erblüht!
+Dialogue: 0,0:01:39.44,0:01:43.66,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}Sie blühen, weil der Himmel aufgeklärt ist.
+Dialogue: 0,0:01:43.66,0:01:48.08,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}Wenn es aufhört zu regnen,\Nwerden selbst die Tropfen
+Dialogue: 0,0:01:48.08,0:01:53.08,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}erstrahlen und dich schmücken.
+Dialogue: 0,0:01:53.08,0:01:58.46,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}O Geräusche in meiner Brust, werdet still.
+Dialogue: 0,0:01:58.46,0:02:02.42,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}Wir sind der klärende Frühlingswind.
+Dialogue: 0,0:02:02.42,0:02:06.85,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}Geh über jene Wolken hinaus.
+Dialogue: 0,0:02:06.85,0:02:11.60,Default,OP,0000,0000,0000,,{\fnTrebuchet MS\b0\bord3\c&HD08B29&\3c&HFAFAFA&}Ganz weit, bis ganz weit weg.
+Dialogue: 0,0:02:14.98,0:02:17.99,TypePlaceholder,Type,0000,0000,0000,,{\fnGeorgia\an3\c&HFFFFFF&\pos(560,280)}Episode 23   Eroberung des Labyrinths
+Dialogue: 0,0:02:19.25,0:02:21.87,Default,Sense,0000,0000,0000,,Bei der zweiten Prüfung\Nmüsst ihr in ein Labyrinth.
+Dialogue: 0,0:02:22.36,0:02:26.26,Default,Sense,0000,0000,0000,,Ihr werdet das Grab des\Ngefallenen Königs durchforsten.
+Dialogue: 0,0:02:27.84,0:02:30.08,Default,Sense,0000,0000,0000,,Es gibt nur eine Bedingung fürs Bestehen.
+Dialogue: 0,0:02:30.59,0:02:33.95,Default,Sense,0000,0000,0000,,Ihr müsst die unterste Ebene vom\NGrab des gefallenen Königs erreichen.
+Dialogue: 0,0:02:35.41,0:02:37.47,Default,Sense,0000,0000,0000,,Ich bin nämlich eine Pazifistin …
+Dialogue: 0,0:02:37.83,0:02:39.73,Default,Sense,0000,0000,0000,,und mag keine Kämpfe.
+Dialogue: 0,0:02:39.73,0:02:43.51,Default,Sense,0000,0000,0000,,Deshalb werden alle bestehen,\Ndie die unterste Ebene erreichen.
+Dialogue: 0,0:02:43.80,0:02:44.70,Default,Blei,0000,0000,0000,,Warten Sie mal.
+Dialogue: 0,0:02:45.78,0:02:48.81,Default,Blei,0000,0000,0000,,Viele Abenteurer sind aus dem Grab\Nnicht wieder zurückgekehrt.
+Dialogue: 0,0:02:48.81,0:02:50.27,Default,Blei,0000,0000,0000,,Es ist also nicht erschlossen.
+Dialogue: 0,0:02:50.59,0:02:53.24,Default,Blei,0000,0000,0000,,Wollen Sie wieder\Nniemanden bestehen lassen?
+Dialogue: 0,0:02:53.24,0:02:54.52,Default,Sense,0000,0000,0000,,Was soll die Frage?
+Dialogue: 0,0:02:54.81,0:02:55.51,Default,Blei,0000,0000,0000,,Hä?
+Dialogue: 0,0:02:55.89,0:02:59.40,Default,Sense,0000,0000,0000,,Ihr strebt den höchsten\NRang als Magier an.
+Dialogue: 0,0:03:00.42,0:03:03.81,Default,Sense,0000,0000,0000,,Als solche müsst ihr das Unmögliche\Nmöglich machen können.
+Dialogue: 0,0:03:04.33,0:03:06.92,Default,Sense,0000,0000,0000,,Ihr müsst euch durchkämpfen,\Negal ob es unerschlossen ist
+Dialogue: 0,0:03:06.92,0:03:09.26,Default,Sense,0000,0000,0000,,oder noch nie von\Njemandem betreten wurde.
+Dialogue: 0,0:03:10.49,0:03:15.34,Default,Methode,0000,0000,0000,,Wie sollen wir beweisen, dass wir\Ndie unterste Ebene erreicht haben?
+Dialogue: 0,0:03:15.34,0:03:18.01,Default,Methode,0000,0000,0000,,Müssen wir einen Schatz\Noder so zurückbringen?
+Dialogue: 0,0:03:18.57,0:03:20.97,Default,Sense,0000,0000,0000,,Ihr braucht es nicht zu beweisen.
+Dialogue: 0,0:03:20.97,0:03:23.64,Default,Sense,0000,0000,0000,,Ich werde nämlich\Nmit euch mitkommen.
+Dialogue: 0,0:03:24.03,0:03:27.51,Default,Sense,0000,0000,0000,,Selbstverständlich werde\Nich euch nicht helfen.
+Dialogue: 0,0:03:28.25,0:03:29.63,Default,Sense,0000,0000,0000,,Außerdem
+Dialogue: 0,0:03:29.63,0:03:32.65,Default,Sense,0000,0000,0000,,möchte ich euch allen\Nso eine Glasflasche mitgeben.
+Dialogue: 0,0:03:34.25,0:03:37.02,Default,Sense,0000,0000,0000,,Sie wurde von Lernen entworfen,\Neinem Magier des ersten Ranges.
+Dialogue: 0,0:03:37.41,0:03:39.18,Default,Sense,0000,0000,0000,,Da drin ist ein Fluchtgolem.
+Dialogue: 0,0:03:40.36,0:03:42.97,Default,Sense,0000,0000,0000,,Wenn ihr die Flasche zerbrecht,\Nerscheint der Golem
+Dialogue: 0,0:03:42.97,0:03:45.50,Default,Sense,0000,0000,0000,,und trägt euch aus\Ndem Labyrinth heraus.
+Dialogue: 0,0:03:46.45,0:03:49.58,Default,Sense,0000,0000,0000,,Das befindet sich noch in der Testphase,\Nsollte aber sicher sein.
+Dialogue: 0,0:03:49.89,0:03:52.34,Default,Sense,0000,0000,0000,,Auch wenn ihr bei Benutzung durchfallt,
+Dialogue: 0,0:03:52.34,0:03:56.68,Default,Sense,0000,0000,0000,,benutzt ihn ohne zu zögern, falls ihr schwer\Nverletzt seid und nicht weitermachen könnt.
+Dialogue: 0,0:03:57.15,0:04:00.83,Default,Sense,0000,0000,0000,,Ich kann es nicht erlauben,\Ndass vielversprechende Magier sterben.
+Dialogue: 0,0:04:02.01,0:04:06.66,Default,Sense,0000,0000,0000,,Übrigens wird die Flasche morgen\Nbei Tagesanbruch automatisch zerbrechen.
+Dialogue: 0,0:04:07.61,0:04:10.47,Default,Sense,0000,0000,0000,,Das ist also euer Zeitlimit.
+Dialogue: 0,0:04:12.56,0:04:14.59,Default,Sense,0000,0000,0000,,Damit beginnt die zweite Prüfung.
+Dialogue: 0,0:04:36.10,0:04:38.29,Default,Richter,0000,0000,0000,,Es gibt mehrere Eingänge.
+Dialogue: 0,0:04:38.29,0:04:41.51,Default,Denken,0000,0000,0000,,Das Grab scheint aus der Zeit\Nder Landeseinigung zu stammen.
+Dialogue: 0,0:04:42.03,0:04:45.79,Default,Denken,0000,0000,0000,,Zu jener Zeit hatten\NLabyrinthe viele Eingänge,
+Dialogue: 0,0:04:45.79,0:04:48.58,Default,Denken,0000,0000,0000,,aber alle führten zur untersten Ebene.
+Dialogue: 0,0:04:48.58,0:04:53.77,Default,Denken,0000,0000,0000,,Wenn wir also die Eingänge untersuchen,\Nsollten wir den Aufbau teils verstehen können.
+Dialogue: 0,0:04:54.52,0:04:56.27,Default,Denken,0000,0000,0000,,Wenn wir uns aufteilen und …
+Dialogue: 0,0:04:56.27,0:04:59.02,Default,Ton,0000,0000,0000,,Warum redest du so,\Nals ob wir zusammenarbeiten würden?
+Dialogue: 0,0:05:04.67,0:05:08.03,Default,Denken,0000,0000,0000,,Bei dieser Prüfung brauchen wir\Nnicht gegeneinander zu kämpfen.
+Dialogue: 0,0:05:08.03,0:05:11.29,Default,Denken,0000,0000,0000,,Darum wäre es besser,\Nwenn wir zusammenarbeiten würden.
+Dialogue: 0,0:05:11.93,0:05:13.54,Default,Ton,0000,0000,0000,,Das ist ausgeschlossen.
+Dialogue: 0,0:05:15.65,0:05:20.04,Default,Ton,0000,0000,0000,,Anders als bei der ersten Prüfung müssen\Nunsere Kameraden nicht überleben.
+Dialogue: 0,0:05:20.43,0:05:23.55,Default,Ton,0000,0000,0000,,Selbst wenn man sich zusammenschließt,\Nmuss man sich nicht helfen.
+Dialogue: 0,0:05:24.25,0:05:27.52,Default,Ton,0000,0000,0000,,Deshalb besteht die Gefahr,\Ndass man im Notfall geopfert wird.
+Dialogue: 0,0:05:29.08,0:05:32.43,Default,Ton,0000,0000,0000,,Außerdem scheinst du dich\Nmit Labyrinthen sehr gut auszukennen.
+Dialogue: 0,0:05:33.57,0:05:35.23,Default,Ton,0000,0000,0000,,Ich gehe alleine.
+Dialogue: 0,0:05:48.74,0:05:52.26,Default,Wirbel,0000,0000,0000,,Tja, wir alle tragen eine Last\Nvon der ersten Prüfung.
+Dialogue: 0,0:05:52.26,0:05:55.93,Default,Wirbel,0000,0000,0000,,Ich zumindest kann nicht\Nmit Fremden zusammenarbeiten.
+Dialogue: 0,0:05:59.25,0:06:00.31,Default,Wirbel,0000,0000,0000,,Gehen wir.
+Dialogue: 0,0:06:02.05,0:06:04.53,Default,Ehre,0000,0000,0000,,Hey … Warte doch!
+Dialogue: 0,0:06:08.21,0:06:09.47,Default,Denken,0000,0000,0000,,Diese Narren.
+Dialogue: 0,0:06:10.13,0:06:13.68,Default,Denken,0000,0000,0000,,Wieso sehen sie nicht ein,\Ndass es besser wäre zusammenzuarbeiten?
+Dialogue: 0,0:06:14.57,0:06:15.93,Default,Frieren,0000,0000,0000,,Lass uns gehen, Fern.
+Dialogue: 0,0:06:16.73,0:06:18.56,Default,Fern,0000,0000,0000,,Bist du dir sicher, Frieren?
+Dialogue: 0,0:06:19.19,0:06:21.32,Default,Frieren,0000,0000,0000,,Mit der Zusammenarbeit wird das nichts.
+Dialogue: 0,0:06:21.32,0:06:23.19,Default,Frieren,0000,0000,0000,,Da wird sich nichts mehr ergeben.
+Dialogue: 0,0:06:28.54,0:06:29.95,Default,Sense,0000,0000,0000,,Hm …
+Dialogue: 0,0:06:31.24,0:06:34.09,Default,Sense,0000,0000,0000,,Dann werde ich euch folgen.
+Dialogue: 0,0:06:35.18,0:06:39.58,Default,Sense,0000,0000,0000,,Mit euch werde ich vermutlich am sichersten\Nin die unterste Ebene kommen.
+Dialogue: 0,0:06:40.25,0:06:42.01,Default,Frieren,0000,0000,0000,,Steh uns aber nicht im Weg.
+Dialogue: 0,0:06:42.92,0:06:46.00,Default,Sense,0000,0000,0000,,Ich werde euch weder stören noch helfen.
+Dialogue: 0,0:06:53.67,0:06:56.35,Default,Frieren,0000,0000,0000,,Das ist die sicherste Route.
+Dialogue: 0,0:06:58.72,0:07:01.55,Default,Frieren,0000,0000,0000,,Lasst uns vorsichtig vorgehen\Nund dabei den Weg kartieren.
+Dialogue: 0,0:07:14.11,0:07:15.37,Default,Frieren,0000,0000,0000,,Pass auf.
+Dialogue: 0,0:07:16.02,0:07:17.54,Default,Frieren,0000,0000,0000,,An der Stelle ist eine Falle.
+Dialogue: 0,0:07:23.88,0:07:27.05,Default,Fern,0000,0000,0000,,Du kennst dich wirklich gut\Nmit Labyrinthen aus.
+Dialogue: 0,0:07:27.33,0:07:30.27,Default,Frieren,0000,0000,0000,,Dabei war das nicht immer so.
+Dialogue: 0,0:07:31.61,0:07:34.01,Default,Frieren,0000,0000,0000,,Himmel hat Labyrinthe geliebt.
+Dialogue: 0,0:07:34.80,0:07:38.18,Default,Frieren,0000,0000,0000,,Wir haben viele Labyrinthe erforscht,\Num Monster zu besiegen.
+Dialogue: 0,0:07:39.43,0:07:42.56,Default,Fern,0000,0000,0000,,Was meinst du damit,\Ndass er Labyrinthe geliebt hat?
+Dialogue: 0,0:07:43.23,0:07:45.06,Default,Frieren,0000,0000,0000,,Ich meinte das wortwörtlich.
+Dialogue: 0,0:07:45.60,0:07:47.82,Default,Frieren,0000,0000,0000,,Er fand sie richtig aufregend.
+Dialogue: 0,0:07:48.20,0:07:50.18,Default,Frieren,0000,0000,0000,,Das ergibt keinen Sinn, oder?
+Dialogue: 0,0:07:53.82,0:07:56.83,Flashback,Eisen,0000,0000,0000,,Diese Treppen führen\Nzur nächsten Ebene.
+Dialogue: 0,0:07:58.59,0:08:01.72,Flashback,Himmel,0000,0000,0000,,Du hast recht.\NDas war also der falsche Weg.
+Dialogue: 0,0:08:02.36,0:08:04.69,Flashback,Himmel,0000,0000,0000,,Kehren wir zur letzten\NWeggabelung zurück.
+Dialogue: 0,0:08:04.69,0:08:06.25,Flashback,Heiter,0000,0000,0000,,Ja, machen wir das.
+Dialogue: 0,0:08:07.09,0:08:12.05,Flashback,Eisen,0000,0000,0000,,Warum? Unser Ziel ist das Monster\Nauf der untersten Ebene.
+Dialogue: 0,0:08:12.80,0:08:15.22,Flashback,Himmel,0000,0000,0000,,Wann lernst du es endlich, Eisen?
+Dialogue: 0,0:08:16.47,0:08:21.73,Flashback,Himmel,0000,0000,0000,,In Labyrinthen geht man erst voran,\Nwenn man eine Ebene komplett erkundet hat.
+Dialogue: 0,0:08:21.73,0:08:23.69,Flashback,Himmel,0000,0000,0000,,Das ist Grundwissen für Abenteurer.
+Dialogue: 0,0:08:23.69,0:08:25.31,Flashback,Eisen,0000,0000,0000,,Davon hab ich noch nie gehört.
+Dialogue: 0,0:08:27.05,0:08:29.32,Flashback,Himmel,0000,0000,0000,,Dir kommt das sicher albern vor, oder?
+Dialogue: 0,0:08:31.54,0:08:35.60,Flashback,Himmel,0000,0000,0000,,Ist es nicht wunderbar, wenn wir anderen\Nhelfen und dabei Spaß haben können?
+Dialogue: 0,0:08:35.96,0:08:38.37,Flashback,Frieren,0000,0000,0000,,So kann das aber\Nnicht ewig weitergehen.
+Dialogue: 0,0:08:38.37,0:08:41.08,Flashback,Frieren,0000,0000,0000,,Je weiter wir reisen,\Ndesto gefährlicher wird es.
+Dialogue: 0,0:08:41.08,0:08:42.50,Flashback,Eisen,0000,0000,0000,,Ja, genau.
+Dialogue: 0,0:08:43.37,0:08:45.15,Flashback,Himmel,0000,0000,0000,,Ich möchte es bis zum Ende genießen.
+Dialogue: 0,0:08:45.94,0:08:48.75,Flashback,Himmel,0000,0000,0000,,Ich will Spaß beim Erkunden\Nder Labyrinthe haben,
+Dialogue: 0,0:08:48.75,0:08:51.76,Flashback,Himmel,0000,0000,0000,,Monster besiegen,\Nnach Schätzen suchen …
+Dialogue: 0,0:08:52.24,0:08:54.76,Flashback,Himmel,0000,0000,0000,,und ganz beiläufig die Welt retten.
+Dialogue: 0,0:08:56.74,0:08:58.47,Flashback,Himmel,0000,0000,0000,,So möchte ich die Reise verbringen.
+Dialogue: 0,0:09:00.20,0:09:01.23,Flashback,Himmel,0000,0000,0000,,Außerdem …
+Dialogue: 0,0:09:02.16,0:09:06.52,Flashback,Himmel,0000,0000,0000,,könnten wir auf den anderen Pfaden\Nseltene Magiebücher finden.
+Dialogue: 0,0:09:06.77,0:09:09.54,Flashback,Frieren,0000,0000,0000,,Was steht ihr da rum?\NLasst uns schnell zurückgehen.
+Dialogue: 0,0:09:09.54,0:09:10.62,Flashback,Himmel,0000,0000,0000,,Äh …
+Dialogue: 0,0:09:11.81,0:09:14.70,Default,Frieren,0000,0000,0000,,Das ergibt wirklich keinen Sinn, oder?
+Dialogue: 0,0:09:28.25,0:09:30.10,Default,Lawine,0000,0000,0000,,Kanne, lass uns gehen.
+Dialogue: 0,0:09:43.61,0:09:46.64,Default,Richter,0000,0000,0000,,Letztendlich bleiben nur wir fünf übrig.
+Dialogue: 0,0:09:46.99,0:09:50.64,Default,Denken,0000,0000,0000,,Wenn wir alle zusammengearbeitet\Nund die Aufgaben verteilt hätten,
+Dialogue: 0,0:09:50.64,0:09:53.48,Default,Denken,0000,0000,0000,,dann hätten wir es mit hoher\NWahrscheinlichkeit geschafft.
+Dialogue: 0,0:09:54.49,0:09:58.24,Default,Denken,0000,0000,0000,,Denn wir hatten hier genügend\Ntalentierte Magier versammelt.
+Dialogue: 0,0:09:58.99,0:10:03.07,Default,Richter,0000,0000,0000,,Denken, nicht jeder kann die Lage\Nso nüchtern analysieren wie du.
+Dialogue: 0,0:10:03.55,0:10:05.25,Default,Richter,0000,0000,0000,,Außerdem hast du es doch selbst …
+Dialogue: 0,0:10:05.63,0:10:07.33,Default,Richter,0000,0000,0000,,am Ende der ersten Prüfung gesagt.
+Dialogue: 0,0:10:10.97,0:10:12.75,Default,Richter,0000,0000,0000,,Es hat ihnen nicht gefallen.
+Dialogue: 0,0:10:13.38,0:10:16.11,Default,Richter,0000,0000,0000,,Nur die Schlausten sind übrig geblieben.
+Dialogue: 0,0:10:16.11,0:10:17.63,Default,Richter,0000,0000,0000,,Belass es dabei.
+Dialogue: 0,0:10:18.03,0:10:20.19,Default,Richter,0000,0000,0000,,Zumindest gibt es unter uns
+Dialogue: 0,0:10:20.19,0:10:24.77,Default,Richter,0000,0000,0000,,keine einfältigen Idioten, die auf\Nso primitive Fallen wie Mimics reinfallen.
+Dialogue: 0,0:10:25.48,0:10:27.36,Default,Richter,0000,0000,0000,,Das sollte doch reichen, Denken.
+Dialogue: 0,0:10:28.09,0:10:32.15,Default,Denken,0000,0000,0000,,Als ob es solche Idioten bis\Nzu dieser Prüfung geschafft hätten.
+Dialogue: 0,0:10:32.88,0:10:34.17,Default,Denken,0000,0000,0000,,Gehen wir.
+Dialogue: 0,0:10:43.85,0:10:45.35,Default,Frieren,0000,0000,0000,,Diese magische Energie …
+Dialogue: 0,0:10:46.59,0:10:48.56,Default,Frieren,0000,0000,0000,,Ob das ein Magiebuch ist?
+Dialogue: 0,0:10:48.56,0:10:52.54,Default,Fern,0000,0000,0000,,Frieren, du hast doch das Ergebnis\Nvom Truhenprüfzauber Miquaid gesehen.
+Dialogue: 0,0:10:53.92,0:10:55.67,Default,Fern,0000,0000,0000,,Das ist ein Mimic.
+Dialogue: 0,0:10:56.52,0:10:57.88,Default,Frieren,0000,0000,0000,,Fern.
+Dialogue: 0,0:10:57.88,0:11:01.42,Default,Frieren,0000,0000,0000,,Die Genauigkeit dieses Zaubers\Nbeträgt 99 Prozent.
+Dialogue: 0,0:11:01.42,0:11:03.43,Default,Fern,0000,0000,0000,,Und was hat das damit zu tun?
+Dialogue: 0,0:11:03.82,0:11:06.20,Default,Frieren,0000,0000,0000,,Einige große Entdeckungen\Nwaren nur möglich,
+Dialogue: 0,0:11:06.20,0:11:09.03,Default,Frieren,0000,0000,0000,,weil es große Magier gab,\Ndie herausfinden wollten,
+Dialogue: 0,0:11:09.03,0:11:11.67,Default,Frieren,0000,0000,0000,,was hinter diesem einen Prozent lag.
+Dialogue: 0,0:11:14.98,0:11:15.68,Default,Frieren,0000,0000,0000,,Ja.
+Dialogue: 0,0:11:16.65,0:11:18.28,Default,Frieren,0000,0000,0000,,So muss es sein.
+Dialogue: 0,0:11:20.03,0:11:23.07,Default,Frieren,0000,0000,0000,,In dieser Truhe verbirgt sich\Nein wertvolles Magiebuch.
+Dialogue: 0,0:11:23.99,0:11:28.08,Default,Frieren,0000,0000,0000,,Das sagt mir meine\NErfahrung als Magierin.
+Dialogue: 0,0:11:33.54,0:11:37.10,Default,Frieren,0000,0000,0000,,Es ist so dunkel! Ich hab Angst!
+Dialogue: 0,0:11:38.39,0:11:39.84,Default,Frieren,0000,0000,0000,,So dunkel! Ich hab Angst!
+Dialogue: 0,0:11:41.34,0:11:42.84,Default,Frieren,0000,0000,0000,,Ich seh nichts! Hilfe!
+Dialogue: 0,0:11:56.29,0:11:59.58,Internal,Sense,0000,0000,0000,,Vielleicht bin ich bei der\Nfalschen Gruppe mitgegangen.
+Dialogue: 0,0:12:09.20,0:12:13.44,Default,Denken,0000,0000,0000,,Tretet nicht auf die Platten in der Mitte.\NSonst stürzt die Decke herab.
+Dialogue: 0,0:12:17.15,0:12:19.96,Default,Laufen,0000,0000,0000,,Stammt dieser menschenförmige\NFleck dort etwa von …
+Dialogue: 0,0:12:20.72,0:12:24.22,Default,Richter,0000,0000,0000,,Wie grauenhaft.\NNicht einmal Knochen bleiben übrig.
+Dialogue: 0,0:12:45.20,0:12:46.43,Default,Laufen,0000,0000,0000,,Gargoyles!
+Dialogue: 0,0:13:44.79,0:13:47.02,Default,Richter,0000,0000,0000,,Denken, jemand von uns\Nwurde da eingesperrt.
+Dialogue: 0,0:13:47.02,0:13:47.97,Default,Denken,0000,0000,0000,,Ich weiß.
+Dialogue: 0,0:13:48.45,0:13:49.79,Default,Richter,0000,0000,0000,,Sie ist hinter der Mauer.
+Dialogue: 0,0:13:51.88,0:13:53.31,Default,Denken,0000,0000,0000,,Tretet zurück.
+Dialogue: 0,0:14:00.43,0:14:01.82,Default,Denken,0000,0000,0000,,Das bringt nichts.
+Dialogue: 0,0:14:02.51,0:14:03.57,Default,Denken,0000,0000,0000,,Uns bleibt keine Wahl.
+Dialogue: 0,0:14:03.86,0:14:05.57,Default,Denken,0000,0000,0000,,Zerbrich die Flasche!
+Dialogue: 0,0:14:22.20,0:14:23.77,Default,Laufen,0000,0000,0000,,Wow.
+Dialogue: 0,0:14:23.77,0:14:26.34,Default,Denken,0000,0000,0000,,Eine ist bereits durchgefallen.
+Dialogue: 0,0:14:30.10,0:14:32.85,Default,Denken,0000,0000,0000,,Ein Fehler kann einem das Leben kosten.
+Dialogue: 0,0:14:34.60,0:14:37.23,Default,Denken,0000,0000,0000,,Das ist also das Grab\Ndes gefallenen Königs.
+Dialogue: 0,0:14:47.91,0:14:50.74,Default,Frieren,0000,0000,0000,,Du, Fern, hör mir mal kurz zu.
+Dialogue: 0,0:14:51.33,0:14:54.24,Default,Frieren,0000,0000,0000,,Könntest du aufhören zu ziehen?\NDu reißt mich in Stücke.
+Dialogue: 0,0:14:55.08,0:14:55.88,Default,Fern,0000,0000,0000,,Na gut.
+Dialogue: 0,0:14:57.51,0:15:01.14,Default,Frieren,0000,0000,0000,,In solchen Situationen muss man\Ndas Gegenteil tun und feste drücken.
+Dialogue: 0,0:15:01.14,0:15:04.23,Default,Frieren,0000,0000,0000,,Mimics wollen dann, dass man aufhört\Nund beißen nicht mehr.
+Dialogue: 0,0:15:05.92,0:15:07.88,Default,Fern,0000,0000,0000,,Die sind ja wie Hunde.
+Dialogue: 0,0:15:11.05,0:15:13.15,Default,Frieren,0000,0000,0000,,Puh … Gerettet.
+Dialogue: 0,0:15:14.29,0:15:15.51,Default,Fern,0000,0000,0000,,Meine Güte.
+Dialogue: 0,0:15:16.09,0:15:18.68,Default,Fern,0000,0000,0000,,Was hast du gemacht,\Nals du alleine unterwegs warst?
+Dialogue: 0,0:15:19.09,0:15:22.37,Default,Frieren,0000,0000,0000,,Ich habe die Mimics mit einem Angriffszauber\Nvon Innen explodieren lassen.
+Dialogue: 0,0:15:23.15,0:15:26.98,Default,Frieren,0000,0000,0000,,Aber ich kann es nicht leiden,\Nwie zerzaust dann meine Haare sind.
+Dialogue: 0,0:15:26.98,0:15:28.03,Flashback,Frieren,0000,0000,0000,,Bin wieder da.
+Dialogue: 0,0:15:28.72,0:15:31.15,Flashback,Frieren,0000,0000,0000,,Ich trage jetzt Locken.
+Dialogue: 0,0:15:31.43,0:15:35.90,Default,Fern,0000,0000,0000,,Deshalb kamst du manchmal\Nmit einer anderen Frisur zurück.
+Dialogue: 0,0:15:35.90,0:15:37.41,Flashback,Fern,0000,0000,0000,,Warum?
+Dialogue: 0,0:15:37.96,0:15:40.08,Default,Frieren,0000,0000,0000,,Dann sammeln wir uns kurz …
+Dialogue: 0,0:15:40.89,0:15:42.96,Default,Frieren,0000,0000,0000,,und fahren mit der Erkundung fort.
+Dialogue: 0,0:15:50.86,0:15:52.09,Default,Frieren,0000,0000,0000,,Das sind Gargoyles.
+Dialogue: 0,0:15:52.74,0:15:54.80,Default,Frieren,0000,0000,0000,,Wir besiegen sie,\Nbevor sie aktiv werden.
+Dialogue: 0,0:15:58.43,0:15:59.47,Default,Fern,0000,0000,0000,,Solche Münzen …
+Dialogue: 0,0:15:59.91,0:16:01.97,Default,Fern,0000,0000,0000,,haben wir schon an\Nmehreren Orten gefunden.
+Dialogue: 0,0:16:01.97,0:16:04.98,Default,Frieren,0000,0000,0000,,Es soll jemanden geben,\Nder diese Münzen sammelt.
+Dialogue: 0,0:16:09.70,0:16:12.72,Default,Frieren,0000,0000,0000,,Das sieht nach dem richtigen Weg aus.\NKehren wir wieder um.
+Dialogue: 0,0:16:12.72,0:16:13.82,Default,Fern,0000,0000,0000,,Warum?
+Dialogue: 0,0:16:18.21,0:16:19.95,Default,Fern,0000,0000,0000,,Es läuft besser als erwartet.
+Dialogue: 0,0:16:20.80,0:16:24.52,Default,Frieren,0000,0000,0000,,Stimmt. Für ein unerschlossenes\NLabyrinth ist das sehr verdächtig.
+Dialogue: 0,0:16:24.52,0:16:27.74,Default,Frieren,0000,0000,0000,,Vom Aufbau her sollte die unterste Ebene\Nnicht mehr weit sein.
+Dialogue: 0,0:16:28.58,0:16:31.69,Default,Frieren,0000,0000,0000,,Jedenfalls sollten wir\Nnicht unachtsam werden.
+Dialogue: 0,0:16:31.69,0:16:35.47,Default,Frieren,0000,0000,0000,,Lass uns in der nächsten Kammer\Neine Pause machen.
+Dialogue: 0,0:16:38.13,0:16:40.77,Default,Frieren,0000,0000,0000,,Wir haben richtig tolle Sachen gefunden.
+Dialogue: 0,0:16:40.77,0:16:42.85,Default,Fern,0000,0000,0000,,Auf mich wirkt das nur nach Schrott.
+Dialogue: 0,0:16:43.53,0:16:44.85,Default,Sense,0000,0000,0000,,Hm …
+Dialogue: 0,0:16:48.56,0:16:50.30,Default,Sense,0000,0000,0000,,Ich verstehe das nicht.
+Dialogue: 0,0:16:50.30,0:16:51.86,Default,Fern,0000,0000,0000,,Ich auch nicht.
+Dialogue: 0,0:16:52.58,0:16:55.22,Default,Fern,0000,0000,0000,,Wie kann man sich über\Nso etwas nur derart freuen?
+Dialogue: 0,0:16:56.66,0:16:58.31,Default,Fern,0000,0000,0000,,Sie reibt ihre Wange daran.
+Dialogue: 0,0:17:00.19,0:17:03.11,Default,Sense,0000,0000,0000,,Was ich nicht verstehe, das bist du, Fern.
+Dialogue: 0,0:17:04.43,0:17:09.28,Default,Sense,0000,0000,0000,,Ich bin noch nie einer Magierin begegnet,\Ndie so herausragend und jung war wie du.
+Dialogue: 0,0:17:09.28,0:17:11.55,Default,Sense,0000,0000,0000,,Du musst enorm viel geübt haben.
+Dialogue: 0,0:17:12.42,0:17:15.80,Default,Sense,0000,0000,0000,,Dennoch verspüre ich bei dir\Nweder Leidenschaft noch Ehrgeiz.
+Dialogue: 0,0:17:15.80,0:17:17.23,Default,Sense,0000,0000,0000,,Du bist ein rätselhaftes Mädchen.
+Dialogue: 0,0:17:21.06,0:17:24.16,Default,Fern,0000,0000,0000,,Ich bin nur deshalb eine\Nrichtige Magierin geworden,
+Dialogue: 0,0:17:24.16,0:17:26.44,Default,Fern,0000,0000,0000,,um eine Schuld\Nbei jemandem zu begleichen.
+Dialogue: 0,0:17:29.69,0:17:32.44,Default,Fern,0000,0000,0000,,Das war mein damaliges Lebensziel.
+Dialogue: 0,0:17:33.57,0:17:34.57,Default,Fern,0000,0000,0000,,Ich habe es …
+Dialogue: 0,0:17:35.24,0:17:38.55,Default,Fern,0000,0000,0000,,mit aller Kraft verfolgt und\Nnicht über das danach nachgedacht.
+Dialogue: 0,0:17:40.96,0:17:42.59,Default,Fern,0000,0000,0000,,Damals muss ich …
+Dialogue: 0,0:17:42.98,0:17:47.06,Default,Fern,0000,0000,0000,,all meine Leidenschaft und\Nmeinen Ehrgeiz aufgebraucht haben.
+Dialogue: 0,0:17:48.60,0:17:52.59,Default,Sense,0000,0000,0000,,Warum folgst du dann\Nweiterhin dem Pfad der Magie?
+Dialogue: 0,0:17:55.93,0:17:58.65,Default,Fern,0000,0000,0000,,Sieht Frieren nicht so aus,\Nals hätte sie viel Spaß?
+Dialogue: 0,0:17:58.65,0:18:00.18,Default,Sense,0000,0000,0000,,Doch, tut sie.
+Dialogue: 0,0:18:01.16,0:18:04.18,Default,Fern,0000,0000,0000,,Auch als ich das erste Mal\Nin ein Labyrinth gegangen bin, …
+Dialogue: 0,0:18:04.89,0:18:08.55,Default,Fern,0000,0000,0000,,hat sie magische Gegenstände,\Ndie wie Müll aussahen, gesammelt
+Dialogue: 0,0:18:08.55,0:18:10.46,Default,Fern,0000,0000,0000,,und sich dabei riesig gefreut.
+Dialogue: 0,0:18:15.77,0:18:18.15,Default,Fern,0000,0000,0000,,Sie hat mich mit\Nihrem Lachen angesteckt.
+Dialogue: 0,0:18:18.67,0:18:22.91,Default,Fern,0000,0000,0000,,Ich habe bestimmt deshalb mit ihr\Nnach neuen Zaubern gesucht, …
+Dialogue: 0,0:18:23.43,0:18:26.17,Default,Fern,0000,0000,0000,,weil ich es geliebt habe\Nzu sehen, wie sie sich freut.
+Dialogue: 0,0:18:30.07,0:18:31.92,Default,Fern,0000,0000,0000,,Wir sollten allmählich weitergehen.
+Dialogue: 0,0:18:37.05,0:18:40.55,Default,Sense,0000,0000,0000,,Es war doch die richtige Entscheidung,\Nmich euch anzuschließen.
+Dialogue: 0,0:18:41.26,0:18:46.17,Default,Sense,0000,0000,0000,,Denn ihr werdet sicher in der Lage sein,\Nin diesem grausamen Labyrinth Spaß zu haben.
+Dialogue: 0,0:19:10.47,0:19:12.15,Default,Scharf,0000,0000,0000,,Die Atmosphäre hat sich geändert.
+Dialogue: 0,0:19:13.13,0:19:15.52,Default,Wirbel,0000,0000,0000,,Ob das Ziel in der Nähe ist?
+Dialogue: 0,0:19:18.40,0:19:19.78,Default,Ehre,0000,0000,0000,,Wirbel.
+Dialogue: 0,0:19:19.78,0:19:21.80,Default,Wirbel,0000,0000,0000,,Was ist?\NKannst du nicht mehr laufen?
+Dialogue: 0,0:19:21.80,0:19:23.51,Default,Ehre,0000,0000,0000,,Ich wurde gefesselt.
+Dialogue: 0,0:19:23.51,0:19:26.39,Default,Ehre,0000,0000,0000,,Hier sind drei Magier, die ihre\Nmagische Energie unterdrücken.
+Dialogue: 0,0:19:26.39,0:19:27.93,Default,Ehre,0000,0000,0000,,Wir werden überfallen.
+Dialogue: 0,0:19:27.93,0:19:29.02,Default,Wirbel,0000,0000,0000,,Sieh an …
+Dialogue: 0,0:19:33.65,0:19:35.32,Default,Wirbel,0000,0000,0000,,Scharf, verbirg die Sicht auf uns.
+Dialogue: 0,0:19:35.32,0:19:37.48,Default,Wirbel,0000,0000,0000,,Ehre wurde vom Zauber\NZolganier erfasst.
+Dialogue: 0,0:19:38.02,0:19:38.99,Default,Scharf,0000,0000,0000,,Jawohl.
+Dialogue: 0,0:19:54.62,0:19:58.55,Default,Wirbel,0000,0000,0000,,Darum hat also noch niemand\Ndas Grab des gefallenen Königs erobert.
+Dialogue: 0,0:20:00.33,0:20:04.22,Default,Wirbel,0000,0000,0000,,Dass es hier so etwas geben würde …
+Dialogue: 0,0:20:06.04,0:20:07.31,Default,Wirbel,0000,0000,0000,,Scharf greift mich an …
+Dialogue: 0,0:20:07.66,0:20:09.56,Default,Wirbel,0000,0000,0000,,und Ehre kümmert sich um Scharf.
+Dialogue: 0,0:20:09.93,0:20:11.92,Default,Wirbel,0000,0000,0000,,Ich übernehme Ehre.
+Dialogue: 0,0:20:13.66,0:20:15.11,Default,Wirbel,0000,0000,0000,,Lasst uns loslegen.
+Dialogue: 0,0:20:55.45,0:20:58.98,Default,Denken,0000,0000,0000,,Das sind Kopien,\Ndie mit Magie erschaffen wurden.
+Dialogue: 0,0:20:59.84,0:21:02.37,Default,Denken,0000,0000,0000,,Das wird das Werk eines\NDämons oder Monsters sein.
+Dialogue: 0,0:21:03.52,0:21:07.87,Default,Denken,0000,0000,0000,,Allerdings habe ich noch nie\Nso perfekte Kopien gesehen.
+Dialogue: 0,0:21:08.88,0:21:12.75,Default,Denken,0000,0000,0000,,Ihre magische Energie und Technik\Nstimmten mit der von Laufen überein.
+Dialogue: 0,0:21:13.29,0:21:15.09,Default,Denken,0000,0000,0000,,Selbst ihr Verhalten.
+Dialogue: 0,0:21:15.09,0:21:18.75,Default,Denken,0000,0000,0000,,Möglicherweise wurden dafür sogar\Ndeine Erinnerungen verwendet.
+Dialogue: 0,0:21:19.58,0:21:21.79,Default,Laufen,0000,0000,0000,,Das fühlt sich nicht gut an.
+Dialogue: 0,0:21:22.56,0:21:24.26,Default,Richter,0000,0000,0000,,Der einzige Trost ist, …
+Dialogue: 0,0:21:24.72,0:21:27.79,Default,Richter,0000,0000,0000,,dass man sie auf einen Blick\Nals Kopie erkennen konnte.
+Dialogue: 0,0:21:28.53,0:21:31.89,Default,Richter,0000,0000,0000,,Da besteht wenigstens nicht die Gefahr,\Ndass wir einander angreifen.
+Dialogue: 0,0:21:32.45,0:21:34.65,Default,Methode,0000,0000,0000,,Sollte der verantwortliche Magier
+Dialogue: 0,0:21:34.65,0:21:37.65,Default,Methode,0000,0000,0000,,in der Lage sein, mehrere Kopien\Ngleichzeitig zu kontrollieren, …
+Dialogue: 0,0:21:38.12,0:21:40.83,Default,Methode,0000,0000,0000,,dann wäre das eine\Nfurchterregende Gefahr.
+Dialogue: 0,0:21:43.22,0:21:47.39,Default,Denken,0000,0000,0000,,Wie dem auch sei, es war die richtige\NEntscheidung, sich zusammenzuschließen.
+Dialogue: 0,0:21:50.86,0:21:53.55,Default,Denken,0000,0000,0000,,So haben wir mehr Möglichkeiten,\Ndamit fertig zu werden.
+Dialogue: 0,0:22:18.82,0:22:19.56,Default,Richter,0000,0000,0000,,Denken?
+Dialogue: 0,0:22:20.28,0:22:22.07,Default,Richter,0000,0000,0000,,Können wir damit auch fertig werden?
+Dialogue: 0,0:22:28.07,0:22:30.03,Default,Denken,0000,0000,0000,,Lasst mich eine Sache sagen.
+Dialogue: 0,0:22:30.97,0:22:36.25,Default,Denken,0000,0000,0000,,Wäre das hier keine Prüfung,\Nhätte ich längst die Flasche zerbrochen.
+Dialogue: 0,0:22:50.01,0:22:52.23,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}And I’m alright.
+Dialogue: 0,0:22:50.97,0:22:56.60,TypePlaceholder,SIGN,0000,0000,0000,,{\fad(725,575)\bord1\blur1\an4\fnGeorgia\fs10\an1\pos(380,180)}Übersetzung:\N{\fs12}Sascha Berkel\N\N{\fs10}Spotting, Revision & Typesetting:\N{\fs12}Jörg Bauer\N\N{\fs10}Qualitätskontrolle:\N{\fs12}Christina Rinnerthaler\N\N{\fs10}Projektleitung:\N{\fs12}Tobias Philippi
+Dialogue: 0,0:22:51.47,0:22:53.60,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\fs-2\bord2.5\c&HA38557&\3c&HFFFFFF&}I’ll be alright.
+Dialogue: 0,0:22:53.06,0:22:55.14,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Yeah, I hear you.
+Dialogue: 0,0:22:54.39,0:22:56.56,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\fs-2\bord2.5\c&HA38557&\3c&HFFFFFF&}I care about you.
+Dialogue: 0,0:22:55.98,0:23:01.78,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Der Wind umspielt mein langes Haar.
+Dialogue: 0,0:23:01.78,0:23:04.20,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Alles hat einen Sinn.
+Dialogue: 0,0:23:04.70,0:23:07.20,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Auch die Tage,\Nan denen wir stillstanden.
+Dialogue: 0,0:23:07.87,0:23:13.79,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Jetzt, wo ich dich eingeholt habe,\Nist mir das klar geworden.
+Dialogue: 0,0:23:13.79,0:23:20.38,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Schau, wenn diese Augen nicht wären,\Nkönnte ich diese Dinge nicht sehen.
+Dialogue: 0,0:23:20.38,0:23:25.01,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Warum nur?\NSie beginnen überzuquellen.
+Dialogue: 0,0:23:25.01,0:23:31.39,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Wenigstens werde ich nicht sagen,\Ndass ich dich vermisse.
+Dialogue: 0,0:23:31.39,0:23:37.02,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Aber darf ich mich zumindest\Nheute an dich erinnern?
+Dialogue: 0,0:23:37.02,0:23:43.15,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Deswegen, wenn ich dir\Nnoch einmal begegnen sollte,
+Dialogue: 0,0:23:43.15,0:23:49.16,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}dann würde ich dich nicht mehr loslassen\Nund die Gegenwart wählen.
+Dialogue: 0,0:23:50.12,0:23:51.62,Default,ED,0000,0000,0000,,{\alpha&HFF&\fnTimes New Roman\b0\bord2.5\c&HA38557&\3c&HFFFFFF&}Anytime. Anywhere.
+Dialogue: 0,0:23:50.16,0:23:52.99,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\fs-2\bord2.5\c&HA38557&\3c&HFFFFFF&}Anytime. Anywhere.
+Dialogue: 0,0:23:51.62,0:23:54.54,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Wohin du auch gehst.
+Dialogue: 0,0:23:52.99,0:23:55.37,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\fs-2\bord2.5\c&HA38557&\3c&HFFFFFF&}Anytime. Anywhere.
+Dialogue: 0,0:23:54.54,0:23:57.67,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Zeig mir dein Lächeln.
+Dialogue: 0,0:23:55.37,0:23:56.29,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\fs-2\bord2.5\c&HA38557&\3c&HFFFFFF&}I’ll be there.
+Dialogue: 0,0:23:56.29,0:23:59.21,Overlap,ED,0000,0000,0000,,{\fnTimes New Roman\b0\fs-2\bord2.5\c&HA38557&\3c&HFFFFFF&}Anytime. Anywhere.
+Dialogue: 0,0:23:57.67,0:24:00.63,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Immer, wenn du deine Augen schließt.
+Dialogue: 0,0:24:00.63,0:24:06.42,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Auch wenn es keine Garantie gäbe,\Nwürde es dich trotzdem immer erreichen.
+Dialogue: 0,0:24:06.42,0:24:12.93,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}Selbst diese Tränen sind nicht schlimm,\Ndenn der Morgen wird garantiert anbrechen.
+Dialogue: 0,0:24:12.93,0:24:19.98,Default,ED,0000,0000,0000,,{\fnTimes New Roman\b0\bord2.5\c&HA35772&\3c&HFFFFFF&}I’m whispering our lullaby\Nfor you to come back home.
+Dialogue: 0,0:24:20.34,0:24:23.85,Default,Denken,0000,0000,0000,,Also dann, was machen wir jetzt?
+Dialogue: 0,0:24:20.73,0:24:22.94,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(248.5,30.5,252.5,50.5)}Also\Ndann,
+Dialogue: 0,0:24:20.96,0:24:23.85,Overlap,EDel,0000,0000,0000,,Wir sollten uns unsere\NNiederlage eingestehen.
+Dialogue: 0,0:24:21.06,0:24:23.31,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1330,0,2,\blur10)\move(502,284,488,274)}Du riechst gut.
+Dialogue: 0,0:24:21.31,0:24:23.56,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(381,38,376,61)}Wir sollten uns
+Dialogue: 0,0:24:21.98,0:24:24.23,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(338.5,101.5,335.5,121.5)}unsere\NNiederlage\Neingestehen.
+Dialogue: 0,0:24:21.98,0:24:24.27,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(183,104,193,124)}was\Nmachen\Nwir jetzt?
+Dialogue: 0,0:24:22.39,0:24:25.02,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs19\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(519.5,43.5,501.5,63.5)}Da wir\Ngleich stark\Nsind,
+Dialogue: 0,0:24:23.85,0:24:25.73,Default,Land,0000,0000,0000,,Das ist nicht lustig.
+Dialogue: 0,0:24:23.85,0:24:26.15,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs20\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1330,0,2,\blur10)\move(99,40.5,120,67.5)}Das\Nist nicht\Nlustig.
+Dialogue: 0,0:24:24.06,0:24:26.31,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs19\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(456.5,107,446.5,122)}entscheidet\Ndas Glück
+Dialogue: 0,0:24:24.33,0:24:26.55,Overlap,Methode,0000,0000,0000,,Bitte schau mir in die Augen.
+Dialogue: 0,0:24:24.52,0:24:26.77,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs19\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(323,29.5,321,47.5)}Bitte
+Dialogue: 0,0:24:24.81,0:24:27.11,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs19\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(405,171.5,399,182.5)}über\NSieg und\NNiederlage.
+Dialogue: 0,0:24:25.10,0:24:27.36,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs19\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(274,62.5,279,82.5)}schau\Nmir
+Dialogue: 0,0:24:25.48,0:24:27.69,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs19\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(212.5,102.5,226.5,127.5)}in die\NAugen.
+Dialogue: 0,0:24:25.75,0:24:27.90,Default,Blei,0000,0000,0000,,Das sollte doch möglich sein.
+Dialogue: 0,0:24:25.81,0:24:27.98,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs20\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(84.5,151.5,108.5,161.5)}Das\Nsollte doch\Nmöglich\Nsein.
+Dialogue: 0,0:24:26.55,0:24:27.90,Overlap,Dunst,0000,0000,0000,,Wie viel Zeit brauchst du?
+Dialogue: 0,0:24:26.56,0:24:27.98,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(524.5,55,504.5,75)}Wie\Nviel Zeit
+Dialogue: 0,0:24:27.06,0:24:28.40,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,200)\fnGeorgia\fs17\t(\fs-1)\fsp1\t(\fsp0)\blur10\t(10,300,\blur0)\t(1430,0,2,\blur10)\move(470.5,119.5,450.5,139.5)}brauchst\Ndu?
+Dialogue: 0,0:24:27.53,0:24:29.98,TypePlaceholder,Type,0000,0000,0000,,{\an5\fad(200,0)\fnGeorgia\fsp1.5\fsp2\t(0.3,\fsp0)\blur10\t(10,300,\blur0)\pos(320,182)\t(250,750,\c&HE2E2E2&)}Episode 24\N\N\N\N\N\N\N\N\N{\fs+3}Perfekte Kopien
+Dialogue: 0,0:24:27.90,0:24:29.94,Default,Genau,0000,0000,0000,,Das sind perfekte Kopien.

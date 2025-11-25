@@ -1,0 +1,292 @@
+[Script Info]
+Title: [Erai-raws] Deutsch
+ScaledBorderAndShadow: yes
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial Bold,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Internal,Arial Bold Italic,23,&H00FFFFFF,&H000000FF,&H001E0200,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Overlap,Arial Bold,23,&H00F3EDE3,&H000000FF,&H00362B17,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: TypePlaceholder,Arial,19,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,8,0010,0010,0020,1
+Style: Top,Arial Bold,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0000,0000,0020,1
+Style: ep_title(fad500;700/blur2),Georgia Bold,23,&H00FFFFFF,&H000000FF,&H00000000,&H00FFFFFF,0,0,0,0,90,100,0,0,1,1,0,9,0000,0040,0020,1
+Style: EpNext(fad375;0),Georgia,20,&H00FFFFFF,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,115,115,1,0,1,0,0,8,0000,0000,0212,1
+Style: Credits,Georgia,15,&H00A1C18A,&H000000FF,&H00000000,&H00FFFFFF,0,0,0,0,115,115,0,0,1,1,0,7,0040,0040,0020,1
+Style: Flashback,Arial,23,&H00F7ECEB,&H000000FF,&H004D0701,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,0
+Style: stats_unlock(fad250;175),Georgia,15,&H00FFFFFF,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,1,0,1,0,0,5,0000,0000,0000,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:03.98,0:00:08.57,Default,Sadeena,0000,0000,0000,,Es ist sehr wahrscheinlich, dass Gaelions Ich\Nvom Drachenkaiser gekapert worden ist.
+Dialogue: 0,0:00:08.90,0:00:10.57,Default,Naofumi,0000,0000,0000,,Was meinst du damit?
+Dialogue: 0,0:00:10.57,0:00:14.54,Default,Rat,0000,0000,0000,,Drachen haben ein Organ,\Ndas „Kern“ genannt wird und ihr Ego enthält.
+Dialogue: 0,0:00:15.04,0:00:18.21,Default,Rat,0000,0000,0000,,Wenn man diesen Kern benutzt,\Nkann man seine Fähigkeiten steigern
+Dialogue: 0,0:00:18.21,0:00:21.13,Default,Rat,0000,0000,0000,,und Erinnerungen erben.
+Dialogue: 0,0:00:22.17,0:00:26.96,Default,Naofumi,0000,0000,0000,,Das heißt, dass das Ego des Drachenzombies,\Ndas im Kern des Drachenkaisers enthalten war,
+Dialogue: 0,0:00:26.96,0:00:29.93,Default,Naofumi,0000,0000,0000,,Gaelion durchdrehen lässt?
+Dialogue: 0,0:00:29.93,0:00:30.93,Default,Sadeena,0000,0000,0000,,Ja.
+Dialogue: 0,0:00:31.26,0:00:33.76,Default,Wyndia,0000,0000,0000,,Ich wusste es …
+Dialogue: 0,0:00:34.93,0:00:39.10,Default,Naofumi,0000,0000,0000,,Ake! Du musst die Omi und Rishia\Nsofort von der Expedition zurückrufen!
+Dialogue: 0,0:00:39.10,0:00:39.89,Default,Ake,0000,0000,0000,,Jawohl!
+Dialogue: 0,0:00:40.52,0:00:43.61,Default,Naofumi,0000,0000,0000,,Rat, ich möchte,\Ndass du dieses Dorf beschützt.
+Dialogue: 0,0:00:44.32,0:00:48.86,Default,Naofumi,0000,0000,0000,,Im Notfall schicke ich euch noch S’yne.\NBis dahin kümmerst du dich um die Monster.
+Dialogue: 0,0:00:48.86,0:00:50.45,Default,Rat,0000,0000,0000,,Ja. Verlass dich auf mich.
+Dialogue: 0,0:00:50.99,0:00:55.41,Default,Naofumi,0000,0000,0000,,Gaelions Verfolgung übernehmen ich,\NRaphtalia, Ren und Sadeena.
+Dialogue: 0,0:00:55.41,0:00:57.04,Default,Eclair,0000,0000,0000,,Herr Iwatani!
+Dialogue: 0,0:00:58.12,0:01:01.62,Default,Eclair,0000,0000,0000,,Komm so schnell wie möglich mit!\NFilo hat plötzlich Schmerzen.
+Dialogue: 0,0:01:01.62,0:01:02.96,Default,Naofumi,0000,0000,0000,,Filo?
+Dialogue: 0,0:01:02.96,0:01:05.75,Default,Eclair,0000,0000,0000,,Die Heiler behandeln sie,\Naber sie bringen es nicht unter Kontrolle.
+Dialogue: 0,0:01:06.30,0:01:07.76,Default,Raphtalia,0000,0000,0000,,Meister Naofumi …
+Dialogue: 0,0:01:07.76,0:01:10.72,Default,Naofumi,0000,0000,0000,,Raphtalia und ich gehen zu Filo.
+Dialogue: 0,0:01:10.72,0:01:13.64,Default,Naofumi,0000,0000,0000,,In der Zwischenzeit bereiten Ren\Nund die anderen die Abreise vor.
+Dialogue: 0,0:01:13.64,0:01:14.55,Default,Ren,0000,0000,0000,,Na gut.
+Dialogue: 0,0:01:14.55,0:01:19.14,Default,Atla,0000,0000,0000,,Ich komme mit.\NVielleicht kann ich von Nutzen sein.
+Dialogue: 0,0:01:19.14,0:01:20.06,Default,Fohl,0000,0000,0000,,Ich auch.
+Dialogue: 0,0:01:20.68,0:01:23.52,Default,Wyndia,0000,0000,0000,,Ich auch! Ich mache mir Sorgen um Filo.
+Dialogue: 0,0:01:35.32,0:01:36.33,Default,Naofumi,0000,0000,0000,,Lasst uns gehen.
+Dialogue: 0,0:01:43.87,0:01:53.26,TypePlaceholder,TITEL,0000,0000,0000,,{\fad(125,0)\fnGeorgia Bold\blur5\bord1\shad2\c&HFFFFFF&\t(250,700,\shad1\c&H653DE8&\bord0.5\blur1\3a&HFF&\4c&H000000&)\4a&H50&\fsp2\t(\fscx90\fscy90)\pos(320,40)}\h    T{\fs16}HE {\fs}R{\fs16}ISING OF THE\N{\fs30}\h                    S{\fs27}HIELD\N\h                        {\fs30}H{\fs27}ERO
+Dialogue: 0,0:03:07.46,0:03:10.92,ep_title(fad500;700/blur2),,0000,0000,0000,,{\blur2\fad(500,700)}Folge 8: Drachennest
+Dialogue: 0,0:03:11.30,0:03:12.13,Default,Melty,0000,0000,0000,,Naofumi!
+Dialogue: 0,0:03:12.63,0:03:13.55,Default,Naofumi,0000,0000,0000,,Wo ist Filo?
+Dialogue: 0,0:03:13.55,0:03:15.22,Default,Melty,0000,0000,0000,,Hier entlang! Los, komm!
+Dialogue: 0,0:03:17.97,0:03:19.39,Default,Wyndia/Raphtalia,0000,0000,0000,,Filo!
+Dialogue: 0,0:03:23.35,0:03:25.56,Default,Filo,0000,0000,0000,,Meister …
+Dialogue: 0,0:03:26.23,0:03:28.77,Default,Naofumi,0000,0000,0000,,Es ist alles gut.\NIch heile dich sofort.
+Dialogue: 0,0:03:29.52,0:03:31.61,Default,Raphtalia,0000,0000,0000,,Meister Naofumi, das …
+Dialogue: 0,0:03:32.19,0:03:34.61,Default,Naofumi,0000,0000,0000,,Das ist ja noch schlimmer\Nals der Curse-Fluch.
+Dialogue: 0,0:03:39.78,0:03:42.95,Default,Naofumi,0000,0000,0000,,Ihr Level ist gesunken?\NWas hat das zu bedeuten?
+Dialogue: 0,0:03:43.24,0:03:46.79,Default,Raphtalia,0000,0000,0000,,Hat es etwas mit Gaelions\NAusbruch zu tun?
+Dialogue: 0,0:03:50.17,0:03:54.09,Default,Atla,0000,0000,0000,,Ich spüre, wie eine verheerende\NMacht aus Filo strömt.
+Dialogue: 0,0:03:54.46,0:03:58.72,Default,Naofumi,0000,0000,0000,,Heißt das etwa, dass Filos\NErfahrung in Gaelion einfließt?
+Dialogue: 0,0:04:00.39,0:04:01.68,Default,Melty,0000,0000,0000,,Filo!
+Dialogue: 0,0:04:03.18,0:04:05.22,Default,Raphtalia,0000,0000,0000,,Meister Naofumi,\Nwas sollen wir tun?
+Dialogue: 0,0:04:09.73,0:04:11.11,Default,Fohl,0000,0000,0000,,Atla?
+Dialogue: 0,0:04:11.11,0:04:13.57,Default,Atla,0000,0000,0000,,Ich werde versuchen,\Nden Energiefluss zu behindern.
+Dialogue: 0,0:04:21.28,0:04:25.37,Default,Filo,0000,0000,0000,,Hm? Ich fühle mich ein bisschen besser.
+Dialogue: 0,0:04:25.37,0:04:26.37,Default,Melty,0000,0000,0000,,Filo!
+Dialogue: 0,0:04:27.20,0:04:28.46,Default,Wyndia,0000,0000,0000,,Gott sei Dank!
+Dialogue: 0,0:04:31.13,0:04:34.21,Default,Atla,0000,0000,0000,,Das sollte uns etwas Zeit verschaffen.
+Dialogue: 0,0:04:34.21,0:04:35.25,Default,Naofumi,0000,0000,0000,,Danke.
+Dialogue: 0,0:04:36.76,0:04:39.76,Internal,Naofumi,0000,0000,0000,,Bei diesem Tempo des Rückgangs\Nhält sie keine zwei Tage durch.
+Dialogue: 0,0:04:39.76,0:04:43.85,Internal,Naofumi,0000,0000,0000,,Level 1 … Und ich hoffe,\Nes hört bei Level 1 auf.
+Dialogue: 0,0:04:44.35,0:04:46.89,Internal,Naofumi,0000,0000,0000,,Im schlimmsten Fall könnte es\Nlebensbedrohlich werden …
+Dialogue: 0,0:04:51.69,0:04:53.94,Default,Naofumi,0000,0000,0000,,Kümmert euch um Filo.
+Dialogue: 0,0:04:55.27,0:04:58.24,Default,Naofumi,0000,0000,0000,,Ich werde den Fluch auf Filo brechen.
+Dialogue: 0,0:04:58.61,0:05:00.11,Default,Naofumi,0000,0000,0000,,Komm, Raphtalia.
+Dialogue: 0,0:05:00.11,0:05:01.24,Default,Filo,0000,0000,0000,,Nein!
+Dialogue: 0,0:05:01.70,0:05:04.03,Default,Filo,0000,0000,0000,,Lass mich nicht zurück!
+Dialogue: 0,0:05:04.03,0:05:06.33,Default,Naofumi,0000,0000,0000,,Du gehst nirgendwo hin.
+Dialogue: 0,0:05:06.33,0:05:09.66,Default,Filo,0000,0000,0000,,Ich werde deine Kutsche ziehen!
+Dialogue: 0,0:05:09.66,0:05:11.79,Default,Naofumi,0000,0000,0000,,Nein. Nicht bei deiner Verfassung …
+Dialogue: 0,0:05:11.79,0:05:14.04,Default,Melty,0000,0000,0000,,Wenn Filo geht, gehe ich auch!
+Dialogue: 0,0:05:14.04,0:05:15.54,Default,Naofumi,0000,0000,0000,,Du bist eine Prinzessin.
+Dialogue: 0,0:05:15.92,0:05:19.05,Default,Melty,0000,0000,0000,,Ich bin Filos Freundin,\Nbevor ich eine Prinzessin bin!
+Dialogue: 0,0:05:23.97,0:05:27.72,Default,Naofumi,0000,0000,0000,,Wenn irgendwas nicht stimmt,\Nschick ich euch sofort durchs Portal zurück.
+Dialogue: 0,0:05:28.85,0:05:30.52,Default,Filo,0000,0000,0000,,Mir geht’s gut!
+Dialogue: 0,0:05:31.77,0:05:34.56,Default,Naofumi,0000,0000,0000,,Atla, kannst du den Fluch\Nzurückhalten?
+Dialogue: 0,0:05:34.56,0:05:36.23,Default,Atla,0000,0000,0000,,Ja. Ich werde es versuchen.
+Dialogue: 0,0:05:36.23,0:05:38.23,Default,Fohl,0000,0000,0000,,Wenn Atla geht, gehe ich auch!
+Dialogue: 0,0:05:38.23,0:05:40.07,Default,Wyndia,0000,0000,0000,,Ich werde auf jeden Fall mitgehen!
+Dialogue: 0,0:05:40.49,0:05:44.66,Default,Naofumi,0000,0000,0000,,Ist ja gut. Macht euch alle bereit.
+Dialogue: 0,0:05:45.82,0:05:50.62,Internal,Naofumi,0000,0000,0000,,Dann rannte Filo mit all ihrer Kraft\Nzum Dorf im Osten.
+Dialogue: 0,0:05:59.30,0:06:01.22,Default,Naofumi,0000,0000,0000,,Das hast du gut gemacht.
+Dialogue: 0,0:06:01.22,0:06:06.89,Default,Filo,0000,0000,0000,,Meister, ich werde auch … kämpfen …
+Dialogue: 0,0:06:07.30,0:06:08.39,Default,Mann,0000,0000,0000,,Der Heilige!
+Dialogue: 0,0:06:08.39,0:06:09.39,Default,Frau,0000,0000,0000,,Held des Schildes!
+Dialogue: 0,0:06:09.72,0:06:11.85,Default,Naofumi,0000,0000,0000,,Lasst Filo ausruhen.
+Dialogue: 0,0:06:11.85,0:06:12.89,Default,Melty/Atla,0000,0000,0000,,Ja!
+Dialogue: 0,0:06:17.69,0:06:21.28,Default,Atla,0000,0000,0000,,Sie ist sehr erschöpft.\NHilf bitte mit, Melty.
+Dialogue: 0,0:06:21.65,0:06:23.03,Default,Melty,0000,0000,0000,,Verlass dich auf mich.
+Dialogue: 0,0:06:23.03,0:06:25.24,Default,Melty,0000,0000,0000,,First Aqua Heal.
+Dialogue: 0,0:06:25.24,0:06:29.20,Default,Fohl,0000,0000,0000,,I-Ich … gehe etwas zu essen holen!
+Dialogue: 0,0:06:32.50,0:06:38.17,Default,Dorfältester,0000,0000,0000,,Ah, der Held des Schildes!\NEin Drache ist wieder in unser Dorf gekommen.
+Dialogue: 0,0:06:38.17,0:06:39.46,Default,Naofumi,0000,0000,0000,,Wohin ist er?
+Dialogue: 0,0:06:39.46,0:06:42.42,Default,Mann,0000,0000,0000,,Wahrscheinlich\Nin das Drachennest.
+Dialogue: 0,0:06:42.42,0:06:43.51,Default,Naofumi,0000,0000,0000,,Das Drachennest?
+Dialogue: 0,0:06:43.80,0:06:47.47,Default,Dorfältester,0000,0000,0000,,Hinter den Bergen liegt die große Höhle,
+Dialogue: 0,0:06:47.47,0:06:49.97,Default,Dorfältester,0000,0000,0000,,in der dieser verdammte\NDrache einst hauste.
+Dialogue: 0,0:06:50.39,0:06:54.06,Default,Dorfältester,0000,0000,0000,,Eine weitere Plage wäre undenkbar!
+Dialogue: 0,0:06:54.06,0:06:56.23,Default,Dorfältester,0000,0000,0000,,Bitte rettet unser Dorf!
+Dialogue: 0,0:06:58.81,0:07:02.69,Default,Sadeena,0000,0000,0000,,Wir haben hier keine Zeit zu verlieren.\NWir müssen weiterziehen.
+Dialogue: 0,0:07:02.69,0:07:03.78,Default,Naofumi,0000,0000,0000,,Ja.
+Dialogue: 0,0:07:24.21,0:07:28.47,Default,Sadeena,0000,0000,0000,,Die Raserei lässt sich nur stoppen,\Nindem wir Gaelion schwächen
+Dialogue: 0,0:07:28.47,0:07:31.68,Default,Sadeena,0000,0000,0000,,und ihn dazu bringen,\Nden Kern des Drachenkaisers auszuspucken.
+Dialogue: 0,0:07:31.68,0:07:35.60,Default,Naofumi,0000,0000,0000,,Was ist, wenn der Kern Gaelions\Ngesamten Körper eingenommen hat?
+Dialogue: 0,0:07:36.39,0:07:38.81,Default,Sadeena,0000,0000,0000,,Dann müssen wir eine\NEntscheidung treffen …
+Dialogue: 0,0:07:40.90,0:07:42.27,Default,Naofumi,0000,0000,0000,,Verstehe …
+Dialogue: 0,0:07:57.29,0:07:59.00,Default,Wyndia,0000,0000,0000,,Dark Fire Palette!
+Dialogue: 0,0:08:09.34,0:08:12.14,Default,Naofumi,0000,0000,0000,,Du kannst Magie einsetzen?
+Dialogue: 0,0:08:12.14,0:08:14.81,Default,Wyndia,0000,0000,0000,,Wenn ich muss, schon.
+Dialogue: 0,0:08:14.81,0:08:17.31,Default,Sadeena,0000,0000,0000,,Oh, das wusstest du nicht?
+Dialogue: 0,0:08:17.31,0:08:20.27,Default,Sadeena,0000,0000,0000,,Wyndia ist eine Meisterin\Nder Drachenadertechnik.
+Dialogue: 0,0:08:20.27,0:08:21.77,Default,Naofumi,0000,0000,0000,,Was ist das für eine Art von Magie?
+Dialogue: 0,0:08:22.11,0:08:26.36,Default,Sadeena,0000,0000,0000,,Es ist Magie, die sich die Kraft der\NDrachenadern im Boden leiht und aktiviert.
+Dialogue: 0,0:08:26.78,0:08:31.57,Default,Sadeena,0000,0000,0000,,Wenn man sie beherrscht, kann man damit\NKooperations- und Störungsmagie wirken.
+Dialogue: 0,0:08:31.57,0:08:33.53,Default,Raphtalia,0000,0000,0000,,Kooperationsmagie?
+Dialogue: 0,0:08:34.62,0:08:36.58,Default,Raphtalia,0000,0000,0000,,Wyndia, du bist unglaublich!
+Dialogue: 0,0:08:37.50,0:08:39.50,Default,Wyndia,0000,0000,0000,,Hat mein Papa mir beigebracht.
+Dialogue: 0,0:08:51.76,0:08:54.68,Default,Atla,0000,0000,0000,,Ist alles gut? Wie fühlst du dich?
+Dialogue: 0,0:08:54.68,0:08:58.43,Default,Fohl,0000,0000,0000,,Ich habe eine Menge Fische\Nfür dich gefangen, Filo!
+Dialogue: 0,0:09:00.64,0:09:04.27,Default,Filo,0000,0000,0000,,Danke. Mir geht’s schon wieder …
+Dialogue: 0,0:09:04.82,0:09:05.73,Default,Melty,0000,0000,0000,,Filo!
+Dialogue: 0,0:09:14.58,0:09:17.29,Default,Atla,0000,0000,0000,,Filo, du musst dich beruhigen!
+Dialogue: 0,0:09:17.87,0:09:19.29,Default,Melty,0000,0000,0000,,Filo!
+Dialogue: 0,0:09:20.04,0:09:21.25,Default,Melty,0000,0000,0000,,Filo!
+Dialogue: 0,0:09:37.64,0:09:40.56,Internal,Ren,0000,0000,0000,,Hier ist er also\Nein Drachenzombie geworden …
+Dialogue: 0,0:09:41.56,0:09:47.02,Internal,Ren,0000,0000,0000,,Ich kann mich nicht genug für die Opfer\Nentschuldigen, die du gebracht hast.
+Dialogue: 0,0:09:54.53,0:09:56.70,Default,Naofumi,0000,0000,0000,,Um die Welt zu retten,
+Dialogue: 0,0:09:56.70,0:10:00.62,Default,Naofumi,0000,0000,0000,,muss man etwas opfern, um stark zu werden.\NDas heißt es, ein Held zu sein.
+Dialogue: 0,0:10:01.58,0:10:03.08,Default,Naofumi,0000,0000,0000,,Sei bereit.
+Dialogue: 0,0:10:15.43,0:10:17.39,Default,Naofumi,0000,0000,0000,,Es ist irgendwo hier.
+Dialogue: 0,0:10:18.76,0:10:20.14,Default,Naofumi,0000,0000,0000,,Das …
+Dialogue: 0,0:10:21.43,0:10:28.94,TypePlaceholder,TITEL,0000,0000,0000,,{\pos(563.455,245.818)\fnGeorgia BOld\bord1\c&H210D8E&\3a&H30&\fad(562,0)\fs-4}T{\fs-3}HE {\fs+4}R{\fs-3}ISING OF THE\N{\fs+10}\hS{\fs-3}HIELD\h{\fs+5}H{\fs-3}ERO
+Dialogue: 0,0:10:22.56,0:10:24.02,Default,Naofumi,0000,0000,0000,,ist das Drachennest.
+Dialogue: 0,0:10:36.82,0:10:38.87,Default,Naofumi,0000,0000,0000,,Raphtalia,\Nkannst du Licht machen?
+Dialogue: 0,0:10:38.87,0:10:39.79,Default,Raphtalia,0000,0000,0000,,Ja.
+Dialogue: 0,0:10:40.29,0:10:41.62,Default,Raphtalia,0000,0000,0000,,Dreifa Light!
+Dialogue: 0,0:10:49.17,0:10:51.25,Default,Naofumi,0000,0000,0000,,Wie weit ist es noch?
+Dialogue: 0,0:10:51.25,0:10:54.22,Default,Raphtalia,0000,0000,0000,,Ob Gaelion da hinten ist?
+Dialogue: 0,0:11:03.85,0:11:05.73,Default,Raphtalia,0000,0000,0000,,Ren und Wyndia!
+Dialogue: 0,0:11:11.19,0:11:13.28,Default,Naofumi,0000,0000,0000,,Ren! Wyndia!
+Dialogue: 0,0:11:17.24,0:11:18.78,Default,Ren,0000,0000,0000,,Es ist alles in Ordnung.
+Dialogue: 0,0:11:21.03,0:11:22.49,Default,Ren,0000,0000,0000,,Alles gut?
+Dialogue: 0,0:11:23.16,0:11:24.71,Default,Wyndia,0000,0000,0000,,Äh, ja …
+Dialogue: 0,0:11:25.12,0:11:26.42,Default,Ren,0000,0000,0000,,Ein Glück.
+Dialogue: 0,0:11:27.08,0:11:28.42,Default,Naofumi,0000,0000,0000,,Erst Shield!
+Dialogue: 0,0:11:33.00,0:11:34.38,Default,Sadeena,0000,0000,0000,,Willst du draußen warten?
+Dialogue: 0,0:11:34.84,0:11:37.34,Default,Wyndia,0000,0000,0000,,Nein. Ich gehe weiter!
+Dialogue: 0,0:11:38.43,0:11:39.59,Default,Naofumi,0000,0000,0000,,Verstanden.
+Dialogue: 0,0:11:48.73,0:11:50.77,Default,Naofumi,0000,0000,0000,,Was ist das für eine Höhle?
+Dialogue: 0,0:11:51.06,0:11:53.36,Default,Raphtalia,0000,0000,0000,,Das Licht reicht nicht\Nbis ans andere Ende.
+Dialogue: 0,0:11:53.36,0:11:54.48,Default,Wyndia,0000,0000,0000,,Einen Moment.
+Dialogue: 0,0:11:58.78,0:12:00.70,Default,Naofumi,0000,0000,0000,,Wyndia, was ist los?
+Dialogue: 0,0:12:03.62,0:12:06.33,Default,Wyndia,0000,0000,0000,,Drachenader, gib mir Licht.
+Dialogue: 0,0:12:18.43,0:12:19.63,Default,Raphtalia,0000,0000,0000,,Schön …
+Dialogue: 0,0:12:20.93,0:12:22.85,Default,Naofumi,0000,0000,0000,,Warst du schon mal hier?
+Dialogue: 0,0:12:23.72,0:12:25.14,Default,Wyndia,0000,0000,0000,,Ja, vor langer Zeit.
+Dialogue: 0,0:12:30.15,0:12:31.52,Default,Raphtalia,0000,0000,0000,,Meister Naofumi!
+Dialogue: 0,0:12:39.49,0:12:40.45,Default,Naofumi,0000,0000,0000,,Gaelion!
+Dialogue: 0,0:12:40.45,0:12:44.66,Default,Melty,0000,0000,0000,,Halt!
+Dialogue: 0,0:12:52.58,0:12:53.46,Default,Melty,0000,0000,0000,,Filo!
+Dialogue: 0,0:12:54.04,0:12:55.63,Default,Naofumi,0000,0000,0000,,Was ist passiert?!
+Dialogue: 0,0:12:55.63,0:12:58.42,Default,Melty,0000,0000,0000,,Filo hat sich plötzlich\Nseltsam verhalten.
+Dialogue: 0,0:12:58.42,0:13:01.64,Default,Melty,0000,0000,0000,,Wir haben sie immer wieder angesprochen,\Naber sie hat nicht gehört!
+Dialogue: 0,0:13:01.64,0:13:03.35,Default,Naofumi,0000,0000,0000,,Was tut sie da?
+Dialogue: 0,0:13:09.77,0:13:10.44,Default,Sadeena,0000,0000,0000,,Nicht!
+Dialogue: 0,0:13:13.23,0:13:14.11,Default,Melty,0000,0000,0000,,Nein!
+Dialogue: 0,0:13:17.44,0:13:19.03,Default,Melty,0000,0000,0000,,Filo!
+Dialogue: 0,0:13:20.36,0:13:23.49,Default,Naofumi,0000,0000,0000,,Es gibt eine Reaktion!\NFilo ist noch am Leben!
+Dialogue: 0,0:13:23.49,0:13:26.20,Default,Sadeena,0000,0000,0000,,Wenn wir den Kern entfernen,\Nkann sie zurückkommen!
+Dialogue: 0,0:13:26.20,0:13:27.54,Default,Naofumi,0000,0000,0000,,Lasst euch nicht erwischen!
+Dialogue: 0,0:13:27.54,0:13:28.41,Default,Raphtalia,0000,0000,0000,,Ja!
+Dialogue: 0,0:13:33.04,0:13:34.00,Default,Ren,0000,0000,0000,,Meteorschwert!
+Dialogue: 0,0:13:35.13,0:13:36.59,Default,Sadeena,0000,0000,0000,,Zweit Thunderbolt!
+Dialogue: 0,0:14:01.61,0:14:03.20,Default,Fohl,0000,0000,0000,,Der ist echt riesig …
+Dialogue: 0,0:14:06.16,0:14:07.49,Default,Raphtalia,0000,0000,0000,,Das lasse ich nicht zu!
+Dialogue: 0,0:14:07.49,0:14:08.62,Default,Raphtalia,0000,0000,0000,,Stardust Blade!
+Dialogue: 0,0:14:09.04,0:14:11.00,Default,Ren,0000,0000,0000,,Meteorschwert!
+Dialogue: 0,0:14:13.04,0:14:13.75,Default,Ren,0000,0000,0000,,Der ist hart!
+Dialogue: 0,0:14:16.33,0:14:17.38,Default,Sadeena,0000,0000,0000,,Blitzharpune!
+Dialogue: 0,0:14:23.22,0:14:26.14,Default,Sadeena,0000,0000,0000,,Er ist wirklich zäh. Nicht mal\Nmeine Spezialattacke wirkt.
+Dialogue: 0,0:14:26.14,0:14:28.47,Default,Naofumi,0000,0000,0000,,Dann eben Unterstützungsmagie!
+Dialogue: 0,0:14:28.47,0:14:30.68,Default,Naofumi,0000,0000,0000,,All Zweit Aura!
+Dialogue: 0,0:14:36.40,0:14:38.65,Default,Raphtalia,0000,0000,0000,,Light Stardust Blade!
+Dialogue: 0,0:14:42.44,0:14:43.53,Default,Fohl,0000,0000,0000,,Der hat gesessen!
+Dialogue: 0,0:14:45.70,0:14:46.82,Default,Eclair,0000,0000,0000,,Hierher!
+Dialogue: 0,0:14:57.71,0:14:59.92,Default,Melty,0000,0000,0000,,Gib uns Filo zurück!
+Dialogue: 0,0:14:59.92,0:15:02.34,Default,Melty,0000,0000,0000,,Dreifa Aqua Slash!
+Dialogue: 0,0:15:11.56,0:15:13.48,Default,Fohl,0000,0000,0000,,Hurra!
+Dialogue: 0,0:15:18.90,0:15:21.07,Default,Sadeena,0000,0000,0000,,Es klappt!\NWir bringen ihn in Bedrängnis!
+Dialogue: 0,0:15:21.07,0:15:21.86,Default,Wyndia,0000,0000,0000,,Wartet!
+Dialogue: 0,0:15:22.82,0:15:24.95,Default,Wyndia,0000,0000,0000,,Wartet!
+Dialogue: 0,0:15:24.95,0:15:26.03,Default,Wyndia,0000,0000,0000,,Hör auf …
+Dialogue: 0,0:15:26.49,0:15:28.70,Default,Wyndia,0000,0000,0000,,Hör auf, Papa!
+Dialogue: 0,0:15:37.21,0:15:40.59,Default,Wyndia,0000,0000,0000,,Papa … Hör auf, zu kämpfen.
+Dialogue: 0,0:15:42.59,0:15:44.55,Default,Raphtalia,0000,0000,0000,,Was hat das zu bedeuten?
+Dialogue: 0,0:15:45.92,0:15:50.97,Default,Wyndia,0000,0000,0000,,Mein Papa war ein Drache,\Ndessen Revier hier war.
+Dialogue: 0,0:16:05.61,0:16:10.07,Flashback,Wyndia,0000,0000,0000,,Nein! Lasst mich los! Papa!
+Dialogue: 0,0:16:11.03,0:16:13.91,Flashback,Wyndia,0000,0000,0000,,Papa!
+Dialogue: 0,0:16:17.66,0:16:20.67,Default,Ren,0000,0000,0000,,Oh nein, dann habe ich …
+Dialogue: 0,0:16:21.50,0:16:25.88,Internal,Ren,0000,0000,0000,,Ich verstehe. Er ist zu einem Dragon Zombie\Ngeworden, um dich zu beschützen.
+Dialogue: 0,0:16:33.35,0:16:38.10,Default,Wyndia,0000,0000,0000,,Seit mein Papa getötet wurde,\Nhabe ich euch immer gehasst.
+Dialogue: 0,0:16:38.10,0:16:41.77,Default,Wyndia,0000,0000,0000,,Die Helden haben unser Glück zerstört\Nund ich konnte ihnen nicht verzeihen.
+Dialogue: 0,0:16:43.61,0:16:47.74,Default,Wyndia,0000,0000,0000,,Aber der Held des Schildes\Nwar so nett zu mir!
+Dialogue: 0,0:16:47.74,0:16:50.70,Default,Wyndia,0000,0000,0000,,Er ist anders als die Unmenschen in\Ndiesem Land, die mich auspeitschten!
+Dialogue: 0,0:16:51.53,0:16:53.66,Default,Wyndia,0000,0000,0000,,Er ist nicht wie die Leute im Dorf,
+Dialogue: 0,0:16:53.66,0:16:56.62,Default,Wyndia,0000,0000,0000,,die Papas Schätze gestohlen\Nund zur Schau gestellt haben!
+Dialogue: 0,0:16:57.66,0:17:01.37,Default,Wyndia,0000,0000,0000,,Bitte, gib ihm seinen Körper zurück.
+Dialogue: 0,0:17:01.37,0:17:06.09,Default,Wyndia,0000,0000,0000,,Er hat denselben Namen wie du.\NEr ist noch am Leben.
+Dialogue: 0,0:17:09.09,0:17:12.51,Default,Wyndia,0000,0000,0000,,Du solltest nicht mehr hier sein!
+Dialogue: 0,0:17:33.28,0:17:34.20,Default,Naofumi,0000,0000,0000,,Ren!
+Dialogue: 0,0:17:34.91,0:17:36.62,Default,Ren,0000,0000,0000,,Bist du verletzt?
+Dialogue: 0,0:17:36.62,0:17:37.87,Default,Wyndia,0000,0000,0000,,N-Nein …
+Dialogue: 0,0:17:37.87,0:17:39.04,Default,Eclair,0000,0000,0000,,Geht es dir gut?
+Dialogue: 0,0:17:39.04,0:17:41.33,Default,Wyndia,0000,0000,0000,,Ja, alles in Ordnung, aber …
+Dialogue: 0,0:17:41.33,0:17:42.58,Default,Naofumi,0000,0000,0000,,Dreifa Heal!
+Dialogue: 0,0:17:44.75,0:17:46.13,Default,Naofumi,0000,0000,0000,,Ren, kannst du stehen?
+Dialogue: 0,0:17:46.67,0:17:48.46,Default,Ren,0000,0000,0000,,Ja, das geht schon irgendwie.
+Dialogue: 0,0:17:53.55,0:17:56.51,Default,Wyndia,0000,0000,0000,,Wer ist das? Das ist nicht Papa.
+Dialogue: 0,0:18:01.60,0:18:02.98,Default,Naofumi,0000,0000,0000,,Wyndia, bleib zurück!
+Dialogue: 0,0:18:12.15,0:18:14.28,Default,Dämonendrache,0000,0000,0000,,Ich bin der Dämonendrache.
+Dialogue: 0,0:18:15.66,0:18:19.79,Default,Dämonendrache,0000,0000,0000,,Ich bin der Meister der Monster!
+Dialogue: 0,0:18:20.33,0:18:21.50,Default,Naofumi,0000,0000,0000,,Der Dämonendrache?
+Dialogue: 0,0:18:22.12,0:18:26.92,Internal,Naofumi,0000,0000,0000,,Ach so. Ich habe zwei Kerne verarbeitet.\NDen Dämonen- und den Zombiedrachen.
+Dialogue: 0,0:18:27.34,0:18:30.38,Internal,Naofumi,0000,0000,0000,,Seine Seele hat sich mit der\Nvon Wyndias Vater vermischt!
+Dialogue: 0,0:18:31.59,0:18:38.60,Default,Dämonendrache,0000,0000,0000,,Der schwachen Menschheit will ich\Ndie Herrschaft über die Welt entreißen!
+Dialogue: 0,0:18:38.60,0:18:44.60,Default,Dämonendrache,0000,0000,0000,,Und die Heldin des Jagdwerkzeugs und ihre\NGefährten, die meinen Plan durchkreuzten,
+Dialogue: 0,0:18:44.60,0:18:47.31,Default,Dämonendrache,0000,0000,0000,,werde ich dafür töten!
+Dialogue: 0,0:18:48.40,0:18:54.65,Default,Atla,0000,0000,0000,,Meister Naofumi, eine gewaltige Macht\Nströmt vom Schild in den Drachen.
+Dialogue: 0,0:18:55.57,0:18:58.03,Default,Naofumi,0000,0000,0000,,Mach dir keine Sorgen.\NBleibt zurück.
+Dialogue: 0,0:18:58.03,0:18:58.62,Default,Atla,0000,0000,0000,,Aber …
+Dialogue: 0,0:19:02.29,0:19:03.04,Default,Atla,0000,0000,0000,,Ja.
+Dialogue: 0,0:19:03.37,0:19:06.54,Default,Melty,0000,0000,0000,,Wo ist Filo? Gib sie sofort zurück!
+Dialogue: 0,0:19:07.96,0:19:12.59,Default,Dämonendrache,0000,0000,0000,,Du meinst das Monster,\Ndas in dieser Welt als Filorial bekannt ist?
+Dialogue: 0,0:19:18.22,0:19:19.35,Default,Melty,0000,0000,0000,,Filo …
+Dialogue: 0,0:19:19.35,0:19:20.60,Default,Raphtalia,0000,0000,0000,,Filo!
+Dialogue: 0,0:19:24.02,0:19:28.02,Default,Dämonendrache,0000,0000,0000,,Werde zu meinem Fleisch und Blut\Nund erfülle meinen Traum!
+Dialogue: 0,0:19:32.82,0:19:35.99,Default,Naofumi,0000,0000,0000,,Zweit Aura! Raphtalia!
+Dialogue: 0,0:19:36.28,0:19:36.86,Default,Raphtalia,0000,0000,0000,,Ja!
+Dialogue: 0,0:19:38.41,0:19:39.66,Default,Naofumi,0000,0000,0000,,Erst Shield!
+Dialogue: 0,0:19:40.74,0:19:42.66,Default,Raphtalia,0000,0000,0000,,Light Stardust Blade!
+Dialogue: 0,0:20:00.39,0:20:02.51,Default,Melty,0000,0000,0000,,Dreifa Aqua Slash!
+Dialogue: 0,0:20:06.27,0:20:09.73,Default,Sadeena,0000,0000,0000,,Das bringt nichts. Es ist, als ob\Ndie Angriffe nicht funktionieren würden.
+Dialogue: 0,0:20:09.73,0:20:11.69,Default,Melty,0000,0000,0000,,Die Magie wird auch\Nunwirksam gemacht!
+Dialogue: 0,0:20:12.90,0:20:14.36,Default,Naofumi,0000,0000,0000,,Es gibt eine Möglichkeit.
+Dialogue: 0,0:20:15.03,0:20:19.24,Default,Naofumi,0000,0000,0000,,Die Verteidigung des Dämonendrachen\Nläuft wahrscheinlich über meinen Schild.
+Dialogue: 0,0:20:19.86,0:20:23.99,Default,Naofumi,0000,0000,0000,,Wenn ich den Wrath-Schild\Nalso absichtlich nicht stärke,
+Dialogue: 0,0:20:23.99,0:20:26.33,Default,Naofumi,0000,0000,0000,,sollte ich ihn schwächen können.
+Dialogue: 0,0:20:26.66,0:20:29.92,Default,Sadeena,0000,0000,0000,,Aber wenn du das tust,\Nwirst du auch schwächer, Naofumi.
+Dialogue: 0,0:20:30.29,0:20:32.29,Default,Naofumi,0000,0000,0000,,Keine Zeit zum Abwägen.
+Dialogue: 0,0:20:32.29,0:20:33.46,Default,Naofumi,0000,0000,0000,,Bevor Filos Leben zu Ende geht …
+Dialogue: 0,0:20:33.46,0:20:37.38,Default,Dämonendrache,0000,0000,0000,,Glaubst du,\Ndass ich das zulassen werde?
+Dialogue: 0,0:20:41.18,0:20:43.51,stats_unlock(fad250;175),,0000,0000,0000,,{\fad(250,175)\pos(320,59.5)}Willst du Wrath Shield IV\Nvon +7 -> +8 verstärken?
+Dialogue: 0,0:20:43.68,0:20:44.26,stats_unlock(fad250;175),,0000,0000,0000,,{\fad(250,0)\pos(320,59.5)}Wrath Shield IV, Verstärkung erfolgreich.
+Dialogue: 0,0:20:44.64,0:20:46.18,Default,Naofumi,0000,0000,0000,,Er hat ihn übernommen?!
+Dialogue: 0,0:20:46.35,0:20:46.98,stats_unlock(fad250;175),,0000,0000,0000,,{\fad(250,175)\pos(320,59.5)}Willst du Wrath Shield IV\Nvon +8 -> +9 verstärken?
+Dialogue: 0,0:20:47.02,0:20:47.85,stats_unlock(fad250;175),,0000,0000,0000,,{\pos(320,59.5)\fad(250,175)}Wrath Shield IV, Verstärkung erfolgreich.
+Dialogue: 0,0:20:47.93,0:20:48.56,stats_unlock(fad250;175),,0000,0000,0000,,{\fad(250,175)\pos(320,59.5)}Willst du Wrath Shield IV\Nvon +9 -> +10 verstärken?
+Dialogue: 0,0:20:48.60,0:20:49.27,stats_unlock(fad250;175),,0000,0000,0000,,{\fad(250,175)\pos(320,59.5)}Wrath Shield IV, Verstärkung erfolgreich.
+Dialogue: 0,0:20:49.60,0:20:50.23,stats_unlock(fad250;175),,0000,0000,0000,,{\pos(320,59.5)\fad(250,175)}Willst du Wrath Shield IV\Nvon SR -> SR verstärken?
+Dialogue: 0,0:20:50.27,0:20:51.19,stats_unlock(fad250;175),,0000,0000,0000,,{\pos(320,59.5)\fad(250,175)}Wrath Shield IV, Verstärkung erfolgreich.
+Dialogue: 0,0:20:58.07,0:20:59.03,Default,Naofumi,0000,0000,0000,,Lauft weg!
+Dialogue: 0,0:21:25.26,0:21:26.43,Default,Naofumi,0000,0000,0000,,Raphtalia!
+Dialogue: 0,0:21:27.31,0:21:28.52,stats_unlock(fad250;175),,0000,0000,0000,,{\pos(320,59.5)\fad(0,175)}Wrath Shield IV, Verstärkung erfolgreich.
+Dialogue: 0,0:21:31.60,0:21:34.27,Default,Wyndia,0000,0000,0000,,Bitte! Papa, komm zurück!
+Dialogue: 0,0:21:41.86,0:21:42.95,Default,Naofumi,0000,0000,0000,,Mist!
+Dialogue: 0,0:21:46.16,0:21:47.04,Default,Naofumi,0000,0000,0000,,Meteorschild!
+Dialogue: 0,0:21:47.04,0:21:47.79,Default,Naofumi,0000,0000,0000,,Erst Shield!
+Dialogue: 0,0:21:47.79,0:21:48.58,Default,Naofumi,0000,0000,0000,,Second Shield!
+Dialogue: 0,0:21:48.58,0:21:49.66,Default,Naofumi,0000,0000,0000,,Dritt Shield!
+Dialogue: 0,0:21:49.66,0:21:51.16,Default,Naofumi,0000,0000,0000,,E Float Shield!
+Dialogue: 0,0:22:05.05,0:22:12.27,Credits,CREDITS,0000,0000,0000,,{\blur2\fad(450,450)}Übersetzung: Michael Ebersberger\NSpotting: Michael Gohl
+Dialogue: 0,0:22:12.56,0:22:19.78,Credits,CREDITS,0000,0000,0000,,{\blur2\fad(450,450)}Revision & Typeset: Mia Herkt\NQualitätskontrolle: Jacqueline Philippi
+Dialogue: 0,0:22:12.56,0:22:19.78,Credits,CREDITS,0000,0000,0000,,{\blur2\an1\fad(450,450)}Projektleitung: Tobias Philippi
+Dialogue: 0,0:23:36.23,0:23:40.11,EpNext(fad375;0),,0000,0000,0000,,{\fad(375,0)}Dämonendrache
+

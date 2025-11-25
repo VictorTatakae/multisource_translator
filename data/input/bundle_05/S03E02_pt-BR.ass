@@ -1,0 +1,380 @@
+[Script Info]
+Title: [Erai-raws] Português (Brasil)
+ScaledBorderAndShadow: yes
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Yuusha-Main,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: Yuusha-Main-Top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,0040,0040,0015,0
+Style: Yuusha-Italics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,0
+Style: Yuusha-Italics-Top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,1,8,0040,0040,0015,0
+Style: Yuusha-Flashback,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: Yuusha-Flashback-Top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,-1,0,0,0,100,100,0,0,1,2,1,8,0040,0040,0015,1
+Style: Yuusha-Flashback-Italics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,-1,-1,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: Yuusha-Flashback-Italics-Top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,-1,-1,0,0,100,100,0,0,1,2,1,8,0040,0040,0015,1
+Style: Yuusha-Flashback-Inside,Trebuchet MS,22,&H00CCCCCC,&H000000FF,&H00400000,&H00400000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: Yuusha-Flashback-Inside-Italics,Trebuchet MS,22,&H00CCCCCC,&H000000FF,&H00400000,&H00400000,-1,-1,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: Yuusha-EpTitle,Times New Roman,18,&H00F3F4F2,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,0005,0005,0282,1
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: italicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashback italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashbacktop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0018,0
+Style: flashbackitalicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: overlaptop,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap italics,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: doublespeak,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,4,2,0010,0010,0018,0
+Style: sign_81788_789_Walking_Over_Cor,Times New Roman,20,&H00F3F4F2,&H000000FF,&H000A0A09,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0200,1
+Style: sign_3005_15_The_Records_of_t,Times New Roman,16,&H007C87A3,&H000000FF,&H005E5682,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0030,0030,0020,1
+Style: sign_1787_24_Pekkul_Kigurumi,Trebuchet MS,16,&H05FFFFFF,&H000000FF,&H4BA1B8B6,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,1,0030,0030,0020,1
+Style: sign_5878_69_The_Rising_of_th,Times New Roman,30,&H00712B7A,&H000000FF,&H00D49CD8,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0030,0030,0020,1
+Style: sign_6006_70_Episode_1__A_New,Times New Roman,16,&H00F3F4F2,&H000000FF,&H960A0A09,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,1,0030,0030,0020,1
+Style: sign_22640_194_If_a_______summo,Times New Roman,15,&H00000000,&H000000FF,&H00232E31,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0030,0030,0020,1
+Style: sign_904_11_tl_dr___don_t_ca,Arial,15,&H05212918,&H000000FF,&H19A1B8B6,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,1,0030,0030,0020,1
+Style: sign_1870_10_Illustration__Su,Georgia,8,&H05FFFFFF,&H000000FF,&H19000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,1,0030,0030,0020,1
+Style: sign_34289_276_Thank_you__,Arial,25,&H05434643,&H000000FF,&H19A1B8B6,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,9,0030,0030,0020,1
+Style: Ata,Times New Roman,10,&H00FEFCFF,&H000000FF,&H00928485,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,0005,0005,0015,1
+Style: Ata 2,Times New Roman,10,&H00FEFCFF,&H000000FF,&H00071F35,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,0005,0005,0015,1
+Style: Marca,Times New Roman,12,&H00FEFCFF,&H000000FF,&H00071F35,&H00000000,0,0,0,0,100,100,0,0,1,2,0,7,0244,0341,0045,1
+Style: Condições,Times New Roman,12,&H006F7C83,&H000000FF,&H00071F35,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,0005,0005,0015,1
+Style: Invocar,Times New Roman,12,&H00FEFCFF,&H000000FF,&H00071F35,&H00000000,0,0,0,0,100,100,0,0,1,2,0,7,0215,0380,0235,1
+Style: Escudo,Times New Roman,15,&H00FEFCFF,&H000000FF,&H0088948A,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0005,0005,0015,1
+Style: Ata 3,Times New Roman,12,&H00FEFCFF,&H000000FF,&H0088948A,&H00000000,0,0,0,0,100,100,0,0,1,1,0,8,0005,0005,0015,1
+Style: Desbloqueado,Times New Roman,15,&H00FEFCFF,&H000000FF,&H0088948A,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,1,0005,0005,0015,1
+Style: Árvore,Times New Roman,12,&H00FEFCFF,&H000000FF,&H002B272F,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,0005,0005,0015,1
+Style: Vender,Times New Roman,16,&H00FFFFFF,&H000000FF,&H00A1B8B6,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,1,0030,0030,0020,1
+Style: sign_5955_39_Escravo_A_obtido 2,Trebuchet MS,12,&H00FFFFFF,&H000000FF,&H0008100C,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0005,0005,0170,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:12.44,0:00:13.95,Yuusha-Main,Sponsor,0000,0000,0000,,Leve-os.
+Dialogue: 0,0:00:13.95,0:00:16.95,Yuusha-Main,Sponsor,0000,0000,0000,,Ganhe um monte de\Npartidas e os promova.
+Dialogue: 0,0:00:18.63,0:00:21.52,Yuusha-Main,Naofumi,0000,0000,0000,,Entendi.\NEle é um patrocinador então?
+Dialogue: 0,0:00:23.84,0:00:25.57,Yuusha-Main,Topack,0000,0000,0000,,Ela já consegue usar.
+Dialogue: 0,0:00:25.96,0:00:31.15,Yuusha-Italics,MC,0000,0000,0000,,Agora é hora de anunciar o próximo\Noponente do Time Rockvalley!
+Dialogue: 0,0:00:31.15,0:00:32.61,Yuusha-Main,Raphtalia,0000,0000,0000,,Já escolheram?
+Dialogue: 0,0:00:32.61,0:00:33.37,Yuusha-Main,Naofumi,0000,0000,0000,,É...
+Dialogue: 0,0:00:33.69,0:00:35.50,Yuusha-Main,MC,0000,0000,0000,,O próximo oponente é...
+Dialogue: 0,0:00:35.50,0:00:38.91,Yuusha-Main,MC,0000,0000,0000,,Oh? Parece que vários times desistiram!
+Dialogue: 0,0:00:38.91,0:00:40.89,Yuusha-Main,MC,0000,0000,0000,,Bom, vamos anunciar o nome outro dia!
+Dialogue: 0,0:00:42.07,0:00:43.07,Yuusha-Main,Naofumi,0000,0000,0000,,Desistiram?
+Dialogue: 0,0:00:43.07,0:00:44.54,Yuusha-Main,Raphtalia,0000,0000,0000,,Como assim?
+Dialogue: 0,0:00:49.28,0:00:52.14,Yuusha-Main,Filo,0000,0000,0000,,Balança, balança!
+Dialogue: 0,0:00:59.91,0:01:09.29,sign_5878_69_The_Rising_of_th,Sign,0000,0000,0000,,{\bord1\3c&HD49CD8&\3a&HC8&\shad1\4c&H000000&\4a&HC8&\c&HC1B0C9&\t(1,110,\c&HF6FFFB&)\t(235,611,\c&H9263F2&)}The Rising of the Shield Hero
+Dialogue: 0,0:02:23.99,0:02:29.21,Yuusha-EpTitle,Sign,0000,0000,0000,,{\blur2\fad(550,596)\3c&H0A0A09&\3a&H7D&\pos(503,315)}Episódio 2\h\h\h\h\hNadia
+Dialogue: 0,0:02:27.26,0:02:30.16,Yuusha-Main-Top,Nadia,0000,0000,0000,,Parece que no fim você\Nganhou, Rock-chan.
+Dialogue: 0,0:02:31.15,0:02:34.71,Yuusha-Main,Nadia,0000,0000,0000,,Você não só quis o dinheiro da luta,\Ncomo apostou em si mesmo.
+Dialogue: 0,0:02:34.71,0:02:36.71,Yuusha-Main,Nadia,0000,0000,0000,,Você deve querer muito dinheiro.
+Dialogue: 0,0:02:38.45,0:02:41.06,Yuusha-Main,Naofumi,0000,0000,0000,,O que vai fazer?\NVai espalhar por aí?
+Dialogue: 0,0:02:41.31,0:02:43.69,Yuusha-Main,Nadia,0000,0000,0000,,Eu não faria algo tão horrível.
+Dialogue: 0,0:02:43.69,0:02:44.88,Yuusha-Main,Nadia,0000,0000,0000,,Em troca...
+Dialogue: 0,0:02:50.85,0:02:53.15,Yuusha-Main,Nadia,0000,0000,0000,,Passe a noite comigo.
+Dialogue: 0,0:02:58.41,0:02:59.88,Yuusha-Main,Naofumi,0000,0000,0000,,Que gostoso.
+Dialogue: 0,0:02:59.88,0:03:02.60,Yuusha-Main,Naofumi,0000,0000,0000,,Apesar de ter uma fruta inteira de cohol.
+Dialogue: 0,0:03:02.60,0:03:04.20,Yuusha-Main,Nadia,0000,0000,0000,,Você consegue beber isso?
+Dialogue: 0,0:03:04.64,0:03:08.06,Yuusha-Main,Naofumi,0000,0000,0000,,Sim. Eu consigo tomar várias doses desse.
+Dialogue: 0,0:03:08.06,0:03:10.54,Yuusha-Main,Naofumi,0000,0000,0000,,Vamos, diga tudo o que sabe.
+Dialogue: 0,0:03:14.82,0:03:16.21,Yuusha-Main,Naofumi,0000,0000,0000,,Que foi?
+Dialogue: 0,0:03:17.70,0:03:20.36,Yuusha-Main,Nadia,0000,0000,0000,,Não quer conversar enquanto\Nsente a brisa da noite?
+Dialogue: 0,0:03:24.17,0:03:27.82,Yuusha-Main,Nadia,0000,0000,0000,,Então agora terá uma luta\Nde todos contra todos.
+Dialogue: 0,0:03:27.82,0:03:29.36,Yuusha-Main,Naofumi,0000,0000,0000,,Entendi.
+Dialogue: 0,0:03:29.36,0:03:33.70,Yuusha-Main,Naofumi,0000,0000,0000,,Então é normal saber quem é seu\Npróximo oponente logo depois da luta?
+Dialogue: 0,0:03:33.70,0:03:34.78,Yuusha-Main,Nadia,0000,0000,0000,,É.
+Dialogue: 0,0:03:34.78,0:03:40.58,Yuusha-Main,Nadia,0000,0000,0000,,E se os times desistirem, você ganha por\Npadrão e fica um tempo sem disputas.
+Dialogue: 0,0:03:40.58,0:03:41.56,Yuusha-Main,Naofumi,0000,0000,0000,,Entendi.
+Dialogue: 0,0:03:41.56,0:03:43.73,Yuusha-Main,Naofumi,0000,0000,0000,,E a razão pela qual houve\Ntantas desistências...
+Dialogue: 0,0:03:44.37,0:03:45.91,Yuusha-Main,Naofumi,0000,0000,0000,,Foi por isso?
+Dialogue: 0,0:03:49.16,0:03:51.51,Yuusha-Main,Man A,0000,0000,0000,,Nadia! E Rockvalley!
+Dialogue: 0,0:03:51.51,0:03:53.84,Yuusha-Main,Man A,0000,0000,0000,,Morram por nós!
+Dialogue: 0,0:03:54.15,0:03:57.25,Yuusha-Main,Naofumi,0000,0000,0000,,Então não estão sob suas ordens?
+Dialogue: 0,0:03:57.25,0:03:59.29,Yuusha-Main,Nadia,0000,0000,0000,,Ai, que rude.
+Dialogue: 0,0:04:00.71,0:04:03.04,Yuusha-Main,Nadia,0000,0000,0000,,Como fonte de meu poder, eu ordeno a ti.
+Dialogue: 0,0:04:03.04,0:04:08.80,Yuusha-Main,Nadia,0000,0000,0000,,Decifre as leis da natureza e permita\Nque o raio caia sob meus inimigos!
+Dialogue: 0,0:04:04.09,0:04:04.85,Yuusha-Main-Top,Naofumi,0000,0000,0000,,Magia?
+Dialogue: 0,0:04:09.62,0:04:12.35,Yuusha-Main,Nadia,0000,0000,0000,,All Drifa! Corrente de Raios!
+Dialogue: 0,0:04:22.42,0:04:23.90,Yuusha-Main,Naofumi,0000,0000,0000,,Que poder...
+Dialogue: 0,0:04:24.34,0:04:27.75,Yuusha-Main,Naofumi,0000,0000,0000,,Então o pessoal desiste porque\Nsão atacados no meio da noite?
+Dialogue: 0,0:04:27.75,0:04:30.65,Yuusha-Main,Nadia,0000,0000,0000,,Você precisa tomar cuidado,\Npois fazem de tudo.
+Dialogue: 0,0:04:31.01,0:04:34.37,Yuusha-Main,Naofumi,0000,0000,0000,,Afinal, você até colocou\Num cohol na minha bebida.
+Dialogue: 0,0:04:38.69,0:04:39.73,Yuusha-Main,Naofumi,0000,0000,0000,,Sai de mim!
+Dialogue: 0,0:04:43.38,0:04:46.39,Yuusha-Main,Nadia,0000,0000,0000,,Espero que não nos\Nencontremos no coliseu.
+Dialogue: 0,0:04:46.74,0:04:49.07,Yuusha-Main,Nadia,0000,0000,0000,,Gostaria que desistisse\Nem algum momento.
+Dialogue: 0,0:04:52.06,0:04:55.30,Yuusha-Italics,Naofumi,0000,0000,0000,,No dia seguinte, os oponentes\Ndesistiram também.
+Dialogue: 0,0:05:02.10,0:05:05.75,Yuusha-Italics,Naofumi,0000,0000,0000,,E a luta seguinte com os\Nmonstros foi bem fácil.
+Dialogue: 0,0:05:05.75,0:05:08.07,Yuusha-Italics,Naofumi,0000,0000,0000,,Mas usamos magia de ilusão\Npara parecer que foi difícil.
+Dialogue: 0,0:05:08.07,0:05:11.46,Yuusha-Flashback,MC,0000,0000,0000,,O-O vencedor é o Time Rockvalley!
+Dialogue: 0,0:05:11.46,0:05:14.71,Yuusha-Flashback,MC,0000,0000,0000,,Eles derrotaram três grifos\Ndepois de uma batalha intensa!
+Dialogue: 0,0:05:15.03,0:05:18.03,Yuusha-Flashback,MC,0000,0000,0000,,Estamos vendo o surgimento\Nde um novo grupo daqueles!
+Dialogue: 0,0:05:18.03,0:05:19.65,Yuusha-Flashback,Crowd,0000,0000,0000,,Boa, Rockvalley!
+Dialogue: 0,0:05:19.65,0:05:21.62,Yuusha-Flashback,Crowd,0000,0000,0000,,Marmelada!
+Dialogue: 0,0:05:23.47,0:05:26.41,Yuusha-Italics,Naofumi,0000,0000,0000,,Com cada vitória, o prêmio\Ndas lutas aumentou.
+Dialogue: 0,0:05:27.06,0:05:32.17,Yuusha-Italics,Naofumi,0000,0000,0000,,E como usávamos magia de ilusão\Npara parecer que estava difícil,
+Dialogue: 0,0:05:32.17,0:05:34.68,Yuusha-Italics,Naofumi,0000,0000,0000,,as apostas ficaram em\Numa proporção melhor.
+Dialogue: 0,0:05:35.39,0:05:39.86,Yuusha-Main,Raphtalia,0000,0000,0000,,Pelo o que o mercador de escravos disse,\Naqui é a maior loja de departamento da capital.
+Dialogue: 0,0:05:41.07,0:05:44.66,Yuusha-Main,Rishia,0000,0000,0000,,Aposto que podemos conseguir\Narmas e armaduras para a disputa.
+Dialogue: 0,0:05:45.59,0:05:46.84,Yuusha-Main,Filo,0000,0000,0000,,Mestre!
+Dialogue: 0,0:05:46.84,0:05:48.65,Yuusha-Main,Filo,0000,0000,0000,,Tem um monte de comida!
+Dialogue: 0,0:05:48.89,0:05:52.42,Yuusha-Main,Naofumi,0000,0000,0000,,Sim. Vamos deixar comida comprada.
+Dialogue: 0,0:05:52.42,0:05:54.33,Yuusha-Main,Naofumi,0000,0000,0000,,Melhor não sairmos muito de noite.
+Dialogue: 0,0:05:54.33,0:05:55.40,Yuusha-Main,Filo,0000,0000,0000,,Eba!
+Dialogue: 0,0:05:55.40,0:05:56.60,Yuusha-Main,Filo,0000,0000,0000,,Vamos! Vamos!
+Dialogue: 0,0:05:56.60,0:05:58.68,Yuusha-Main,Jewelry Seller,0000,0000,0000,,Salvador do Deus Pássaro!
+Dialogue: 0,0:05:59.24,0:06:04.45,Yuusha-Main,Jewelry Seller,0000,0000,0000,,Oh, aqui devo chamá-lo de "Rock-sama"?
+Dialogue: 0,0:06:04.76,0:06:09.70,Yuusha-Main,Naofumi,0000,0000,0000,,De fato achei que tinha visto alguém\Nfamiliar na parte de patrocinadores.
+Dialogue: 0,0:06:09.70,0:06:12.04,Yuusha-Main,Jewelry Seller,0000,0000,0000,,Oh, estou torcendo por você!
+Dialogue: 0,0:06:12.04,0:06:17.42,Yuusha-Main,Jewelry Seller,0000,0000,0000,,Aqui é a minha loja. Estou disposto\Na investir em você, se quiser.
+Dialogue: 0,0:06:17.67,0:06:20.39,Yuusha-Main,Naofumi,0000,0000,0000,,Parece que você está\Nindo bem, como sempre.
+Dialogue: 0,0:06:20.39,0:06:22.13,Yuusha-Main,Naofumi,0000,0000,0000,,Mas vou ter que recusar.
+Dialogue: 0,0:06:22.13,0:06:23.65,Yuusha-Main,Naofumi,0000,0000,0000,,Tem cara de que daria trabalho.
+Dialogue: 0,0:06:23.65,0:06:25.47,Yuusha-Main,Jewelry Seller,0000,0000,0000,,Não fale assim!
+Dialogue: 0,0:06:25.47,0:06:29.44,Yuusha-Main,Jewelry Seller,0000,0000,0000,,Você pode me pagar dando parte\Nda administração de seu território.
+Dialogue: 0,0:06:30.74,0:06:33.45,Yuusha-Main,Naofumi,0000,0000,0000,,Eu deixaria você abrir\Numa filial, no máximo.
+Dialogue: 0,0:06:33.45,0:06:35.37,Yuusha-Main,Jewelry Seller,0000,0000,0000,,Tenho a sua palavra, hein?!
+Dialogue: 0,0:06:35.37,0:06:38.15,Yuusha-Main,Jewelry Seller,0000,0000,0000,,Agora, podem olhar tranquilamente.
+Dialogue: 0,0:06:40.58,0:06:43.29,Yuusha-Main,Rishia,0000,0000,0000,,Aquele mercador é bem famoso!
+Dialogue: 0,0:06:43.29,0:06:45.13,Yuusha-Main,Naofumi,0000,0000,0000,,Eu imaginei...
+Dialogue: 0,0:06:45.40,0:06:48.68,Yuusha-Main,Rishia,0000,0000,0000,,Ouvi falar que se ele te odiar,\Njamais conseguirá fazer negócios.
+Dialogue: 0,0:06:48.68,0:06:51.45,Yuusha-Main,Naofumi,0000,0000,0000,,Não se preocupe.\NEle gosta da gente.
+Dialogue: 0,0:06:51.45,0:06:53.15,Yuusha-Main,Naofumi,0000,0000,0000,,Por ora.
+Dialogue: 0,0:06:53.15,0:06:54.96,Yuusha-Main,Filo,0000,0000,0000,,Mestre!
+Dialogue: 0,0:06:55.47,0:06:57.07,Yuusha-Main,Filo,0000,0000,0000,,Compre isto!
+Dialogue: 0,0:07:08.21,0:07:10.40,Yuusha-Main,Rishia,0000,0000,0000,,Temos o próximo oponente!
+Dialogue: 0,0:07:10.40,0:07:12.19,Yuusha-Main,Naofumi,0000,0000,0000,,Vai lutar sozinho?
+Dialogue: 0,0:07:16.17,0:07:16.91,Yuusha-Main,Rishia,0000,0000,0000,,Sim!
+Dialogue: 0,0:07:16.91,0:07:21.53,Yuusha-Main,Rishia,0000,0000,0000,,É alguém que vence praticamente todas\Nas vezes ou ao menos fica no topo!
+Dialogue: 0,0:07:21.79,0:07:23.23,Yuusha-Main,Naofumi,0000,0000,0000,,Ou é muito forte,
+Dialogue: 0,0:07:23.23,0:07:25.32,Yuusha-Main,Naofumi,0000,0000,0000,,ou o patrocinador sabe\Nbem como dar um jeito.
+Dialogue: 0,0:07:25.32,0:07:26.95,Yuusha-Main,Naofumi,0000,0000,0000,,Ou os dois.
+Dialogue: 0,0:07:26.95,0:07:31.30,Yuusha-Main,Rishia,0000,0000,0000,,Parece que há pessoas mais fortes,\Nmas não estão participando dessa vez.
+Dialogue: 0,0:07:31.60,0:07:33.58,Yuusha-Main,Naofumi,0000,0000,0000,,Eu não ligo para quem não vai lutar.
+Dialogue: 0,0:07:33.58,0:07:35.41,Yuusha-Main,Naofumi,0000,0000,0000,,E qual é o nome?
+Dialogue: 0,0:07:35.41,0:07:36.82,Yuusha-Main,Rishia,0000,0000,0000,,Ah...
+Dialogue: 0,0:07:36.82,0:07:39.81,Yuusha-Main,Rishia,0000,0000,0000,,O nome de luta é Nadia.
+Dialogue: 0,0:07:39.81,0:07:40.77,Yuusha-Main,Naofumi,0000,0000,0000,,Nadia?
+Dialogue: 0,0:07:40.77,0:07:45.62,Yuusha-Main,Rishia,0000,0000,0000,,Parece que usa magias fortes de raios e luta\Na curta distância com um grande arpão!
+Dialogue: 0,0:07:45.62,0:07:47.89,Yuusha-Main,Raphtalia,0000,0000,0000,,Raio... Arpão...
+Dialogue: 0,0:07:48.41,0:07:49.58,Yuusha-Main,Naofumi,0000,0000,0000,,Que foi?
+Dialogue: 0,0:07:49.58,0:07:51.83,Yuusha-Main,Raphtalia,0000,0000,0000,,Não é nada.
+Dialogue: 0,0:07:52.28,0:07:57.02,Yuusha-Main,Rishia,0000,0000,0000,,E como houveram muitas desistências,\Nessa será a luta final.
+Dialogue: 0,0:07:57.02,0:07:58.72,Yuusha-Main,Naofumi,0000,0000,0000,,Luta final...
+Dialogue: 0,0:08:00.99,0:08:03.82,Yuusha-Main,Naofumi,0000,0000,0000,,Certo. Não precisamos fingir fraqueza.
+Dialogue: 0,0:08:03.82,0:08:06.04,Yuusha-Main,Naofumi,0000,0000,0000,,Mas será muito mais difícil\Ndo que foi até agora.
+Dialogue: 0,0:08:06.04,0:08:08.28,Yuusha-Main,Naofumi,0000,0000,0000,,Vamos dormir logo e nos\Npreparar para amanhã.
+Dialogue: 0,0:08:08.28,0:08:10.75,Yuusha-Main,Filo,0000,0000,0000,,Tá! Depois de comer!
+Dialogue: 0,0:08:16.38,0:08:20.85,Yuusha-Italics,MC,0000,0000,0000,,Agora, a luta de hoje é a\Nmaior que todos esperavam!
+Dialogue: 0,0:08:20.85,0:08:24.53,Yuusha-Italics,MC,0000,0000,0000,,A luta final desta temporada no coliseu!
+Dialogue: 0,0:08:24.53,0:08:28.20,Yuusha-Italics,MC,0000,0000,0000,,O vencedor será o grupo novato\Nque tem ganhado desde o início?
+Dialogue: 0,0:08:28.20,0:08:33.63,Yuusha-Italics,MC,0000,0000,0000,,Ou será a Raio Embriagado, uma das\Nmelhores lutadoras em todas as temporadas?
+Dialogue: 0,0:08:33.63,0:08:37.58,Yuusha-Italics,MC,0000,0000,0000,,Vão apostar nos novatos,\Ncom proporção de 10 para 1,
+Dialogue: 0,0:08:37.58,0:08:40.98,Yuusha-Italics,MC,0000,0000,0000,,ou vão jogar seguro e apostarão\Nna deusa invicta da vitória?!
+Dialogue: 0,0:08:40.98,0:08:43.46,Yuusha-Italics,MC,0000,0000,0000,,Por sua conta em risco!
+Dialogue: 0,0:08:43.80,0:08:47.03,Yuusha-Italics,MC,0000,0000,0000,,Agora é hora dos lutadores\Nentrarem na arena!
+Dialogue: 0,0:08:47.03,0:08:50.24,Yuusha-Italics,MC,0000,0000,0000,,Time Rockvalley!
+Dialogue: 0,0:08:50.54,0:08:53.10,Yuusha-Main,MC,0000,0000,0000,,Nadia!
+Dialogue: 0,0:08:53.52,0:08:55.09,Yuusha-Main,Crowd,0000,0000,0000,,Nadia!
+Dialogue: 0,0:08:54.47,0:08:56.03,Yuusha-Main-Top,Crowd,0000,0000,0000,,Nadia!
+Dialogue: 0,0:08:56.45,0:08:57.86,Yuusha-Main,Crowd,0000,0000,0000,,Nadia!
+Dialogue: 0,0:08:57.21,0:08:58.80,Yuusha-Main-Top,Crowd,0000,0000,0000,,Nadia!
+Dialogue: 0,0:09:02.80,0:09:03.98,Yuusha-Main,Nadia,0000,0000,0000,,Olha só.
+Dialogue: 0,0:09:03.98,0:09:06.80,Yuusha-Main,Nadia,0000,0000,0000,,Você não ouviu o aviso da moça aqui, né?
+Dialogue: 0,0:09:07.10,0:09:11.85,Yuusha-Main,Naofumi,0000,0000,0000,,Desculpa, mas eu tenho meus\Nmotivos para vencer aqui.
+Dialogue: 0,0:09:11.85,0:09:15.10,Yuusha-Main,Raphtalia,0000,0000,0000,,Nao... Rock-sama, você a conhece?
+Dialogue: 0,0:09:15.10,0:09:16.54,Yuusha-Main,Naofumi,0000,0000,0000,,Já conversamos um pouco.
+Dialogue: 0,0:09:24.80,0:09:25.74,Yuusha-Main,Naofumi,0000,0000,0000,,Ei, de novo?
+Dialogue: 0,0:09:25.74,0:09:30.58,Yuusha-Main,Nadia,0000,0000,0000,,Seria para comprar escravos do vilarejo\Nde Lurolona a preços exorbitantes?
+Dialogue: 0,0:09:33.26,0:09:36.29,Yuusha-Main,Nadia,0000,0000,0000,,Essa é a melhor forma de\Nconseguir dinheiro rápido.
+Dialogue: 0,0:09:36.65,0:09:41.35,Yuusha-Main,Nadia,0000,0000,0000,,Mas eu não vou perder para quem\Nsó pensa em ganhar dinheiro.
+Dialogue: 0,0:09:41.60,0:09:43.56,Yuusha-Main,Naofumi,0000,0000,0000,,Vamos com tudo desde o início.
+Dialogue: 0,0:09:43.88,0:09:48.15,Yuusha-Italics,MC,0000,0000,0000,,Time Rockvalley! Nadia!
+Dialogue: 0,0:09:48.15,0:09:50.79,Yuusha-Italics,MC,0000,0000,0000,,Que a luta final...
+Dialogue: 0,0:09:50.79,0:09:52.98,Yuusha-Italics,MC,0000,0000,0000,,Comece!
+Dialogue: 0,0:09:57.35,0:09:59.20,Yuusha-Main,Nadia,0000,0000,0000,,Como fonte de meu poder, eu ordeno a ti.
+Dialogue: 0,0:09:59.77,0:10:01.65,Yuusha-Main,Nadia,0000,0000,0000,,Decifre as leis da natureza...
+Dialogue: 0,0:10:02.50,0:10:05.06,Yuusha-Main,Nadia,0000,0000,0000,,Não deixe que te atinja\Ndiretamente, senão morrerá!
+Dialogue: 0,0:10:06.08,0:10:08.16,Yuusha-Main,Nadia,0000,0000,0000,,Drifa! Explosão de Trovão!
+Dialogue: 0,0:10:18.35,0:10:19.42,Yuusha-Main,Nadia,0000,0000,0000,,Nossa!
+Dialogue: 0,0:10:20.59,0:10:22.15,Yuusha-Main,Filo,0000,0000,0000,,Investida Veloz!
+Dialogue: 0,0:10:23.33,0:10:25.58,Yuusha-Main,Nadia,0000,0000,0000,,Como fonte de meu poder, eu ordeno a ti.
+Dialogue: 0,0:10:25.58,0:10:27.06,Yuusha-Main,Nadia,0000,0000,0000,,Decifre as leis da natureza...
+Dialogue: 0,0:10:26.35,0:10:28.22,Yuusha-Main-Top,Filo,0000,0000,0000,,Colisão...
+Dialogue: 0,0:10:27.64,0:10:30.61,Yuusha-Main,Nadia,0000,0000,0000,,Ó raio, torne-se o poder\Nque me protege e apoia!
+Dialogue: 0,0:10:30.61,0:10:32.87,Yuusha-Main,Nadia,0000,0000,0000,,Drifa! Velocidade de Relâmpago!
+Dialogue: 0,0:10:33.30,0:10:34.28,Yuusha-Main,Filo,0000,0000,0000,,Espi—
+Dialogue: 0,0:10:35.36,0:10:36.41,Yuusha-Main,Naofumi,0000,0000,0000,,Escudo de Ataque Aéreo!
+Dialogue: 0,0:10:36.41,0:10:37.60,Yuusha-Main,Naofumi,0000,0000,0000,,Segundo Escudo!
+Dialogue: 0,0:10:37.60,0:10:38.70,Yuusha-Main,Naofumi,0000,0000,0000,,Terceiro Escudo!
+Dialogue: 0,0:10:39.03,0:10:40.88,Yuusha-Main,Nadia,0000,0000,0000,,Ora, mas que interessante!
+Dialogue: 0,0:10:40.88,0:10:42.60,Yuusha-Main,Nadia,0000,0000,0000,,Você me surpreendeu!
+Dialogue: 0,0:10:49.32,0:10:50.56,Yuusha-Italics,MC,0000,0000,0000,,Minha nossa!
+Dialogue: 0,0:10:50.56,0:10:55.59,Yuusha-Italics,MC,0000,0000,0000,,Os dois lados se moveram tão rápido que a\Nmagia de mudança de campo foi ativada!
+Dialogue: 0,0:10:55.94,0:11:01.04,Yuusha-Main,Nadia,0000,0000,0000,,Mar sem Fronteiras, uma magia coral que\Ntemporariamente transforma o ambiente em mar.
+Dialogue: 0,0:11:01.39,0:11:03.73,Yuusha-Main,Nadia,0000,0000,0000,,Parece que esperam muito de mim.
+Dialogue: 0,0:11:03.73,0:11:04.82,Yuusha-Main,Naofumi,0000,0000,0000,,Droga!
+Dialogue: 0,0:11:04.82,0:11:05.97,Yuusha-Main,Naofumi,0000,0000,0000,,Isso não é justo!
+Dialogue: 0,0:11:05.97,0:11:08.65,Yuusha-Main,Nadia,0000,0000,0000,,Bom, preciso lutar a sério para responder
+Dialogue: 0,0:11:08.65,0:11:10.82,Yuusha-Main,Nadia,0000,0000,0000,,às expectativas.
+Dialogue: 0,0:11:11.94,0:11:13.58,Yuusha-Main,Crowd,0000,0000,0000,,Vai, Nadia!
+Dialogue: 0,0:11:13.58,0:11:14.57,Yuusha-Main,Crowd,0000,0000,0000,,Pega eles!
+Dialogue: 0,0:11:14.57,0:11:16.16,Yuusha-Main,Crowd,0000,0000,0000,,Eu vim ver isso!
+Dialogue: 0,0:11:16.16,0:11:19.86,Yuusha-Italics,MC,0000,0000,0000,,Parece que a Nadia irá se transformar!
+Dialogue: 0,0:11:20.14,0:11:21.07,Yuusha-Main,Naofumi,0000,0000,0000,,Transformar?
+Dialogue: 0,0:11:21.07,0:11:23.82,Yuusha-Italics,MC,0000,0000,0000,,Tomem cuidado para não serem pegos!
+Dialogue: 0,0:11:33.47,0:11:36.25,Yuusha-Main,Naofumi,0000,0000,0000,,Aquilo é... uma demi-humana de orca?
+Dialogue: 0,0:11:36.92,0:11:38.09,Yuusha-Main,Nadia,0000,0000,0000,,Lá vou eu!
+Dialogue: 0,0:11:44.26,0:11:45.28,Yuusha-Main,Naofumi,0000,0000,0000,,Shigaraki!
+Dialogue: 0,0:11:45.28,0:11:46.31,Yuusha-Main,Filo,0000,0000,0000,,Onee-chan!
+Dialogue: 0,0:11:47.17,0:11:48.84,Yuusha-Main,Naofumi,0000,0000,0000,,Fuja! Você vai morrer!
+Dialogue: 0,0:11:49.62,0:11:52.03,Yuusha-Main,Raphtalia,0000,0000,0000,,Sadeena-neesan...
+Dialogue: 0,0:12:00.78,0:12:01.78,Yuusha-Main,Nadia,0000,0000,0000,,Ué...?
+Dialogue: 0,0:12:05.06,0:12:09.17,Yuusha-Main,Raphtalia,0000,0000,0000,,Sadeena-neesan?\NVocê é a Sadeena-neesan, certo?
+Dialogue: 0,0:12:09.41,0:12:15.11,Yuusha-Main,Nadia,0000,0000,0000,,Se está me chamando assim...\NEntão você é a Raphtalia-chan?
+Dialogue: 0,0:12:15.40,0:12:18.95,Yuusha-Main,Raphtalia,0000,0000,0000,,Sim, sou eu, Raphtalia, Sadeena-neesan!
+Dialogue: 0,0:12:19.71,0:12:23.32,Yuusha-Main,Nadia,0000,0000,0000,,Então você, Rock-chan...
+Dialogue: 0,0:12:23.32,0:12:26.29,Yuusha-Main,Raphtalia,0000,0000,0000,,Iwatani Naofumi-sama, Herói de Escudo.
+Dialogue: 0,0:12:26.73,0:12:28.25,Yuusha-Main,Nadia,0000,0000,0000,,Minha nossa...
+Dialogue: 0,0:12:29.56,0:12:31.23,Yuusha-Main,Crowd,0000,0000,0000,,O que foi?
+Dialogue: 0,0:12:36.39,0:12:37.91,Yuusha-Main,Raphtalia,0000,0000,0000,,Sadeena-neesan?
+Dialogue: 0,0:12:40.19,0:12:42.30,Yuusha-Main,Nadia,0000,0000,0000,,Você estava juntando\Nas crianças do vilarejo
+Dialogue: 0,0:12:42.30,0:12:44.45,Yuusha-Main,Nadia,0000,0000,0000,,para suas terras e pelo bem\Nda Raphtalia-chan, certo?
+Dialogue: 0,0:12:45.39,0:12:46.40,Yuusha-Main,Naofumi,0000,0000,0000,,Isso.
+Dialogue: 0,0:12:47.70,0:12:49.15,Yuusha-Main,Nadia,0000,0000,0000,,Agora entendi!
+Dialogue: 0,0:12:51.28,0:12:53.94,Yuusha-Main,Nadia,0000,0000,0000,,Vamos terminar logo com isso!
+Dialogue: 0,0:12:53.94,0:12:56.83,Yuusha-Main,Nadia,0000,0000,0000,,Vou derrotá-los\Ncom minha melhor habilidade!
+Dialogue: 0,0:12:57.34,0:13:00.30,Yuusha-Main,Raphtalia,0000,0000,0000,,Naofumi-sama, vamos dar nosso melhor.
+Dialogue: 0,0:13:00.30,0:13:02.80,Yuusha-Main,Raphtalia,0000,0000,0000,,A Sadeena-neesan que é uma\Ndemi-humana deve aguentar.
+Dialogue: 0,0:13:04.28,0:13:05.68,Yuusha-Main,Nadia,0000,0000,0000,,Lá vou eu!
+Dialogue: 0,0:13:08.76,0:13:11.39,Yuusha-Main,Filo,0000,0000,0000,,Tornado Duplo!
+Dialogue: 0,0:13:12.30,0:13:13.55,Yuusha-Main,Raphtalia,0000,0000,0000,,Espada Ilusória!
+Dialogue: 0,0:13:36.92,0:13:39.47,Yuusha-Main,Nadia,0000,0000,0000,,Não acho que consigo vencer assim...
+Dialogue: 0,0:13:39.47,0:13:40.70,Yuusha-Main,Nadia,0000,0000,0000,,Eu me rendo.
+Dialogue: 0,0:13:57.43,0:14:01.36,Yuusha-Main,Nadia,0000,0000,0000,,Agora as crianças que eu estava me\Nesforçando para comprar de volta
+Dialogue: 0,0:14:01.36,0:14:03.48,Yuusha-Main,Nadia,0000,0000,0000,,serão vendidas pelos patrocinadores.
+Dialogue: 0,0:14:04.02,0:14:05.66,Yuusha-Main,Naofumi,0000,0000,0000,,Não se preocupe.
+Dialogue: 0,0:14:05.97,0:14:07.69,Yuusha-Main,Naofumi,0000,0000,0000,,Eu dou um jeito.
+Dialogue: 0,0:14:08.19,0:14:11.66,Yuusha-Italics,MC,0000,0000,0000,,E o vencedor é...
+Dialogue: 0,0:14:11.95,0:14:15.80,Yuusha-Main,MC,0000,0000,0000,,Time Rock...
+Dialogue: 0,0:14:17.26,0:14:23.60,Yuusha-Main,MC,0000,0000,0000,,O patrocinador decidiu que\Nessa batalha final foi inválida.
+Dialogue: 0,0:14:23.60,0:14:24.78,Yuusha-Main,Naofumi,0000,0000,0000,,O quê?
+Dialogue: 0,0:14:24.78,0:14:28.60,Yuusha-Main,MC,0000,0000,0000,,Em vez disso, terá uma partida de exibição
+Dialogue: 0,0:14:28.60,0:14:32.77,Yuusha-Main,MC,0000,0000,0000,,entre os dois times contra\Num novo desafiante!
+Dialogue: 0,0:14:33.39,0:14:34.42,Yuusha-Main,Nadia,0000,0000,0000,,Ora...
+Dialogue: 0,0:14:34.42,0:14:35.30,Yuusha-Main,Naofumi,0000,0000,0000,,Droga.
+Dialogue: 0,0:14:35.30,0:14:37.51,Yuusha-Main,Naofumi,0000,0000,0000,,Seu patrocinador tem problemas.
+Dialogue: 0,0:14:37.51,0:14:39.22,Yuusha-Main,Nadia,0000,0000,0000,,Eu até entendo o lado dele.
+Dialogue: 0,0:14:39.22,0:14:45.93,Yuusha-Italics,MC,0000,0000,0000,,Agora é Nadia e o Time Rockvalley contra...
+Dialogue: 0,0:14:53.06,0:14:55.95,Yuusha-Main,Nadia,0000,0000,0000,,Rock-chan, esse é meio perigoso.
+Dialogue: 0,0:14:55.95,0:14:57.92,Yuusha-Main,Naofumi,0000,0000,0000,,Aquele palhaço?
+Dialogue: 0,0:14:57.92,0:14:59.62,Yuusha-Main,Rishia,0000,0000,0000,,É-É ele!
+Dialogue: 0,0:14:59.62,0:15:03.15,Yuusha-Italics,MC,0000,0000,0000,,Sim... O Palhaço Assassino!
+Dialogue: 0,0:15:03.15,0:15:06.11,Yuusha-Italics,MC,0000,0000,0000,,O tempo de aposta será até dez\Nminutos depois do início da partida.
+Dialogue: 0,0:15:06.11,0:15:09.97,Yuusha-Italics,MC,0000,0000,0000,,E vamos reembolsar agora mesmo\No valor que apostaram na final!
+Dialogue: 0,0:15:09.97,0:15:11.10,Yuusha-Main,Crowd,0000,0000,0000,,Aê!
+Dialogue: 0,0:15:11.64,0:15:13.47,Yuusha-Main,Naofumi,0000,0000,0000,,Então só nos resta lutar?
+Dialogue: 0,0:15:13.47,0:15:14.21,Yuusha-Main,Nadia,0000,0000,0000,,Sim.
+Dialogue: 0,0:15:14.21,0:15:17.05,Yuusha-Main,Nadia,0000,0000,0000,,Vamos nos preocupar com\No resto depois de vencer!
+Dialogue: 0,0:15:17.34,0:15:20.40,Yuusha-Main,MC,0000,0000,0000,,Então que a disputa...
+Dialogue: 0,0:15:20.40,0:15:22.06,Yuusha-Main,MC,0000,0000,0000,,Comece!
+Dialogue: 0,0:15:22.06,0:15:23.41,Yuusha-Main,Raphtalia,0000,0000,0000,,Vamos acabar logo com isso!
+Dialogue: 0,0:15:23.41,0:15:26.02,Yuusha-Main,Raphtalia,0000,0000,0000,,Lâmina Súbita: Névoa Linear!
+Dialogue: 0,0:15:26.42,0:15:28.18,Yuusha-Main,Murder Clown,0000,0000,0000,,Rede de Aranha.
+Dialogue: 0,0:15:30.41,0:15:32.02,Yuusha-Main,Murder Clown,0000,0000,0000,,Fio de Contenção.
+Dialogue: 0,0:15:34.37,0:15:35.36,Yuusha-Main,Naofumi,0000,0000,0000,,Que isso?
+Dialogue: 0,0:15:36.28,0:15:37.57,Yuusha-Main,Raphtalia,0000,0000,0000,,Não consigo cortar!
+Dialogue: 0,0:15:49.93,0:15:50.93,Yuusha-Main,Naofumi,0000,0000,0000,,Droga!
+Dialogue: 0,0:15:50.93,0:15:54.68,Yuusha-Main,Nadia,0000,0000,0000,,Rock-chan, coopere comigo e\Nfaçamos uma magia de coral.
+Dialogue: 0,0:15:54.68,0:15:56.89,Yuusha-Main,Naofumi,0000,0000,0000,,Mas eu nunca...
+Dialogue: 0,0:15:57.66,0:16:00.18,Yuusha-Italics,Naofumi,0000,0000,0000,,É como o que a Ost fez?
+Dialogue: 0,0:16:00.49,0:16:01.96,Yuusha-Main,Nadia,0000,0000,0000,,Só foque!
+Dialogue: 0,0:16:01.96,0:16:05.29,Yuusha-Main,Nadia,0000,0000,0000,,Se não formos logo, a Raphtalia-chan\Ne a passarinha estarão em apuros!
+Dialogue: 0,0:16:06.46,0:16:10.34,Yuusha-Main,Nadia,0000,0000,0000,,Dois poderes, imbuídos em\Npoder para prestar socorro...
+Dialogue: 0,0:16:10.34,0:16:15.23,Yuusha-Main,Nadia,0000,0000,0000,,O poder de superar a fatídica derrota\Nos levará para o futuro vitorioso.
+Dialogue: 0,0:16:15.23,0:16:18.74,Yuusha-Main,Nadia,0000,0000,0000,,Veia do Dragão, ouça o nosso pedido!
+Dialogue: 0,0:16:18.74,0:16:21.24,Yuusha-Main,Nadia,0000,0000,0000,,Como fonte de teu poder, eu rogo a ti.
+Dialogue: 0,0:16:21.24,0:16:23.51,Yuusha-Main,Nadia,0000,0000,0000,,Decifre as leis da natureza,
+Dialogue: 0,0:16:23.51,0:16:26.57,Yuusha-Main,Nadia,0000,0000,0000,,e garanta-me o poder de superar\Nos obstáculos diante de mim!
+Dialogue: 0,0:16:28.96,0:16:30.00,Yuusha-Main,Nadia,0000,0000,0000,,Nossa.
+Dialogue: 0,0:16:30.00,0:16:32.17,Yuusha-Main,Nadia,0000,0000,0000,,Essa é a nossa magia então?
+Dialogue: 0,0:16:32.17,0:16:34.42,Yuusha-Main,Nadia,0000,0000,0000,,Descensão do Deus do Trovão!
+Dialogue: 0,0:16:37.12,0:16:41.61,Yuusha-Main,Nadia,0000,0000,0000,,Rock-chan, você sabe em\Nquem lançar essa magia, né?
+Dialogue: 0,0:16:41.61,0:16:42.48,Yuusha-Main,Naofumi,0000,0000,0000,,Sim!
+Dialogue: 0,0:16:47.41,0:16:48.43,Yuusha-Main,Filo,0000,0000,0000,,Onee-chan!
+Dialogue: 0,0:16:55.08,0:16:56.13,Yuusha-Main,Nadia,0000,0000,0000,,Raphtalia-chan!
+Dialogue: 0,0:16:56.45,0:16:59.82,Yuusha-Main,Nadia,0000,0000,0000,,Use bem a nossa preciosa\Nmagia coral de suporte!
+Dialogue: 0,0:17:00.76,0:17:01.67,Yuusha-Main,Raphtalia,0000,0000,0000,,Sim!
+Dialogue: 0,0:17:01.91,0:17:02.91,Yuusha-Main,Murder Clown,0000,0000,0000,,Não vou perder.
+Dialogue: 0,0:17:10.75,0:17:11.91,Yuusha-Main,Raphtalia,0000,0000,0000,,Não adianta.
+Dialogue: 0,0:17:11.91,0:17:13.54,Yuusha-Main,Raphtalia,0000,0000,0000,,Lâmina Valente: Névoa!
+Dialogue: 0,0:17:30.96,0:17:32.26,Yuusha-Main,Raphtalia,0000,0000,0000,,É seu fim!
+Dialogue: 0,0:17:32.26,0:17:35.13,Yuusha-Main,Raphtalia,0000,0000,0000,,Técnica Fundida:\NLâmina do Imperador dos Raios!
+Dialogue: 0,0:18:02.81,0:18:04.22,Yuusha-Main,Murder Clown,0000,0000,0000,,Boneca de Fuga.
+Dialogue: 0,0:18:11.49,0:18:14.40,Yuusha-Main,Murder Clown,0000,0000,0000,,Imagino que você tenha\Nquatro fortificações?
+Dialogue: 0,0:18:15.91,0:18:18.12,Yuusha-Main,Murder Clown,0000,0000,0000,,Isso vai te matar.
+Dialogue: 0,0:18:18.12,0:18:20.37,Yuusha-Main,Murder Clown,0000,0000,0000,,Sua força base é baixa.
+Dialogue: 0,0:18:20.37,0:18:21.49,Yuusha-Main,Naofumi,0000,0000,0000,,O quê?
+Dialogue: 0,0:18:21.96,0:18:25.62,Yuusha-Main,Murder Clown,0000,0000,0000,,Se não for um herói que\Nninguém consegue derrotar,
+Dialogue: 0,0:18:25.62,0:18:28.11,Yuusha-Main,Murder Clown,0000,0000,0000,,o outro mundo vai te destruir.
+Dialogue: 0,0:18:28.11,0:18:30.86,Yuusha-Main,Murder Clown,0000,0000,0000,,Está com problema para lutar comigo...
+Dialogue: 0,0:18:30.86,0:18:33.32,Yuusha-Main,Naofumi,0000,0000,0000,,Do que ela está falando?
+Dialogue: 0,0:18:33.60,0:18:36.09,Yuusha-Main,Murder Clown,0000,0000,0000,,Eu lutei o suficiente pelo que me pagaram.
+Dialogue: 0,0:18:36.09,0:18:38.58,Yuusha-Main,Murder Clown,0000,0000,0000,,Na verdade, não tem sentido nessa luta.
+Dialogue: 0,0:18:38.58,0:18:39.93,Yuusha-Main,Murder Clown,0000,0000,0000,,A gente se vê de novo.
+Dialogue: 0,0:18:41.92,0:18:44.34,Yuusha-Main,Murder Clown,0000,0000,0000,,Tente não ser morto.
+Dialogue: 0,0:18:45.64,0:18:47.90,Yuusha-Main,Naofumi,0000,0000,0000,,Ela é ninja ou algo assim?
+Dialogue: 0,0:18:47.90,0:18:51.65,Yuusha-Italics,MC,0000,0000,0000,,Ah... O Palhaço Assassino sumiu!
+Dialogue: 0,0:18:51.65,0:18:56.82,Yuusha-Main,MC,0000,0000,0000,,Então os vencedores são\No Time Rockvalley e a Nadia...
+Dialogue: 0,0:18:54.97,0:18:56.28,Yuusha-Main-Top,Sponsor,0000,0000,0000,,Não valeu!
+Dialogue: 0,0:18:56.28,0:18:57.66,Yuusha-Main-Top,Sponsor,0000,0000,0000,,Essa partida não valeu!
+Dialogue: 0,0:18:57.66,0:19:00.74,Yuusha-Main,Sponsor,0000,0000,0000,,Houve uma grande trapaça nesta partida.
+Dialogue: 0,0:19:00.74,0:19:07.33,Yuusha-Main,Sponsor,0000,0000,0000,,O Time Rockvalley apostou em si mesmos com\Num nome falso para ganhar mais dinheiro!
+Dialogue: 0,0:19:07.33,0:19:11.21,Yuusha-Main,Sponsor,0000,0000,0000,,Por isso, essa partida de exibição...
+Dialogue: 0,0:19:10.37,0:19:14.58,Yuusha-Main-Top,Jewelry Seller,0000,0000,0000,,Não, essa partida foi vencida\Npelo Herói de Escudo.
+Dialogue: 0,0:19:14.58,0:19:20.56,Yuusha-Main,Slave Merchant,0000,0000,0000,,Ele irá receber tanto a recompensa quanto\No valor de aposta conforme ele merece.
+Dialogue: 0,0:19:20.56,0:19:22.03,Yuusha-Main,Crowd,0000,0000,0000,,O Herói de Escudo?
+Dialogue: 0,0:19:21.34,0:19:22.90,Yuusha-Main-Top,Crowd,0000,0000,0000,,O famoso?
+Dialogue: 0,0:19:22.90,0:19:25.13,Yuusha-Main,Crowd,0000,0000,0000,,Sabia que era ele!
+Dialogue: 0,0:19:25.13,0:19:27.48,Yuusha-Main,Sponsor,0000,0000,0000,,Não me diga que...\NUm dos Quatro Heróis Cardinais,
+Dialogue: 0,0:19:27.48,0:19:31.32,Yuusha-Main,Sponsor,0000,0000,0000,,o Herói de Escudo, estava participando\Ndessa arena do submundo?
+Dialogue: 0,0:19:31.32,0:19:33.06,Yuusha-Main,Jewelry Seller,0000,0000,0000,,Exato!
+Dialogue: 0,0:19:33.06,0:19:37.10,Yuusha-Main,Jewelry Seller,0000,0000,0000,,E a Nadia é a detentora por direito dos\Nescravos do vilarejo de Lurolona,
+Dialogue: 0,0:19:37.10,0:19:40.61,Yuusha-Main,Jewelry Seller,0000,0000,0000,,os quais ela comprou com\Nseu dinheiro de recompensa.
+Dialogue: 0,0:19:40.61,0:19:42.99,Yuusha-Main,Jewelry Seller,0000,0000,0000,,Ninguém tem permissão de tirá-los dela.
+Dialogue: 0,0:19:45.67,0:19:47.32,Yuusha-Main,Crowd,0000,0000,0000,,Herói de Escudo!
+Dialogue: 0,0:19:46.75,0:19:48.51,Yuusha-Main-Top,Crowd,0000,0000,0000,,Te amo, Nadia!
+Dialogue: 0,0:19:47.79,0:19:50.13,Yuusha-Main,Crowd,0000,0000,0000,,Você me deu um dinheirão!
+Dialogue: 0,0:19:50.42,0:19:52.20,Yuusha-Main,Naofumi,0000,0000,0000,,O mercador de escravos até vai,
+Dialogue: 0,0:19:52.20,0:19:55.04,Yuusha-Main,Naofumi,0000,0000,0000,,mas porque o vendedor de\Njoias está dando ordens?
+Dialogue: 0,0:19:55.04,0:19:59.85,Yuusha-Main,Slave Merchant,0000,0000,0000,,Ele também é dono da maior\Nloja de departamento da capital.
+Dialogue: 0,0:20:00.50,0:20:03.16,Yuusha-Main,Naofumi,0000,0000,0000,,Ele é dono daquele prédio todo?!
+Dialogue: 0,0:20:03.55,0:20:06.92,Yuusha-Main,Raphtalia,0000,0000,0000,,Ou seja, tudo deu certo, não é?
+Dialogue: 0,0:20:06.92,0:20:08.26,Yuusha-Main,Filo,0000,0000,0000,,Eba!
+Dialogue: 0,0:20:11.43,0:20:12.80,Yuusha-Main,Nadia,0000,0000,0000,,Raphtalia-chan...
+Dialogue: 0,0:20:15.51,0:20:17.11,Yuusha-Main,Raphtalia,0000,0000,0000,,Sadeena-neesan...
+Dialogue: 0,0:20:20.29,0:20:21.69,Yuusha-Main,Nadia,0000,0000,0000,,Estou feliz que esteja bem!
+Dialogue: 0,0:20:22.14,0:20:23.82,Yuusha-Main,Nadia,0000,0000,0000,,Você cresceu.
+Dialogue: 0,0:20:23.82,0:20:26.64,Yuusha-Main,Raphtalia,0000,0000,0000,,Que bom revê-la, Sadeena-neesan...
+Dialogue: 0,0:20:26.64,0:20:29.57,Yuusha-Main,Raphtalia,0000,0000,0000,,Eu realmente...
+Dialogue: 0,0:20:30.78,0:20:35.28,Yuusha-Main,Nadia,0000,0000,0000,,Ouvi rumores que o Herói de Escudo tinha uma\Ndemi-humana do vilarejo de Lurolona consigo.
+Dialogue: 0,0:20:35.28,0:20:37.00,Yuusha-Main,Nadia,0000,0000,0000,,Então era verdade!
+Dialogue: 0,0:20:38.03,0:20:39.27,Yuusha-Main,Nadia,0000,0000,0000,,Mais uma vez...
+Dialogue: 0,0:20:39.27,0:20:40.46,Yuusha-Main,Nadia,0000,0000,0000,,Sou Sadeena!
+Dialogue: 0,0:20:41.57,0:20:43.47,Yuusha-Main,Naofumi,0000,0000,0000,,Iwatani Naofumi.
+Dialogue: 0,0:20:43.47,0:20:47.45,Yuusha-Main,Sadeena,0000,0000,0000,,Obrigada por proteger a Raphtalia-chan.
+Dialogue: 0,0:20:47.85,0:20:51.80,Yuusha-Main,Sadeena,0000,0000,0000,,A partir de agora, pode contar\Ncomigo também, Naofumi-chan!
+Dialogue: 0,0:21:16.16,0:21:18.79,Yuusha-Main,Store Owner,0000,0000,0000,,E aí, pode ser o de sempre, Fohl?
+Dialogue: 0,0:21:28.20,0:21:30.99,Yuusha-Main,Store Owner,0000,0000,0000,,Espero que consiga comprar\Nremédios melhores logo.
+Dialogue: 0,0:21:31.42,0:21:32.97,Yuusha-Main,Store Owner,0000,0000,0000,,Aqui, leve isto também.
+Dialogue: 0,0:21:53.54,0:21:55.53,Yuusha-Main,Fohl,0000,0000,0000,,Voltei, Atla.
+Dialogue: 0,0:21:59.87,0:22:02.66,Yuusha-Main,Atla,0000,0000,0000,,Bem-vindo de volta, onii-sama...
+Dialogue: 0,0:23:36.27,0:23:40.01,sign_81788_789_Walking_Over_Cor,Sign,0000,0000,0000,,{\fad(356,1)\bord0\pos(318,168)}Os Irmãos Tigres Brancos
+

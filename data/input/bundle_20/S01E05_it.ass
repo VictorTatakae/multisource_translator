@@ -1,0 +1,347 @@
+[Script Info]
+Title: [Erai-raws] Italiano
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: main,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0015,0
+Style: top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,0010,0010,0015,0
+Style: italics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,0,2,0010,0010,0015,0
+Style: italicstop,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,0,8,0010,0010,0015,0
+Style: flashback,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: flashbackitalics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+Style: flashbacktop,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,0
+Style: flashbackitalicstop,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,0
+Style: overlap,Trebuchet MS,22,&H00109000,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+Style: Location,Trebuchet MS,14,&H00E6EEF4,&H000000FF,&H0030343C,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0010,0010,0065,1
+Style: NextEp,Times New Roman,20,&H00F3F4F2,&H000000FF,&H000A0A09,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0010,0010,0200,1
+Style: Logo Sigla,Verdana,34,&H002A0496,&H000000FF,&H000E075B,&H000E075B,-1,0,0,0,100,100,0,0,1,0,2,7,0372,0010,0017,1
+Style: TitoloEp,Times New Roman,16,&H00DCDFDE,&H000000FF,&H00BBBBBB,&H00000000,-1,0,0,0,100,100,0,0,1,0,1,7,0038,0010,0050,1
+Style: Messaggi,Arial,14,&H00EFF4FF,&H000000FF,&H00120F26,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,0010,0010,0229,1
+Style: Schermate,Trebuchet MS,16,&H00FFFFFD,&H000000FF,&H003033A9,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,1,0168,0010,0284,1
+Style: Eyecatch,Verdana,10,&H00290298,&H000000FF,&H00D9D5FE,&H000E075B,-1,0,0,0,100,100,0,0,1,1,0,1,0568,0000,0071,1
+Style: Cartelli,Trebuchet MS,16,&H00E1E9E5,&H000000FF,&H000C1410,&H00000000,-1,-1,0,0,100,100,0,0,1,1,0,2,0010,0010,0050,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:06.31,0:00:08.52,main,Q,0000,0000,0000,,Il Re ha fatto una cosa simile?
+Dialogue: 0,0:00:09.74,0:00:13.53,main,W,0000,0000,0000,,Probabilmente si è fatto persuadere\Ndalla principessa Malty.
+Dialogue: 0,0:00:14.70,0:00:16.99,main,Q,0000,0000,0000,,Come sta l'Eroe dello Scudo?
+Dialogue: 0,0:00:16.99,0:00:20.70,main,W,0000,0000,0000,,Si è procurato una semi-umana\Nda un mercante di schiavi.
+Dialogue: 0,0:00:21.79,0:00:23.16,main,Q,0000,0000,0000,,Capisco...
+Dialogue: 0,0:00:23.96,0:00:26.17,main,Q,0000,0000,0000,,Per ora non c'è da preoccuparsi.
+Dialogue: 0,0:00:26.17,0:00:27.17,main,Q,0000,0000,0000,,Tuttavia...
+Dialogue: 0,0:00:27.50,0:00:30.92,main,Q,0000,0000,0000,,la notizia che Melromarc\Nha evocato i Quattro Eroi Sacri
+Dialogue: 0,0:00:30.92,0:00:33.80,main,Q,0000,0000,0000,,sta avendo le sue ripercussioni anche qui.
+Dialogue: 0,0:00:34.34,0:00:39.14,main,Q,0000,0000,0000,,Dobbiamo evitare a tutti i costi che\Ni Paesi confinanti interferiscano.
+Dialogue: 0,0:00:39.68,0:00:44.14,main,W,0000,0000,0000,,Continueremo a monitorare la situazione\Nnella capitale del regno.
+Dialogue: 0,0:00:44.14,0:00:45.60,main,Q,0000,0000,0000,,Conto su di voi.
+Dialogue: 0,0:00:59.28,0:01:05.12,main,Aul,0000,0000,0000,,Come ricompensa per gli sforzi profusi nell'affrontare\Nl'Ondata e per aver adempiuto alle mie richieste,
+Dialogue: 0,0:01:05.12,0:01:07.62,main,Aul,0000,0000,0000,,il nobile Motoyasu riceverà 4.000 monete d'argento,
+Dialogue: 0,0:01:08.17,0:01:13.88,main,Aul,0000,0000,0000,,mentre il nobile Itsuki e il nobile Ren\Nne riceveranno 3.800 a testa.
+Dialogue: 0,0:01:13.88,0:01:18.30,main,Aul,0000,0000,0000,,Invece, come da accordi,\Nall'Eroe dello Scudo spettano 500 monete d'argento.
+Dialogue: 0,0:01:18.30,0:01:19.39,main,Aul,0000,0000,0000,,Tuttavia...
+Dialogue: 0,0:01:20.10,0:01:24.14,main,Aul,0000,0000,0000,,la somma andrà a coprire le spese sostenute\Nper liberare la sua schiava dalla maledizione,
+Dialogue: 0,0:01:24.14,0:01:26.56,main,Aul,0000,0000,0000,,pertanto questa volta non riceverà fondi.
+Dialogue: 0,0:01:28.19,0:01:30.48,main,Its,0000,0000,0000,,Non lo trovo affatto corretto.
+Dialogue: 0,0:01:31.69,0:01:34.74,main,Its,0000,0000,0000,,Vi siete intromessi illegalmente nel loro duello
+Dialogue: 0,0:01:34.74,0:01:37.53,main,Its,0000,0000,0000,,e, se non sbaglio,\Navete rimosso voi il sigillo di schiavitù.
+Dialogue: 0,0:01:37.53,0:01:41.53,main,Its,0000,0000,0000,,Ora intendete persino rifiutarvi \Ndi dargli la ricompensa che gli spetta?
+Dialogue: 0,0:01:41.53,0:01:42.62,main,Ren,0000,0000,0000,,È vero.
+Dialogue: 0,0:01:43.04,0:01:45.87,main,Ren,0000,0000,0000,,Se il duello si fosse svolto secondo le regole,\Navrebbe vinto Naofumi.
+Dialogue: 0,0:01:45.87,0:01:46.97,main,Mot,0000,0000,0000,,Eh?!
+Dialogue: 0,0:01:46.97,0:01:48.58,main,Mot,0000,0000,0000,,Io non ho perso!
+Dialogue: 0,0:01:48.58,0:01:52.54,main,Malt,0000,0000,0000,,Itsuki, Ren. Siete voi ad essere in errore.
+Dialogue: 0,0:01:52.54,0:01:54.46,main,Malt,0000,0000,0000,,Era un duello uno contro uno,
+Dialogue: 0,0:01:54.46,0:01:58.18,main,Malt,0000,0000,0000,,ma l'Eroe dello Scudo\Nnascondeva sotto al mantello dei mostri.
+Dialogue: 0,0:01:58.18,0:02:01.40,main,Malt,0000,0000,0000,,Per questo mio padre\Nha deciso di non dichiararlo vincitore.
+Dialogue: 0,0:02:01.40,0:02:05.06,main,Its,0000,0000,0000,,Ciononostante,\Nhai barato usando la magia contro di lui.
+Dialogue: 0,0:02:08.64,0:02:09.40,flashback,Mot,0000,0000,0000,,Lasciami andare!
+Dialogue: 0,0:02:10.44,0:02:12.36,flashback,N,0000,0000,0000,,Dopotutto sono un vigliacco, no?!
+Dialogue: 0,0:02:21.62,0:02:22.99,main,Ren,0000,0000,0000,,Inoltre, durante l'Ondata,
+Dialogue: 0,0:02:23.25,0:02:26.95,main,Ren,0000,0000,0000,,Naofumi ha protetto il villaggio\Nal posto dei cavalieri.
+Dialogue: 0,0:02:30.17,0:02:34.00,main,Ren,0000,0000,0000,,Ritengo che gli spetti un minimo di ricompensa.
+Dialogue: 0,0:02:35.50,0:02:39.76,main,Aul,0000,0000,0000,,E sia. Gli concederò la somma minima pattuita.
+Dialogue: 0,0:02:41.93,0:02:44.85,main,Aul,0000,0000,0000,,Ora che hai preso i tuoi soldi,\Nsparisci dalla mia vista!
+Dialogue: 0,0:02:45.31,0:02:47.73,main,R,0000,0000,0000,,Buon per noi, vero, signor Naofumi?
+Dialogue: 0,0:02:49.23,0:02:52.98,main,R,0000,0000,0000,,Così non dobbiamo perdere altro tempo in questo posto.
+Dialogue: 0,0:02:58.44,0:03:00.15,main,N,0000,0000,0000,,Andiamo, Raphtalia.
+Dialogue: 0,0:03:25.05,0:03:29.31,Logo Sigla,,0000,0000,0000,,{\fad(2800,675)\c&HFEFDFF&\4c&H6E7D8C&\t(1821,2822,\c&H25029D&\4c&H122422&)}The Rising\Nof the\NShield Hero
+Dialogue: 0,0:04:41.21,0:04:45.93,TitoloEp,,0000,0000,0000,,{\fad(425,800)}0   5       {\fs20\i0}Filo
+Dialogue: 0,0:04:50.10,0:04:50.91,main,SlaveT,0000,0000,0000,,Fatto.
+Dialogue: 0,0:04:50.91,0:04:54.27,main,SlaveT,0000,0000,0000,,Ora hai impresso un nuovo sigillo di schiavitù.
+Dialogue: 0,0:04:54.27,0:04:57.02,main,N,0000,0000,0000,,Guarda che non c'era bisogno che lo facessi...
+Dialogue: 0,0:04:57.02,0:04:58.52,main,R,0000,0000,0000,,L'ho voluto io.
+Dialogue: 0,0:04:58.52,0:05:01.36,main,R,0000,0000,0000,,È la prova della fiducia che riponi in me.
+Dialogue: 0,0:05:01.69,0:05:03.19,main,N,0000,0000,0000,,Dici davvero?
+Dialogue: 0,0:05:06.41,0:05:08.91,main,R,0000,0000,0000,,P-Piuttosto, signor Naofumi...
+Dialogue: 0,0:05:08.91,0:05:10.05,main,R,0000,0000,0000,,Ecco...
+Dialogue: 0,0:05:10.82,0:05:11.99,main,R,0000,0000,0000,,Che ne pensi?
+Dialogue: 0,0:05:15.37,0:05:17.62,main,N,0000,0000,0000,,"Scudo dello Schiavista"?
+Dialogue: 0,0:05:18.33,0:05:18.83,main,N,0000,0000,0000,,Che c'è?
+Dialogue: 0,0:05:18.83,0:05:21.46,Schermate,Signs,0000,0000,0000,,{\fad(0,375)\fs14\pos(196.923,90.462)}Scudo dello Schiavista
+Dialogue: 0,0:05:18.83,0:05:21.46,Schermate,Signs,0000,0000,0000,,{\fad(0,375)\fs10\pos(186.934,210.656)}Attacco\N\N\NMagia\N\N\NDifesa fisica\N\N\NDifesa magica\N\N\NDestrezza
+Dialogue: 0,0:05:18.83,0:05:21.46,Schermate,Signs,0000,0000,0000,,{\fad(0,375)\fs10\pos(372.774,132.464)}Competenza
+Dialogue: 0,0:05:18.83,0:05:21.46,Schermate,Signs,0000,0000,0000,,{\fad(0,375)\an2\fs10\pos(416.555,171.437)}Prerequisiti
+Dialogue: 0,0:05:18.83,0:05:21.46,Schermate,Signs,0000,0000,0000,,{\fad(0,375)\an8\fs10\pos(416.555,219.501)}Lv.5 o superiore\NStipulare un contratto con uno schiavo\NContratto di schiavitù x 1
+Dialogue: 0,0:05:18.83,0:05:21.46,Schermate,Signs,0000,0000,0000,,{\fad(0,375)\an2\fs10\pos(210.831,241.34)}Modificatore alla Crescita\Ndegli Schiavi (Minore)
+Dialogue: 0,0:05:19.46,0:05:21.46,main,R,0000,0000,0000,,Nulla di nulla!
+Dialogue: 0,0:05:21.46,0:05:23.08,main,SlaveT,0000,0000,0000,,Comunque sia...
+Dialogue: 0,0:05:23.42,0:05:28.26,main,SlaveT,0000,0000,0000,,È incredibile quanto tu sia riuscito a far crescere\Nquello scricciolo pelle e ossa in così poco tempo!
+Dialogue: 0,0:05:28.26,0:05:31.01,main,SlaveT,0000,0000,0000,,Potrebbe fruttarti 20 monete d'oro,\Nanche se non fosse più vergine!
+Dialogue: 0,0:05:31.01,0:05:32.60,main,R,0000,0000,0000,,Io {\b1\i1}sono{\b0\i0} vergine!
+Dialogue: 0,0:05:32.60,0:05:34.10,main,SlaveT,0000,0000,0000,,Allora saliamo a 35!
+Dialogue: 0,0:05:34.10,0:05:36.98,main,N,0000,0000,0000,,35 monete d'oro, eh?
+Dialogue: 0,0:05:36.98,0:05:38.77,main,R,0000,0000,0000,,Signor Naofumi!
+Dialogue: 0,0:05:41.11,0:05:42.19,main,N,0000,0000,0000,,Cosa sono?
+Dialogue: 0,0:05:42.19,0:05:44.32,main,SlaveT,0000,0000,0000,,Una lotteria di uova di mostro!
+Dialogue: 0,0:05:44.32,0:05:47.20,main,SlaveT,0000,0000,0000,,Per 100 monete d'argento\Nhai la garanzia di vincere almeno un filolial!
+Dialogue: 0,0:05:47.20,0:05:51.33,main,SlaveT,0000,0000,0000,,Puoi ottenere un mostro pennuto in grado di fruttarti\Nil doppio di questa somma, una volta cresciuto!
+Dialogue: 0,0:05:51.78,0:05:52.95,main,N,0000,0000,0000,,"Filolial"?
+Dialogue: 0,0:05:52.95,0:05:55.54,main,R,0000,0000,0000,,Li avrai sicuramente visti in giro.
+Dialogue: 0,0:05:56.00,0:05:59.50,main,R,0000,0000,0000,,Sono quegli uccelli giganti\Nche girano per la città trainando carri.
+Dialogue: 0,0:06:01.34,0:06:02.59,main,N,0000,0000,0000,,Ah, quelli?
+Dialogue: 0,0:06:04.00,0:06:06.17,main,SlaveT,0000,0000,0000,,Inoltre, se peschi l'uovo fortunato,
+Dialogue: 0,0:06:06.63,0:06:12.14,main,SlaveT,0000,0000,0000,,{\fad(0,750)}potresti ottenere persino un drago,\Nuna cavalcatura che vale ben 20 monete d'oro!
+Dialogue: 0,0:06:12.14,0:06:13.76,main,N,0000,0000,0000,,È come con i gashapon?
+Dialogue: 0,0:06:14.22,0:06:15.14,main,R,0000,0000,0000,,"Gashapon"?
+Dialogue: 0,0:06:15.14,0:06:17.31,main,N,0000,0000,0000,,Ah, no, lascia perdere.
+Dialogue: 0,0:06:17.31,0:06:19.65,main,SlaveT,0000,0000,0000,,Che ne dici? Vuoi provare?
+Dialogue: 0,0:06:19.65,0:06:24.65,main,SlaveT,0000,0000,0000,,Se accetti subito, ti farò un prezzo unico\Nper quello e il sigillo di schiavitù!
+Dialogue: 0,0:06:26.07,0:06:29.86,main,R,0000,0000,0000,,Signor Naofumi,\Nnon dovresti sprecare i soldi in questo modo.
+Dialogue: 0,0:06:30.24,0:06:34.66,main,N,0000,0000,0000,,Ho pensato che non è giusto\Ncontinuare a farti combattere da sola.
+Dialogue: 0,0:06:34.66,0:06:37.62,main,N,0000,0000,0000,,Un mostro potrebbe almeno darti una mano.
+Dialogue: 0,0:06:37.62,0:06:40.33,main,R,0000,0000,0000,,Posso benissimo combattere da sola.
+Dialogue: 0,0:06:40.33,0:06:43.84,main,N,0000,0000,0000,,In tal caso, potremo semplicemente\Nrivenderlo al mercante di schiavi.
+Dialogue: 0,0:06:43.84,0:06:48.59,main,R,0000,0000,0000,,A ogni modo, vedi di non sperperare\Nancora altri soldi, per favore.
+Dialogue: 0,0:06:48.59,0:06:49.80,main,N,0000,0000,0000,,Va bene, va bene.
+Dialogue: 0,0:06:50.22,0:06:55.51,main,Herbist,0000,0000,0000,,Un mio parente che vive al villaggio di Lute\Nmi ha chiesto di aiutarti, Eroe dello Scudo.
+Dialogue: 0,0:06:56.10,0:06:58.45,main,R,0000,0000,0000,,Sarà qualcuno che hai salvato durante l'Ondata?
+Dialogue: 0,0:06:58.45,0:06:59.48,main,N,0000,0000,0000,,Probabile...
+Dialogue: 0,0:07:00.14,0:07:04.44,main,Herbist,0000,0000,0000,,Qui ci sono delle ricette per medicinali di livello\N più alto rispetto a quelli che mi porti di solito.
+Dialogue: 0,0:07:04.82,0:07:06.61,main,Herbist,0000,0000,0000,,Usalo pure, te lo regalo.
+Dialogue: 0,0:07:06.61,0:07:09.40,italics,N,0000,0000,0000,,Non riesco a leggere la lingua di questo mondo...
+Dialogue: 0,0:07:09.86,0:07:11.53,main,Herbist,0000,0000,0000,,A proposito...
+Dialogue: 0,0:07:11.53,0:07:14.12,main,Herbist,0000,0000,0000,,anche la vecchia proprietaria\Ndel negozio di magia vuole vederti.
+Dialogue: 0,0:07:14.12,0:07:15.49,main,Herbist,0000,0000,0000,,Per il mio stesso motivo.
+Dialogue: 0,0:07:15.49,0:07:18.33,main,Herbist,0000,0000,0000,,Mi ha detto che\Nhai salvato suo nipote, che vive a Lute.
+Dialogue: 0,0:07:19.16,0:07:24.29,main,OldMag,0000,0000,0000,,Eroe dello Scudo, sembra che tu abbia un'affinità\Nper le magie di guarigione e quelle di supporto.
+Dialogue: 0,0:07:25.21,0:07:28.76,main,OldMag,0000,0000,0000,,Mentre la signorina al tuo fianco\Nper le magie di luce e di tenebra.
+Dialogue: 0,0:07:29.47,0:07:31.13,main,OldMag,0000,0000,0000,,Del resto appartiene alla famiglia dei procioni.
+Dialogue: 0,0:07:31.13,0:07:33.47,main,OldMag,0000,0000,0000,,Consiglio di farle apprendere\Ndelle magie d'illusione.
+Dialogue: 0,0:07:34.93,0:07:37.22,main,OldMag,0000,0000,0000,,In tal caso...
+Dialogue: 0,0:07:39.77,0:07:42.65,main,N,0000,0000,0000,,Non abbiamo soldi per comprare un grimorio.
+Dialogue: 0,0:07:42.65,0:07:46.02,main,OldMag,0000,0000,0000,,Ve lo regalo. È il ringraziamento\Nper aver salvato mio nipote.
+Dialogue: 0,0:07:46.02,0:07:49.36,main,OldMag,0000,0000,0000,,Anche se a dire il vero mi sarebbe piaciuto\Ndarvi una sfera di cristallo...
+Dialogue: 0,0:07:50.32,0:07:51.65,main,OldMag,0000,0000,0000,,Non lo sapete?
+Dialogue: 0,0:07:51.65,0:07:56.58,main,OldMag,0000,0000,0000,,Usando una sfera di cristallo, è possibile apprendere\Nuna delle magie sigillate al suo interno.
+Dialogue: 0,0:07:56.58,0:07:58.29,main,N,0000,0000,0000,,È la prima volta che lo sento.
+Dialogue: 0,0:07:58.87,0:08:03.25,main,OldMag,0000,0000,0000,,Eppure pare che il castello\Nne abbia ordinate parecchie per gli Eroi...
+Dialogue: 0,0:08:03.25,0:08:06.79,main,N,0000,0000,0000,,Le avranno date a tutti tranne che a me.
+Dialogue: 0,0:08:07.04,0:08:09.88,main,OldMag,0000,0000,0000,,Apprendere la magia da un grimorio è dura,
+Dialogue: 0,0:08:09.88,0:08:14.26,main,OldMag,0000,0000,0000,,ma se ti ci metti d'impegno,\Nè possibile imparare tutti gli incantesimi che vuoi!
+Dialogue: 0,0:08:14.26,0:08:15.26,main,OldMag,0000,0000,0000,,Buona fortuna!
+Dialogue: 0,0:08:15.80,0:08:17.10,main,N,0000,0000,0000,,Grazie.
+Dialogue: 0,0:08:19.85,0:08:22.02,italics,N,0000,0000,0000,,"Grazie", eh?
+Dialogue: 0,0:08:24.94,0:08:26.65,main,N,0000,0000,0000,,Lo sapevo, non riesco a leggerlo.
+Dialogue: 0,0:08:27.61,0:08:31.11,main,N,0000,0000,0000,,Mi piacerebbe avere qualche abilità\Nche mi traduca i libri...
+Dialogue: 0,0:08:31.11,0:08:32.70,main,R,0000,0000,0000,,Impariamo insieme.
+Dialogue: 0,0:08:33.53,0:08:35.03,main,N,0000,0000,0000,,La lingua e la magia?
+Dialogue: 0,0:08:36.91,0:08:38.58,main,R,0000,0000,0000,,Sì, anche...
+Dialogue: 0,0:08:40.59,0:08:42.79,main,R,0000,0000,0000,,Ma il punto lì era "insieme".
+Dialogue: 0,0:08:44.79,0:08:48.88,main,N,0000,0000,0000,,Manca più di un mese alla prossima Ondata,\Nimmagino non ci siano opzioni migliori.
+Dialogue: 0,0:08:53.22,0:08:55.34,main,N,0000,0000,0000,,Stanotte fermiamoci a dormire a Lute.
+Dialogue: 0,0:08:55.34,0:08:58.18,main,N,0000,0000,0000,,E domattina, dopo aver fatto colazione,\Nandremo a livellare.
+Dialogue: 0,0:08:58.18,0:08:59.30,main,R,0000,0000,0000,,Va bene!
+Dialogue: 0,0:09:02.77,0:09:04.39,main,N,0000,0000,0000,,Ehi, svegliati!
+Dialogue: 0,0:09:04.94,0:09:05.94,main,N,0000,0000,0000,,Raphtalia!
+Dialogue: 0,0:09:25.04,0:09:27.33,main,R,0000,0000,0000,,Com'è carino, signor Naofumi!
+Dialogue: 0,0:09:29.08,0:09:32.17,main,R,0000,0000,0000,,Probabilmente ti ha preso per la sua mamma.
+Dialogue: 0,0:09:32.17,0:09:34.51,main,N,0000,0000,0000,,"Imprinting", eh?
+Dialogue: 0,0:09:35.01,0:09:37.25,main,R,0000,0000,0000,,Dobbiamo pensare a un bel nome da dargli.
+Dialogue: 0,0:09:37.25,0:09:38.59,main,N,0000,0000,0000,,Già...
+Dialogue: 0,0:10:25.47,0:10:28.85,main,R,0000,0000,0000,,È cresciuto tantissimo\Nnel giro di soli due giorni!
+Dialogue: 0,0:10:29.27,0:10:31.36,main,N,0000,0000,0000,,Dev'essere merito del Modificatore alla Crescita.
+Dialogue: 0,0:10:31.52,0:10:34.27,Schermate,Signs,0000,0000,0000,,{\fad(225,125)\pos(397.538,103.077)\c&HB4B4C0&\fs14}Scudo del Domatore di Mostri III
+Dialogue: 0,0:10:31.73,0:10:33.19,main,N,0000,0000,0000,,Vero, Filo?
+Dialogue: 0,0:10:31.73,0:10:34.57,Schermate,Signs,0000,0000,0000,,{\fad(300,300)\fs10\pos(387.549,219.271)\c&HB4B4C0&}Attacco\N\N\NMagia\N\N\NDifesa fisica\N\N\NDifesa magica\N\N\NDestrezza
+Dialogue: 0,0:10:32.15,0:10:34.57,Schermate,Signs,0000,0000,0000,,{\fad(200,200)\fs10\c&HB4B4C0&\an2\pos(493.418,243.889)}Modificatore\Nalla Crescita (Medio)
+Dialogue: 0,0:10:34.82,0:10:38.24,main,R,0000,0000,0000,,L'hai chiamato Filo perché è un "filolial"?
+Dialogue: 0,0:10:38.74,0:10:40.82,main,R,0000,0000,0000,,Non potevi sforzarti un po' di più?
+Dialogue: 0,0:10:41.20,0:10:43.45,main,N,0000,0000,0000,,A lui sembra piacere.
+Dialogue: 0,0:10:45.20,0:10:46.58,main,G1,0000,0000,0000,,Ehi, ma quelli...
+Dialogue: 0,0:10:46.58,0:10:48.79,main,G2,0000,0000,0000,,Cosa ci fanno qui i cavalieri?
+Dialogue: 0,0:10:50.04,0:10:53.34,main,Malt,0000,0000,0000,,Date le mirabolanti gesta\Ncompiute durante la scorsa Ondata,
+Dialogue: 0,0:10:53.34,0:10:55.30,main,Malt,0000,0000,0000,,il qui presente Eroe della Lancia, il nobile Motoyasu,
+Dialogue: 0,0:10:55.30,0:10:57.88,main,Malt,0000,0000,0000,,è stato nominato signore di queste terre.
+Dialogue: 0,0:11:00.68,0:11:04.18,main,Malt,0000,0000,0000,,Per velocizzare la ricostruzione,\Nverrà imposto un pedaggio.
+Dialogue: 0,0:11:04.18,0:11:08.10,main,Malt,0000,0000,0000,,50 monete d'argento\Nper entrare o uscire dal villaggio.
+Dialogue: 0,0:11:08.43,0:11:10.10,main,G,0000,0000,0000,,Ma è assurdo!
+Dialogue: 0,0:11:10.10,0:11:12.57,main,G,0000,0000,0000,,Domani non avremo più nulla da mangiare!
+Dialogue: 0,0:11:12.57,0:11:15.19,main,Malt,0000,0000,0000,,Intendete forse opporvi\Nagli ordini del vostro signore?
+Dialogue: 0,0:11:15.19,0:11:16.69,main,N,0000,0000,0000,,Mi sembra il minimo!
+Dialogue: 0,0:11:17.74,0:11:19.19,main,Malt,0000,0000,0000,,L'Eroe dello Scudo?!
+Dialogue: 0,0:11:19.19,0:11:21.11,main,Malt,0000,0000,0000,,Non mi aspettavo di trovarti qui.
+Dialogue: 0,0:11:21.49,0:11:23.99,main,Malt,0000,0000,0000,,Questo ormai è territorio del nobile Motoyasu.
+Dialogue: 0,0:11:23.99,0:11:25.62,main,Malt,0000,0000,0000,,Non hai il diritto di mettere il becco.
+Dialogue: 0,0:11:25.62,0:11:29.00,main,Malt,0000,0000,0000,,Anzi, un criminale della tua risma\Nè meglio che se ne vada seduta stante!
+Dialogue: 0,0:11:29.96,0:11:31.96,main,N,0000,0000,0000,,Io posso andarmene anche subito,
+Dialogue: 0,0:11:31.96,0:11:35.46,main,N,0000,0000,0000,,ma dubito che gli abitanti accetteranno\Nquesta imposizione senza fiatare.
+Dialogue: 0,0:11:35.46,0:11:39.51,main,N,0000,0000,0000,,Motoyasu, hai idea di quanto costi\Ndormire nella locanda del villaggio?
+Dialogue: 0,0:11:40.38,0:11:41.72,main,Mot,0000,0000,0000,,E-Ehm...
+Dialogue: 0,0:11:41.97,0:11:44.85,main,N,0000,0000,0000,,Una moneta d'argento per notte, pasti inclusi.
+Dialogue: 0,0:11:44.85,0:11:49.85,main,N,0000,0000,0000,,State chiedendo una somma equivalente a 100 notti\Nsolo per entrare e uscire dal villaggio!
+Dialogue: 0,0:11:49.85,0:11:51.23,main,G,0000,0000,0000,,Giusto, giusto!
+Dialogue: 0,0:11:51.59,0:11:54.53,main,G,0000,0000,0000,,E poi, non potete venire qui\Ne dichiararvi nostro signore dall'oggi al domani!
+Dialogue: 0,0:11:54.53,0:11:58.44,main,G,0000,0000,0000,,Inoltre è stato l'Eroe dello Scudo\Na difendere il villaggio durante l'Ondata!
+Dialogue: 0,0:11:58.44,0:12:01.28,main,Malt,0000,0000,0000,,Osate andare contro un decreto reale?!
+Dialogue: 0,0:12:03.65,0:12:05.24,main,N,0000,0000,0000,,Ehi! Vedete di darci un ta—
+Dialogue: 0,0:12:10.08,0:12:13.42,main,W,0000,0000,0000,,Immagino sappiate chi siamo, principessa Malty.
+Dialogue: 0,0:12:13.71,0:12:15.38,main,Malty,0000,0000,0000,,Cosa ci fate qui?!
+Dialogue: 0,0:12:16.79,0:12:17.84,main,W,0000,0000,0000,,Per voi.
+Dialogue: 0,0:12:18.75,0:12:21.22,main,R,0000,0000,0000,,Signor Naofumi, chi sono quelli?
+Dialogue: 0,0:12:21.22,0:12:23.59,main,N,0000,0000,0000,,Non lo so, ma di sicuro non sono persone comuni.
+Dialogue: 0,0:12:23.97,0:12:25.43,main,Malt,0000,0000,0000,,Che significa?!
+Dialogue: 0,0:12:27.89,0:12:29.22,main,Malt,0000,0000,0000,,Eroe dello Scudo!
+Dialogue: 0,0:12:29.77,0:12:32.06,main,Malt,0000,0000,0000,,Ti sfido per il controllo di questo villaggio!
+Dialogue: 0,0:12:32.06,0:12:36.23,Eyecatch,N,0000,0000,0000,,{\fad(500,550)}The Rising\Nof the\NShield Hero
+Dialogue: 0,0:12:34.81,0:12:36.23,main,N,0000,0000,0000,,Non se ne parla!
+Dialogue: 0,0:12:36.23,0:12:41.27,main,Lord,0000,0000,0000,,Ma se perdiamo questa sfida,\Nil villaggio passerà nelle mani dell'Eroe della Lancia.
+Dialogue: 0,0:12:41.78,0:12:43.80,main,Lord,0000,0000,0000,,In qualità di attuale signore di queste terre,
+Dialogue: 0,0:12:43.80,0:12:47.12,main,Lord,0000,0000,0000,,non posso permettere\Nun aumento delle tasse in un momento simile.
+Dialogue: 0,0:12:47.40,0:12:49.83,main,N,0000,0000,0000,,Sì, ma parliamo di una corsa tra draghi.
+Dialogue: 0,0:12:49.83,0:12:52.50,main,N,0000,0000,0000,,Perché dovrei farmi coinvolgere\Nin una simile rottura?
+Dialogue: 0,0:12:52.50,0:12:55.66,main,Lord,0000,0000,0000,,Gli avversari hanno designato voi,\NEroe dello Scudo.
+Dialogue: 0,0:12:55.66,0:12:58.88,main,Lord,0000,0000,0000,,E soprattutto,\Nquesta sfida non rientra nelle nostre capacità.
+Dialogue: 0,0:12:58.88,0:13:03.84,main,N,0000,0000,0000,,Probabilmente in quel messaggio\Nc'era qualcosa che a Myne non è andato giù.
+Dialogue: 0,0:13:03.84,0:13:06.72,main,R,0000,0000,0000,,Quindi ti ha sfidato per ripicca?
+Dialogue: 0,0:13:10.56,0:13:14.06,main,Lord,0000,0000,0000,,Il vostro filolial\Nsembra abbia voglia di competere...
+Dialogue: 0,0:13:15.52,0:13:17.40,main,N,0000,0000,0000,,Accidenti a lui...
+Dialogue: 0,0:13:17.40,0:13:21.53,main,R,0000,0000,0000,,Allora è vero che tra draghi e filolial\Nnon corre buon sangue.
+Dialogue: 0,0:13:21.53,0:13:23.49,main,Lord,0000,0000,0000,,Per favore, vi scongiuriamo!
+Dialogue: 0,0:13:23.49,0:13:26.53,main,Lord,0000,0000,0000,,Se vincerete,\Nvi promettiamo una lauta ricompensa!
+Dialogue: 0,0:13:29.37,0:13:32.24,main,N,0000,0000,0000,,Guardate che non mi assumo\Nresponsabilità in caso di sconfitta.
+Dialogue: 0,0:13:36.50,0:13:37.96,main,Mot,0000,0000,0000,,Che roba da pezzenti!
+Dialogue: 0,0:13:37.96,0:13:40.59,main,Mot,0000,0000,0000,,E non è nemmeno un drago, ma un pollo!
+Dialogue: 0,0:13:42.21,0:13:45.17,main,Mot,0000,0000,0000,,Pensi di sfidare il mio drago con questo pennuto?
+Dialogue: 0,0:13:53.02,0:13:54.18,main,Malt,0000,0000,0000,,Nobile Motoyasu!
+Dialogue: 0,0:13:55.52,0:13:56.71,main,Malt,0000,0000,0000,,Nobile Motoyasu!
+Dialogue: 0,0:13:57.19,0:13:58.94,main,Malt,0000,0000,0000,,Un guaritore, presto!
+Dialogue: 0,0:13:59.27,0:14:00.86,top,G,0000,0000,0000,,Sissignora! Subito!
+Dialogue: 0,0:13:59.27,0:14:01.69,main,Mot,0000,0000,0000,,M-Mi sa che mi resterà il segno...
+Dialogue: 0,0:14:01.69,0:14:03.48,main,Malt,0000,0000,0000,,Maledetto vigliacco!
+Dialogue: 0,0:14:03.48,0:14:05.61,main,N,0000,0000,0000,,È lui che si è avvicinato troppo!
+Dialogue: 0,0:14:07.61,0:14:12.16,italics,R,0000,0000,0000,,Non avevo mai visto\Nil signor Naofumi ridere così di gusto.
+Dialogue: 0,0:14:13.74,0:14:16.87,main,Lord,0000,0000,0000,,La corsa consisterà in tre giri\Nattorno ai confini del villaggio!
+Dialogue: 0,0:14:16.87,0:14:20.58,main,Lord,0000,0000,0000,,Il primo di voi che raggiungerà il traguardo,\Nsarà dichiarato vincitore!
+Dialogue: 0,0:14:20.58,0:14:22.50,main,Malt,0000,0000,0000,,Nobile Motoyasu!
+Dialogue: 0,0:14:23.17,0:14:26.30,main,R,0000,0000,0000,,Signor Naofumi! Buona fortuna!
+Dialogue: 0,0:14:26.30,0:14:27.88,main,Lord,0000,0000,0000,,Bene...
+Dialogue: 0,0:14:30.72,0:14:31.60,main,Lord,0000,0000,0000,,Partite!
+Dialogue: 0,0:14:39.02,0:14:40.35,main,N,0000,0000,0000,,È una passeggiata!
+Dialogue: 0,0:14:52.95,0:14:55.58,main,K,0000,0000,0000,,Io sono la fonte del tuo potere,\Nrispondi al mio comando.
+Dialogue: 0,0:14:55.58,0:14:59.75,main,K,0000,0000,0000,,Decifra ancora una volta le leggi della natura\Ne crea una fossa di fronte a me.
+Dialogue: 0,0:15:00.58,0:15:02.00,main,K,0000,0000,0000,,Earth Hole!
+Dialogue: 0,0:15:04.38,0:15:06.84,main,G,0000,0000,0000,,Ah! L'Eroe dello Scudo è caduto!
+Dialogue: 0,0:15:08.26,0:15:09.26,main,R,0000,0000,0000,,Filo!
+Dialogue: 0,0:15:09.55,0:15:11.22,main,Malt,0000,0000,0000,,Nobile Motoyasu!
+Dialogue: 0,0:15:12.47,0:15:14.56,main,Malt,0000,0000,0000,,Continuate così!
+Dialogue: 0,0:15:26.36,0:15:28.40,main,K,0000,0000,0000,,Io sono la fonte del tuo potere,\Nrispondi al mio comando.
+Dialogue: 0,0:15:28.40,0:15:31.91,main,K,0000,0000,0000,,Decifra ancora una volta le leggi della natura\Ne rallenta il mio bersaglio.
+Dialogue: 0,0:15:31.91,0:15:33.32,main,K,0000,0000,0000,,Speed Down!
+Dialogue: 0,0:15:36.54,0:15:38.08,main,Mot,0000,0000,0000,,È la mia occasione!
+Dialogue: 0,0:15:38.08,0:15:38.87,main,N,0000,0000,0000,,Merda!
+Dialogue: 0,0:15:58.22,0:16:00.73,main,Mot,0000,0000,0000,,Che stai facendo?! Corri più veloce!
+Dialogue: 0,0:16:05.44,0:16:08.40,main,R,0000,0000,0000,,Filo! Manca solo un giro!
+Dialogue: 0,0:16:11.90,0:16:13.36,main,Malt,0000,0000,0000,,Maledetto pennuto!
+Dialogue: 0,0:16:13.86,0:16:17.12,main,K,0000,0000,0000,,Decifra ancora una volta le leggi della natura\Ne velocizza il mio bersaglio.
+Dialogue: 0,0:16:17.62,0:16:19.12,main,K,0000,0000,0000,,Fast Speed!
+Dialogue: 0,0:16:27.71,0:16:28.96,italics,N,0000,0000,0000,,Mi ha bloccato la strada!
+Dialogue: 0,0:16:29.46,0:16:30.92,italics,N,0000,0000,0000,,Di questo passo finiremo in quel buco!
+Dialogue: 0,0:16:31.59,0:16:33.18,main,N,0000,0000,0000,,Andiamo, Filo!
+Dialogue: 0,0:16:34.93,0:16:36.85,main,N,0000,0000,0000,,Erst Shield!
+Dialogue: 0,0:16:57.49,0:16:58.95,main,R,0000,0000,0000,,Signor Naofumi!
+Dialogue: 0,0:16:58.95,0:17:01.20,main,G,0000,0000,0000,,Tenete duro, Eroe dello Scudo!
+Dialogue: 0,0:17:01.20,0:17:02.66,main,Malt,0000,0000,0000,,Più veloce!
+Dialogue: 0,0:17:02.66,0:17:04.83,main,G,0000,0000,0000,,Non arrendetevi! Continuate a correre!
+Dialogue: 0,0:17:18.18,0:17:20.97,main,N,0000,0000,0000,,Abbiamo vinto... vero?
+Dialogue: 0,0:17:23.43,0:17:25.14,main,Lord,0000,0000,0000,,Ben fatto!
+Dialogue: 0,0:17:25.14,0:17:28.81,main,Lord,0000,0000,0000,,Ora anche noi potremo tirare\Nun sospiro di sollievo e ricostruire il villaggio!
+Dialogue: 0,0:17:30.48,0:17:32.94,main,Lord,0000,0000,0000,,Se volete ringraziare qualcuno, ringraziate Filo...
+Dialogue: 0,0:17:40.74,0:17:42.29,main,Malt,0000,0000,0000,,Imbroglione!
+Dialogue: 0,0:17:42.29,0:17:46.32,main,Malt,0000,0000,0000,,Ignoravo che in realtà il tuo filolial\Nfosse questo pollo sovrappeso!
+Dialogue: 0,0:17:46.32,0:17:49.92,main,Lord,0000,0000,0000,,Ma il suo aspetto è cambiato\Nsolo dopo aver tagliato il traguardo.
+Dialogue: 0,0:17:49.92,0:17:53.80,main,N,0000,0000,0000,,Siete stati voi a imbrogliare,\Ncon quelle buche e tutte le altre cose!
+Dialogue: 0,0:17:53.80,0:17:55.22,main,Malt,0000,0000,0000,,Buche?
+Dialogue: 0,0:17:55.22,0:17:57.35,main,Malt,0000,0000,0000,,Di che diamine stai parlando?
+Dialogue: 0,0:17:57.72,0:18:00.01,main,W,0000,0000,0000,,L'Eroe dello Scudo ha ragione.
+Dialogue: 0,0:18:01.22,0:18:04.06,main,W,0000,0000,0000,,Abbiamo rilevato tracce di magia lungo il percorso.
+Dialogue: 0,0:18:04.60,0:18:08.52,main,Malt,0000,0000,0000,,D-Dev'essere sicuramente opera di quel criminale!
+Dialogue: 0,0:18:08.90,0:18:09.55,main,W,0000,0000,0000,,Impossibile.
+Dialogue: 0,0:18:09.55,0:18:12.78,main,W,0000,0000,0000,,L'Eroe dello scudo\Nè affine alle magie di guarigione e di supporto,
+Dialogue: 0,0:18:12.78,0:18:15.11,main,W,0000,0000,0000,,mentre la sua compagna procione\Na quelle di luce e di tenebra.
+Dialogue: 0,0:18:15.11,0:18:17.78,main,W,0000,0000,0000,,Nulla a che vedere\Ncon gli incantesimi usati in questa occasione.
+Dialogue: 0,0:18:18.20,0:18:20.33,italics,N,0000,0000,0000,,Quand'è che hanno scoperto\Ntutte queste cose su di noi?
+Dialogue: 0,0:18:20.33,0:18:24.12,main,W,0000,0000,0000,,Non c'è dubbio che sia stato il gruppo\Ndell'Eroe della Lancia a comportarsi slealmente.
+Dialogue: 0,0:18:25.04,0:18:26.33,main,Malt,0000,0000,0000,,V-Va bene...
+Dialogue: 0,0:18:26.33,0:18:28.00,main,Malt,0000,0000,0000,,Per oggi ci ritiriamo!
+Dialogue: 0,0:18:29.29,0:18:31.75,main,Mot,0000,0000,0000,,Stavolta ti ho lasciato vincere,
+Dialogue: 0,0:18:31.75,0:18:33.88,main,Mot,0000,0000,0000,,ma non succederà più!
+Dialogue: 0,0:18:34.34,0:18:35.81,main,Mot,0000,0000,0000,,Anche perché questa palla di lardo—
+Dialogue: 0,0:18:35.81,0:18:38.09,main,N,0000,0000,0000,,Come stanno le tue parti basse?
+Dialogue: 0,0:18:38.68,0:18:40.34,main,R,0000,0000,0000,,Signor Naofumi...
+Dialogue: 0,0:18:41.39,0:18:44.97,main,Mot,0000,0000,0000,,C-Comunque sia preparati,\Nperché non la passerai liscia!
+Dialogue: 0,0:18:46.18,0:18:47.94,main,R,0000,0000,0000,,Rimettiti presto.
+Dialogue: 0,0:18:51.94,0:18:56.03,main,Lord,0000,0000,0000,,Nobile Eroe,\Nvi siamo profondamente grati per il vostro aiuto.
+Dialogue: 0,0:18:56.03,0:18:59.61,main,Lord,0000,0000,0000,,Non abbiamo parole per mostrarvi\Nla nostra riconoscenza per ciò che avete fatto.
+Dialogue: 0,0:19:02.64,0:19:05.41,main,N,0000,0000,0000,,Basta coi ringraziamenti.\NTirate fuori la mia ricompensa.
+Dialogue: 0,0:19:06.33,0:19:09.71,main,Lord,0000,0000,0000,,Stiamo facendo una colletta in tutto il villaggio\Nper raccogliere il denaro.
+Dialogue: 0,0:19:09.71,0:19:11.29,main,Lord,0000,0000,0000,,Pazientate qualche giorno e—
+Dialogue: 0,0:19:11.29,0:19:12.58,main,N,0000,0000,0000,,Non voglio soldi.
+Dialogue: 0,0:19:13.71,0:19:15.21,main,Lord,0000,0000,0000,,Nobile Eroe!
+Dialogue: 0,0:19:15.21,0:19:20.49,main,N,0000,0000,0000,,Non voglio che inizino a girare voci che dicono che\Nvi ho privati dei fondi necessari alla ricostruzione.
+Dialogue: 0,0:19:20.49,0:19:22.97,main,R,0000,0000,0000,,Nessuno in questo villaggio\N direbbe mai una cosa simile!
+Dialogue: 0,0:19:24.76,0:19:26.14,main,N,0000,0000,0000,,Chi lo sa?
+Dialogue: 0,0:19:26.14,0:19:30.06,main,Lord,0000,0000,0000,,Ma allora cosa mai potremmo darvi?
+Dialogue: 0,0:19:48.37,0:19:51.12,main,R,0000,0000,0000,,M-Mi dispiace, signor Naofumi,
+Dialogue: 0,0:19:51.54,0:19:54.08,main,R,0000,0000,0000,,possiamo fermarci un pochino?
+Dialogue: 0,0:20:08.14,0:20:11.98,main,R,0000,0000,0000,,Mi dispiace, prima ti chiedo\N di farmi riposare, e ora questo...
+Dialogue: 0,0:20:12.77,0:20:15.31,main,N,0000,0000,0000,,D'ora in poi viaggeremo sempre più spesso così.
+Dialogue: 0,0:20:15.31,0:20:18.07,main,N,0000,0000,0000,,Devi trovare un modo\Nper farti passare il mal di carro.
+Dialogue: 0,0:20:18.07,0:20:19.19,main,R,0000,0000,0000,,Va bene.
+Dialogue: 0,0:20:19.82,0:20:21.61,main,N,0000,0000,0000,,La tua faccia è un po' rossa.
+Dialogue: 0,0:20:21.61,0:20:22.66,main,N,0000,0000,0000,,Hai la febbre?
+Dialogue: 0,0:20:23.20,0:20:24.11,main,R,0000,0000,0000,,No.
+Dialogue: 0,0:20:25.16,0:20:28.08,main,R,0000,0000,0000,,Filo sembra davvero contento,\Nora che può trainare un carro.
+Dialogue: 0,0:20:28.08,0:20:29.20,main,N,0000,0000,0000,,Già.
+Dialogue: 0,0:20:33.21,0:20:36.34,flashback,Lord,0000,0000,0000,,Nobile Eroe, siete interessato\Na diventare un mercante itinerante?
+Dialogue: 0,0:20:36.34,0:20:37.42,flashback,N,0000,0000,0000,,Un mercante itinerante?
+Dialogue: 0,0:20:37.96,0:20:40.80,flashback,Lord,0000,0000,0000,,In tal caso, questo lasciapassare vi tornerà utile.
+Dialogue: 0,0:20:40.80,0:20:46.30,flashback,Lord,0000,0000,0000,,Vi permetterà di girare per i villaggi e le città\Ndi tutto il regno senza pagare alcun pedaggio.
+Dialogue: 0,0:20:47.66,0:20:51.64,main,N,0000,0000,0000,,Possiamo dedicarci al commercio\Nmentre combattiamo mostri e saliamo di livello.
+Dialogue: 0,0:20:51.64,0:20:52.85,main,N,0000,0000,0000,,Niente male.
+Dialogue: 0,0:20:52.85,0:20:54.85,main,R,0000,0000,0000,,Anche io farò del mio meglio.
+Dialogue: 0,0:20:54.85,0:20:56.23,main,N,0000,0000,0000,,Stanotte pensa a dormire.
+Dialogue: 0,0:20:56.69,0:20:57.98,main,N,0000,0000,0000,,Farò io la guardia.
+Dialogue: 0,0:20:59.44,0:21:00.40,main,R,0000,0000,0000,,Va bene.
+Dialogue: 0,0:21:05.24,0:21:06.32,main,R,0000,0000,0000,,Filo?
+Dialogue: 0,0:21:11.08,0:21:13.29,main,N,0000,0000,0000,,Le tue piume fanno un caldo tremendo.
+Dialogue: 0,0:21:16.08,0:21:18.04,main,Filo,0000,0000,0000,,Che cattivo!
+Dialogue: 0,0:21:19.80,0:21:22.84,main,R,0000,0000,0000,,Signor Naofumi! Signor Naofumi!
+Dialogue: 0,0:21:28.33,0:21:29.47,main,N,0000,0000,0000,,Scusami.
+Dialogue: 0,0:21:29.84,0:21:31.35,main,N,0000,0000,0000,,Devo essermi addormentato.
+Dialogue: 0,0:21:45.40,0:21:47.49,main,R,0000,0000,0000,,C-Chi è quella bambina?
+Dialogue: 0,0:21:52.93,0:21:56.34,main,F,0000,0000,0000,,Buongiorno, padroncino!
+Dialogue: 0,0:21:56.34,0:21:57.39,main,N,0000,0000,0000,,Pa—
+Dialogue: 0,0:21:57.79,0:21:59.71,main,R,0000,0000,0000,,Ma chi cavolo è questa?!
+Dialogue: 0,0:21:59.71,0:22:01.15,main,N,0000,0000,0000,,E io che ne so?!
+Dialogue: 0,0:22:02.23,0:22:04.39,main,F,0000,0000,0000,,Ho fame!
+Dialogue: 0,0:23:36.27,0:23:40.01,NextEp,,0000,0000,0000,,{\fad(375,1)}Una nuova compagna
+

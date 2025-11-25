@@ -1,0 +1,320 @@
+[Script Info]
+Title: [Erai-raws] Deutsch
+ScaledBorderAndShadow: yes
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial Bold,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Internal,Arial Bold Italic,23,&H00FFFFFF,&H000000FF,&H001E0200,&H00000000,-1,-1,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: Overlap,Arial Bold,23,&H00F3EDE3,&H000000FF,&H00362B17,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0000,0000,0020,1
+Style: TypePlaceholder,Arial,19,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,8,0010,0010,0020,1
+Style: Top,Arial Bold,23,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0000,0000,0020,1
+Style: ep_title(fad500;700/blur2),Georgia Bold,23,&H00FFFFFF,&H000000FF,&H00000000,&H00FFFFFF,0,0,0,0,90,100,0,0,1,1,0,9,0000,0040,0020,1
+Style: EpNext(fad375;0),Georgia,20,&H00FFFFFF,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,115,115,1,0,1,0,0,8,0000,0000,0212,1
+Style: Credits,Georgia,15,&H00A1C18A,&H000000FF,&H00000000,&H00FFFFFF,0,0,0,0,115,115,0,0,1,1,0,7,0040,0040,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:12.45,0:00:16.41,Default,Sponsor,0000,0000,0000,,Nimm das. Gewinne weiterhin\Nund werbe auch dafür!
+Dialogue: 0,0:00:18.41,0:00:21.50,Default,Naofumi,0000,0000,0000,,Verstehe. Ein Sponsor also.
+Dialogue: 0,0:00:23.92,0:00:25.59,Default,Topak C,0000,0000,0000,,Sie weiß schon,\Nwie man es benutzt?!
+Dialogue: 0,0:00:26.01,0:00:31.14,Default,Kommentator,0000,0000,0000,,Jetzt wird das Team Rockvalley\Nauf den nächsten Gegner treffen!
+Dialogue: 0,0:00:31.14,0:00:32.64,Default,Raphtalia,0000,0000,0000,,Es wird schon festgelegt, was?
+Dialogue: 0,0:00:32.64,0:00:33.39,Default,Naofumi,0000,0000,0000,,Ja.
+Dialogue: 0,0:00:33.72,0:00:35.47,Default,Kommentator,0000,0000,0000,,Ihr nächster Gegner ist …
+Dialogue: 0,0:00:35.47,0:00:38.64,Default,Kommentator,0000,0000,0000,,Oh! Es scheint, als hätten mehrere\NTeams freiwillig aufgegeben.
+Dialogue: 0,0:00:38.64,0:00:40.90,Default,Kommentator,0000,0000,0000,,Wir werden Sie später über\Ndas Ergebnis informieren!
+Dialogue: 0,0:00:42.06,0:00:43.06,Default,Naofumi,0000,0000,0000,,Aufgegeben?
+Dialogue: 0,0:00:43.06,0:00:44.52,Default,Raphtalia,0000,0000,0000,,Was hat das zu bedeuten?
+Dialogue: 0,0:00:49.28,0:00:51.28,Default,Filo,0000,0000,0000,,Klimper, klimper!
+Dialogue: 0,0:00:59.54,0:01:08.92,TypePlaceholder,TITEL,0000,0000,0000,,{\fad(125,0)\an5\fnGeorgia Bold\blur5\bord1\shad2\c&HFFFFFF&\t(250,700,\shad1\c&H653DE8&\bord0.5\blur1\3a&HFF&\4c&H000000&)\4a&H50&\fsp2\t(\fscx90\fscy90)\}\h    T{\fs16}HE {\fs}R{\fs16}ISING OF THE\N{\fs30}\h                    S{\fs27}HIELD\N\h                        {\fs30}H{\fs27}ERO{\fs400}\N\N
+Dialogue: 0,0:02:24.00,0:02:29.21,ep_title(fad500;700/blur2),EP-TITEL,0000,0000,0000,,{\blur2\fad(500,700)}Folge 2: Nadia
+Dialogue: 0,0:02:27.33,0:02:30.17,Default,Nadia (Sadeena),0000,0000,0000,,{\pos(287.5,340)}Wie es aussieht, habt ihr euren\Nersten Kampf gewonnen, Rock.
+Dialogue: 0,0:02:31.21,0:02:33.01,Default,Nadia (Sadeena),0000,0000,0000,,Ihr braucht wohl so dringend Geld,
+Dialogue: 0,0:02:33.01,0:02:36.84,Default,Nadia (Sadeena),0000,0000,0000,,dass die Kampfprämie nicht ausreicht\Nund ihr auf euch selbst wettet.
+Dialogue: 0,0:02:38.55,0:02:41.06,Default,Naofumi,0000,0000,0000,,Und? Willst du das rumerzählen?
+Dialogue: 0,0:02:41.06,0:02:44.89,Default,Nadia (Sadeena),0000,0000,0000,,So etwas Primitives würde ich nie tun.\NAber dafür …
+Dialogue: 0,0:02:50.82,0:02:53.15,Default,Nadia (Sadeena),0000,0000,0000,,wirst du mir heute Abend\Nausgiebig Gesellschaft leisten.
+Dialogue: 0,0:02:58.49,0:03:02.49,Default,Naofumi,0000,0000,0000,,Wirklich gut. Da sind ja\Nganze Lucor-Früchte drin.
+Dialogue: 0,0:03:02.49,0:03:04.21,Default,Nadia (Sadeena),0000,0000,0000,,Ist das wirklich in Ordnung?
+Dialogue: 0,0:03:04.71,0:03:08.00,Default,Naofumi,0000,0000,0000,,Ja, davon könnte ich\Nnoch mehrere Becher heben.
+Dialogue: 0,0:03:08.00,0:03:10.54,Default,Naofumi,0000,0000,0000,,So. Verrat mir, was du weißt.
+Dialogue: 0,0:03:12.76,0:03:13.76,Default,Nadia (Sadeena),0000,0000,0000,,Hm?
+Dialogue: 0,0:03:14.84,0:03:16.22,Default,Naofumi,0000,0000,0000,,Was denn?
+Dialogue: 0,0:03:17.72,0:03:20.72,Default,Nadia (Sadeena),0000,0000,0000,,Möchtest du in der\Nnächtlichen Brise reden?
+Dialogue: 0,0:03:24.18,0:03:27.85,Default,Nadia (Sadeena),0000,0000,0000,,Das ist diesmal ein Turnier,\Nbei dem jeder einmal gegen jeden antritt.
+Dialogue: 0,0:03:27.85,0:03:29.36,Default,Naofumi,0000,0000,0000,,Ich verstehe.
+Dialogue: 0,0:03:29.36,0:03:33.69,Default,Naofumi,0000,0000,0000,,Und normalerweise erfährt man\Nden nächsten Gegner direkt nach dem Duell?
+Dialogue: 0,0:03:33.69,0:03:36.86,Default,Nadia (Sadeena),0000,0000,0000,,Ja. Wenn ein Team freiwillig aufgibt,
+Dialogue: 0,0:03:36.86,0:03:40.62,Default,Nadia (Sadeena),0000,0000,0000,,gewinnt man kampflos\Nund kommt dadurch weiter.
+Dialogue: 0,0:03:40.62,0:03:44.04,Default,Naofumi,0000,0000,0000,,Ich verstehe. Der Grund,\Naus dem so viele freiwillig aufgeben, …
+Dialogue: 0,0:03:44.41,0:03:46.46,Default,Naofumi,0000,0000,0000,,ist dieser hier?
+Dialogue: 0,0:03:49.17,0:03:53.84,Default,Mann A,0000,0000,0000,,Nadia, Rockvalley!\NSterbt zu unserem Wohle!
+Dialogue: 0,0:03:54.21,0:03:57.17,Default,Naofumi,0000,0000,0000,,Was, du hast das\Nnicht eingefädelt?
+Dialogue: 0,0:03:57.17,0:03:59.30,Default,Nadia (Sadeena),0000,0000,0000,,Oh, das kränkt mich jetzt aber.
+Dialogue: 0,0:04:00.68,0:04:04.85,Default,Nadia (Sadeena),0000,0000,0000,,Ich, als Quelle deiner Macht, befehle dir:\NEntschlüssle die Naturgesetze.
+Dialogue: 0,0:04:04.10,0:04:04.85,Top,Naofumi,0000,0000,0000,,Magie?
+Dialogue: 0,0:04:04.85,0:04:08.73,Default,Nadia (Sadeena),0000,0000,0000,,O Blitz und Donner,\Ndurchschlagt den Feind vor meinen Augen.
+Dialogue: 0,0:04:09.69,0:04:12.36,Default,Nadia (Sadeena),0000,0000,0000,,All Dreifach: Chain Lightning!
+Dialogue: 0,0:04:22.32,0:04:23.91,Default,Naofumi,0000,0000,0000,,Was für eine Macht …
+Dialogue: 0,0:04:24.37,0:04:27.79,Default,Naofumi,0000,0000,0000,,Man enthält sich also,\Num nächtliche Überfälle zu unternehmen?
+Dialogue: 0,0:04:27.79,0:04:30.67,Default,Nadia (Sadeena),0000,0000,0000,,Du musst damit rechnen,\Ndass sie mit so was kommen.
+Dialogue: 0,0:04:31.04,0:04:34.38,Default,Naofumi,0000,0000,0000,,Du hast doch auch die Lucor-Früchte\Nin mein Getränk gemischt, oder?
+Dialogue: 0,0:04:38.30,0:04:39.17,Default,Naofumi,0000,0000,0000,,Lass das!
+Dialogue: 0,0:04:43.43,0:04:46.39,Default,Nadia (Sadeena),0000,0000,0000,,Ich hoffe, dass wir uns im Kolosseum\Nnicht über den Weg laufen.
+Dialogue: 0,0:04:46.77,0:04:49.02,Default,Nadia (Sadeena),0000,0000,0000,,Hör am besten auf,\Nwenn du kannst.
+Dialogue: 0,0:04:52.06,0:04:55.32,Internal,Naofumi,0000,0000,0000,,Letzten Endes gewannen wir am\Nnächsten Tag auch ohne einen Kampf.
+Dialogue: 0,0:05:02.11,0:05:05.37,Internal,Naofumi,0000,0000,0000,,Auch der nächste Kampf gegen\Ndie Monster war ein leichter Sieg,
+Dialogue: 0,0:05:05.37,0:05:08.08,Internal,Naofumi,0000,0000,0000,,Mit Illusionsmagie ließen wir es\Nwie einen harten Kampf aussehen.
+Dialogue: 0,0:05:08.08,0:05:11.42,Default,Kommentator,0000,0000,0000,,D-Die Sieger sind das Team Rockvalley!
+Dialogue: 0,0:05:11.42,0:05:14.71,Default,Kommentator,0000,0000,0000,,Die drei Greife wurden nach\Neinem erbitterten Kampf besiegt!
+Dialogue: 0,0:05:15.04,0:05:17.42,Default,Kommentator,0000,0000,0000,,Da sind aber\NWahnsinnsneulinge aufgetaucht!
+Dialogue: 0,0:05:18.01,0:05:19.88,Default,Menge,0000,0000,0000,,Super, Rockvalley!
+Dialogue: 0,0:05:19.88,0:05:21.34,Default,Menge,0000,0000,0000,,Was für ein Mist! Scheiße!
+Dialogue: 0,0:05:23.47,0:05:26.72,Internal,Naofumi,0000,0000,0000,,Das Kampfgeld stieg mit jedem Sieg.
+Dialogue: 0,0:05:27.18,0:05:32.19,Internal,Naofumi,0000,0000,0000,,Und unsere Quoten, da wir durch die\NIllusionsmagie hart zu kämpfen schienen,
+Dialogue: 0,0:05:32.19,0:05:34.73,Internal,Naofumi,0000,0000,0000,,stiegen zusehends in die Höhe.
+Dialogue: 0,0:05:35.40,0:05:39.86,Default,Raphtalia,0000,0000,0000,,Der Sklavenhändler sagte, dies sei\Ndas beste Kaufhaus in der Hauptstadt.
+Dialogue: 0,0:05:41.07,0:05:44.66,Default,Rishia,0000,0000,0000,,Hier scheint es auch Waffen und\NRüstungen für die Turniere zu geben.
+Dialogue: 0,0:05:44.66,0:05:48.66,Default,Filo,0000,0000,0000,,Ah, Meister! Da gibt es\Nauch ganz viel zu essen!
+Dialogue: 0,0:05:48.66,0:05:52.29,Default,Naofumi,0000,0000,0000,,Ja, wir können uns für die nächste Zeit\Nmit Lebensmitteln eindecken,
+Dialogue: 0,0:05:52.29,0:05:54.25,Default,Naofumi,0000,0000,0000,,weil wir abends nicht mehr\Nrausgehen sollten.
+Dialogue: 0,0:05:54.25,0:05:56.63,Default,Filo,0000,0000,0000,,Hurra, lasst uns gehen!
+Dialogue: 0,0:05:56.63,0:05:58.63,Default,Accessoireshändler,0000,0000,0000,,Heiliger des himmlischen Vogels!
+Dialogue: 0,0:05:59.25,0:06:04.47,Default,Accessoireshändler,0000,0000,0000,,Oh, hier sollte ich Sie wohl\NMeister Rock nennen, nehme ich an?
+Dialogue: 0,0:06:04.47,0:06:09.72,Default,Accessoireshändler,0000,0000,0000,,Ich wusste, dass ich einige bekannte Gesichter\Nunter den Sponsoren in der Arena gesehen hatte …
+Dialogue: 0,0:06:09.72,0:06:14.77,Default,Accessoireshändler,0000,0000,0000,,Ach, ich feuere Sie an.\NDas ist der Laden, den ich betreibe
+Dialogue: 0,0:06:14.77,0:06:17.44,Default,Accessoireshändler,0000,0000,0000,,und ich würde gerne in Sie investieren.
+Dialogue: 0,0:06:17.44,0:06:20.36,Default,Naofumi,0000,0000,0000,,Deine Waren scheinen\Nwie immer sehr beliebt zu sein.
+Dialogue: 0,0:06:20.36,0:06:23.65,Default,Naofumi,0000,0000,0000,,Da verzichte ich aber.\NDamit handle ich mir nur Probleme ein.
+Dialogue: 0,0:06:23.65,0:06:25.49,Default,Accessoireshändler,0000,0000,0000,,Seien Sie doch nicht so!
+Dialogue: 0,0:06:25.49,0:06:29.45,Default,Accessoireshändler,0000,0000,0000,,Ich kann auch das Gebiet mitverwalten,\Ndas Sie erhalten haben.
+Dialogue: 0,0:06:30.79,0:06:33.46,Default,Naofumi,0000,0000,0000,,Ich könnte Sie zumindest\Neinen Laden eröffnen lassen.
+Dialogue: 0,0:06:33.46,0:06:38.17,Default,Accessoireshändler,0000,0000,0000,,Dann nehme ich Sie beim Wort!\NAlso, sehen Sie sich in Ruhe um!
+Dialogue: 0,0:06:40.72,0:06:43.51,Default,Rishia,0000,0000,0000,,Dieser Händler ist\Neine ziemliche Berühmtheit.
+Dialogue: 0,0:06:43.51,0:06:45.13,Default,Naofumi,0000,0000,0000,,Wusste ich es doch.
+Dialogue: 0,0:06:45.13,0:06:48.72,Default,Rishia,0000,0000,0000,,Es heißt, man kann jeglichen Handel vergessen,\Nwenn man seine Missgunst auf sich zieht.
+Dialogue: 0,0:06:48.72,0:06:51.43,Default,Naofumi,0000,0000,0000,,Keine Angst. Er hasst uns nicht.
+Dialogue: 0,0:06:51.43,0:06:53.10,Default,Naofumi,0000,0000,0000,,Zumindest für den Augenblick.
+Dialogue: 0,0:06:53.10,0:06:54.81,Default,Filo,0000,0000,0000,,Meister!
+Dialogue: 0,0:06:55.48,0:06:57.81,Default,Filo,0000,0000,0000,,Kauf mir das hier!
+Dialogue: 0,0:07:07.95,0:07:10.41,Default,Rishia,0000,0000,0000,,Euer nächster Gegner steht fest!
+Dialogue: 0,0:07:10.41,0:07:12.20,Default,Naofumi,0000,0000,0000,,Ein Einzelgegner?
+Dialogue: 0,0:07:16.17,0:07:19.71,Default,Rishia,0000,0000,0000,,Ja, und die Person ist jedes Mal der Sieger
+Dialogue: 0,0:07:19.71,0:07:21.55,Default,Rishia,0000,0000,0000,,oder einer der Top-Platzierten!
+Dialogue: 0,0:07:21.55,0:07:25.30,Default,Naofumi,0000,0000,0000,,Entweder sie ist sehr stark oder\Nihre Sponsoren sind sehr großzügig.
+Dialogue: 0,0:07:25.30,0:07:27.05,Default,Naofumi,0000,0000,0000,,Vielleicht auch beides.
+Dialogue: 0,0:07:27.05,0:07:31.31,Default,Rishia,0000,0000,0000,,Es gibt wohl einige, die noch stärker sind,\Naber die haben diesmal nicht mitgemacht.
+Dialogue: 0,0:07:31.31,0:07:35.35,Default,Naofumi,0000,0000,0000,,Mir ist egal, wer nicht teilnimmt.\NWas ist das für ein Gegner?
+Dialogue: 0,0:07:35.35,0:07:39.81,Default,Rishia,0000,0000,0000,,Ähm, ihr Ringname ist wohl „Nadia“.
+Dialogue: 0,0:07:39.81,0:07:40.77,Default,Naofumi,0000,0000,0000,,Nadia?
+Dialogue: 0,0:07:40.77,0:07:45.65,Default,Rishia,0000,0000,0000,,Sie benutzt starke Blitzmagie und setzt\Nim Nahkampf eine riesige Harpune ein!
+Dialogue: 0,0:07:45.65,0:07:48.24,Default,Raphtalia,0000,0000,0000,,Blitze … Harpune …
+Dialogue: 0,0:07:48.24,0:07:49.53,Default,Naofumi,0000,0000,0000,,Was ist denn los?
+Dialogue: 0,0:07:49.53,0:07:51.83,Default,Raphtalia,0000,0000,0000,,Nein, es ist nichts!
+Dialogue: 0,0:07:52.37,0:07:57.04,Default,Rishia,0000,0000,0000,,Übrigens gibt es so viele Nichtteilnehmer,\Ndass der nächste Kampf das Finale ist.
+Dialogue: 0,0:07:57.04,0:07:58.71,Default,Naofumi,0000,0000,0000,,Das Finale …
+Dialogue: 0,0:08:00.79,0:08:03.84,Default,Naofumi,0000,0000,0000,,Gut, wir müssen nicht mehr vorgeben,\Nschwach zu sein.
+Dialogue: 0,0:08:03.84,0:08:06.09,Default,Naofumi,0000,0000,0000,,Aber der Kampf wird auch\Nhärter als zuvor.
+Dialogue: 0,0:08:06.09,0:08:08.26,Default,Naofumi,0000,0000,0000,,Lasst uns schlafen und\Nuns auf morgen vorbereiten.
+Dialogue: 0,0:08:08.26,0:08:10.76,Default,Filo,0000,0000,0000,,Ja, aber zuerst\Nfuttern wir etwas!
+Dialogue: 0,0:08:16.18,0:08:20.90,Default,Kommentator,0000,0000,0000,,Also dann! Heute ist das große Ereignis,\Nauf das Sie gewartet haben!
+Dialogue: 0,0:08:20.90,0:08:24.57,Default,Kommentator,0000,0000,0000,,Das Finale der Glücksspielkämpfe\Ndieser Saison!
+Dialogue: 0,0:08:24.57,0:08:28.24,Default,Kommentator,0000,0000,0000,,Werden die Gewinner die Neulinge,\Ndie von der ersten Runde an gewonnen haben?
+Dialogue: 0,0:08:28.24,0:08:33.53,Default,Kommentator,0000,0000,0000,,Oder wird es der Favorit und Sieger jeder\NSaison, der „Betrunkene Donnerschlag“?
+Dialogue: 0,0:08:33.53,0:08:37.58,Default,Kommentator,0000,0000,0000,,Setzen Sie auf die Neulinge, deren Quoten\Nauf das Zehnfache gestiegen sind,
+Dialogue: 0,0:08:37.58,0:08:40.92,Default,Kommentator,0000,0000,0000,,oder auf die unbesiegbare Göttin?!
+Dialogue: 0,0:08:40.92,0:08:43.46,Default,Kommentator,0000,0000,0000,,Auch Sie stehen vor\Neiner Herausforderung!
+Dialogue: 0,0:08:43.46,0:08:46.42,Default,Kommentator,0000,0000,0000,,Beide Parteien betreten die Arena!
+Dialogue: 0,0:08:46.92,0:08:50.26,Default,Kommentator,0000,0000,0000,,Team Rockvalley!
+Dialogue: 0,0:08:50.68,0:08:53.10,Default,Kommentator,0000,0000,0000,,Nadia!
+Dialogue: 0,0:08:53.55,0:08:55.01,Default,Menge,0000,0000,0000,,Nadia!
+Dialogue: 0,0:08:57.35,0:08:58.81,Default,Menge,0000,0000,0000,,Nadia!
+Dialogue: 0,0:09:02.60,0:09:06.82,Default,Nadia (Sadeena),0000,0000,0000,,Na so was. Du hast meinen Rat nicht befolgt\Nund bist trotzdem hier aufgetaucht?
+Dialogue: 0,0:09:06.82,0:09:11.78,Default,Naofumi,0000,0000,0000,,Leider habe ich meine eigenen Gründe,\Naus denen ich hier gewinnen muss.
+Dialogue: 0,0:09:11.78,0:09:14.95,Default,Raphtalia,0000,0000,0000,,Meister Na… Rock, kennst du sie?
+Dialogue: 0,0:09:14.95,0:09:16.54,Default,Naofumi,0000,0000,0000,,Na ja, ein wenig.
+Dialogue: 0,0:09:24.54,0:09:25.75,Default,Naofumi,0000,0000,0000,,Hey, schon wieder?!
+Dialogue: 0,0:09:25.75,0:09:30.59,Default,Nadia (Sadeena),0000,0000,0000,,Geht es darum, die Sklaven des Dorfs Lurolona\Nzu einem höheren Preis weiterzuverkaufen?
+Dialogue: 0,0:09:33.26,0:09:36.56,Default,Nadia (Sadeena),0000,0000,0000,,Das ist ein guter Schachzug,\Num schnell reich zu werden.
+Dialogue: 0,0:09:36.56,0:09:41.35,Default,Nadia (Sadeena),0000,0000,0000,,Aber ich werde nicht gegen jemanden verlieren,\Nder nur ans Geldverdienen denkt.
+Dialogue: 0,0:09:41.35,0:09:43.56,Default,Naofumi,0000,0000,0000,,Macht von Anfang an ernst.
+Dialogue: 0,0:09:43.98,0:09:46.02,Default,Kommentator,0000,0000,0000,,Team Rockvalley
+Dialogue: 0,0:09:46.02,0:09:48.15,Default,Kommentator,0000,0000,0000,,gegen Nadia!
+Dialogue: 0,0:09:48.15,0:09:53.03,Default,Kommentator,0000,0000,0000,,Also dann, das Finale möge beginnen!
+Dialogue: 0,0:09:57.41,0:10:01.37,Default,Nadia (Sadeena),0000,0000,0000,,Ich, als Quelle deiner Macht, befehle dir:\NEntschlüssle die Naturgesetze.
+Dialogue: 0,0:10:02.50,0:10:04.88,Default,Nadia (Sadeena),0000,0000,0000,,Lasst euch nicht treffen,\Nsonst sterbt ihr!
+Dialogue: 0,0:10:06.17,0:10:08.09,Default,Nadia (Sadeena),0000,0000,0000,,Dreifach: Thunder Burst!
+Dialogue: 0,0:10:18.35,0:10:19.43,Default,Nadia (Sadeena),0000,0000,0000,,Oha!
+Dialogue: 0,0:10:20.14,0:10:22.14,Default,Filo,0000,0000,0000,,Jetzt komme ich!
+Dialogue: 0,0:10:23.35,0:10:26.36,Default,Nadia (Sadeena),0000,0000,0000,,Ich, als Quelle deiner Macht,\Nbefehle dir: Entschlüssle …
+Dialogue: 0,0:10:26.36,0:10:27.65,Default,Filo,0000,0000,0000,,Spiral …
+Dialogue: 0,0:10:27.65,0:10:30.61,Default,Nadia (Sadeena),0000,0000,0000,,Donner, werde zur Kraft,\Ndie mich schützt und stärkt!
+Dialogue: 0,0:10:30.61,0:10:33.03,Default,Nadia (Sadeena),0000,0000,0000,,Dreifach: Lightning Speed!
+Dialogue: 0,0:10:33.36,0:10:34.91,Default,Filo,0000,0000,0000,,Str…
+Dialogue: 0,0:10:35.36,0:10:36.24,Default,Naofumi,0000,0000,0000,,Erst Shield!
+Dialogue: 0,0:10:36.24,0:10:37.62,Default,Naofumi,0000,0000,0000,,Second Shield!
+Dialogue: 0,0:10:37.62,0:10:39.03,Default,Naofumi,0000,0000,0000,,Dritt Shield!
+Dialogue: 0,0:10:39.03,0:10:42.04,Default,Nadia (Sadeena),0000,0000,0000,,Oh, wie spannend!\NIch bin ganz überrascht!
+Dialogue: 0,0:10:49.34,0:10:52.92,Default,Kommentator,0000,0000,0000,,Oha! Beide Gegner\Nbewegten sich so schnell,
+Dialogue: 0,0:10:52.92,0:10:55.59,Default,Kommentator,0000,0000,0000,,dass ein Feldwechselzauber\Ngewirkt wurde!
+Dialogue: 0,0:10:55.93,0:10:59.47,Default,Nadia (Sadeena),0000,0000,0000,,Die Beschwörung „Ozean“,\Nwelche die Umgebung
+Dialogue: 0,0:10:59.47,0:11:01.39,Default,Nadia (Sadeena),0000,0000,0000,,künstlich unter Wasser setzt.
+Dialogue: 0,0:11:01.39,0:11:03.73,Default,Nadia (Sadeena),0000,0000,0000,,Sie setzen wohl auf mich.
+Dialogue: 0,0:11:03.73,0:11:05.98,Default,Naofumi,0000,0000,0000,,Mist, so etwas gibt’s hier auch?!
+Dialogue: 0,0:11:05.98,0:11:10.77,Default,Nadia (Sadeena),0000,0000,0000,,Dann will ich sie mal nicht enttäuschen\Nund Ernst machen.
+Dialogue: 0,0:11:11.94,0:11:13.44,Default,Menge,0000,0000,0000,,Super, Nadia!
+Dialogue: 0,0:11:13.44,0:11:14.53,Default,Menge,0000,0000,0000,,Erledige sie!
+Dialogue: 0,0:11:14.53,0:11:16.15,Default,Menge,0000,0000,0000,,Genau dafür bin ich hier!
+Dialogue: 0,0:11:16.15,0:11:19.87,Default,Kommentator,0000,0000,0000,,Oha! Nadia verwandelt sich\Nendlich in einen Tiermenschen!
+Dialogue: 0,0:11:19.87,0:11:21.08,Default,Naofumi,0000,0000,0000,,Tiermensch?!
+Dialogue: 0,0:11:21.08,0:11:23.83,Default,Kommentator,0000,0000,0000,,Passen Sie alle auf,\Ndass sie nicht hineingezogen werden!
+Dialogue: 0,0:11:33.46,0:11:36.26,Default,Naofumi,0000,0000,0000,,Das ist ja ein Orca-Tiermensch!
+Dialogue: 0,0:11:36.93,0:11:38.18,Default,Nadia (Sadeena),0000,0000,0000,,Jetzt komme ich!
+Dialogue: 0,0:11:44.27,0:11:45.06,Default,Naofumi,0000,0000,0000,,Shigaraki!
+Dialogue: 0,0:11:45.06,0:11:45.85,Default,Filo,0000,0000,0000,,Pass auf!
+Dialogue: 0,0:11:47.14,0:11:48.85,Default,Naofumi,0000,0000,0000,,Weg da, sonst stirbst du!
+Dialogue: 0,0:11:49.77,0:11:51.73,Default,Raphtalia,0000,0000,0000,,Sadeena …
+Dialogue: 0,0:12:00.82,0:12:01.78,Default,Nadia (Sadeena),0000,0000,0000,,Wie?
+Dialogue: 0,0:12:05.20,0:12:09.17,Default,Raphtalia,0000,0000,0000,,Sadeena …\NDu bist Sadeena, hab ich recht?!
+Dialogue: 0,0:12:09.17,0:12:11.84,Default,Nadia (Sadeena),0000,0000,0000,,Dass du mich so nennst …
+Dialogue: 0,0:12:11.84,0:12:15.13,Default,Nadia (Sadeena),0000,0000,0000,,Kann es sein, dass du Raphtalia bist?
+Dialogue: 0,0:12:15.46,0:12:18.97,Default,Raphtalia,0000,0000,0000,,Ja, ich bin’s, Raphtalia! Sadeena!
+Dialogue: 0,0:12:19.76,0:12:23.39,Default,Nadia (Sadeena),0000,0000,0000,,Das heißt, Rock, du bist …
+Dialogue: 0,0:12:23.39,0:12:26.31,Default,Raphtalia,0000,0000,0000,,Er ist der Held des Schildes,\Nmein Meister Iwatani Naofumi.
+Dialogue: 0,0:12:26.73,0:12:28.27,Default,Nadia (Sadeena),0000,0000,0000,,Oje …
+Dialogue: 0,0:12:29.60,0:12:31.23,Default,Menge,0000,0000,0000,,Was ist da los?!
+Dialogue: 0,0:12:36.40,0:12:37.61,Default,Raphtalia,0000,0000,0000,,Sadeena?!
+Dialogue: 0,0:12:39.95,0:12:41.98,Default,Nadia (Sadeena),0000,0000,0000,,Du hast die Kinder aus dem Dorf
+Dialogue: 0,0:12:41.98,0:12:44.45,Default,Nadia (Sadeena),0000,0000,0000,,für dein Land und Raphtalia\Ngesammelt, nicht wahr?
+Dialogue: 0,0:12:45.49,0:12:46.41,Default,Naofumi,0000,0000,0000,,Genau.
+Dialogue: 0,0:12:47.66,0:12:49.16,Default,Nadia (Sadeena),0000,0000,0000,,Jetzt ist alles klar!
+Dialogue: 0,0:12:51.33,0:12:54.00,Default,Nadia (Sadeena),0000,0000,0000,,Kommt schon,\Nbringen wir es hinter uns!
+Dialogue: 0,0:12:54.00,0:12:56.84,Default,Nadia (Sadeena),0000,0000,0000,,Ich werde euch mit meinen\Nbesten Attacken schlagen!
+Dialogue: 0,0:12:57.38,0:13:00.22,Default,Raphtalia,0000,0000,0000,,Meister Naofumi,\Nlass uns alles geben.
+Dialogue: 0,0:13:00.22,0:13:02.80,Default,Raphtalia,0000,0000,0000,,Sadeena als Tiermensch\Nwird das schon überstehen.
+Dialogue: 0,0:13:04.39,0:13:06.14,Default,Nadia (Sadeena),0000,0000,0000,,Los geht’s!
+Dialogue: 0,0:13:08.77,0:13:11.39,Default,Filo,0000,0000,0000,,Zweit Tornado!
+Dialogue: 0,0:13:12.31,0:13:13.56,Default,Raphtalia,0000,0000,0000,,Illusionsschwert!
+Dialogue: 0,0:13:36.75,0:13:40.72,Default,Nadia (Sadeena),0000,0000,0000,,Ich glaube nicht, dass ich so\Ngewinnen kann. Ich ergebe mich.
+Dialogue: 0,0:13:57.44,0:14:00.24,Default,Nadia (Sadeena),0000,0000,0000,,Die Dorfkinder,\Ndie ich zurückgekauft habe,
+Dialogue: 0,0:14:00.24,0:14:03.49,Default,Nadia (Sadeena),0000,0000,0000,,werden im schlimmsten Fall\Nvon den Sponsoren verscherbelt.
+Dialogue: 0,0:14:04.11,0:14:07.70,Default,Naofumi,0000,0000,0000,,Mach dir keine Sorgen.\NIch regle das schon.
+Dialogue: 0,0:14:08.20,0:14:11.66,Default,Kommentator,0000,0000,0000,,Damit sind die Sieger\Ndieses Turniers
+Dialogue: 0,0:14:11.66,0:14:15.79,Default,Kommentator,0000,0000,0000,,das Team Rockval…
+Dialogue: 0,0:14:16.46,0:14:20.13,Default,Kommentator,0000,0000,0000,,Nach Rücksprache mit den\NOrganisatoren dieser Veranstaltung
+Dialogue: 0,0:14:20.13,0:14:23.59,Default,Kommentator,0000,0000,0000,,wird das soeben stattgefundene Finale\Nfür null und nichtig erklärt!
+Dialogue: 0,0:14:23.59,0:14:24.80,Default,Naofumi,0000,0000,0000,,Was?
+Dialogue: 0,0:14:24.80,0:14:28.64,Default,Kommentator,0000,0000,0000,,Stattdessen werden wir\Neinen Schaukampf veranstalten,
+Dialogue: 0,0:14:28.64,0:14:32.77,Default,Kommentator,0000,0000,0000,,bei dem neue Kämpfer gegen diejenigen\Nantreten, die dieses Mal im Finale waren!
+Dialogue: 0,0:14:33.48,0:14:34.44,Default,Nadia (Sadeena),0000,0000,0000,,Oh?
+Dialogue: 0,0:14:34.44,0:14:37.44,Default,Naofumi,0000,0000,0000,,Mist. Dein Sponsor ist unmöglich.
+Dialogue: 0,0:14:37.44,0:14:39.23,Default,Nadia (Sadeena),0000,0000,0000,,Das ist aber nachvollziehbar.
+Dialogue: 0,0:14:39.23,0:14:45.99,Default,Kommentator,0000,0000,0000,,Also, Nadia und Team Rockvalley,\Neuer Gegner ist …
+Dialogue: 0,0:14:53.08,0:14:55.96,Default,Nadia (Sadeena),0000,0000,0000,,Rock, das könnte\Netwas gefährlich werden.
+Dialogue: 0,0:14:55.96,0:14:57.92,Default,Naofumi,0000,0000,0000,,Dieser Pierrot?
+Dialogue: 0,0:14:58.50,0:14:59.63,Default,Rishia,0000,0000,0000,,D-Da ist er!
+Dialogue: 0,0:14:59.63,0:15:03.21,Default,Kommentator,0000,0000,0000,,Genau! Es ist Murder Pierrot!
+Dialogue: 0,0:15:03.21,0:15:05.84,Default,Kommentator,0000,0000,0000,,Die Wettabgabe ist bis zu 10 Minuten\Nnach Kampfbeginn möglich!
+Dialogue: 0,0:15:05.84,0:15:09.97,Default,Kommentator,0000,0000,0000,,Und Wetten auf das Finale\Nwerden sofort zurückerstattet!
+Dialogue: 0,0:15:09.97,0:15:11.10,Default,Menge,0000,0000,0000,,Ist mir recht so!
+Dialogue: 0,0:15:11.68,0:15:13.35,Default,Naofumi,0000,0000,0000,,Wir haben wohl keine Wahl …
+Dialogue: 0,0:15:13.35,0:15:17.06,Default,Nadia (Sadeena),0000,0000,0000,,Ja. Wir müssen zuerst gewinnen.\NDer Rest muss warten.
+Dialogue: 0,0:15:17.06,0:15:21.52,Default,Kommentator,0000,0000,0000,,Der Kampf ist eröffnet!
+Dialogue: 0,0:15:22.03,0:15:25.90,Default,Raphtalia,0000,0000,0000,,Ich erledige das sofort!\NAugenblickliche Klinge: Nebellinie!
+Dialogue: 0,0:15:26.61,0:15:27.66,Default,Murder Pierrot,0000,0000,0000,,Spider Net.
+Dialogue: 0,0:15:30.16,0:15:32.24,Default,Murder Pierrot,0000,0000,0000,,Bind Wire.
+Dialogue: 0,0:15:34.37,0:15:35.37,Default,Naofumi,0000,0000,0000,,Das …
+Dialogue: 0,0:15:36.08,0:15:37.37,Default,Raphtalia,0000,0000,0000,,Ich kann’s nicht schneiden!
+Dialogue: 0,0:15:49.93,0:15:50.89,Default,Naofumi,0000,0000,0000,,Mist!
+Dialogue: 0,0:15:50.89,0:15:54.56,Default,Nadia (Sadeena),0000,0000,0000,,Rock, wir sollten einen\NBeschwörungszauber wirken.
+Dialogue: 0,0:15:54.56,0:15:56.89,Default,Naofumi,0000,0000,0000,,Aber so etwas habe ich noch nie …
+Dialogue: 0,0:15:57.60,0:16:00.19,Internal,Naofumi,0000,0000,0000,,Etwa wie das, was Ost gemacht hat?
+Dialogue: 0,0:16:00.52,0:16:01.98,Default,Nadia (Sadeena),0000,0000,0000,,Lös dich von deinen Gedanken!
+Dialogue: 0,0:16:01.98,0:16:05.24,Default,Nadia (Sadeena),0000,0000,0000,,Wenn wir das nicht tun, sind Raphtalia\Nund das Vögelchen in Gefahr!
+Dialogue: 0,0:16:06.53,0:16:10.32,Default,Nadia (Sadeena),0000,0000,0000,,Zwei Kräfte, die ihre Macht einsetzen,\Num sein Volk zu unterstützen …
+Dialogue: 0,0:16:10.32,0:16:15.00,Default,Nadia (Sadeena),0000,0000,0000,,Die Macht, die Niederlage abzuwenden\Nund eine siegreiche Zukunft zu weben.
+Dialogue: 0,0:16:15.00,0:16:18.75,Default,Nadia/Naofumi,0000,0000,0000,,O Drachenader, erhöre unser Flehen.
+Dialogue: 0,0:16:18.75,0:16:21.25,Default,Nadia/Naofumi,0000,0000,0000,,Wir, als Quelle deiner Macht,\Nbitten dich:
+Dialogue: 0,0:16:21.25,0:16:23.42,Default,Nadia/Naofumi,0000,0000,0000,,Entschlüssle die Naturgesetze.
+Dialogue: 0,0:16:23.42,0:16:26.26,Default,Nadia/Naofumi,0000,0000,0000,,Gib mir die Kraft, die Hindernisse\Nzu überwinden, die vor mir liegen!
+Dialogue: 0,0:16:28.97,0:16:32.18,Default,Naofumi,0000,0000,0000,,Oh, diesen Zauber\Nkönnen wir also vollenden?
+Dialogue: 0,0:16:32.18,0:16:34.35,Default,Nadia/Naofumi,0000,0000,0000,,Herabkunft des Donnergottes!
+Dialogue: 0,0:16:36.85,0:16:41.60,Default,Nadia (Sadeena),0000,0000,0000,,Rock, du weißt, gegen wen wir\Nden Zauber richten werden, nicht wahr?
+Dialogue: 0,0:16:41.60,0:16:42.81,Default,Naofumi,0000,0000,0000,,Ja.
+Dialogue: 0,0:16:47.24,0:16:48.45,Default,Filo,0000,0000,0000,,Raphtalia!
+Dialogue: 0,0:16:54.87,0:16:59.83,Default,Nadia (Sadeena),0000,0000,0000,,Raphtalia, setze unsere\NBeschwörung gut ein!
+Dialogue: 0,0:17:00.71,0:17:01.67,Default,Raphtalia,0000,0000,0000,,Ja!
+Dialogue: 0,0:17:01.67,0:17:03.17,Default,Murder Pierrot,0000,0000,0000,,Ich werde nicht verlieren.
+Dialogue: 0,0:17:10.55,0:17:11.72,Default,Raphtalia,0000,0000,0000,,Es ist zwecklos.
+Dialogue: 0,0:17:11.72,0:17:13.55,Default,Raphtalia,0000,0000,0000,,Hartschwert, Nebelkreuz!
+Dialogue: 0,0:17:30.86,0:17:35.33,Default,Raphtalia,0000,0000,0000,,Das war’s! Gemeinsame Attacke!\NDonnerkaiserschwert!
+Dialogue: 0,0:18:02.81,0:18:04.73,Default,Murder Pierrot,0000,0000,0000,,Scapedoll.
+Dialogue: 0,0:18:11.36,0:18:14.41,Default,Murder Pierrot,0000,0000,0000,,Laut meinen Berechnungen\Nist die Verstärkung … {\i1}vierfach{\i0} …
+Dialogue: 0,0:18:15.95,0:18:20.37,Default,Murder Pierrot,0000,0000,0000,,So wirst du nur {\i1}getötet.{\i0}\NDu bist grundsätzlich nicht stark genug.
+Dialogue: 0,0:18:20.37,0:18:21.50,Default,Naofumi,0000,0000,0000,,Was?
+Dialogue: 0,0:18:22.00,0:18:25.58,Default,Murder Pierrot,0000,0000,0000,,Du musst ein {\i1}Held{\i0} werden, dass kein\Nanderer es mit dir aufnehmen kann,
+Dialogue: 0,0:18:25.58,0:18:28.13,Default,Murder Pierrot,0000,0000,0000,,oder eine andere{\i1} Welt{\i0}\Nwird dich zerstören,
+Dialogue: 0,0:18:28.13,0:18:30.84,Default,Murder Pierrot,0000,0000,0000,,wenn du schon gegen jemanden\Nwie mich keine Chance hast.
+Dialogue: 0,0:18:30.84,0:18:33.34,Default,Naofumi,0000,0000,0000,,Was redest du da?
+Dialogue: 0,0:18:33.34,0:18:36.09,Default,Murder Pierrot,0000,0000,0000,,Ich habe für eine Gebühr gekämpft.
+Dialogue: 0,0:18:36.09,0:18:39.97,Default,Murder Pierrot,0000,0000,0000,,Es hat wirklich keinen {\i1}Sinn{\i0},\Nzu kämpfen.{\i1} Man sieht sich{\i0} …
+Dialogue: 0,0:18:41.93,0:18:44.35,Internal,Murder Pierrot,0000,0000,0000,,Passt auf, dass ihr\Nnicht getötet werdet.
+Dialogue: 0,0:18:45.40,0:18:47.90,Default,Naofumi,0000,0000,0000,,War sie ein Ninja oder so etwas?
+Dialogue: 0,0:18:47.90,0:18:51.65,Default,Kommentator,0000,0000,0000,,Ähm, Murder Pierrot ist verschwunden!
+Dialogue: 0,0:18:51.65,0:18:56.74,Default,Kommentator,0000,0000,0000,,Die Sieger sind Team Rockvalley und Nadia …
+Dialogue: 0,0:18:55.03,0:18:57.66,Overlap,Sponsor,0000,0000,0000,,Ungültig! Dieser Kampf ist ungültig!
+Dialogue: 0,0:18:57.66,0:19:00.74,Default,Sponsor,0000,0000,0000,,Bei diesem Turnier wurden schwerwiegende\NUnregelmäßigkeiten begangen!
+Dialogue: 0,0:19:00.74,0:19:04.96,Default,Sponsor,0000,0000,0000,,Das Team Rockvalley hat unter falschem\NNamen auf sich selbst gewettet
+Dialogue: 0,0:19:04.96,0:19:07.33,Default,Sponsor,0000,0000,0000,,und sich das Kampfgeld geschnappt!
+Dialogue: 0,0:19:07.33,0:19:11.34,Default,Sponsor,0000,0000,0000,,Daher ist dieser Schaukampf ungült…
+Dialogue: 0,0:19:10.46,0:19:11.34,Overlap,Accessoireshändler,0000,0000,0000,,Nein!
+Dialogue: 0,0:19:11.34,0:19:14.59,Default,Accessoireshändler,0000,0000,0000,,Dieser Kampf ist ein Sieg\Nfür den Helden des Schildes!
+Dialogue: 0,0:19:14.59,0:19:17.18,Default,Sklavenhändler,0000,0000,0000,,Die Prämien und das Kampfgeld\Nwerden ordnungsgemäß
+Dialogue: 0,0:19:17.18,0:19:20.56,Default,Sklavenhändler,0000,0000,0000,,an den Helden des Schildes ausgezahlt.
+Dialogue: 0,0:19:20.56,0:19:21.81,Default,Menge,0000,0000,0000,,Der Held des Schildes?
+Dialogue: 0,0:19:21.81,0:19:23.18,Default,Menge,0000,0000,0000,,Ach ja, der Schild …
+Dialogue: 0,0:19:23.18,0:19:24.81,Default,Menge,0000,0000,0000,,Das ist mir schon längere Zeit bewusst.
+Dialogue: 0,0:19:24.81,0:19:27.52,Default,Sponsor,0000,0000,0000,,Unmöglich! Einer der vier Helden!
+Dialogue: 0,0:19:27.52,0:19:31.32,Default,Sponsor,0000,0000,0000,,Wollt ihr etwa, dass der Held des Schildes\Nan Glücksspielkämpfen teilgenommen hat?!
+Dialogue: 0,0:19:31.32,0:19:33.07,Default,Accessoireshändler,0000,0000,0000,,Ganz genau.
+Dialogue: 0,0:19:33.07,0:19:37.11,Default,Accessoireshändler,0000,0000,0000,,Weiterhin ist Nadia die rechtmäßige\NBesitzerin der Sklaven aus dem Dorf Lurolona,
+Dialogue: 0,0:19:37.11,0:19:40.62,Default,Accessoireshändler,0000,0000,0000,,die sie mit ihrem eigenen Kampfgeld\Nzurückgekauft hatte.
+Dialogue: 0,0:19:40.62,0:19:42.99,Default,Accessoireshändler,0000,0000,0000,,Niemand soll sich an ihnen vergreifen.
+Dialogue: 0,0:19:45.66,0:19:46.96,Default,Menge,0000,0000,0000,,Held des Schildes!
+Dialogue: 0,0:19:46.96,0:19:48.04,Default,Menge,0000,0000,0000,,Super, Nadia!
+Dialogue: 0,0:19:48.04,0:19:50.13,Default,Menge,0000,0000,0000,,Ich hab dank euch\N’ne Menge verdient!
+Dialogue: 0,0:19:50.13,0:19:52.17,Default,Naofumi,0000,0000,0000,,Den Sklavenhändler verstehe ich ja noch,
+Dialogue: 0,0:19:52.17,0:19:54.96,Default,Naofumi,0000,0000,0000,,aber warum hören sie\Nauf den Accessoire-Händler?
+Dialogue: 0,0:19:54.96,0:19:59.72,Default,Sklavenhändler,0000,0000,0000,,Ihm gehört das größte Kaufhaus\Nin der Hauptstadt.
+Dialogue: 0,0:20:00.35,0:20:03.56,Default,Naofumi,0000,0000,0000,,Das gesamte Gebäude?!
+Dialogue: 0,0:20:03.56,0:20:06.89,Default,Raphtalia,0000,0000,0000,,Das heißt dann wohl,\Ndass alles gut ausgegangen ist, nicht wahr?
+Dialogue: 0,0:20:06.89,0:20:08.27,Default,Filo,0000,0000,0000,,Hurra!
+Dialogue: 0,0:20:11.23,0:20:12.73,Default,Nadia (Sadeena),0000,0000,0000,,Raphtalia …
+Dialogue: 0,0:20:15.44,0:20:17.20,Default,Raphtalia,0000,0000,0000,,Sadeena …
+Dialogue: 0,0:20:20.32,0:20:23.83,Default,Nadia (Sadeena),0000,0000,0000,,Ich bin froh, dass es dir gut geht.\NDu bist groß geworden.
+Dialogue: 0,0:20:23.83,0:20:28.21,Default,Raphtalia,0000,0000,0000,,Ich bin so glücklich,\Ndass wir uns wiedersehen, Sadeena.
+Dialogue: 0,0:20:28.21,0:20:29.58,Default,Raphtalia,0000,0000,0000,,So glücklich …
+Dialogue: 0,0:20:30.71,0:20:35.26,Default,Nadia (Sadeena),0000,0000,0000,,Ich hatte Gerüchte gehört, dass Demis aus dem\NDorf Lurolona dem Helden des Schildes dienen,
+Dialogue: 0,0:20:35.26,0:20:37.09,Default,Nadia (Sadeena),0000,0000,0000,,aber das ist wohl wirklich wahr!
+Dialogue: 0,0:20:38.01,0:20:40.76,Default,Nadia (Sadeena),0000,0000,0000,,Es ist mir eine Freude.\NIch heiße Sadeena.
+Dialogue: 0,0:20:41.59,0:20:43.47,Default,Naofumi,0000,0000,0000,,Und ich bin Iwatani Naofumi.
+Dialogue: 0,0:20:43.47,0:20:47.81,Default,Nadia (Sadeena),0000,0000,0000,,Vielen Dank, dass du Raphtalia\Nbis jetzt beschützt hast.
+Dialogue: 0,0:20:47.81,0:20:51.81,Default,Nadia (Sadeena),0000,0000,0000,,Kümmere dich also von nun an\Nauch gut um mich, Naofumi-Schatz!
+Dialogue: 0,0:21:16.21,0:21:18.80,Default,Händler,0000,0000,0000,,Hallo Fohl. Willst du das Übliche?
+Dialogue: 0,0:21:28.27,0:21:31.35,Default,Händler,0000,0000,0000,,Ich hoffe, ich kann dir bald\Nbessere Medikamente verkaufen.
+Dialogue: 0,0:21:31.35,0:21:32.98,Default,Händler,0000,0000,0000,,Hier, nimm auch das.
+Dialogue: 0,0:21:53.33,0:21:55.54,Default,Fohl,0000,0000,0000,,Da bin ich wieder, Atla.
+Dialogue: 0,0:21:59.84,0:22:02.80,Default,Atla,0000,0000,0000,,Schön, dass du wieder\Nda bist, Bruderherz.
+Dialogue: 0,0:22:05.05,0:22:12.27,Credits,CREDITS,0000,0000,0000,,{\blur2\fad(450,450)}Übersetzung: Michael Ebersberger\NSpotting: Michael Gohl
+Dialogue: 0,0:22:12.56,0:22:19.77,Credits,CREDITS,0000,0000,0000,,{\blur2\fad(450,450)}Revision & Typeset: Mia Herkt\NQualitätskontrolle: Jacqueline Philippi
+Dialogue: 0,0:22:20.07,0:22:23.53,Credits,CREDITS,0000,0000,0000,,{\blur2\fad(450,450)}Projektleitung: Tobias Philippi
+Dialogue: 0,0:23:36.27,0:23:40.11,EpNext(fad375;0),VORSCHAU,0000,0000,0000,,{\fad(375,0)}Die Hakuko-Geschwister
+

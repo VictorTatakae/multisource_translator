@@ -1,0 +1,374 @@
+[Script Info]
+Title: [Erai-raws] Italiano
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: main,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0015,0
+Style: top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,0010,0010,0015,0
+Style: italics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,0,2,0010,0010,0015,0
+Style: italicstop,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,0,8,0010,0010,0015,0
+Style: flashback,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: flashbackitalics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+Style: flashbacktop,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,0
+Style: flashbackitalicstop,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,0
+Style: doublespeak,Trebuchet MS,22,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,4,2,0010,0010,0015,0
+Style: flashdoublespeak,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,4,2,0010,0010,0018,0
+Style: overlap,Trebuchet MS,22,&H00109000,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+Style: Location,Trebuchet MS,14,&H00E6EEF4,&H000000FF,&H0030343C,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0010,0010,0065,1
+Style: NextEp,Times New Roman,20,&H00F3F4F2,&H000000FF,&H000A0A09,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0010,0010,0200,1
+Style: Logo Sigla,Verdana,34,&H002A0496,&H000000FF,&H000E075B,&H000E075B,-1,0,0,0,100,100,0,0,1,0,2,7,0372,0010,0017,1
+Style: TitoloEp,Times New Roman,16,&H00DCDFDE,&H000000FF,&H00BBBBBB,&H00000000,-1,0,0,0,100,100,0,0,1,0,1,7,0038,0010,0050,1
+Style: Messaggi,Arial,14,&H00EFF4FF,&H000000FF,&H00120F26,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,0010,0010,0229,1
+Style: Schermate,Trebuchet MS,16,&H00FFFFFD,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,1,0168,0010,0284,1
+Style: Eyecatch,Verdana,10,&H00290298,&H000000FF,&H00D9D5FE,&H000E075B,-1,0,0,0,100,100,0,0,1,1,0,1,0568,0000,0071,1
+Style: Cartelli,Trebuchet MS,16,&H00E1E9E5,&H000000FF,&H000C1410,&H00000000,-1,-1,0,0,100,100,0,0,1,1,0,2,0010,0010,0050,1
+Style: doppelganger,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+Style: sign_16006_140_DEsideri_il_pote,Arial,40,&H002400D8,&H000000FF,&H00120F26,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0010,0010,0229,1
+Style: flashbackdoublespeak,Trebuchet MS,22,&H00400000,&H000000FF,&H00FFFFFF,&H00400000,-1,0,0,0,100,100,0,0,1,2,4,2,0010,0010,0015,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:04.10,0:00:07.31,main,Pope,0000,0000,0000,,Una farsa piuttosto divertente, tuttavia...
+Dialogue: 0,0:00:12.40,0:00:14.45,main,Pope,0000,0000,0000,,Che il falso Eroe della Lancia
+Dialogue: 0,0:00:14.45,0:00:19.78,main,Pope,0000,0000,0000,,e il Diavolo dello Scudo,\Ncosì ostinatamente attaccato alla vita,
+Dialogue: 0,0:00:19.78,0:00:22.04,main,Pope,0000,0000,0000,,siano purificati dal giudizio divino.
+Dialogue: 0,0:00:23.25,0:00:24.58,main,Pope,0000,0000,0000,,E che...
+Dialogue: 0,0:00:25.00,0:00:28.04,main,Pope,0000,0000,0000,,il giusto ordine sia stabilito in questo regno!
+Dialogue: 0,0:00:32.21,0:00:33.63,main,Mel,0000,0000,0000,,Fa' attenzione, Naofumi!
+Dialogue: 0,0:00:34.03,0:00:35.30,main,Mel,0000,0000,0000,,Quella spada...
+Dialogue: 0,0:00:51.73,0:00:53.19,italics,N,0000,0000,0000,,Che potenza assurda!
+Dialogue: 0,0:00:53.19,0:00:55.49,italics,N,0000,0000,0000,,L'impatto mi sta facendo\Nperdere sensibilità alle braccia!
+Dialogue: 0,0:01:00.53,0:01:03.96,main,Pope,0000,0000,0000,,Sei piuttosto abile, per un demone della tua risma.
+Dialogue: 0,0:01:08.21,0:01:10.63,main,Pope,0000,0000,0000,,Ma ora basta con il riscaldamento,
+Dialogue: 0,0:01:10.63,0:01:13.21,main,Pope,0000,0000,0000,,è il momento di iniziare a fare sul serio.
+Dialogue: 0,0:01:21.56,0:01:23.14,main,Myne,0000,0000,0000,,C-Cosa?!
+Dialogue: 0,0:01:23.77,0:01:25.23,main,Mel,0000,0000,0000,,M-Ma quella...
+Dialogue: 0,0:01:44.50,0:01:48.29,Logo Sigla,,0000,0000,0000,,{\fad(925,0)\shad0\c&HFEFDFF&\t(736,1278,\c&H25029D&}The Rising\Nof the\NShield Hero
+Dialogue: 0,0:02:59.19,0:03:05.24,TitoloEp,,0000,0000,0000,,{\fad(500,825)}1  9        {\fs20}I Quattro Eroi Sacri
+Dialogue: 0,0:03:06.93,0:03:09.96,main,Mot,0000,0000,0000,,E-Ehi! La spada si è trasformata in una lancia!
+Dialogue: 0,0:03:11.31,0:03:12.67,main,Mel,0000,0000,0000,,Non posso sbagliarmi.
+Dialogue: 0,0:03:12.67,0:03:13.67,main,Mel,0000,0000,0000,,Quella...
+Dialogue: 0,0:03:14.42,0:03:16.42,main,Mel,0000,0000,0000,,è una replica delle Armi Sacre!
+Dialogue: 0,0:03:16.42,0:03:19.59,main,R,0000,0000,0000,,Una loro... replica?
+Dialogue: 0,0:03:20.34,0:03:21.26,main,Mel,0000,0000,0000,,In passato,
+Dialogue: 0,0:03:21.26,0:03:26.56,main,Mel,0000,0000,0000,,pare fu fatto un tentativo di riprodurre\Nle armi possedute dagli Eroi leggendari.
+Dialogue: 0,0:03:27.68,0:03:30.64,main,Mel,0000,0000,0000,,Lo scopo era creare un'arma definitiva,
+Dialogue: 0,0:03:30.64,0:03:33.44,main,Mel,0000,0000,0000,,in grado di assumere la forma di tutte e quattro\Ne di usarne le abilità.
+Dialogue: 0,0:03:34.40,0:03:37.82,main,Mel,0000,0000,0000,,Ma sapevo che era andata persa centinaia di anni fa.
+Dialogue: 0,0:03:39.34,0:03:41.99,main,Mot,0000,0000,0000,,Un'arma del genere viola tutte le regole!
+Dialogue: 0,0:03:41.99,0:03:44.31,main,Mot,0000,0000,0000,,Ehi, Myne. È la verità?
+Dialogue: 0,0:03:44.31,0:03:46.36,main,Myne,0000,0000,0000,,C-Come faccio a saperlo?!
+Dialogue: 0,0:03:46.70,0:03:51.00,main,Mel,0000,0000,0000,,Qualunque studioso della storia di questo regno\Ne del Culto dei Tre Eroi
+Dialogue: 0,0:03:51.00,0:03:53.46,main,Mel,0000,0000,0000,,è a conoscenza di quell'arma,\Ntalmente grande è la sua fama.
+Dialogue: 0,0:03:53.84,0:03:55.67,main,Mel,0000,0000,0000,,La sua scoperta sarebbe sulla bocca di tutti!
+Dialogue: 0,0:03:56.46,0:03:59.34,main,N,0000,0000,0000,,Invece il Culto dei Tre Eroi ha tenuto segreta la cosa.
+Dialogue: 0,0:03:59.93,0:04:04.13,main,Mel,0000,0000,0000,,È possibile che anche la sua scomparsa\Nfosse una menzogna diffusa dalla Chiesa.
+Dialogue: 0,0:04:05.01,0:04:09.64,main,N,0000,0000,0000,,Perché prendersi la briga di evocare gli Eroi,\Nse si possiede un'arma del genere?
+Dialogue: 0,0:04:10.63,0:04:15.90,main,Mel,0000,0000,0000,,Perché richiede un'ingente quantità di potere magico\Nper poterne sfruttare la forza.
+Dialogue: 0,0:04:16.51,0:04:21.86,main,Mel,0000,0000,0000,,Quell'attacco di prima deve aver prosciugato\Ndozzine di normali maghi del proprio mana.
+Dialogue: 0,0:04:22.65,0:04:27.16,main,Pope,0000,0000,0000,,Non per niente siete la prima in linea di successione,\Nprincipessa Melty.
+Dialogue: 0,0:04:27.16,0:04:29.34,main,Pope,0000,0000,0000,,La vostra conoscenza è grande.
+Dialogue: 0,0:04:29.34,0:04:35.79,main,Pope,0000,0000,0000,,A differenza di altre persone di sangue reale,\Npiù interessate alle cospirazioni che allo studio.
+Dialogue: 0,0:04:37.95,0:04:40.80,main,Pope,0000,0000,0000,,Il potere magico che quest'arma leggendaria richiede
+Dialogue: 0,0:04:41.46,0:04:46.01,main,Pope,0000,0000,0000,,sarà fornito dai fedeli che vedete qui riuniti.
+Dialogue: 0,0:04:46.86,0:04:51.68,main,Pope,0000,0000,0000,,Figli miei, questa è una battaglia\Ntra Nostro Signore e il Diavolo dello Scudo.
+Dialogue: 0,0:04:52.39,0:04:56.44,main,Pope,0000,0000,0000,,È una guerra santa combattuta in Suo nome.
+Dialogue: 0,0:04:57.15,0:05:02.36,main,Pope,0000,0000,0000,,Elevate le vostre preghiere\Nalla leggendaria arma investita della forza divina.
+Dialogue: 0,0:05:03.11,0:05:08.49,main,Pope,0000,0000,0000,,E insieme, monderemo il regno\Ndalla presenza del falso Eroe e del Diavolo dello Scudo.
+Dialogue: 0,0:05:11.08,0:05:13.04,main,N,0000,0000,0000,,Che avversario fastidioso.
+Dialogue: 0,0:05:13.74,0:05:17.00,main,N,0000,0000,0000,,Melty! Non puoi fare qualcosa per quei fedeli?
+Dialogue: 0,0:05:17.00,0:05:18.34,main,N,0000,0000,0000,,Tipo addormentarli?
+Dialogue: 0,0:05:18.34,0:05:21.71,main,Mel,0000,0000,0000,,Non ho ancora appreso incantesimi \Nche agiscono sulla psiche.
+Dialogue: 0,0:05:21.71,0:05:22.59,main,Mel,0000,0000,0000,,Inoltre...
+Dialogue: 0,0:05:23.18,0:05:26.88,main,Mel,0000,0000,0000,,una così grande quantità di potere magico\Ndeve fornir loro un'alta resistenza.
+Dialogue: 0,0:05:27.18,0:05:29.35,main,Mel,0000,0000,0000,,Sarebbe impossibile addormentarli tutti!
+Dialogue: 0,0:05:31.42,0:05:33.43,main,N,0000,0000,0000,,Non c'è nulla che possiamo fare?
+Dialogue: 0,0:05:34.83,0:05:36.19,main,Mot,0000,0000,0000,,Non posso accettarlo!
+Dialogue: 0,0:05:36.19,0:05:38.56,main,Mot,0000,0000,0000,,Prima ci manipolate \Nper il vostro tornaconto personale
+Dialogue: 0,0:05:38.56,0:05:41.00,main,Mot,0000,0000,0000,,e poi decidete di sbarazzarvi di noi\Nquando vi siamo d'intralcio?!
+Dialogue: 0,0:05:41.38,0:05:43.43,main,Mot,0000,0000,0000,,Questo è un atto di pura malvagità!
+Dialogue: 0,0:05:43.93,0:05:47.24,top,Mot,0000,0000,0000,,In qualità di Eroe, non posso chiudere un occhio!
+Dialogue: 0,0:05:46.15,0:05:48.55,main,R,0000,0000,0000,,Senti da che pulpito...
+Dialogue: 0,0:05:48.55,0:05:50.92,main,F,0000,0000,0000,,Il tizio con la lancia è fastidioso.
+Dialogue: 0,0:05:50.92,0:05:52.06,main,Mot,0000,0000,0000,,Papa!
+Dialogue: 0,0:05:52.06,0:05:53.83,main,Mot,0000,0000,0000,,Ti sconfiggerò
+Dialogue: 0,0:05:53.83,0:05:56.66,main,Mot,0000,0000,0000,,e vendicherò Itsuki e Ren!
+Dialogue: 0,0:05:58.39,0:06:00.80,main,Mot,0000,0000,0000,,Lightning Spear!
+Dialogue: 0,0:06:10.45,0:06:12.43,main,Mot,0000,0000,0000,,Cosa?! Una barriera?!
+Dialogue: 0,0:06:12.81,0:06:14.43,main,F,0000,0000,0000,,Non è giusto!
+Dialogue: 0,0:06:14.89,0:06:17.72,main,Mel,0000,0000,0000,,Finché non riusciremo\Na sfondare quella barriera magica,
+Dialogue: 0,0:06:17.72,0:06:20.40,main,Mel,0000,0000,0000,,non potremo fargli nemmeno un graffio!
+Dialogue: 0,0:06:20.65,0:06:22.68,main,N,0000,0000,0000,,Melty ha ragione.
+Dialogue: 0,0:06:22.68,0:06:24.90,main,N,0000,0000,0000,,Prima dobbiamo occuparci della sua riserva di mana.
+Dialogue: 0,0:06:25.44,0:06:26.99,main,Mot,0000,0000,0000,,Se da solo non posso nulla...
+Dialogue: 0,0:06:27.33,0:06:27.99,main,Mot,0000,0000,0000,,Naofumi!
+Dialogue: 0,0:06:29.35,0:06:32.41,main,Mot,0000,0000,0000,,È giunto per noi il momento di unire le forze.
+Dialogue: 0,0:06:32.41,0:06:33.32,main,Mot,0000,0000,0000,,Andiamo!
+Dialogue: 0,0:06:33.32,0:06:37.62,main,Myne,0000,0000,0000,,Pagherete con la vita\Nl'esservi rivoltati contro la futura regina!
+Dialogue: 0,0:06:37.62,0:06:40.37,main,Adv,0000,0000,0000,,Io sono la fonte del tuo potere,\Nrispondi al mio comando!
+Dialogue: 0,0:06:40.37,0:06:43.47,main,Myne,0000,0000,0000,,Io sono la fonte del tuo potere,\Nrispondi al comando della futura regina!
+Dialogue: 0,0:06:43.47,0:06:45.99,top,All,0000,0000,0000,,Decifra ancora una volta le leggi della natura
+Dialogue: 0,0:06:43.47,0:06:45.99,overlap,All,0000,0000,0000,,{\an8}Decifra ancora una volta le leggi della natura
+Dialogue: 0,0:06:44.75,0:06:46.21,main,Mel,0000,0000,0000,,Sorella...
+Dialogue: 0,0:06:45.99,0:06:48.01,top,All,0000,0000,0000,,e crea una fiamma incandescente!
+Dialogue: 0,0:06:45.99,0:06:48.01,overlap,All,0000,0000,0000,,{\an8}e fa' soffiare un vento impetuoso!
+Dialogue: 0,0:06:46.21,0:06:48.97,main,F,0000,0000,0000,,Anche le compagne\Ndel tizio con la lancia sono fastidiose.
+Dialogue: 0,0:06:48.01,0:06:49.97,top,Myne,0000,0000,0000,,Zweit Fire!
+Dialogue: 0,0:06:51.63,0:06:52.59,main,N,0000,0000,0000,,Un'abilità combinata?
+Dialogue: 0,0:06:53.87,0:06:55.51,main,Mot,0000,0000,0000,,Questa è la tua fine!
+Dialogue: 0,0:06:56.89,0:06:58.52,main,Mot,0000,0000,0000,,Burst...
+Dialogue: 0,0:06:58.93,0:07:00.77,main,Mot,0000,0000,0000,,Flare Lance!
+Dialogue: 0,0:07:04.75,0:07:06.03,main,Mot,0000,0000,0000,,Ce l'abbiamo fatta?
+Dialogue: 0,0:07:11.40,0:07:12.32,main,N,0000,0000,0000,,No...
+Dialogue: 0,0:07:15.09,0:07:16.93,main,Pope,0000,0000,0000,,Davvero deplorevole.
+Dialogue: 0,0:07:17.36,0:07:22.79,main,Pope,0000,0000,0000,,Anziché accettare quietamente la pietà divina,\Npreferite continuare con la vostra futile resistenza.
+Dialogue: 0,0:07:23.17,0:07:27.05,main,Pope,0000,0000,0000,,Anche se, lo devo ammettere,\Nnon ci sarà alcuna pietà per un demonio.
+Dialogue: 0,0:07:28.32,0:07:30.55,main,Mot,0000,0000,0000,,Ti faccio vedere io\Nquant'è futile la nostra resistenza!
+Dialogue: 0,0:07:33.67,0:07:36.10,main,Mot,0000,0000,0000,,Lancia Meteoritica!
+Dialogue: 0,0:07:42.33,0:07:44.72,main,Mot,0000,0000,0000,,Nemmeno questo attacco ha funzionato?!
+Dialogue: 0,0:07:44.72,0:07:47.44,main,Pope,0000,0000,0000,,La nostra barriera magica è impenetrabile.
+Dialogue: 0,0:07:47.44,0:07:50.19,main,Pope,0000,0000,0000,,Niente a che vedere con lo scudo di quel demonio.
+Dialogue: 0,0:07:50.95,0:07:53.11,main,N,0000,0000,0000,,Anche quello è merito della forza dei fedeli?
+Dialogue: 0,0:07:53.56,0:07:57.95,main,Mel,0000,0000,0000,,Stanno usando quell'enorme quantità di potere magico\Nper creare una barriera potentissima.
+Dialogue: 0,0:07:58.54,0:08:01.75,main,Pope,0000,0000,0000,,Ordunque, è giunto anche per me\Nil momento di attaccare.
+Dialogue: 0,0:08:09.35,0:08:10.67,main,Pope,0000,0000,0000,,Cosa ne dite?
+Dialogue: 0,0:08:10.67,0:08:13.30,main,Pope,0000,0000,0000,,Tutta questa potenza\Ncon il semplice gesto di una mano.
+Dialogue: 0,0:08:13.30,0:08:16.01,main,Mot,0000,0000,0000,,È da vigliacchi usare una simile arma!
+Dialogue: 0,0:08:16.01,0:08:18.22,main,Mot,0000,0000,0000,,Affrontaci in maniera onesta!
+Dialogue: 0,0:08:18.22,0:08:22.06,main,Pope,0000,0000,0000,,Questo potere è in grado di purificare\Npersino un demone.
+Dialogue: 0,0:08:22.46,0:08:26.77,italics,N,0000,0000,0000,,Non sono certo di poter bloccare\Nun attacco a piena potenza di quell'arma.
+Dialogue: 0,0:08:27.49,0:08:29.76,italics,N,0000,0000,0000,,Inoltre, ha una riserva enorme di mana.
+Dialogue: 0,0:08:30.08,0:08:31.94,italics,N,0000,0000,0000,,Basta una raffica di attacchi e siamo spacciati!
+Dialogue: 0,0:08:32.68,0:08:33.82,main,N,0000,0000,0000,,Cosa facciamo?
+Dialogue: 0,0:08:34.24,0:08:35.77,main,Pope,0000,0000,0000,,Orsù!
+Dialogue: 0,0:08:35.77,0:08:38.41,main,Pope,0000,0000,0000,,È tempo che la pietà divina si manifesti!
+Dialogue: 0,0:08:38.41,0:08:39.70,main,Ren,0000,0000,0000,,Hundred Swords!
+Dialogue: 0,0:08:38.91,0:08:40.11,top,Its,0000,0000,0000,,Arco Meteoritico!
+Dialogue: 0,0:08:51.09,0:08:52.30,main,G,0000,0000,0000,,Vostra Eccellenza!
+Dialogue: 0,0:08:53.87,0:08:55.51,main,Pope,0000,0000,0000,,Queste tecniche...
+Dialogue: 0,0:09:01.31,0:09:03.77,main,Its,0000,0000,0000,,A quanto pare siamo arrivati in tempo.
+Dialogue: 0,0:09:02.68,0:09:08.56,Eyecatch,Its,0000,0000,0000,,{\fad(500,0)\pos(91,289)}The Rising\Nof the\NShield Hero
+Dialogue: 0,0:09:16.74,0:09:18.07,main,Myne,0000,0000,0000,,Itsuki!
+Dialogue: 0,0:09:18.07,0:09:19.03,main,Myne,0000,0000,0000,,Ren!
+Dialogue: 0,0:09:19.42,0:09:21.08,main,Mot,0000,0000,0000,,Siete tornati in vita?
+Dialogue: 0,0:09:21.84,0:09:23.41,main,Ren,0000,0000,0000,,Non siamo mai morti.
+Dialogue: 0,0:09:26.91,0:09:29.08,main,Ren,0000,0000,0000,,Hundred Swords!
+Dialogue: 0,0:09:35.50,0:09:39.97,main,Pope,0000,0000,0000,,Che metà dei nostri maghi\Nsi concentri sul creare la barriera magica.
+Dialogue: 0,0:09:40.39,0:09:42.19,main,G,0000,0000,0000,,Ne siete sicuro?
+Dialogue: 0,0:09:42.19,0:09:45.98,main,G,0000,0000,0000,,In questo modo rifornire l'arma di potere magico\Nrichiederà più tempo.
+Dialogue: 0,0:09:46.99,0:09:49.69,main,Pope,0000,0000,0000,,Anche loro avranno bisogno di tempo.
+Dialogue: 0,0:09:49.69,0:09:51.60,main,Pope,0000,0000,0000,,Quanto basta perché comprendano i propri errori
+Dialogue: 0,0:09:51.60,0:09:55.60,main,Pope,0000,0000,0000,,e realizzino che devono pregare Dio\Naffinché li purifichi.
+Dialogue: 0,0:09:56.00,0:09:57.40,main,G,0000,0000,0000,,Ai vostri ordini.
+Dialogue: 0,0:10:03.79,0:10:05.53,main,Its,0000,0000,0000,,Che grandissima rottura...
+Dialogue: 0,0:10:05.92,0:10:09.50,main,Mot,0000,0000,0000,,E-Ehi! Come fate a essere ancora vivi?
+Dialogue: 0,0:10:09.50,0:10:11.54,main,Ren,0000,0000,0000,,In effetti stavamo per lasciarci le penne.
+Dialogue: 0,0:10:11.54,0:10:13.50,main,Ren,0000,0000,0000,,Tuttavia non sono riusciti a ucciderci.
+Dialogue: 0,0:10:13.50,0:10:14.84,main,Ren,0000,0000,0000,,E questo è quanto.
+Dialogue: 0,0:10:14.84,0:10:16.72,main,Mot,0000,0000,0000,,Tutto qui?!
+Dialogue: 0,0:10:17.18,0:10:20.18,main,Ren,0000,0000,0000,,Io e Itsuki nutrivamo dei sospetti\Nsul Culto dei Tre Eroi,
+Dialogue: 0,0:10:20.18,0:10:23.10,main,Ren,0000,0000,0000,,così abbiamo iniziato a indagare in gran segreto.
+Dialogue: 0,0:10:23.10,0:10:27.39,main,Ren,0000,0000,0000,,Uno dei nostri compagni ha trovato\Nun documento segreto negli archivi della cattedrale.
+Dialogue: 0,0:10:27.90,0:10:31.61,main,Its,0000,0000,0000,,Lì dentro vi era riportata l'esistenza\Ndi una replica delle Quattro Armi Sacre.
+Dialogue: 0,0:10:32.11,0:10:36.02,main,Its,0000,0000,0000,,Abbiamo deciso di dare un'occhiata\Nal luogo in cui era segretamente custodita, tuttavia...
+Dialogue: 0,0:10:36.02,0:10:38.95,main,Its,0000,0000,0000,,i membri del culto non devono averla presa molto bene.
+Dialogue: 0,0:10:38.95,0:10:43.36,main,Its,0000,0000,0000,,Ci hanno teso una trappola\Ne condotti in un finto santuario,
+Dialogue: 0,0:10:43.36,0:10:45.16,main,Its,0000,0000,0000,,con lo scopo di assassinarci.
+Dialogue: 0,0:10:49.44,0:10:51.16,main,Its,0000,0000,0000,,L'abbiamo scampata per un soffio,
+Dialogue: 0,0:10:51.16,0:10:55.09,main,Its,0000,0000,0000,,grazie all'intervento delle "Ombre",\Nuna squadra sotto il controllo diretto della regina.
+Dialogue: 0,0:10:59.18,0:11:03.22,italics,N,0000,0000,0000,,Stavano tenendo d'occhio anche Itsuki e Ren?
+Dialogue: 0,0:11:03.70,0:11:05.82,main,Its,0000,0000,0000,,Probabilmente anche a prendersi i miei meriti
+Dialogue: 0,0:11:06.22,0:11:08.35,main,Its,0000,0000,0000,,sono stati quelli del Culto dei Tre Eroi.
+Dialogue: 0,0:11:09.22,0:11:12.35,main,Its,0000,0000,0000,,A quanto pare ti hanno usato\Ncome capro espiatorio, Naofumi.
+Dialogue: 0,0:11:14.02,0:11:15.84,italics,N,0000,0000,0000,,"Capro espiatorio"?
+Dialogue: 0,0:11:15.84,0:11:18.90,italics,N,0000,0000,0000,,Siete voi che avete preso un abbaglio\Ne mi siete piombati addosso!
+Dialogue: 0,0:11:19.90,0:11:21.07,main,Mot,0000,0000,0000,,Ti hanno incastrato, eh?
+Dialogue: 0,0:11:21.38,0:11:23.53,main,Mot,0000,0000,0000,,Sei davvero sfortunato...
+Dialogue: 0,0:11:23.53,0:11:28.16,italics,N,0000,0000,0000,,Ma se fino a un attimo fa pure tu stavi cercando\N di uccidermi sulla base di una falsa accusa!
+Dialogue: 0,0:11:30.95,0:11:32.88,main,Its,0000,0000,0000,,Attacchiamolo, Ren.
+Dialogue: 0,0:11:32.88,0:11:33.67,main,Ren,0000,0000,0000,,Ok.
+Dialogue: 0,0:11:40.01,0:11:40.72,main,Its,0000,0000,0000,,Arco Meteoritico!
+Dialogue: 0,0:11:46.56,0:11:48.10,main,Ren,0000,0000,0000,,Lama Meteoritica!
+Dialogue: 0,0:11:56.26,0:11:58.45,main,Pope,0000,0000,0000,,Sono a corto di mana...
+Dialogue: 0,0:11:58.45,0:12:00.40,main,B,0000,0000,0000,,L'arma di Sua Eccellenza...
+Dialogue: 0,0:12:00.40,0:12:01.83,main,B,0000,0000,0000,,Se la caverà?
+Dialogue: 0,0:12:02.37,0:12:05.28,main,Ren,0000,0000,0000,,Presto l'unità punitiva della regina giungerà qui.
+Dialogue: 0,0:12:06.22,0:12:07.65,main,N,0000,0000,0000,,Della regina?
+Dialogue: 0,0:12:07.65,0:12:09.17,main,Mel,0000,0000,0000,,Sta arrivando mia madre?!
+Dialogue: 0,0:12:09.51,0:12:11.87,main,Its,0000,0000,0000,,Sì, siamo stati informati da una delle Ombre.
+Dialogue: 0,0:12:12.56,0:12:17.38,main,Its,0000,0000,0000,,Se vi arrendete subito, sono certo che\Nla regina mostrerà misericordia nei vostri confronti.
+Dialogue: 0,0:12:17.80,0:12:19.67,main,Ren,0000,0000,0000,,Gettate le armi e arrendetevi!
+Dialogue: 0,0:12:20.07,0:12:21.80,main,B,0000,0000,0000,,Ha parlato di unità punitiva?
+Dialogue: 0,0:12:21.80,0:12:23.13,main,B,0000,0000,0000,,Che sta succedendo?
+Dialogue: 0,0:12:23.86,0:12:25.93,main,Pope,0000,0000,0000,,Non vacillate!
+Dialogue: 0,0:12:25.93,0:12:29.93,main,Pope,0000,0000,0000,,Come ho già detto,\Nquesta è una battaglia tra Dio e il Diavolo.
+Dialogue: 0,0:12:29.93,0:12:32.29,main,Pope,0000,0000,0000,,È ovvio che non sarebbe stata una facile sfida!
+Dialogue: 0,0:12:32.29,0:12:35.60,main,Pope,0000,0000,0000,,Tuttavia, non vi è alcun dubbio\Nche la vittoria ci arriderà.
+Dialogue: 0,0:12:35.94,0:12:40.78,main,Pope,0000,0000,0000,,Questo perché siamo benedetti da Nostro Signore.
+Dialogue: 0,0:12:41.15,0:12:45.07,main,Pope,0000,0000,0000,,Non abbiamo nulla da temere\Ndall'unità punitiva della regina.
+Dialogue: 0,0:12:45.07,0:12:47.95,main,Pope,0000,0000,0000,,Inoltre, non importa\Nquanti falsi Eroi abbiamo di fronte,
+Dialogue: 0,0:12:47.95,0:12:53.57,main,Pope,0000,0000,0000,,grazie a quest'arma leggendaria\Ne alla nostra fede ardente in Dio, noi non abbiamo rivali!
+Dialogue: 0,0:12:53.57,0:12:55.17,main,B,0000,0000,0000,,Vostra Eccellenza!
+Dialogue: 0,0:12:55.17,0:12:58.34,main,B,0000,0000,0000,,Faremo il volere di Dio e il vostro.
+Dialogue: 0,0:13:03.65,0:13:05.30,main,Mot,0000,0000,0000,,Ma come sono messi, quelli?
+Dialogue: 0,0:13:05.30,0:13:07.43,main,Mot,0000,0000,0000,,Noi siamo gli Eroi leggendari!
+Dialogue: 0,0:13:07.43,0:13:10.27,main,Its,0000,0000,0000,,Bisogna proprio che qualcuno\Nimpartisca loro una piccola lezione.
+Dialogue: 0,0:13:10.67,0:13:13.44,main,Ren,0000,0000,0000,,Se non la capiscono a parole,\Nserviranno le maniere forti.
+Dialogue: 0,0:13:13.44,0:13:14.32,main,Mot,0000,0000,0000,,Già.
+Dialogue: 0,0:13:14.32,0:13:17.23,main,Mot,0000,0000,0000,,La cosa non mi piace,\Nma questa è una situazione d'emergenza.
+Dialogue: 0,0:13:17.23,0:13:19.06,main,Mot,0000,0000,0000,,Sono disposto ad accettare il vostro aiuto.
+Dialogue: 0,0:13:20.59,0:13:22.65,main,Ren,0000,0000,0000,,Noi quattro Eroi...
+Dialogue: 0,0:13:22.65,0:13:24.45,main,Its,0000,0000,0000,,...faremo fronte comune?
+Dialogue: 0,0:13:26.25,0:13:28.10,main,N,0000,0000,0000,,Melty, tu fornirai supporto magico.
+Dialogue: 0,0:13:28.10,0:13:29.06,main,Mel,0000,0000,0000,,D'accordo.
+Dialogue: 0,0:13:29.48,0:13:31.58,main,Ren,0000,0000,0000,,Naofumi, cosa stai facendo?
+Dialogue: 0,0:13:31.58,0:13:33.62,main,N,0000,0000,0000,,Non intendo far comunella con voi!
+Dialogue: 0,0:13:33.62,0:13:36.46,main,Mot,0000,0000,0000,,Ehi! Non è il momento di pensare solo a se stessi!
+Dialogue: 0,0:13:36.46,0:13:40.46,main,N,0000,0000,0000,,Non accetto prediche da uno che\Nha attaccato briga con me senza motivo.
+Dialogue: 0,0:13:40.46,0:13:42.84,main,Its,0000,0000,0000,,Però, vista la situazione,
+Dialogue: 0,0:13:42.84,0:13:47.01,main,Its,0000,0000,0000,,non ti sembra un po' troppo egoistico agire da solo?
+Dialogue: 0,0:13:47.36,0:13:50.18,main,Ren,0000,0000,0000,,Ha ragione. Se non uniamo le forze, non vinceremo mai.
+Dialogue: 0,0:13:50.77,0:13:53.31,main,N,0000,0000,0000,,Possiamo sopravvivere anche senza il vostro aiuto.
+Dialogue: 0,0:13:53.70,0:13:55.85,main,Mot,0000,0000,0000,,Così ti farai solo ammazzare!
+Dialogue: 0,0:13:55.85,0:13:58.81,main,Mot,0000,0000,0000,,E per di più, morirai incolpato\Nper un crimine che non hai commesso!
+Dialogue: 0,0:13:58.81,0:14:00.36,main,Mot,0000,0000,0000,,La cosa ti sta bene?
+Dialogue: 0,0:14:01.32,0:14:03.86,main,R,0000,0000,0000,,Tu sei l'ultima persona che può parlare.
+Dialogue: 0,0:14:05.15,0:14:07.49,main,F,0000,0000,0000,,Il tizio con la lancia è fastidioso.
+Dialogue: 0,0:14:07.95,0:14:12.45,main,N,0000,0000,0000,,Tanto per cominciare, è colpa vostra \Nse il Culto dei Tre Eroi ha avuto campo libero!
+Dialogue: 0,0:14:12.99,0:14:15.87,main,N,0000,0000,0000,,La peggiore di tutti voi è Myne,
+Dialogue: 0,0:14:15.87,0:14:19.17,main,N,0000,0000,0000,,che ha fatto sempre ciò che ha voluto,\Nproprio come il Culto si aspettava.
+Dialogue: 0,0:14:19.17,0:14:23.55,main,N,0000,0000,0000,,Ma anche tu sei egualmente colpevole,\Nperché ti sei fatto menare per il naso da lei!
+Dialogue: 0,0:14:24.17,0:14:27.80,main,Myne,0000,0000,0000,,Un attimo!\NQuando mai avrei ingannato il nobile Motoyasu?!
+Dialogue: 0,0:14:27.80,0:14:29.80,main,Myne,0000,0000,0000,,Non lanciare accuse prive di fondamento!
+Dialogue: 0,0:14:29.80,0:14:31.62,main,Mel,0000,0000,0000,,Però ho l'impressione che l'Eroe della Lancia
+Dialogue: 0,0:14:31.62,0:14:35.51,main,Mel,0000,0000,0000,,fosse completamente all'oscuro\Ndelle macchinazioni di mia sorella.
+Dialogue: 0,0:14:36.98,0:14:38.39,main,Mot,0000,0000,0000,,P-Proprio così!
+Dialogue: 0,0:14:38.39,0:14:41.23,main,Mot,0000,0000,0000,,Ho semplicemente avuto fiducia in Myne,\N una mia compagna!
+Dialogue: 0,0:14:41.23,0:14:42.73,main,Mot,0000,0000,0000,,Non ho fatto nulla di...
+Dialogue: 0,0:14:43.15,0:14:47.03,main,N,0000,0000,0000,,Accettare tutto ciò che dice un proprio compagno\Nsenza ragionare con la propria testa
+Dialogue: 0,0:14:47.03,0:14:49.11,main,N,0000,0000,0000,,non ha nulla a che vedere con la fiducia.
+Dialogue: 0,0:14:49.11,0:14:51.67,main,N,0000,0000,0000,,Se solo avessi fatto funzionare\Nun po' di più il cervello,
+Dialogue: 0,0:14:51.67,0:14:53.70,main,N,0000,0000,0000,,{\fad(0,250)}ora non ci ritroveremmo in questa situazione.
+Dialogue: 0,0:14:54.52,0:14:56.70,main,Ren,0000,0000,0000,,Naofumi non ha tutti i torti...
+Dialogue: 0,0:14:56.95,0:15:00.29,main,Its,0000,0000,0000,,Su, su! Sono certo che Motoyasu sia davvero pentito.
+Dialogue: 0,0:15:00.29,0:15:02.71,main,Its,0000,0000,0000,,Lasciatelo in pace, fatelo per me.
+Dialogue: 0,0:15:02.71,0:15:04.67,main,N,0000,0000,0000,,Guardate che ci siete dentro anche voi!
+Dialogue: 0,0:15:05.71,0:15:08.97,main,N,0000,0000,0000,,Ricordi che ti ho parlato del drago che hai ucciso?
+Dialogue: 0,0:15:09.30,0:15:13.38,main,N,0000,0000,0000,,La sua carne è marcita, rilasciando nell'aria\Nun veleno che ha quasi sterminato un intero villaggio.
+Dialogue: 0,0:15:13.77,0:15:15.28,main,Ren,0000,0000,0000,,Ma quello...
+Dialogue: 0,0:15:15.28,0:15:18.31,main,N,0000,0000,0000,,È vero, nei videogiochi\Ni mostri scompaiono una volta uccisi.
+Dialogue: 0,0:15:18.31,0:15:20.52,main,N,0000,0000,0000,,La loro carcassa non resta a terra a decomporsi.
+Dialogue: 0,0:15:20.52,0:15:22.73,main,N,0000,0000,0000,,Ma tutto questo è reale!
+Dialogue: 0,0:15:22.73,0:15:25.19,main,N,0000,0000,0000,,Avresti dovuto fare più attenzione.
+Dialogue: 0,0:15:26.39,0:15:29.45,main,N,0000,0000,0000,,Mentre tu, Itsuki,\Nhai giocato a fare il paladino della giustizia
+Dialogue: 0,0:15:29.45,0:15:33.14,main,N,0000,0000,0000,,e i superstiti della tua buffonata sono stati costretti\Na vivere da rifugiati in condizioni di povertà.
+Dialogue: 0,0:15:33.14,0:15:37.08,main,Its,0000,0000,0000,,Ma se non avessi dato una lezione al loro signore,\Nquella gente avrebbe continuato a soffrire!
+Dialogue: 0,0:15:37.08,0:15:40.10,main,N,0000,0000,0000,,Non puoi risolvere ogni cosa usando la forza di un Eroe.
+Dialogue: 0,0:15:40.10,0:15:44.75,main,N,0000,0000,0000,,Avresti potuto sfruttare la tua influenza\Nper fare pressioni sulle persone al comando.
+Dialogue: 0,0:15:44.75,0:15:45.38,main,Its,0000,0000,0000,,Cosa?!
+Dialogue: 0,0:15:45.38,0:15:49.21,main,N,0000,0000,0000,,{\fad(0,325)}Avresti dovuto riflette di più\Nsul modo migliore per usare i tuoi poteri.
+Dialogue: 0,0:15:50.72,0:15:55.56,main,Mel,0000,0000,0000,,Decifra ancora una volta le leggi della natura\Ne proteggi il mio bersaglio con la forza dell'acqua.
+Dialogue: 0,0:15:55.89,0:15:57.14,main,Mel,0000,0000,0000,,Aqua Shield.
+Dialogue: 0,0:16:00.34,0:16:02.14,main,N,0000,0000,0000,,Fa' lo stesso anche con Raphtalia e Filo, grazie.
+Dialogue: 0,0:16:03.12,0:16:05.81,main,N,0000,0000,0000,,È colpa del vostro comportamento sconsiderato
+Dialogue: 0,0:16:05.81,0:16:08.65,main,N,0000,0000,0000,,se il Culto degli Eroi ha potuto avere\Nun così ampio margine d'azione!
+Dialogue: 0,0:16:08.65,0:16:12.03,main,Its,0000,0000,0000,,T-Tu invece cosa avresti fatto, sentiamo!
+Dialogue: 0,0:16:12.03,0:16:13.61,main,R,0000,0000,0000,,Ha rimediato ai vostri errori!
+Dialogue: 0,0:16:14.15,0:16:18.20,main,F,0000,0000,0000,,Il padroncino se la prendeva sempre\Nperché doveva sistemare i guai che avevate combinato!
+Dialogue: 0,0:16:18.20,0:16:20.00,main,Ren,0000,0000,0000,,Sistemare i nostri guai?
+Dialogue: 0,0:16:20.00,0:16:22.67,main,Mot,0000,0000,0000,,P-Proprio così! È tutta colpa vostra!
+Dialogue: 0,0:16:23.08,0:16:25.17,main,Its,0000,0000,0000,,Senti un po' chi parla!
+Dialogue: 0,0:16:25.17,0:16:29.13,main,Its,0000,0000,0000,,Vorrei che tenessi un po' più a mente\Nla posizione in cui ti trovi!
+Dialogue: 0,0:16:29.55,0:16:34.22,main,Ren,0000,0000,0000,,Anziché combattere,\Nsei diventato lo schiavetto devoto di una donna.
+Dialogue: 0,0:16:36.23,0:16:38.39,main,Mot,0000,0000,0000,,Le donne non c'entrano nulla!
+Dialogue: 0,0:16:38.73,0:16:41.73,main,Mot,0000,0000,0000,,Stiamo discutendo di come\Nil vostro comportamento egocentrico
+Dialogue: 0,0:16:41.73,0:16:44.60,main,Mot,0000,0000,0000,,abbia causato un sacco di problemi a Naofumi!
+Dialogue: 0,0:16:44.99,0:16:46.83,main,N,0000,0000,0000,,A proposito di problemi...
+Dialogue: 0,0:16:47.58,0:16:51.45,main,N,0000,0000,0000,,Il più grosso l'hai causato tu,\Nquando hai riportato alla luce quel seme sigillato,
+Dialogue: 0,0:16:51.45,0:16:55.30,main,N,0000,0000,0000,,che ha poi sommerso un'intera area con dei rampicanti!
+Dialogue: 0,0:16:55.30,0:16:58.99,main,Mot,0000,0000,0000,,L-L'ho fatto solo perché\Ngli abitanti del villaggio erano disperati!
+Dialogue: 0,0:16:58.99,0:17:01.95,main,N,0000,0000,0000,,È vero, si tramandavano una leggenda\Nche diceva che quel seme era pericoloso,
+Dialogue: 0,0:17:01.95,0:17:05.88,main,N,0000,0000,0000,,quindi è anche colpa loro, per aver pensato\Nfosse tutto a posto solo perché l'aveva portato un Eroe.
+Dialogue: 0,0:17:06.25,0:17:07.17,main,Mot,0000,0000,0000,,Esatto!
+Dialogue: 0,0:17:07.50,0:17:10.99,main,N,0000,0000,0000,,Questo dimostra quanto è grande la fiducia\Nche il popolo ripone negli Eroi!
+Dialogue: 0,0:17:11.46,0:17:13.63,main,N,0000,0000,0000,,Avresti dovuto rendertene conto un po' di più.
+Dialogue: 0,0:17:14.97,0:17:17.85,main,N,0000,0000,0000,,Questa cosa degli Eroi vi ha dato alla testa
+Dialogue: 0,0:17:17.85,0:17:19.95,main,N,0000,0000,0000,,e avete pensato di poter fare tutto ciò che vi pare.
+Dialogue: 0,0:17:19.95,0:17:21.31,main,N,0000,0000,0000,,E come risultato,
+Dialogue: 0,0:17:22.21,0:17:26.94,main,N,0000,0000,0000,,anziché unire le forze per affrontare l'Ondata,\Navete preferito fare quella figura barbina!
+Dialogue: 0,0:17:27.68,0:17:29.77,main,N,0000,0000,0000,,Probabilmente contro Glass non avreste avuto speranze,
+Dialogue: 0,0:17:29.77,0:17:34.95,main,N,0000,0000,0000,,ma se aveste agito fianco a fianco,\Navreste potuto sconfiggere facilmente il Soul Eater.
+Dialogue: 0,0:17:36.27,0:17:37.95,main,N,0000,0000,0000,,Il Papa ha ragione.
+Dialogue: 0,0:17:37.95,0:17:40.99,main,N,0000,0000,0000,,Non è strano che la gente\Nne abbia le tasche piene di Eroi come voi.
+Dialogue: 0,0:17:40.99,0:17:44.33,main,F,0000,0000,0000,,Non ci sto capendo molto,\Na parte che è colpa del tizio con lancia.
+Dialogue: 0,0:17:44.33,0:17:46.42,main,Mot,0000,0000,0000,,P-Piccola Filo!
+Dialogue: 0,0:17:46.42,0:17:49.59,main,Mot,0000,0000,0000,,Non dire così! Io ho fatto del mio meglio!
+Dialogue: 0,0:17:50.81,0:17:54.53,main,F,0000,0000,0000,,Ma il padroncino si è impegnato molto più di te.
+Dialogue: 0,0:17:55.03,0:17:58.47,main,Pope,0000,0000,0000,,Che spettacolo deplorevole, invero.
+Dialogue: 0,0:17:59.37,0:18:02.14,main,Pope,0000,0000,0000,,Litigate fra voi in una situazione simile...
+Dialogue: 0,0:18:02.64,0:18:07.94,main,Pope,0000,0000,0000,,Questi cosiddetti Eroi\Nsi comportano in modo totalmente vergognoso.
+Dialogue: 0,0:18:07.94,0:18:11.46,main,Pope,0000,0000,0000,,Ho ragione a volervi purificare tutti quanti.
+Dialogue: 0,0:18:11.46,0:18:15.90,main,Pope,0000,0000,0000,,Fortunatamente, ci avete fornito tempo a sufficienza\Nper accumulare altro potere magico.
+Dialogue: 0,0:18:15.90,0:18:18.68,main,Pope,0000,0000,0000,,Addio, falsi Eroi!
+Dialogue: 0,0:18:18.68,0:18:20.92,main,Pope,0000,0000,0000,,E addio anche a te, Diavolo dello Scudo!
+Dialogue: 0,0:18:22.58,0:18:25.03,main,Mel,0000,0000,0000,,Lo sapevo! Sta per lanciare un attacco magico!
+Dialogue: 0,0:18:25.03,0:18:25.83,main,R,0000,0000,0000,,Signor Naofumi!
+Dialogue: 0,0:18:25.83,0:18:26.96,main,R,0000,0000,0000,,Sta arrivando!
+Dialogue: 0,0:18:27.96,0:18:29.04,main,Pope,0000,0000,0000,,Brionac!
+Dialogue: 0,0:18:40.90,0:18:42.35,main,N,0000,0000,0000,,Siete tutti uguali.
+Dialogue: 0,0:18:44.14,0:18:47.56,main,N,0000,0000,0000,,Ai miei occhi, sia voi che il Papa\Nsiete fatti della stessa pasta.
+Dialogue: 0,0:18:47.85,0:18:51.52,main,N,0000,0000,0000,,Ingannate e sfruttate le persone\Nper il vostro tornaconto.
+Dialogue: 0,0:18:51.52,0:18:53.43,main,N,0000,0000,0000,,Usate i vostri poteri in nome della giustizia,
+Dialogue: 0,0:18:53.43,0:18:56.03,main,N,0000,0000,0000,,senza badare minimamente alle conseguenze.
+Dialogue: 0,0:18:56.03,0:18:57.95,main,N,0000,0000,0000,,E per voi non c'è niente di male in questo!
+Dialogue: 0,0:18:58.45,0:18:59.99,main,N,0000,0000,0000,,Ma la cosa peggiore...
+Dialogue: 0,0:19:00.84,0:19:03.66,main,N,0000,0000,0000,,è che avete cercato di portarmi via ciò a cui tengo.
+Dialogue: 0,0:19:04.21,0:19:05.95,main,N,0000,0000,0000,,Voi siete spazzatura!
+Dialogue: 0,0:19:17.01,0:19:19.43,flashback,Fit,0000,0000,0000,,Gli Eroi non possono\N assolutamente litigare tra loro.
+Dialogue: 0,0:19:20.50,0:19:21.95,flashback,N,0000,0000,0000,,Mi toccherà rimboccarmi le maniche.
+Dialogue: 0,0:19:21.95,0:19:23.64,flashback,N,0000,0000,0000,,Non nutrire grandi speranze, però.
+Dialogue: 0,0:19:33.83,0:19:36.36,main,Fit,0000,0000,0000,,Ti prego, Eroe dello Scudo...
+Dialogue: 0,0:19:38.58,0:19:39.45,main,N,0000,0000,0000,,Tuttavia...
+Dialogue: 0,0:19:40.99,0:19:44.16,main,N,0000,0000,0000,,collaborerò con voi finché non riusciremo\Na sconfiggere quel tizio e a sopravvivere.
+Dialogue: 0,0:19:44.16,0:19:45.40,main,Ren,0000,0000,0000,,Naofumi...
+Dialogue: 0,0:19:45.40,0:19:46.87,main,N,0000,0000,0000,,Non fatevi un'idea sbagliata.
+Dialogue: 0,0:19:46.87,0:19:48.33,main,N,0000,0000,0000,,Non significa che vi ho perdonati.
+Dialogue: 0,0:19:48.33,0:19:49.20,main,N,0000,0000,0000,,È solo che...
+Dialogue: 0,0:19:50.04,0:19:52.25,main,N,0000,0000,0000,,ho fatto una promessa a Fitoria.
+Dialogue: 0,0:19:54.88,0:19:58.30,main,Its,0000,0000,0000,,Infine i quattro Eroi faranno fronte comune, eh?
+Dialogue: 0,0:19:58.30,0:19:59.35,main,Ren,0000,0000,0000,,Già.
+Dialogue: 0,0:19:59.35,0:20:02.01,main,Mot,0000,0000,0000,,Vedete di non intralciarmi, d'accordo?
+Dialogue: 0,0:20:02.01,0:20:03.09,main,Ren,0000,0000,0000,,Vale anche per te.
+Dialogue: 0,0:20:05.89,0:20:07.89,main,N,0000,0000,0000,,È solo finché questa battaglia non sarà finita.
+Dialogue: 0,0:20:08.39,0:20:10.61,main,R,0000,0000,0000,,Va bene. Penso sia la cosa migliore.
+Dialogue: 0,0:20:10.98,0:20:15.31,main,Mel,0000,0000,0000,,Per prima cosa dobbiamo occuparci del Papa,\Ncosì da sopravvivere e incontrare mia madre.
+Dialogue: 0,0:20:15.31,0:20:17.61,main,F,0000,0000,0000,,Ce la metterò tutta!
+Dialogue: 0,0:20:20.35,0:20:22.91,main,Mot,0000,0000,0000,,Ragazze, ho bisogno del vostro aiuto.
+Dialogue: 0,0:20:22.91,0:20:23.78,overlap,Adv,0000,0000,0000,,D'accordo!
+Dialogue: 0,0:20:22.91,0:20:25.07,main,Myne,0000,0000,0000,,Certamente, nobile Motoyasu.
+Dialogue: 0,0:20:25.37,0:20:26.28,main,Ren,0000,0000,0000,,Andiamo.
+Dialogue: 0,0:20:26.85,0:20:29.54,main,Its,0000,0000,0000,,Mostriamo loro la forza di noi Eroi.
+Dialogue: 0,0:20:30.15,0:20:32.92,main,N,0000,0000,0000,,Raphtalia, Filo, Melty! Andiamo!
+Dialogue: 0,0:20:32.92,0:20:33.92,main,All,0000,0000,0000,,Sì!
+Dialogue: 0,0:20:38.59,0:20:41.30,main,Pope,0000,0000,0000,,Avete unito le forze con il Diavolo dello Scudo...
+Dialogue: 0,0:20:41.30,0:20:44.43,main,Pope,0000,0000,0000,,Una folle azione degna di un manipolo di falsi Eroi.
+Dialogue: 0,0:20:44.43,0:20:47.76,main,Pope,0000,0000,0000,,Sembra che non mi sia rimasta\Naltra scelta che purificarvi.
+Dialogue: 0,0:20:47.76,0:20:50.13,main,Pope,0000,0000,0000,,Così che di voi non rimanga traccia.
+Dialogue: 0,0:20:50.47,0:20:54.62,main,B,0000,0000,0000,,Signore Onnipotente, fonte di ogni potere,\Nrispondi alle nostre preghiere.
+Dialogue: 0,0:20:54.62,0:20:56.77,main,B,0000,0000,0000,,Decifra ancora una volta le leggi del Verbo,
+Dialogue: 0,0:20:56.77,0:21:01.11,main,B,0000,0000,0000,,concedici un miracolo\Ne proteggi coloro su cui è discesa la Tua benedizione.
+Dialogue: 0,0:21:01.11,0:21:04.32,main,Pope,0000,0000,0000,,Incantesimo difensivo combinato di alto livello...
+Dialogue: 0,0:21:04.78,0:21:06.61,main,Pope,0000,0000,0000,,Cattedrale!
+Dialogue: 0,0:21:39.98,0:21:43.19,main,Pope,0000,0000,0000,,Benvenuti nella mia cattedrale!
+Dialogue: 0,0:21:43.72,0:21:47.90,main,Pope,0000,0000,0000,,Questa sarà la vostra ultima dimora!
+Dialogue: 0,0:21:49.79,0:21:52.25,main,Mot,0000,0000,0000,,U-Ultima dimora?
+Dialogue: 0,0:23:36.31,0:23:40.05,NextEp,Title,0000,0000,0000,,{\fad(375,1)}Battaglia decisiva tra bene e male
+

@@ -1,0 +1,413 @@
+[Script Info]
+ScaledBorderAndShadow: yes
+Title: Italiano
+Original Script: cr_it  [http://www.crunchyroll.com/user/cr_it]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Main_Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,1
+Style: Main_Overlap,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H006C6C6C,&H006C6C6C,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Italics_Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00730200,&H00730200,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Flashback_Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00730200,&H00730200,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,1
+Style: Flashback_Overlap,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00BC8200,&H00BC8200,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00730200,&H00730200,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Narrator,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H001C187B,&H001C187B,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Narrator_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H001C187B,&H001C187B,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: Narrator_Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H001C187B,&H001C187B,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,1
+Style: sign,Arial,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,0010,0010,0012,1
+Style: TitoloFrieren,Georgia,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,0010,0010,0015,0
+Style: CartelliFrieren,Times New Roman,15,&H00FFFFFF,&H000000FF,&H00618FB2,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0010,0010,0012,1
+Style: EpisodioFrieren,Times New Roman,18,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,1,0010,0010,0012,1
+Style: ProxEpFrieren,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0010,0010,0012,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:06.61,0:00:09.82,Main,Fern,0000,0000,0000,,Allora questi sono i segni\Ndel vostro allenamento.
+Dialogue: 0,0:00:33.26,0:00:37.23,TitoloFrieren,Cartello,0000,0000,0000,,{\fad(0,2731)\q2\pos(323,267)\fsp5}Oltre la fine del viaggio
+Dialogue: 0,0:00:34.47,0:00:40.19,TitoloFrieren,Cartello,0000,0000,0000,,{\fad(2950,394)\q2\pos(323,267)\fsp5\c&HE2CB80&}Oltre la fine del viaggio
+Dialogue: 0,0:00:39.77,0:00:42.23,TitoloFrieren,Cartello,0000,0000,0000,,{\fad(402,473)\q2\pos(323,267)\fsp5\c&HBF8B39&}O{\c&HC18E3A&}l{\c&HC3913C&}t{\c&HC5943D&}r{\c&HC7973F&}e{\c&HC99A40&} {\c&HCB9D42&}l{\c&HCCA043&}a{\c&HCEA344&} {\c&HD0A646&}f{\c&HD2A947&}i{\c&HD4AC49&}n{\c&HD6AF4A&}e{\c&HD8B14B&} {\c&HDAB44D&}d{\c&HDCB74E&}e{\c&HDEBA50&}l{\c&HE0BD51&} {\c&HE2C053&}v{\c&HE3C354&}i{\c&HE5C655&}a{\c&HE7C957&}g{\c&HE9CC58&}g{\c&HEBCF5A&}i{\c&HEDD25B&}o
+Dialogue: 0,0:01:42.99,0:01:46.00,EpisodioFrieren,Cartello,0000,0000,0000,,{\fscx100\pos(438,288)}Episodio 6\NL'eroe del villaggio
+Dialogue: 0,0:01:53.88,0:01:56.38,Main,Fern,0000,0000,0000,,Volete evitare di combattere contro il drago, no?
+Dialogue: 0,0:01:57.14,0:01:59.56,Main,Fern,0000,0000,0000,,Allora perché continuate ad addestrarvi?
+Dialogue: 0,0:02:01.11,0:02:03.22,Main,Stark,0000,0000,0000,,Quando sono arrivato al villaggio,
+Dialogue: 0,0:02:03.22,0:02:05.51,Main,Stark,0000,0000,0000,,la gente aveva un'espressione mogia
+Dialogue: 0,0:02:05.51,0:02:07.51,Main,Stark,0000,0000,0000,,e viveva terrorizzata dal drago.
+Dialogue: 0,0:02:08.52,0:02:10.16,Main,Stark,0000,0000,0000,,Quella stessa gente, adesso,
+Dialogue: 0,0:02:10.60,0:02:13.18,Main,Stark,0000,0000,0000,,riesce a ridere e divertirsi.
+Dialogue: 0,0:02:13.91,0:02:17.28,Main,Stark,0000,0000,0000,,Dicono che il villaggio è al sicuro,\Nadesso che c'è il signor Stark.
+Dialogue: 0,0:02:18.24,0:02:20.33,Main,Stark,0000,0000,0000,,Però io non ho fatto nulla.
+Dialogue: 0,0:02:21.37,0:02:23.76,Main,Stark,0000,0000,0000,,Non vengono più attaccati
+Dialogue: 0,0:02:23.76,0:02:25.66,Main,Stark,0000,0000,0000,,solo per un capriccio del drago.
+Dialogue: 0,0:02:31.28,0:02:33.18,Main,Fern,0000,0000,0000,,Se il drago attaccasse,
+Dialogue: 0,0:02:33.59,0:02:35.79,Main,Fern,0000,0000,0000,,voi combattereste?
+Dialogue: 0,0:02:36.14,0:02:37.77,Main,Stark,0000,0000,0000,,Non voglio morire.
+Dialogue: 0,0:02:38.09,0:02:39.12,Main,Stark,0000,0000,0000,,Però...
+Dialogue: 0,0:02:39.62,0:02:41.63,Main,Stark,0000,0000,0000,,Per la gente del villaggio
+Dialogue: 0,0:02:42.08,0:02:43.79,Main,Stark,0000,0000,0000,,io sono un eroe.
+Dialogue: 0,0:02:44.79,0:02:47.11,Main,Stark,0000,0000,0000,,Stark, l'eroe del villaggio.
+Dialogue: 0,0:02:47.90,0:02:49.94,Main,Stark,0000,0000,0000,,Devo proteggerli.
+Dialogue: 0,0:02:52.26,0:02:53.98,Main,Stark,0000,0000,0000,,Beh, anche se la verità
+Dialogue: 0,0:02:54.54,0:02:56.76,Main,Stark,0000,0000,0000,,è che potrei darmela a gambe.
+Dialogue: 0,0:03:00.23,0:03:01.78,Main,Stark,0000,0000,0000,,La cicatrice che ho in fronte
+Dialogue: 0,0:03:02.15,0:03:04.37,Main,Stark,0000,0000,0000,,non me l'ha lasciata un mostro,
+Dialogue: 0,0:03:04.37,0:03:06.80,Main,Stark,0000,0000,0000,,ma il mio maestro durante un litigio.
+Dialogue: 0,0:03:11.41,0:03:14.46,Main,Stark,0000,0000,0000,,Quella fu la prima volta che mi picchiò.
+Dialogue: 0,0:03:16.32,0:03:18.44,Main,Stark,0000,0000,0000,,Immagino di averlo deluso.
+Dialogue: 0,0:03:19.66,0:03:20.47,Main,Stark,0000,0000,0000,,Alla fine,
+Dialogue: 0,0:03:21.24,0:03:24.46,Main,Stark,0000,0000,0000,,non mi ha mai fatto nemmeno un complimento.
+Dialogue: 0,0:03:32.48,0:03:33.50,Main,Stark,0000,0000,0000,,Che c'è?
+Dialogue: 0,0:03:35.06,0:03:36.48,Main,Fern,0000,0000,0000,,Signor Stark...
+Dialogue: 0,0:03:37.31,0:03:38.90,Main,Fern,0000,0000,0000,,Non credo che scappereste.
+Dialogue: 0,0:03:41.38,0:03:43.07,Main,Stark,0000,0000,0000,,Che ne sai tu di me?
+Dialogue: 0,0:03:43.07,0:03:44.97,Main,Fern,0000,0000,0000,,Assolutamente nulla,
+Dialogue: 0,0:03:45.51,0:03:47.95,Main,Fern,0000,0000,0000,,ma ricordo di quando ho avuto paura io.
+Dialogue: 0,0:03:47.95,0:03:49.58,Main,Stark,0000,0000,0000,,Di quando hai avuto paura?
+Dialogue: 0,0:03:51.33,0:03:53.70,Main,Fern,0000,0000,0000,,Fu la prima volta che combattei contro un mostro.
+Dialogue: 0,0:03:55.43,0:03:59.39,Main,Fern,0000,0000,0000,,Fino ad allora, mi ero addestrata a fondo.
+Dialogue: 0,0:03:59.97,0:04:02.91,Main,Fern,0000,0000,0000,,Però le mie gambe si paralizzarono dalla paura
+Dialogue: 0,0:04:03.75,0:04:05.47,Main,Fern,0000,0000,0000,,e alla fine, fuggii.
+Dialogue: 0,0:04:07.47,0:04:09.39,Main,Fern,0000,0000,0000,,Il mostro non la smetteva di inseguirmi,
+Dialogue: 0,0:04:09.88,0:04:12.36,Main,Fern,0000,0000,0000,,ma per qualche motivo\Nla somma Frieren non intervenne.
+Dialogue: 0,0:04:12.36,0:04:15.55,Main,Stark,0000,0000,0000,,Ah, anche il mio maestro faceva così.
+Dialogue: 0,0:04:15.55,0:04:17.34,Main,Fern,0000,0000,0000,,Alla fine mi raggiunse e,
+Dialogue: 0,0:04:18.12,0:04:19.71,Main,Fern,0000,0000,0000,,quando trovai la determinazione,
+Dialogue: 0,0:04:20.80,0:04:22.07,Main,Fern,0000,0000,0000,,il mio corpo si mosse da solo.
+Dialogue: 0,0:04:26.82,0:04:29.99,Main,Fern,0000,0000,0000,,La determinazione era tutto ciò che mi mancava.
+Dialogue: 0,0:04:30.72,0:04:34.38,Main,Fern,0000,0000,0000,,Tutta l'esperienza accumulata\Ndà senza dubbio i suoi frutti.
+Dialogue: 0,0:04:35.42,0:04:38.49,Main,Fern,0000,0000,0000,,Voi potrete anche essere un inguaribile codardo,
+Dialogue: 0,0:04:38.88,0:04:41.37,Main,Fern,0000,0000,0000,,ma la determinazione di proteggere il villaggio
+Dialogue: 0,0:04:41.37,0:04:42.59,Main,Fern,0000,0000,0000,,sono convinta
+Dialogue: 0,0:04:42.59,0:04:44.13,Main,Fern,0000,0000,0000,,che la abbiate davvero.
+Dialogue: 0,0:04:52.76,0:04:55.18,Main,Stark,0000,0000,0000,,Determinazione... già.
+Dialogue: 0,0:05:02.30,0:05:03.61,Main,Frieren,0000,0000,0000,,Com'è andata?
+Dialogue: 0,0:05:05.30,0:05:06.82,Main,Fern,0000,0000,0000,,Non lo so.
+Dialogue: 0,0:05:07.50,0:05:08.94,Main,Fern,0000,0000,0000,,Non lo so, però...
+Dialogue: 0,0:05:11.19,0:05:13.31,Main,Fern,0000,0000,0000,,sono certa che andrà tutto bene.
+Dialogue: 0,0:05:23.47,0:05:24.68,Main,Fern,0000,0000,0000,,Non c'è.
+Dialogue: 0,0:05:24.68,0:05:25.90,Main,Frieren,0000,0000,0000,,Sarà scappato.
+Dialogue: 0,0:05:26.31,0:05:28.22,Main,Frieren,0000,0000,0000,,Un po' me l'aspettavo...
+Dialogue: 0,0:05:28.57,0:05:29.73,Main,Frieren,0000,0000,0000,,Vabbè.
+Dialogue: 0,0:05:29.73,0:05:32.40,Main,Frieren,0000,0000,0000,,Fern, giocheremo ad acchiapparella col drago.
+Dialogue: 0,0:05:36.83,0:05:37.88,Main,Stark,0000,0000,0000,,Frieren.
+Dialogue: 0,0:05:40.33,0:05:42.63,Main,Stark,0000,0000,0000,,Basta che lo distragga per 30 secondi, vero?
+Dialogue: 0,0:05:44.00,0:05:45.49,Main,Frieren,0000,0000,0000,,Sei in ritardo.
+Dialogue: 0,0:05:46.29,0:05:48.30,Main,Stark,0000,0000,0000,,Mi prometti una cosa?
+Dialogue: 0,0:05:48.66,0:05:50.79,Main,Stark,0000,0000,0000,,Se dovessi lasciarci la pelle,
+Dialogue: 0,0:05:50.79,0:05:53.02,Main,Stark,0000,0000,0000,,assicurati di abbattere il drago.
+Dialogue: 0,0:05:53.80,0:05:55.19,Main,Frieren,0000,0000,0000,,Va bene.
+Dialogue: 0,0:05:55.19,0:05:56.21,Main,Frieren,0000,0000,0000,,Te lo prometto.
+Dialogue: 0,0:05:56.91,0:05:57.92,Main,Frieren,0000,0000,0000,,Però...
+Dialogue: 0,0:05:57.92,0:06:00.75,Main,Frieren,0000,0000,0000,,Perché ti spingi a tanto\Nper la gente del villaggio?
+Dialogue: 0,0:06:03.61,0:06:04.60,Main,Frieren,0000,0000,0000,,Cosa c'è?
+Dialogue: 0,0:06:04.60,0:06:05.44,Main,Stark,0000,0000,0000,,No, beh...
+Dialogue: 0,0:06:05.82,0:06:07.72,Main,Stark,0000,0000,0000,,La trovo una domanda strana.
+Dialogue: 0,0:06:08.64,0:06:11.17,Main,Stark,0000,0000,0000,,Ho trascorso tre anni in questo villaggio.
+Dialogue: 0,0:06:13.96,0:06:15.00,Main,Frieren,0000,0000,0000,,È poco tempo.
+Dialogue: 0,0:06:15.00,0:06:16.10,Main,Stark,0000,0000,0000,,No, è tantissimo.
+Dialogue: 0,0:06:20.19,0:06:21.40,Main,Stark,0000,0000,0000,,Va bene.
+Dialogue: 0,0:06:21.40,0:06:23.20,Main,Stark,0000,0000,0000,,Allora, io vado.
+Dialogue: 0,0:06:23.83,0:06:25.51,Main,Fern,0000,0000,0000,,Vi tremano le mani.
+Dialogue: 0,0:06:25.51,0:06:27.78,Main,Stark,0000,0000,0000,,E ci credo, mi fa paura.
+Dialogue: 0,0:06:29.70,0:06:31.49,Main,Stark,0000,0000,0000,,Non c'è niente da ridere!
+Dialogue: 0,0:06:32.15,0:06:33.87,Main,Frieren,0000,0000,0000,,Sei come Eisen.
+Dialogue: 0,0:06:34.51,0:06:35.87,Main,Stark,0000,0000,0000,,Come il maestro?
+Dialogue: 0,0:06:37.04,0:06:39.19,Flashback,Himmel,0000,0000,0000,,Sarà un avversario ostico.
+Dialogue: 0,0:06:39.93,0:06:42.43,Flashback,Frieren,0000,0000,0000,,Eisen... Ti tremano le mani.
+Dialogue: 0,0:06:42.43,0:06:43.44,Flashback,Frieren,0000,0000,0000,,Hai paura?
+Dialogue: 0,0:06:44.43,0:06:45.38,Flashback,Eisen,0000,0000,0000,,Certo.
+Dialogue: 0,0:06:45.93,0:06:47.78,Flashback,Frieren,0000,0000,0000,,Non ti fai problemi ad ammetterlo.
+Dialogue: 0,0:06:48.60,0:06:51.93,Flashback,Eisen,0000,0000,0000,,Non c'è nulla di male nell'essere spaventati.
+Dialogue: 0,0:06:52.62,0:06:54.74,Flashback,Eisen,0000,0000,0000,,È proprio grazie alla paura
+Dialogue: 0,0:06:54.74,0:06:57.51,Flashback,Eisen,0000,0000,0000,,che sono arrivato fin qui.
+Dialogue: 0,0:07:00.72,0:07:02.91,Main,Frieren,0000,0000,0000,,Anche il modo in cui tremate è lo stesso.
+Dialogue: 0,0:07:08.47,0:07:09.62,Italics,Stark,0000,0000,0000,,Capisco...
+Dialogue: 0,0:07:14.09,0:07:15.33,Italics,Stark,0000,0000,0000,,Anche il maestro...
+Dialogue: 0,0:07:16.80,0:07:18.35,Italics,Stark,0000,0000,0000,,ha avuto paura.
+Dialogue: 0,0:07:19.34,0:07:20.85,Italics,Stark,0000,0000,0000,,La determinazione...
+Dialogue: 0,0:07:21.66,0:07:23.17,Italics,Stark,0000,0000,0000,,è tutto ciò che mi mancava.
+Dialogue: 0,0:07:27.13,0:07:28.98,Main,Frieren,0000,0000,0000,,Gli si è parato davanti.
+Dialogue: 0,0:07:30.24,0:07:31.88,Main,Fern,0000,0000,0000,,Eppure il drago non lo attacca.
+Dialogue: 0,0:07:33.03,0:07:34.64,Main,Frieren,0000,0000,0000,,Lo sta studiando.
+Dialogue: 0,0:07:35.82,0:07:37.51,Main,Frieren,0000,0000,0000,,Allora è come pensavo.
+Dialogue: 0,0:07:45.47,0:07:48.40,Main,Frieren,0000,0000,0000,,Ci credo che il villaggio non veniva attaccato.
+Dialogue: 0,0:07:49.19,0:07:51.33,Main,Frieren,0000,0000,0000,,I draghi sono creature intelligenti.
+Dialogue: 0,0:07:51.91,0:07:55.64,Main,Frieren,0000,0000,0000,,Non sono così stupidi\Nda provocare qualcuno più forte di loro.
+Dialogue: 0,0:07:57.64,0:08:00.16,Main,Frieren,0000,0000,0000,,Eisen non ha colpito Stark
+Dialogue: 0,0:08:00.83,0:08:02.92,Main,Frieren,0000,0000,0000,,perché era debole
+Dialogue: 0,0:08:03.60,0:08:05.60,Main,Frieren,0000,0000,0000,,o perché l'aveva deluso.
+Dialogue: 0,0:08:10.83,0:08:13.88,Flashback,Eisen,0000,0000,0000,,Ci siamo separati in seguito a un litigio.
+Dialogue: 0,0:08:14.32,0:08:15.76,Flashback,Frieren,0000,0000,0000,,L'hai picchiato?
+Dialogue: 0,0:08:18.56,0:08:20.17,Flashback,Eisen,0000,0000,0000,,È stato un riflesso.
+Dialogue: 0,0:08:20.55,0:08:22.28,Flashback,Eisen,0000,0000,0000,,Il mio corpo si è mosso da solo.
+Dialogue: 0,0:08:22.92,0:08:25.77,Flashback,Eisen,0000,0000,0000,,Mi sono comportato in modo meschino.
+Dialogue: 0,0:08:27.30,0:08:28.67,Flashback,Eisen,0000,0000,0000,,Ho avuto paura.
+Dialogue: 0,0:08:30.00,0:08:33.30,Flashback,Eisen,0000,0000,0000,,Ho avuto paura, Frieren.
+Dialogue: 0,0:08:34.77,0:08:37.16,Flashback,Eisen,0000,0000,0000,,Mi sono reso conto che è straordinario.
+Dialogue: 0,0:08:38.04,0:08:39.66,Flashback,Eisen,0000,0000,0000,,Il mio apprendista...
+Dialogue: 0,0:08:41.34,0:08:43.62,Flashback,Eisen,0000,0000,0000,,diventerà un guerriero formidabile.
+Dialogue: 0,0:09:17.20,0:09:18.23,Main,Stark,0000,0000,0000,,Adesso!
+Dialogue: 0,0:09:18.23,0:09:19.45,Main,Stark,0000,0000,0000,,Colpiscilo!
+Dialogue: 0,0:09:23.12,0:09:25.61,Main,Stark,0000,0000,0000,,Ehi! Perché non attacchi?!
+Dialogue: 0,0:09:25.61,0:09:27.58,Main,Stark,0000,0000,0000,,Ho fatto quel che mi hai chiesto!
+Dialogue: 0,0:09:27.97,0:09:29.66,Main,Stark,0000,0000,0000,,Dovrei combatterlo da solo?
+Dialogue: 0,0:09:29.66,0:09:31.84,Main,Stark,0000,0000,0000,,Non prendermi per il culo, vecchiaccia!
+Dialogue: 0,0:09:32.17,0:09:34.63,Main_Top,Stark,0000,0000,0000,,Sei come il mio maestro!
+Dialogue: 0,0:09:33.19,0:09:34.63,Main,Frieren,0000,0000,0000,,È già morto.
+Dialogue: 0,0:09:37.50,0:09:39.05,Main,Frieren,0000,0000,0000,,Mi ha chiamata vecchiaccia...
+Dialogue: 0,0:09:40.08,0:09:41.89,Italics,Fern,0000,0000,0000,,Il signor Stark se la vedrà brutta.
+Dialogue: 0,0:09:45.29,0:09:46.48,Italics,Stark,0000,0000,0000,,Io...
+Dialogue: 0,0:09:47.53,0:09:49.15,Italics,Stark,0000,0000,0000,,l'ho ucciso?
+Dialogue: 0,0:09:50.30,0:09:51.94,Italics,Stark,0000,0000,0000,,Ho sconfitto il drago...
+Dialogue: 0,0:09:52.98,0:09:54.60,Italics,Stark,0000,0000,0000,,da solo.
+Dialogue: 0,0:09:56.41,0:09:57.56,Main,Frieren,0000,0000,0000,,Stark.
+Dialogue: 0,0:09:58.91,0:10:00.07,Main,Frieren,0000,0000,0000,,Sei stato bravo.
+Dialogue: 0,0:10:00.41,0:10:01.97,Main,Frieren,0000,0000,0000,,Molto più di quanto pensassi.
+Dialogue: 0,0:10:02.35,0:10:03.38,Main,Frieren,0000,0000,0000,,I miei complimenti.
+Dialogue: 0,0:10:06.23,0:10:07.90,Main,Frieren,0000,0000,0000,,Una montagna di tesori!
+Dialogue: 0,0:10:09.08,0:10:11.29,Main,Fern,0000,0000,0000,,Non potete prendere tutto.
+Dialogue: 0,0:10:16.54,0:10:18.28,Main,Fern,0000,0000,0000,,Limitatevi a tre oggetti.
+Dialogue: 0,0:10:22.23,0:10:24.31,Main,Stark,0000,0000,0000,,È tutta robaccia.
+Dialogue: 0,0:10:24.69,0:10:26.90,Main,Stark,0000,0000,0000,,Perché ti interessa così tanto?
+Dialogue: 0,0:10:26.90,0:10:28.44,Main,Frieren,0000,0000,0000,,È una montagna di tesori.
+Dialogue: 0,0:10:29.23,0:10:31.46,Main,Stark,0000,0000,0000,,Il mio maestro ha detto che a causa tua
+Dialogue: 0,0:10:31.46,0:10:35.23,Main,Stark,0000,0000,0000,,il viaggio della compagnia dell'eroe\Nè stato insensato.
+Dialogue: 0,0:10:35.60,0:10:36.57,Main,Frieren,0000,0000,0000,,Ah, sì?
+Dialogue: 0,0:10:36.94,0:10:38.25,Main,Stark,0000,0000,0000,,Insensato...
+Dialogue: 0,0:10:38.88,0:10:41.22,Main,Stark,0000,0000,0000,,e molto divertente.
+Dialogue: 0,0:10:45.44,0:10:48.85,Flashback,Heiter,0000,0000,0000,,Wow! Sta uscendo davvero della granita!
+Dialogue: 0,0:10:49.67,0:10:51.79,Flashback,Frieren,0000,0000,0000,,Ve lo dicevo che valeva la pena di esplorare.
+Dialogue: 0,0:10:51.79,0:10:54.88,Flashback,Heiter,0000,0000,0000,,Per giunta è quella soffice, non quella granulosa!
+Dialogue: 0,0:10:54.88,0:10:56.05,Flashback,Frieren,0000,0000,0000,,Hai ragione.
+Dialogue: 0,0:10:56.05,0:10:57.66,Flashback,Eisen,0000,0000,0000,,Che stupidaggine.
+Dialogue: 0,0:10:57.66,0:11:00.06,Flashback,Eisen,0000,0000,0000,,Perché perdiamo tempo per cose del genere?
+Dialogue: 0,0:11:00.06,0:11:01.90,Flashback,Himmel,0000,0000,0000,,Non vedo il problema.
+Dialogue: 0,0:11:01.90,0:11:04.43,Flashback,Himmel,0000,0000,0000,,Il nostro viaggio è appena cominciato.
+Dialogue: 0,0:11:05.09,0:11:08.60,Flashback,Eisen,0000,0000,0000,,Anche l'eroe delle province meridionali,\Nconsiderato il più forte dell'umanità,
+Dialogue: 0,0:11:08.60,0:11:11.44,Flashback,Eisen,0000,0000,0000,,è stato sconfitto\Ndai Sette saggi della distruzione del Re Demone.
+Dialogue: 0,0:11:12.59,0:11:14.33,Flashback,Eisen,0000,0000,0000,,Non c'è alcuna garanzia
+Dialogue: 0,0:11:14.33,0:11:17.27,Flashback,Eisen,0000,0000,0000,,che riusciremo a tornare indietro vivi.
+Dialogue: 0,0:11:18.12,0:11:21.66,Flashback,Himmel,0000,0000,0000,,Tu preferisci che il viaggio\Nsia duro e colmo di avversità?
+Dialogue: 0,0:11:25.00,0:11:26.16,Flashback,Himmel,0000,0000,0000,,Sai, io...
+Dialogue: 0,0:11:26.52,0:11:31.00,Flashback,Himmel,0000,0000,0000,,vorrei che fosse divertente,\Ncosì da riderci su e dire che è stato insensato
+Dialogue: 0,0:11:31.00,0:11:32.91,Flashback,Himmel,0000,0000,0000,,una volta che sarà giunto al termine.
+Dialogue: 0,0:11:35.79,0:11:37.37,Flashback,Heiter,0000,0000,0000,,Guarda qua!
+Dialogue: 0,0:11:37.37,0:11:39.48,Flashback,Heiter,0000,0000,0000,,Si scioglie appena la sfioro!
+Dialogue: 0,0:11:39.48,0:11:41.39,Flashback,Frieren,0000,0000,0000,,È fatta per essere mangiata, non toccata.
+Dialogue: 0,0:11:41.39,0:11:42.30,Flashback,Eisen,0000,0000,0000,,Che stupidaggine.
+Dialogue: 0,0:11:42.30,0:11:45.22,Flashback,Heiter,0000,0000,0000,,A proposito, Frieren... E lo sciroppo?
+Dialogue: 0,0:11:45.22,0:11:47.36,Flashback,Frieren,0000,0000,0000,,Non ho una magia per produrre lo sciroppo.
+Dialogue: 0,0:11:47.36,0:11:48.23,Flashback,Himmel,0000,0000,0000,,Ma dai.
+Dialogue: 0,0:11:48.23,0:11:50.33,Flashback,Eisen,0000,0000,0000,,Tutto questo è assurdo.
+Dialogue: 0,0:12:05.02,0:12:06.14,Main,Frieren,0000,0000,0000,,Allora?
+Dialogue: 0,0:12:06.14,0:12:07.41,Main,Frieren,0000,0000,0000,,Riesci a vedermi sotto i vestiti?
+Dialogue: 0,0:12:07.76,0:12:09.20,Main,Fern,0000,0000,0000,,Sì, però...
+Dialogue: 0,0:12:09.60,0:12:12.03,Main,Fern,0000,0000,0000,,Non è una magia molto interessante.
+Dialogue: 0,0:12:12.03,0:12:15.07,Main,Frieren,0000,0000,0000,,Scusa tanto se il mio corpo non è niente di che.
+Dialogue: 0,0:12:17.91,0:12:18.86,Main,Stark,0000,0000,0000,,Che c'è?
+Dialogue: 0,0:12:19.97,0:12:20.64,Main,Fern,0000,0000,0000,,È piccolo.
+Dialogue: 0,0:12:20.64,0:12:22.47,Main,Stark,0000,0000,0000,,Non è vero!
+Dialogue: 0,0:12:23.00,0:12:24.30,Main,Frieren,0000,0000,0000,,Dunque...
+Dialogue: 0,0:12:24.30,0:12:26.51,Main,Frieren,0000,0000,0000,,Che cosa farai adesso, Stark?
+Dialogue: 0,0:12:26.84,0:12:29.47,Main,Frieren,0000,0000,0000,,Potresti anche tornare da Eisen.
+Dialogue: 0,0:12:30.22,0:12:33.00,Main,Stark,0000,0000,0000,,Il maestro ti ha detto di portarmi con te, no?
+Dialogue: 0,0:12:33.70,0:12:34.98,Main,Stark,0000,0000,0000,,E poi...
+Dialogue: 0,0:12:35.79,0:12:36.79,Main,Stark,0000,0000,0000,,Anche a me...
+Dialogue: 0,0:12:37.47,0:12:39.77,Main,Stark,0000,0000,0000,,è venuta voglia di fare un viaggio insensato.
+Dialogue: 0,0:12:44.49,0:12:49.99,CartelliFrieren,Cartello,0000,0000,0000,,{\fad(691,0)}Ventotto anni dalla morte dell'eroe Himmel\NProvince centrali\NGola di Riegel\NCittà fortificata di Waal
+Dialogue: 0,0:12:50.80,0:12:54.50,Main,Comandante,0000,0000,0000,,Nelle province settentrionali\Nl'attività dei mostri si è intensificata.
+Dialogue: 0,0:12:54.99,0:12:58.60,Main,Comandante,0000,0000,0000,,Al momento non è consentito\Nil passaggio dalla barriera.
+Dialogue: 0,0:12:59.25,0:13:02.84,Main,Fern,0000,0000,0000,,Fra quanto tempo sarà possibile attraversarla?
+Dialogue: 0,0:13:02.84,0:13:04.40,Main,Comandante,0000,0000,0000,,E chi lo sa.
+Dialogue: 0,0:13:04.40,0:13:07.25,Main,Comandante,0000,0000,0000,,Da quando ho ricevuto il mio incarico,
+Dialogue: 0,0:13:07.25,0:13:11.01,Main,Comandante,0000,0000,0000,,non è passato né un singolo mostro\Nné un solo umano.
+Dialogue: 0,0:13:12.24,0:13:13.59,Main,Soldato,0000,0000,0000,,Con permesso.
+Dialogue: 0,0:13:14.43,0:13:16.67,Main,Soldato,0000,0000,0000,,Comandante, il ciambellano la manda a chiamare.
+Dialogue: 0,0:13:17.08,0:13:18.22,Main,Comandante,0000,0000,0000,,Arrivo subito.
+Dialogue: 0,0:13:19.36,0:13:21.23,Main,Comandante,0000,0000,0000,,Mi avete capito, avventurieri?
+Dialogue: 0,0:13:21.69,0:13:25.35,Main,Comandante,0000,0000,0000,,Non causate problemi in città.
+Dialogue: 0,0:13:30.44,0:13:32.83,Main,Fern,0000,0000,0000,,È stato piuttosto brusco.
+Dialogue: 0,0:13:33.10,0:13:34.56,Main,Frieren,0000,0000,0000,,Già.
+Dialogue: 0,0:13:34.56,0:13:36.93,Main,Frieren,0000,0000,0000,,Significa che è una sentinella esemplare.
+Dialogue: 0,0:13:36.93,0:13:38.71,Main,Frieren,0000,0000,0000,,Non fa sconti agli stranieri.
+Dialogue: 0,0:13:39.11,0:13:42.11,Main,Frieren,0000,0000,0000,,È così che dev'essere un soldato\Nche protegge la città.
+Dialogue: 0,0:13:45.59,0:13:47.01,Main,Frieren,0000,0000,0000,,Ad ogni modo...
+Dialogue: 0,0:13:47.88,0:13:52.31,Main,Frieren,0000,0000,0000,,La città sembra sicura,\Nci fermeremo qui per un po'.
+Dialogue: 0,0:13:53.51,0:13:56.70,Main,Frieren,0000,0000,0000,,Potrò finalmente dedicarmi con calma\Nalle mie ricerche sulla magia.
+Dialogue: 0,0:13:56.70,0:14:00.05,Main,Frieren,0000,0000,0000,,Lascerò i bagagli alla locanda\Ne andrò nei negozi specializzati.
+Dialogue: 0,0:14:03.66,0:14:04.75,Main,Frieren,0000,0000,0000,,Cosa c'è?
+Dialogue: 0,0:14:04.75,0:14:07.90,Main,Frieren,0000,0000,0000,,La barriera è chiusa,\Nnon possiamo farci niente.
+Dialogue: 0,0:14:08.66,0:14:10.69,Main,Frieren,0000,0000,0000,,Direi che ci separiamo qui.
+Dialogue: 0,0:14:10.69,0:14:12.67,Main,Frieren,0000,0000,0000,,Vado a prenotare le stanze.
+Dialogue: 0,0:14:15.19,0:14:16.91,Main,Stark,0000,0000,0000,,Che ne dici di mangiare qualcosa?
+Dialogue: 0,0:14:18.71,0:14:20.42,Main,Stark,0000,0000,0000,,Ho capito, vado da solo.
+Dialogue: 0,0:14:21.86,0:14:22.82,Main,Stark,0000,0000,0000,,Che paura.
+Dialogue: 0,0:14:27.55,0:14:31.06,Main,Uomo A,0000,0000,0000,,Ho sentito che di recente\Nhanno bloccato anche le rotte navali.
+Dialogue: 0,0:14:31.60,0:14:35.02,Main,Uomo B,0000,0000,0000,,L'esercito del nord ha intrapreso\Nuna spedizione di sterminio,
+Dialogue: 0,0:14:35.02,0:14:38.48,Main,Uomo B,0000,0000,0000,,la barriera potrebbe non riaprire\Nprima di due anni.
+Dialogue: 0,0:14:39.48,0:14:41.35,Main,Uomo B,0000,0000,0000,,Gli affari andranno a rotoli.
+Dialogue: 0,0:14:44.43,0:14:46.36,Main,Stark,0000,0000,0000,,Che nostalgia...
+Dialogue: 0,0:14:46.78,0:14:49.11,Main,Stark,0000,0000,0000,,Il {\i1}Jumbo berry special{\i0}.
+Dialogue: 0,0:14:49.46,0:14:51.52,Main,Stark,0000,0000,0000,,La scorsa volta ero ancora un bambino
+Dialogue: 0,0:14:51.52,0:14:52.99,Main,Stark,0000,0000,0000,,e ne ho dato un po' al maestro
+Dialogue: 0,0:14:52.99,0:14:55.22,Main,Stark,0000,0000,0000,,perché non ce la facevo a mangiarlo tutto.
+Dialogue: 0,0:14:56.62,0:14:59.32,Main,Stark,0000,0000,0000,,Però... me lo ricordavo molto più grande.
+Dialogue: 0,0:14:59.68,0:15:01.09,Main,Barista,0000,0000,0000,,Questo perché
+Dialogue: 0,0:15:01.09,0:15:03.96,Main,Barista,0000,0000,0000,,ormai sei cresciuto e diventato adulto.
+Dialogue: 0,0:15:05.00,0:15:06.10,Main,Stark,0000,0000,0000,,Capisco...
+Dialogue: 0,0:15:06.87,0:15:08.97,Main,Stark,0000,0000,0000,,In effetti, sono diventato grande.
+Dialogue: 0,0:15:09.91,0:15:12.85,Main,Stark,0000,0000,0000,,Da piccolo mi sembrava tutto enorme...
+Dialogue: 0,0:15:13.46,0:15:16.11,Main,Stark,0000,0000,0000,,Anche la schiena del maestro,\Nche era così imponente,
+Dialogue: 0,0:15:16.58,0:15:19.03,Main,Stark,0000,0000,0000,,a un certo punto si è fatta molto più piccola.
+Dialogue: 0,0:15:20.27,0:15:22.98,Main,Barista,0000,0000,0000,,Mastro Eisen è invecchiato a sua volta.
+Dialogue: 0,0:15:22.98,0:15:25.40,Main,Barista,0000,0000,0000,,Devi prenderti cura di lui.
+Dialogue: 0,0:15:27.40,0:15:29.10,Main,Stark,0000,0000,0000,,Ci sto provando.
+Dialogue: 0,0:15:30.10,0:15:32.38,Main,Stark,0000,0000,0000,,Però, davvero... me lo ricordavo molto più grande.
+Dialogue: 0,0:15:32.38,0:15:35.78,Main,Barista,0000,0000,0000,,Il passare del tempo non lascia scampo...
+Dialogue: 0,0:15:40.87,0:15:42.66,Main,Stark,0000,0000,0000,,Che vuoi? Non ho fatto niente di male!
+Dialogue: 0,0:15:42.66,0:15:44.54,Main,Stark,0000,0000,0000,,L'ho pagato coi miei soldi.
+Dialogue: 0,0:15:45.22,0:15:47.65,Main,Fern,0000,0000,0000,,Mi scusi, vorrei un bicchiere di latte.
+Dialogue: 0,0:15:47.65,0:15:48.90,Main,Barista,0000,0000,0000,,Certo.
+Dialogue: 0,0:15:50.55,0:15:52.35,Main,Stark,0000,0000,0000,,Beh... Che c'è?
+Dialogue: 0,0:15:52.75,0:15:54.05,Main,Stark,0000,0000,0000,,Perché sei arrabbiata?
+Dialogue: 0,0:15:55.10,0:15:56.30,Main,Fern,0000,0000,0000,,Signor Stark.
+Dialogue: 0,0:15:56.30,0:15:58.52,Main,Stark,0000,0000,0000,,Ho capito, te ne do metà.
+Dialogue: 0,0:15:58.52,0:16:00.18,Main,Fern,0000,0000,0000,,Non è per quello.
+Dialogue: 0,0:16:00.99,0:16:04.53,Main,Fern,0000,0000,0000,,Se vi dicessi che potremmo rimanere\Nin questa città per due anni,
+Dialogue: 0,0:16:04.53,0:16:05.86,Main,Fern,0000,0000,0000,,come rispondereste?
+Dialogue: 0,0:16:05.86,0:16:06.69,Main,Stark,0000,0000,0000,,Eh?
+Dialogue: 0,0:16:06.69,0:16:07.32,Main,Stark,0000,0000,0000,,Non mi va.
+Dialogue: 0,0:16:07.32,0:16:09.89,Main,Fern,0000,0000,0000,,Esatto! Non siete d'accordo, vero?
+Dialogue: 0,0:16:09.89,0:16:10.92,Main,Stark,0000,0000,0000,,No...
+Dialogue: 0,0:16:10.92,0:16:12.20,Italics,Stark,0000,0000,0000,,Ma che vuole?
+Dialogue: 0,0:16:12.51,0:16:14.03,Main,Fern,0000,0000,0000,,Mi sento sollevata.
+Dialogue: 0,0:16:14.03,0:16:16.74,Main,Fern,0000,0000,0000,,Siete una persona normale.
+Dialogue: 0,0:16:16.74,0:16:19.70,Main,Stark,0000,0000,0000,,Senti, per caso ho fatto qualcosa di male?
+Dialogue: 0,0:16:21.51,0:16:24.33,Main,Stark,0000,0000,0000,,Un modo per oltrepassare la barriera...
+Dialogue: 0,0:16:24.80,0:16:27.20,Main,Stark,0000,0000,0000,,Va bene, ti aiuterò a trovarlo.
+Dialogue: 0,0:16:27.66,0:16:29.34,Main,Fern,0000,0000,0000,,Grazie.
+Dialogue: 0,0:16:30.01,0:16:33.34,Main,Stark,0000,0000,0000,,Non ci si può passare sopra in volo?
+Dialogue: 0,0:16:34.18,0:16:36.49,Main,Fern,0000,0000,0000,,Al confine con le province settentrionali
+Dialogue: 0,0:16:36.49,0:16:39.64,Main,Fern,0000,0000,0000,,è stata innalzata una potente barriera\Nche raggiunge quote elevatissime.
+Dialogue: 0,0:16:39.64,0:16:41.31,Main,Fern,0000,0000,0000,,Non è possibile attraversarla.
+Dialogue: 0,0:16:41.62,0:16:43.35,Main,Stark,0000,0000,0000,,Già, ha senso.
+Dialogue: 0,0:16:43.35,0:16:45.84,Main,Stark,0000,0000,0000,,Altrimenti i mostri passerebbero dal cielo.
+Dialogue: 0,0:16:46.95,0:16:50.07,Main,Stark,0000,0000,0000,,Vabbè, non c'è molta scelta,\Nandiamo alla gilda dei mercanti.
+Dialogue: 0,0:16:50.39,0:16:52.52,Main,Stark,0000,0000,0000,,Magari commerciano ancora col nord.
+Dialogue: 0,0:17:04.42,0:17:06.62,Main,Fern,0000,0000,0000,,Il commercio è stato bloccato del tutto.
+Dialogue: 0,0:17:07.19,0:17:09.96,Main,Fern,0000,0000,0000,,Se non lasciano circolare\Nnemmeno le carovane scortate,
+Dialogue: 0,0:17:09.96,0:17:12.79,Main,Fern,0000,0000,0000,,significa che la situazione a nord\Nè molto pericolosa.
+Dialogue: 0,0:17:14.01,0:17:16.77,Main,Fern,0000,0000,0000,,Forse non ci resta che aspettare\Nche le acque si calmino.
+Dialogue: 0,0:17:17.92,0:17:18.80,Main,Stark,0000,0000,0000,,No.
+Dialogue: 0,0:17:19.30,0:17:22.40,Main,Stark,0000,0000,0000,,Proviamo al mercato nero \Ne alla gilda dei banditi.
+Dialogue: 0,0:17:23.13,0:17:25.66,Main,Fern,0000,0000,0000,,Non sarà troppo pericoloso?
+Dialogue: 0,0:17:25.66,0:17:27.03,Main,Stark,0000,0000,0000,,Tranquilla.
+Dialogue: 0,0:17:27.03,0:17:30.98,Main,Stark,0000,0000,0000,,Io do l'idea di essere parecchio forte\Ne sono bravo a bluffare.
+Dialogue: 0,0:17:32.20,0:17:33.80,Main,Fern,0000,0000,0000,,In effetti, sembrate un poco di buono.
+Dialogue: 0,0:17:33.80,0:17:34.87,Main,Stark,0000,0000,0000,,Ma taci.
+Dialogue: 0,0:17:53.25,0:17:55.05,Main,Stark,0000,0000,0000,,Un buco nell'acqua dietro l'altro...
+Dialogue: 0,0:17:55.62,0:17:57.49,Main,Stark,0000,0000,0000,,Beh, era da immaginare.
+Dialogue: 0,0:17:57.49,0:17:59.63,Main,Stark,0000,0000,0000,,Dopo tutto, lo fanno per difendersi.
+Dialogue: 0,0:18:00.07,0:18:02.31,Main,Stark,0000,0000,0000,,Se non aprono i portoni, siamo bloccati qui.
+Dialogue: 0,0:18:02.60,0:18:03.61,Main,Stark,0000,0000,0000,,Bene.
+Dialogue: 0,0:18:04.10,0:18:06.85,Main,Stark,0000,0000,0000,,A questo punto, tanto vale tentare\Nal comando delle guardie.
+Dialogue: 0,0:18:09.75,0:18:10.87,Main,Stark,0000,0000,0000,,Che c'è?
+Dialogue: 0,0:18:10.87,0:18:11.84,Main,Fern,0000,0000,0000,,No, nulla...
+Dialogue: 0,0:18:12.21,0:18:15.53,Main,Fern,0000,0000,0000,,È che siete molto collaborativo.
+Dialogue: 0,0:18:15.53,0:18:17.62,Main,Stark,0000,0000,0000,,La proposta è stata tua.
+Dialogue: 0,0:18:17.97,0:18:20.07,Main,Stark,0000,0000,0000,,Non vuoi aspettare qui, no?
+Dialogue: 0,0:18:20.55,0:18:23.08,Main,Fern,0000,0000,0000,,Mi sembrate più ostinato di me.
+Dialogue: 0,0:18:25.68,0:18:26.58,Main,Stark,0000,0000,0000,,Beh...
+Dialogue: 0,0:18:27.00,0:18:28.96,Main,Stark,0000,0000,0000,,Perché non ho molto tempo.
+Dialogue: 0,0:18:29.62,0:18:31.00,Main,Fern,0000,0000,0000,,Che cosa intendete dire?
+Dialogue: 0,0:18:33.22,0:18:35.63,Main,Stark,0000,0000,0000,,C'è un bel panorama, vero?
+Dialogue: 0,0:18:35.98,0:18:37.84,Main,Stark,0000,0000,0000,,Si vedono bene le terre del nord.
+Dialogue: 0,0:18:38.78,0:18:42.24,Main,Stark,0000,0000,0000,,Quand'ero piccolo,\Nil mio maestro mi portò qui.
+Dialogue: 0,0:18:45.45,0:18:50.10,Flashback,Eisen,0000,0000,0000,,È da questa città che siamo partiti\Nper le province settentrionali.
+Dialogue: 0,0:18:50.51,0:18:52.63,Flashback,Stark bambino,0000,0000,0000,,Com'è stato il viaggio?
+Dialogue: 0,0:18:53.38,0:18:54.48,Flashback,Eisen,0000,0000,0000,,Lo vuoi sapere?
+Dialogue: 0,0:18:55.17,0:18:58.06,Flashback,Eisen,0000,0000,0000,,In quel momento, la nostra compagnia...
+Dialogue: 0,0:18:58.06,0:19:01.11,Main,Stark,0000,0000,0000,,Di solito non parlava mai di sé,
+Dialogue: 0,0:19:01.82,0:19:04.91,Main,Stark,0000,0000,0000,,ma mi raccontò con gioia\Ndell'avventura coi suoi compagni.
+Dialogue: 0,0:19:06.07,0:19:08.71,Main,Stark,0000,0000,0000,,Il viaggio durò soltanto dieci anni
+Dialogue: 0,0:19:08.71,0:19:10.88,Main,Stark,0000,0000,0000,,della sua lunga vita,
+Dialogue: 0,0:19:10.88,0:19:13.00,Main,Stark,0000,0000,0000,,ma sono i suoi ricordi più preziosi.
+Dialogue: 0,0:19:14.32,0:19:16.75,Main,Stark,0000,0000,0000,,Sono certo che per Frieren sia lo stesso.
+Dialogue: 0,0:19:18.31,0:19:19.92,Main,Fern,0000,0000,0000,,Chi lo sa...
+Dialogue: 0,0:19:20.87,0:19:24.43,Main,Stark,0000,0000,0000,,Ormai il maestro non ha più l'età per viaggiare.
+Dialogue: 0,0:19:25.68,0:19:29.18,Main,Stark,0000,0000,0000,,Però vi ha chiesto di portare me con voi.
+Dialogue: 0,0:19:30.34,0:19:31.83,Main,Stark,0000,0000,0000,,Ecco perché
+Dialogue: 0,0:19:32.36,0:19:34.31,Main,Stark,0000,0000,0000,,voglio godermi al posto suo
+Dialogue: 0,0:19:34.31,0:19:37.77,Main,Stark,0000,0000,0000,,tutte le esperienze di un viaggio insensato\Ne molto divertente,
+Dialogue: 0,0:19:37.77,0:19:40.95,Main,Stark,0000,0000,0000,,per poi potergliele raccontare\Ndalla prima all'ultima.
+Dialogue: 0,0:19:42.30,0:19:45.22,Main,Stark,0000,0000,0000,,Non ho altri modi per ripagarlo\Ndi ciò che ha fatto per me.
+Dialogue: 0,0:19:46.56,0:19:48.52,Main,Stark,0000,0000,0000,,Se me la prendessi troppo comoda,
+Dialogue: 0,0:19:48.52,0:19:50.28,Main,Stark,0000,0000,0000,,il maestro potrebbe morire.
+Dialogue: 0,0:19:53.55,0:19:54.55,Main,Fern,0000,0000,0000,,Allora
+Dialogue: 0,0:19:55.03,0:19:57.49,Main,Fern,0000,0000,0000,,non possiamo restare qui.
+Dialogue: 0,0:19:58.01,0:20:02.16,Main,Stark,0000,0000,0000,,Mah, però penso che tirerà avanti\Nancora un po' di anni.
+Dialogue: 0,0:20:15.08,0:20:16.61,Main,Fern,0000,0000,0000,,Somma Frieren.
+Dialogue: 0,0:20:17.21,0:20:19.70,Main,Fern,0000,0000,0000,,Che cosa state facendo qui?
+Dialogue: 0,0:20:19.70,0:20:21.61,Main,Frieren,0000,0000,0000,,{\i1}Shh{\i0}, parla piano.
+Dialogue: 0,0:20:22.21,0:20:23.72,Main,Frieren,0000,0000,0000,,Mi stanno seguendo.
+Dialogue: 0,0:20:31.90,0:20:34.43,Main,Stark,0000,0000,0000,,C-Che diavolo hai combinato?!
+Dialogue: 0,0:20:34.43,0:20:35.76,Main,Frieren,0000,0000,0000,,Non lo so.
+Dialogue: 0,0:20:35.76,0:20:38.63,Main,Frieren,0000,0000,0000,,Stavo solo girando i vari negozi di magia...
+Dialogue: 0,0:20:40.07,0:20:40.86,Main,Stark,0000,0000,0000,,Ah.
+Dialogue: 0,0:20:42.67,0:20:44.71,Main,Comandante,0000,0000,0000,,Sono costernato!
+Dialogue: 0,0:20:44.71,0:20:47.30,Main,Comandante,0000,0000,0000,,Vi prego di perdonarmi, somma Frieren!
+Dialogue: 0,0:20:48.39,0:20:49.64,Main,Frieren,0000,0000,0000,,No, aspetta...
+Dialogue: 0,0:20:49.64,0:20:52.61,Main,Frieren,0000,0000,0000,,Ho un gran brutto presentimento.
+Dialogue: 0,0:20:53.88,0:20:57.65,Main,Ciambellano,0000,0000,0000,,Il comandante delle guardie\Nè stato scortese con voi.
+Dialogue: 0,0:20:58.14,0:21:01.98,Main,Ciambellano,0000,0000,0000,,Sono il ciambellano di questa città,\Npermettetemi di fare ammenda.
+Dialogue: 0,0:21:02.75,0:21:04.75,Main,Frieren,0000,0000,0000,,N-No, non c'è alcun problema...
+Dialogue: 0,0:21:04.75,0:21:07.32,Main,Frieren,0000,0000,0000,,Ha solo svolto il suo compito come sentinella.
+Dialogue: 0,0:21:07.32,0:21:09.48,Main,Frieren,0000,0000,0000,,Io non vado certo di fretta.
+Dialogue: 0,0:21:09.48,0:21:10.50,Main,Frieren,0000,0000,0000,,Anzi, vorrei fermarmi a—
+Dialogue: 0,0:21:10.50,0:21:14.03,Main,Ciambellano,0000,0000,0000,,Volete intraprendere\Nun nuovo viaggio al nord, dico bene?
+Dialogue: 0,0:21:15.17,0:21:17.11,Main,Ciambellano,0000,0000,0000,,Ho saputo che nelle province settentrionali
+Dialogue: 0,0:21:17.11,0:21:21.05,Main,Ciambellano,0000,0000,0000,,sono tuttora in corso degli scontri\Ncon i superstiti dell'esercito demoniaco.
+Dialogue: 0,0:21:21.44,0:21:24.23,Main,Ciambellano,0000,0000,0000,,È una situazione che desta apprensione.
+Dialogue: 0,0:21:24.23,0:21:27.93,Main,Ciambellano,0000,0000,0000,,La vostra bontà d'animo\Nè proprio quella di un eroe!
+Dialogue: 0,0:21:28.55,0:21:32.04,Main,Ciambellano,0000,0000,0000,,Sono certo che gli abitanti del nord\Nsaranno lieti del vostro arrivo.
+Dialogue: 0,0:21:32.04,0:21:35.44,Main,Ciambellano,0000,0000,0000,,Potete attraversare la barriera senza indugi.
+Dialogue: 0,0:21:48.71,0:21:51.18,Main,Fern,0000,0000,0000,,Se era così facile attraversare la barriera,
+Dialogue: 0,0:21:51.18,0:21:55.29,Main,Fern,0000,0000,0000,,perché non avete fatto leva\Nsul vostro nome sin da subito?
+Dialogue: 0,0:21:56.12,0:21:58.65,Main,Frieren,0000,0000,0000,,Non pensavo che sarebbe servito a qualcosa.
+Dialogue: 0,0:21:59.23,0:22:01.21,Main,Frieren,0000,0000,0000,,Uffa, volevo prendermela comoda...
+Dialogue: 0,0:22:01.67,0:22:05.30,Main,Frieren,0000,0000,0000,,E poi, a me non piacciono queste cose.
+Dialogue: 0,0:22:06.12,0:22:08.47,Main,Frieren,0000,0000,0000,,Queste scene mi mettono a disagio.
+Dialogue: 0,0:22:09.36,0:22:12.10,Main,Stark,0000,0000,0000,,Io sono contento di averla vista.
+Dialogue: 0,0:22:20.07,0:22:23.61,Main,Stark,0000,0000,0000,,È così che il maestro partì per il nord...
+Dialogue: 0,0:22:36.39,0:22:37.87,Main,Frieren,0000,0000,0000,,Sì.
+Dialogue: 0,0:22:40.35,0:22:43.38,Main,Frieren,0000,0000,0000,,Volevo dedicarmi alla ricerca sulla magia...
+Dialogue: 0,0:22:43.38,0:22:44.62,Main,Fern,0000,0000,0000,,Vi lamentate ancora.
+Dialogue: 0,0:22:44.62,0:22:47.55,Main,Stark,0000,0000,0000,,Dev'essere dura viaggiare con lei.
+Dialogue: 0,0:22:47.55,0:22:48.37,Main,Stark,0000,0000,0000,,O no?
+Dialogue: 0,0:22:48.37,0:22:49.15,Main,Fern,0000,0000,0000,,Già.
+Dialogue: 0,0:24:20.22,0:24:23.98,Main_Top,Bambina demone,0000,0000,0000,,Mi fa male... Mamma...
+Dialogue: 0,0:24:20.43,0:24:22.54,Main,Frieren,0000,0000,0000,,Voi umani siete proprio esagerati.
+Dialogue: 0,0:24:20.80,0:24:24.00,Main_Overlap,Granat,0000,0000,0000,,{\an8}È morto 10 anni fa combattendo contro Aura.
+Dialogue: 0,0:24:22.54,0:24:25.40,Main,Mercante,0000,0000,0000,,Questa sera c'è la Festa della liberazione.
+Dialogue: 0,0:24:23.36,0:24:26.21,Main_Overlap,Capovillaggio,0000,0000,0000,,Così facendo saremmo uguali ai demoni.
+Dialogue: 0,0:24:24.64,0:24:26.19,Main_Top,Stark,0000,0000,0000,,Noi abbiamo le parole.
+Dialogue: 0,0:24:25.40,0:24:27.65,Main,Lügner,0000,0000,0000,,Quella maga mi ha incuriosito.
+Dialogue: 0,0:24:26.21,0:24:27.65,Main_Top,Fern,0000,0000,0000,,Che strazio 'sto qua...
+Dialogue: 0,0:24:27.48,0:24:29.94,ProxEpFrieren,Cartello,0000,0000,0000,,{\fad(736,0)\move(320,125,320,127)\fs19\t(\fs18)\c&H000000&\t(0,403,\c&HFFFFFF&)}Episodio 7
+Dialogue: 0,0:24:27.48,0:24:29.94,ProxEpFrieren,Cartello,0000,0000,0000,,{\fad(736,0)\move(320,235,320,233)\fs24\t(\fs23)\c&H000000&\t(0,403,\c&HFFFFFF&)}Sembra una sorta di fiaba
+Dialogue: 0,0:24:27.65,0:24:29.90,Main,Eisen,0000,0000,0000,,Sembra una sorta di fiaba.

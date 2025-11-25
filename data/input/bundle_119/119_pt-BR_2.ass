@@ -1,0 +1,40 @@
+[Script Info]
+ScaledBorderAndShadow: yes
+Title: Português (Brasil)
+Original Script: cr_pt  [http://www.crunchyroll.com/user/cr_pt]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,1
+Style: Italics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,0
+Style: Flashback,Trebuchet MS,22,&H00FBFBFE,&H000000FF,&H005C0718,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0040,0040,0015,0
+Style: Sign,Tahoma,22,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0040,0040,0015,1
+Style: EpTitle,Times New Roman,25,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,0040,0050,0090,1
+Style: Jikai,Times New Roman,20,&H001F221F,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0000,0000,0080,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:01:30.02,0:01:35.98,Sign,SIGN,0000,0000,0000,,{\fs19\fnTimes New Roman\c&HFFFFFF&\3c&H97735E&\pos(256,62)}27 anos se passaram desde a morte do Herói Himmel.\NEstamos em Warm, uma cidade comercial nas Terras Centrais.
+Dialogue: 0,0:10:20.96,0:10:23.96,EpTitle,SIGN,0000,0000,0000,,{\fad(1,1)\fs16\b0\bord0\fnTimes New Roman\c&HFFFFFF&\pos(474,285)}Episódio 3: A magia para matar pessoas
+Dialogue: 0,0:10:23.96,0:10:29.98,Sign,SIGN,0000,0000,0000,,{\fs19\fnTimes New Roman\c&HFFFFFF&\3c&H5F7561&\pos(256,62)}27 anos se passaram desde a morte do Herói Himmel.\NEstamos na Floresta Größe, nas Terras Centrais.
+Dialogue: 0,0:24:20.44,0:24:22.48,Jikai,SIGN,0000,0000,0000,,{\fad(300,300)\pos(383,160)}{\an2\pos(70,102)}Porque\Nsenti\Npena
+Dialogue: 0,0:24:20.88,0:24:22.72,Jikai,SIGN,0000,0000,0000,,{\fad(300,300)\pos(547,29)}{\an8\pos(586,25)}Porque\Nseria...
+Dialogue: 0,0:24:21.14,0:24:23.26,Jikai,SIGN,0000,0000,0000,,{\fad(300,300)\pos(213,240)}{\fs15\pos(590,259)}Ela sempre exagerou as coisas.
+Dialogue: 0,0:24:22.44,0:24:23.74,Jikai,SIGN,0000,0000,0000,,{\fad(300,300)\pos(493,262)}{\an8\pos(586,25)}...melhor\Nassim.
+Dialogue: 0,0:24:22.94,0:24:25.38,Jikai,SIGN,0000,0000,0000,,{\fad(300,300)\pos(56,155)}{\fs16\pos(452,33)}Então, ela\Nestá mesmo\Nviva desde\Na pré-\Nhistória...
+Dialogue: 0,0:24:23.94,0:24:25.82,Jikai,SIGN,0000,0000,0000,,{\fad(300,300)\pos(393,186)}{\pos(346,232)}Acabou\Na conversa\Ndepressiva!
+Dialogue: 0,0:24:24.24,0:24:26.10,Jikai,SIGN,0000,0000,0000,,{\fad(300,300)\pos(539,252)}{\pos(498,123)}Não é muito a sua cara,\Nescrever cartas.
+Dialogue: 0,0:24:25.54,0:24:27.46,Jikai,SIGN,0000,0000,0000,,{\fad(300,300)\pos(120,235)}{\fs18\pos(286,208)}É uma\Nvelha\Nhistória.
+Dialogue: 0,0:24:27.73,0:24:29.96,EpTitle,SIGN,0000,0000,0000,,{\fad(300,1)\b0\pos(323,240)\c&HDADDDB&\3c&H000000&}Episódio 4\N\N\N\N\N\N\NA terra onde descansam as almas

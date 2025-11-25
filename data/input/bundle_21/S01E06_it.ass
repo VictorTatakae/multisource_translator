@@ -1,0 +1,403 @@
+[Script Info]
+Title: [Erai-raws] Italiano
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: main,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0015,0
+Style: top,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,0010,0010,0015,0
+Style: italics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,0,2,0010,0010,0015,0
+Style: italicstop,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,0,8,0010,0010,0015,0
+Style: flashback,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,1
+Style: flashbackitalics,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+Style: flashbacktop,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,0
+Style: flashbackitalicstop,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0015,0
+Style: overlap,Trebuchet MS,22,&H00109000,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+Style: Location,Trebuchet MS,14,&H00E6EEF4,&H000000FF,&H0030343C,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0010,0010,0065,1
+Style: NextEp,Times New Roman,20,&H00F3F4F2,&H000000FF,&H000A0A09,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0010,0010,0200,1
+Style: Logo Sigla,Verdana,34,&H002A0496,&H000000FF,&H000E075B,&H000E075B,-1,0,0,0,100,100,0,0,1,0,2,7,0372,0010,0017,1
+Style: TitoloEp,Times New Roman,16,&H00DCDFDE,&H000000FF,&H00BBBBBB,&H00000000,-1,0,0,0,100,100,0,0,1,0,1,7,0038,0010,0050,1
+Style: Messaggi,Arial,14,&H00EFF4FF,&H000000FF,&H00120F26,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,0010,0010,0229,1
+Style: Schermate,Trebuchet MS,16,&H00FFFFFD,&H000000FF,&H003033A9,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,1,0168,0010,0284,1
+Style: Eyecatch,Verdana,10,&H00290298,&H000000FF,&H00D9D5FE,&H000E075B,-1,0,0,0,100,100,0,0,1,1,0,1,0568,0000,0071,1
+Style: Cartelli,Trebuchet MS,16,&H00E1E9E5,&H000000FF,&H000C1410,&H00000000,-1,-1,0,0,100,100,0,0,1,1,0,2,0010,0010,0050,1
+Style: doppelganger,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:07.40,0:00:08.65,main,Erh,0000,0000,0000,,Benvenuti.
+Dialogue: 0,0:00:09.53,0:00:12.54,main,Erh,0000,0000,0000,,Non venire qui a vantarti\Nogni volta che compri una schiava!
+Dialogue: 0,0:00:12.54,0:00:13.82,main,N,0000,0000,0000,,Hai frainteso.
+Dialogue: 0,0:00:14.24,0:00:15.66,main,Erh,0000,0000,0000,,Certo che tu...
+Dialogue: 0,0:00:15.99,0:00:18.20,main,Erh,0000,0000,0000,,hai proprio una fissa per le ragazzine, eh?
+Dialogue: 0,0:00:18.20,0:00:19.23,main,N,0000,0000,0000,,Ma col cavolo!
+Dialogue: 0,0:00:19.23,0:00:20.76,main,F,0000,0000,0000,,Padroncino...
+Dialogue: 0,0:00:21.19,0:00:22.62,main,F,0000,0000,0000,,ho fame.
+Dialogue: 0,0:00:23.08,0:00:25.08,main,Erh,0000,0000,0000,,Ne vuoi un pezzo?
+Dialogue: 0,0:00:25.08,0:00:26.19,main,F,0000,0000,0000,,Sì!
+Dialogue: 0,0:00:26.63,0:00:28.26,main,R,0000,0000,0000,,Ehi, Filo!
+Dialogue: 0,0:00:28.26,0:00:30.55,main,Erh,0000,0000,0000,,Nessun problema, signorina.
+Dialogue: 0,0:00:30.55,0:00:32.38,main,Erh,0000,0000,0000,,Quanto vuoi che mangi questa bambina?
+Dialogue: 0,0:00:37.01,0:00:38.81,main,F,0000,0000,0000,,Buon appetito!
+Dialogue: 0,0:00:43.06,0:00:45.31,main,F,0000,0000,0000,,Non era molto buono...
+Dialogue: 0,0:01:05.12,0:01:09.38,Logo Sigla,,0000,0000,0000,,{\fad(2800,675)\c&HFEFDFF&\4c&H6E7D8C&\t(1821,2822,\c&H25029D&\4c&H122422&)}The Rising\Nof the\NShield Hero
+Dialogue: 0,0:02:20.57,0:02:24.83,TitoloEp,,0000,0000,0000,,{\fad(475,0)}0   6      {\fs20\i0}Una nuova compagna
+Dialogue: 0,0:02:22.74,0:02:24.83,main,Erh,0000,0000,0000,,Allora? Che razza di creatura è?
+Dialogue: 0,0:02:25.83,0:02:27.37,main,R,0000,0000,0000,,Secondo il mercante di schiavi
+Dialogue: 0,0:02:27.96,0:02:32.63,main,R,0000,0000,0000,,pare che tra i filolial esistano dei capibranco\Ndenominati "Re" o "Regine".
+Dialogue: 0,0:02:32.96,0:02:35.13,main,Erh,0000,0000,0000,,Ma se non sbaglio è solo una storia.
+Dialogue: 0,0:02:35.55,0:02:38.92,main,R,0000,0000,0000,,Sembra che questi "Re" e "Regine"\Nsiano molto abili nell'arte della trasformazione
+Dialogue: 0,0:02:38.92,0:02:42.30,main,R,0000,0000,0000,,e si nascondano all'interno del branco\Nmascherandosi da normali filolial.
+Dialogue: 0,0:02:43.14,0:02:46.37,main,Erh,0000,0000,0000,,E possono persino assumere aspetto umano?
+Dialogue: 0,0:02:46.37,0:02:47.77,main,Erh,0000,0000,0000,,Pazzesco...
+Dialogue: 0,0:02:48.27,0:02:52.15,main,N,0000,0000,0000,,Inoltre, pare necessitino di uno speciale \Nsigillo da mostro per essere domati.
+Dialogue: 0,0:02:53.06,0:02:54.90,main,N,0000,0000,0000,,Non avevo messo in conto questa spesa.
+Dialogue: 0,0:02:59.24,0:03:02.16,main,R,0000,0000,0000,,Durante l'applicazione del sigillo\Nne sono successe di tutti i colori...
+Dialogue: 0,0:03:02.53,0:03:04.74,main,R,0000,0000,0000,,Filo ha cercato di opporsi con tutte le sue forze.
+Dialogue: 0,0:03:07.49,0:03:10.16,main,N,0000,0000,0000,,Ed è solo di livello 19.
+Dialogue: 0,0:03:08.33,0:03:11.92,Messaggi,N,0000,0000,0000,,{\fad(300,0)\blur4\3c&HE985F5&\pos(320,210}Il sigillo da mostro è stato aggiornato
+Dialogue: 0,0:03:10.16,0:03:13.17,main,N,0000,0000,0000,,Chissà quanto diventerà forte\Nquando arriverà intorno al 70...
+Dialogue: 0,0:03:14.00,0:03:14.81,main,Erh,0000,0000,0000,,E quindi?
+Dialogue: 0,0:03:14.81,0:03:18.59,main,Erh,0000,0000,0000,,Non sei venuto qui solo per sfoggiare\Nquesta cosiddetta "Regina", vero?
+Dialogue: 0,0:03:19.13,0:03:20.67,main,N,0000,0000,0000,,Mi servono dei vestiti.
+Dialogue: 0,0:03:20.67,0:03:21.48,main,Erh,0000,0000,0000,,Vestiti?
+Dialogue: 0,0:03:21.48,0:03:25.60,main,N,0000,0000,0000,,Se li distrugge ogni volta che si trasforma,\Nfinirò sul lastrico in un attimo.
+Dialogue: 0,0:03:25.60,0:03:29.52,main,R,0000,0000,0000,,Se non sbaglio esistono abiti fatti apposta\Nper le creature in grado di trasformarsi.
+Dialogue: 0,0:03:29.52,0:03:32.65,main,Erh,0000,0000,0000,,Sono articoli speciali, io non li vendo.
+Dialogue: 0,0:03:33.06,0:03:34.50,main,Erh,0000,0000,0000,,Ti ci vuole una sarta.
+Dialogue: 0,0:03:34.50,0:03:38.38,main,Erh,0000,0000,0000,,Tuttavia, girare conciati così\Npotrebbe crearvi dei problemi.
+Dialogue: 0,0:03:38.88,0:03:40.74,main,Erh,0000,0000,0000,,Tieni, li ha lasciati qui un altro cliente.
+Dialogue: 0,0:03:42.32,0:03:44.28,main,Dre,0000,0000,0000,,Quanto è carina!
+Dialogue: 0,0:03:44.70,0:03:47.16,main,Dre,0000,0000,0000,,È di una bellezza pari a quella di un angelo!
+Dialogue: 0,0:03:47.49,0:03:51.62,main,Dre,0000,0000,0000,,Anzi, visto che ha un paio d'ali sulla schiena,\Nmagari è {\b1\i1}davvero{\b0\i0} un angelo!
+Dialogue: 0,0:03:53.21,0:03:55.79,main,F,0000,0000,0000,,Padroncino, sono carina?
+Dialogue: 0,0:03:55.79,0:03:56.84,main,N,0000,0000,0000,,Che ne so?
+Dialogue: 0,0:03:56.84,0:03:58.80,main,Dre,0000,0000,0000,,Non si fa così, paparino!
+Dialogue: 0,0:03:58.80,0:03:59.60,main,R,0000,0000,0000,,Papa—
+Dialogue: 0,0:03:59.60,0:04:04.18,main,Dre,0000,0000,0000,,Dire a una ragazza quanto è carina,\Nla aiuta a diventare ancora più bella!
+Dialogue: 0,0:04:06.39,0:04:09.17,main,F,0000,0000,0000,,Padroncino, sei il mio papà?
+Dialogue: 0,0:04:09.17,0:04:10.72,main,N,0000,0000,0000,,No, sono il tuo proprietario.
+Dialogue: 0,0:04:11.18,0:04:13.77,main,F,0000,0000,0000,,E invece la sorellona Raphtalia?
+Dialogue: 0,0:04:13.77,0:04:15.30,main,N,0000,0000,0000,,Lei è come se fosse mia figlia.
+Dialogue: 0,0:04:15.30,0:04:16.73,main,R,0000,0000,0000,,Ma non lo sono!
+Dialogue: 0,0:04:16.73,0:04:18.32,main,N,0000,0000,0000,,Lasciamo perdere questo discorso.
+Dialogue: 0,0:04:18.32,0:04:19.48,main,R,0000,0000,0000,,"Lasciamo perdere"?
+Dialogue: 0,0:04:20.36,0:04:25.11,main,N,0000,0000,0000,,Vorremmo un abito che non diventi uno straccio\Ndopo la trasformazione e che poi torni normale.
+Dialogue: 0,0:04:25.11,0:04:28.45,main,Dre,0000,0000,0000,,Capisco... dunque vi serve una cosa del genere...
+Dialogue: 0,0:04:28.45,0:04:30.95,main,Dre,0000,0000,0000,,Avete portato del filo incantato?
+Dialogue: 0,0:04:30.95,0:04:32.50,main,N,0000,0000,0000,,Cosa sarebbe?
+Dialogue: 0,0:04:32.50,0:04:37.88,main,Dre,0000,0000,0000,,Gli abiti che si trasformano insieme al proprietario\Nsono tessuti con del filo intriso del suo potere magico.
+Dialogue: 0,0:04:38.21,0:04:41.00,main,R,0000,0000,0000,,In pratica sono articoli fatti su misura, dico bene?
+Dialogue: 0,0:04:41.00,0:04:41.88,main,Dre,0000,0000,0000,,Esatto!
+Dialogue: 0,0:04:41.88,0:04:43.76,main,Dre,0000,0000,0000,,Se mi porterete del filo incantato...
+Dialogue: 0,0:04:44.18,0:04:48.85,main,Dre,0000,0000,0000,,vi preparerò l'abito più carino\Nmai concepito a questo mondo!
+Dialogue: 0,0:04:53.64,0:04:55.73,main,OldMag,0000,0000,0000,,Del filo incantato?
+Dialogue: 0,0:04:55.73,0:04:59.19,main,OldMag,0000,0000,0000,,Effettivamente potreste crearlo qui da me...
+Dialogue: 0,0:04:59.19,0:05:03.77,main,OldMag,0000,0000,0000,,Purtroppo, però, al momento non è possibile,\Nperché la mia pietra magica si è rotta.
+Dialogue: 0,0:05:03.77,0:05:05.07,main,N,0000,0000,0000,,È un oggetto costoso?
+Dialogue: 0,0:05:05.07,0:05:08.15,main,OldMag,0000,0000,0000,,Non è a buon mercato,\Nma il vero problema è la scarsa reperibilità.
+Dialogue: 0,0:05:08.15,0:05:09.70,main,R,0000,0000,0000,,Questo è un bel guaio...
+Dialogue: 0,0:05:09.70,0:05:14.20,main,OldMag,0000,0000,0000,,Chiederò un po' in giro e cercherò\Ndi procurarmela nel minor tempo possibile.
+Dialogue: 0,0:05:14.58,0:05:16.20,main,OldMag,0000,0000,0000,,Vi chiedo di pazientare un po'.
+Dialogue: 0,0:05:16.20,0:05:17.25,main,F,0000,0000,0000,,Scusa...
+Dialogue: 0,0:05:17.75,0:05:19.50,main,F,0000,0000,0000,,questa cos'è?
+Dialogue: 0,0:05:19.88,0:05:22.64,main,OldMag,0000,0000,0000,,Una sfera di cristallo,\Nserve a verificare l'affinità magica.
+Dialogue: 0,0:05:23.34,0:05:24.97,main,OldMag,0000,0000,0000,,Vediamo un po' qual è la tua.
+Dialogue: 0,0:05:25.42,0:05:27.93,italics,N,0000,0000,0000,,Ci toccherà tirare avanti così per un po', eh?
+Dialogue: 0,0:05:28.39,0:05:32.22,main,F,0000,0000,0000,,Filo è affine alla magia d'aria!
+Dialogue: 0,0:05:32.22,0:05:36.19,main,F,0000,0000,0000,,E in aria fa volare tutti i cattivoni!
+Dialogue: 0,0:05:36.19,0:05:40.52,top,F,0000,0000,0000,,Filo tira e tira il carro!
+Dialogue: 0,0:05:36.44,0:05:38.65,main,R,0000,0000,0000,,Filo sembra di buon umore, eh?
+Dialogue: 0,0:05:40.52,0:05:43.98,main,F,0000,0000,0000,,Il padroncino le dice dove andare!
+Dialogue: 0,0:05:43.98,0:05:47.32,main,F,0000,0000,0000,,Se Filo incontrerà il tizio con la lancia,
+Dialogue: 0,0:05:47.32,0:05:51.08,main,F,0000,0000,0000,,lo spedirà in cielo con un calcione potentissimo!
+Dialogue: 0,0:05:51.78,0:05:54.50,main,N,0000,0000,0000,,Ci vorrà un po'\Nprima di poterle procurare degli abiti.
+Dialogue: 0,0:05:54.50,0:05:56.71,main,N,0000,0000,0000,,Nel frattempo andremo in giro a far soldi.
+Dialogue: 0,0:05:57.50,0:06:02.42,main,R,0000,0000,0000,,Il lasciapassare commerciale \Nche ci ha dato il capo villaggio ci tornerà utile.
+Dialogue: 0,0:06:03.21,0:06:06.13,main,F,0000,0000,0000,,Padroncino, c'è qualcuno là davanti.
+Dialogue: 0,0:06:07.47,0:06:08.88,main,R,0000,0000,0000,,C'è qualche problema?
+Dialogue: 0,0:06:09.81,0:06:13.00,main,G,0000,0000,0000,,Vi prego, datemi un passaggio \Nsul vostro carro!
+Dialogue: 0,0:06:14.14,0:06:19.31,main,G,0000,0000,0000,,Devo portare il prima possibile questa medicina\Nal villaggio che si trova oltre la montagna.
+Dialogue: 0,0:06:19.73,0:06:22.73,main,N,0000,0000,0000,,Filo, quanto puoi metterci\Nal massimo della velocità?
+Dialogue: 0,0:06:22.73,0:06:23.69,main,F,0000,0000,0000,,Pochissimo.
+Dialogue: 0,0:06:23.69,0:06:26.82,main,F,0000,0000,0000,,Ma senza il carro\Nposso arrivarci anche più in fretta.
+Dialogue: 0,0:06:27.53,0:06:29.74,main,N,0000,0000,0000,,Ti ci porterò per una moneta d'argento.
+Dialogue: 0,0:06:31.16,0:06:33.87,main,G,0000,0000,0000,,Ma ho già speso tutto per la medicina...
+Dialogue: 0,0:06:34.13,0:06:37.58,main,N,0000,0000,0000,,Puoi darmi dei beni al posto del denaro,\Noppure posso farti credito.
+Dialogue: 0,0:06:37.58,0:06:39.25,main,N,0000,0000,0000,,L'importante è che non provi a fregarmi.
+Dialogue: 0,0:06:39.92,0:06:41.17,main,G,0000,0000,0000,,V-Va bene!
+Dialogue: 0,0:06:41.17,0:06:43.04,main,N,0000,0000,0000,,Raphtalia, le redini.
+Dialogue: 0,0:06:43.04,0:06:43.75,main,R,0000,0000,0000,,Eccotele.
+Dialogue: 0,0:06:45.63,0:06:46.88,main,G,0000,0000,0000,,Grazie.
+Dialogue: 0,0:06:46.88,0:06:49.68,main,N,0000,0000,0000,,Non me ne faccio nulla dei ringraziamenti,\Npensa piuttosto a pagarmi.
+Dialogue: 0,0:06:49.68,0:06:50.59,main,N,0000,0000,0000,,Andiamo, Filo!
+Dialogue: 0,0:06:50.59,0:06:52.47,main,F,0000,0000,0000,,Va bene!
+Dialogue: 0,0:07:00.27,0:07:02.52,main,G,0000,0000,0000,,Ehi, fermatevi! Dovete pagare il pedaggio!
+Dialogue: 0,0:07:05.40,0:07:06.90,main,N,0000,0000,0000,,Tornerò più tardi a riprendermelo!
+Dialogue: 0,0:07:13.87,0:07:16.74,main,G,0000,0000,0000,,Madre, ti ho portato la medicina.
+Dialogue: 0,0:07:19.12,0:07:21.08,main,N,0000,0000,0000,,Va' a far bollire dell'acqua.
+Dialogue: 0,0:07:21.08,0:07:22.96,main,N,0000,0000,0000,,Penserò io a darle la medicina.
+Dialogue: 0,0:07:22.96,0:07:23.84,main,G,0000,0000,0000,,Ma...
+Dialogue: 0,0:07:23.84,0:07:25.29,main,N,0000,0000,0000,,Non ti chiederò altri soldi.
+Dialogue: 0,0:07:31.05,0:07:32.80,Messaggi,Sign,0000,0000,0000,,{\fad(107,1)\blur4\pos(320,210)\c&HDDEDFB&}Potenziare Pozione
+Dialogue: 0,0:07:43.27,0:07:45.21,main,W,0000,0000,0000,,Oh, vi ringrazio.
+Dialogue: 0,0:07:45.21,0:07:46.27,main,G,0000,0000,0000,,Madre!
+Dialogue: 0,0:07:46.69,0:07:49.53,main,G,0000,0000,0000,,La medicina... ha già fatto effetto?
+Dialogue: 0,0:07:49.53,0:07:52.24,main,M,0000,0000,0000,,Sì, il dolore è scomparso in un istante.
+Dialogue: 0,0:07:52.24,0:07:53.91,main,M,0000,0000,0000,,Grazie.
+Dialogue: 0,0:07:56.99,0:07:57.75,main,G,0000,0000,0000,,Scusatemi...
+Dialogue: 0,0:07:58.12,0:08:00.95,main,G,0000,0000,0000,,Che razza di magia avete usato?
+Dialogue: 0,0:08:00.95,0:08:03.21,main,N,0000,0000,0000,,Non fare troppe domande.
+Dialogue: 0,0:08:03.21,0:08:04.24,main,N,0000,0000,0000,,Piuttosto...
+Dialogue: 0,0:08:04.64,0:08:05.74,main,M,0000,0000,0000,,Ah, sì.
+Dialogue: 0,0:08:05.74,0:08:07.75,main,M,0000,0000,0000,,Dovrebbero valere in tutto una moneta d'argento.
+Dialogue: 0,0:08:10.80,0:08:12.30,main,N,0000,0000,0000,,Perfetto.
+Dialogue: 0,0:08:12.30,0:08:13.47,main,N,0000,0000,0000,,Stammi bene.
+Dialogue: 0,0:08:13.47,0:08:15.68,main,G,0000,0000,0000,,Vi ringrazio davvero dal profondo del cuore!
+Dialogue: 0,0:08:16.55,0:08:19.50,italics,N,0000,0000,0000,,Non solo posso vendere merci,\Nposso anche trasportare persone.
+Dialogue: 0,0:08:19.50,0:08:22.10,italics,N,0000,0000,0000,,Fare il mercante itinerante potrebbe essere\Npiù redditizio del previsto.
+Dialogue: 0,0:08:54.01,0:08:57.47,main,G,0000,0000,0000,,Non riesco a credere di essere sul carro\Ndel Santo del Pennuto Divino!
+Dialogue: 0,0:08:57.85,0:08:59.64,main,N,0000,0000,0000,,"Santo del Pennuto Divino"?
+Dialogue: 0,0:08:59.64,0:09:01.68,main,G,0000,0000,0000,,Siete diventato piuttosto famoso da queste parti.
+Dialogue: 0,0:09:02.18,0:09:04.09,main,G,0000,0000,0000,,"Alla guida di un carro trainato da un pennuto divino,
+Dialogue: 0,0:09:04.09,0:09:08.40,main,G,0000,0000,0000,,il Santo viaggia per queste terre, curando\Nchi è afflitto da malattia con le sue speciali medicine!"
+Dialogue: 0,0:09:08.81,0:09:10.48,main,F,0000,0000,0000,,Sono una divinità?
+Dialogue: 0,0:09:10.48,0:09:15.32,main,R,0000,0000,0000,,Ehi! Il signor Naofumi ti aveva detto\Ndi non parlare di fronte agli sconosciuti!
+Dialogue: 0,0:09:16.11,0:09:17.45,main,F,0000,0000,0000,,Scusami...
+Dialogue: 0,0:09:17.45,0:09:21.18,main,G,0000,0000,0000,,Può persino parlare!\NÈ veramente un pennuto divino!
+Dialogue: 0,0:09:21.18,0:09:22.70,main,N,0000,0000,0000,,Ma quale divino e divino...
+Dialogue: 0,0:09:23.29,0:09:26.12,main,R,0000,0000,0000,,Signor Naofumi, c'è qualcuno lungo la strada.
+Dialogue: 0,0:09:28.08,0:09:31.34,main,G,0000,0000,0000,,Bene, fermi! Fermatevi!
+Dialogue: 0,0:09:32.46,0:09:34.76,main,G,0000,0000,0000,,Ci è giunta voce che\Nun certo mercante di bigiotteria
+Dialogue: 0,0:09:34.76,0:09:37.72,main,G,0000,0000,0000,,stia viaggiando su un carro\Ntrainato da uno strano uccello.
+Dialogue: 0,0:09:38.18,0:09:40.51,main,G,0000,0000,0000,,Ehi! Sappiamo che sei lì dentro!
+Dialogue: 0,0:09:41.43,0:09:43.56,italics,N,0000,0000,0000,,Ho caricato un passeggero problematico?
+Dialogue: 0,0:09:43.56,0:09:48.10,main,G,0000,0000,0000,,Se ce lo consegnerete senza fare storie,\Navrete salva almeno la vita.
+Dialogue: 0,0:09:48.10,0:09:50.94,main,N,0000,0000,0000,,Nel senso che ci porterete via tutto il resto?
+Dialogue: 0,0:09:52.15,0:09:53.82,main,G,0000,0000,0000,,Sei un tipo sveglio, ragazzo!
+Dialogue: 0,0:09:54.32,0:09:57.62,main,G,0000,0000,0000,,Per essere una semi-umana,\Nquella ragazza è proprio un bel bocconcino...
+Dialogue: 0,0:09:58.18,0:10:00.87,main,G,0000,0000,0000,,Pare che stanotte ci divertiremo.
+Dialogue: 0,0:10:01.20,0:10:04.50,main,R,0000,0000,0000,,Signor Naofumi, posso farlo a fette?
+Dialogue: 0,0:10:04.50,0:10:06.46,main,N,0000,0000,0000,,Lo faresti anche se ti dicessi di no.
+Dialogue: 0,0:10:07.33,0:10:08.37,main,F,0000,0000,0000,,Anche io!
+Dialogue: 0,0:10:08.37,0:10:10.25,main,G,0000,0000,0000,,Meglio per voi non far nulla!
+Dialogue: 0,0:10:10.25,0:10:13.96,main,G,0000,0000,0000,,Con noi c'è una guardia del corpo \Nche ha fatto il Class-Up!
+Dialogue: 0,0:10:13.96,0:10:15.76,main,G,0000,0000,0000,,Maestro, sono tutti vostri.
+Dialogue: 0,0:10:17.84,0:10:19.30,italics,N,0000,0000,0000,,"Class-Up"?
+Dialogue: 0,0:10:19.68,0:10:21.60,italics,N,0000,0000,0000,,Un altro termine sconosciuto.
+Dialogue: 0,0:10:21.60,0:10:24.85,italics,N,0000,0000,0000,,Comunque sia, si capisce chiaramente\Nche è un osso duro da affrontare.
+Dialogue: 0,0:10:25.35,0:10:28.35,main,N,0000,0000,0000,,Se solo potessi usare\Ndegli incantesimi di supporto...
+Dialogue: 0,0:10:29.19,0:10:31.73,main,R,0000,0000,0000,,Io sono la fonte del tuo potere,\Nrispondi al mio comando.
+Dialogue: 0,0:10:32.61,0:10:36.99,main,R,0000,0000,0000,,Decifra ancora una volta le leggi della natura\Ne nascondimi alla vista con una foschia.
+Dialogue: 0,0:10:37.49,0:10:38.82,main,R,0000,0000,0000,,Hide Mirage!
+Dialogue: 0,0:10:40.66,0:10:42.37,main,F,0000,0000,0000,,Fast Tornado!
+Dialogue: 0,0:10:48.33,0:10:52.03,main,G,0000,0000,0000,,Abbiamo saputo da un altro mercante\Nche assalendo il tuo passeggero
+Dialogue: 0,0:10:52.03,0:10:54.92,main,G,0000,0000,0000,,avremmo potuto mettere le mani\Nsu un sacco di bella roba!
+Dialogue: 0,0:10:55.16,0:10:57.26,main,G,0000,0000,0000,,Venduto da un mio collega, eh?
+Dialogue: 0,0:10:57.67,0:10:59.84,main,N,0000,0000,0000,,Beh? Che ne facciamo di loro?
+Dialogue: 0,0:10:59.84,0:11:03.72,main,G,0000,0000,0000,,In condizioni normali\Npotremmo affidarli alle guardie locali, ma...
+Dialogue: 0,0:11:05.60,0:11:07.57,main,G,0000,0000,0000,,Tu sei l'Eroe dello Scudo, vero?
+Dialogue: 0,0:11:08.10,0:11:11.90,main,G,0000,0000,0000,,Basta uno sguardo per capirlo,\Ndato che non hai altre armi a parte quello.
+Dialogue: 0,0:11:12.52,0:11:13.66,main,N,0000,0000,0000,,Intendete dire alle guardie
+Dialogue: 0,0:11:13.66,0:11:18.18,main,N,0000,0000,0000,,che siete dei poveri avventurieri\Ncaduti vittima del perfido Eroe dello Scudo.
+Dialogue: 0,0:11:18.18,0:11:19.32,main,N,0000,0000,0000,,Ci ho preso?
+Dialogue: 0,0:11:19.32,0:11:21.49,main,G,0000,0000,0000,,Proprio così!
+Dialogue: 0,0:11:21.49,0:11:25.08,main,G,0000,0000,0000,,Crederanno di più alle nostre parole che alle tue!
+Dialogue: 0,0:11:27.27,0:11:28.54,main,N,0000,0000,0000,,Allora non c'è altra scelta.
+Dialogue: 0,0:11:28.91,0:11:30.29,main,N,0000,0000,0000,,Mi toccherà uccidervi.
+Dialogue: 0,0:11:31.29,0:11:33.50,main,N,0000,0000,0000,,Filo, hai fame?
+Dialogue: 0,0:11:33.50,0:11:35.04,main,F,0000,0000,0000,,Certo che sì!
+Dialogue: 0,0:11:35.04,0:11:36.46,main,F,0000,0000,0000,,Pappa!
+Dialogue: 0,0:11:37.50,0:11:40.63,main,N,0000,0000,0000,,È onnivora.\NMangia tutto in un sol boccone.
+Dialogue: 0,0:11:41.05,0:11:44.53,main,G,0000,0000,0000,,Non sei il Santo del Pennuto divino?!\NVuoi davvero macchiarti di omicidio?!
+Dialogue: 0,0:11:44.53,0:11:48.52,main,N,0000,0000,0000,,Non sono un santo, inoltre è normale\Nche voglia difendere i miei interessi.
+Dialogue: 0,0:11:49.10,0:11:51.35,main,N,0000,0000,0000,,Avrete sicuramente ucciso un bel po' di persone.
+Dialogue: 0,0:11:51.65,0:11:54.36,main,N,0000,0000,0000,,Rassegnatevi al fatto che è giunta la vostra ora.
+Dialogue: 0,0:11:54.85,0:11:58.40,main,G,0000,0000,0000,,A-Aspetta, ti prego! Risparmiaci!
+Dialogue: 0,0:11:58.40,0:11:59.60,main,N,0000,0000,0000,,E sia.
+Dialogue: 0,0:11:59.60,0:12:01.62,main,N,0000,0000,0000,,Avrete salva almeno la vita.
+Dialogue: 0,0:12:02.82,0:12:04.32,main,N,0000,0000,0000,,Tuttavia...
+Dialogue: 0,0:12:04.57,0:12:10.91,Eyecatch,,0000,0000,0000,,{\fad(500,525)}The Rising\Nof the\NShield Hero
+Dialogue: 0,0:12:16.00,0:12:18.71,main,R,0000,0000,0000,,Stiamo derubando dei briganti...
+Dialogue: 0,0:12:19.17,0:12:21.88,main,R,0000,0000,0000,,Non ci rende anche peggiori dei criminali?
+Dialogue: 0,0:12:21.88,0:12:23.38,main,G,0000,0000,0000,,La situazione è diversa.
+Dialogue: 0,0:12:23.76,0:12:28.39,main,G,0000,0000,0000,,Hanno offerto al Santo del Pennuto Divino\Ntutto ciò che hanno, in cambio delle loro vite.
+Dialogue: 0,0:12:28.39,0:12:31.85,main,G,0000,0000,0000,,Considerare persino la vita come merce di scambio...
+Dialogue: 0,0:12:32.23,0:12:34.49,main,G,0000,0000,0000,,L'Eroe dello Scudo incarna in tutto e per tutto
+Dialogue: 0,0:12:34.49,0:12:38.36,main,G,0000,0000,0000,,l'infaticabile spirito commerciale\Nche ultimamente è scomparso!
+Dialogue: 0,0:12:38.75,0:12:40.94,main,R,0000,0000,0000,,A me pare una banale estorsione...
+Dialogue: 0,0:12:40.94,0:12:42.22,main,N,0000,0000,0000,,Ehi, voi due.
+Dialogue: 0,0:12:42.22,0:12:44.99,main,N,0000,0000,0000,,Fate andare di meno la bocca e di più le braccia.
+Dialogue: 0,0:12:44.99,0:12:50.20,main,N,0000,0000,0000,,Inoltre, in che modo intendi ripagarmi \Nper il disturbo che mi hai causato?
+Dialogue: 0,0:12:50.20,0:12:55.37,main,G,0000,0000,0000,,Lasciate che vi offra le mie competenze\Ne gli agganci di cui dispongo.
+Dialogue: 0,0:12:55.37,0:12:56.83,main,N,0000,0000,0000,,Competenze e agganci?
+Dialogue: 0,0:12:56.83,0:12:57.79,main,G,0000,0000,0000,,Proprio così.
+Dialogue: 0,0:12:57.79,0:13:00.80,main,G,0000,0000,0000,,Vi ho preso molto in simpatia.
+Dialogue: 0,0:13:03.30,0:13:06.05,italics,N,0000,0000,0000,,La prima cosa che ho imparato \Ndal mercante di bigiotteria
+Dialogue: 0,0:13:06.05,0:13:09.60,italics,N,0000,0000,0000,,è come lavorare i metalli preziosi\Nusando gli strumenti del mestiere.
+Dialogue: 0,0:13:10.14,0:13:13.10,italics,N,0000,0000,0000,,Dopodiché ho imparato a intagliare le gemme\Ne a infondervi della magia.
+Dialogue: 0,0:13:17.19,0:13:21.07,italics,N,0000,0000,0000,,E sono riuscito ad apprendere degli incantesimi\Ngrazie alla percezione del potere magico.
+Dialogue: 0,0:13:21.73,0:13:26.61,italics,N,0000,0000,0000,,E così ho iniziato una nuova attività,\Nquella del gioielliere.
+Dialogue: 0,0:13:27.36,0:13:30.15,italics,N,0000,0000,0000,,Poi sono stato introdotto\Nnella rete di informazioni dei mercanti,
+Dialogue: 0,0:13:30.15,0:13:32.49,italics,N,0000,0000,0000,,dove sono venuto a conoscenza\Ndelle gesta degli altri eroi.
+Dialogue: 0,0:13:33.08,0:13:36.70,italics,N,0000,0000,0000,,Sembra che Motoyasu abbia salvato dalla carestia\Nun villaggio a sud-ovest
+Dialogue: 0,0:13:36.70,0:13:38.88,italics,N,0000,0000,0000,,grazie a una leggendaria pianta.
+Dialogue: 0,0:13:39.56,0:13:42.30,italics,N,0000,0000,0000,,Senza dubbio c'è dietro \Nlo zampino di quella stronza.
+Dialogue: 0,0:13:42.96,0:13:47.72,italics,N,0000,0000,0000,,Ren pare si sia diretto a sud-est\Na caccia di feroci mostri.
+Dialogue: 0,0:13:47.72,0:13:51.10,italics,N,0000,0000,0000,,Mi è giunta voce che abbia persino ucciso un drago.
+Dialogue: 0,0:13:51.81,0:13:56.64,italics,N,0000,0000,0000,,Invece su Itsuki, l'Eroe dell'Arco,\Nper qualche motivo girano solo notizie confuse.
+Dialogue: 0,0:13:56.64,0:13:58.82,italics,N,0000,0000,0000,,Alcuni dicono si sia recato\N tra i monti per addestrarsi,
+Dialogue: 0,0:13:58.82,0:14:01.30,italics,N,0000,0000,0000,,altri che sia entrato in un dungeon\Nalla ricerca di tesori.
+Dialogue: 0,0:14:01.65,0:14:07.00,italics,N,0000,0000,0000,,Girano persino delle storie assurde che dicono\Nsi sia unito alla resistenza di un altro regno,
+Dialogue: 0,0:14:07.00,0:14:09.24,italics,N,0000,0000,0000,,ma nessuna di esse è attendibile.
+Dialogue: 0,0:14:10.24,0:14:14.79,italics,N,0000,0000,0000,,Il mercante di bigiotteria\Nmi ha davvero fornito competenze e agganci.
+Dialogue: 0,0:14:14.79,0:14:18.17,italics,N,0000,0000,0000,,Ma la cosa più utile che ho ottenuto da lui...
+Dialogue: 0,0:14:22.96,0:14:25.84,main,G,0000,0000,0000,,In effetti il documento è autentico.
+Dialogue: 0,0:14:25.84,0:14:29.84,main,G,0000,0000,0000,,Non mi sarei mai aspettato che\Nquello spilorcio brontolone facesse una cosa simile...
+Dialogue: 0,0:14:30.26,0:14:34.01,main,G,0000,0000,0000,,A ogni modo, se vi serve qualche gemma in particolare,\Nchiedete e troverò un modo per procurarvela.
+Dialogue: 0,0:14:34.01,0:14:37.43,main,G,0000,0000,0000,,A un prezzo di favore, ovviamente.
+Dialogue: 0,0:14:37.43,0:14:39.19,main,G,0000,0000,0000,,Che cosa cercate?
+Dialogue: 0,0:14:39.56,0:14:42.11,main,N,0000,0000,0000,,Mi serve una gemma per creare del filo incantato.
+Dialogue: 0,0:14:47.61,0:14:51.78,main,OldMag,0000,0000,0000,,È incredibile che tu sia riuscito\Na trovare così in fretta quella gemma.
+Dialogue: 0,0:14:51.78,0:14:53.66,main,N,0000,0000,0000,,Aspetta a gioire.
+Dialogue: 0,0:14:54.16,0:14:56.79,main,N,0000,0000,0000,,Pare si trovi in un posto piuttosto pericoloso.
+Dialogue: 0,0:14:56.79,0:14:58.08,main,R,0000,0000,0000,,Signor Naofumi.
+Dialogue: 0,0:15:04.88,0:15:10.55,main,OldMag,0000,0000,0000,,Questo tempio una volta era la dimora\Ndi un famigerato alchimista.
+Dialogue: 0,0:15:10.55,0:15:14.43,main,OldMag,0000,0000,0000,,Non sapevo che qui ci fosse un tunnel.
+Dialogue: 0,0:15:14.78,0:15:17.10,main,N,0000,0000,0000,,Secondo il vecchio della miniera,
+Dialogue: 0,0:15:17.10,0:15:20.32,main,N,0000,0000,0000,,pare che nessuno si avvicini più a questo posto\Nda quando dei mostri vi hanno fatto il nido.
+Dialogue: 0,0:15:20.69,0:15:21.90,main,N,0000,0000,0000,,Tenete gli occhi aperti.
+Dialogue: 0,0:15:31.84,0:15:33.49,main,R,0000,0000,0000,,È vuoto.
+Dialogue: 0,0:15:34.27,0:15:35.37,main,OldMag,0000,0000,0000,,Questa è lingua antica.
+Dialogue: 0,0:15:35.63,0:15:39.18,main,OldMag,0000,0000,0000,,"Prego che questo seme non lasci mai questo luogo.
+Dialogue: 0,0:15:39.18,0:15:42.88,main,OldMag,0000,0000,0000,,Esso è la manifestazione più perversa del desiderio
+Dialogue: 0,0:15:42.88,0:15:45.88,main,OldMag,0000,0000,0000,,che nessuna persona soffra più la fame."
+Dialogue: 0,0:15:46.59,0:15:50.09,main,N,0000,0000,0000,,Purtroppo, pare che qualche sciacallo\Nl'abbia già portato via da qui.
+Dialogue: 0,0:15:50.09,0:15:53.59,main,F,0000,0000,0000,,Padroncino, di qua si può proseguire.
+Dialogue: 0,0:15:54.16,0:15:55.14,main,N,0000,0000,0000,,Andiamo.
+Dialogue: 0,0:15:59.06,0:16:01.56,main,N,0000,0000,0000,,Ehi, Filo! Che stai facendo?
+Dialogue: 0,0:16:01.56,0:16:02.56,main,N,0000,0000,0000,,Datti una mossa!
+Dialogue: 0,0:16:02.56,0:16:04.36,main,F,0000,0000,0000,,P-Padroncino!
+Dialogue: 0,0:16:04.36,0:16:05.44,main,F,0000,0000,0000,,Ascolta...
+Dialogue: 0,0:16:06.25,0:16:07.25,doppelganger,N,0000,0000,0000,,Accidenti a te...
+Dialogue: 0,0:16:07.25,0:16:12.03,doppelganger,N,0000,0000,0000,,Se continui a disobbedirmi in questo modo,\Nnon avrò più bisogno di te.
+Dialogue: 0,0:16:16.41,0:16:17.45,main,OldMag,0000,0000,0000,,Aspettate.
+Dialogue: 0,0:16:18.04,0:16:18.74,main,N,0000,0000,0000,,Cosa sono?
+Dialogue: 0,0:16:19.50,0:16:21.41,main,OldMag,0000,0000,0000,,Impronte di mostro.
+Dialogue: 0,0:16:21.41,0:16:23.75,main,OldMag,0000,0000,0000,,E di uno piuttosto grosso, a quanto sembra.
+Dialogue: 0,0:16:23.75,0:16:27.92,main,N,0000,0000,0000,,Tuttavia dobbiamo proseguire\Nfinché non avremo trovato ciò che ci serve.
+Dialogue: 0,0:16:27.92,0:16:28.61,main,N,0000,0000,0000,,Fate att—
+Dialogue: 0,0:16:30.76,0:16:31.80,main,R,0000,0000,0000,,Signor Naofumi?!
+Dialogue: 0,0:16:31.80,0:16:33.01,main,N,0000,0000,0000,,Calmati!
+Dialogue: 0,0:16:33.01,0:16:34.55,main,N,0000,0000,0000,,Ehi, fattucchiera, che succede?
+Dialogue: 0,0:16:34.84,0:16:38.72,doppelganger,R,0000,0000,0000,,Non ne posso più\Ndi essere la schiava del signor Naofumi.
+Dialogue: 0,0:16:38.72,0:16:42.68,doppelganger,R,0000,0000,0000,,Ho finto di voler tornare a esserlo\Nsolo per poterlo uccidere con le mie stesse mani.
+Dialogue: 0,0:16:42.97,0:16:46.40,doppelganger,R,0000,0000,0000,,Ora potrei facilmente colpirlo alle spalle.
+Dialogue: 0,0:16:46.40,0:16:48.02,main,OldMag,0000,0000,0000,,Non farti ingannare dalle voci!
+Dialogue: 0,0:16:48.02,0:16:48.90,main,N,0000,0000,0000,,La fattucchiera?!
+Dialogue: 0,0:16:48.90,0:16:50.66,main,OldMag,0000,0000,0000,,I mostri di questo posto ti provocano
+Dialogue: 0,0:16:50.66,0:16:54.78,main,OldMag,0000,0000,0000,,pronunciando le parole \Nche non vorresti mai sentirti dire.
+Dialogue: 0,0:16:55.24,0:16:56.74,main,N,0000,0000,0000,,Che scherzo di cattivo gusto...
+Dialogue: 0,0:16:56.74,0:16:58.95,doppelganger,F,0000,0000,0000,,Padroncino, sei la mia pappa!
+Dialogue: 0,0:17:00.08,0:17:01.83,main,N,0000,0000,0000,,Ehi, qualcosa mi ha ferito!
+Dialogue: 0,0:17:01.83,0:17:03.00,main,N,0000,0000,0000,,Fa' qualcosa, ti prego!
+Dialogue: 0,0:17:03.41,0:17:05.75,main,OldMag,0000,0000,0000,,Io sono la fonte del tuo potere,\Nrispondi al mio comando.
+Dialogue: 0,0:17:06.13,0:17:10.35,main,OldMag,0000,0000,0000,,Decifra ancora una volta le leggi della natura\Ne restituiscici la vista!
+Dialogue: 0,0:17:10.35,0:17:12.26,main,OldMag,0000,0000,0000,,Fast Anti-Bind!
+Dialogue: 0,0:17:14.97,0:17:16.55,main,N,0000,0000,0000,,Se possiamo vederli...
+Dialogue: 0,0:17:16.55,0:17:17.05,main,N,0000,0000,0000,,Filo!
+Dialogue: 0,0:17:17.38,0:17:19.85,main,F,0000,0000,0000,,Cattivoni! Vi spazzo via!
+Dialogue: 0,0:17:23.93,0:17:25.98,main,OldMag,0000,0000,0000,,State tutti bene?
+Dialogue: 0,0:17:25.98,0:17:27.15,main,R,0000,0000,0000,,Sì, non mi sono fatta nulla.
+Dialogue: 0,0:17:32.61,0:17:34.86,main,N,0000,0000,0000,,Dubito possa servire a qualcosa...
+Dialogue: 0,0:17:33.07,0:17:34.86,Schermate,Sign,0000,0000,0000,,{\fad(200,0)\pos(198.285,92.571)\c&HE8EAE3&}Voice Gengar Shield [Forma di pipistrello]
+Dialogue: 0,0:17:33.28,0:17:34.86,Schermate,Sign,0000,0000,0000,,{\fad(300,0)\fs10\pos(186.934,210.656)}Attacco\N\N\NMagia\N\N\NDifesa fisica\N\N\NDifesa magica\N\N\NDestrezza
+Dialogue: 0,0:17:33.49,0:17:34.86,Schermate,Sign,0000,0000,0000,,{\fad(75,0)\fs10\pos(372.774,132.464)}Competenza
+Dialogue: 0,0:17:33.65,0:17:34.86,Schermate,Sign,0000,0000,0000,,{\fad(175,0)\an2\fs10\pos(416.555,171.437)}Prerequisiti
+Dialogue: 0,0:17:33.65,0:17:34.86,Schermate,Sign,0000,0000,0000,,{\fad(375,0)\an8\fs9\pos(417.698,228.072)}Lv.17 o superiore\NRed Small Shield sbloccato\NPelli di Voice Gengar [Forma di pipistrello] x 20\NOrecchie di Voice Gengar [Forma di pipistrello] x 4
+Dialogue: 0,0:17:33.65,0:17:34.86,Schermate,Sign,0000,0000,0000,,{\fad(175,0)\fs10\pos(178.111,240.772)}Resistenza alle onde sonore (Minore)
+Dialogue: 0,0:17:33.94,0:17:34.86,Schermate,Sign,0000,0000,0000,,{\fad(225,0)\fs10\pos(250.821,272.313)}Megafono
+Dialogue: 0,0:17:35.99,0:17:37.24,main,N,0000,0000,0000,,Proseguiamo.
+Dialogue: 0,0:17:37.61,0:17:41.49,main,F,0000,0000,0000,,Padroncino, tu non mi abbandonerai, vero?
+Dialogue: 0,0:17:41.49,0:17:44.74,main,N,0000,0000,0000,,Sei una fonte di guadagno,\Nnon mi sbarazzerei di te così facilmente.
+Dialogue: 0,0:17:45.25,0:17:46.87,main,R,0000,0000,0000,,Signor Naofumi...
+Dialogue: 0,0:17:47.34,0:17:48.75,main,R,0000,0000,0000,,Tranquilla.
+Dialogue: 0,0:17:49.21,0:17:54.21,main,R,0000,0000,0000,,Il signor Naofumi non ti direbbe mai\Nle cose crudeli che hai sentito dalle illusioni.
+Dialogue: 0,0:17:55.55,0:17:56.97,main,F,0000,0000,0000,,Ci credo!
+Dialogue: 0,0:18:01.43,0:18:03.39,main,N,0000,0000,0000,,No, nulla...
+Dialogue: 0,0:18:06.56,0:18:07.69,main,F,0000,0000,0000,,C'è qualcosa.
+Dialogue: 0,0:18:16.65,0:18:17.95,main,OldMag,0000,0000,0000,,Ci siamo.
+Dialogue: 0,0:18:17.95,0:18:18.88,main,N,0000,0000,0000,,Vedo...
+Dialogue: 0,0:18:19.20,0:18:19.87,main,N,0000,0000,0000,,Però...
+Dialogue: 0,0:18:23.37,0:18:25.12,main,OldMag,0000,0000,0000,,Quello è un nue.
+Dialogue: 0,0:18:25.12,0:18:27.46,main,OldMag,0000,0000,0000,,Anche se è piccolo, resta pur sempre pericoloso.
+Dialogue: 0,0:18:27.46,0:18:29.08,main,N,0000,0000,0000,,La vedo dura...
+Dialogue: 0,0:18:29.08,0:18:32.13,main,N,0000,0000,0000,,Abbiamo le gemme davanti agli occhi,\Nma non possiamo raggiungerle.
+Dialogue: 0,0:18:32.13,0:18:32.96,main,R,0000,0000,0000,,Vado all'attacco!
+Dialogue: 0,0:18:35.05,0:18:36.26,main,N,0000,0000,0000,,Quelle due sceme!
+Dialogue: 0,0:18:36.26,0:18:37.80,main,N,0000,0000,0000,,Per favore, coprici le spalle!
+Dialogue: 0,0:18:44.95,0:18:46.93,main,OldMag,0000,0000,0000,,Zweit Fire Blast!
+Dialogue: 0,0:18:51.40,0:18:52.36,main,R,0000,0000,0000,,Signor Naofumi!
+Dialogue: 0,0:18:55.34,0:18:56.69,italics,N,0000,0000,0000,,Riuscirò a resistere?
+Dialogue: 0,0:18:56.69,0:18:58.64,main,F,0000,0000,0000,,Fermo!
+Dialogue: 0,0:19:00.16,0:19:00.70,main,N,0000,0000,0000,,Ehi!
+Dialogue: 0,0:19:06.01,0:19:07.20,main,N,0000,0000,0000,,C'è mancato poco...
+Dialogue: 0,0:19:07.83,0:19:10.12,italics,N,0000,0000,0000,,Dobbiamo assolutamente evitare quell'attacco.
+Dialogue: 0,0:19:10.79,0:19:13.04,italics,N,0000,0000,0000,,Ma in che modo possiamo affrontarlo?
+Dialogue: 0,0:19:17.17,0:19:18.59,main,N,0000,0000,0000,,Raphtalia! Attenta!
+Dialogue: 0,0:19:19.84,0:19:21.55,main,N,0000,0000,0000,,È in grado di vederla?!
+Dialogue: 0,0:19:21.96,0:19:23.97,main,F,0000,0000,0000,,No, la sente.
+Dialogue: 0,0:19:23.97,0:19:26.93,main,F,0000,0000,0000,,Ha l'udito molto sensibile.
+Dialogue: 0,0:19:27.39,0:19:28.23,main,N,0000,0000,0000,,L'udito?
+Dialogue: 0,0:19:32.16,0:19:32.87,main,N,0000,0000,0000,,Filo!
+Dialogue: 0,0:19:33.24,0:19:35.34,main,N,0000,0000,0000,,Urla qui dentro più forte che puoi!
+Dialogue: 0,0:19:35.34,0:19:35.98,main,F,0000,0000,0000,,Va bene!
+Dialogue: 0,0:19:35.98,0:19:38.11,main,N,0000,0000,0000,,Copritevi tutti le orecchie!
+Dialogue: 0,0:19:42.11,0:19:42.95,main,N,0000,0000,0000,,Ora!
+Dialogue: 0,0:19:42.95,0:19:45.16,main,OldMag,0000,0000,0000,,Zweit Fire Blast!
+Dialogue: 0,0:19:57.21,0:19:58.76,main,F,0000,0000,0000,,Vittoria!
+Dialogue: 0,0:19:59.21,0:20:00.34,main,N,0000,0000,0000,,Stai bene?
+Dialogue: 0,0:20:00.34,0:20:01.09,main,F,0000,0000,0000,,Sì!
+Dialogue: 0,0:20:01.09,0:20:02.55,main,R,0000,0000,0000,,E tu?
+Dialogue: 0,0:20:02.55,0:20:03.93,main,N,0000,0000,0000,,Non preoccuparti per me.
+Dialogue: 0,0:20:04.93,0:20:07.06,main,N,0000,0000,0000,,Non attaccare così a testa bassa!
+Dialogue: 0,0:20:07.06,0:20:07.89,main,R,0000,0000,0000,,Ma...
+Dialogue: 0,0:20:08.27,0:20:11.94,main,N,0000,0000,0000,,Se ti rimanesse una cicatrice permanente,\Nnon me lo perdonerei mai.
+Dialogue: 0,0:20:11.94,0:20:14.02,main,R,0000,0000,0000,,Ti preoccupi per questo?
+Dialogue: 0,0:20:14.02,0:20:15.22,main,N,0000,0000,0000,,Ci siamo capiti?
+Dialogue: 0,0:20:15.22,0:20:16.52,main,R,0000,0000,0000,,S-Sì.
+Dialogue: 0,0:20:16.52,0:20:18.90,main,F,0000,0000,0000,,Oh! Che bello!
+Dialogue: 0,0:20:24.07,0:20:25.95,main,R,0000,0000,0000,,Hai ragione, è bellissimo!
+Dialogue: 0,0:20:36.33,0:20:39.63,main,F,0000,0000,0000,,È veramente stancante...
+Dialogue: 0,0:20:39.63,0:20:42.97,main,OldMag,0000,0000,0000,,Perché stai convertendo\Nil tuo potere magico in quel filo.
+Dialogue: 0,0:20:42.97,0:20:44.97,main,OldMag,0000,0000,0000,,Resisti ancora un pochino.
+Dialogue: 0,0:20:46.68,0:20:48.85,main,R,0000,0000,0000,,Una volta finito ti darò qualcosa da sgranocchiare.
+Dialogue: 0,0:20:48.85,0:20:51.56,main,F,0000,0000,0000,,Qualcosa di buono?! Allora vado avanti!
+Dialogue: 0,0:21:08.16,0:21:10.16,main,F,0000,0000,0000,,Padroncino, come ti sembro?
+Dialogue: 0,0:21:10.45,0:21:11.83,main,N,0000,0000,0000,,Niente male.
+Dialogue: 0,0:21:11.83,0:21:15.00,main,F,0000,0000,0000,,Evviva! Grazie, padroncino!
+Dialogue: 0,0:21:15.37,0:21:17.91,main,R,0000,0000,0000,,Sì, beh, è carina, però...
+Dialogue: 0,0:21:17.91,0:21:19.09,main,Dre,0000,0000,0000,,Vero?!
+Dialogue: 0,0:21:19.09,0:21:25.59,main,Dre,0000,0000,0000,,Ho fatto del mio meglio per esprimere appieno\Nil fascino angelico della piccola Filo!
+Dialogue: 0,0:21:25.59,0:21:28.36,main,Dre,0000,0000,0000,,Ho usato il bianco come base,\Nper abbinarsi alle sue ali!
+Dialogue: 0,0:21:28.36,0:21:31.56,main,Dre,0000,0000,0000,,Poi ci ho aggiunto un sacco di fronzoli,\Nper richiamare il suo piumaggio!
+Dialogue: 0,0:21:31.56,0:21:35.00,main,Dre,0000,0000,0000,,Infine, per far risaltare il più possibile\Ni suoi capelli biondi,
+Dialogue: 0,0:21:35.00,0:21:37.00,main,Dre,0000,0000,0000,,ho usato un fiocco di colore blu!
+Dialogue: 0,0:21:37.00,0:21:38.52,main,R,0000,0000,0000,,C-Capisco...
+Dialogue: 0,0:21:38.81,0:21:44.15,main,N,0000,0000,0000,,Tra il sigillo da mostro e l'abito magico\Nmi sei costata 340 monete d'argento.
+Dialogue: 0,0:21:44.15,0:21:46.41,main,N,0000,0000,0000,,Ti farò sgobbare\Nper ripagarmi dell'investimento.
+Dialogue: 0,0:21:46.41,0:21:48.88,main,F,0000,0000,0000,,Va bene! Farò del mio meglio!
+Dialogue: 0,0:21:50.33,0:21:53.05,main,R,0000,0000,0000,,Non trasformarti all'improvviso\Nnegli spazi chiusi!
+Dialogue: 0,0:21:55.62,0:21:58.18,main,Dre,0000,0000,0000,,Con quel fiocco è carinissima anche in forma di mostro!
+Dialogue: 0,0:21:58.18,0:22:00.08,main,Dre,0000,0000,0000,,Non credi anche tu?
+Dialogue: 0,0:22:00.08,0:22:02.51,main,Dre,0000,0000,0000,,Lo pensi anche tu, vero, paparino?
+Dialogue: 0,0:22:02.51,0:22:03.77,main,N,0000,0000,0000,,Ma che ne so!
+Dialogue: 0,0:23:36.31,0:23:40.05,NextEp,,0000,0000,0000,,{\fad(375,1)}Il Santo del Pennuto Divino
+
